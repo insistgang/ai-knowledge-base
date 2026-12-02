@@ -1,0 +1,393 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-12-02T15:14:27Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": 5.5,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/pingcap/talent-plan",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 5,
+        "relevance": 3,
+        "originality": 4,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "relevance",
+          "note": "内容为分布式数据库与 Rust 教学，与 AI/LLM/Agent 关联弱"
+        },
+        {
+          "field": "technical_depth",
+          "note": "课程大纲层面，缺少具体技术细节"
+        }
+      ],
+      "overall_comment": "摘要准确描述培训课程；但属分布式系统与 Rust 教学材料，与 AI/LLM/Agent 相关性弱，技术深度有限。",
+      "raw": {
+        "name": "pingcap/talent-plan",
+        "url": "https://github.com/pingcap/talent-plan",
+        "summary": "open source training courses about distributed database and distributed systems",
+        "stars": 11057,
+        "language": "Rust",
+        "topics": [
+          "distributed-database",
+          "distributed-systems",
+          "golang",
+          "open-source",
+          "pingcap",
+          "rust",
+          "talent-plan"
+        ],
+        "readme_excerpt": "Welcome to learn Talent Plan Courses!\nTalent Plan is an open source training program initiated by PingCAP. It aims to create or combine some open source learning materials for people interested in open source, distributed systems, Rust, Golang, and other infrastructure knowledge. As such, it provides a series of courses focused on open source collaboration, rust programming, distributed database and systems.\nNote:\nEach course is developed by different teams, so they may vary in their organization and learning outcomes. Please see the individual course documentation for details.\nOur Courses\nSeries 1: Open Source Collaboration\nOpen source collaboration includes a series of open-source related learning materials to help enthusiasts gain basic knowledge of what open source software is, the differences between existing open-source software licenses, how to participate in open source projects, and what a welcoming open source community looks like.\nCourses include:\nTP 101: Introduction to open source software\nTP 102: How to use Git and GitHub\nTP 103: Build a welcoming community\nSeries 2: Rust Programming\nThis series is core to TALENT-PLAN. It builds your understanding of Rust as a program"
+      },
+      "analysis": {
+        "summary": "PingCAP 开源培训课程，涵盖开源协作、Rust 编程、分布式数据库与系统，面向基础设施学习者。",
+        "tech_highlights": [
+          "系统化课程体系：开源协作、Rust、分布式数据库/系统",
+          "由 PingCAP 发起，结合开源学习材料与实践",
+          "覆盖 Git/GitHub、社区建设到 Rust 编程基础"
+        ],
+        "relevance_score": 7,
+        "reason": "对学习 Rust 与分布式系统有直接帮助，课程结构清晰；但属教学材料而非工具或框架，技术格局影响有限。",
+        "suggested_tags": [
+          "distributed-systems",
+          "rust",
+          "education",
+          "database",
+          "open-source"
+        ],
+        "audience": [
+          "developer",
+          "researcher",
+          "student"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 8.1,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/mindspore-ai/mindspore",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "自动并行与软硬件协同优化仅有概述，缺少具体机制或数据支撑"
+            }
+          ],
+          "overall_comment": "摘要准确覆盖全场景、昇腾原生支持与自动微分/并行；技术细节有 README 支撑，但自动并行与软硬件协同的具体机制证据有限。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 7.4,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/wuyoscar/AISafetyHot",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "以资讯聚合为主，缺少安全技术方法或实现细节"
+            }
+          ],
+          "overall_comment": "摘要准确概括资讯聚合与 MCP 接入；属信息索引平台，技术深度有限，但 MCP 免密钥接口与多形态分发有特色。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 8.25,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/Interactive-Active-AI/NextTransformer",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 8,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "originality",
+              "note": "结果尚待社区验证，证据未提供对比结论"
+            }
+          ],
+          "overall_comment": "摘要准确反映计算匹配基准与智能体自动研究；49.152B token、同 FLOPs 等细节有证据支持，项目较新、结果待验证。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 5.5,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/pingcap/talent-plan",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 5,
+            "relevance": 3,
+            "originality": 4,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "relevance",
+              "note": "内容为分布式数据库与 Rust 教学，与 AI/LLM/Agent 关联弱"
+            },
+            {
+              "field": "technical_depth",
+              "note": "课程大纲层面，缺少具体技术细节"
+            }
+          ],
+          "overall_comment": "摘要准确描述培训课程；但属分布式系统与 Rust 教学材料，与 AI/LLM/Agent 相关性弱，技术深度有限。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.75,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/open-edge-platform/dlstreamer",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "originality",
+              "note": "基于 GStreamer 与 OpenVINO 的工程整合，创新性有限"
+            }
+          ],
+          "overall_comment": "摘要准确覆盖 GStreamer 流水线、OpenVINO 加速与多硬件目标；示例与部署细节有证据支持，但强依赖 Intel 生态。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 5,
+        "total_count": 5,
+        "passed_count": 4
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-12-02.json",
+    "knowledge/articles/2026-12-02-github-trending-mindspore-ai-mindspore.json",
+    "knowledge/articles/2026-12-02-github-trending-wuyoscar-aisafetyhot.json",
+    "knowledge/articles/2026-12-02-github-trending-interactive-active-ai-nexttransformer.json",
+    "knowledge/articles/2026-12-02-github-trending-open-edge-platform-dlstreamer.json",
+    "knowledge/metrics/cost-2026-12-02.json"
+  ],
+  "flagged_at": "2026-12-02T15:14:54Z",
+  "iteration": 1,
+  "analyses_count": 1,
+  "analyses": [
+    {
+      "summary": "PingCAP 开源培训课程，涵盖开源协作、Rust 编程、分布式数据库与系统，面向基础设施学习者。",
+      "tech_highlights": [
+        "系统化课程体系：开源协作、Rust、分布式数据库/系统",
+        "由 PingCAP 发起，结合开源学习材料与实践",
+        "覆盖 Git/GitHub、社区建设到 Rust 编程基础"
+      ],
+      "relevance_score": 7,
+      "reason": "对学习 Rust 与分布式系统有直接帮助，课程结构清晰；但属教学材料而非工具或框架，技术格局影响有限。",
+      "suggested_tags": [
+        "distributed-systems",
+        "rust",
+        "education",
+        "database",
+        "open-source"
+      ],
+      "audience": [
+        "developer",
+        "researcher",
+        "student"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 8.1,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/mindspore-ai/mindspore",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "自动并行与软硬件协同优化仅有概述，缺少具体机制或数据支撑"
+          }
+        ],
+        "overall_comment": "摘要准确覆盖全场景、昇腾原生支持与自动微分/并行；技术细节有 README 支撑，但自动并行与软硬件协同的具体机制证据有限。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 7.4,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/wuyoscar/AISafetyHot",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "以资讯聚合为主，缺少安全技术方法或实现细节"
+          }
+        ],
+        "overall_comment": "摘要准确概括资讯聚合与 MCP 接入；属信息索引平台，技术深度有限，但 MCP 免密钥接口与多形态分发有特色。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 8.25,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/Interactive-Active-AI/NextTransformer",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 8,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "originality",
+            "note": "结果尚待社区验证，证据未提供对比结论"
+          }
+        ],
+        "overall_comment": "摘要准确反映计算匹配基准与智能体自动研究；49.152B token、同 FLOPs 等细节有证据支持，项目较新、结果待验证。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 5.5,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/pingcap/talent-plan",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 5,
+          "relevance": 3,
+          "originality": 4,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "relevance",
+            "note": "内容为分布式数据库与 Rust 教学，与 AI/LLM/Agent 关联弱"
+          },
+          {
+            "field": "technical_depth",
+            "note": "课程大纲层面，缺少具体技术细节"
+          }
+        ],
+        "overall_comment": "摘要准确描述培训课程；但属分布式系统与 Rust 教学材料，与 AI/LLM/Agent 相关性弱，技术深度有限。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.75,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/open-edge-platform/dlstreamer",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "originality",
+            "note": "基于 GStreamer 与 OpenVINO 的工程整合，创新性有限"
+          }
+        ],
+        "overall_comment": "摘要准确覆盖 GStreamer 流水线、OpenVINO 加速与多硬件目标；示例与部署细节有证据支持，但强依赖 Intel 生态。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 5,
+      "total_count": 5,
+      "passed_count": 4
+    }
+  },
+  "errors": []
+}

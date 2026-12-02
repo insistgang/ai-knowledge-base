@@ -1,0 +1,32 @@
+{
+  "id": "github-20261202-interactive-active-ai-nexttransformer",
+  "title": "Interactive-Active-AI/NextTransformer: NextTransformer 是面向下一代 Transformer/LLM 的开源框架与基准平台，在固定训练预算下对比",
+  "source": "github-trending",
+  "source_url": "https://github.com/Interactive-Active-AI/NextTransformer",
+  "collected_at": "2026-12-02T15:14:27Z",
+  "summary": "NextTransformer 是面向下一代 Transformer/LLM 的开源框架与基准平台，在固定训练预算下对比循环深度、稀疏/线性注意力等架构，并支持 AI 智能体开展架构自动研究。",
+  "analysis": {
+    "tech_highlights": [
+      "在相同数据、相同 token 数（49.152B）和相同理论训练 FLOPs 下做计算匹配的架构对比",
+      "覆盖循环深度、稀疏注意力、线性注意力、残差流变体及混合架构",
+      "结果以可审计、文件化记录保存，并提供可回放排行榜与学习曲线观测平台",
+      "支持 AI 智能体在统一规则下自动研究新架构"
+    ],
+    "relevance_score": 7,
+    "reason": "对 LLM 架构研究与计算匹配基准有直接参考价值，工程与评测体系较完整；但项目较新、结果尚待社区验证，且依赖大规模 GPU 资源，普通开发者短期落地门槛较高。",
+    "risks": []
+  },
+  "tags": [
+    "transformer",
+    "llm",
+    "benchmark",
+    "linear-attention",
+    "auto-research",
+    "pytorch"
+  ],
+  "audience": [
+    "researcher",
+    "developer"
+  ],
+  "status": "reviewed"
+}

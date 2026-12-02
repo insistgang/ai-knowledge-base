@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T15:14:27Z",
+  "budget": {
+    "budget_usd": 0.1,
+    "current_cost_usd": 0.011891,
+    "remaining_usd": 0.088109,
+    "exceeded": false
+  },
+  "runs": [
+    {
+      "calls": 5,
+      "prompt_tokens": 3386,
+      "completion_tokens": 1126,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3386,
+      "total_tokens": 4512,
+      "estimated_cost_usd": 0.006764,
+      "source": "github",
+      "model": "deepseek-flash"
+    },
+    {
+      "calls": 1,
+      "prompt_tokens": 3522,
+      "completion_tokens": 535,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3522,
+      "total_tokens": 4057,
+      "estimated_cost_usd": 0.005127,
+      "source": "workflow",
+      "model": "deepseek-flash"
+    }
+  ],
+  "total": {
+    "calls": 6,
+    "prompt_tokens": 6908,
+    "completion_tokens": 1661,
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 6908,
+    "total_tokens": 8569,
+    "estimated_cost_usd": 0.011891
+  },
+  "calls": [
+    {
+      "source": "github",
+      "item_name": "mindspore-ai/mindspore",
+      "model": "deepseek-flash",
+      "prompt_tokens": 544,
+      "completion_tokens": 205,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 544,
+      "total_tokens": 749,
+      "estimated_cost_usd": 0.001159
+    },
+    {
+      "source": "github",
+      "item_name": "wuyoscar/AISafetyHot",
+      "model": "deepseek-flash",
+      "prompt_tokens": 1041,
+      "completion_tokens": 251,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1041,
+      "total_tokens": 1292,
+      "estimated_cost_usd": 0.001794
+    },
+    {
+      "source": "github",
+      "item_name": "Interactive-Active-AI/NextTransformer",
+      "model": "deepseek-flash",
+      "prompt_tokens": 641,
+      "completion_tokens": 248,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 641,
+      "total_tokens": 889,
+      "estimated_cost_usd": 0.001385
+    },
+    {
+      "source": "github",
+      "item_name": "pingcap/talent-plan",
+      "model": "deepseek-flash",
+      "prompt_tokens": 548,
+      "completion_tokens": 164,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 548,
+      "total_tokens": 712,
+      "estimated_cost_usd": 0.00104
+    },
+    {
+      "source": "github",
+      "item_name": "open-edge-platform/dlstreamer",
+      "model": "deepseek-flash",
+      "prompt_tokens": 612,
+      "completion_tokens": 258,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 612,
+      "total_tokens": 870,
+      "estimated_cost_usd": 0.001386
+    },
+    {
+      "source": "workflow",
+      "item_name": "review",
+      "model": "deepseek-flash",
+      "prompt_tokens": 3522,
+      "completion_tokens": 535,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3522,
+      "total_tokens": 4057,
+      "estimated_cost_usd": 0.005127
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "github-20261202-open-edge-platform-dlstreamer",
+  "title": "open-edge-platform/dlstreamer: 基于 GStreamer 的开源流媒体分析框架，借助 OpenVINO 在 Intel CPU/GPU/NPU 上加速推",
+  "source": "github-trending",
+  "source_url": "https://github.com/open-edge-platform/dlstreamer",
+  "collected_at": "2026-12-02T15:14:27Z",
+  "summary": "基于 GStreamer 的开源流媒体分析框架，借助 OpenVINO 在 Intel CPU/GPU/NPU 上加速推理，支持用命令行或 Python/C++ 构建视频与音频 AI 流水线。",
+  "analysis": {
+    "tech_highlights": [
+      "基于 GStreamer 的插件化媒体分析流水线，可用单条 gst-launch 命令搭建检测流水线",
+      "集成 OpenVINO，在 Intel CPU、GPU、NPU 上实现硬件加速推理",
+      "提供 30+ 可直接运行的示例，覆盖检测、分类、跟踪、VLM、LiDAR 等场景",
+      "支持多路流、多传感器生产级边缘部署，并提供 Python/C++ 接口"
+    ],
+    "relevance_score": 7,
+    "reason": "对在 Intel 平台上构建边缘视频分析流水线的开发者有直接帮助，工程成熟度和示例覆盖较好；但强依赖 Intel 硬件与 OpenVINO 生态，通用性受限，且主分支处于活跃开发中、可能不稳定。",
+    "risks": []
+  },
+  "tags": [
+    "gstreamer",
+    "openvino",
+    "edge-ai",
+    "video-analytics",
+    "intel"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}
