@@ -13,7 +13,7 @@ class BuildWorkflowGraphDependencyTest(unittest.TestCase):
     """Verify correct error handling when langgraph is missing."""
 
     def test_raises_runtime_error_when_langgraph_not_installed(self) -> None:
-        with patch.dict("sys.modules", {"langgraph": None}):
+        with patch.dict("sys.modules", {"langgraph": None, "langgraph.graph": None}):
             from pipeline.workflow_graph import build_workflow_graph
 
             with self.assertRaises(RuntimeError) as ctx:

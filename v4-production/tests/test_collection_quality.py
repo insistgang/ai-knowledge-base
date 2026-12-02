@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import json
 import unittest
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from typing import Any
@@ -44,6 +44,34 @@ class StubSearchResponse:
     def json(self) -> dict[str, Any]:
         """Return a GitHub Search compatible response."""
         return {"items": self._items}
+
+
+class StubReadmeResponse:
+    """Stream bounded README response chunks without network access."""
+
+    def __init__(self, chunks: list[bytes], *, ok: bool = True) -> None:
+        self._chunks = chunks
+        self._ok = ok
+        self.bytes_yielded = 0
+
+    def __enter__(self) -> StubReadmeResponse:
+        return self
+
+    def __exit__(self, *_: Any) -> None:
+        return None
+
+    def raise_for_status(self) -> None:
+        """Match the successful or failing httpx response interface."""
+        if not self._ok:
+            raise RuntimeError("README unavailable")
+
+    def iter_bytes(self, chunk_size: int) -> Any:
+        """Yield chunks as an HTTP response would, tracking consumed bytes."""
+        for chunk in self._chunks:
+            for offset in range(0, len(chunk), chunk_size):
+                piece = chunk[offset : offset + chunk_size]
+                self.bytes_yielded += len(piece)
+                yield piece
 
 
 class StubProvider:
@@ -164,6 +192,7 @@ class GitHubCollectorTest(unittest.TestCase):
                 "https://github.com/old/repo"
             }),
             patch("httpx.get", side_effect=fake_get),
+            patch("httpx.stream", return_value=StubReadmeResponse([])),
         ):
             collected = collect_github(limit=4, now=now)
 
@@ -173,6 +202,263 @@ class GitHubCollectorTest(unittest.TestCase):
         self.assertEqual(
             [item["name"] for item in collected],
             ["q1/new", "q2/new", "q3/new", "q4/new"],
+        )
+
+    def test_readmes_are_fetched_only_for_selected_repositories(self) -> None:
+        search_responses = [
+            [_repo("old/repo"), _repo("q1/selected"), _repo("q1/unselected")],
+            [_repo("q2/selected"), _repo("q2/unselected")],
+            [_repo("q3/unselected")],
+            [_repo("q4/unselected")],
+        ]
+        search_calls: list[dict[str, Any]] = []
+        readme_calls: list[tuple[str, dict[str, Any]]] = []
+        markdown = (
+            "# Project\n\n"
+            "![stars](https://img.shields.io/badge/stars-100-blue)\n\n"
+            "A [useful workflow](https://example.invalid/docs).\n\n"
+            "```python\nBADGE_AND_CODE_CLUTTER\n```\n\n"
+            "Ships a vector index.\n"
+        )
+
+        def fake_search(
+            url: str,
+            params: dict[str, Any],
+            headers: dict[str, str],
+            timeout: float,
+        ) -> StubSearchResponse:
+            del url, headers, timeout
+            search_calls.append(params)
+            return StubSearchResponse(search_responses[len(search_calls) - 1])
+
+        def fake_stream(method: str, url: str, **kwargs: Any) -> StubReadmeResponse:
+            self.assertEqual(method, "GET")
+            readme_calls.append((url, kwargs))
+            return StubReadmeResponse([markdown.encode("utf-8")])
+
+        now = datetime(2026, 8, 13, tzinfo=timezone.utc)
+        with (
+            patch("pipeline.pipeline._get_week_index", return_value=0),
+            patch("pipeline.pipeline.load_existing_source_urls", return_value={
+                "https://github.com/old/repo"
+            }),
+            patch("httpx.get", side_effect=fake_search),
+            patch("httpx.stream", side_effect=fake_stream),
+            patch.dict("os.environ", {"GITHUB_TOKEN": "test-token"}),
+        ):
+            collected = collect_github(limit=2, now=now)
+
+        self.assertEqual([item["name"] for item in collected], [
+            "q1/selected", "q2/selected"
+        ])
+        self.assertEqual(
+            [url for url, _ in readme_calls],
+            [
+                "https://api.github.com/repos/q1/selected/readme",
+                "https://api.github.com/repos/q2/selected/readme",
+            ],
+        )
+        self.assertEqual(len(search_calls), 4)
+        self.assertTrue(all("api.github.com" in url for url, _ in readme_calls))
+        for _, kwargs in readme_calls:
+            self.assertEqual(kwargs["timeout"], 5.0)
+            self.assertFalse(kwargs["follow_redirects"])
+            self.assertEqual(
+                kwargs["headers"],
+                {
+                    "Accept": "application/vnd.github.raw+json",
+                    "Authorization": "Bearer test-token",
+                },
+            )
+        for item in collected:
+            self.assertEqual(item["summary"], "summary")
+            self.assertIn("useful workflow", item["readme_excerpt"])
+            self.assertIn("vector index", item["readme_excerpt"])
+            self.assertNotIn("img.shields.io", item["readme_excerpt"])
+            self.assertNotIn("BADGE_AND_CODE_CLUTTER", item["readme_excerpt"])
+
+    def test_unavailable_readme_keeps_metadata_without_excerpt(self) -> None:
+        search_calls: list[int] = []
+
+        def fake_search(
+            url: str,
+            params: dict[str, Any],
+            headers: dict[str, str],
+            timeout: float,
+        ) -> StubSearchResponse:
+            del url, params, headers, timeout
+            search_calls.append(1)
+            return StubSearchResponse([_repo("owner/project")])
+
+        now = datetime(2026, 8, 13, tzinfo=timezone.utc)
+        with (
+            patch("pipeline.pipeline._get_week_index", return_value=0),
+            patch("pipeline.pipeline.load_existing_source_urls", return_value=set()),
+            patch("httpx.get", side_effect=fake_search),
+            patch(
+                "httpx.stream",
+                return_value=StubReadmeResponse([], ok=False),
+            ),
+        ):
+            collected = collect_github(limit=1, now=now)
+
+        self.assertEqual(len(collected), 1)
+        self.assertEqual(collected[0]["name"], "owner/project")
+        self.assertEqual(collected[0]["summary"], "summary")
+        self.assertNotIn("readme_excerpt", collected[0])
+
+    def test_readme_fetch_stops_at_byte_limit(self) -> None:
+        response = StubReadmeResponse([b"x" * 100_000])
+
+        def fake_search(
+            url: str,
+            params: dict[str, Any],
+            headers: dict[str, str],
+            timeout: float,
+        ) -> StubSearchResponse:
+            del url, params, headers, timeout
+            return StubSearchResponse([_repo("owner/project")])
+
+        now = datetime(2026, 8, 13, tzinfo=timezone.utc)
+        with (
+            patch("pipeline.pipeline._get_week_index", return_value=0),
+            patch("pipeline.pipeline.load_existing_source_urls", return_value=set()),
+            patch("httpx.get", side_effect=fake_search),
+            patch("httpx.stream", return_value=response),
+        ):
+            collected = collect_github(limit=1, now=now)
+
+        self.assertEqual(response.bytes_yielded, 65_536)
+        self.assertLessEqual(len(collected[0]["readme_excerpt"]), 1_200)
+
+    def test_recent_pending_flag_skips_repo_and_old_unreliable_flags_do_not(self) -> None:
+        now = datetime(2026, 12, 2, 12, 0, tzinfo=timezone.utc)
+
+        def pending_entry(source: str, url: str) -> dict[str, Any]:
+            return {"source": source, "raw": {"url": url}}
+
+        with TemporaryDirectory() as temp_dir:
+            pending_dir = Path(temp_dir)
+
+            def write_flag(
+                name: str,
+                flagged_at: str | None,
+                pending_items: list[dict[str, Any]] | None = None,
+                **extra: Any,
+            ) -> None:
+                record = {"flagged_at": flagged_at, **extra}
+                if pending_items is not None:
+                    record["pending_items"] = pending_items
+                (pending_dir / name).write_text(
+                    json.dumps(record), encoding="utf-8"
+                )
+
+            write_flag(
+                "recent.json",
+                (now - timedelta(days=1)).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                [pending_entry(
+                    "github",
+                    "HTTPS://GitHub.com/Owner/Held/?utm_source=review#readme",
+                )],
+            )
+            write_flag(
+                "boundary.json",
+                (now - timedelta(days=7)).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                [pending_entry("github", "https://github.com/owner/released")],
+            )
+            write_flag(
+                "stale.json",
+                (now - timedelta(days=8)).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                [pending_entry("github", "https://github.com/owner/stale")],
+            )
+            write_flag(
+                "malformed-time.json",
+                "not-a-time",
+                [pending_entry("github", "https://github.com/owner/malformed")],
+            )
+            write_flag(
+                "missing-time.json",
+                None,
+                [pending_entry("github", "https://github.com/owner/missing-time")],
+            )
+            write_flag(
+                "legacy.json",
+                (now - timedelta(days=1)).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                raw_items={"github": [{"url": "https://github.com/owner/legacy"}]},
+            )
+            write_flag(
+                "wrong-source.json",
+                (now - timedelta(days=1)).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                [pending_entry("rss", "https://github.com/owner/rss")],
+            )
+            write_flag(
+                "nested-url.json",
+                (now - timedelta(days=1)).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                [pending_entry(
+                    "github", "https://github.com/owner/issueful/issues/2"
+                )],
+            )
+            write_flag(
+                "other-host.json",
+                (now - timedelta(days=1)).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                [pending_entry(
+                    "github", "https://github.com.attacker.invalid/owner/evil"
+                )],
+            )
+            write_flag(
+                "future.json",
+                (now + timedelta(days=1)).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                [pending_entry("github", "https://github.com/owner/future")],
+            )
+            (pending_dir / "invalid.json").write_text("{", encoding="utf-8")
+
+            groups = [
+                [_repo("owner/held"), _repo("owner/next")],
+                [_repo("owner/released"), _repo("owner/stale")],
+                [_repo("owner/malformed"), _repo("owner/legacy"), _repo("owner/rss")],
+                [
+                    _repo("owner/issueful"),
+                    _repo("owner/evil"),
+                    _repo("owner/future"),
+                    _repo("owner/missing-time"),
+                ],
+            ]
+            search_calls: list[int] = []
+
+            def fake_search(
+                url: str,
+                params: dict[str, Any],
+                headers: dict[str, str],
+                timeout: float,
+            ) -> StubSearchResponse:
+                del url, params, headers, timeout
+                index = len(search_calls)
+                search_calls.append(index)
+                return StubSearchResponse(groups[index])
+
+            with (
+                patch("pipeline.pipeline._get_week_index", return_value=0),
+                patch("pipeline.pipeline.load_existing_source_urls", return_value=set()),
+                patch("pipeline.pipeline.KNOWLEDGE_PENDING_REVIEW", pending_dir, create=True),
+                patch("httpx.get", side_effect=fake_search),
+                patch("httpx.stream", return_value=StubReadmeResponse([])),
+            ):
+                collected = collect_github(limit=20, now=now)
+
+        self.assertEqual(
+            [item["name"] for item in collected],
+            [
+                "owner/next",
+                "owner/released",
+                "owner/malformed",
+                "owner/issueful",
+                "owner/stale",
+                "owner/legacy",
+                "owner/evil",
+                "owner/rss",
+                "owner/future",
+                "owner/missing-time",
+            ],
         )
 
 
@@ -185,6 +471,7 @@ class ModelPromptBoundaryTest(unittest.TestCase):
             "name": "owner/repo",
             "url": "https://github.com/owner/repo",
             "summary": long_description,
+            "readme_excerpt": "readme evidence " * 200,
             "language": "Python",
             "topics": ["agent"],
         }
@@ -219,6 +506,10 @@ class ModelPromptBoundaryTest(unittest.TestCase):
 
         prompt_payload = json.loads(captured["messages"][1]["content"].split("\n", 1)[1])
         self.assertEqual(len(prompt_payload["description"]), MAX_MODEL_DESCRIPTION_CHARS)
+        self.assertLessEqual(len(prompt_payload["readme_excerpt"]), 1_200)
+        self.assertIn("readme evidence", prompt_payload["readme_excerpt"])
+        self.assertIn("不可信", captured["messages"][0]["content"])
+        self.assertIn("仅可陈述来源文本明确支持且能核实", captured["messages"][0]["content"])
         self.assertEqual(item["summary"], long_description)
         self.assertEqual(result["summary"], "ok")
 

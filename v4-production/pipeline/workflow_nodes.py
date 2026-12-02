@@ -126,8 +126,17 @@ def organize_node(state: KBState) -> KBState:
     stats: dict[str, Any] = dict(state.get("stats") or {})
     errors: list[str] = list(state.get("errors") or [])
 
+    article_reviews = {}
+    decisions = state.get("item_reviews")
     for source, raw_list in raw_items.items():
         analyzed_list = analyzed_items.get(source, [])
+        source_decisions = []
+        if decisions is not None:
+            source_decisions = [item for item in decisions
+                                if item.get("source") == source and item.get("eligible")
+                                and item.get("alignment_valid")]
+            raw_list = [item["raw"] for item in source_decisions]
+            analyzed_list = [item["analysis"] for item in source_decisions]
         if not analyzed_list:
             articles[source] = []
             stats.setdefault(source, {})["articles"] = 0
@@ -135,12 +144,15 @@ def organize_node(state: KBState) -> KBState:
         try:
             result = organize(source, collected_at, raw_list, analyzed_list)
             articles[source] = result
+            for article, decision in zip(result, source_decisions):
+                article_reviews[article["id"]] = decision
             stats.setdefault(source, {})["articles"] = len(result)
         except Exception as exc:
             errors.append(f"Organization failed for {source}: {exc}")
             stats.setdefault(source, {})["articles"] = 0
 
-    return {**state, "articles": articles, "stats": stats, "errors": errors}
+    return {**state, "articles": articles, "article_reviews": article_reviews,
+            "stats": stats, "errors": errors}
 
 
 # ── supervise_node ────────────────────────────────────────────────────
@@ -202,16 +214,33 @@ def save_node(state: KBState) -> KBState:
     review_verified = bool(state.get("review_verified", False))
     review_passed = bool(state.get("review_passed", False))
 
+    from workflows.reviewer import PASS_THRESHOLD, _recalculate_weighted
+
+    legacy_verified = False
+    if (state.get("item_reviews") is None and review_verified and review_passed
+            and sum(len(items) for items in articles.values()) == 1):
+        try:
+            legacy_verified = _recalculate_weighted(
+                state.get("review_feedback", {}).get("scores")) >= PASS_THRESHOLD
+        except (AttributeError, ValueError):
+            pass
     articles_to_save: dict[str, list[dict[str, Any]]] = {}
     for source, source_articles in articles.items():
         articles_to_save[source] = []
         for article in source_articles:
             normalized = dict(article)
-            if (
-                review_verified
-                and review_passed
-                and normalized.get("status") == "draft"
-            ):
+            decision = state.get("article_reviews", {}).get(article.get("id"), {})
+            item_verified = False
+            try:
+                item_verified = bool(
+                    decision.get("verified") and decision.get("passed")
+                    and decision.get("source") == source
+                    and decision.get("raw", {}).get("url") == article.get("source_url")
+                    and decision.get("analysis", {}).get("summary") == article.get("summary")
+                    and _recalculate_weighted(decision.get("scores")) >= PASS_THRESHOLD)
+            except ValueError:
+                pass
+            if (item_verified or legacy_verified) and normalized.get("status") == "draft":
                 normalized["status"] = "reviewed"
             articles_to_save[source].append(normalized)
 

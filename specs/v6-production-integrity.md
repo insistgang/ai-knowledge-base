@@ -33,6 +33,8 @@ plan → collect → analyze → review ─┬→ organize → supervise → sav
 - `analyze` 必须同时写入按来源分组的 `analyzed_items` 和扁平 `analyses`。
 - `revise` 返回的条目数必须与原分析一致，随后按原来源边界回写。
 - `review` 必须读取状态中的 provider，并记录调用成本。
+- 按候选的原始位置关联项目链接、README 摘录、分析和五维评分。逐条计算加权分数，达到 7.0 的条目可独立入库。每日 5 条全部未通过时修订一次并复审。
+- 待审记录保留原始项目身份和审核意见。采集时跳过近七天已转人工且有明确链接的 GitHub 项目，把名额留给其他候选。
 - `save` 必须保存 raw、article 和 cost metrics。
 - `dry_run` 不得写文章、指标或待人工审核文件。
 
@@ -42,6 +44,7 @@ plan → collect → analyze → review ─┬→ organize → supervise → sav
 - 工作流集成测试证明 Reviewer 收到非空 analyses。
 - 修订后的 analyses 会进入最终 article。
 - GitHub Actions 使用 Python 3.12 和 LangGraph runner。
+- Actions 先持久化本次结果，再按 Git 中实际新增的文章文件判断是否有更新。仅有待审记录时任务报告失败。
 - 全库 ID 唯一；历史重复 URL 由审计工具报告但不导致数据删除。
 - MCP 的 `knowledge_stats` 同时报告原始条数、canonical 条数和隐藏重复数。
 - Dashboard 默认展示 canonical 条目。

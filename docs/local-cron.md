@@ -4,7 +4,7 @@
 
 ## 前置条件
 
-- 项目目录: `/home/insistgang/ai-knowledge-base`
+- 脚本默认使用所在仓库。下文以 `/home/insistgang/ai-knowledge-base` 为例，也可通过 `AI_KB_PROJECT_DIR` 指定路径。
 - 本地 `.env` 已配置 `DEEPSEEK_API_KEY`
 - `.venv` 已安装 `requirements.txt`
 

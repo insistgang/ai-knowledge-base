@@ -81,5 +81,37 @@ class RunWorkflowTest(unittest.TestCase):
         self.assertIn("boom", str(ctx.exception))
 
 
+class CollectionExitStatusTest(unittest.TestCase):
+    def test_pending_only_run_reports_no_articles(self) -> None:
+        from pipeline.workflow_runner import main
+
+        held = {
+            "needs_human_review": True,
+            "saved_paths": ["knowledge/pending_review/flag.json"],
+            "stats": {"github": {"collected": 5}},
+        }
+        with patch("pipeline.workflow_runner.run_workflow", return_value=held):
+            self.assertNotEqual(main([]), 0)
+            self.assertEqual(main(["--dry-run"]), 0)
+            self.assertEqual(main(["--allow-empty"]), 0)
+
+    def test_allow_empty_preserves_operational_failures(self) -> None:
+        from pipeline.workflow_runner import main
+
+        with patch("pipeline.workflow_runner.run_workflow", return_value={"errors": ["save failed"]}):
+            self.assertNotEqual(main(["--allow-empty"]), 0)
+
+    def test_saved_articles_and_pending_items_can_coexist(self) -> None:
+        from pipeline.workflow_runner import main
+
+        mixed = {
+            "needs_human_review": True,
+            "articles": {"github": [{"status": "reviewed"}]},
+            "saved_paths": ["knowledge/articles/new.json", "knowledge/pending_review/flag.json"],
+        }
+        with patch("pipeline.workflow_runner.run_workflow", return_value=mixed):
+            self.assertEqual(main([]), 0)
+
+
 if __name__ == "__main__":
     unittest.main()

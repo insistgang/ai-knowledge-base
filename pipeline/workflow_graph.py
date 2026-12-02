@@ -136,13 +136,18 @@ def build_workflow_graph():
     graph.add_conditional_edges(
         "supervise",
         route_after_supervisor,
-        {"save": "save", "revise": END, "stop": END},
+        {"save": "save", "revise": "human_flag", "stop": "human_flag"},
     )
 
     # human_flag → END
     graph.add_edge("human_flag", END)
 
     # save → END
-    graph.add_edge("save", END)
+    graph.add_conditional_edges(
+        "save",
+        lambda state: "human_flag" if (
+            state.get("pending_review_items") or state.get("errors")) else "end",
+        {"human_flag": "human_flag", "end": END},
+    )
 
     return graph.compile()

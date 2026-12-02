@@ -20,8 +20,8 @@ STRATEGIES = {
     "lite": {
         "per_source_limit": 5,
         "relevance_threshold": 0.7,
-        "max_iterations": 1,
-        "rationale": "目标 < 10 条，轻量采集，快速产出，仅一轮审核。",
+        "max_iterations": 2,
+        "rationale": "目标 < 10 条，轻量采集，快速产出，必要时修订一次后复审。",
     },
     "standard": {
         "per_source_limit": 10,

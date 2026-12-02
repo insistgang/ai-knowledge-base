@@ -95,6 +95,18 @@ class KBState(TypedDict, total=False):
     review_feedback: dict[str, Any] | str
     """Structured feedback from the reviewer node."""
 
+    item_reviews: list[dict[str, Any]]
+    """Per-item scores and original source positions from the reviewer."""
+
+    pending_review_items: list[dict[str, Any]]
+    """Held or unverified items requiring an auditable recovery record."""
+
+    review_history: list[dict[str, Any]]
+    """Review and revision outcomes, including original failed analyses."""
+
+    article_reviews: dict[str, dict[str, Any]]
+    """Article ID to the exact item decision used during organization."""
+
     needs_human_review: bool
     """HumanFlag node sets this to ``True`` when the loop is exhausted."""
 

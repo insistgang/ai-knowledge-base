@@ -53,7 +53,7 @@ jobs:
             --sources github \
             --limit 5 \
             --analysis-depth normal \
-            --verbose
+            --allow-empty
 
       - name: Validate collected articles
         run: |
@@ -71,13 +71,17 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
-          git add knowledge/ reports/
-          if git diff --staged --quiet; then
-            echo "No new articles to commit"
-          else
-            ARTICLE_COUNT=$(git diff --staged --name-only | grep -c 'knowledge/.*\.json$' || true)
-            git commit -m "chore: daily collection - ${ARTICLE_COUNT} json files [$(date -u +%Y-%m-%d)]"
+          git add -- ':(glob)knowledge/*/*.json' reports/index.html reports/dashboard.html
+          article_count=$(git diff --cached --name-only --diff-filter=A -- ':(glob)knowledge/articles/*.json' | awk 'END {print NR}')
+          pending_count=$(git diff --cached --name-only --diff-filter=A -- ':(glob)knowledge/pending_review/*.json' | awk 'END {print NR}')
+          printf 'New articles: %s\n\nPending review records: %s\n' "$article_count" "$pending_count" >> "$GITHUB_STEP_SUMMARY"
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: daily collection - $article_count new articles, $pending_count pending review records [$(date -u +%Y-%m-%d)]"
             git push
+          fi
+          if [ "$article_count" -eq 0 ]; then
+            echo "::error::No new articles were added. Check the collection log and pending review records."
+            exit 1
           fi
 
       - name: Configure GitHub Pages

@@ -12,7 +12,7 @@ from pipeline.workflow_nodes import analyze_node, save_node
 from pipeline.workflow_state import create_initial_state
 from workflows.human_flag import human_flag_node
 from workflows.planner import planner_node
-from workflows.reviewer import review_node
+from workflows.reviewer import SCORE_DIMENSIONS, review_node
 from workflows.reviser import revise_node
 
 
@@ -126,6 +126,7 @@ class WorkflowReviewAndSaveTest(unittest.TestCase):
             "review_status": "pass",
             "review_passed": True,
             "review_verified": True,
+            "review_feedback": {"scores": dict.fromkeys(SCORE_DIMENSIONS, 8)},
             "raw_items": {"github": [{"name": "owner/repo"}]},
             "articles": {"github": [{
                 "id": "article-1",
