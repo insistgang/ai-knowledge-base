@@ -1,0 +1,95 @@
+{
+  "source": "github",
+  "collected_at": "2026-12-03T09:48:03Z",
+  "items": [
+    {
+      "name": "talmolab/sleap",
+      "url": "https://github.com/talmolab/sleap",
+      "summary": "A deep learning framework for multi-animal pose tracking.",
+      "stars": 626,
+      "language": "Python",
+      "topics": [
+        "animal-pose-estimation",
+        "animal-tracking",
+        "behavior-analysis",
+        "deep-learning",
+        "leap",
+        "pose-estimation",
+        "sleap"
+      ],
+      "readme_excerpt": "Social LEAP Estimates Animal Poses (SLEAP)\nSLEAP is an open-source deep-learning based framework for multi-animal pose tracking (Pereira et al., Nature Methods, 2022). It can be used to track any type or number of animals and includes an advanced labeling/training GUI for active learning and proofreading.\nFeatures\nEasy, one-line installation with support for all OSes\nPurpose-built GUI and human-in-the-loop workflow for rapidly labeling large datasets\nSingle- and multi-animal pose estimation with top-down and bottom-up training strategies\nCustomizable neural network architectures that deliver accurate predictions with very few labels\nFast training: 15 to 60 mins on a single GPU for a typical dataset\nFast inference: up to 600+ FPS for batch, <10ms latency for realtime\nSupport for remote training/inference workflow (for using SLEAP without GPUs)\nFlexible developer API for building integrated apps and customization\nTwo independent backends— sleap-nn and sleap-io for training/inference pipelines & handling SLEAP files respectively\nGet some SLEAP\nSLEAP is installed as a Python package. We strongly recommend using uv to install SLEAP in its own environment.\nYou can find the latest version"
+    },
+    {
+      "name": "Kohulan/DECIMER-Image_Transformer",
+      "url": "https://github.com/Kohulan/DECIMER-Image_Transformer",
+      "summary": "DECIMER Image Transformer is a deep-learning-based tool designed for automated recognition of chemical structure images. Leveraging transformer architectures, the model converts chemical images into SMILES strings, enabling the digitization of chemical data from scanned documents, literature, and patents.",
+      "stars": 420,
+      "language": "Python",
+      "topics": [
+        "chemical-image-recognition",
+        "decimer",
+        "deep-learning",
+        "image-data-mining",
+        "python",
+        "tensorflow",
+        "tpu",
+        "transformers"
+      ],
+      "readme_excerpt": "🧪 DECIMER Image Transformer 🖼️\nDeep Learning for Chemical Image Recognition using Efficient-Net V2 + Transformer\n📚 Table of Contents\n📝 Abstract\n💡 Method and Model Changes\n⚙️ Installation\n🚀 Usage\n✍️ Hand-drawn Model\n📄 Citation\n🙏 Acknowledgements\n👨‍🔬 Author\n🌐 Project Website\n🏛️ Research Group\n📝 Abstract\nThe DECIMER 2.2 project tackles the OCSR (Optical Chemical Structure Recognition) challenge using cutting-edge computational intelligence methods. Our goal? To provide an automated, open-source software solution for chemical image recognition.\nWe've supercharged DECIMER with Google's TPU (Tensor Processing Unit) to handle datasets of over 1 million images with lightning speed!\n💡 Method and Model Changes\n🖼️ Image Feature Extraction\nNow utilizing EfficientNet-V2 for superior image analysis\n🔮 SMILES Prediction\nEmploying a state-of-the-art transformer model\n🚀 Training Enhancements\n1. 📦 TFRecord Files - Lightning-fast data reading\n2. ☁️ Google Cloud Buckets - Efficient cloud storage solution\n3. 🔄 TensorFlow Data Pipeline - Optimized data loading\n4. ⚡ TPU Strategy - Harnessing the power of Google's TPUs\n⚙️ Installation\n🚀 Usage\n📥 Models: downloaded on first use\nimport DECIMER does not downlo"
+    },
+    {
+      "name": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "summary": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+      "stars": 10537,
+      "language": "C++",
+      "topics": [
+        "distributed-file-system"
+      ],
+      "readme_excerpt": "Fire-Flyer File System\nThe Fire-Flyer File System (3FS) is a high-performance distributed file system designed to address the challenges of AI training and inference workloads. It leverages modern SSDs and RDMA networks to provide a shared storage layer that simplifies development of distributed applications. Key features and benefits of 3FS include:\nPerformance and Usability\nDisaggregated Architecture Combines the throughput of thousands of SSDs and the network bandwidth of hundreds of storage nodes, enabling applications to access storage resource in a locality-oblivious manner.\nStrong Consistency Implements Chain Replication with Apportioned Queries (CRAQ) for strong consistency, making application code simple and easy to reason about.\nFile Interfaces Develops stateless metadata services backed by a transactional key-value store (e.g., FoundationDB). The file interface is well known and used everywhere. There is no need to learn a new storage API.\nDiverse Workloads\nData Preparation Organizes outputs of data analytics pipelines into hierarchical directory structures and manages a large volume of intermediate outputs efficiently.\nDataloaders Eliminates the need for prefetching or"
+    },
+    {
+      "name": "Ascend/pytorch",
+      "url": "https://github.com/Ascend/pytorch",
+      "summary": "As the core component of the Huawei Ascend for PyTorch community, TorchNPU is a deep learning adapter plugin built by Ascend for PyTorch, enabling the PyTorch framework to directly invoke Ascend NPU and providing developers with the powerful compute capabilities of Ascend AI processors. ",
+      "stars": 614,
+      "language": "Python",
+      "topics": [
+        "ascend",
+        "deep-learning",
+        "pytorch"
+      ],
+      "readme_excerpt": "TorchNPU\nPyTorch Adapter Plugin for Ascend NPU\nEnglish 简体中文\nSupported Versions ·\nInstallation ·\nQuick Start ·\nVersion Compatibility ·\nSupport ·\nContribution ·\n<a href=\" ·\n<a href=\"\nOverview\nAs the core component of the Ascend for PyTorch community, TorchNPU is a deep learning adapter plugin developed by Ascend for PyTorch. It enables the PyTorch framework to directly invoke Ascend NPUs and provides developers with the powerful compute capabilities of Ascend AI Processors.\nAscend provides an end-to-end AI computing infrastructure for industry applications and services based on Huawei Ascend AI Processors and software. For more information about Ascend, visit the Ascend Community.\nKey Features\nTorchNPU fully inherits and reuses the mature capabilities of upstream PyTorch and, on this basis, is deeply adapted and optimized for Ascend NPUs. The following figure shows the main functional modules of TorchNPU:\nKey Modules:\nBasic Compute: Extensive support for PyTorch native APIs and custom APIs, covering mainstream AI scenarios and providing a consistent experience, helps you quickly implement models and algorithms.\nDistributed: Supports accelerating distributed training with FSDP2. Core"
+    },
+    {
+      "name": "walkinglabs/modern-llm-notebook",
+      "url": "https://github.com/walkinglabs/modern-llm-notebook",
+      "summary": "A hands-on course on modern LLM architectures, training, and inference, with step-by-step PyTorch implementations and runnable notebooks.",
+      "stars": 307,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "ai",
+        "attention",
+        "course",
+        "deep-learning",
+        "education",
+        "finetune",
+        "gpt",
+        "jupyter-notebook",
+        "large-language-models",
+        "llm",
+        "llm-from-scratch",
+        "llm-inference",
+        "llm-training",
+        "moe",
+        "notebook",
+        "pretrain",
+        "pytorch",
+        "quantization",
+        "transformer",
+        "tutorial"
+      ],
+      "readme_excerpt": "<a href=\"\nLearn modern LLMs from scratch, one detailed example and experiment at a time.\nTrain a BPE tokenizer, prepare real data, and pretrain a 64M-class model.\nContinue with SFT, then explore MoE, tool calling, post-training, and inference.\nEnglish\n·\n中文文档\n·\n·\n·\n<a href=\"\n·\n·\n<a href=\"\n<a href=\"\n<a href=\"\nPreview ·\nApproach ·\nTraining Path ·\nModels &amp; Benchmarks ·\nData Pipeline ·\nRoadmap ·\nCurriculum ·\nQuick Start ·\nPartners ·\nStatus ·\nContributing\nNews\n2026-09 : Added from-scratch training labs covering BPE tokenization, data cleaning, 64M-class DotLM pretraining, SFT, and evaluation, with reproduction scripts and experiment reports.\n2026-08 : Reorganized the course into four parts, rebuilt the inference labs on decoding, acceleration, quantization, and deployment, and expanded post-training and diffusion LM topics.\n2026-06 : Expanded MLA, distributed training, quantization, tool calling, and systems appendices, with runnable exercises and saved experiment outputs.\n2026-05 : Launched bilingual notebooks and the online reader, covering the foundations from tokenization and Transformers to Mini-GPT.\nQuick Start\nRead Online\nThe easiest way to explore the course is through the pu"
+    }
+  ]
+}

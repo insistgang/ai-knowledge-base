@@ -1,0 +1,30 @@
+{
+  "id": "github-20261203-ascend-pytorch",
+  "title": "Ascend/pytorch: 华为昇腾为 PyTorch 开发的 TorchNPU 适配插件，让 PyTorch 直接调用昇腾 NPU，支持原生 AP",
+  "source": "github-trending",
+  "source_url": "https://github.com/Ascend/pytorch",
+  "collected_at": "2026-12-03T09:48:03Z",
+  "summary": "华为昇腾为 PyTorch 开发的 TorchNPU 适配插件，让 PyTorch 直接调用昇腾 NPU，支持原生 API、分布式训练与 FSDP2 加速。",
+  "analysis": {
+    "tech_highlights": [
+      "PyTorch 直接调用昇腾 NPU 的适配层",
+      "广泛支持 PyTorch 原生 API 与自定义 API",
+      "支持 FSDP2 分布式训练加速"
+    ],
+    "relevance_score": 7,
+    "reason": "对使用昇腾 NPU 的开发者有直接价值，可复用上游 PyTorch 能力并做深度适配；但适用范围限于昇腾硬件生态，通用性有限。",
+    "risks": []
+  },
+  "tags": [
+    "pytorch",
+    "ascend",
+    "npu",
+    "deep-learning",
+    "distributed-training"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

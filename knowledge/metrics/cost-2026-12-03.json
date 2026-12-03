@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T09:48:03Z",
+  "budget": {
+    "budget_usd": 0.1,
+    "current_cost_usd": 0.010647,
+    "remaining_usd": 0.089353,
+    "exceeded": false
+  },
+  "runs": [
+    {
+      "calls": 5,
+      "prompt_tokens": 3122,
+      "completion_tokens": 1072,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3122,
+      "total_tokens": 4194,
+      "estimated_cost_usd": 0.006338,
+      "source": "github",
+      "model": "deepseek-flash"
+    },
+    {
+      "calls": 1,
+      "prompt_tokens": 3148,
+      "completion_tokens": 387,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3148,
+      "total_tokens": 3535,
+      "estimated_cost_usd": 0.004309,
+      "source": "workflow",
+      "model": "deepseek-flash"
+    }
+  ],
+  "total": {
+    "calls": 6,
+    "prompt_tokens": 6270,
+    "completion_tokens": 1459,
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 6270,
+    "total_tokens": 7729,
+    "estimated_cost_usd": 0.010647
+  },
+  "calls": [
+    {
+      "source": "github",
+      "item_name": "talmolab/sleap",
+      "model": "deepseek-flash",
+      "prompt_tokens": 579,
+      "completion_tokens": 266,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 579,
+      "total_tokens": 845,
+      "estimated_cost_usd": 0.001377
+    },
+    {
+      "source": "github",
+      "item_name": "Kohulan/DECIMER-Image_Transformer",
+      "model": "deepseek-flash",
+      "prompt_tokens": 672,
+      "completion_tokens": 184,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 672,
+      "total_tokens": 856,
+      "estimated_cost_usd": 0.001224
+    },
+    {
+      "source": "github",
+      "item_name": "deepseek-ai/3FS",
+      "model": "deepseek-flash",
+      "prompt_tokens": 532,
+      "completion_tokens": 217,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 532,
+      "total_tokens": 749,
+      "estimated_cost_usd": 0.001183
+    },
+    {
+      "source": "github",
+      "item_name": "Ascend/pytorch",
+      "model": "deepseek-flash",
+      "prompt_tokens": 617,
+      "completion_tokens": 184,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 617,
+      "total_tokens": 801,
+      "estimated_cost_usd": 0.001169
+    },
+    {
+      "source": "github",
+      "item_name": "walkinglabs/modern-llm-notebook",
+      "model": "deepseek-flash",
+      "prompt_tokens": 722,
+      "completion_tokens": 221,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 722,
+      "total_tokens": 943,
+      "estimated_cost_usd": 0.001385
+    },
+    {
+      "source": "workflow",
+      "item_name": "review",
+      "model": "deepseek-flash",
+      "prompt_tokens": 3148,
+      "completion_tokens": 387,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3148,
+      "total_tokens": 3535,
+      "estimated_cost_usd": 0.004309
+    }
+  ]
+}

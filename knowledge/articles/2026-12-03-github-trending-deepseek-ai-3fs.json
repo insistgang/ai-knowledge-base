@@ -1,0 +1,32 @@
+{
+  "id": "github-20261203-deepseek-ai-3fs",
+  "title": "deepseek-ai/3FS: DeepSeek 开源的 3FS 高性能分布式文件系统，基于 SSD 与 RDMA 网络，面向 AI 训练与推理负载，提",
+  "source": "github-trending",
+  "source_url": "https://github.com/deepseek-ai/3FS",
+  "collected_at": "2026-12-03T09:48:03Z",
+  "summary": "DeepSeek 开源的 3FS 高性能分布式文件系统，基于 SSD 与 RDMA 网络，面向 AI 训练与推理负载，提供强一致性与标准文件接口。",
+  "analysis": {
+    "tech_highlights": [
+      "采用 CRAQ 链式复制实现强一致性",
+      "无状态元数据服务基于事务型 KV 存储（如 FoundationDB）",
+      "分离式架构聚合数千 SSD 吞吐与数百存储节点带宽",
+      "提供通用文件接口，无需学习新存储 API"
+    ],
+    "relevance_score": 8,
+    "reason": "面向 AI 训练/推理的分布式存储基础设施，架构设计（CRAQ、分离式、无状态元数据）对构建大规模 AI 平台有直接参考价值，但属于特定场景的基础设施，非通用开发者日常必需。",
+    "risks": []
+  },
+  "tags": [
+    "distributed-file-system",
+    "ai-infrastructure",
+    "storage",
+    "rdma",
+    "cpp"
+  ],
+  "audience": [
+    "developer",
+    "researcher",
+    "infrastructure-engineer"
+  ],
+  "status": "reviewed"
+}

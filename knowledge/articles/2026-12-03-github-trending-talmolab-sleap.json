@@ -1,0 +1,32 @@
+{
+  "id": "github-20261203-talmolab-sleap",
+  "title": "talmolab/sleap: SLEAP 是开源深度学习多动物姿态追踪框架，提供标注训练 GUI、单/多动物姿态估计与实时推理，支持远程训练。",
+  "source": "github-trending",
+  "source_url": "https://github.com/talmolab/sleap",
+  "collected_at": "2026-12-03T09:48:03Z",
+  "summary": "SLEAP 是开源深度学习多动物姿态追踪框架，提供标注训练 GUI、单/多动物姿态估计与实时推理，支持远程训练。",
+  "analysis": {
+    "tech_highlights": [
+      "支持单/多动物姿态估计，含 top-down 与 bottom-up 训练策略",
+      "内置主动学习与校对 GUI，面向大规模数据标注的人机协同流程",
+      "推理速度快：批量可达 600+ FPS，实时延迟低于 10ms",
+      "双后端架构：sleap-nn 负责训练/推理，sleap-io 负责文件处理",
+      "支持远程训练/推理，便于无 GPU 环境使用"
+    ],
+    "relevance_score": 8,
+    "reason": "面向动物行为研究的成熟开源框架，有同行评议论文支撑，提供完整标注训练推理工具链和开发者 API，对相关领域开发与研究有直接帮助；但应用领域相对垂直，不属于通用技术格局改变者。",
+    "risks": []
+  },
+  "tags": [
+    "pose-estimation",
+    "animal-tracking",
+    "deep-learning",
+    "behavior-analysis",
+    "python"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}
