@@ -1,0 +1,32 @@
+{
+  "id": "github-20261204-modern-fortran-neural-fortran",
+  "title": "modern-fortran/neural-fortran: neural-fortran 是一个用 Fortran 编写的并行深度学习框架，支持全连接、卷积和 Transforme",
+  "source": "github-trending",
+  "source_url": "https://github.com/modern-fortran/neural-fortran",
+  "collected_at": "2026-12-04T16:38:21Z",
+  "summary": "neural-fortran 是一个用 Fortran 编写的并行深度学习框架，支持全连接、卷积和 Transformer 网络的训练与推理，提供多种优化器、激活函数和损失函数，并支持从 Keras HDF5 文件加载模型。",
+  "analysis": {
+    "tech_highlights": [
+      "纯 Fortran 实现的深度学习框架，支持训练与推理",
+      "支持全连接、1D/2D 卷积和 Transformer 网络",
+      "内置 SGD 系列优化器（Momentum、RMSProp、Adam、AdamW 等）",
+      "数据并行训练",
+      "可从 Keras HDF5 (.h5) 文件加载模型"
+    ],
+    "relevance_score": 6,
+    "reason": "项目在 Fortran 生态中较为独特，为科学计算社区提供了原生深度学习能力，但受众面窄，对主流 Python/C++ 开发者短期直接帮助有限。",
+    "risks": []
+  },
+  "tags": [
+    "fortran",
+    "deep-learning",
+    "neural-network",
+    "parallel-computing",
+    "scientific-computing"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

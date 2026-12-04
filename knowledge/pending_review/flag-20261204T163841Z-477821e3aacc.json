@@ -1,0 +1,432 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-12-04T16:38:21Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": 4.6,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/sahibzada-allahyar/Obsidian-Memory-Transformer",
+      "scores": {
+        "summary_quality": 6,
+        "technical_depth": 3,
+        "relevance": 5,
+        "originality": 4,
+        "formatting": 5
+      },
+      "issues": [
+        {
+          "field": "evidence",
+          "note": "README 大量个人履历与媒体宣传，LTM 机制、FlashAttention 实现及量化支持均无可核实细节或基准数据"
+        },
+        {
+          "field": "summary",
+          "note": "“新型 LLM 架构”等表述仅来自项目自述，证据不足以支撑"
+        }
+      ],
+      "overall_comment": "摘要如实指出宣传性内容与证据不足，但技术细节仅停留在声称层面，缺乏可验证的架构、基准或代码质量证据。",
+      "raw": {
+        "name": "sahibzada-allahyar/Obsidian-Memory-Transformer",
+        "url": "https://github.com/sahibzada-allahyar/Obsidian-Memory-Transformer",
+        "summary": "A novel LLM architecture written in highly optimized low-level C++/CUDA with a new Long-Term Memory (LTM) mechanism for large context windows.",
+        "stars": 182,
+        "language": "Cuda",
+        "topics": [],
+        "readme_excerpt": "Personal website: Sahibzada Allahyar\nPress Coverage\nCambridge physicist and AI pioneer Sahibzada Allahyar achieves historic score in theoretical physics exam\nYC Killer: How Cambridge physicist Sahibzada Allahyar built the world's most popular AI agents library\nSahibzada Allahyar's Singularity Research: The elite lab uniting Harvard, MIT, and Cambridge's brightest minds to democratize AI\nObsidian Memory Transformer\nA novel LLM architecture written in highly optimized low-level C++/CUDA with a new Long-Term Memory (LTM) mechanism for large context windows. This is a high-performance implementation of a Transformer model with long-term memory capabilities, inspired by Google's Titan architecture. This project provides efficient CUDA implementations of FlashAttention and memory-augmented Transformer blocks, along with Python bindings for easy integration.\nFeatures\nLong-term Memory : Novel memory mechanism for handling extended context windows efficiently\nFlashAttention : Memory-efficient attention implementation with minimal memory access\nHigh Performance :\nOptimized CUDA kernels\nMixed precision training (FP16/BF16)\nQuantization support (INT8/INT4)\nFused operations for better throughpu"
+      },
+      "analysis": {
+        "summary": "该项目声称用 C++/CUDA 实现带长期记忆（LTM）机制的新型 LLM 架构，包含 FlashAttention 与量化支持，但 README 多为个人宣传内容，技术细节与可验证证据不足。",
+        "tech_highlights": [
+          "声称实现 FlashAttention 的 CUDA 内核",
+          "提出面向长上下文的长期记忆（LTM）机制，自称受 Google Titan 启发",
+          "声称支持 FP16/BF16 混合精度与 INT8/INT4 量化"
+        ],
+        "relevance_score": 3,
+        "reason": "项目描述涉及长上下文记忆与 CUDA 优化等有价值方向，但 README 大量篇幅为个人履历与媒体宣传，缺少可核实的架构细节、基准数据或代码质量证据，短期实用价值难以确认。",
+        "suggested_tags": [
+          "cuda",
+          "llm-architecture",
+          "long-context",
+          "flash-attention",
+          "quantization"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": 6.95,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/kermitt2/delft",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 7,
+        "relevance": 7,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [],
+      "overall_comment": "摘要准确反映序列标注/分类定位与富文本支持，技术细节有据；属已有架构再实现，创新性一般。",
+      "raw": {
+        "name": "kermitt2/delft",
+        "url": "https://github.com/kermitt2/delft",
+        "summary": "a Deep Learning Framework for Text https://delft.readthedocs.io/",
+        "stars": 418,
+        "language": "Python",
+        "topics": [
+          "deep-learning",
+          "keras",
+          "ner",
+          "nlp",
+          "sequence-labeling",
+          "text-classification"
+        ],
+        "readme_excerpt": "DeLFT\nDeLFT ( De ep L earning F ramework for T ext) is a Keras and TensorFlow framework for text processing, focusing on sequence labeling (e.g. named entity tagging, information extraction) and text classification (e.g. comment classification). This library re-implements standard state-of-the-art Deep Learning architectures relevant to text processing tasks.\nDeLFT has three main purposes:\n1. Covering text and rich texts : most of the existing Deep Learning works in NLP only consider simple texts as input. In addition to simple texts, we also target rich text where tokens are associated to layout information (font. style, etc.), positions in structured documents, and possibly other lexical or symbolic contextual information. Text is usually coming from large documents like PDF or HTML, and not just from segments like sentences or paragraphs, and contextual features appear very useful. Rich text is the most common textual content used by humans to communicate and work.\n2. Reproducibility and benchmarking : by implementing several references/state-of-the-art models for both sequence labeling and text classification tasks, we want to offer the capacity to easily validate reported resu"
+      },
+      "analysis": {
+        "summary": "DeLFT 是基于 Keras/TensorFlow 的文本深度学习框架，聚焦序列标注（如命名实体识别）与文本分类，并支持带版式信息的富文本输入。",
+        "tech_highlights": [
+          "基于 Keras/TensorFlow 实现多种序列标注与文本分类的 SOTA 模型",
+          "除纯文本外还支持富文本（字体、样式、文档位置等版式特征）",
+          "强调可复现性与基准测试，便于验证已发表结果"
+        ],
+        "relevance_score": 7,
+        "reason": "面向 NLP 序列标注与文本分类的实用框架，支持富文本特征并注重可复现基准，对相关开发与研究有直接帮助；但属于已有架构的再实现，非范式级创新。",
+        "suggested_tags": [
+          "nlp",
+          "sequence-labeling",
+          "text-classification",
+          "keras",
+          "tensorflow",
+          "named-entity-recognition"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.7,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/modern-fortran/neural-fortran",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 6,
+            "originality": 8,
+            "formatting": 7
+          },
+          "issues": [],
+          "overall_comment": "摘要准确覆盖框架能力，技术细节有 README 支持；Fortran 深度学习框架较独特，但受众窄、与主流 AI 生态关联有限。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 4.6,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/sahibzada-allahyar/Obsidian-Memory-Transformer",
+          "scores": {
+            "summary_quality": 6,
+            "technical_depth": 3,
+            "relevance": 5,
+            "originality": 4,
+            "formatting": 5
+          },
+          "issues": [
+            {
+              "field": "evidence",
+              "note": "README 大量个人履历与媒体宣传，LTM 机制、FlashAttention 实现及量化支持均无可核实细节或基准数据"
+            },
+            {
+              "field": "summary",
+              "note": "“新型 LLM 架构”等表述仅来自项目自述，证据不足以支撑"
+            }
+          ],
+          "overall_comment": "摘要如实指出宣传性内容与证据不足，但技术细节仅停留在声称层面，缺乏可验证的架构、基准或代码质量证据。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 7.3,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/FedML-AI/FedML",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "evidence",
+              "note": "README 侧重 TensorOpera 商业平台介绍，开源库与商业服务的能力边界未明确"
+            }
+          ],
+          "overall_comment": "摘要准确概括分布式训练、联邦学习与调度能力，AI 相关性高；开源与商业平台边界需核实，创新性属集成层面。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 6.95,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/kermitt2/delft",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 7,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [],
+          "overall_comment": "摘要准确反映序列标注/分类定位与富文本支持，技术细节有据；属已有架构再实现，创新性一般。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.9,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/sony/hFT-Transformer",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 7,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [],
+          "overall_comment": "摘要准确对应论文与官方实现，含完整流程与预训练权重，证据充分；应用领域较窄。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 5,
+        "total_count": 5,
+        "passed_count": 3
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-12-04.json",
+    "knowledge/articles/2026-12-04-github-trending-modern-fortran-neural-fortran.json",
+    "knowledge/articles/2026-12-04-github-trending-fedml-ai-fedml.json",
+    "knowledge/articles/2026-12-04-github-trending-sony-hft-transformer.json",
+    "knowledge/metrics/cost-2026-12-04.json"
+  ],
+  "flagged_at": "2026-12-04T16:38:41Z",
+  "iteration": 1,
+  "analyses_count": 2,
+  "analyses": [
+    {
+      "summary": "该项目声称用 C++/CUDA 实现带长期记忆（LTM）机制的新型 LLM 架构，包含 FlashAttention 与量化支持，但 README 多为个人宣传内容，技术细节与可验证证据不足。",
+      "tech_highlights": [
+        "声称实现 FlashAttention 的 CUDA 内核",
+        "提出面向长上下文的长期记忆（LTM）机制，自称受 Google Titan 启发",
+        "声称支持 FP16/BF16 混合精度与 INT8/INT4 量化"
+      ],
+      "relevance_score": 3,
+      "reason": "项目描述涉及长上下文记忆与 CUDA 优化等有价值方向，但 README 大量篇幅为个人履历与媒体宣传，缺少可核实的架构细节、基准数据或代码质量证据，短期实用价值难以确认。",
+      "suggested_tags": [
+        "cuda",
+        "llm-architecture",
+        "long-context",
+        "flash-attention",
+        "quantization"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "DeLFT 是基于 Keras/TensorFlow 的文本深度学习框架，聚焦序列标注（如命名实体识别）与文本分类，并支持带版式信息的富文本输入。",
+      "tech_highlights": [
+        "基于 Keras/TensorFlow 实现多种序列标注与文本分类的 SOTA 模型",
+        "除纯文本外还支持富文本（字体、样式、文档位置等版式特征）",
+        "强调可复现性与基准测试，便于验证已发表结果"
+      ],
+      "relevance_score": 7,
+      "reason": "面向 NLP 序列标注与文本分类的实用框架，支持富文本特征并注重可复现基准，对相关开发与研究有直接帮助；但属于已有架构的再实现，非范式级创新。",
+      "suggested_tags": [
+        "nlp",
+        "sequence-labeling",
+        "text-classification",
+        "keras",
+        "tensorflow",
+        "named-entity-recognition"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.7,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/modern-fortran/neural-fortran",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 6,
+          "originality": 8,
+          "formatting": 7
+        },
+        "issues": [],
+        "overall_comment": "摘要准确覆盖框架能力，技术细节有 README 支持；Fortran 深度学习框架较独特，但受众窄、与主流 AI 生态关联有限。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 4.6,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/sahibzada-allahyar/Obsidian-Memory-Transformer",
+        "scores": {
+          "summary_quality": 6,
+          "technical_depth": 3,
+          "relevance": 5,
+          "originality": 4,
+          "formatting": 5
+        },
+        "issues": [
+          {
+            "field": "evidence",
+            "note": "README 大量个人履历与媒体宣传，LTM 机制、FlashAttention 实现及量化支持均无可核实细节或基准数据"
+          },
+          {
+            "field": "summary",
+            "note": "“新型 LLM 架构”等表述仅来自项目自述，证据不足以支撑"
+          }
+        ],
+        "overall_comment": "摘要如实指出宣传性内容与证据不足，但技术细节仅停留在声称层面，缺乏可验证的架构、基准或代码质量证据。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 7.3,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/FedML-AI/FedML",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "evidence",
+            "note": "README 侧重 TensorOpera 商业平台介绍，开源库与商业服务的能力边界未明确"
+          }
+        ],
+        "overall_comment": "摘要准确概括分布式训练、联邦学习与调度能力，AI 相关性高；开源与商业平台边界需核实，创新性属集成层面。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 6.95,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/kermitt2/delft",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 7,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [],
+        "overall_comment": "摘要准确反映序列标注/分类定位与富文本支持，技术细节有据；属已有架构再实现，创新性一般。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.9,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/sony/hFT-Transformer",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 7,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [],
+        "overall_comment": "摘要准确对应论文与官方实现，含完整流程与预训练权重，证据充分；应用领域较窄。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 5,
+      "total_count": 5,
+      "passed_count": 3
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,77 @@
+{
+  "source": "github",
+  "collected_at": "2026-12-04T16:38:21Z",
+  "items": [
+    {
+      "name": "modern-fortran/neural-fortran",
+      "url": "https://github.com/modern-fortran/neural-fortran",
+      "summary": "A parallel framework for deep learning",
+      "stars": 480,
+      "language": "Fortran",
+      "topics": [
+        "cnn",
+        "deep-learning",
+        "fortran",
+        "machine-learning",
+        "neural-network",
+        "parallel"
+      ],
+      "readme_excerpt": "neural-fortran\nA parallel framework for deep learning.\nRead the paper here.\nFeatures\nGetting started\nBuilding with fpm\nBuilding with CMake\nExamples\nAPI documentation\nContributing\nAcknowledgement\nRelated projects\nFeatures\nTraining and inference of dense (fully connected), convolutional (1-d and 2-d),\nand transformer neural networks\nStochastic gradient descent optimizers: Classic, momentum, Nesterov momentum,\nRMSProp, Adagrad, Adam, AdamW\nMore than a dozen activation functions and their derivatives\nLoss functions and metrics: Quadratic, Mean Squared Error, Pearson Correlation etc.\nData-based parallelism\nLoading dense and convolutional models from Keras HDF5 (.h5) files\n(see the nf-keras-hdf5 add-on)\nAvailable layers\nLayer type Constructor name Supported input layers Rank of output array Forward pass Backward pass\nInput input n/a 1, 2, 3 n/a n/a\nEmbedding embedding n/a 2 ✅ ✅\nDense (fully-connected) dense input , dense , dropout , flatten 1 ✅ ✅\nDropout dropout dense , flatten , input1d 1 ✅ ✅\nLocally connected (2-d) locally connected input , locally connected , conv , avgpool , maxpool , reshape 2 ✅ ✅\nConvolutional (1-d and 2-d) conv input , conv , avgpool , maxpool , reshape 2, 3 ✅ ✅\nA"
+    },
+    {
+      "name": "sahibzada-allahyar/Obsidian-Memory-Transformer",
+      "url": "https://github.com/sahibzada-allahyar/Obsidian-Memory-Transformer",
+      "summary": "A novel LLM architecture written in highly optimized low-level C++/CUDA with a new Long-Term Memory (LTM) mechanism for large context windows.",
+      "stars": 182,
+      "language": "Cuda",
+      "topics": [],
+      "readme_excerpt": "Personal website: Sahibzada Allahyar\nPress Coverage\nCambridge physicist and AI pioneer Sahibzada Allahyar achieves historic score in theoretical physics exam\nYC Killer: How Cambridge physicist Sahibzada Allahyar built the world's most popular AI agents library\nSahibzada Allahyar's Singularity Research: The elite lab uniting Harvard, MIT, and Cambridge's brightest minds to democratize AI\nObsidian Memory Transformer\nA novel LLM architecture written in highly optimized low-level C++/CUDA with a new Long-Term Memory (LTM) mechanism for large context windows. This is a high-performance implementation of a Transformer model with long-term memory capabilities, inspired by Google's Titan architecture. This project provides efficient CUDA implementations of FlashAttention and memory-augmented Transformer blocks, along with Python bindings for easy integration.\nFeatures\nLong-term Memory : Novel memory mechanism for handling extended context windows efficiently\nFlashAttention : Memory-efficient attention implementation with minimal memory access\nHigh Performance :\nOptimized CUDA kernels\nMixed precision training (FP16/BF16)\nQuantization support (INT8/INT4)\nFused operations for better throughpu"
+    },
+    {
+      "name": "FedML-AI/FedML",
+      "url": "https://github.com/FedML-AI/FedML",
+      "summary": "FEDML - The unified and scalable ML library for large-scale distributed training, model serving, and federated learning. FEDML Launch, a cross-cloud scheduler, further enables running any AI jobs on any GPU cloud or on-premise cluster. Built on this library, TensorOpera AI (https://TensorOpera.ai) is your generative AI platform at scale.",
+      "stars": 4070,
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "deep-learning",
+        "distributed-training",
+        "edge-ai",
+        "federated-learning",
+        "inference-engine",
+        "machine-learning",
+        "mlops",
+        "model-deployment",
+        "model-serving",
+        "on-device-training"
+      ],
+      "readme_excerpt": "FEDML Open Source: A Unified and Scalable Machine Learning Library for Running Training and Deployment Anywhere at Any Scale\nBacked by TensorOpera AI: Your Generative AI Platform at Scale (\nTensorOpera Documentation:\nTensorOpera Homepage: \\\nTensorOpera Blog:\nJoin the Community:\nSlack: \\\nDiscord:\nTensorOpera® AI ( is the next-gen cloud service for LLMs & Generative AI. It helps developers to launch complex model training, deployment, and federated learning anywhere on decentralized GPUs, multi-clouds, edge servers, and smartphones, easily, economically, and securely.\nHighly integrated with TensorOpera open source library, TensorOpera AI provides holistic support of three interconnected AI infrastructure layers: user-friendly MLOps, a well-managed scheduler, and high-performance ML libraries for running any AI jobs across GPU Clouds.\nA typical workflow is showing in figure above. When developer wants to run a pre-built job in Studio or Job Store, TensorOpera®Launch swiftly pairs AI jobs with the most economical GPU resources, auto-provisions, and effortlessly runs the job, eliminating complex environment setup and management. When running the job, TensorOpera®Launch orchestrates the"
+    },
+    {
+      "name": "kermitt2/delft",
+      "url": "https://github.com/kermitt2/delft",
+      "summary": "a Deep Learning Framework for Text https://delft.readthedocs.io/",
+      "stars": 418,
+      "language": "Python",
+      "topics": [
+        "deep-learning",
+        "keras",
+        "ner",
+        "nlp",
+        "sequence-labeling",
+        "text-classification"
+      ],
+      "readme_excerpt": "DeLFT\nDeLFT ( De ep L earning F ramework for T ext) is a Keras and TensorFlow framework for text processing, focusing on sequence labeling (e.g. named entity tagging, information extraction) and text classification (e.g. comment classification). This library re-implements standard state-of-the-art Deep Learning architectures relevant to text processing tasks.\nDeLFT has three main purposes:\n1. Covering text and rich texts : most of the existing Deep Learning works in NLP only consider simple texts as input. In addition to simple texts, we also target rich text where tokens are associated to layout information (font. style, etc.), positions in structured documents, and possibly other lexical or symbolic contextual information. Text is usually coming from large documents like PDF or HTML, and not just from segments like sentences or paragraphs, and contextual features appear very useful. Rich text is the most common textual content used by humans to communicate and work.\n2. Reproducibility and benchmarking : by implementing several references/state-of-the-art models for both sequence labeling and text classification tasks, we want to offer the capacity to easily validate reported resu"
+    },
+    {
+      "name": "sony/hFT-Transformer",
+      "url": "https://github.com/sony/hFT-Transformer",
+      "summary": "Pytorch implementation of automatic music transcription method that uses a two-level hierarchical frequency-time Transformer architecture (hFT-Transformer).",
+      "stars": 121,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "hFT-Transformer\nThis repository contains the official PyTorch implementation of \"Automatic Piano Transcription with Hierarchical Frequency-Time Transformer\" presented in ISMIR2023 (arXiv 2307.04305).\nDevelopment Environment\nOS\nUbuntu 18.04\nmemory\n32GB\nGPU\ncorpus generation, evaluation\nNVIDIA GeForce RTX 2080 Ti\ntraining\nNVIDIA A100\nPython\n3.6.9\nRequired Python libraries\nrequirements.txt\nUsage\n1) corpus generation (MAESTRO-V3)\n2) training\n3) evaluation\nIf you want to avoid training models from scratch, you can download and put the model under the checkpoint/MAESTRO-V3 directory.\nmodel 016 003.pkl is the model for MAESTRO.\nIf you want to evaluate the trained model using the validation set, you can change the second argument as below.\nCitation\nKeisuke Toyama, Taketo Akama, Yukara Ikemiya, Yuhta Takida, Wei-Hsiang Liao, and Yuki Mitsufuji, \"Automatic Piano Transcription with Hierarchical Frequency-Time Transformer,\" in Proceedings of the 24th International Society for Music Information Retrieval Conference, 2023.\nLicense\nSource code: MIT License, see LICENSE-CODE\nCheckpoints / model weights: see LICENSE-CHECKPOINTS.md\nThe checkpoints were trained using the MAESTRO v3.0.0 dataset ( whic"
+    }
+  ]
+}

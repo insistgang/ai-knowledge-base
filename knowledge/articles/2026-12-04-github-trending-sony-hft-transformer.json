@@ -1,0 +1,30 @@
+{
+  "id": "github-20261204-sony-hft-transformer",
+  "title": "sony/hFT-Transformer: 索尼发布的 hFT-Transformer 官方 PyTorch 实现，用两级频-时 Transformer 架构做自动",
+  "source": "github-trending",
+  "source_url": "https://github.com/sony/hFT-Transformer",
+  "collected_at": "2026-12-04T16:38:21Z",
+  "summary": "索尼发布的 hFT-Transformer 官方 PyTorch 实现，用两级频-时 Transformer 架构做自动钢琴转录，论文发表于 ISMIR 2023。",
+  "analysis": {
+    "tech_highlights": [
+      "两级层次化频率-时间 Transformer 架构用于自动音乐转录",
+      "提供 MAESTRO-V3 语料生成、训练、评估完整流程",
+      "公开预训练模型 checkpoint（model 016 003.pkl）"
+    ],
+    "relevance_score": 7,
+    "reason": "顶会论文官方实现且含预训练权重，对音乐信息检索（MIR）与音频转录方向的研究者和开发者有直接复用价值；但应用领域较窄，非通用技术突破。",
+    "risks": []
+  },
+  "tags": [
+    "music-transcription",
+    "transformer",
+    "pytorch",
+    "audio-processing",
+    "ismir2023"
+  ],
+  "audience": [
+    "researcher",
+    "developer"
+  ],
+  "status": "reviewed"
+}

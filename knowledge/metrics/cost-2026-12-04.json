@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T16:38:21Z",
+  "budget": {
+    "budget_usd": 0.1,
+    "current_cost_usd": 0.010568,
+    "remaining_usd": 0.089432,
+    "exceeded": false
+  },
+  "runs": [
+    {
+      "calls": 5,
+      "prompt_tokens": 3004,
+      "completion_tokens": 1032,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3004,
+      "total_tokens": 4036,
+      "estimated_cost_usd": 0.0061,
+      "source": "github",
+      "model": "deepseek-flash"
+    },
+    {
+      "calls": 1,
+      "prompt_tokens": 3079,
+      "completion_tokens": 463,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3079,
+      "total_tokens": 3542,
+      "estimated_cost_usd": 0.004468,
+      "source": "workflow",
+      "model": "deepseek-flash"
+    }
+  ],
+  "total": {
+    "calls": 6,
+    "prompt_tokens": 6083,
+    "completion_tokens": 1495,
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 6083,
+    "total_tokens": 7578,
+    "estimated_cost_usd": 0.010568
+  },
+  "calls": [
+    {
+      "source": "github",
+      "item_name": "modern-fortran/neural-fortran",
+      "model": "deepseek-flash",
+      "prompt_tokens": 624,
+      "completion_tokens": 232,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 624,
+      "total_tokens": 856,
+      "estimated_cost_usd": 0.00132
+    },
+    {
+      "source": "github",
+      "item_name": "sahibzada-allahyar/Obsidian-Memory-Transformer",
+      "model": "deepseek-flash",
+      "prompt_tokens": 564,
+      "completion_tokens": 217,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 564,
+      "total_tokens": 781,
+      "estimated_cost_usd": 0.001215
+    },
+    {
+      "source": "github",
+      "item_name": "FedML-AI/FedML",
+      "model": "deepseek-flash",
+      "prompt_tokens": 657,
+      "completion_tokens": 178,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 657,
+      "total_tokens": 835,
+      "estimated_cost_usd": 0.001191
+    },
+    {
+      "source": "github",
+      "item_name": "kermitt2/delft",
+      "model": "deepseek-flash",
+      "prompt_tokens": 549,
+      "completion_tokens": 212,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 549,
+      "total_tokens": 761,
+      "estimated_cost_usd": 0.001185
+    },
+    {
+      "source": "github",
+      "item_name": "sony/hFT-Transformer",
+      "model": "deepseek-flash",
+      "prompt_tokens": 610,
+      "completion_tokens": 193,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 610,
+      "total_tokens": 803,
+      "estimated_cost_usd": 0.001189
+    },
+    {
+      "source": "workflow",
+      "item_name": "review",
+      "model": "deepseek-flash",
+      "prompt_tokens": 3079,
+      "completion_tokens": 463,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3079,
+      "total_tokens": 3542,
+      "estimated_cost_usd": 0.004468
+    }
+  ]
+}
