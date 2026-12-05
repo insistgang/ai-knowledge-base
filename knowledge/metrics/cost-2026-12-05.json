@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T16:47:55Z",
+  "budget": {
+    "budget_usd": 0.1,
+    "current_cost_usd": 0.010404,
+    "remaining_usd": 0.089596,
+    "exceeded": false
+  },
+  "runs": [
+    {
+      "calls": 5,
+      "prompt_tokens": 2820,
+      "completion_tokens": 1054,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2820,
+      "total_tokens": 3874,
+      "estimated_cost_usd": 0.005982,
+      "source": "github",
+      "model": "deepseek-flash"
+    },
+    {
+      "calls": 1,
+      "prompt_tokens": 2946,
+      "completion_tokens": 492,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2946,
+      "total_tokens": 3438,
+      "estimated_cost_usd": 0.004422,
+      "source": "workflow",
+      "model": "deepseek-flash"
+    }
+  ],
+  "total": {
+    "calls": 6,
+    "prompt_tokens": 5766,
+    "completion_tokens": 1546,
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 5766,
+    "total_tokens": 7312,
+    "estimated_cost_usd": 0.010404
+  },
+  "calls": [
+    {
+      "source": "github",
+      "item_name": "PersiaML/PERSIA",
+      "model": "deepseek-flash",
+      "prompt_tokens": 575,
+      "completion_tokens": 224,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 575,
+      "total_tokens": 799,
+      "estimated_cost_usd": 0.001247
+    },
+    {
+      "source": "github",
+      "item_name": "tum-pbs/pde-transformer",
+      "model": "deepseek-flash",
+      "prompt_tokens": 561,
+      "completion_tokens": 204,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 561,
+      "total_tokens": 765,
+      "estimated_cost_usd": 0.001173
+    },
+    {
+      "source": "github",
+      "item_name": "PaddlePaddle/PARL",
+      "model": "deepseek-flash",
+      "prompt_tokens": 541,
+      "completion_tokens": 224,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 541,
+      "total_tokens": 765,
+      "estimated_cost_usd": 0.001213
+    },
+    {
+      "source": "github",
+      "item_name": "FunctionLab/selene",
+      "model": "deepseek-flash",
+      "prompt_tokens": 586,
+      "completion_tokens": 175,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 586,
+      "total_tokens": 761,
+      "estimated_cost_usd": 0.001111
+    },
+    {
+      "source": "github",
+      "item_name": "NVlabs/STRATA",
+      "model": "deepseek-flash",
+      "prompt_tokens": 557,
+      "completion_tokens": 227,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 557,
+      "total_tokens": 784,
+      "estimated_cost_usd": 0.001238
+    },
+    {
+      "source": "workflow",
+      "item_name": "review",
+      "model": "deepseek-flash",
+      "prompt_tokens": 2946,
+      "completion_tokens": 492,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2946,
+      "total_tokens": 3438,
+      "estimated_cost_usd": 0.004422
+    }
+  ]
+}

@@ -1,0 +1,379 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-12-05T16:47:55Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": 6.5,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/FunctionLab/selene",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 6,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "缺少模型架构、序列建模方法等具体技术细节"
+        },
+        {
+          "field": "summary",
+          "note": "未说明支持的序列任务类型或典型应用场景"
+        }
+      ],
+      "overall_comment": "摘要准确但较简略；技术细节主要限于 PyTorch 版本兼容，领域狭窄，与 LLM/Agent 关联有限。",
+      "raw": {
+        "name": "FunctionLab/selene",
+        "url": "https://github.com/FunctionLab/selene",
+        "summary": "a framework for training sequence-level deep learning networks",
+        "stars": 400,
+        "language": "Jupyter Notebook",
+        "topics": [
+          "deep-learning",
+          "genomic-data-analysis",
+          "sampling-methods"
+        ],
+        "readme_excerpt": "Selene is a Python library and command line interface for training deep neural networks from biological sequence data such as genomes.\nPlease see our release notes for the latest updates to Selene.\nInstallation\nWe recommend using Selene with Python 3.9 or above.\nPackage installation should only take a few minutes (less than 10 minutes, typically 2-3 minutes) with any of these methods (conda, pip, source).\nFirst, install PyTorch. If you have an NVIDIA GPU, install a version of PyTorch that supports it--Selene will run much faster with a discrete GPU.\nThe library is currently compatible with PyTorch versions between 1.0.0 and 2.3.1.\nWe will continue to update Selene to be compatible with the latest version of PyTorch.\nInstalling selene with Anaconda (for Linux):\nInstalling selene with pip:\nNote that we do not recommend pip-installing older versions of Selene (below 0.4.0), as these releases were less stable.\nWe currently only have a source distribution available for pip-installation.\nInstalling selene from source:\nFirst, download the latest commits from the source repository (or download the latest tagged version of Selene for a stable release):\nThe setup.py script requires NumPy, Cy"
+      },
+      "analysis": {
+        "summary": "Selene 是一个基于 PyTorch 的 Python 库和命令行工具，用于从基因组等生物序列数据训练序列级深度神经网络。",
+        "tech_highlights": [
+          "面向基因组序列的深度学习训练框架",
+          "提供 Python 库与命令行两种使用方式",
+          "基于 PyTorch，支持 GPU 加速",
+          "兼容 PyTorch 1.0.0 至 2.3.1"
+        ],
+        "relevance_score": 7,
+        "reason": "对计算生物学与基因组深度学习研究者有直接帮助，提供现成的训练框架和 CLI；但领域较窄，对通用开发者价值有限。",
+        "suggested_tags": [
+          "genomics",
+          "deep-learning",
+          "pytorch",
+          "bioinformatics",
+          "sequence-modeling"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.5,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/PersiaML/PERSIA",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 5,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及英文文档不完善这一使用限制，建议补充"
+            }
+          ],
+          "overall_comment": "摘要准确覆盖了开发方、技术栈、规模声明和停止维护状态；技术细节有来源支持，但推荐系统训练框架与 LLM/Agent 主题关联较弱。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 8.1,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/tum-pbs/pde-transformer",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [],
+          "overall_comment": "摘要简洁准确，技术亮点均有 README 支持；Transformer 架构与 AI4Science 相关性强，但非 LLM/Agent 核心方向。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 7.5,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/PaddlePaddle/PARL",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 7,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "大规模并行仅有定性描述，无性能数据或基准"
+            }
+          ],
+          "overall_comment": "摘要准确概括三层抽象与并行能力；强化学习框架与 AI 相关，但 README 缺乏性能基准，技术深度受限。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 6.5,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/FunctionLab/selene",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 6,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "缺少模型架构、序列建模方法等具体技术细节"
+            },
+            {
+              "field": "summary",
+              "note": "未说明支持的序列任务类型或典型应用场景"
+            }
+          ],
+          "overall_comment": "摘要准确但较简略；技术细节主要限于 PyTorch 版本兼容，领域狭窄，与 LLM/Agent 关联有限。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 8.5,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/NVlabs/STRATA",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 9,
+            "relevance": 8,
+            "originality": 8,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "可注明核心架构位于 PhysicsNeMo，本仓库为 SCREAM 配套代码"
+            }
+          ],
+          "overall_comment": "摘要准确，技术细节丰富且有来源支持（注意力架构、位置编码、数据管线）；天气 AI 模拟属特色方向，但核心架构在外部仓库。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 5,
+        "total_count": 5,
+        "passed_count": 4
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-12-05.json",
+    "knowledge/articles/2026-12-05-github-trending-persiaml-persia.json",
+    "knowledge/articles/2026-12-05-github-trending-tum-pbs-pde-transformer.json",
+    "knowledge/articles/2026-12-05-github-trending-paddlepaddle-parl.json",
+    "knowledge/articles/2026-12-05-github-trending-nvlabs-strata.json",
+    "knowledge/metrics/cost-2026-12-05.json"
+  ],
+  "flagged_at": "2026-12-05T16:48:14Z",
+  "iteration": 1,
+  "analyses_count": 1,
+  "analyses": [
+    {
+      "summary": "Selene 是一个基于 PyTorch 的 Python 库和命令行工具，用于从基因组等生物序列数据训练序列级深度神经网络。",
+      "tech_highlights": [
+        "面向基因组序列的深度学习训练框架",
+        "提供 Python 库与命令行两种使用方式",
+        "基于 PyTorch，支持 GPU 加速",
+        "兼容 PyTorch 1.0.0 至 2.3.1"
+      ],
+      "relevance_score": 7,
+      "reason": "对计算生物学与基因组深度学习研究者有直接帮助，提供现成的训练框架和 CLI；但领域较窄，对通用开发者价值有限。",
+      "suggested_tags": [
+        "genomics",
+        "deep-learning",
+        "pytorch",
+        "bioinformatics",
+        "sequence-modeling"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.5,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/PersiaML/PERSIA",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 5,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及英文文档不完善这一使用限制，建议补充"
+          }
+        ],
+        "overall_comment": "摘要准确覆盖了开发方、技术栈、规模声明和停止维护状态；技术细节有来源支持，但推荐系统训练框架与 LLM/Agent 主题关联较弱。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 8.1,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/tum-pbs/pde-transformer",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [],
+        "overall_comment": "摘要简洁准确，技术亮点均有 README 支持；Transformer 架构与 AI4Science 相关性强，但非 LLM/Agent 核心方向。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 7.5,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/PaddlePaddle/PARL",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 7,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "大规模并行仅有定性描述，无性能数据或基准"
+          }
+        ],
+        "overall_comment": "摘要准确概括三层抽象与并行能力；强化学习框架与 AI 相关，但 README 缺乏性能基准，技术深度受限。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 6.5,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/FunctionLab/selene",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 6,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "缺少模型架构、序列建模方法等具体技术细节"
+          },
+          {
+            "field": "summary",
+            "note": "未说明支持的序列任务类型或典型应用场景"
+          }
+        ],
+        "overall_comment": "摘要准确但较简略；技术细节主要限于 PyTorch 版本兼容，领域狭窄，与 LLM/Agent 关联有限。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 8.5,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/NVlabs/STRATA",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 9,
+          "relevance": 8,
+          "originality": 8,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "可注明核心架构位于 PhysicsNeMo，本仓库为 SCREAM 配套代码"
+          }
+        ],
+        "overall_comment": "摘要准确，技术细节丰富且有来源支持（注意力架构、位置编码、数据管线）；天气 AI 模拟属特色方向，但核心架构在外部仓库。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 5,
+      "total_count": 5,
+      "passed_count": 4
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,31 @@
+{
+  "id": "github-20261205-paddlepaddle-parl",
+  "title": "PaddlePaddle/PARL: PARL 是百度飞桨生态下的强化学习框架，以 Model/Algorithm/Agent 三层抽象组织代码，支持千级 C",
+  "source": "github-trending",
+  "source_url": "https://github.com/PaddlePaddle/PARL",
+  "collected_at": "2026-12-05T16:47:55Z",
+  "summary": "PARL 是百度飞桨生态下的强化学习框架，以 Model/Algorithm/Agent 三层抽象组织代码，支持千级 CPU 与多 GPU 的大规模并行训练，并提供可复现的经典算法实现。",
+  "analysis": {
+    "tech_highlights": [
+      "Model/Algorithm/Agent 三层抽象，便于复用与扩展算法",
+      "支持数千 CPU 与多 GPU 的高性能并行分布式训练",
+      "提供可稳定复现的经典强化学习算法实现",
+      "包含 Waymax-RL 自动驾驶 GPU 训练示例（2025 更新）"
+    ],
+    "relevance_score": 7,
+    "reason": "对强化学习开发与研究有直接帮助：抽象清晰、支持大规模并行、算法可复现；但生态绑定 PaddlePaddle，且 README 未给出性能基准数据，故未达 8 分以上。",
+    "risks": []
+  },
+  "tags": [
+    "reinforcement-learning",
+    "distributed-training",
+    "paddlepaddle",
+    "python",
+    "parallelization"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

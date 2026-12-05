@@ -1,0 +1,31 @@
+{
+  "id": "github-20261205-nvlabs-strata",
+  "title": "NVlabs/STRATA: NVIDIA 开源的深度学习天气模拟器，用 Transformer 在立方球网格上模拟 SCREAM 全球大气模式，支持",
+  "source": "github-trending",
+  "source_url": "https://github.com/NVlabs/STRATA",
+  "collected_at": "2026-12-05T16:47:55Z",
+  "summary": "NVIDIA 开源的深度学习天气模拟器，用 Transformer 在立方球网格上模拟 SCREAM 全球大气模式，支持多日全球风暴分辨率预报。",
+  "analysis": {
+    "tech_highlights": [
+      "两阶段 3D 邻域注意力 Transformer 架构，带球极旋转位置编码",
+      "立方球网格上的球形瓦片几何与瓦片局部风场旋转处理",
+      "从 ERA5/ECMWF HRES 构建 SCREAM 初始条件的数据管线",
+      "训练配置与 rollout/推理工具链完整"
+    ],
+    "relevance_score": 8,
+    "reason": "NeurIPS 2026 主轨工作，将风暴分辨率大气 AI 模拟扩展到全球尺度，对气候/天气 AI 研究有直接价值；但核心架构位于 PhysicsNeMo 中，本仓库为 SCREAM 专用配套代码，受众较窄。",
+    "risks": []
+  },
+  "tags": [
+    "weather-emulation",
+    "transformer",
+    "climate-ai",
+    "atmospheric-simulation",
+    "deep-learning"
+  ],
+  "audience": [
+    "researcher",
+    "developer"
+  ],
+  "status": "reviewed"
+}

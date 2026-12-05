@@ -1,0 +1,31 @@
+{
+  "id": "github-20261205-persiaml-persia",
+  "title": "PersiaML/PERSIA: 快手 AI 平台与 ETH 合作开发的基于 PyTorch 的分布式推荐模型训练框架，用 Rust 实现，宣称支持最高百",
+  "source": "github-trending",
+  "source_url": "https://github.com/PersiaML/PERSIA",
+  "collected_at": "2026-12-05T16:47:55Z",
+  "summary": "快手 AI 平台与 ETH 合作开发的基于 PyTorch 的分布式推荐模型训练框架，用 Rust 实现，宣称支持最高百万亿参数规模，但项目已因公司重组停止维护。",
+  "analysis": {
+    "tech_highlights": [
+      "基于 PyTorch 的分布式推荐系统训练框架，核心用 Rust 实现",
+      "宣称可训练最高 100 万亿参数的推荐模型，并在快手亿级 DAU 业务中验证",
+      "混合加速（hybrid acceleration）设计，面向商用硬件",
+      "已在 Google Cloud 上完成百万亿参数训练实验"
+    ],
+    "relevance_score": 5,
+    "reason": "项目在超大规模推荐训练上有工程参考价值，且已在快手生产环境验证；但官方明确声明已停止维护，英文文档不完善，直接采用风险较高，更适合作为架构与分布式训练设计的参考资料。",
+    "risks": []
+  },
+  "tags": [
+    "recommender-system",
+    "distributed-training",
+    "pytorch",
+    "rust",
+    "large-scale-ml"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

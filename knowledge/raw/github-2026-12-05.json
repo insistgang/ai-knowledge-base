@@ -1,0 +1,68 @@
+{
+  "source": "github",
+  "collected_at": "2026-12-05T16:47:55Z",
+  "items": [
+    {
+      "name": "PersiaML/PERSIA",
+      "url": "https://github.com/PersiaML/PERSIA",
+      "summary": "High performance distributed framework for training deep learning recommendation models based on PyTorch.",
+      "stars": 411,
+      "language": "Rust",
+      "topics": [
+        "bagua",
+        "deep-learning",
+        "distributed-computing",
+        "machine-learning",
+        "persia",
+        "pytorch",
+        "recommender-system",
+        "rust-lang"
+      ],
+      "readme_excerpt": "WARNING: THIS PROJECT IS CURRENTLY NOT MAINTAINED, DUE TO COMPANY REORGANIZATION.\nPERSIA ( P arallel r E commendation t R aining S ystem with hybr I d A cceleration) is developed by AI platform@Kuaishou Technology, collaborating with ETH. It is a PyTorch-based (the first public one to our best knowledge) system for training large scale deep learning recommendation models on commodity hardwares. It is capable of training recommendation models with up to 100 trillion parameters. To the best of our knowledge, this is the largest model size in recommendation systems so far. Empirical study on public datasets indicate PERSIA's significant advantage over several other existing training systems in recommendation [1]. Its efficiency and robustness have also been validated by multiple applications with 100 million level DAU at Kuaishou.\nDisclaimer: The program is usable and has served several important businesses. However, the official English documentation and tutorials are still under heavy construction and they are a bit raw now. We encourage adventurers to try out PERSIA and contribute!\nNews\nTraining Deep Learning-based recommender models of 100 trillion parameters over Google Cloud\n突破百"
+    },
+    {
+      "name": "tum-pbs/pde-transformer",
+      "url": "https://github.com/tum-pbs/pde-transformer",
+      "summary": "PDE-Transformer is a neural network architecture designed to efficiently process and predict the evolution of physical systems described by partial differential equations.",
+      "stars": 93,
+      "language": "Jupyter Notebook",
+      "topics": [],
+      "readme_excerpt": "PDE-Transformer: Efficient and Versatile Transformers for Physics Simulations\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\nPaper •\nProject Page •\n🤗 Hugging Face •\nDocumentation\nAuthors: Benjamin Holzschuh, Qiang Liu, Georg Kohl, Nils Thuerey\nFor P3D: see\nPDE-Transformer is a state-of-the-art neural architecture for physics simulations, specifically designed for partial differential equations (PDEs) on regular grids. This work will be presented at ICML 2025 .\nKey Highlights\nProduction Ready : Available as a pip package for easy installation and experimentation.\nState-of-the-Art : Outperforms existing methods across 16 different types of PDEs and three challenging downstream tasks involving complex dynamics.\nTransfer Learning : Improved performance when adapting pre-trained models to new physics problems with limited training data.\nOpen Source : Full implementation with pre-trained models and comprehensive documentation.\nQuick Installation\nModel Description\nPDE-Transformer is designed to efficiently process and predict the evolution of physical systems described by partial differential equations (PDEs). It can handle multiple types of PDEs, different resolutions, domain extents, boundary"
+    },
+    {
+      "name": "PaddlePaddle/PARL",
+      "url": "https://github.com/PaddlePaddle/PARL",
+      "summary": "A high-performance distributed training framework for Reinforcement Learning ",
+      "stars": 3455,
+      "language": "Python",
+      "topics": [
+        "large-scale",
+        "parallelization",
+        "reinforcement-learning"
+      ],
+      "readme_excerpt": "English 简体中文\nPARL is a flexible and high-efficient reinforcement learning framework.\nAbout PARL\nFeatures\nAbstractions\nModel\nAlgorithm\nAgent\nParallelization\nInstall:\nDependencies\nGetting Started\nExamples\nWaymax-RL(2025 Update, GPU-RL Autonomous Driving)\nxparl Security\nSecurity Considerations\nAbout PARL\nFeatures\nReproducible . We provide algorithms that stably reproduce the result of many influential reinforcement learning algorithms.\nLarge Scale . Ability to support high-performance parallelization of training with thousands of CPUs and multi-GPUs.\nReusable . Algorithms provided in the repository could be directly adapted to a new task by defining a forward network and training mechanism will be built automatically.\nExtensible . Build new algorithms quickly by inheriting the abstract class in the framework.\nAbstractions\nPARL aims to build an agent for training algorithms to perform complex tasks.\nThe main abstractions introduced by PARL that are used to build an agent recursively are the following:\nModel\nModel is abstracted to construct the forward network which defines a policy network or critic network given state as input.\nAlgorithm\nAlgorithm describes the mechanism to update par"
+    },
+    {
+      "name": "FunctionLab/selene",
+      "url": "https://github.com/FunctionLab/selene",
+      "summary": "a framework for training sequence-level deep learning networks",
+      "stars": 400,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "deep-learning",
+        "genomic-data-analysis",
+        "sampling-methods"
+      ],
+      "readme_excerpt": "Selene is a Python library and command line interface for training deep neural networks from biological sequence data such as genomes.\nPlease see our release notes for the latest updates to Selene.\nInstallation\nWe recommend using Selene with Python 3.9 or above.\nPackage installation should only take a few minutes (less than 10 minutes, typically 2-3 minutes) with any of these methods (conda, pip, source).\nFirst, install PyTorch. If you have an NVIDIA GPU, install a version of PyTorch that supports it--Selene will run much faster with a discrete GPU.\nThe library is currently compatible with PyTorch versions between 1.0.0 and 2.3.1.\nWe will continue to update Selene to be compatible with the latest version of PyTorch.\nInstalling selene with Anaconda (for Linux):\nInstalling selene with pip:\nNote that we do not recommend pip-installing older versions of Selene (below 0.4.0), as these releases were less stable.\nWe currently only have a source distribution available for pip-installation.\nInstalling selene from source:\nFirst, download the latest commits from the source repository (or download the latest tagged version of Selene for a stable release):\nThe setup.py script requires NumPy, Cy"
+    },
+    {
+      "name": "NVlabs/STRATA",
+      "url": "https://github.com/NVlabs/STRATA",
+      "summary": "STRATA: Storm-resolving Tile-based autoRegressive Atmosphere Transformer Architecture",
+      "stars": 93,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Strata\nCode for Scaling Storm-Resolving Atmospheric AI Simulation to the Entire\nPlanet (NeurIPS 2026, Main Track).\nStrata is a deep-learning weather emulator for the\nSCREAM global atmosphere model. It trains\ntransformer-based neural networks to emulate SCREAM atmospheric physics on\nthe cubed-sphere grid and supports multi-day global forecasting.\nThe Strata architecture (a two-stage 3D neighborhood-attention transformer\nwith stereographic rotary position embeddings) lives in\nNVIDIA PhysicsNeMo as\nphysicsnemo.experimental.models.strata . This repository adds the\nSCREAM-specific pieces around it: spherical tile geometry, tile-local wind\nrotation, data pipelines, training configs, rollout/inference tooling\n(see screamcast/strata wrappers.py ), and a pipeline that builds SCREAM\ninitial conditions from ERA5 or the ECMWF HRES analysis\n(see Initial conditions).\nThe public release is named Strata , but the Python package, command-line\nscripts, and environment variables keep the project's original name: you import\nscreamcast , run the screamcast -prefixed entry points, and configure\nSCREAM variables. Strata and screamcast refer to the same project.\nThis code is provided for research and deve"
+    }
+  ]
+}
