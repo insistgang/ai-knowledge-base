@@ -1,0 +1,91 @@
+{
+  "source": "github",
+  "collected_at": "2026-12-06T16:47:53Z",
+  "items": [
+    {
+      "name": "alibaba/RecIS",
+      "url": "https://github.com/alibaba/RecIS",
+      "summary": "A unified architecture deep learning framework designed specifically for ultra-large-scale sparse models.",
+      "stars": 366,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "RecIS (Recommendation Intelligence System)\n中文版\nRecIS: A unified deep learning framework specifically designed for ultra-large-scale sparse and dense computing. Built on the PyTorch open-source ecosystem, it provides a complete solution for recommendation model training and recommendation combined with multimodal/large model training. Jointly launched by Alibaba's AiCheng Technology and Taobao & Tmall's Advertising Technology and Algorithm Technology teams. Currently widely applied in Alibaba's advertising, recommendation, and search scenarios.\n<a href=\"\n🎯 Design Goals\nUnified Framework\nBased on PyTorch open-source ecosystem, unifying sparse-dense framework requirements\nMeeting industrial-grade recommendation model training needs combined with multimodal and large model scenarios\nPerformance Optimization\nOptimizing memory access performance for sparse-related operators\nProviding sparse operator fusion optimization capabilities to fully utilize GPU\nAchieving or even exceeding TensorFlow-based performance\nEase of Use\nFlexible feature and embedding configuration\nAutomated feature processing and optimization workflows\nSimple sparse model definition\n🏗️ Core Architecture\nRecIS adopts a mo"
+    },
+    {
+      "name": "petergpt/transformer-architecture",
+      "url": "https://github.com/petergpt/transformer-architecture",
+      "summary": "Explore the original Transformer and DeepSeek V4.1 Flash in interactive 3D.",
+      "stars": 87,
+      "language": "JavaScript",
+      "topics": [],
+      "readme_excerpt": "Transformer Architecture\nExplore the original Transformer and DeepSeek V4.1 Flash in interactive 3D. Follow the token flow, zoom inside the components, or take a one-minute tour of what changed.\nBuilt with GPT-6-Astra in Codex.\nOpen the live demo →\nExplore\nSee the whole architecture. Both models follow the structure of their papers, with animated paths connecting the components.\nLook inside. Click a component or zoom toward it to reveal attention heads, expert routing, residual streams and memory.\nPlay the story. A 60-second camera tour compares attention, reuse, experts, memory, vision and drafting.\nChange the context. Adjust the token count to explore the traffic and cache illustrations. Pause or slow the animation whenever you like.\nRun locally\nNo build step, API key or model download. Python 3 is enough:\nOpen in a modern browser. The app uses WebGL and includes its Three.js dependencies locally.\nMake it your own\nThe app is plain JavaScript, CSS and HTML. Edit dist/ and refresh the page.\nFile What it contains\ndist/app.js The 3D scene, token flow and interactions\ndist/presentation.mjs Attention, routing and other schematic calculations\ndist/story.mjs · dist/camera-path.mjs Story"
+    },
+    {
+      "name": "datawhalechina/diy-llm",
+      "url": "https://github.com/datawhalechina/diy-llm",
+      "summary": "Covers pre-training data, Tokenizer, Transformer, MoE,distributed training, Scaling Laws, inference & alignment .6 progressive code assignments for full-stack LLM learning   |  涵盖预训练数据、分词器、Transformer、MoE、分布式训练、缩放定律、推理与对齐，6 项渐进代码作业，掌握 LLM 全栈知识 ",
+      "stars": 3165,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "cs336",
+        "datawhale",
+        "gpu-programming",
+        "grpo",
+        "llm",
+        "nlp",
+        "rl",
+        "scaling-laws",
+        "sft",
+        "transformer"
+      ],
+      "readme_excerpt": "Diy-LLM\n📚 大模型是怎样炼成的\n从分词器、数据与训练，到系统优化、推理、对齐、评估与多模态，把构建 LLM 的整条链路连成一套知识体系。\n训练大模型常被戏称\"炼丹\"：数据是灵材，算力是丹炉，超参数全靠手感。CS336 把这套流程讲透了，但门槛不低；我们把每味\"药材\"和每道工序拆开写清楚，尽量让玄学变回能复现的原理和代码。\n✍️ 项目缘起\n2025 年春季，Stanford CS336: Language Modeling from Scratch 正式开课。课程很硬核，社区里陆续有学员反馈：想学，但英文讲义、前置知识和作业环境都是门槛，希望有一份能真正读懂、也能跟着做出来的中文版。\n于是我们召集了一批贡献者，用半年多的时间走完 创作 → 内测 → 公测 → 逐章打磨 的流程。这不是把原版搬运翻译一遍，而是按中文学习者的学习习惯重新组织知识体系：补背景知识、写作业实现、核对并补充参考内容来源、加入国产模型案例。过程中借助 AI 做辅助翻译与资料整理，但成稿由贡献者人工撰写定稿、交叉审校，并依据内测与公测读者的反馈反复修订。 不是机翻稿，也不是 AI 批量生成的内容 ，主要章节都有明确的作者，并设全文内容审核。我们把它称作\"有人味儿\"的教程，这也是这个项目最花时间的地方。\n目前课程包含 16 章正文 + 6 个配套作业 ，由 3 位项目负责人统筹、多位社区贡献者参与，并持续接受勘误与修订（名单见下方「贡献者」）。\n我们做了哪些本土化改造\n维度 原版 CS336 Diy-LLM 中文版\n知识组织 按 lecture 顺序推进，默认已具备数学、PyTorch 与系统基础 按\"构建 LLM 的工程流程\"重排章节，把数学、PyTorch、GPU 等前置知识单独补齐讲解，学习曲线更平滑\n讲解方式 英文课堂讲授 + 讲义 中文逐章撰写，关键推导、术语和易混淆点展开讲，同时保留原版技术深度\n作业实践 提供作业说明与测试 6 个作业给出可运行的实现，并复盘\"写下每一行代码时的思考过程\"；补充 CPU 调试、MacBook MPS 等适配\n参考内容来源 课程讲义与论文线索 补充更详细的参考内容来源，方便顺藤摸瓜读原始资料\n模型与案例 以英文语境下的主流模型为主 增加 Qwen、DeepSeek、Qwen-VL 等国产模型，以及 DeepSeekMoE、R1 / GRPO 等案例\n评估视角 MMLU、HumanEval 等国际基准 补充 C-EVAL 等中文 benchmark，并接入作业 6\n运行环境 以课程配套的算力与环境为前提 面向国内网络与算力条件：云算力方案、CPU / Mac 调试建议、可离线阅读的 PDF 讲义\n内容生产 — 人工撰写定稿（AI 辅助翻译与整理）+ 交叉审校 + 内测/公测反馈修订，非 AI 批量生成\n由于中文版按工程流程重新编排， 章节编号与"
+    },
+    {
+      "name": "Project-AgML/AgML",
+      "url": "https://github.com/Project-AgML/AgML",
+      "summary": "AgML is a centralized framework for agricultural machine learning. AgML provides access to public agricultural datasets for common agricultural deep learning tasks, with standard benchmarks and pretrained models, as well the ability to generate synthetic data and annotations.",
+      "stars": 357,
+      "language": "Python",
+      "topics": [
+        "agriculture",
+        "computer-vision",
+        "dataset",
+        "deep-learning",
+        "image-classification",
+        "object-detection",
+        "pytorch",
+        "semantic-segmentation",
+        "synthetic-data"
+      ],
+      "readme_excerpt": "👨🏿‍💻👩🏽‍💻🌈🪴 Want to join the AI Institute for Food Systems team and help lead AgML development? 🪴🌈👩🏼‍💻👨🏻‍💻\nWe're looking to hire a postdoc with both Python library development and ML experience. Send your resume and GitHub profile link to jmearles@ucdavis.edu!\nOverview\nAgML is a comprehensive library for agricultural machine learning. Currently, AgML provides\naccess to a wealth of public agricultural datasets for common agricultural deep learning tasks.\nAgML supports both the TensorFlow and PyTorch machine learning frameworks.\nTo browse our latest datasets, view our full set of documentation, and compare model performance on your crops / tasks of interest, please visit project-agml.github.io.\nInstallation\nTo install the latest release of AgML, run the following command:\nQuick Start\nAgML datasets are hosted on the Hugging Face Hub under the Project-AgML\norganization. You can start off by using the HuggingFaceDataLoader to download and load a dataset directly into a\nnative Hugging Face DatasetDict :\nHuggingFaceDataLoader automatically casts image-like columns ( image , mask , and image-typed label columns) to\nthe Hugging Face Image type for decoded pixel access.\nYou can split the data"
+    },
+    {
+      "name": "unum-cloud/UForm",
+      "url": "https://github.com/unum-cloud/UForm",
+      "summary": "Distributed training & inference for multimodal perception: shared embeddings across text, images, video, audio, code & graphs from 64 to 1024 dimensions 🖼️",
+      "stars": 1261,
+      "language": "Cuda",
+      "topics": [
+        "bert",
+        "clip",
+        "clustering",
+        "contrastive-learning",
+        "cross-attention",
+        "huggingface-transformers",
+        "image-search",
+        "language-vision",
+        "multi-lingual",
+        "multimodal",
+        "neural-network",
+        "openclip",
+        "pretrained-models",
+        "pytorch",
+        "representation-learning",
+        "semantic-search",
+        "transformer",
+        "vector-search"
+      ],
+      "readme_excerpt": "UForm\nDistributed Training &amp; Inference Engine\nfor Multi-Modal Perception\n&nbsp;&nbsp;&nbsp;\n&nbsp;&nbsp;&nbsp;\n&nbsp;&nbsp;&nbsp;\n&nbsp;&nbsp;&nbsp;\nText • Images • Videos • Audio • Code • Graphs\n<a href=\" •\n<a href=\" •\n<a href=\" •\n<a href=\" •\n<a href=\" •\n<a href=\" •\n<a href=\" •\n<a href=\"\nLinux • macOS • Windows\nx86 • Arm • RISC-V • POWER • WebAssembly • CUDA • ROCm • Metal\nUForm 4 is a family of neural networks trained from scratch to learn shared multi-modal representations across text, images, audio, video, and code on a GPU, a single DGX node, or an entire cluster, designed bottom-up from scratch, to fully leverage modern hardware.\nA few convictions shape the whole stack:\nCommunication buys batch size buys quality — custom lower-level cross-GPU collectives unlock far larger global batches, and with contrastive objectives more in-batch negatives directly sharpen the learned space.\nThe data path is half the model — for IO-heavy modalities like images and video, the parallel CPU/GPU decode-and-load scaffolding is as worth optimizing as the forward and backward passes.\nLower precision wins twice — narrow number formats drove most of the last decade's FLOP/s while moving fewer b"
+    }
+  ]
+}

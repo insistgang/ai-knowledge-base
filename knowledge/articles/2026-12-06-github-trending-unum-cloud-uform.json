@@ -1,0 +1,31 @@
+{
+  "id": "github-20261206-unum-cloud-uform",
+  "title": "unum-cloud/UForm: UForm 4 是从零训练的多模态神经网络家族，学习文本、图像、视频、音频、代码的共享嵌入，支持单 GPU 到集群的分布",
+  "source": "github-trending",
+  "source_url": "https://github.com/unum-cloud/UForm",
+  "collected_at": "2026-12-06T16:47:53Z",
+  "summary": "UForm 4 是从零训练的多模态神经网络家族，学习文本、图像、视频、音频、代码的共享嵌入，支持单 GPU 到集群的分布式训练与推理，并覆盖多种硬件后端。",
+  "analysis": {
+    "tech_highlights": [
+      "跨文本、图像、视频、音频、代码的共享多模态嵌入表示",
+      "自研跨 GPU 底层集合通信以支持更大全局批量和更多批内负样本",
+      "针对图像/视频等 IO 密集模态优化 CPU/GPU 并行解码加载",
+      "支持 x86、Arm、RISC-V、POWER、WebAssembly 及 CUDA、ROCm、Metal 等多硬件后端"
+    ],
+    "relevance_score": 8,
+    "reason": "项目面向多模态表示学习与分布式训练推理，对做多模态检索、语义搜索和训练系统优化的开发者与研究者有直接参考价值；但 README 摘录多为设计理念陈述，缺少可核实的基准数据，实际效果需进一步验证。",
+    "risks": []
+  },
+  "tags": [
+    "multimodal",
+    "distributed-training",
+    "contrastive-learning",
+    "embeddings",
+    "vector-search"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

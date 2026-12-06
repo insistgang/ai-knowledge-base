@@ -1,0 +1,421 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-12-06T16:47:53Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": 6.4,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/petergpt/transformer-architecture",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 5,
+        "relevance": 6,
+        "originality": 6,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "仅描述可视化交互功能，缺少架构实现细节"
+        },
+        {
+          "field": "relevance",
+          "note": "教学演示型工具，与 AI/LLM 开发实践关联较弱"
+        },
+        {
+          "field": "originality",
+          "note": "README 提及的 DeepSeek V4.1 Flash、GPT-6-Astra 等模型名称无法核实，存在可信度风险"
+        }
+      ],
+      "overall_comment": "摘要准确描述 3D 可视化项目，但技术深度有限，且 README 中 DeepSeek V4.1 Flash、GPT-6-Astra 等名称无法核实，需谨慎。",
+      "raw": {
+        "name": "petergpt/transformer-architecture",
+        "url": "https://github.com/petergpt/transformer-architecture",
+        "summary": "Explore the original Transformer and DeepSeek V4.1 Flash in interactive 3D.",
+        "stars": 87,
+        "language": "JavaScript",
+        "topics": [],
+        "readme_excerpt": "Transformer Architecture\nExplore the original Transformer and DeepSeek V4.1 Flash in interactive 3D. Follow the token flow, zoom inside the components, or take a one-minute tour of what changed.\nBuilt with GPT-6-Astra in Codex.\nOpen the live demo →\nExplore\nSee the whole architecture. Both models follow the structure of their papers, with animated paths connecting the components.\nLook inside. Click a component or zoom toward it to reveal attention heads, expert routing, residual streams and memory.\nPlay the story. A 60-second camera tour compares attention, reuse, experts, memory, vision and drafting.\nChange the context. Adjust the token count to explore the traffic and cache illustrations. Pause or slow the animation whenever you like.\nRun locally\nNo build step, API key or model download. Python 3 is enough:\nOpen in a modern browser. The app uses WebGL and includes its Three.js dependencies locally.\nMake it your own\nThe app is plain JavaScript, CSS and HTML. Edit dist/ and refresh the page.\nFile What it contains\ndist/app.js The 3D scene, token flow and interactions\ndist/presentation.mjs Attention, routing and other schematic calculations\ndist/story.mjs · dist/camera-path.mjs Story"
+      },
+      "analysis": {
+        "summary": "用 Three.js 构建的交互式 3D 可视化项目，展示原始 Transformer 与 DeepSeek V4.1 Flash 的架构，支持 token 流动画、组件缩放和 60 秒导览。",
+        "tech_highlights": [
+          "纯 JavaScript + Three.js 的 3D 架构可视化，无需构建步骤或 API key",
+          "动画化 token 流与组件内部（注意力头、专家路由、残差流、内存）交互查看",
+          "内置 60 秒相机导览对比两种模型在注意力、复用、专家、内存、视觉与草稿方面的差异"
+        ],
+        "relevance_score": 6,
+        "reason": "作为教学与演示型可视化工具，对理解 Transformer 架构有直观帮助，但并非可直接用于开发或研究的库或框架，短期实用价值有限；且 README 中提及的 DeepSeek V4.1 Flash、GPT-6-Astra 等名称无法核实。",
+        "suggested_tags": [
+          "visualization",
+          "transformer",
+          "threejs",
+          "education",
+          "webgl"
+        ],
+        "audience": [
+          "developer",
+          "researcher",
+          "student"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.85,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/alibaba/RecIS",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "README 摘录在核心架构处截断，缺少具体算子实现与性能基准数据"
+            },
+            {
+              "field": "originality",
+              "note": "稀疏算子融合与统一稀疏-稠密框架有特色，但未给出与 TensorFlow 对比的量化证据"
+            }
+          ],
+          "overall_comment": "摘要准确概括了阿里 RecIS 的定位与场景，技术细节有 README 支撑，但核心架构描述被截断，缺少具体性能数据。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 6.4,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/petergpt/transformer-architecture",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 5,
+            "relevance": 6,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "仅描述可视化交互功能，缺少架构实现细节"
+            },
+            {
+              "field": "relevance",
+              "note": "教学演示型工具，与 AI/LLM 开发实践关联较弱"
+            },
+            {
+              "field": "originality",
+              "note": "README 提及的 DeepSeek V4.1 Flash、GPT-6-Astra 等模型名称无法核实，存在可信度风险"
+            }
+          ],
+          "overall_comment": "摘要准确描述 3D 可视化项目，但技术深度有限，且 README 中 DeepSeek V4.1 Flash、GPT-6-Astra 等名称无法核实，需谨慎。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 8.45,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/datawhalechina/diy-llm",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 9
+          },
+          "issues": [
+            {
+              "field": "originality",
+              "note": "基于 Stanford CS336 改编，原创性主要体现在本土化与作业实现，而非全新方法"
+            }
+          ],
+          "overall_comment": "摘要准确覆盖教程范围与作业数量，技术细节丰富且有本土化改造说明，标签与受众清晰。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 7.1,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/Project-AgML/AgML",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 5,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "缺少模型性能基准数据与合成数据生成的具体方法说明"
+            },
+            {
+              "field": "originality",
+              "note": "以数据集聚合与基准为主，方法层面创新有限"
+            }
+          ],
+          "overall_comment": "摘要准确反映 AgML 的数据集、基准与双框架支持，但技术深度限于数据集聚合层面，创新性一般。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.6,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/unum-cloud/UForm",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 8,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "README 摘录多为设计理念陈述，缺少具体模型规模与性能基准"
+            },
+            {
+              "field": "formatting",
+              "note": "README 摘录含大量空链接与占位符，信息呈现不完整"
+            }
+          ],
+          "overall_comment": "摘要准确概括多模态共享嵌入与分布式训练定位，设计理念有特色，但缺少可核实的基准数据。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 5,
+        "total_count": 5,
+        "passed_count": 4
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-12-06.json",
+    "knowledge/articles/2026-12-06-github-trending-alibaba-recis.json",
+    "knowledge/articles/2026-12-06-github-trending-datawhalechina-diy-llm.json",
+    "knowledge/articles/2026-12-06-github-trending-project-agml-agml.json",
+    "knowledge/articles/2026-12-06-github-trending-unum-cloud-uform.json",
+    "knowledge/metrics/cost-2026-12-06.json"
+  ],
+  "flagged_at": "2026-12-06T16:48:12Z",
+  "iteration": 1,
+  "analyses_count": 1,
+  "analyses": [
+    {
+      "summary": "用 Three.js 构建的交互式 3D 可视化项目，展示原始 Transformer 与 DeepSeek V4.1 Flash 的架构，支持 token 流动画、组件缩放和 60 秒导览。",
+      "tech_highlights": [
+        "纯 JavaScript + Three.js 的 3D 架构可视化，无需构建步骤或 API key",
+        "动画化 token 流与组件内部（注意力头、专家路由、残差流、内存）交互查看",
+        "内置 60 秒相机导览对比两种模型在注意力、复用、专家、内存、视觉与草稿方面的差异"
+      ],
+      "relevance_score": 6,
+      "reason": "作为教学与演示型可视化工具，对理解 Transformer 架构有直观帮助，但并非可直接用于开发或研究的库或框架，短期实用价值有限；且 README 中提及的 DeepSeek V4.1 Flash、GPT-6-Astra 等名称无法核实。",
+      "suggested_tags": [
+        "visualization",
+        "transformer",
+        "threejs",
+        "education",
+        "webgl"
+      ],
+      "audience": [
+        "developer",
+        "researcher",
+        "student"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.85,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/alibaba/RecIS",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "README 摘录在核心架构处截断，缺少具体算子实现与性能基准数据"
+          },
+          {
+            "field": "originality",
+            "note": "稀疏算子融合与统一稀疏-稠密框架有特色，但未给出与 TensorFlow 对比的量化证据"
+          }
+        ],
+        "overall_comment": "摘要准确概括了阿里 RecIS 的定位与场景，技术细节有 README 支撑，但核心架构描述被截断，缺少具体性能数据。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 6.4,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/petergpt/transformer-architecture",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 5,
+          "relevance": 6,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "仅描述可视化交互功能，缺少架构实现细节"
+          },
+          {
+            "field": "relevance",
+            "note": "教学演示型工具，与 AI/LLM 开发实践关联较弱"
+          },
+          {
+            "field": "originality",
+            "note": "README 提及的 DeepSeek V4.1 Flash、GPT-6-Astra 等模型名称无法核实，存在可信度风险"
+          }
+        ],
+        "overall_comment": "摘要准确描述 3D 可视化项目，但技术深度有限，且 README 中 DeepSeek V4.1 Flash、GPT-6-Astra 等名称无法核实，需谨慎。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 8.45,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/datawhalechina/diy-llm",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 9
+        },
+        "issues": [
+          {
+            "field": "originality",
+            "note": "基于 Stanford CS336 改编，原创性主要体现在本土化与作业实现，而非全新方法"
+          }
+        ],
+        "overall_comment": "摘要准确覆盖教程范围与作业数量，技术细节丰富且有本土化改造说明，标签与受众清晰。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 7.1,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/Project-AgML/AgML",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 5,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "缺少模型性能基准数据与合成数据生成的具体方法说明"
+          },
+          {
+            "field": "originality",
+            "note": "以数据集聚合与基准为主，方法层面创新有限"
+          }
+        ],
+        "overall_comment": "摘要准确反映 AgML 的数据集、基准与双框架支持，但技术深度限于数据集聚合层面，创新性一般。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.6,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/unum-cloud/UForm",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 8,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "README 摘录多为设计理念陈述，缺少具体模型规模与性能基准"
+          },
+          {
+            "field": "formatting",
+            "note": "README 摘录含大量空链接与占位符，信息呈现不完整"
+          }
+        ],
+        "overall_comment": "摘要准确概括多模态共享嵌入与分布式训练定位，设计理念有特色，但缺少可核实的基准数据。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 5,
+      "total_count": 5,
+      "passed_count": 4
+    }
+  },
+  "errors": []
+}

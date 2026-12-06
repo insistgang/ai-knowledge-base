@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T16:47:53Z",
+  "budget": {
+    "budget_usd": 0.1,
+    "current_cost_usd": 0.01268,
+    "remaining_usd": 0.08732,
+    "exceeded": false
+  },
+  "runs": [
+    {
+      "calls": 5,
+      "prompt_tokens": 3557,
+      "completion_tokens": 1171,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3557,
+      "total_tokens": 4728,
+      "estimated_cost_usd": 0.00707,
+      "source": "github",
+      "model": "deepseek-flash"
+    },
+    {
+      "calls": 1,
+      "prompt_tokens": 3693,
+      "completion_tokens": 639,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3693,
+      "total_tokens": 4332,
+      "estimated_cost_usd": 0.00561,
+      "source": "workflow",
+      "model": "deepseek-flash"
+    }
+  ],
+  "total": {
+    "calls": 6,
+    "prompt_tokens": 7250,
+    "completion_tokens": 1810,
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 7250,
+    "total_tokens": 9060,
+    "estimated_cost_usd": 0.01268
+  },
+  "calls": [
+    {
+      "source": "github",
+      "item_name": "alibaba/RecIS",
+      "model": "deepseek-flash",
+      "prompt_tokens": 503,
+      "completion_tokens": 192,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 503,
+      "total_tokens": 695,
+      "estimated_cost_usd": 0.001079
+    },
+    {
+      "source": "github",
+      "item_name": "petergpt/transformer-architecture",
+      "model": "deepseek-flash",
+      "prompt_tokens": 568,
+      "completion_tokens": 247,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 568,
+      "total_tokens": 815,
+      "estimated_cost_usd": 0.001309
+    },
+    {
+      "source": "github",
+      "item_name": "datawhalechina/diy-llm",
+      "model": "deepseek-flash",
+      "prompt_tokens": 1140,
+      "completion_tokens": 277,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1140,
+      "total_tokens": 1417,
+      "estimated_cost_usd": 0.001971
+    },
+    {
+      "source": "github",
+      "item_name": "Project-AgML/AgML",
+      "model": "deepseek-flash",
+      "prompt_tokens": 652,
+      "completion_tokens": 201,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 652,
+      "total_tokens": 853,
+      "estimated_cost_usd": 0.001255
+    },
+    {
+      "source": "github",
+      "item_name": "unum-cloud/UForm",
+      "model": "deepseek-flash",
+      "prompt_tokens": 694,
+      "completion_tokens": 254,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 694,
+      "total_tokens": 948,
+      "estimated_cost_usd": 0.001456
+    },
+    {
+      "source": "workflow",
+      "item_name": "review",
+      "model": "deepseek-flash",
+      "prompt_tokens": 3693,
+      "completion_tokens": 639,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3693,
+      "total_tokens": 4332,
+      "estimated_cost_usd": 0.00561
+    }
+  ]
+}
