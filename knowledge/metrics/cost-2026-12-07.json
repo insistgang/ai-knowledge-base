@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T21:23:14Z",
+  "budget": {
+    "budget_usd": 0.1,
+    "current_cost_usd": 0.012048,
+    "remaining_usd": 0.087952,
+    "exceeded": false
+  },
+  "runs": [
+    {
+      "calls": 5,
+      "prompt_tokens": 3351,
+      "completion_tokens": 1257,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3351,
+      "total_tokens": 4608,
+      "estimated_cost_usd": 0.007122,
+      "source": "github",
+      "model": "deepseek-flash"
+    },
+    {
+      "calls": 1,
+      "prompt_tokens": 3483,
+      "completion_tokens": 481,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3483,
+      "total_tokens": 3964,
+      "estimated_cost_usd": 0.004926,
+      "source": "workflow",
+      "model": "deepseek-flash"
+    }
+  ],
+  "total": {
+    "calls": 6,
+    "prompt_tokens": 6834,
+    "completion_tokens": 1738,
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 6834,
+    "total_tokens": 8572,
+    "estimated_cost_usd": 0.012048
+  },
+  "calls": [
+    {
+      "source": "github",
+      "item_name": "torch-uncertainty/torch-uncertainty",
+      "model": "deepseek-flash",
+      "prompt_tokens": 609,
+      "completion_tokens": 259,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 609,
+      "total_tokens": 868,
+      "estimated_cost_usd": 0.001386
+    },
+    {
+      "source": "github",
+      "item_name": "NVIDIA-NeMo/Automodel",
+      "model": "deepseek-flash",
+      "prompt_tokens": 794,
+      "completion_tokens": 212,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 794,
+      "total_tokens": 1006,
+      "estimated_cost_usd": 0.00143
+    },
+    {
+      "source": "github",
+      "item_name": "NKI-AI/direct",
+      "model": "deepseek-flash",
+      "prompt_tokens": 632,
+      "completion_tokens": 215,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 632,
+      "total_tokens": 847,
+      "estimated_cost_usd": 0.001277
+    },
+    {
+      "source": "github",
+      "item_name": "CurvineIO/curvine",
+      "model": "deepseek-flash",
+      "prompt_tokens": 709,
+      "completion_tokens": 340,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 709,
+      "total_tokens": 1049,
+      "estimated_cost_usd": 0.001729
+    },
+    {
+      "source": "github",
+      "item_name": "Emmi-AI/noether",
+      "model": "deepseek-flash",
+      "prompt_tokens": 607,
+      "completion_tokens": 231,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 607,
+      "total_tokens": 838,
+      "estimated_cost_usd": 0.0013
+    },
+    {
+      "source": "workflow",
+      "item_name": "review",
+      "model": "deepseek-flash",
+      "prompt_tokens": 3483,
+      "completion_tokens": 481,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3483,
+      "total_tokens": 3964,
+      "estimated_cost_usd": 0.004926
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "github-20261207-curvineio-curvine",
+  "title": "CurvineIO/curvine: Curvine 是用 Rust 编写的 AI 原生云原生文件系统，在对象存储上提供完整 POSIX 语义，并内置内存、S",
+  "source": "github-trending",
+  "source_url": "https://github.com/CurvineIO/curvine",
+  "collected_at": "2026-12-07T21:23:14Z",
+  "summary": "Curvine 是用 Rust 编写的 AI 原生云原生文件系统，在对象存储上提供完整 POSIX 语义，并内置内存、SSD、HDD 多级分布式缓存，面向 AI 训练、推理与 Agent 平台，宣称是 CNCF Sandbox 项目。",
+  "analysis": {
+    "tech_highlights": [
+      "在 S3 等对象存储之上提供完整 POSIX 语义，FUSE 挂载据称通过 1129 项 LTP 文件系统测试",
+      "内置内存、SSD、HDD 多级分布式缓存，兼顾对象存储的低成本与 GPU 训练所需的高吞吐",
+      "Rust 实现，面向 Kubernetes 设计，宣称单集群可承载 50 亿文件、支持万级有状态 Agent Pod",
+      "据 README 称在 MLPerf Storage v2.0 同机型对比中，8 项里有 6 项的加速器利用率优于 Alluxio Enterprise AI 提交结果"
+    ],
+    "relevance_score": 8,
+    "reason": "项目针对 AI 训练与推理场景下对象存储性能不足的痛点，提供 POSIX 兼容与多级缓存，对构建 AI 基础设施的开发者有直接参考价值；但性能与规模数据均来自项目自述，尚需独立验证，且生态成熟度未知。",
+    "risks": []
+  },
+  "tags": [
+    "rust",
+    "filesystem",
+    "posix",
+    "distributed-cache",
+    "object-storage",
+    "ai-infra",
+    "kubernetes",
+    "fuse"
+  ],
+  "audience": [
+    "developer",
+    "researcher",
+    "infra-engineer"
+  ],
+  "status": "reviewed"
+}

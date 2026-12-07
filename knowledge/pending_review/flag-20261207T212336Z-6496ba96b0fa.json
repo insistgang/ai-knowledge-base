@@ -1,0 +1,457 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-12-07T21:23:14Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": 6.9,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/NKI-AI/direct",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 7,
+        "relevance": 6,
+        "originality": 6,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "relevance",
+          "note": "医学影像重建专用，与 LLM/Agent 主线关联较弱"
+        }
+      ],
+      "overall_comment": "摘要准确描述 MRI 重建流水线与获奖模型，技术细节有据；但领域专精，与通用 AI/LLM/Agent 相关性有限。",
+      "raw": {
+        "name": "NKI-AI/direct",
+        "url": "https://github.com/NKI-AI/direct",
+        "summary": "Deep learning framework for MRI reconstruction",
+        "stars": 322,
+        "language": "Python",
+        "topics": [
+          "deep-learning",
+          "fastmri-challenge",
+          "inverse-problems",
+          "medical-imaging",
+          "mri-reconstruction",
+          "pytorch"
+        ],
+        "readme_excerpt": ".. Note: this header avoids the reST raw directive on purpose. PyPI renders\nthe long description with readme renderer, which disables raw for\nsecurity, so a .. raw:: html block makes twine check fail and blocks\npublishing. Plain reST images/substitutions render on both GitHub and PyPI;\nimage URLs are absolute because relative paths do not resolve on PyPI.\n.. image::\n:alt: DIRECT: Deep Image Reconstruction Toolkit\n:align: center\n:target:\nPyPI JOSS Tests Ruff Codacy Codecov GitHub\nInstallation ·\nQuick start ·\nDocumentation ·\nModel zoo ·\nPapers\n:target:\n:alt: PyPI\n:target:\n:alt: JOSS\n:target:\n:alt: Tests\n:target:\n:alt: Ruff\n.. Codacy image::\n:target:\n:alt: Codacy\n:target:\n:alt: Codecov\n:target:\n:alt: GitHub\n=========================================\nDIRECT: Deep Image REConstruction Toolkit\n=========================================\nDIRECT is a PyTorch toolkit for accelerated MRI reconstruction.\nIt takes undersampled multi-coil k-space through sampling, reconstruction,\noptional registration, metrics, and pretrained baselines — end to end.\nChallenge-winning models shipped in DIRECT include vSHARP (CMRxRecon 2023;\nalso used in the 2024 challenge), RecurrentVarNet (Calgary-Campinas / MIDL"
+      },
+      "analysis": {
+        "summary": "DIRECT 是基于 PyTorch 的加速 MRI 重建工具包，覆盖欠采样多线圈 k 空间处理、重建、配准、指标评估与预训练基线，并包含 vSHARP 等竞赛获奖模型。",
+        "tech_highlights": [
+          "端到端 MRI 重建流水线：采样、重建、可选配准、指标评估",
+          "内置 vSHARP、RecurrentVarNet 等挑战赛获奖预训练模型",
+          "提供模型库、文档与 PyPI 发布，工程化程度较高"
+        ],
+        "relevance_score": 7,
+        "reason": "面向医学影像逆问题的完整 PyTorch 框架，对 MRI 重建方向的研究与开发有直接帮助；但应用领域较专，非通用深度学习工具，故未给更高分。",
+        "suggested_tags": [
+          "mri-reconstruction",
+          "pytorch",
+          "medical-imaging",
+          "inverse-problems",
+          "deep-learning"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": 6.6,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/Emmi-AI/noether",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 6,
+        "relevance": 7,
+        "originality": 6,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "缺乏具体模型效果或基准数据，仅描述架构与硬件支持"
+        }
+      ],
+      "overall_comment": "摘要基本准确，但 README 未给出具体模型效果或基准数据，技术深度受限；工程仿真方向相关性中等。",
+      "raw": {
+        "name": "Emmi-AI/noether",
+        "url": "https://github.com/Emmi-AI/noether",
+        "summary": "Deep-Learning framework for Engineering AI. Built on transformer building blocks, it delivers the full engineering stack, allowing teams to build,  train, and operate industrial simulation models across engineering verticals.",
+        "stars": 257,
+        "language": "Python",
+        "topics": [
+          "cfd",
+          "deep-learning",
+          "engineering",
+          "machine-learning",
+          "physics",
+          "python",
+          "pytorch",
+          "simulation",
+          "transformers"
+        ],
+        "readme_excerpt": "Noether Framework\nNoether is Emmi AI’s open software framework for Engineering AI . Built on\ntransformer building blocks , it delivers the full engineering stack, allowing teams to build,\ntrain, and operate industrial simulation models across engineering verticals, eliminating the need for component\nre-engineering or an in-house deep learning team.\nKey Features\nModular Transformer Architecture: Built on building blocks optimized for physical systems.\nHardware Agnostic: Seamless execution across CPU, MPS (Apple Silicon), and NVIDIA GPUs.\nIndustrial Grade: Designed for high-fidelity industrial simulations and engineering verticals.\nReady for Scale: Built-in support for Multi-GPU and SLURM cluster environments.\nTable of contents\nInstallation\nPre-requisites\nWorking with the source code\nHow to clean up and do a fresh installation\nWorking with pre-built packages\nQuickstart\nRecipes\nPerformance Benchmarks\nContributing\nGuidelines\nThird-party contributors\nConfiguring IDEs\nSupported systems\nLicensing\nEndorsements\nCiting\nInstallation\nIt is possible to use the framework either from source or from the pre-built packages.\nPre-requisites\ninstall uv as the package manager on your system\nclone the r"
+      },
+      "analysis": {
+        "summary": "Noether 是 Emmi AI 开源的工程 AI 框架，基于 Transformer 构建模块，面向工业仿真模型的构建、训练与运行，支持 CPU、MPS、NVIDIA GPU 及多 GPU/SLURM 集群。",
+        "tech_highlights": [
+          "基于 Transformer 构建模块，针对物理系统优化",
+          "硬件无关：支持 CPU、Apple Silicon MPS 与 NVIDIA GPU",
+          "内置多 GPU 与 SLURM 集群支持，面向规模化训练",
+          "覆盖工程仿真全栈，减少组件重复开发"
+        ],
+        "relevance_score": 7,
+        "reason": "面向工程仿真与科学计算的 Transformer 框架，对从事 AI for Science、CFD 和工业仿真的开发者与研究者有直接参考价值；但项目较新，README 未展示具体模型效果或基准数据，实际成熟度尚不确定。",
+        "suggested_tags": [
+          "engineering-ai",
+          "transformer",
+          "simulation",
+          "cfd",
+          "pytorch",
+          "scientific-computing"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 8.1,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/torch-uncertainty/torch-uncertainty",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [],
+          "overall_comment": "摘要准确覆盖框架定位、API 层级与任务范围，技术细节有 README 支撑；属不确定性量化专用工具，原创性中等。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 7.45,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/NVIDIA-NeMo/Automodel",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及多 GPU/SLURM 之外的并行细节来源，摘要较概括"
+            }
+          ],
+          "overall_comment": "摘要简洁准确，并行策略与微调配方有来源支持；但 README 中大量模型新闻未在摘要体现，属常规训练工具链。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 6.9,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/NKI-AI/direct",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 6,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "relevance",
+              "note": "医学影像重建专用，与 LLM/Agent 主线关联较弱"
+            }
+          ],
+          "overall_comment": "摘要准确描述 MRI 重建流水线与获奖模型，技术细节有据；但领域专精，与通用 AI/LLM/Agent 相关性有限。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 7.85,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/CurvineIO/curvine",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "CNCF Sandbox 与性能对比均为项目自述，未独立核实"
+            }
+          ],
+          "overall_comment": "摘要准确，POSIX、多级缓存、LTP 测试与 MLPerf 对比均有 README 支撑；性能数据为项目自述，需独立验证。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 6.6,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/Emmi-AI/noether",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "缺乏具体模型效果或基准数据，仅描述架构与硬件支持"
+            }
+          ],
+          "overall_comment": "摘要基本准确，但 README 未给出具体模型效果或基准数据，技术深度受限；工程仿真方向相关性中等。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 5,
+        "total_count": 5,
+        "passed_count": 3
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-12-07.json",
+    "knowledge/articles/2026-12-07-github-trending-torch-uncertainty-torch-uncertainty.json",
+    "knowledge/articles/2026-12-07-github-trending-nvidia-nemo-automodel.json",
+    "knowledge/articles/2026-12-07-github-trending-curvineio-curvine.json",
+    "knowledge/metrics/cost-2026-12-07.json"
+  ],
+  "flagged_at": "2026-12-07T21:23:36Z",
+  "iteration": 1,
+  "analyses_count": 2,
+  "analyses": [
+    {
+      "summary": "DIRECT 是基于 PyTorch 的加速 MRI 重建工具包，覆盖欠采样多线圈 k 空间处理、重建、配准、指标评估与预训练基线，并包含 vSHARP 等竞赛获奖模型。",
+      "tech_highlights": [
+        "端到端 MRI 重建流水线：采样、重建、可选配准、指标评估",
+        "内置 vSHARP、RecurrentVarNet 等挑战赛获奖预训练模型",
+        "提供模型库、文档与 PyPI 发布，工程化程度较高"
+      ],
+      "relevance_score": 7,
+      "reason": "面向医学影像逆问题的完整 PyTorch 框架，对 MRI 重建方向的研究与开发有直接帮助；但应用领域较专，非通用深度学习工具，故未给更高分。",
+      "suggested_tags": [
+        "mri-reconstruction",
+        "pytorch",
+        "medical-imaging",
+        "inverse-problems",
+        "deep-learning"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "Noether 是 Emmi AI 开源的工程 AI 框架，基于 Transformer 构建模块，面向工业仿真模型的构建、训练与运行，支持 CPU、MPS、NVIDIA GPU 及多 GPU/SLURM 集群。",
+      "tech_highlights": [
+        "基于 Transformer 构建模块，针对物理系统优化",
+        "硬件无关：支持 CPU、Apple Silicon MPS 与 NVIDIA GPU",
+        "内置多 GPU 与 SLURM 集群支持，面向规模化训练",
+        "覆盖工程仿真全栈，减少组件重复开发"
+      ],
+      "relevance_score": 7,
+      "reason": "面向工程仿真与科学计算的 Transformer 框架，对从事 AI for Science、CFD 和工业仿真的开发者与研究者有直接参考价值；但项目较新，README 未展示具体模型效果或基准数据，实际成熟度尚不确定。",
+      "suggested_tags": [
+        "engineering-ai",
+        "transformer",
+        "simulation",
+        "cfd",
+        "pytorch",
+        "scientific-computing"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 8.1,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/torch-uncertainty/torch-uncertainty",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [],
+        "overall_comment": "摘要准确覆盖框架定位、API 层级与任务范围，技术细节有 README 支撑；属不确定性量化专用工具，原创性中等。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 7.45,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/NVIDIA-NeMo/Automodel",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及多 GPU/SLURM 之外的并行细节来源，摘要较概括"
+          }
+        ],
+        "overall_comment": "摘要简洁准确，并行策略与微调配方有来源支持；但 README 中大量模型新闻未在摘要体现，属常规训练工具链。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 6.9,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/NKI-AI/direct",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 6,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "relevance",
+            "note": "医学影像重建专用，与 LLM/Agent 主线关联较弱"
+          }
+        ],
+        "overall_comment": "摘要准确描述 MRI 重建流水线与获奖模型，技术细节有据；但领域专精，与通用 AI/LLM/Agent 相关性有限。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 7.85,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/CurvineIO/curvine",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "CNCF Sandbox 与性能对比均为项目自述，未独立核实"
+          }
+        ],
+        "overall_comment": "摘要准确，POSIX、多级缓存、LTP 测试与 MLPerf 对比均有 README 支撑；性能数据为项目自述，需独立验证。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 6.6,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/Emmi-AI/noether",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "缺乏具体模型效果或基准数据，仅描述架构与硬件支持"
+          }
+        ],
+        "overall_comment": "摘要基本准确，但 README 未给出具体模型效果或基准数据，技术深度受限；工程仿真方向相关性中等。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 5,
+      "total_count": 5,
+      "passed_count": 3
+    }
+  },
+  "errors": []
+}

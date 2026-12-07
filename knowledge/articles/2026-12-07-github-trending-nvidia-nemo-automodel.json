@@ -1,0 +1,30 @@
+{
+  "id": "github-20261207-nvidia-nemo-automodel",
+  "title": "NVIDIA-NeMo/Automodel: NVIDIA 推出的 PyTorch 分布式原生训练库，面向 LLM/VLM 微调，开箱即支持 Hugging Face",
+  "source": "github-trending",
+  "source_url": "https://github.com/NVIDIA-NeMo/Automodel",
+  "collected_at": "2026-12-07T21:23:14Z",
+  "summary": "NVIDIA 推出的 PyTorch 分布式原生训练库，面向 LLM/VLM 微调，开箱即支持 Hugging Face 模型与多种并行策略。",
+  "analysis": {
+    "tech_highlights": [
+      "PyTorch 分布式原生训练，支持专家、流水线、上下文等多种并行",
+      "开箱即用的 Hugging Face 模型支持与现成微调配方（SFT、LoRA、长上下文打包）",
+      "覆盖多种主流大模型与 MoE/VLM 架构的微调示例"
+    ],
+    "relevance_score": 8,
+    "reason": "由 NVIDIA 维护，直接服务于大模型分布式微调，提供可复用的配方与并行方案，对开发者和研究者有直接帮助；但属于训练工具链，尚不构成技术格局级变革。",
+    "risks": []
+  },
+  "tags": [
+    "llm",
+    "fine-tuning",
+    "distributed-training",
+    "pytorch",
+    "huggingface"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}
