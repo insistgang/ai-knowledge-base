@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T20:00:07Z",
+  "budget": {
+    "budget_usd": 0.1,
+    "current_cost_usd": 0.010593,
+    "remaining_usd": 0.089407,
+    "exceeded": false
+  },
+  "runs": [
+    {
+      "calls": 5,
+      "prompt_tokens": 2836,
+      "completion_tokens": 1018,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2836,
+      "total_tokens": 3854,
+      "estimated_cost_usd": 0.00589,
+      "source": "github",
+      "model": "deepseek-flash"
+    },
+    {
+      "calls": 1,
+      "prompt_tokens": 2900,
+      "completion_tokens": 601,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2900,
+      "total_tokens": 3501,
+      "estimated_cost_usd": 0.004703,
+      "source": "workflow",
+      "model": "deepseek-flash"
+    }
+  ],
+  "total": {
+    "calls": 6,
+    "prompt_tokens": 5736,
+    "completion_tokens": 1619,
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 5736,
+    "total_tokens": 7355,
+    "estimated_cost_usd": 0.010593
+  },
+  "calls": [
+    {
+      "source": "github",
+      "item_name": "BBuf/how-to-learn-deep-learning-framework",
+      "model": "deepseek-flash",
+      "prompt_tokens": 548,
+      "completion_tokens": 202,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 548,
+      "total_tokens": 750,
+      "estimated_cost_usd": 0.001154
+    },
+    {
+      "source": "github",
+      "item_name": "volcengine/veScale",
+      "model": "deepseek-flash",
+      "prompt_tokens": 416,
+      "completion_tokens": 182,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 416,
+      "total_tokens": 598,
+      "estimated_cost_usd": 0.000962
+    },
+    {
+      "source": "github",
+      "item_name": "jameschapman19/cca_zoo",
+      "model": "deepseek-flash",
+      "prompt_tokens": 673,
+      "completion_tokens": 218,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 673,
+      "total_tokens": 891,
+      "estimated_cost_usd": 0.001327
+    },
+    {
+      "source": "github",
+      "item_name": "SandAI-org/MagiAttention",
+      "model": "deepseek-flash",
+      "prompt_tokens": 615,
+      "completion_tokens": 224,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 615,
+      "total_tokens": 839,
+      "estimated_cost_usd": 0.001287
+    },
+    {
+      "source": "github",
+      "item_name": "artyom-beilis/dlprimitives",
+      "model": "deepseek-flash",
+      "prompt_tokens": 584,
+      "completion_tokens": 192,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 584,
+      "total_tokens": 776,
+      "estimated_cost_usd": 0.00116
+    },
+    {
+      "source": "workflow",
+      "item_name": "review",
+      "model": "deepseek-flash",
+      "prompt_tokens": 2900,
+      "completion_tokens": 601,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2900,
+      "total_tokens": 3501,
+      "estimated_cost_usd": 0.004703
+    }
+  ]
+}

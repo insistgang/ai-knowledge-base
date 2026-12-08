@@ -1,0 +1,30 @@
+{
+  "id": "github-20261208-jameschapman19-cca-zoo",
+  "title": "jameschapman19/cca_zoo: CCA-Zoo 是 Python 多视图典型相关分析库，统一实现经典、稀疏、核、深度与概率 CCA 变体，采用 scik",
+  "source": "github-trending",
+  "source_url": "https://github.com/jameschapman19/cca_zoo",
+  "collected_at": "2026-12-08T20:00:07Z",
+  "summary": "CCA-Zoo 是 Python 多视图典型相关分析库，统一实现经典、稀疏、核、深度与概率 CCA 变体，采用 scikit-learn 估计器 API。",
+  "analysis": {
+    "tech_highlights": [
+      "覆盖从经典 CCA 到深度、核、概率变体的多种算法，并标注对应文献",
+      "统一 scikit-learn 风格 API（fit/transform/score），支持多视图（≥2）",
+      "PEP 561 类型标注，并在存在闭式解时用已知解做测试验证"
+    ],
+    "relevance_score": 7,
+    "reason": "对多视图统计学习与 CCA 研究/开发有直接帮助，接口规范、可复现性强；但属于特定领域工具库，影响范围有限，未达改变技术格局的程度。",
+    "risks": []
+  },
+  "tags": [
+    "canonical-correlation-analysis",
+    "multiview-learning",
+    "scikit-learn",
+    "python",
+    "deep-learning"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

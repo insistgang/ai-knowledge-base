@@ -1,0 +1,477 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-12-08T20:00:07Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": 6.75,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/BBuf/how-to-learn-deep-learning-framework",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 7,
+        "relevance": 6,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "MindSpore 仅 1 篇书签，摘要中并列提及略高估其覆盖度"
+        }
+      ],
+      "overall_comment": "准确概括了笔记合集定位与覆盖范围，技术点有 README 支持；但属资源整理类，原创性有限，与 AI/LLM/Agent 仅间接相关。",
+      "raw": {
+        "name": "BBuf/how-to-learn-deep-learning-framework",
+        "url": "https://github.com/BBuf/how-to-learn-deep-learning-framework",
+        "summary": "how to learn PyTorch and OneFlow",
+        "stars": 502,
+        "language": "unknown",
+        "topics": [],
+        "readme_excerpt": "how-to-learn-deep-learning-framework\nLearning notes for deep learning framework internals.\nThis repository collects resources and notes about PyTorch, OneFlow, TorchScript, distributed training, autograd, memory management, operator development, and framework-level performance optimization.\nFocus Areas\nPyTorch internals: autograd, CUDA extension, data loading, memory management, AMP, TorchScript, Dynamo, AOTAutograd, and performance tuning.\nOneFlow internals: execution model, operators, distributed tensors, runtime, VM, and CUDA kernels.\nML systems engineering: framework architecture, operator implementation, and training/runtime optimization.\nArticle collections\nOriginal PyTorch (49), OneFlow (56) and MindSpore (1) bookmarks — Chinese source-reading columns, authors’ sites and early framework design articles.\nEngineering blogs and source readings from 2024 to 2026 — 32 dated articles in Chinese and English. Entries are grouped by topic and dated by month.\nPyTorch eager execution and memory · PyTorch graph capture and code generation · Distributed training, precision and recovery · OneFlow execution and diffusion compilation · Attention, KV caches and inference runtimes · MindSpore"
+      },
+      "analysis": {
+        "summary": "深度学习框架内部原理学习笔记合集，聚焦 PyTorch、OneFlow、MindSpore 的源码阅读、自动微分、分布式训练与算子开发，并附有中文文章书签。",
+        "tech_highlights": [
+          "覆盖 PyTorch autograd、TorchScript、Dynamo、AOTAutograd 等内部机制",
+          "包含 OneFlow 执行模型、分布式张量与 CUDA kernel 分析",
+          "整理 2024-2026 年框架源码解读与工程博客书签"
+        ],
+        "relevance_score": 6,
+        "reason": "属于资源与笔记合集，对想深入理解深度学习框架内部实现的开发者有参考价值，但本身不是可运行工具或库，短期直接工程价值有限。",
+        "suggested_tags": [
+          "deep-learning",
+          "pytorch",
+          "oneflow",
+          "framework-internals",
+          "learning-notes"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": 6.45,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/volcengine/veScale",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 5,
+        "relevance": 7,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "README 未提供 RaggedShard DTensor 的具体机制或性能数据，深度受限"
+        },
+        {
+          "field": "originality",
+          "note": "新版未发布，现有内容难以体现独特价值"
+        }
+      ],
+      "overall_comment": "摘要如实反映仅开源少量组件、旧版归档的现状；技术细节受证据限制较少，LLM 训练相关性明确。",
+      "raw": {
+        "name": "volcengine/veScale",
+        "url": "https://github.com/volcengine/veScale",
+        "summary": " Byted PyTorch Distributed for Hyperscale Training of LLMs and RLs",
+        "stars": 1056,
+        "language": "Python",
+        "topics": [
+          "llm-training",
+          "pytorch"
+        ],
+        "readme_excerpt": "Old veScale Has been Moved to legacy/ ; New veScale is Coming ...\nveScale\nveScale is an internal PyTorch Distributed library, enabling hyperscale distributed training of LLMs and RLs. This repo open-sources a small piece of veScale for a better community.\nContent\nQuick Start\nRaggedShard DTensor\nPublication\nveScale 2025-2026 :\nveScale 2023-2025 :\nCitation\nLicense\nThe veScale Project is under the Apache License v2.0."
+      },
+      "analysis": {
+        "summary": "字节跳动开源的 PyTorch 分布式训练库，面向 LLM 与 RL 的超大规模训练，当前仅开源 RaggedShard DTensor 等少量组件。",
+        "tech_highlights": [
+          "面向 LLM/RL 超大规模训练的 PyTorch 分布式库",
+          "开源 RaggedShard DTensor 组件",
+          "旧版代码已移至 legacy/，新版正在重构"
+        ],
+        "relevance_score": 6,
+        "reason": "项目定位有价值，但 README 显示仅开源内部库的一小部分，旧版已归档、新版尚未发布，当前可用的实质内容有限，短期直接帮助有限。",
+        "suggested_tags": [
+          "pytorch",
+          "distributed-training",
+          "llm-training",
+          "dtensor",
+          "reinforcement-learning"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 6.75,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/BBuf/how-to-learn-deep-learning-framework",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 6,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "MindSpore 仅 1 篇书签，摘要中并列提及略高估其覆盖度"
+            }
+          ],
+          "overall_comment": "准确概括了笔记合集定位与覆盖范围，技术点有 README 支持；但属资源整理类，原创性有限，与 AI/LLM/Agent 仅间接相关。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 6.45,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/volcengine/veScale",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 5,
+            "relevance": 7,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "README 未提供 RaggedShard DTensor 的具体机制或性能数据，深度受限"
+            },
+            {
+              "field": "originality",
+              "note": "新版未发布，现有内容难以体现独特价值"
+            }
+          ],
+          "overall_comment": "摘要如实反映仅开源少量组件、旧版归档的现状；技术细节受证据限制较少，LLM 训练相关性明确。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 7.9,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/jameschapman19/cca_zoo",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 7,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "relevance",
+              "note": "CCA 为通用多视图统计方法，与 AI/LLM/Agent 直接关联较弱"
+            }
+          ],
+          "overall_comment": "摘要精准，技术细节有文献引用、API 规范与测试策略支撑；属多视图统计学习工具，与 LLM/Agent 相关性中等。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 8.05,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/SandAI-org/MagiAttention",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 8,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "近线性扩展与 SOTA 性能为项目自述，摘要宜标注未经独立验证"
+            },
+            {
+              "field": "formatting",
+              "note": "README 摘录含大量徽章与链接噪声，标签信息缺失"
+            }
+          ],
+          "overall_comment": "摘要抓住超长上下文分布式注意力核心；技术细节有版本更新、DeepEP 通信与 FA4 后端支撑，LLM 训练相关性强。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.05,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/artyom-beilis/dlprimitives",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 6,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "缺乏具体算子实现或性能基准证据，深度依赖自述目标"
+            },
+            {
+              "field": "relevance",
+              "note": "偏通用深度学习与推理基础设施，与 LLM/Agent 关联间接"
+            }
+          ],
+          "overall_comment": "摘要准确反映 OpenCL 跨平台原语库定位；技术目标有 README 支持，但项目自述处早期阶段，与 LLM/Agent 相关性一般。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 5,
+        "total_count": 5,
+        "passed_count": 3
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-12-08.json",
+    "knowledge/articles/2026-12-08-github-trending-jameschapman19-cca-zoo.json",
+    "knowledge/articles/2026-12-08-github-trending-sandai-org-magiattention.json",
+    "knowledge/articles/2026-12-08-github-trending-artyom-beilis-dlprimitives.json",
+    "knowledge/metrics/cost-2026-12-08.json"
+  ],
+  "flagged_at": "2026-12-08T20:00:30Z",
+  "iteration": 1,
+  "analyses_count": 2,
+  "analyses": [
+    {
+      "summary": "深度学习框架内部原理学习笔记合集，聚焦 PyTorch、OneFlow、MindSpore 的源码阅读、自动微分、分布式训练与算子开发，并附有中文文章书签。",
+      "tech_highlights": [
+        "覆盖 PyTorch autograd、TorchScript、Dynamo、AOTAutograd 等内部机制",
+        "包含 OneFlow 执行模型、分布式张量与 CUDA kernel 分析",
+        "整理 2024-2026 年框架源码解读与工程博客书签"
+      ],
+      "relevance_score": 6,
+      "reason": "属于资源与笔记合集，对想深入理解深度学习框架内部实现的开发者有参考价值，但本身不是可运行工具或库，短期直接工程价值有限。",
+      "suggested_tags": [
+        "deep-learning",
+        "pytorch",
+        "oneflow",
+        "framework-internals",
+        "learning-notes"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "字节跳动开源的 PyTorch 分布式训练库，面向 LLM 与 RL 的超大规模训练，当前仅开源 RaggedShard DTensor 等少量组件。",
+      "tech_highlights": [
+        "面向 LLM/RL 超大规模训练的 PyTorch 分布式库",
+        "开源 RaggedShard DTensor 组件",
+        "旧版代码已移至 legacy/，新版正在重构"
+      ],
+      "relevance_score": 6,
+      "reason": "项目定位有价值，但 README 显示仅开源内部库的一小部分，旧版已归档、新版尚未发布，当前可用的实质内容有限，短期直接帮助有限。",
+      "suggested_tags": [
+        "pytorch",
+        "distributed-training",
+        "llm-training",
+        "dtensor",
+        "reinforcement-learning"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 6.75,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/BBuf/how-to-learn-deep-learning-framework",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 6,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "MindSpore 仅 1 篇书签，摘要中并列提及略高估其覆盖度"
+          }
+        ],
+        "overall_comment": "准确概括了笔记合集定位与覆盖范围，技术点有 README 支持；但属资源整理类，原创性有限，与 AI/LLM/Agent 仅间接相关。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 6.45,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/volcengine/veScale",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 5,
+          "relevance": 7,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "README 未提供 RaggedShard DTensor 的具体机制或性能数据，深度受限"
+          },
+          {
+            "field": "originality",
+            "note": "新版未发布，现有内容难以体现独特价值"
+          }
+        ],
+        "overall_comment": "摘要如实反映仅开源少量组件、旧版归档的现状；技术细节受证据限制较少，LLM 训练相关性明确。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 7.9,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/jameschapman19/cca_zoo",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 7,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "relevance",
+            "note": "CCA 为通用多视图统计方法，与 AI/LLM/Agent 直接关联较弱"
+          }
+        ],
+        "overall_comment": "摘要精准，技术细节有文献引用、API 规范与测试策略支撑；属多视图统计学习工具，与 LLM/Agent 相关性中等。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 8.05,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/SandAI-org/MagiAttention",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 8,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "近线性扩展与 SOTA 性能为项目自述，摘要宜标注未经独立验证"
+          },
+          {
+            "field": "formatting",
+            "note": "README 摘录含大量徽章与链接噪声，标签信息缺失"
+          }
+        ],
+        "overall_comment": "摘要抓住超长上下文分布式注意力核心；技术细节有版本更新、DeepEP 通信与 FA4 后端支撑，LLM 训练相关性强。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.05,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/artyom-beilis/dlprimitives",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 6,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "缺乏具体算子实现或性能基准证据，深度依赖自述目标"
+          },
+          {
+            "field": "relevance",
+            "note": "偏通用深度学习与推理基础设施，与 LLM/Agent 关联间接"
+          }
+        ],
+        "overall_comment": "摘要准确反映 OpenCL 跨平台原语库定位；技术目标有 README 支持，但项目自述处早期阶段，与 LLM/Agent 相关性一般。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 5,
+      "total_count": 5,
+      "passed_count": 3
+    }
+  },
+  "errors": []
+}

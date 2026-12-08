@@ -1,0 +1,32 @@
+{
+  "id": "github-20261208-sandai-org-magiattention",
+  "title": "SandAI-org/MagiAttention: MagiAttention 是面向超长上下文与异构掩码训练的分布式注意力库，宣称支持近线性扩展，兼容 Flash-Att",
+  "source": "github-trending",
+  "source_url": "https://github.com/SandAI-org/MagiAttention",
+  "collected_at": "2026-12-08T20:00:07Z",
+  "summary": "MagiAttention 是面向超长上下文与异构掩码训练的分布式注意力库，宣称支持近线性扩展，兼容 Flash-Attention 4 与 DeepEP 通信内核。",
+  "analysis": {
+    "tech_highlights": [
+      "面向超长上下文与异构掩码的分布式注意力实现",
+      "基于 DeepEP 的原生组通信内核，覆盖节点内与节点间通信",
+      "通过 fork 的 Flash-Attention 4 提供 Blackwell 早期支持",
+      "支持分布式可学习 attention sink 机制"
+    ],
+    "relevance_score": 7,
+    "reason": "针对超长上下文训练这一实际痛点提供分布式注意力方案，并给出 H100/B200 基准与近线性扩展声明，对做大模型长上下文训练的开发者有直接参考价值；但项目较新，性能声明尚需独立验证，生态成熟度未知。",
+    "risks": []
+  },
+  "tags": [
+    "distributed-training",
+    "attention",
+    "long-context",
+    "flash-attention",
+    "deepEP",
+    "cuda"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}
