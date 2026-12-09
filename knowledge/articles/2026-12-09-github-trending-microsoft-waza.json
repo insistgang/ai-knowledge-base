@@ -1,0 +1,32 @@
+{
+  "id": "github-20261209-microsoft-waza",
+  "title": "microsoft/waza: 微软开源的 Go CLI 工具，用于以可重复场景、评分器和证据记录来测试与评估 AI agent 工作流、自定义 age",
+  "source": "github-trending",
+  "source_url": "https://github.com/microsoft/waza",
+  "collected_at": "2026-12-09T23:03:53Z",
+  "summary": "微软开源的 Go CLI 工具，用于以可重复场景、评分器和证据记录来测试与评估 AI agent 工作流、自定义 agent 及技能，并支持 CI 集成。",
+  "analysis": {
+    "tech_highlights": [
+      "Go 编写的 CLI，支持仓库、CLI 与 MCP 场景编写",
+      "内置评分器（grader）与证据留存，便于审查评估结果",
+      "支持 CI 回归门禁与离线 harness 快速上手",
+      "提供 assurance profiles 与受控发布策略"
+    ],
+    "relevance_score": 7,
+    "reason": "面向 AI agent 工作流的可重复评测与 CI 集成，对构建 agent 的开发者有直接实用价值；但项目较新、生态与文档成熟度尚待观察，未达改变格局级别。",
+    "risks": []
+  },
+  "tags": [
+    "ai-agents",
+    "evaluation",
+    "cli",
+    "go",
+    "ci",
+    "mcp"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

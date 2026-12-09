@@ -1,0 +1,112 @@
+{
+  "source": "github",
+  "collected_at": "2026-12-09T23:03:53Z",
+  "items": [
+    {
+      "name": "IliasHad/orcah-studio",
+      "url": "https://github.com/IliasHad/orcah-studio",
+      "summary": "Local-first Video Knowledge Base. Index your video library with multi-modal analysis (YOLO, DeepFace, Whisper), search semantically via natural language, Docker-ready.",
+      "stars": 1882,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "computer-vision",
+        "deepface",
+        "face-recognition",
+        "ml",
+        "self-hosted",
+        "video-editing",
+        "video-indexing",
+        "video-processing",
+        "videos"
+      ],
+      "readme_excerpt": "Orcah Studio: Local Video Knowledge Base\nOrcah Studio (formerly Edit Mind ) is a self-hosted video knowledge base. It indexes your videos — including transcription, frame analysis, and multi-model embedding — then lets you search videos or individual scenes with natural language.\nDevelopment Status: Orcah Studio is currently in active development and not yet production-ready . Expect incomplete features and occasional bugs. We welcome contributors to help us reach v1.0 !\nNote on the name: Orcah Studio was previously called Edit Mind. The repository, package names, and some historical material still use the former name while the rename is rolled out.\nSponsors of this project\nShowcase Video\nClick to watch a walkthrough of Orcah Studio's core features.\nWhy Orcah Studio?\nSearch videos by spoken words, objects, faces, etc...\nRuns fully locally , respecting privacy.\nWorks on any computer or server with Docker installed .\nUses AI for rich metadata extraction and semantic search.\nCore Features\nVideo Indexing and Processing: A background service watches for new video files and queues them for AI-powered analysis.\nAI-Powered Video Analysis: Extracts metadata like face recognition, transcript"
+    },
+    {
+      "name": "thu-ml/tianshou",
+      "url": "https://github.com/thu-ml/tianshou",
+      "summary": "An elegant PyTorch deep reinforcement learning library.",
+      "stars": 11072,
+      "language": "Python",
+      "topics": [
+        "a2c",
+        "atari",
+        "bcq",
+        "cql",
+        "ddpg",
+        "double-dqn",
+        "dqn",
+        "drl",
+        "imitation-learning",
+        "mujoco",
+        "npg",
+        "policy-gradient",
+        "ppo",
+        "pytorch",
+        "rl",
+        "sac",
+        "td3",
+        "transferlab",
+        "trpo"
+      ],
+      "readme_excerpt": "[!NOTE]\nTianshou version 2 is here!\nWe have released the new major version of Tianshou on PyPI.\nVersion 2 is a complete overhaul of the software design of the procedural API, in which\nwe establish a clear separation between learning algorithms and policies (via the separate abstractions Algorithm and Policy ).\nwe provide more well-defined, more usable interfaces with extensive documentation of all algorithm and trainer parameters,\nrenaming some parameters to make their names more consistent and intuitive.\nthe class hierarchy is fully revised, establishing a clear separation between on-policy, off-policy and offline algorithms\nat the type level and ensuring that all inheritance relationships are meaningful.\nBecause of the extent of the changes, this version is not backwards compatible with previous versions of Tianshou.\nFor migration information, see the change log.\nTianshou (天授) is a reinforcement learning (RL) library based on pure PyTorch and Gymnasium. Tianshou's main features at a glance are:\n1. Modular low-level interfaces for algorithm developers (RL researchers) that are both flexible, hackable and type-safe.\n1. Convenient high-level interfaces for applications of RL (traini"
+    },
+    {
+      "name": "microsoft/waza",
+      "url": "https://github.com/microsoft/waza",
+      "summary": "CLI for testing and evaluating AI agent workflows, custom agents, and skills with repeatable scenarios, graders, evidence, and CI integration.",
+      "stars": 1534,
+      "language": "Go",
+      "topics": [],
+      "readme_excerpt": "Waza\nA Go CLI for evaluating skills, prompts, agent workflows, and custom agents — author repository, CLI, and MCP scenarios, run graded trials, and inspect the evidence.\n📖 Getting Started / Docs\nThe docs header includes Ask Waza for cited documentation Q&A and pasted\nYAML/error troubleshooting. The panel currently explains that public chat is\nunavailable until the public service is configured. Development\nfixtures are explicitly simulated. A separately launched, authenticated\nloopback-only private preview can test the operator backend without putting its\nFunction key in the browser. See scope, privacy, and integration handoff.\nChoose your path: Concepts and learning order\n→ offline harness Quick Start\n→ authenticated workflow evaluation\n→ CI regression gates.\nMock success checks the harness, not agent quality or live service safety.\nVersion boundary (December 8, 2026): the latest published standalone CLI is\nv0.42.4 (release,\ntag v0.42.4 ). Scenario authoring, preflight, selected-file evidence,\nassurance profiles, controlled release policies, recorded reliability, and the\nopt-in dashboard Lab were introduced in v0.39.0 and remain included.\nInstall the published binary or run waza u"
+    },
+    {
+      "name": "xerrors/Yuxi",
+      "url": "https://github.com/xerrors/Yuxi",
+      "summary": "可私有部署的多租户企业智能体基座：统一 RAG、知识图谱、多智能体、MCP/Skills、沙盒与权限管理。Yuxi = Cloud Agents + Knowledge RAG, Self-hosted knowledge agent platform for RAG, knowledge graphs and multi-agent workflows.",
+      "stars": 7808,
+      "language": "Python",
+      "topics": [
+        "agentic-rag",
+        "ai-agents",
+        "deepagents",
+        "docker",
+        "document-ai",
+        "fastapi",
+        "harness",
+        "kbqa",
+        "kgqa",
+        "knowledge-base",
+        "knowledge-graph",
+        "langgraph",
+        "llms",
+        "mcp",
+        "milvus",
+        "multi-agent",
+        "neo4j",
+        "rag",
+        "self-hosted",
+        "vue"
+      ],
+      "readme_excerpt": "Yuxi 是可私有部署的企业智能体基座。 团队可以把内部资料、常用工具和工作方法配置成专用智能体，由管理员共享给相应的成员或部门。成员使用同一个智能体，各自按权限查资料、核对出处，也可以把调研或分析任务交给它，在项目工作区取回报告、图表和文件。\n看演示视频 · 本地快速启动 · 项目文档 · English\n食品安全合规分析完成后，成员可以在对话中阅读结论，也可以打开右侧的 Markdown 报告和 HTML 合规矩阵。 查看更多功能截图\nYuxi 能做什么\n用企业知识回答问题。 把制度、产品手册或项目资料建成知识库。成员提问后，可以从引用回到原文核对依据。外部助手也能通过知识库 MCP 在授权范围内检索资料。\n把多步任务交付成文件。 智能体可以将任务分给子智能体，调用工具，在隔离沙盒中执行命令。成员可以参与审批，在项目工作区预览、下载或继续使用生成的文件。\n让团队复用自己的智能体。 把工作方法写成 Skills，为智能体选择模型、知识库和工具，再设置共享范围。员工从 Web 工作台使用，已有业务系统通过 Agents API 创建会话、提交任务并读取结果。\n系统架构\n展开精简版：业务应用与基座能力\n快速启动\n请先安装 Docker（含 Compose v2），并获取初始化用的 SiliconFlow API Key。\nWindows PowerShell 用户将 ./scripts/init.sh 换成 .\\scripts\\init.ps1 。\n试用 v0.8.1.beta2 时，将克隆命令中的标签改为 v0.8.1.beta2 。完整安装指南 · 生产部署与隔离\n能力展示\n会话、任务状态与人工审批\n任务运行时可以跟进执行进度。智能体请求审批时，对话里会列出准备执行的命令，供成员确认。\n长任务执行状态\n对话中的命令审批\n知识库、检索测试与 RAG 评估\n自建 Milvus 知识库支持解析、分块、向量与关键词混合检索。管理员还可以从已索引的文档块构建 Neo4j 知识图谱，或用自己的问答集比较检索效果。已有飞书、Dify 或 Notion 资料库可按连接器支持的范围只读接入。\n知识库管理\n文档入库与解析状态\n知识库类型与外部数据源\n检索测试与重排序\nRAG 评估\n问答生成\n多跳问答生成\n评估结果\n文档处理与 OCR · 知识图谱 · 知识库评估\n知识图谱与知识导图\n图谱展示文档中的实体及其关系，知识导图则按目录和主题组织文件。可以分别从关系或文件结构入手探索资料。\n知识图谱浏览\n图谱构建与索引状态\n知识导图\n智能体协作、Skills 与 MCP 工具\n子智能体分别保存会话历史，同一协作树的成员通过项目目录交换文件。长任务执行期间，成员可以查看工具调用、回答问题或处理审批，还可在浏览器中预览生成的 HTML 简报。\n多智能体编排\n智能体配置\n子智能体并行执行"
+    },
+    {
+      "name": "aashish254/ai-image-detection",
+      "url": "https://github.com/aashish254/ai-image-detection",
+      "summary": "🔍 Multi-Modal Forensic Analysis Platform — Detect AI-generated images using frequency-domain math, vision AI & 7 novel detection algorithms",
+      "stars": 77,
+      "language": "TypeScript",
+      "topics": [
+        "ai-detection",
+        "ai-generated-images",
+        "computer-vision",
+        "deep-learning",
+        "forensic-analysis",
+        "frequency-analysis",
+        "image-analysis",
+        "typescript"
+      ],
+      "readme_excerpt": "OriginLayer\nMulti-modal forensic analysis for AI-generated images.\nOriginLayer runs seven independent measurements over one image and issues one report. Three of\nthose measurements are weighted into a verdict — a local classifier, a vision-language read and an\nin-browser frequency analysis — and the report shows each read's own confidence, status and\nlatency next to the others. When the reads disagree, the verdict says so instead of hiding it.\nVersion 2.0.0 · MIT · Next.js 14 App Router + a Python FastAPI model server.\nWhat you get\nA verdict with a band, not a boolean. Five states — AI GENERATED , LIKELY AI , UNCERTAIN ,\nLIKELY REAL , REAL — derived from a calibrated score, plus a trust line that names the spread\nbetween the reads.\nSeven measurements per image. Each one is scored and timed on its own row.\nAttribution, when there is evidence for it. Six generator profiles (DALL-E, Midjourney,\nStable Diffusion, Adobe Firefly, Google Imagen, Flux) and a watermark cascade for SynthID, C2PA\nand Stable Diffusion marks.\nA spatial map. Artifact regions are flagged with coordinates and severity rather than a\nsingle whole-frame number.\nReliability accounting. Disagreement-aware calibration,"
+    }
+  ]
+}

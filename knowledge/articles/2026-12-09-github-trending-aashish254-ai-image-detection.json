@@ -1,0 +1,33 @@
+{
+  "id": "github-20261209-aashish254-ai-image-detection",
+  "title": "aashish254/ai-image-detection: OriginLayer 是一个多模态 AI 生成图像取证平台，结合本地分类器、视觉语言模型和频域分析等七种检测手段，输出",
+  "source": "github-trending",
+  "source_url": "https://github.com/aashish254/ai-image-detection",
+  "collected_at": "2026-12-09T23:03:53Z",
+  "summary": "OriginLayer 是一个多模态 AI 生成图像取证平台，结合本地分类器、视觉语言模型和频域分析等七种检测手段，输出带置信度与分歧说明的判定报告。",
+  "analysis": {
+    "tech_highlights": [
+      "七种独立检测测量并行运行，其中三项加权形成判定，并展示各自置信度、状态与延迟",
+      "五级判定带（AI GENERATED 到 REAL）与分歧感知校准，避免简单布尔输出",
+      "支持六种生成器归因画像及 SynthID、C2PA、Stable Diffusion 水印级联检测",
+      "空间伪影定位，以坐标和严重程度标注可疑区域而非整图单一分数",
+      "Next.js 14 App Router 前端 + Python FastAPI 模型服务架构"
+    ],
+    "relevance_score": 7,
+    "reason": "项目将频域分析、视觉语言模型与分类器结合，提供可解释的多信号取证报告，对 AI 图像检测研究与开发有直接参考价值；但 README 未提供检测准确率等量化评测数据，实际效果需进一步验证。",
+    "risks": []
+  },
+  "tags": [
+    "ai-detection",
+    "image-forensics",
+    "frequency-analysis",
+    "vision-language-model",
+    "typescript",
+    "fastapi"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T23:03:53Z",
+  "budget": {
+    "budget_usd": 0.1,
+    "current_cost_usd": 0.012808,
+    "remaining_usd": 0.087192,
+    "exceeded": false
+  },
+  "runs": [
+    {
+      "calls": 5,
+      "prompt_tokens": 3501,
+      "completion_tokens": 1203,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3501,
+      "total_tokens": 4704,
+      "estimated_cost_usd": 0.00711,
+      "source": "github",
+      "model": "deepseek-flash"
+    },
+    {
+      "calls": 1,
+      "prompt_tokens": 3601,
+      "completion_tokens": 699,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3601,
+      "total_tokens": 4300,
+      "estimated_cost_usd": 0.005698,
+      "source": "workflow",
+      "model": "deepseek-flash"
+    }
+  ],
+  "total": {
+    "calls": 6,
+    "prompt_tokens": 7102,
+    "completion_tokens": 1902,
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 7102,
+    "total_tokens": 9004,
+    "estimated_cost_usd": 0.012808
+  },
+  "calls": [
+    {
+      "source": "github",
+      "item_name": "IliasHad/orcah-studio",
+      "model": "deepseek-flash",
+      "prompt_tokens": 607,
+      "completion_tokens": 213,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 607,
+      "total_tokens": 820,
+      "estimated_cost_usd": 0.001246
+    },
+    {
+      "source": "github",
+      "item_name": "thu-ml/tianshou",
+      "model": "deepseek-flash",
+      "prompt_tokens": 612,
+      "completion_tokens": 231,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 612,
+      "total_tokens": 843,
+      "estimated_cost_usd": 0.001305
+    },
+    {
+      "source": "github",
+      "item_name": "microsoft/waza",
+      "model": "deepseek-flash",
+      "prompt_tokens": 556,
+      "completion_tokens": 210,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 556,
+      "total_tokens": 766,
+      "estimated_cost_usd": 0.001186
+    },
+    {
+      "source": "github",
+      "item_name": "xerrors/Yuxi",
+      "model": "deepseek-flash",
+      "prompt_tokens": 1105,
+      "completion_tokens": 254,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1105,
+      "total_tokens": 1359,
+      "estimated_cost_usd": 0.001867
+    },
+    {
+      "source": "github",
+      "item_name": "aashish254/ai-image-detection",
+      "model": "deepseek-flash",
+      "prompt_tokens": 621,
+      "completion_tokens": 295,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 621,
+      "total_tokens": 916,
+      "estimated_cost_usd": 0.001506
+    },
+    {
+      "source": "workflow",
+      "item_name": "review",
+      "model": "deepseek-flash",
+      "prompt_tokens": 3601,
+      "completion_tokens": 699,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3601,
+      "total_tokens": 4300,
+      "estimated_cost_usd": 0.005698
+    }
+  ]
+}

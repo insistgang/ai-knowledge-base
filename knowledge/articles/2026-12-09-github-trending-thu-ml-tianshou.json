@@ -1,0 +1,31 @@
+{
+  "id": "github-20261209-thu-ml-tianshou",
+  "title": "thu-ml/tianshou: Tianshou 是基于纯 PyTorch 与 Gymnasium 的深度强化学习库，v2 重构了 API，将算法与策略",
+  "source": "github-trending",
+  "source_url": "https://github.com/thu-ml/tianshou",
+  "collected_at": "2026-12-09T23:03:53Z",
+  "summary": "Tianshou 是基于纯 PyTorch 与 Gymnasium 的深度强化学习库，v2 重构了 API，将算法与策略分离，提供模块化底层接口与便捷高层接口。",
+  "analysis": {
+    "tech_highlights": [
+      "v2 将 Algorithm 与 Policy 抽象分离，接口更清晰",
+      "按 on-policy、off-policy、offline 在类型层面划分算法类层级",
+      "覆盖 DQN、PPO、SAC、TD3、CQL、BCQ、模仿学习等大量算法",
+      "纯 PyTorch 实现，底层接口灵活可改，适合算法研究"
+    ],
+    "relevance_score": 8,
+    "reason": "对强化学习开发与研究有直接帮助：算法覆盖广、接口模块化且类型安全，v2 设计更规范；但 v2 不向后兼容，迁移需成本。",
+    "risks": []
+  },
+  "tags": [
+    "reinforcement-learning",
+    "pytorch",
+    "deep-rl",
+    "offline-rl",
+    "library"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}
