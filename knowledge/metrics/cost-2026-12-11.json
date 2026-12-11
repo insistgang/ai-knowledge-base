@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T01:03:40Z",
+  "budget": {
+    "budget_usd": 0.1,
+    "current_cost_usd": 0.011387,
+    "remaining_usd": 0.088613,
+    "exceeded": false
+  },
+  "runs": [
+    {
+      "calls": 5,
+      "prompt_tokens": 2990,
+      "completion_tokens": 1103,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2990,
+      "total_tokens": 4093,
+      "estimated_cost_usd": 0.006299,
+      "source": "github",
+      "model": "deepseek-flash"
+    },
+    {
+      "calls": 1,
+      "prompt_tokens": 2958,
+      "completion_tokens": 710,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2958,
+      "total_tokens": 3668,
+      "estimated_cost_usd": 0.005088,
+      "source": "workflow",
+      "model": "deepseek-flash"
+    }
+  ],
+  "total": {
+    "calls": 6,
+    "prompt_tokens": 5948,
+    "completion_tokens": 1813,
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 5948,
+    "total_tokens": 7761,
+    "estimated_cost_usd": 0.011387
+  },
+  "calls": [
+    {
+      "source": "github",
+      "item_name": "zjmdong/studypal",
+      "model": "deepseek-flash",
+      "prompt_tokens": 694,
+      "completion_tokens": 227,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 694,
+      "total_tokens": 921,
+      "estimated_cost_usd": 0.001375
+    },
+    {
+      "source": "github",
+      "item_name": "google/dopamine",
+      "model": "deepseek-flash",
+      "prompt_tokens": 635,
+      "completion_tokens": 239,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 635,
+      "total_tokens": 874,
+      "estimated_cost_usd": 0.001352
+    },
+    {
+      "source": "github",
+      "item_name": "open-daimax/daimax-appbench",
+      "model": "deepseek-flash",
+      "prompt_tokens": 570,
+      "completion_tokens": 222,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 570,
+      "total_tokens": 792,
+      "estimated_cost_usd": 0.001236
+    },
+    {
+      "source": "github",
+      "item_name": "vitali87/code-graph-rag",
+      "model": "deepseek-flash",
+      "prompt_tokens": 679,
+      "completion_tokens": 227,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 679,
+      "total_tokens": 906,
+      "estimated_cost_usd": 0.00136
+    },
+    {
+      "source": "github",
+      "item_name": "Mysticwarlockbay/ai-telegram-business-bot-n8n-resocket",
+      "model": "deepseek-flash",
+      "prompt_tokens": 412,
+      "completion_tokens": 188,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 412,
+      "total_tokens": 600,
+      "estimated_cost_usd": 0.000976
+    },
+    {
+      "source": "workflow",
+      "item_name": "review",
+      "model": "deepseek-flash",
+      "prompt_tokens": 2958,
+      "completion_tokens": 710,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2958,
+      "total_tokens": 3668,
+      "estimated_cost_usd": 0.005088
+    }
+  ]
+}

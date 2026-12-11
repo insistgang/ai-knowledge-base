@@ -1,0 +1,111 @@
+{
+  "source": "github",
+  "collected_at": "2026-12-11T01:03:40Z",
+  "items": [
+    {
+      "name": "zjmdong/studypal",
+      "url": "https://github.com/zjmdong/studypal",
+      "summary": "👆 Point at a step on paper, ask out loud, get a hint for that step. A nonintrusive multi-modal AI tutor · 会看纸面的无感多模态AI 学习伙伴",
+      "stars": 59,
+      "language": "Rust",
+      "topics": [
+        "ai-tutor",
+        "computer-vision",
+        "deepseek",
+        "edtech",
+        "education",
+        "homework-helper",
+        "llm",
+        "math",
+        "multimodal",
+        "onnxruntime",
+        "opencv",
+        "rust",
+        "speech-recognition",
+        "tauri",
+        "voice-assistant",
+        "wake-word",
+        "windows"
+      ],
+      "readme_excerpt": "Point at the step. Ask out loud. Get a hint for that step.\nA nonintrusive multi-modal AI tutor that looks at the paper you are working on.\nEnglish · 简体中文\nDownload · User guide · Development · Contributing · Report a bug\n✨ Why StudyPal?\nMost AI homework helpers want you to type the whole problem or photograph the page and wait for a full solution. StudyPal works the way a tutor sitting next to you does: you keep writing on paper, point at the line you're stuck on, and ask. It sees what your finger is on, hears the question, and replies with a short spoken hint about that step — not the whole answer.\n☝️ Point-and-ask on real paper\nA webcam finds the sheet, flattens its perspective and tracks your fingertip. Hold a finger on a spot for 1.5 s, the ring turns green, and you can just talk.\n🎙️ Hands-free voice\nSay “小派” or “Hey Pal” — or train your own wake word with five recordings. Wake-word detection and end-of-speech detection run offline on your PC.\n🧮 Math that reads well — and sounds right\nAnswers render with KaTeX, and the speech engine reads fractions, derivatives and formulas the way a teacher would say them.\n🧑‍🏫 Hints, not answer dumps\nThe default tutor prompt nudges the next ste"
+    },
+    {
+      "name": "google/dopamine",
+      "url": "https://github.com/google/dopamine",
+      "summary": "Dopamine is a research framework for fast prototyping of reinforcement learning algorithms. ",
+      "stars": 10942,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "ai",
+        "google",
+        "ml",
+        "rl",
+        "tensorflow"
+      ],
+      "readme_excerpt": "Dopamine\nGetting Started\n[Docs][docs]\n[Baseline Results][baselines]\nChangelist\nNote: Dopamine is currently in (best effort) maintenance mode. We will do\nour best to address issues that come up, but due to lack of bandwidth we can't\nguarantee issues will be resolved promptly. We apologize for this!\nDopamine is a research framework for fast prototyping of reinforcement learning\nalgorithms. It aims to fill the need for a small, easily grokked codebase in\nwhich users can freely experiment with wild ideas (speculative research).\nOur design principles are:\nEasy experimentation : Make it easy for new users to run benchmark\nexperiments.\nFlexible development : Make it easy for new users to try out research ideas.\nCompact and reliable : Provide implementations for a few, battle-tested\nalgorithms.\nReproducible : Facilitate reproducibility in results. In particular, our\nsetup follows the recommendations given by\n[Machado et al. (2018)][machado].\nDopamine supports the following agents, implemented with jax:\nDQN ([Mnih et al., 2015][dqn])\nC51 ([Bellemare et al., 2017][c51])\nRainbow ([Hessel et al., 2018][rainbow])\nIQN ([Dabney et al., 2018][iqn])\nSAC ([Haarnoja et al., 2018][sac])\nPPO ([Schulman"
+    },
+    {
+      "name": "open-daimax/daimax-appbench",
+      "url": "https://github.com/open-daimax/daimax-appbench",
+      "summary": "An automated benchmark platform for AI-generated apps — built-in evaluation rules, standard sample sets, and layered test cases across a multi-dimensional metric system. One pipeline runs build, install, E2E tests, and scoring into a shareable report.",
+      "stars": 448,
+      "language": "HTML",
+      "topics": [],
+      "readme_excerpt": "daimax-appbench\nAn open-source benchmark for AI-generated applications, with fast URL quality checks and a full build, install, E2E testing and scoring pipeline. Built-in rules, sample datasets and layered test cases produce evidence-backed results and shareable reports.\nQuickCheck · Full Evaluation Quick Start · API Reference · Architecture · Contributing · DAIMAX Website\nEnglish 中文\nWhat is daimax-appbench?\ndaimax-appbench is an open-source benchmark platform for AI-generated applications, with two complementary evaluation paths:\nQuickCheck : submit a deployed Web URL to inspect mobile/desktop first screens, quality scores and specific visible issues.\nFull evaluation : supply a requirement sample and an artifact (URL, Android APK, iOS .app , source project or workspace) to run build → install → E2E tests → multi-dimensional scoring → report , validating requirements and test cases.\nModels are configured by the user. Visual models provide evidence-based judgments while code calculates scores, and compatible model services can be substituted.\nFull evaluation, datasets, rules, E2E orchestration and reports are already open source. QuickCheck is the source addition in this update; old"
+    },
+    {
+      "name": "vitali87/code-graph-rag",
+      "url": "https://github.com/vitali87/code-graph-rag",
+      "summary": "The ultimate RAG for your monorepo. Query, understand, and edit multi-language codebases with the power of AI and knowledge graphs",
+      "stars": 5477,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "ast",
+        "claude-code",
+        "code-analysis",
+        "code-understanding",
+        "codebase-search",
+        "developer-tools",
+        "graph-database",
+        "knowledge-graph",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "memgraph",
+        "monorepo",
+        "multi-language",
+        "python",
+        "rag",
+        "retrieval-augmented-generation",
+        "semantic-search",
+        "tree-sitter"
+      ],
+      "readme_excerpt": "<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\nCode-Graph-RAG\nCode-Graph-RAG parses a multi-language codebase with Tree-sitter, sharpened by compiler-grade frontends and runtime traces where available, builds a knowledge graph of its structure in an embedded graph database that needs no server, and lets you query, edit, and optimise that code in plain English. It works across a monorepo of mixed languages under one unified graph schema.\n1. Index: cgr start --update-graph parses a repository into a knowledge graph (sped up)\n2. Ask: cgr start answers questions and edits code, grounded in that graph\nLatest News 🔥\nCode Editor Enhancements : The code editor now includes support for TypeScript, TSX, Go, and Rust dialects for change signatures, along with improvements to handling rename operations, project recording on edits, and resolving various code constructs.\nMCP Improvements : The code analysis tool (MCP) has gained new features such as file lifecycle management, transactional undo, and enhanced scoping of graph statistics.\nSecurity Hardening : Several security measures have been implemented, including hardening edit history paths, restrict"
+    },
+    {
+      "name": "Mysticwarlockbay/ai-telegram-business-bot-n8n-resocket",
+      "url": "https://github.com/Mysticwarlockbay/ai-telegram-business-bot-n8n-resocket",
+      "summary": "Production n8n AI Telegram bot — dual-AI fallback, multi-modal (text/voice/image), lead qualification & self-healing reliability. Case study by AutomateIQ Labs.",
+      "stars": 57,
+      "language": "unknown",
+      "topics": [
+        "character-ai",
+        "crm-integration",
+        "docker",
+        "epistolary",
+        "groq-ai",
+        "interactive-fiction",
+        "interactive-fiction-engine",
+        "lead-qualification",
+        "multi-modal-ai",
+        "n8n-automation",
+        "openrouter",
+        "postgresql",
+        "prompt-injection-protection",
+        "uv",
+        "voice-recognition"
+      ]
+    }
+  ]
+}

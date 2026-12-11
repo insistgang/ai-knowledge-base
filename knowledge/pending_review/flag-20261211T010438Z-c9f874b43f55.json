@@ -1,0 +1,442 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-12-11T01:03:40Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": 5.6,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/Mysticwarlockbay/ai-telegram-business-bot-n8n-resocket",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 4,
+        "relevance": 6,
+        "originality": 5,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "无 README 摘录，双 AI 回退、自愈机制等均无实现细节支撑"
+        },
+        {
+          "field": "formatting",
+          "note": "language 为 unknown，topics 含 character-ai、epistolary 等与描述关联不明的标签"
+        },
+        {
+          "field": "originality",
+          "note": "属案例展示，缺乏可验证的独特技术贡献证据"
+        }
+      ],
+      "overall_comment": "摘要复述了 summary 中的功能点，但 evidence 无 README 细节，技术深度与原创性难以核实；语言未知、主题标签与描述不完全吻合。",
+      "raw": {
+        "name": "Mysticwarlockbay/ai-telegram-business-bot-n8n-resocket",
+        "url": "https://github.com/Mysticwarlockbay/ai-telegram-business-bot-n8n-resocket",
+        "summary": "Production n8n AI Telegram bot — dual-AI fallback, multi-modal (text/voice/image), lead qualification & self-healing reliability. Case study by AutomateIQ Labs.",
+        "stars": 57,
+        "language": "unknown",
+        "topics": [
+          "character-ai",
+          "crm-integration",
+          "docker",
+          "epistolary",
+          "groq-ai",
+          "interactive-fiction",
+          "interactive-fiction-engine",
+          "lead-qualification",
+          "multi-modal-ai",
+          "n8n-automation",
+          "openrouter",
+          "postgresql",
+          "prompt-injection-protection",
+          "uv",
+          "voice-recognition"
+        ]
+      },
+      "analysis": {
+        "summary": "基于 n8n 的 Telegram 商业 AI 机器人案例，支持双 AI 回退、文本/语音/图像多模态、线索资格筛选与自愈可靠性。",
+        "tech_highlights": [
+          "双 AI 回退机制提升可用性",
+          "多模态输入（文本/语音/图像）处理",
+          "n8n 工作流自动化与线索资格筛选",
+          "自愈式可靠性设计与提示注入防护"
+        ],
+        "relevance_score": 6,
+        "reason": "属于 n8n + Telegram 的实用集成案例，对搭建 AI 客服/线索机器人有参考价值，但更偏案例展示而非通用框架，技术深度与影响力有限。",
+        "suggested_tags": [
+          "n8n",
+          "telegram-bot",
+          "multi-modal-ai",
+          "lead-qualification",
+          "automation"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 8.0,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/zjmdong/studypal",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 8,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要称“基于 Rust 和 Tauri”，但 evidence 仅 language 为 Rust，Tauri 未在来源中出现，属分析推断"
+            },
+            {
+              "field": "technical_depth",
+              "note": "未说明所用 LLM/多模态模型及视觉-语音-提示词的具体集成方式"
+            }
+          ],
+          "overall_comment": "摘要准确概括了多模态指认与语音提示的核心交互；技术细节有 README 支持，但 LLM 后端与 Tauri 仅由标签或分析推断，证据不足。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 7.75,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/google/dopamine",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "relevance",
+              "note": "经典 RL 框架，与当前 AI/LLM/Agent 主线关联偏弱"
+            },
+            {
+              "field": "originality",
+              "note": "算法均为已有经典实现，特色主要在紧凑易读与可复现"
+            }
+          ],
+          "overall_comment": "摘要与 README 高度一致，算法清单和 JAX 实现有据；但强化学习与 LLM/Agent 主题相关性中等，且项目处于维护模式。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 7.85,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/open-daimax/daimax-appbench",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "“多维度评分”未列出具体指标维度，证据不足"
+            },
+            {
+              "field": "originality",
+              "note": "项目较新，生态与实测有效性未在来源中体现"
+            }
+          ],
+          "overall_comment": "摘要准确覆盖 QuickCheck 与完整评估两条路径；流水线细节有来源支持，但多维指标具体构成与验证效果缺乏证据。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 8.2,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/vitali87/code-graph-rag",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 8,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要未提及知识图谱与 RAG 结合这一核心定位，略欠完整"
+            },
+            {
+              "field": "technical_depth",
+              "note": "分析称嵌入式图数据库为 Memgraph，但 evidence 仅称 embedded graph database，具体产品名缺乏证据"
+            }
+          ],
+          "overall_comment": "摘要抓住 Tree-sitter 知识图谱与自然语言编辑要点；MCP 与图数据库有来源支持，但“Memgraph”具体名称未在 evidence 中出现。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 5.6,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/Mysticwarlockbay/ai-telegram-business-bot-n8n-resocket",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 4,
+            "relevance": 6,
+            "originality": 5,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "无 README 摘录，双 AI 回退、自愈机制等均无实现细节支撑"
+            },
+            {
+              "field": "formatting",
+              "note": "language 为 unknown，topics 含 character-ai、epistolary 等与描述关联不明的标签"
+            },
+            {
+              "field": "originality",
+              "note": "属案例展示，缺乏可验证的独特技术贡献证据"
+            }
+          ],
+          "overall_comment": "摘要复述了 summary 中的功能点，但 evidence 无 README 细节，技术深度与原创性难以核实；语言未知、主题标签与描述不完全吻合。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 5,
+        "total_count": 5,
+        "passed_count": 4
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-12-11.json",
+    "knowledge/articles/2026-12-11-github-trending-zjmdong-studypal.json",
+    "knowledge/articles/2026-12-11-github-trending-google-dopamine.json",
+    "knowledge/articles/2026-12-11-github-trending-open-daimax-daimax-appbench.json",
+    "knowledge/articles/2026-12-11-github-trending-vitali87-code-graph-rag.json",
+    "knowledge/metrics/cost-2026-12-11.json"
+  ],
+  "flagged_at": "2026-12-11T01:04:38Z",
+  "iteration": 1,
+  "analyses_count": 1,
+  "analyses": [
+    {
+      "summary": "基于 n8n 的 Telegram 商业 AI 机器人案例，支持双 AI 回退、文本/语音/图像多模态、线索资格筛选与自愈可靠性。",
+      "tech_highlights": [
+        "双 AI 回退机制提升可用性",
+        "多模态输入（文本/语音/图像）处理",
+        "n8n 工作流自动化与线索资格筛选",
+        "自愈式可靠性设计与提示注入防护"
+      ],
+      "relevance_score": 6,
+      "reason": "属于 n8n + Telegram 的实用集成案例，对搭建 AI 客服/线索机器人有参考价值，但更偏案例展示而非通用框架，技术深度与影响力有限。",
+      "suggested_tags": [
+        "n8n",
+        "telegram-bot",
+        "multi-modal-ai",
+        "lead-qualification",
+        "automation"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 8.0,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/zjmdong/studypal",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 8,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要称“基于 Rust 和 Tauri”，但 evidence 仅 language 为 Rust，Tauri 未在来源中出现，属分析推断"
+          },
+          {
+            "field": "technical_depth",
+            "note": "未说明所用 LLM/多模态模型及视觉-语音-提示词的具体集成方式"
+          }
+        ],
+        "overall_comment": "摘要准确概括了多模态指认与语音提示的核心交互；技术细节有 README 支持，但 LLM 后端与 Tauri 仅由标签或分析推断，证据不足。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 7.75,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/google/dopamine",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "relevance",
+            "note": "经典 RL 框架，与当前 AI/LLM/Agent 主线关联偏弱"
+          },
+          {
+            "field": "originality",
+            "note": "算法均为已有经典实现，特色主要在紧凑易读与可复现"
+          }
+        ],
+        "overall_comment": "摘要与 README 高度一致，算法清单和 JAX 实现有据；但强化学习与 LLM/Agent 主题相关性中等，且项目处于维护模式。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 7.85,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/open-daimax/daimax-appbench",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "“多维度评分”未列出具体指标维度，证据不足"
+          },
+          {
+            "field": "originality",
+            "note": "项目较新，生态与实测有效性未在来源中体现"
+          }
+        ],
+        "overall_comment": "摘要准确覆盖 QuickCheck 与完整评估两条路径；流水线细节有来源支持，但多维指标具体构成与验证效果缺乏证据。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 8.2,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/vitali87/code-graph-rag",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 8,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要未提及知识图谱与 RAG 结合这一核心定位，略欠完整"
+          },
+          {
+            "field": "technical_depth",
+            "note": "分析称嵌入式图数据库为 Memgraph，但 evidence 仅称 embedded graph database，具体产品名缺乏证据"
+          }
+        ],
+        "overall_comment": "摘要抓住 Tree-sitter 知识图谱与自然语言编辑要点；MCP 与图数据库有来源支持，但“Memgraph”具体名称未在 evidence 中出现。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 5.6,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/Mysticwarlockbay/ai-telegram-business-bot-n8n-resocket",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 4,
+          "relevance": 6,
+          "originality": 5,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "无 README 摘录，双 AI 回退、自愈机制等均无实现细节支撑"
+          },
+          {
+            "field": "formatting",
+            "note": "language 为 unknown，topics 含 character-ai、epistolary 等与描述关联不明的标签"
+          },
+          {
+            "field": "originality",
+            "note": "属案例展示，缺乏可验证的独特技术贡献证据"
+          }
+        ],
+        "overall_comment": "摘要复述了 summary 中的功能点，但 evidence 无 README 细节，技术深度与原创性难以核实；语言未知、主题标签与描述不完全吻合。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 5,
+      "total_count": 5,
+      "passed_count": 4
+    }
+  },
+  "errors": []
+}

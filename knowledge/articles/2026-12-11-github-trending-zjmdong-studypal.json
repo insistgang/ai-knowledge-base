@@ -1,0 +1,32 @@
+{
+  "id": "github-20261211-zjmdong-studypal",
+  "title": "zjmdong/studypal: StudyPal 是一款基于 Rust 和 Tauri 的非侵入式多模态 AI 学习伙伴：摄像头识别纸面并追踪指尖，用户",
+  "source": "github-trending",
+  "source_url": "https://github.com/zjmdong/studypal",
+  "collected_at": "2026-12-11T01:03:40Z",
+  "summary": "StudyPal 是一款基于 Rust 和 Tauri 的非侵入式多模态 AI 学习伙伴：摄像头识别纸面并追踪指尖，用户指住某一步并语音提问，系统给出该步骤的简短语音提示而非完整答案。",
+  "analysis": {
+    "tech_highlights": [
+      "摄像头透视矫正与指尖停留检测，实现纸面指认交互",
+      "离线唤醒词与语音端点检测，支持自定义唤醒词训练",
+      "KaTeX 渲染数学公式，语音按教师口吻朗读分数与导数",
+      "默认提示词引导分步提示而非直接给答案"
+    ],
+    "relevance_score": 7,
+    "reason": "多模态交互（视觉指认+语音+LLM）与 Rust/Tauri 桌面端工程实践对开发者有直接参考价值，但项目定位为教育辅助工具，非通用技术基础设施，影响范围有限。",
+    "risks": []
+  },
+  "tags": [
+    "multimodal",
+    "rust",
+    "tauri",
+    "computer-vision",
+    "speech-recognition",
+    "edtech"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}
