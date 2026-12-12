@@ -1,111 +1,111 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T01:08:25Z",
+  "generated_at": "2026-12-12T23:40:44Z",
   "budget": {
     "budget_usd": 0.1,
-    "current_cost_usd": 0.01052,
-    "remaining_usd": 0.08948,
+    "current_cost_usd": 0.011483,
+    "remaining_usd": 0.088517,
     "exceeded": false
   },
   "runs": [
     {
       "calls": 5,
-      "prompt_tokens": 2869,
-      "completion_tokens": 975,
+      "prompt_tokens": 3035,
+      "completion_tokens": 1169,
       "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 2869,
-      "total_tokens": 3844,
-      "estimated_cost_usd": 0.005794,
+      "prompt_cache_miss_tokens": 3035,
+      "total_tokens": 4204,
+      "estimated_cost_usd": 0.006542,
       "source": "github",
       "model": "deepseek-flash"
     },
     {
       "calls": 1,
-      "prompt_tokens": 2932,
-      "completion_tokens": 598,
+      "prompt_tokens": 3138,
+      "completion_tokens": 601,
       "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 2932,
-      "total_tokens": 3530,
-      "estimated_cost_usd": 0.004726,
+      "prompt_cache_miss_tokens": 3138,
+      "total_tokens": 3739,
+      "estimated_cost_usd": 0.004941,
       "source": "workflow",
       "model": "deepseek-flash"
     }
   ],
   "total": {
     "calls": 6,
-    "prompt_tokens": 5801,
-    "completion_tokens": 1573,
+    "prompt_tokens": 6173,
+    "completion_tokens": 1770,
     "prompt_cache_hit_tokens": 0,
-    "prompt_cache_miss_tokens": 5801,
-    "total_tokens": 7374,
-    "estimated_cost_usd": 0.01052
+    "prompt_cache_miss_tokens": 6173,
+    "total_tokens": 7943,
+    "estimated_cost_usd": 0.011483
   },
   "calls": [
     {
       "source": "github",
-      "item_name": "zi-yue-1129/ai-discord-bot-PigPig",
+      "item_name": "PufferAI/PufferLib",
       "model": "deepseek-flash",
-      "prompt_tokens": 607,
-      "completion_tokens": 183,
+      "prompt_tokens": 416,
+      "completion_tokens": 196,
       "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 607,
-      "total_tokens": 790,
-      "estimated_cost_usd": 0.001156
+      "prompt_cache_miss_tokens": 416,
+      "total_tokens": 612,
+      "estimated_cost_usd": 0.001004
     },
     {
       "source": "github",
-      "item_name": "PWhiddy/PokemonRedExperiments",
+      "item_name": "AI45Lab/OpenART",
       "model": "deepseek-flash",
-      "prompt_tokens": 604,
-      "completion_tokens": 187,
+      "prompt_tokens": 717,
+      "completion_tokens": 255,
       "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 604,
-      "total_tokens": 791,
-      "estimated_cost_usd": 0.001165
+      "prompt_cache_miss_tokens": 717,
+      "total_tokens": 972,
+      "estimated_cost_usd": 0.001482
     },
     {
       "source": "github",
-      "item_name": "responsibleai/ASSERT",
+      "item_name": "yifanfeng97/Hyper-Extract",
       "model": "deepseek-flash",
-      "prompt_tokens": 552,
-      "completion_tokens": 221,
+      "prompt_tokens": 685,
+      "completion_tokens": 264,
       "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 552,
-      "total_tokens": 773,
-      "estimated_cost_usd": 0.001215
+      "prompt_cache_miss_tokens": 685,
+      "total_tokens": 949,
+      "estimated_cost_usd": 0.001477
     },
     {
       "source": "github",
-      "item_name": "ownthink/KnowledgeGraphData",
+      "item_name": "yandexdataschool/Practical_RL",
       "model": "deepseek-flash",
-      "prompt_tokens": 495,
-      "completion_tokens": 194,
+      "prompt_tokens": 615,
+      "completion_tokens": 212,
       "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 495,
-      "total_tokens": 689,
-      "estimated_cost_usd": 0.001077
+      "prompt_cache_miss_tokens": 615,
+      "total_tokens": 827,
+      "estimated_cost_usd": 0.001251
     },
     {
       "source": "github",
-      "item_name": "lucidrains/PaLM-rlhf-pytorch",
+      "item_name": "arklexai/arksim",
       "model": "deepseek-flash",
-      "prompt_tokens": 611,
-      "completion_tokens": 190,
+      "prompt_tokens": 602,
+      "completion_tokens": 242,
       "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 611,
-      "total_tokens": 801,
-      "estimated_cost_usd": 0.001181
+      "prompt_cache_miss_tokens": 602,
+      "total_tokens": 844,
+      "estimated_cost_usd": 0.001328
     },
     {
       "source": "workflow",
       "item_name": "review",
       "model": "deepseek-flash",
-      "prompt_tokens": 2932,
-      "completion_tokens": 598,
+      "prompt_tokens": 3138,
+      "completion_tokens": 601,
       "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 2932,
-      "total_tokens": 3530,
-      "estimated_cost_usd": 0.004726
+      "prompt_cache_miss_tokens": 3138,
+      "total_tokens": 3739,
+      "estimated_cost_usd": 0.004941
     }
   ]
 }

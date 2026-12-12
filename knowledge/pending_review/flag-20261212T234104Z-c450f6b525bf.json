@@ -1,0 +1,512 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-12-12T23:40:44Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": 6.85,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/PufferAI/PufferLib",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 7,
+        "originality": 6,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "“数秒内训练小型超人类模型”为来源宣传声明，摘要未标注其未经核实"
+        },
+        {
+          "field": "technical_depth",
+          "note": "除 C 语言实现与自研算法外，缺少架构、仿真接口等具体技术细节"
+        }
+      ],
+      "overall_comment": "摘要准确概括了 PufferLib 的定位与核心声明，但技术细节主要来自 README 宣传语，性能声明缺乏可核实数据。",
+      "raw": {
+        "name": "PufferAI/PufferLib",
+        "url": "https://github.com/PufferAI/PufferLib",
+        "summary": "Puffing up reinforcement learning",
+        "stars": 7118,
+        "language": "C",
+        "topics": [
+          "reinforcement-learning"
+        ],
+        "readme_excerpt": "PufferLib is a fast and sane reinforcement learning library that can train tiny, super-human models in seconds. The included learning algorithm, hyperparameter tuning, and simulation methods are the product of our own research. All our tools are free and open source. Need a high performance environment for your application? We build them professionally and offer training + extended support. Contact jsuarez🐡puffer🐡ai.\nAll of our documentation is hosted at puffer.ai. @jsuarez5341 on Discord for support. Post there before opening issues. We're always looking for new contributors!\nStar to puff up the project!\n<a href=\""
+      },
+      "analysis": {
+        "summary": "PufferLib 是一个以 C 语言实现的高性能强化学习库，宣称可在数秒内训练出小型超人类模型，并包含自研的学习算法、超参数调优与仿真方法。",
+        "tech_highlights": [
+          "以 C 语言实现，强调训练速度与高性能仿真",
+          "内置自研学习算法与超参数调优",
+          "宣称可在数秒内训练小型超人类模型（该性能声明未在摘录中提供可核实数据）"
+        ],
+        "relevance_score": 7,
+        "reason": "对强化学习开发与研究有直接潜在帮助，且强调性能与易用性；但摘录信息有限，核心性能声明缺乏可验证细节，故未给更高分。",
+        "suggested_tags": [
+          "reinforcement-learning",
+          "c",
+          "high-performance",
+          "simulation",
+          "hyperparameter-tuning"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": 6.85,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/yandexdataschool/Practical_RL",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 7,
+        "originality": 5,
+        "formatting": 8
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "证据未列出具体算法或实验内容，技术细节有限"
+        },
+        {
+          "field": "originality",
+          "note": "属公开课程材料，非新工具或新方法"
+        }
+      ],
+      "overall_comment": "摘要准确概括课程性质与运行方式，作为教学资源实用，但技术深度与原创性受限于课程定位。",
+      "raw": {
+        "name": "yandexdataschool/Practical_RL",
+        "url": "https://github.com/yandexdataschool/Practical_RL",
+        "summary": "A course in reinforcement learning in the wild",
+        "stars": 6631,
+        "language": "Jupyter Notebook",
+        "topics": [
+          "course-materials",
+          "deep-learning",
+          "deep-reinforcement-learning",
+          "git-course",
+          "hacktoberfest",
+          "keras",
+          "mooc",
+          "pytorch",
+          "pytorch-tutorials",
+          "reinforcement-learning",
+          "tensorflow"
+        ],
+        "readme_excerpt": "Practical RL\nAn open course on reinforcement learning in the wild.\nTaught on-campus at HSE and YSDA and maintained to be friendly to online students (both english and russian).\nManifesto:\nOptimize for the curious. For all the materials that aren’t covered in detail there are links to more information and related materials (D.Silver/Sutton/blogs/whatever). Assignments will have bonus sections if you want to dig deeper.\nPracticality first. Everything essential to solving reinforcement learning problems is worth mentioning. We won't shun away from covering tricks and heuristics. For every major idea there should be a lab that makes you to “feel” it on a practical problem.\nGit-course. Know a way to make the course better? Noticed a typo in a formula? Found a useful link? Made the code more readable? Made a version for alternative framework? You're awesome! Pull-request it!\nCourse info\nFAQ: About the course, Technical issues thread, Lecture Slides, Online Student Survival Guide\nAnonymous feedback form.\nVirtual course environment:\nGoogle Colab - set open -> github -> yandexdataschool/pracical rl -> {branch name} and select any notebook you want.\nInstalling dependencies on your local mach"
+      },
+      "analysis": {
+        "summary": "Yandex 数据学院与 HSE 开设的强化学习实战公开课，含 Jupyter Notebook 实验与讲义，支持 Colab 在线运行，中英俄多语受众。",
+        "tech_highlights": [
+          "以 Jupyter Notebook 为主的实战型 RL 课程，每个核心概念配实验",
+          "支持 Google Colab 直接打开分支中的 notebook 运行",
+          "覆盖 PyTorch、TensorFlow、Keras 多框架，并接受社区 PR 贡献",
+          "配套讲义幻灯片、FAQ 与在线学生指南"
+        ],
+        "relevance_score": 7,
+        "reason": "结构完整、可动手实践的强化学习课程材料，对入门与教学有直接帮助；但属于教学资源而非工具或框架，不构成技术格局层面的改变。",
+        "suggested_tags": [
+          "reinforcement-learning",
+          "course-materials",
+          "jupyter-notebook",
+          "pytorch",
+          "education"
+        ],
+        "audience": [
+          "developer",
+          "researcher",
+          "student"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 6.85,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/PufferAI/PufferLib",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "“数秒内训练小型超人类模型”为来源宣传声明，摘要未标注其未经核实"
+            },
+            {
+              "field": "technical_depth",
+              "note": "除 C 语言实现与自研算法外，缺少架构、仿真接口等具体技术细节"
+            }
+          ],
+          "overall_comment": "摘要准确概括了 PufferLib 的定位与核心声明，但技术细节主要来自 README 宣传语，性能声明缺乏可核实数据。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 8.7,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/AI45Lab/OpenART",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 9,
+            "relevance": 9,
+            "originality": 8,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及 85.0% 严格 ASR 等关键量化结果，可酌情补充"
+            },
+            {
+              "field": "formatting",
+              "note": "标签与受众清晰，但未体现与 OpenRT 的姊妹关系"
+            }
+          ],
+          "overall_comment": "摘要与证据高度一致，任务规模、工具数量、攻击面与支持运行时等细节具体，智能体安全相关性极强。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 7.25,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/yifanfeng97/Hyper-Extract",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "超图、时空抽取的具体算法或实现细节在证据中缺失"
+            },
+            {
+              "field": "originality",
+              "note": "主要为现有 LLM 信息抽取流程的封装整合，未见方法层面突破"
+            }
+          ],
+          "overall_comment": "摘要准确描述工具功能与多提供商支持，属工程整合型工具，创新性有限但实用。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 6.85,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/yandexdataschool/Practical_RL",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 5,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据未列出具体算法或实验内容，技术细节有限"
+            },
+            {
+              "field": "originality",
+              "note": "属公开课程材料，非新工具或新方法"
+            }
+          ],
+          "overall_comment": "摘要准确概括课程性质与运行方式，作为教学资源实用，但技术深度与原创性受限于课程定位。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.6,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/arklexai/arksim",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "评估指标的具体计算方式与报告结构在证据中未展开"
+            },
+            {
+              "field": "summary",
+              "note": "未说明项目成熟度或验证情况，证据亦未提供"
+            }
+          ],
+          "overall_comment": "摘要准确反映多轮合成用户评测机制与指标，针对单轮测试盲区，对 agent 开发者有实用价值。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 5,
+        "total_count": 5,
+        "passed_count": 3
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-12-12.json",
+    "knowledge/articles/2026-12-12-github-trending-ai45lab-openart.json",
+    "knowledge/articles/2026-12-12-github-trending-yifanfeng97-hyper-extract.json",
+    "knowledge/articles/2026-12-12-github-trending-arklexai-arksim.json",
+    "knowledge/metrics/cost-2026-12-12.json"
+  ],
+  "flagged_at": "2026-12-12T23:41:04Z",
+  "iteration": 1,
+  "analyses_count": 2,
+  "analyses": [
+    {
+      "summary": "PufferLib 是一个以 C 语言实现的高性能强化学习库，宣称可在数秒内训练出小型超人类模型，并包含自研的学习算法、超参数调优与仿真方法。",
+      "tech_highlights": [
+        "以 C 语言实现，强调训练速度与高性能仿真",
+        "内置自研学习算法与超参数调优",
+        "宣称可在数秒内训练小型超人类模型（该性能声明未在摘录中提供可核实数据）"
+      ],
+      "relevance_score": 7,
+      "reason": "对强化学习开发与研究有直接潜在帮助，且强调性能与易用性；但摘录信息有限，核心性能声明缺乏可验证细节，故未给更高分。",
+      "suggested_tags": [
+        "reinforcement-learning",
+        "c",
+        "high-performance",
+        "simulation",
+        "hyperparameter-tuning"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "Yandex 数据学院与 HSE 开设的强化学习实战公开课，含 Jupyter Notebook 实验与讲义，支持 Colab 在线运行，中英俄多语受众。",
+      "tech_highlights": [
+        "以 Jupyter Notebook 为主的实战型 RL 课程，每个核心概念配实验",
+        "支持 Google Colab 直接打开分支中的 notebook 运行",
+        "覆盖 PyTorch、TensorFlow、Keras 多框架，并接受社区 PR 贡献",
+        "配套讲义幻灯片、FAQ 与在线学生指南"
+      ],
+      "relevance_score": 7,
+      "reason": "结构完整、可动手实践的强化学习课程材料，对入门与教学有直接帮助；但属于教学资源而非工具或框架，不构成技术格局层面的改变。",
+      "suggested_tags": [
+        "reinforcement-learning",
+        "course-materials",
+        "jupyter-notebook",
+        "pytorch",
+        "education"
+      ],
+      "audience": [
+        "developer",
+        "researcher",
+        "student"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 6.85,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/PufferAI/PufferLib",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "“数秒内训练小型超人类模型”为来源宣传声明，摘要未标注其未经核实"
+          },
+          {
+            "field": "technical_depth",
+            "note": "除 C 语言实现与自研算法外，缺少架构、仿真接口等具体技术细节"
+          }
+        ],
+        "overall_comment": "摘要准确概括了 PufferLib 的定位与核心声明，但技术细节主要来自 README 宣传语，性能声明缺乏可核实数据。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 8.7,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/AI45Lab/OpenART",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 9,
+          "relevance": 9,
+          "originality": 8,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及 85.0% 严格 ASR 等关键量化结果，可酌情补充"
+          },
+          {
+            "field": "formatting",
+            "note": "标签与受众清晰，但未体现与 OpenRT 的姊妹关系"
+          }
+        ],
+        "overall_comment": "摘要与证据高度一致，任务规模、工具数量、攻击面与支持运行时等细节具体，智能体安全相关性极强。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 7.25,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/yifanfeng97/Hyper-Extract",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "超图、时空抽取的具体算法或实现细节在证据中缺失"
+          },
+          {
+            "field": "originality",
+            "note": "主要为现有 LLM 信息抽取流程的封装整合，未见方法层面突破"
+          }
+        ],
+        "overall_comment": "摘要准确描述工具功能与多提供商支持，属工程整合型工具，创新性有限但实用。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 6.85,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/yandexdataschool/Practical_RL",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 5,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据未列出具体算法或实验内容，技术细节有限"
+          },
+          {
+            "field": "originality",
+            "note": "属公开课程材料，非新工具或新方法"
+          }
+        ],
+        "overall_comment": "摘要准确概括课程性质与运行方式，作为教学资源实用，但技术深度与原创性受限于课程定位。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.6,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/arklexai/arksim",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "评估指标的具体计算方式与报告结构在证据中未展开"
+          },
+          {
+            "field": "summary",
+            "note": "未说明项目成熟度或验证情况，证据亦未提供"
+          }
+        ],
+        "overall_comment": "摘要准确反映多轮合成用户评测机制与指标，针对单轮测试盲区，对 agent 开发者有实用价值。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 5,
+      "total_count": 5,
+      "passed_count": 3
+    }
+  },
+  "errors": []
+}

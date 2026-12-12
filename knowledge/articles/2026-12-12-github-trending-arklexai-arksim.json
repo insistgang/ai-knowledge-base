@@ -1,0 +1,32 @@
+{
+  "id": "github-20261212-arklexai-arksim",
+  "title": "arklexai/arksim: ArkSim 用 LLM 生成合成用户，与 AI agent 进行多轮对话模拟，并按 helpfulness、faith",
+  "source": "github-trending",
+  "source_url": "https://github.com/arklexai/arksim",
+  "collected_at": "2026-12-12T23:40:44Z",
+  "summary": "ArkSim 用 LLM 生成合成用户，与 AI agent 进行多轮对话模拟，并按 helpfulness、faithfulness、目标完成度等指标逐轮评估，生成交互式报告以定位失败点。",
+  "analysis": {
+    "tech_highlights": [
+      "LLM 驱动的合成用户具备不同画像、目标和知识水平，可进行多轮对话",
+      "逐轮评估 helpfulness、faithfulness、goal completion 等指标",
+      "支持本地 agent、HTTP/chat completions 及 A2A 类型 agent",
+      "可通过 pip 扩展 Anthropic、Google 作为评估 LLM",
+      "输出交互式报告，定位 agent 失败位置与原因"
+    ],
+    "relevance_score": 7,
+    "reason": "针对多轮对话 agent 的评测与模拟测试，填补单轮测试盲区，对 agent 开发者有直接实用价值；但项目成熟度与效果未在给定信息中充分验证。",
+    "risks": []
+  },
+  "tags": [
+    "agent-evaluation",
+    "conversation-simulation",
+    "llm-testing",
+    "synthetic-users",
+    "multi-turn"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

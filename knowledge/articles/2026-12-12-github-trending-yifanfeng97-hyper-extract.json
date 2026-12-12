@@ -1,0 +1,32 @@
+{
+  "id": "github-20261212-yifanfeng97-hyper-extract",
+  "title": "yifanfeng97/Hyper-Extract: Hyper-Extract 是一个 Python CLI 工具，利用 LLM 将 PDF、Word 等非结构化文档抽取为",
+  "source": "github-trending",
+  "source_url": "https://github.com/yifanfeng97/Hyper-Extract",
+  "collected_at": "2026-12-12T23:40:44Z",
+  "summary": "Hyper-Extract 是一个 Python CLI 工具，利用 LLM 将 PDF、Word 等非结构化文档抽取为列表、图、超图、时空等 9 种结构化知识，支持多模型提供商与可视化查询。",
+  "analysis": {
+    "tech_highlights": [
+      "一条命令完成文档到结构化知识的抽取，支持 9 种知识结构（含图、超图、时空）",
+      "支持 OpenAI、Anthropic、Gemini、百炼、DeepSeek、本地 vLLM 等多种 LLM/嵌入提供商",
+      "支持 PDF、Word、PPT、Excel、HTML、EPUB 等丰富文档格式的摄取",
+      "提供 CLI 与 Python API 两种使用方式，并支持查询与可视化"
+    ],
+    "relevance_score": 7,
+    "reason": "面向 RAG 与知识图谱构建的实用抽取工具，多提供商与多结构支持降低了使用门槛，对开发者有直接帮助；但属于现有 LLM 信息抽取流程的工程整合，未见改变技术格局的突破性方法。",
+    "risks": []
+  },
+  "tags": [
+    "knowledge-graph",
+    "hypergraph",
+    "information-extraction",
+    "llm",
+    "rag",
+    "cli"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "github-20261212-ai45lab-openart",
+  "title": "AI45Lab/OpenART: OpenART 是面向工具调用型 AI 智能体的开源红队评测框架，提供 Docker 运行时、10,150 个长程任务与",
+  "source": "github-trending",
+  "source_url": "https://github.com/AI45Lab/OpenART",
+  "collected_at": "2026-12-12T23:40:44Z",
+  "summary": "OpenART 是面向工具调用型 AI 智能体的开源红队评测框架，提供 Docker 运行时、10,150 个长程任务与 63,697 个工具，用于测试状态投毒、权限提升等安全风险。",
+  "analysis": {
+    "tech_highlights": [
+      "Docker 原生运行时，支持长程、状态可变的智能体环境",
+      "公开 10,150 个任务、50 个领域、63,697 个物化工具的大规模基准",
+      "覆盖多步状态投毒、权限提升、工具使用漏洞等攻击面",
+      "支持 OpenCode、Claude Code、Codex 等多种智能体运行时",
+      "与 OpenRT 同源，聚焦智能体而非单轮多模态 LLM"
+    ],
+    "relevance_score": 8,
+    "reason": "为智能体安全与红队研究提供可执行的大规模基准和工具链，对开发者和研究者有直接帮助；但项目较新，实际效果与社区验证尚不确定。",
+    "risks": []
+  },
+  "tags": [
+    "agent-safety",
+    "red-teaming",
+    "benchmark",
+    "llm-security",
+    "tool-use"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}
