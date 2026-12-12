@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T01:08:25Z",
+  "budget": {
+    "budget_usd": 0.1,
+    "current_cost_usd": 0.01052,
+    "remaining_usd": 0.08948,
+    "exceeded": false
+  },
+  "runs": [
+    {
+      "calls": 5,
+      "prompt_tokens": 2869,
+      "completion_tokens": 975,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2869,
+      "total_tokens": 3844,
+      "estimated_cost_usd": 0.005794,
+      "source": "github",
+      "model": "deepseek-flash"
+    },
+    {
+      "calls": 1,
+      "prompt_tokens": 2932,
+      "completion_tokens": 598,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2932,
+      "total_tokens": 3530,
+      "estimated_cost_usd": 0.004726,
+      "source": "workflow",
+      "model": "deepseek-flash"
+    }
+  ],
+  "total": {
+    "calls": 6,
+    "prompt_tokens": 5801,
+    "completion_tokens": 1573,
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 5801,
+    "total_tokens": 7374,
+    "estimated_cost_usd": 0.01052
+  },
+  "calls": [
+    {
+      "source": "github",
+      "item_name": "zi-yue-1129/ai-discord-bot-PigPig",
+      "model": "deepseek-flash",
+      "prompt_tokens": 607,
+      "completion_tokens": 183,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 607,
+      "total_tokens": 790,
+      "estimated_cost_usd": 0.001156
+    },
+    {
+      "source": "github",
+      "item_name": "PWhiddy/PokemonRedExperiments",
+      "model": "deepseek-flash",
+      "prompt_tokens": 604,
+      "completion_tokens": 187,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 604,
+      "total_tokens": 791,
+      "estimated_cost_usd": 0.001165
+    },
+    {
+      "source": "github",
+      "item_name": "responsibleai/ASSERT",
+      "model": "deepseek-flash",
+      "prompt_tokens": 552,
+      "completion_tokens": 221,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 552,
+      "total_tokens": 773,
+      "estimated_cost_usd": 0.001215
+    },
+    {
+      "source": "github",
+      "item_name": "ownthink/KnowledgeGraphData",
+      "model": "deepseek-flash",
+      "prompt_tokens": 495,
+      "completion_tokens": 194,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 495,
+      "total_tokens": 689,
+      "estimated_cost_usd": 0.001077
+    },
+    {
+      "source": "github",
+      "item_name": "lucidrains/PaLM-rlhf-pytorch",
+      "model": "deepseek-flash",
+      "prompt_tokens": 611,
+      "completion_tokens": 190,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 611,
+      "total_tokens": 801,
+      "estimated_cost_usd": 0.001181
+    },
+    {
+      "source": "workflow",
+      "item_name": "review",
+      "model": "deepseek-flash",
+      "prompt_tokens": 2932,
+      "completion_tokens": 598,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2932,
+      "total_tokens": 3530,
+      "estimated_cost_usd": 0.004726
+    }
+  ]
+}

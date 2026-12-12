@@ -1,0 +1,31 @@
+{
+  "id": "github-20261212-responsibleai-assert",
+  "title": "responsibleai/ASSERT: ASSERT 是一个需求驱动的 AI 智能体与 LLM 应用评测框架，可将自然语言规格转化为可执行测试用例，支持多轮对话",
+  "source": "github-trending",
+  "source_url": "https://github.com/responsibleai/ASSERT",
+  "collected_at": "2026-12-12T01:08:25Z",
+  "summary": "ASSERT 是一个需求驱动的 AI 智能体与 LLM 应用评测框架，可将自然语言规格转化为可执行测试用例，支持多轮对话、LLM 裁判打分与本地化产物。",
+  "analysis": {
+    "tech_highlights": [
+      "从自然语言规格自动派生行为类别并生成单轮/多轮测试用例",
+      "框架无关，可对接托管模型、可调用封装及 OTel 追踪的智能体",
+      "内置行为预设库，覆盖安全、偏见/公平等维度",
+      "本地优先（local-first）的评测产物，便于审查与回归测试"
+    ],
+    "relevance_score": 7,
+    "reason": "面向 LLM 应用评测的实用工具，规格驱动与追踪感知设计对开发者构建回归测试有直接帮助，但尚属细分领域工具，未达改变格局程度。",
+    "risks": []
+  },
+  "tags": [
+    "llm-evaluation",
+    "ai-agents",
+    "testing",
+    "llm-judge",
+    "opentelemetry"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

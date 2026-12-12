@@ -1,0 +1,669 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-12-12T01:08:25Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": 6.9,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/zi-yue-1129/ai-discord-bot-PigPig",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 8,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "仅罗列功能，未说明所用 LLM、VQA 或语义检索的具体实现方式"
+        },
+        {
+          "field": "originality",
+          "note": "属应用层集成，功能组合常见，新颖性有限"
+        }
+      ],
+      "overall_comment": "摘要准确概括了多模态 LLM Discord 机器人的核心功能，但技术细节多来自 README 功能列表，缺乏实现层面的证据。",
+      "raw": {
+        "name": "zi-yue-1129/ai-discord-bot-PigPig",
+        "url": "https://github.com/zi-yue-1129/ai-discord-bot-PigPig",
+        "summary": "A discord bot based on multi-modal LLM that interacts with discord through natural language",
+        "stars": 52,
+        "language": "Python",
+        "topics": [
+          "artificial-intelligence",
+          "discord",
+          "discord-bot",
+          "large-language-models",
+          "python"
+        ],
+        "readme_excerpt": "PigPig: Advanced Multi-modal LLM Discord Bot\nEnglish 繁體中文\n<a href=\"\nIntroduction\nPigPig is a powerful, multi-modal Discord bot powered by Large Language Models (LLMs). It's designed to interact with users through natural language, combining advanced AI capabilities with practical, fun features to enrich any Discord community.\nInvite PigPig to your server!\n📄 Legal Documents\nTo ensure user rights and service transparency, please refer to the following documents:\nTerms of Service : TERMS OF SERVICE.md\nPrivacy Policy : PRIVACY POLICY.md\nSupport Email : james911129@gmail.com\nSupport Server :\n🌟 Key Features\n🧠 AI-Powered Conversations : Utilizes advanced LLMs for natural language understanding and generation.\n🖼️ Multi-modal Capabilities : Supports visual question answering (VQA) and AI image generation.\n🎵 Music Playback : Plays music from YouTube, SoundCloud and Spotify links with seeking, audio effects (nightcore, 8D, karaoke ...), synced lyrics, personal and server playlists, a DJ role with vote skipping, 24/7 mode and a song request channel.\n🧠 Intelligent Channel Memory : Permanently stores and intelligently retrieves conversation history with semantic search to provide enhanced contex"
+      },
+      "analysis": {
+        "summary": "PigPig 是基于多模态大语言模型的 Discord 机器人，支持自然语言对话、视觉问答、AI 生图及音乐播放等功能。",
+        "tech_highlights": [
+          "多模态 LLM 对话与视觉问答（VQA）",
+          "AI 图像生成",
+          "带语义检索的频道记忆，可持久化对话历史",
+          "集成 YouTube、SoundCloud、Spotify 的音乐播放与音效"
+        ],
+        "relevance_score": 6,
+        "reason": "项目将多模态 LLM 与 Discord 机器人工程结合，功能较完整，但属于应用层集成，技术新颖性有限，对开发聊天机器人有参考价值。",
+        "suggested_tags": [
+          "discord-bot",
+          "multimodal-llm",
+          "python",
+          "vqa",
+          "image-generation"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": 6.65,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/PWhiddy/PokemonRedExperiments",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 6,
+        "originality": 6,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "未说明 RL 算法、状态/动作空间或训练框架细节"
+        },
+        {
+          "field": "relevance",
+          "note": "游戏 AI 强化学习，与 LLM/Agent 主题关联较弱"
+        }
+      ],
+      "overall_comment": "摘要覆盖训练脚本、预训练模型与广播可视化，但强化学习算法、奖励设计等关键技术细节在证据中缺失。",
+      "raw": {
+        "name": "PWhiddy/PokemonRedExperiments",
+        "url": "https://github.com/PWhiddy/PokemonRedExperiments",
+        "summary": "Playing Pokemon Red with Reinforcement Learning",
+        "stars": 7949,
+        "language": "Jupyter Notebook",
+        "topics": [],
+        "readme_excerpt": "Train RL agents to play Pokemon Red\nNew 10-19-24! Updated & Simplified V2 Training Script - See V2 below\nNew 1-29-24! - Multiplayer Live Training Broadcast 🎦 🔴 View Here\nStream your training session to a shared global game map using the Broadcast Wrapper\nSee how in Training Broadcast section\nWatch the Video on Youtube!\n<a href=\"\n<a href=\"\nJoin the discord server\nRunning the Pretrained Model Interactively 🎮\n🐍 Python 3.10+ is recommended. Other versions may work but have not been tested.\nYou also need to install ffmpeg and have it available in the command line.\nWindows Setup\nRefer to this Windows Setup Guide\nFor AMD GPUs\nFollow this guide to install pytorch with ROCm support\nLinux / MacOS\nV2 is now recommended over the original version. You may follow all steps below but replace baselines with v2 .\n1. Copy your legally obtained Pokemon Red ROM into the base directory. You can find this using google, it should be 1MB. Rename it to PokemonRed.gb if it is not already. The sha1 sum should be ea9bcae617fdf159b045185467ae58b2e4a48b9a , which you can verify by running shasum PokemonRed.gb .\n2. Move into the baselines/ directory:\nIt may be necessary in some cases to separately install the SD"
+      },
+      "analysis": {
+        "summary": "该项目用强化学习训练 AI 玩《宝可梦红》，提供 V2 简化训练脚本、预训练模型交互运行、多人实时训练广播与全局地图可视化。",
+        "tech_highlights": [
+          "基于强化学习训练 AI 通关《宝可梦红》",
+          "V2 简化训练脚本与预训练模型",
+          "Broadcast Wrapper 支持多人实时训练广播与全局地图可视化"
+        ],
+        "relevance_score": 7,
+        "reason": "将强化学习应用于复杂游戏环境，工程完整（训练脚本、预训练模型、可视化广播），对 RL 学习者和游戏 AI 研究者有直接参考价值，但属应用示例而非通用框架。",
+        "suggested_tags": [
+          "reinforcement-learning",
+          "game-ai",
+          "pokemon",
+          "python",
+          "pytorch"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": 5.65,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/ownthink/KnowledgeGraphData",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 4,
+        "relevance": 5,
+        "originality": 5,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "仅提供 CSV 格式与 Python 读取示例，无构建或处理技术细节"
+        },
+        {
+          "field": "relevance",
+          "note": "知识图谱数据集，与 LLM/Agent 直接关联较弱"
+        },
+        {
+          "field": "formatting",
+          "note": "下载依赖网盘与公众号回复，可获取性受限"
+        }
+      ],
+      "overall_comment": "摘要准确描述数据集规模与格式，但属数据资源而非 AI/LLM 技术项目，技术深度有限。",
+      "raw": {
+        "name": "ownthink/KnowledgeGraphData",
+        "url": "https://github.com/ownthink/KnowledgeGraphData",
+        "summary": "史上最大规模1.4亿中文知识图谱开源下载",
+        "stars": 5231,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "史上最大规模1.4亿中文知识图谱开源下载\n知识就是力量，知识图谱是人工智能新时代的产物，简单地说知识图谱就是通过关联关系将知识组成网状的结构，然后我们的人工智能可以通过这个图谱来认识其代表的这一个现实事件，这个事件可以是现实，也可以是虚构的。\n知识图谱可以应用于机器人问答系统，知识推荐等等，下图为知识图谱在机器人上的应用。\n本次ownthink开源了史上最大规模的中文知识图谱，数据是以（实体、属性、值），（实体、关系、实体）混合的形式组织，数据格式采用csv格式，下载链接见文末。\n解压后查看知识图谱规模：\n查看知识图谱数据：\n使用python进行读取测试：\n运行以上脚本输出结果：\n数据下载方式：\n关注思知机器人回复【数据下载】获取下载链接\n百度网盘（链接: 提取码: 3hpp ）注：解压密码是："
+      },
+      "analysis": {
+        "summary": "思知（ownthink）开源的中文知识图谱数据集，约1.4亿条三元组，以CSV格式提供实体-属性-值及实体-关系-实体数据，可用于问答、推荐等场景。",
+        "tech_highlights": [
+          "约1.4亿条中文知识图谱三元组规模",
+          "CSV格式，含实体-属性-值和实体-关系-实体混合结构",
+          "提供Python读取示例"
+        ],
+        "relevance_score": 7,
+        "reason": "大规模中文知识图谱数据对知识图谱构建、问答系统和NLP研究有直接帮助，但项目本身是数据集而非技术框架，且下载依赖网盘和公众号回复，可获取性受限。",
+        "suggested_tags": [
+          "knowledge-graph",
+          "chinese-nlp",
+          "dataset",
+          "triples",
+          "question-answering"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": 6.9,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/lucidrains/PaLM-rlhf-pytorch",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 8,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "奖励模型与 PPO 流程仅有骨架，缺少具体超参或训练细节"
+        },
+        {
+          "field": "originality",
+          "note": "作者自述后续可能被更简单方案取代，创新性有限"
+        }
+      ],
+      "overall_comment": "摘要如实反映 WIP 状态与无训练模型的事实，RLHF 流程有参考价值但落地性弱。",
+      "raw": {
+        "name": "lucidrains/PaLM-rlhf-pytorch",
+        "url": "https://github.com/lucidrains/PaLM-rlhf-pytorch",
+        "summary": "Implementation of RLHF (Reinforcement Learning with Human Feedback) on top of the PaLM architecture. Basically ChatGPT but with PaLM",
+        "stars": 7860,
+        "language": "Python",
+        "topics": [
+          "artificial-intelligence",
+          "attention-mechanisms",
+          "deep-learning",
+          "human-feedback",
+          "reinforcement-learning",
+          "transformers"
+        ],
+        "readme_excerpt": "PaLM + RLHF - Pytorch (wip)\nImplementation of RLHF (Reinforcement Learning with Human Feedback) on top of the PaLM architecture. Maybe I'll add retrieval functionality too, à la <a href=\"\nPotential successor: - all the code in this repo becomes binary cross entropy loss, < 5 loc. So much for Reward models and PPO\nFAQ\nDoes this contain a model for inference?\nThere is no trained model. This is just the ship and overall map. We still need millions of dollars of compute + data to sail to the correct point in high dimensional parameter space. Even then, you need professional sailors (like Robin Rombach of Stable Diffusion fame) to actually guide the ship through turbulent times to that point.\nCommunity\nfor large language models for many months prior to the release of ChatGPT.\nis also working on an\nAppreciation\n<a href=\" for the generous sponsorship to work on cutting edge artificial intelligence research\nand , and the former also for their <a href=\" library\n<a href=\" and <a href=\" for the code review and finding bugs\nfrom Pytorch 2.0\nbycloud for his educational video for Reasoning with Exploration\nInstall\nUsage\nFirst train PaLM , like any other autoregressive transformer\nThen train your"
+      },
+      "analysis": {
+        "summary": "基于 PaLM 架构的 RLHF（人类反馈强化学习）PyTorch 实现，作者自述为 WIP 且无训练模型，仅提供代码骨架与流程示意。",
+        "tech_highlights": [
+          "PaLM 架构与 RLHF 流程结合的参考实现",
+          "包含奖励模型与 PPO 训练流程的代码骨架",
+          "作者注明无预训练模型，需自行训练 PaLM 与奖励模型"
+        ],
+        "relevance_score": 6,
+        "reason": "对理解 RLHF 工程流程有参考价值，但项目为 WIP、无可用模型，且作者自述后续思路可能被更简单方案取代，短期直接落地价值有限。",
+        "suggested_tags": [
+          "rlhf",
+          "palm",
+          "reinforcement-learning",
+          "pytorch",
+          "llm"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 6.9,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/zi-yue-1129/ai-discord-bot-PigPig",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "仅罗列功能，未说明所用 LLM、VQA 或语义检索的具体实现方式"
+            },
+            {
+              "field": "originality",
+              "note": "属应用层集成，功能组合常见，新颖性有限"
+            }
+          ],
+          "overall_comment": "摘要准确概括了多模态 LLM Discord 机器人的核心功能，但技术细节多来自 README 功能列表，缺乏实现层面的证据。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 6.65,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/PWhiddy/PokemonRedExperiments",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 6,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "未说明 RL 算法、状态/动作空间或训练框架细节"
+            },
+            {
+              "field": "relevance",
+              "note": "游戏 AI 强化学习，与 LLM/Agent 主题关联较弱"
+            }
+          ],
+          "overall_comment": "摘要覆盖训练脚本、预训练模型与广播可视化，但强化学习算法、奖励设计等关键技术细节在证据中缺失。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 8.05,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/responsibleai/ASSERT",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "LLM 裁判评分机制与 OTel 追踪集成的具体实现未在证据中展开"
+            }
+          ],
+          "overall_comment": "摘要准确反映规格驱动评测流程，技术要点清晰，与 LLM 应用评测高度相关。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 5.65,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/ownthink/KnowledgeGraphData",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 4,
+            "relevance": 5,
+            "originality": 5,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "仅提供 CSV 格式与 Python 读取示例，无构建或处理技术细节"
+            },
+            {
+              "field": "relevance",
+              "note": "知识图谱数据集，与 LLM/Agent 直接关联较弱"
+            },
+            {
+              "field": "formatting",
+              "note": "下载依赖网盘与公众号回复，可获取性受限"
+            }
+          ],
+          "overall_comment": "摘要准确描述数据集规模与格式，但属数据资源而非 AI/LLM 技术项目，技术深度有限。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 6.9,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/lucidrains/PaLM-rlhf-pytorch",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "奖励模型与 PPO 流程仅有骨架，缺少具体超参或训练细节"
+            },
+            {
+              "field": "originality",
+              "note": "作者自述后续可能被更简单方案取代，创新性有限"
+            }
+          ],
+          "overall_comment": "摘要如实反映 WIP 状态与无训练模型的事实，RLHF 流程有参考价值但落地性弱。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 5,
+        "total_count": 5,
+        "passed_count": 1
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-12-12.json",
+    "knowledge/articles/2026-12-12-github-trending-responsibleai-assert.json",
+    "knowledge/metrics/cost-2026-12-12.json"
+  ],
+  "flagged_at": "2026-12-12T01:08:46Z",
+  "iteration": 1,
+  "analyses_count": 4,
+  "analyses": [
+    {
+      "summary": "PigPig 是基于多模态大语言模型的 Discord 机器人，支持自然语言对话、视觉问答、AI 生图及音乐播放等功能。",
+      "tech_highlights": [
+        "多模态 LLM 对话与视觉问答（VQA）",
+        "AI 图像生成",
+        "带语义检索的频道记忆，可持久化对话历史",
+        "集成 YouTube、SoundCloud、Spotify 的音乐播放与音效"
+      ],
+      "relevance_score": 6,
+      "reason": "项目将多模态 LLM 与 Discord 机器人工程结合，功能较完整，但属于应用层集成，技术新颖性有限，对开发聊天机器人有参考价值。",
+      "suggested_tags": [
+        "discord-bot",
+        "multimodal-llm",
+        "python",
+        "vqa",
+        "image-generation"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "该项目用强化学习训练 AI 玩《宝可梦红》，提供 V2 简化训练脚本、预训练模型交互运行、多人实时训练广播与全局地图可视化。",
+      "tech_highlights": [
+        "基于强化学习训练 AI 通关《宝可梦红》",
+        "V2 简化训练脚本与预训练模型",
+        "Broadcast Wrapper 支持多人实时训练广播与全局地图可视化"
+      ],
+      "relevance_score": 7,
+      "reason": "将强化学习应用于复杂游戏环境，工程完整（训练脚本、预训练模型、可视化广播），对 RL 学习者和游戏 AI 研究者有直接参考价值，但属应用示例而非通用框架。",
+      "suggested_tags": [
+        "reinforcement-learning",
+        "game-ai",
+        "pokemon",
+        "python",
+        "pytorch"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "思知（ownthink）开源的中文知识图谱数据集，约1.4亿条三元组，以CSV格式提供实体-属性-值及实体-关系-实体数据，可用于问答、推荐等场景。",
+      "tech_highlights": [
+        "约1.4亿条中文知识图谱三元组规模",
+        "CSV格式，含实体-属性-值和实体-关系-实体混合结构",
+        "提供Python读取示例"
+      ],
+      "relevance_score": 7,
+      "reason": "大规模中文知识图谱数据对知识图谱构建、问答系统和NLP研究有直接帮助，但项目本身是数据集而非技术框架，且下载依赖网盘和公众号回复，可获取性受限。",
+      "suggested_tags": [
+        "knowledge-graph",
+        "chinese-nlp",
+        "dataset",
+        "triples",
+        "question-answering"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "基于 PaLM 架构的 RLHF（人类反馈强化学习）PyTorch 实现，作者自述为 WIP 且无训练模型，仅提供代码骨架与流程示意。",
+      "tech_highlights": [
+        "PaLM 架构与 RLHF 流程结合的参考实现",
+        "包含奖励模型与 PPO 训练流程的代码骨架",
+        "作者注明无预训练模型，需自行训练 PaLM 与奖励模型"
+      ],
+      "relevance_score": 6,
+      "reason": "对理解 RLHF 工程流程有参考价值，但项目为 WIP、无可用模型，且作者自述后续思路可能被更简单方案取代，短期直接落地价值有限。",
+      "suggested_tags": [
+        "rlhf",
+        "palm",
+        "reinforcement-learning",
+        "pytorch",
+        "llm"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 6.9,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/zi-yue-1129/ai-discord-bot-PigPig",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "仅罗列功能，未说明所用 LLM、VQA 或语义检索的具体实现方式"
+          },
+          {
+            "field": "originality",
+            "note": "属应用层集成，功能组合常见，新颖性有限"
+          }
+        ],
+        "overall_comment": "摘要准确概括了多模态 LLM Discord 机器人的核心功能，但技术细节多来自 README 功能列表，缺乏实现层面的证据。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 6.65,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/PWhiddy/PokemonRedExperiments",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 6,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "未说明 RL 算法、状态/动作空间或训练框架细节"
+          },
+          {
+            "field": "relevance",
+            "note": "游戏 AI 强化学习，与 LLM/Agent 主题关联较弱"
+          }
+        ],
+        "overall_comment": "摘要覆盖训练脚本、预训练模型与广播可视化，但强化学习算法、奖励设计等关键技术细节在证据中缺失。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 8.05,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/responsibleai/ASSERT",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "LLM 裁判评分机制与 OTel 追踪集成的具体实现未在证据中展开"
+          }
+        ],
+        "overall_comment": "摘要准确反映规格驱动评测流程，技术要点清晰，与 LLM 应用评测高度相关。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 5.65,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/ownthink/KnowledgeGraphData",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 4,
+          "relevance": 5,
+          "originality": 5,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "仅提供 CSV 格式与 Python 读取示例，无构建或处理技术细节"
+          },
+          {
+            "field": "relevance",
+            "note": "知识图谱数据集，与 LLM/Agent 直接关联较弱"
+          },
+          {
+            "field": "formatting",
+            "note": "下载依赖网盘与公众号回复，可获取性受限"
+          }
+        ],
+        "overall_comment": "摘要准确描述数据集规模与格式，但属数据资源而非 AI/LLM 技术项目，技术深度有限。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 6.9,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/lucidrains/PaLM-rlhf-pytorch",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "奖励模型与 PPO 流程仅有骨架，缺少具体超参或训练细节"
+          },
+          {
+            "field": "originality",
+            "note": "作者自述后续可能被更简单方案取代，创新性有限"
+          }
+        ],
+        "overall_comment": "摘要如实反映 WIP 状态与无训练模型的事实，RLHF 流程有参考价值但落地性弱。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 5,
+      "total_count": 5,
+      "passed_count": 1
+    }
+  },
+  "errors": []
+}
