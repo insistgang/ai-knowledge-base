@@ -19,7 +19,7 @@
 **🎯 项目亮点**
 - 🤖 **5 Agent 角色**：Router / Collector / Analyzer / Organizer / Supervisor
 - 🔄 **9 节点 LangGraph 工作流**：plan → collect → analyze → review → revise → organize → supervise → save → human_flag
-- 📊 **123 个本地测试**：全部通过，付费模型评估默认隔离
+- 📊 **本地回归测试**：覆盖流水线与知识查询，付费模型评估默认隔离
 - 🔌 **MCP Server**：JSON-RPC 2.0，3 工具（search_articles/get_article/knowledge_stats）
 - 📈 **可视化 Dashboard**：GitHub Pages 部署
 - 🚀 **V4 产品原型**：Telegram Bot + 知识检索 + Skill 路由
@@ -105,7 +105,7 @@ ai-knowledge-base/
 │   ├── v4-langgraph-workflow-acceptance.md
 │   ├── v5-collection-quality-acceptance.md
 │   └── v6-production-integrity.md
-├── tests/                      # 测试套件 (123 tests)
+├── tests/                      # 本地回归测试套件
 │   ├── test_model_client.py
 │   ├── test_workflow_state.py
 │   ├── test_workflow_nodes.py
@@ -127,6 +127,20 @@ ai-knowledge-base/
 └── README.md
 ```
 
+## 30 秒离线体验
+
+只需 Python 3.10+，无需安装依赖或配置 API Key。以下命令只读取仓库内的历史文章，不采集、不调用模型、不写文件：
+
+```bash
+git clone https://github.com/insistgang/ai-knowledge-base.git
+cd ai-knowledge-base
+python3 browse.py                         # 去重后的知识库统计
+python3 browse.py --search "agent" --limit 3
+python3 browse.py --article <上一步返回的id>
+```
+
+输出为 JSON，检索包含标题、摘要和标签。无匹配时返回空 `items`；不存在的文章 ID 退出码为 1，参数错误为 2。历史文章中的评分与状态代表采集时记录，不代表本次重新验证。
+
 ## 快速开始
 
 ```bash
@@ -144,7 +158,7 @@ cp .env.example .env
 # 3. 运行生产 LangGraph 流水线
 python -m pipeline.workflow_runner --sources github --limit 5
 
-# 4. 无文件写入演练
+# 4. 无文件写入演练（仍会联网并调用模型，可能产生费用）
 python -m pipeline.workflow_runner --sources github --limit 3 --dry-run
 
 # 5. MCP 知识库查询
