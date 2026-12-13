@@ -1,0 +1,31 @@
+{
+  "id": "github-20261213-rllm-org-rllm",
+  "title": "rllm-org/rllm: rLLM 是开源 LLM 智能体强化学习训练框架，支持多种 CLI harness、沙箱与训练后端，内置 60+ 基准，",
+  "source": "github-trending",
+  "source_url": "https://github.com/rllm-org/rllm",
+  "collected_at": "2026-12-13T23:28:38Z",
+  "summary": "rLLM 是开源 LLM 智能体强化学习训练框架，支持多种 CLI harness、沙箱与训练后端，内置 60+ 基准，统一评测与训练流程。",
+  "analysis": {
+    "tech_highlights": [
+      "同一智能体代码同时驱动评测与训练，支持 @rllm.rollout 包装自定义 agent",
+      "可插拔训练后端：verl（多 GPU 分布式）、tinker（单机）、fireworks，单 flag 切换",
+      "多沙箱支持（Docker、Daytona、Modal、本地）并带快照与预热池加速 rollout",
+      "集成 60+ 基准（Terminal-Bench 2.0、SWE-bench、AIME、GPQA 等）与多种 RL 方法（GRPO、REINFORCE、RLOO、SFT、on-policy distillation）"
+    ],
+    "relevance_score": 8,
+    "reason": "面向 LLM 智能体 RL 训练的基础设施，统一 harness、沙箱与后端接口，对做 agentic RL 的开发者和研究者有直接帮助；但属于工程框架而非范式级突破。",
+    "risks": []
+  },
+  "tags": [
+    "reinforcement-learning",
+    "llm-agents",
+    "agent-framework",
+    "distributed-training",
+    "benchmark"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

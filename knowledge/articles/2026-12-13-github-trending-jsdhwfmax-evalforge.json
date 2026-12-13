@@ -1,0 +1,32 @@
+{
+  "id": "github-20261213-jsdhwfmax-evalforge",
+  "title": "jsdhwfmax/EvalForge: EvalForge 是一个 Python 工具，将 promptfoo、Ragas、DeepEval 等 AI 评估结果",
+  "source": "github-trending",
+  "source_url": "https://github.com/jsdhwfmax/EvalForge",
+  "collected_at": "2026-12-13T23:28:38Z",
+  "summary": "EvalForge 是一个 Python 工具，将 promptfoo、Ragas、DeepEval 等 AI 评估结果统一导入，按版本化策略执行回归门禁，并输出 JSON、JUnit、SARIF、Markdown 报告，便于在 CI 中审查 RAG 与 AI 助手的发布证据。",
+  "analysis": {
+    "tech_highlights": [
+      "评估器中立：兼容 promptfoo、Ragas、DeepEval 等异构结果格式",
+      "将 AI 评估结果映射为 CI 原生格式（JUnit、SARIF），便于现有流水线消费",
+      "版本化策略门禁，支持基线回归对比",
+      "离线运行，仅两个直接依赖，无需托管账号"
+    ],
+    "relevance_score": 7,
+    "reason": "填补 AI 评估与 CI 质量门禁之间的互操作空白，对构建 RAG/LLM 应用的团队有直接工程价值；但项目处于 v0.6.0 alpha，README 自述仍在寻求独立验证的下游采用，生态影响力和成熟度尚有限，因此未达 8 分以上。",
+    "risks": []
+  },
+  "tags": [
+    "llm-evaluation",
+    "ci-cd",
+    "rag",
+    "quality-gates",
+    "sarif",
+    "mlops"
+  ],
+  "audience": [
+    "developer",
+    "mlops-engineer"
+  ],
+  "status": "reviewed"
+}

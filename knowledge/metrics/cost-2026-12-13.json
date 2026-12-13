@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T23:28:38Z",
+  "budget": {
+    "budget_usd": 0.1,
+    "current_cost_usd": 0.011597,
+    "remaining_usd": 0.088403,
+    "exceeded": false
+  },
+  "runs": [
+    {
+      "calls": 5,
+      "prompt_tokens": 3117,
+      "completion_tokens": 1255,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3117,
+      "total_tokens": 4372,
+      "estimated_cost_usd": 0.006882,
+      "source": "github",
+      "model": "deepseek-flash"
+    },
+    {
+      "calls": 1,
+      "prompt_tokens": 3338,
+      "completion_tokens": 459,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3338,
+      "total_tokens": 3797,
+      "estimated_cost_usd": 0.004715,
+      "source": "workflow",
+      "model": "deepseek-flash"
+    }
+  ],
+  "total": {
+    "calls": 6,
+    "prompt_tokens": 6455,
+    "completion_tokens": 1714,
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 6455,
+    "total_tokens": 8169,
+    "estimated_cost_usd": 0.011597
+  },
+  "calls": [
+    {
+      "source": "github",
+      "item_name": "rllm-org/rllm",
+      "model": "deepseek-flash",
+      "prompt_tokens": 685,
+      "completion_tokens": 314,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 685,
+      "total_tokens": 999,
+      "estimated_cost_usd": 0.001627
+    },
+    {
+      "source": "github",
+      "item_name": "tugkanboz/awesome-ai-testing",
+      "model": "deepseek-flash",
+      "prompt_tokens": 637,
+      "completion_tokens": 177,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 637,
+      "total_tokens": 814,
+      "estimated_cost_usd": 0.001168
+    },
+    {
+      "source": "github",
+      "item_name": "OSU-NLP-Group/HippoRAG",
+      "model": "deepseek-flash",
+      "prompt_tokens": 610,
+      "completion_tokens": 224,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 610,
+      "total_tokens": 834,
+      "estimated_cost_usd": 0.001282
+    },
+    {
+      "source": "github",
+      "item_name": "RLinf/RLinf",
+      "model": "deepseek-flash",
+      "prompt_tokens": 597,
+      "completion_tokens": 258,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 597,
+      "total_tokens": 855,
+      "estimated_cost_usd": 0.001371
+    },
+    {
+      "source": "github",
+      "item_name": "jsdhwfmax/EvalForge",
+      "model": "deepseek-flash",
+      "prompt_tokens": 588,
+      "completion_tokens": 282,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 588,
+      "total_tokens": 870,
+      "estimated_cost_usd": 0.001434
+    },
+    {
+      "source": "workflow",
+      "item_name": "review",
+      "model": "deepseek-flash",
+      "prompt_tokens": 3338,
+      "completion_tokens": 459,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3338,
+      "total_tokens": 3797,
+      "estimated_cost_usd": 0.004715
+    }
+  ]
+}

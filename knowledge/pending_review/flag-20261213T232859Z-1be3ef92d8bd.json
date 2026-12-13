@@ -1,0 +1,362 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-12-13T23:28:38Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": 5.85,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/tugkanboz/awesome-ai-testing",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 4,
+        "relevance": 6,
+        "originality": 4,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "仅为工具列表分类，无实现或方法细节，技术深度受来源限制"
+        }
+      ],
+      "overall_comment": "摘要准确描述 awesome 列表内容，但缺乏具体技术细节，属资源汇编，原创性有限；受众标注合理。",
+      "raw": {
+        "name": "tugkanboz/awesome-ai-testing",
+        "url": "https://github.com/tugkanboz/awesome-ai-testing",
+        "summary": "A curated list of AI-powered testing tools, frameworks, and resources for QA engineers. From test generation to self-healing automation, MCP-based testing, LLM evaluation, and more.",
+        "stars": 223,
+        "language": "unknown",
+        "topics": [
+          "ai-test-automation",
+          "ai-testing",
+          "awesome",
+          "awesome-list",
+          "llm-testing",
+          "mcp-testing",
+          "qa",
+          "software-testing",
+          "test-automation",
+          "test-generation"
+        ],
+        "readme_excerpt": "Awesome AI Testing\nA curated list of AI-powered testing tools, frameworks, and resources for QA engineers.\nAI is reshaping software testing. This list collects tools, platforms, and resources that use AI or LLMs to generate tests, heal broken locators, triage failures, write assertions in natural language, and more. Both open source and commercial offerings are included, marked with badges so you can filter by what fits your stack.\nContents\nLegend\nTest Generation\nMCP-Based Testing\nSelf-Healing Test Frameworks\nAI-Powered E2E Platforms\nMobile AI Testing\nVisual AI Testing\nNatural Language Test Authoring\nLLM-as-Judge Evaluation\nTest Analytics and Triage\nCode Coverage with AI\nAI Test Data Generation\nMock and Service Virtualization\nPerformance Testing with AI\nAI for Accessibility Testing\nAPI Testing with AI\nLLM and AI System Testing\nBrowser Automation for AI Agents\nArticles and Talks\nCourses and Tutorials\nNewsletters and Communities\nBenchmarks and Datasets\nRelated Awesome Lists\nLegend\n🆓 Open source\n💰 Commercial\n🆓💰 Open core (free tier or open source with paid features)\nTest Generation\nTools that generate test cases from code, requirements, or user behavior using AI.\nQodo-Cover 🆓 - AI-pow"
+      },
+      "analysis": {
+        "summary": "面向 QA 工程师的 AI 测试工具精选列表，涵盖测试生成、自愈定位、MCP 测试、LLM 评估等，开源与商业工具均标注。",
+        "tech_highlights": [
+          "按测试场景分类整理 AI 测试工具与资源",
+          "覆盖 MCP 测试、LLM-as-Judge、自愈测试等新兴方向",
+          "用徽章区分开源、商业与开放核心工具"
+        ],
+        "relevance_score": 6,
+        "reason": "属于 awesome 资源列表，无代码实现，对 QA 选型有参考价值，但短期直接技术帮助有限。",
+        "suggested_tags": [
+          "awesome-list",
+          "ai-testing",
+          "qa",
+          "test-automation",
+          "llm-evaluation"
+        ],
+        "audience": [
+          "developer",
+          "qa-engineer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 8.3,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/rllm-org/rllm",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [],
+          "overall_comment": "摘要准确覆盖框架定位与核心能力，技术细节有 README 支撑，AI/Agent 相关性高；特色主要在工程整合而非范式创新。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 5.85,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/tugkanboz/awesome-ai-testing",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 4,
+            "relevance": 6,
+            "originality": 4,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "仅为工具列表分类，无实现或方法细节，技术深度受来源限制"
+            }
+          ],
+          "overall_comment": "摘要准确描述 awesome 列表内容，但缺乏具体技术细节，属资源汇编，原创性有限；受众标注合理。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 8.45,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/OSU-NLP-Group/HippoRAG",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 8,
+            "formatting": 8
+          },
+          "issues": [],
+          "overall_comment": "摘要准确概括 HippoRAG 的记忆启发式 RAG 与知识图谱+PageRank 方法，有 NeurIPS 论文支撑，相关性与原创性突出。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 7.3,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/RLinf/RLinf",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "98.0% LIBERO-Spatial 等性能数字仅来自 README，无法独立核实"
+            }
+          ],
+          "overall_comment": "摘要与定位清晰，技术点有 README 支撑；但性能数字无法独立核实，生态成熟度不明，原创性一般。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.65,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/jsdhwfmax/EvalForge",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 7,
+            "relevance": 7,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "originality",
+              "note": "README 自述仍在寻求独立验证的下游采用，生态验证不足"
+            }
+          ],
+          "overall_comment": "摘要准确描述评估结果互操作与 CI 门禁定位，技术细节有来源支撑；项目处 alpha 阶段，成熟度与影响力有限。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 5,
+        "total_count": 5,
+        "passed_count": 4
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-12-13.json",
+    "knowledge/articles/2026-12-13-github-trending-rllm-org-rllm.json",
+    "knowledge/articles/2026-12-13-github-trending-osu-nlp-group-hipporag.json",
+    "knowledge/articles/2026-12-13-github-trending-rlinf-rlinf.json",
+    "knowledge/articles/2026-12-13-github-trending-jsdhwfmax-evalforge.json",
+    "knowledge/metrics/cost-2026-12-13.json"
+  ],
+  "flagged_at": "2026-12-13T23:28:59Z",
+  "iteration": 1,
+  "analyses_count": 1,
+  "analyses": [
+    {
+      "summary": "面向 QA 工程师的 AI 测试工具精选列表，涵盖测试生成、自愈定位、MCP 测试、LLM 评估等，开源与商业工具均标注。",
+      "tech_highlights": [
+        "按测试场景分类整理 AI 测试工具与资源",
+        "覆盖 MCP 测试、LLM-as-Judge、自愈测试等新兴方向",
+        "用徽章区分开源、商业与开放核心工具"
+      ],
+      "relevance_score": 6,
+      "reason": "属于 awesome 资源列表，无代码实现，对 QA 选型有参考价值，但短期直接技术帮助有限。",
+      "suggested_tags": [
+        "awesome-list",
+        "ai-testing",
+        "qa",
+        "test-automation",
+        "llm-evaluation"
+      ],
+      "audience": [
+        "developer",
+        "qa-engineer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 8.3,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/rllm-org/rllm",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [],
+        "overall_comment": "摘要准确覆盖框架定位与核心能力，技术细节有 README 支撑，AI/Agent 相关性高；特色主要在工程整合而非范式创新。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 5.85,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/tugkanboz/awesome-ai-testing",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 4,
+          "relevance": 6,
+          "originality": 4,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "仅为工具列表分类，无实现或方法细节，技术深度受来源限制"
+          }
+        ],
+        "overall_comment": "摘要准确描述 awesome 列表内容，但缺乏具体技术细节，属资源汇编，原创性有限；受众标注合理。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 8.45,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/OSU-NLP-Group/HippoRAG",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 8,
+          "formatting": 8
+        },
+        "issues": [],
+        "overall_comment": "摘要准确概括 HippoRAG 的记忆启发式 RAG 与知识图谱+PageRank 方法，有 NeurIPS 论文支撑，相关性与原创性突出。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 7.3,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/RLinf/RLinf",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "98.0% LIBERO-Spatial 等性能数字仅来自 README，无法独立核实"
+          }
+        ],
+        "overall_comment": "摘要与定位清晰，技术点有 README 支撑；但性能数字无法独立核实，生态成熟度不明，原创性一般。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.65,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/jsdhwfmax/EvalForge",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 7,
+          "relevance": 7,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "originality",
+            "note": "README 自述仍在寻求独立验证的下游采用，生态验证不足"
+          }
+        ],
+        "overall_comment": "摘要准确描述评估结果互操作与 CI 门禁定位，技术细节有来源支撑；项目处 alpha 阶段，成熟度与影响力有限。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 5,
+      "total_count": 5,
+      "passed_count": 4
+    }
+  },
+  "errors": []
+}

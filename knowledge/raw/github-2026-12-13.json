@@ -1,0 +1,95 @@
+{
+  "source": "github",
+  "collected_at": "2026-12-13T23:28:38Z",
+  "items": [
+    {
+      "name": "rllm-org/rllm",
+      "url": "https://github.com/rllm-org/rllm",
+      "summary": "Democratizing Reinforcement Learning for LLMs",
+      "stars": 5944,
+      "language": "Python",
+      "topics": [
+        "agent-framework",
+        "agentic-workflow",
+        "coding-agent",
+        "distributed-training",
+        "llm-reasoning",
+        "llm-training",
+        "machine-learning",
+        "ml-infrastructure",
+        "ml-platform",
+        "reinforcement-learning",
+        "search-agent",
+        "swe-agent",
+        "tinker",
+        "verl"
+      ],
+      "readme_excerpt": "Agentic RL on any harness, with any backend, on any benchmark.\nrLLM is an open-source framework for training language agents with reinforcement learning. Bring any harness, run it in any sandbox, and switch training backends with one flag — the same agent code drives both eval and training.\nCore features\nAny harness. 10+ CLI harnesses (Claude Code, Codex, Terminus-2, mini-swe-agent, opencode, ...) plus Harbor-compatible task dirs. Or wrap your own agent — LangGraph, OpenAI Agents SDK, openai.OpenAI — with @rllm.rollout .\nAny sandbox. Docker, Daytona, Modal, or local — with snapshot + warm-pool acceleration to keep rollouts cheap at training-scale.\nMultiple training backends, one API. verl (distributed multi-GPU), tinker (single-machine), fireworks (Fireworks platform). Switch with one flag.\n60+ integrated benchmarks. Math, code, MCQ, QA, search, VLM, translation, agentic — Terminal-Bench 2.0, SWE-bench, SkillsBench, AIME, MATH-500, GPQA, and more. rllm eval auto-pulls and runs.\nMultiple training methods. GRPO, REINFORCE, RLOO, SFT, on-policy distillation, and more.\nBattle-tested. State-of-the-art open-source results (DeepScaleR-1.5B, DeepCoder-14B, DeepSWE-32B, FinQA-4B). Adopted b"
+    },
+    {
+      "name": "tugkanboz/awesome-ai-testing",
+      "url": "https://github.com/tugkanboz/awesome-ai-testing",
+      "summary": "A curated list of AI-powered testing tools, frameworks, and resources for QA engineers. From test generation to self-healing automation, MCP-based testing, LLM evaluation, and more.",
+      "stars": 223,
+      "language": "unknown",
+      "topics": [
+        "ai-test-automation",
+        "ai-testing",
+        "awesome",
+        "awesome-list",
+        "llm-testing",
+        "mcp-testing",
+        "qa",
+        "software-testing",
+        "test-automation",
+        "test-generation"
+      ],
+      "readme_excerpt": "Awesome AI Testing\nA curated list of AI-powered testing tools, frameworks, and resources for QA engineers.\nAI is reshaping software testing. This list collects tools, platforms, and resources that use AI or LLMs to generate tests, heal broken locators, triage failures, write assertions in natural language, and more. Both open source and commercial offerings are included, marked with badges so you can filter by what fits your stack.\nContents\nLegend\nTest Generation\nMCP-Based Testing\nSelf-Healing Test Frameworks\nAI-Powered E2E Platforms\nMobile AI Testing\nVisual AI Testing\nNatural Language Test Authoring\nLLM-as-Judge Evaluation\nTest Analytics and Triage\nCode Coverage with AI\nAI Test Data Generation\nMock and Service Virtualization\nPerformance Testing with AI\nAI for Accessibility Testing\nAPI Testing with AI\nLLM and AI System Testing\nBrowser Automation for AI Agents\nArticles and Talks\nCourses and Tutorials\nNewsletters and Communities\nBenchmarks and Datasets\nRelated Awesome Lists\nLegend\n🆓 Open source\n💰 Commercial\n🆓💰 Open core (free tier or open source with paid features)\nTest Generation\nTools that generate test cases from code, requirements, or user behavior using AI.\nQodo-Cover 🆓 - AI-pow"
+    },
+    {
+      "name": "OSU-NLP-Group/HippoRAG",
+      "url": "https://github.com/OSU-NLP-Group/HippoRAG",
+      "summary": "[NeurIPS'24] HippoRAG is a novel RAG framework inspired by human long-term memory that enables LLMs to continuously integrate knowledge across external documents. RAG + Knowledge Graphs + Personalized PageRank.",
+      "stars": 4184,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "HippoRAG 2: From RAG to Memory\nHippoRAG 2 is a memory framework for LLMs that recognizes and uses connections in new knowledge, mirroring a key function of human long-term memory.\nOur experiments show that HippoRAG 2 improves associativity (multi-hop retrieval) and sense-making (the process of integrating large and complex contexts) in even the most advanced RAG systems, without sacrificing their performance on simpler tasks.\nLike its predecessor, HippoRAG 2 remains cost and latency efficient in online processes, while using significantly fewer resources for offline indexing compared to other graph-based solutions such as GraphRAG, RAPTOR, and LightRAG.\nFigure 1: Evaluation of continual learning capabilities across three key dimensions: factual memory (NaturalQuestions, PopQA), sense-making (NarrativeQA), and associativity (MuSiQue, 2Wiki, HotpotQA, and LV-Eval). HippoRAG 2 surpasses other methods across all\ncategories, bringing it one step closer to true long-term memory.\nFigure 2: HippoRAG 2 methodology.\nPapers\nHippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models [NeurIPS '24].\nFrom RAG to Memory: Non-Parametric Continual Learning for Large Language Mod"
+    },
+    {
+      "name": "RLinf/RLinf",
+      "url": "https://github.com/RLinf/RLinf",
+      "summary": "RLinf: Reinforcement Learning Infrastructure for Embodied and Agentic AI",
+      "stars": 5831,
+      "language": "Python",
+      "topics": [
+        "agentic-ai",
+        "embodied-ai",
+        "reinforcement-learning",
+        "rl-infra",
+        "rlinf",
+        "vla-rl"
+      ],
+      "readme_excerpt": "RLinf: Reinforcement Learning Infrastructure for Embodied and Agentic AI\nRLinf is a flexible and scalable open-source RL infrastructure designed for Embodied and Agentic AI. The 'inf' in RLinf stands for Infrastructure , highlighting its role as a robust backbone for next-generation training. It also stands for Infinite , symbolizing the system’s support for open-ended learning, continuous generalization, and limitless possibilities in intelligence development.\nQuick Start\nInstall the lightweight rlinf-cli launcher once, then use rlinf to create environments (pass --venv to keep multiple stacks side by side) and launch runs (prebuilt images are on Docker Hub):\nThat launches ManiSkill3 PPO MLP training on one GPU — rlinf detects .venv automatically with no manual source .venv/bin/activate . Run rlinf list to browse recipes or rlinf doctor to check your environment. Next, read the RLinf Walkthrough for a visual tour of the framework and repo layout, or browse the Embodied Examples and Agentic Examples.\nWhat's NEW!\n[2026/12] 🔥 RLinf supports Diffusion-NFT RL training on Cosmos3-Edge with the SGLang rollout backend, reaching 98.0% held-out LIBERO-Spatial success (up from 83.4% SFT) at"
+    },
+    {
+      "name": "jsdhwfmax/EvalForge",
+      "url": "https://github.com/jsdhwfmax/EvalForge",
+      "summary": "Evaluator-neutral AI evaluation evidence, baseline regression gates, and JSON, JUnit, and SARIF reports for CI.",
+      "stars": 193,
+      "language": "Python",
+      "topics": [
+        "ai-evaluation",
+        "github-actions",
+        "junit",
+        "llm-evaluation",
+        "mlops",
+        "python",
+        "quality-gates",
+        "rag",
+        "sarif",
+        "testing"
+      ],
+      "readme_excerpt": "EvalForge\nPortable evaluation evidence and policy gates for RAG applications and AI assistants.\nEvalForge turns AI evaluation results into reviewable release evidence. Import promptfoo, Ragas, or supported DeepEval results, enforce a versioned policy, and publish JSON, JUnit, SARIF, and Markdown reports in your existing CI system. The gate runs offline with two direct dependencies and no hosted account.\nStatus: v0.6.0 alpha. The gate and offline evaluator are usable today. Integrations have explicit, tested format boundaries; the project is still seeking independently verified downstream adoption.\nContributions welcome: follow the first PR guide\nor browse good first issues.\nYou can contribute through a fork without repository write access.\nWhy EvalForge?\nAI projects can calculate useful metrics and still lack a shared answer to a maintainer's release question: what changed, which limits were enforced, and where is the machine-readable evidence? Evaluation frameworks use different result shapes, while CI platforms understand established formats such as JUnit and SARIF.\nEvalForge provides that missing, deliberately narrow interoperability layer. It does not try to replace Ragas, Deep"
+    }
+  ]
+}
