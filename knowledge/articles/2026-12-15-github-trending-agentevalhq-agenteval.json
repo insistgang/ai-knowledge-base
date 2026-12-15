@@ -1,0 +1,31 @@
+{
+  "id": "github-20261215-agentevalhq-agenteval",
+  "title": "AgentEvalHQ/AgentEval: AgentEval 是面向 .NET 的 AI Agent 评测工具包，支持工具调用校验、RAG 质量指标、随机评测与模",
+  "source": "github-trending",
+  "source_url": "https://github.com/AgentEvalHQ/AgentEval",
+  "collected_at": "2026-12-15T04:27:09Z",
+  "summary": "AgentEval 是面向 .NET 的 AI Agent 评测工具包，支持工具调用校验、RAG 质量指标、随机评测与模型对比，主要适配 Microsoft Agent Framework 和 Microsoft.Extensions.AI。",
+  "analysis": {
+    "tech_highlights": [
+      "为 .NET 生态提供类似 RAGAS、PromptFoo、DeepEval 的 Agent 评测能力",
+      "覆盖工具使用验证、RAG 质量指标、随机评测、模型对比和记忆基准",
+      "提供 .NET 开发者熟悉的 fluent assertion API",
+      "优先适配 Microsoft Agent Framework 与 Microsoft.Extensions.AI"
+    ],
+    "relevance_score": 7,
+    "reason": "填补了 .NET 生态中 Agent 评测工具的空缺，对使用 MAF 或 Microsoft.Extensions.AI 的开发者有直接帮助；但项目仍处于实验性预览阶段，API 可能变化，且 README 明确不建议用于生产或安全关键系统。",
+    "risks": []
+  },
+  "tags": [
+    "dotnet",
+    "ai-agent",
+    "evaluation",
+    "rag",
+    "testing"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

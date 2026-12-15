@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T04:27:09Z",
+  "budget": {
+    "budget_usd": 0.1,
+    "current_cost_usd": 0.011402,
+    "remaining_usd": 0.088598,
+    "exceeded": false
+  },
+  "runs": [
+    {
+      "calls": 5,
+      "prompt_tokens": 3008,
+      "completion_tokens": 1177,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3008,
+      "total_tokens": 4185,
+      "estimated_cost_usd": 0.006539,
+      "source": "github",
+      "model": "deepseek-flash"
+    },
+    {
+      "calls": 1,
+      "prompt_tokens": 3108,
+      "completion_tokens": 585,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3108,
+      "total_tokens": 3693,
+      "estimated_cost_usd": 0.004863,
+      "source": "workflow",
+      "model": "deepseek-flash"
+    }
+  ],
+  "total": {
+    "calls": 6,
+    "prompt_tokens": 6116,
+    "completion_tokens": 1762,
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 6116,
+    "total_tokens": 7878,
+    "estimated_cost_usd": 0.011402
+  },
+  "calls": [
+    {
+      "source": "github",
+      "item_name": "google-deepmind/open_spiel",
+      "model": "deepseek-flash",
+      "prompt_tokens": 569,
+      "completion_tokens": 206,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 569,
+      "total_tokens": 775,
+      "estimated_cost_usd": 0.001187
+    },
+    {
+      "source": "github",
+      "item_name": "AgentEvalHQ/AgentEval",
+      "model": "deepseek-flash",
+      "prompt_tokens": 643,
+      "completion_tokens": 261,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 643,
+      "total_tokens": 904,
+      "estimated_cost_usd": 0.001426
+    },
+    {
+      "source": "github",
+      "item_name": "yoheinakajima/instagraph",
+      "model": "deepseek-flash",
+      "prompt_tokens": 571,
+      "completion_tokens": 209,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 571,
+      "total_tokens": 780,
+      "estimated_cost_usd": 0.001198
+    },
+    {
+      "source": "github",
+      "item_name": "huggingface/deep-rl-class",
+      "model": "deepseek-flash",
+      "prompt_tokens": 561,
+      "completion_tokens": 246,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 561,
+      "total_tokens": 807,
+      "estimated_cost_usd": 0.001299
+    },
+    {
+      "source": "github",
+      "item_name": "sleeplesshan/dual-brain",
+      "model": "deepseek-flash",
+      "prompt_tokens": 664,
+      "completion_tokens": 255,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 664,
+      "total_tokens": 919,
+      "estimated_cost_usd": 0.001429
+    },
+    {
+      "source": "workflow",
+      "item_name": "review",
+      "model": "deepseek-flash",
+      "prompt_tokens": 3108,
+      "completion_tokens": 585,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3108,
+      "total_tokens": 3693,
+      "estimated_cost_usd": 0.004863
+    }
+  ]
+}
