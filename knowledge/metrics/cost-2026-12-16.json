@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T03:27:06Z",
+  "budget": {
+    "budget_usd": 0.1,
+    "current_cost_usd": 0.012402,
+    "remaining_usd": 0.087598,
+    "exceeded": false
+  },
+  "runs": [
+    {
+      "calls": 5,
+      "prompt_tokens": 3287,
+      "completion_tokens": 1262,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3287,
+      "total_tokens": 4549,
+      "estimated_cost_usd": 0.007073,
+      "source": "github",
+      "model": "deepseek-flash"
+    },
+    {
+      "calls": 1,
+      "prompt_tokens": 3466,
+      "completion_tokens": 621,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3466,
+      "total_tokens": 4087,
+      "estimated_cost_usd": 0.005329,
+      "source": "workflow",
+      "model": "deepseek-flash"
+    }
+  ],
+  "total": {
+    "calls": 6,
+    "prompt_tokens": 6753,
+    "completion_tokens": 1883,
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 6753,
+    "total_tokens": 8636,
+    "estimated_cost_usd": 0.012402
+  },
+  "calls": [
+    {
+      "source": "github",
+      "item_name": "mukul975/Anthropic-Cybersecurity-Skills",
+      "model": "deepseek-flash",
+      "prompt_tokens": 723,
+      "completion_tokens": 340,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 723,
+      "total_tokens": 1063,
+      "estimated_cost_usd": 0.001743
+    },
+    {
+      "source": "github",
+      "item_name": "JuliusBrussee/caveman",
+      "model": "deepseek-flash",
+      "prompt_tokens": 706,
+      "completion_tokens": 193,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 706,
+      "total_tokens": 899,
+      "estimated_cost_usd": 0.001285
+    },
+    {
+      "source": "github",
+      "item_name": "punkpeye/awesome-mcp-servers",
+      "model": "deepseek-flash",
+      "prompt_tokens": 597,
+      "completion_tokens": 163,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 597,
+      "total_tokens": 760,
+      "estimated_cost_usd": 0.001086
+    },
+    {
+      "source": "github",
+      "item_name": "zylon-ai/private-gpt",
+      "model": "deepseek-flash",
+      "prompt_tokens": 585,
+      "completion_tokens": 282,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 585,
+      "total_tokens": 867,
+      "estimated_cost_usd": 0.001431
+    },
+    {
+      "source": "github",
+      "item_name": "TencentCloud/TencentDB-Agent-Memory",
+      "model": "deepseek-flash",
+      "prompt_tokens": 676,
+      "completion_tokens": 284,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 676,
+      "total_tokens": 960,
+      "estimated_cost_usd": 0.001528
+    },
+    {
+      "source": "workflow",
+      "item_name": "review",
+      "model": "deepseek-flash",
+      "prompt_tokens": 3466,
+      "completion_tokens": 621,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3466,
+      "total_tokens": 4087,
+      "estimated_cost_usd": 0.005329
+    }
+  ]
+}

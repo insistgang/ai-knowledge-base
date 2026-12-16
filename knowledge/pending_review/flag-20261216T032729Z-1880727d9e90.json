@@ -1,0 +1,498 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-12-16T03:27:06Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": 6.8,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/JuliusBrussee/caveman",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 6,
+        "relevance": 8,
+        "originality": 6,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "evidence",
+          "note": "基准数据为自测、未独立复现，且 GPT-6.1、Opus 5.5、2026 年等表述无法核实"
+        },
+        {
+          "field": "summary",
+          "note": "未提及数据自测属性与可恢复机制的实现细节"
+        }
+      ],
+      "overall_comment": "摘要简洁准确，主题与 LLM 代理成本优化高度相关；但核心收益数据均为项目自测，且部分模型名与时间表述无法核实。",
+      "raw": {
+        "name": "JuliusBrussee/caveman",
+        "url": "https://github.com/JuliusBrussee/caveman",
+        "summary": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+        "stars": 126932,
+        "language": "Go",
+        "topics": [
+          "ai",
+          "anthropic",
+          "caveman",
+          "claude",
+          "claude-code",
+          "llm",
+          "meme",
+          "prompt-engineering",
+          "skill",
+          "tokens"
+        ],
+        "readme_excerpt": "New: Caveman Code. Free.\n21% less than Codex per solved task on Terminal-Bench 4. Same model on both sides.\n21% cheaper than Codex Terminal-Bench 4, per solved task, GPT-6.1 Sol: $1.21 vs $1.52, 90 of 192 runs solved both\nLevel with Claude Code within noise Terminal-Bench 4, Opus 5.5: 97 of 180 runs solved vs 83 of 177; $5.19 vs $6.04 per solved task, 95% interval 0.70x to 1.02x\nMeasured build, benchmark settings on, not the shipped app: the app ships the same harness with three benchmark-only settings turned off. Same model on both sides: GPT-6.1 Sol against Codex, Opus 5.5 against Claude Code. Our own runs, November 2026, at list prices.\nEvery coding agent in one window. Free on the subscriptions and keys you already have.\nDownload Caveman Code for Mac · Read the launch post\nwhy many token when few do trick\nCaveman make your AI agent say less and read less. Code stay exact. Brain still big.\n42.9% cheaper whole Claude Code sessions 32 coding &amp; ops tasks , Sonnet 5.5, 32 of 32 passed, 0 cache busts\n0.46× the cost of Opus at xhigh, with Auto 85 coding tasks , interim, score gap ±7 points, unresolved\n397 → 76 tokens for one test run Blocks vs tail -20\n1.4 to 2.4× cheaper with cav"
+      },
+      "analysis": {
+        "summary": "Go 编写的编码代理本地代理与技能，压缩回答和工具输出以节省 token，并声称原始内容可恢复。",
+        "tech_highlights": [
+          "本地代理拦截并压缩工具输出，声称可恢复原文",
+          "面向 Claude Code 等编码代理的 token 节省方案",
+          "提供 Terminal-Bench 等基准的成本对比数据（自测，未独立验证）"
+        ],
+        "relevance_score": 6,
+        "reason": "思路实用且与 LLM 代理成本优化直接相关，但核心收益数据均为项目自测、缺乏独立复现，且部分表述（如 GPT-6.1、Opus 5.5、2026 年）无法核实，短期价值有限。",
+        "suggested_tags": [
+          "llm",
+          "token-optimization",
+          "coding-agent",
+          "proxy",
+          "go"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": 5.85,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 4,
+        "relevance": 8,
+        "originality": 3,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "evidence",
+          "note": "来源仅为列表结构，缺少具体服务器实现的技术细节"
+        },
+        {
+          "field": "summary",
+          "note": "摘要较笼统，未体现分类方式与 TDQS 等特色内容"
+        }
+      ],
+      "overall_comment": "作为 MCP 生态索引对开发者有参考价值，但本身是资源列表，缺乏技术实现细节，原创性有限。",
+      "raw": {
+        "name": "punkpeye/awesome-mcp-servers",
+        "url": "https://github.com/punkpeye/awesome-mcp-servers",
+        "summary": "A collection of MCP servers.",
+        "stars": 99222,
+        "language": "unknown",
+        "topics": [
+          "ai",
+          "mcp"
+        ],
+        "readme_excerpt": "Awesome MCP Servers\n[!IMPORTANT]\nray.run – from idea to a production-grade MCP server in under a minute! 🦜\n<a href=\"\nA curated list of awesome Model Context Protocol (MCP) servers.\nWhat is MCP?\nClients\nRemote Servers\nTutorials\nCommunity\nLegend\nServer Implementations\nFrameworks\nTips & Tricks\nWhat is MCP?\nMCP is an open protocol that enables AI models to securely interact with local and remote resources through standardized server implementations. This list focuses on production-ready and experimental MCP servers that extend AI capabilities through file access, database connections, API integrations, and other contextual services.\nClients\nCheckout awesome-mcp-clients and glama.ai/mcp/clients.\nRemote Servers\nThis list is for servers with a GitHub repo you install and run yourself. Looking for a hosted server you just connect to over a URL? See awesome-remote-mcp-servers.\nTutorials\nTool Definition Quality Score (TDQS)\nModel Context Protocol (MCP) Quickstart\nSetup Claude Desktop App to Use a SQLite Database\nCommunity\nr/mcp Reddit\nDiscord Server\nLegend\n🎖️ – official implementation\nprogramming language\n🐍 – Python codebase\n📇 – TypeScript (or JavaScript) codebase\n🏎️ – Go codebase\n🦀 – Rust c"
+      },
+      "analysis": {
+        "summary": "MCP 服务器精选列表，汇总生产级与实验性 Model Context Protocol 服务器实现、框架、客户端与教程资源。",
+        "tech_highlights": [
+          "按语言与官方/社区实现分类的 MCP 服务器索引",
+          "覆盖客户端、远程服务器、框架与教程等生态资源",
+          "包含 Tool Definition Quality Score 等实践性内容"
+        ],
+        "relevance_score": 7,
+        "reason": "作为 MCP 生态的集中索引，对构建 AI 工具集成的开发者有直接参考价值，但本身是资源列表而非技术实现，创新性有限。",
+        "suggested_tags": [
+          "mcp",
+          "ai",
+          "awesome-list",
+          "llm-tools"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.8,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "技能数（817/818/约800）与安全域数（29/34）在来源中不一致，摘要未说明差异"
+            },
+            {
+              "field": "evidence",
+              "note": "缺乏技能质量、实战有效性的独立验证证据"
+            }
+          ],
+          "overall_comment": "准确概括了技能库规模、框架映射与多平台兼容性，技术细节有来源支撑；但技能数量与安全域在摘要和 README 中不一致，且技能质量未经独立验证。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 6.8,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/JuliusBrussee/caveman",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "evidence",
+              "note": "基准数据为自测、未独立复现，且 GPT-6.1、Opus 5.5、2026 年等表述无法核实"
+            },
+            {
+              "field": "summary",
+              "note": "未提及数据自测属性与可恢复机制的实现细节"
+            }
+          ],
+          "overall_comment": "摘要简洁准确，主题与 LLM 代理成本优化高度相关；但核心收益数据均为项目自测，且部分模型名与时间表述无法核实。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 5.85,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/punkpeye/awesome-mcp-servers",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 4,
+            "relevance": 8,
+            "originality": 3,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "evidence",
+              "note": "来源仅为列表结构，缺少具体服务器实现的技术细节"
+            },
+            {
+              "field": "summary",
+              "note": "摘要较笼统，未体现分类方式与 TDQS 等特色内容"
+            }
+          ],
+          "overall_comment": "作为 MCP 生态索引对开发者有参考价值，但本身是资源列表，缺乏技术实现细节，原创性有限。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 7.9,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/zylon-ai/private-gpt",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未说明项目不自行运行模型、依赖外部推理服务这一关键边界"
+            }
+          ],
+          "overall_comment": "摘要准确，技术细节充分（messages API、agentic RAG、MCP 连接器、OpenAI 兼容接入），对私有化 AI 应用开发有直接价值；项目本身不运行模型。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.6,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "evidence",
+              "note": "基准与生态成熟度缺乏独立验证证据"
+            },
+            {
+              "field": "summary",
+              "note": "未提及 MongoDB 存储后端为实验性可选"
+            }
+          ],
+          "overall_comment": "准确概括四类记忆资产与零代码代理接入方式，技术细节有来源支撑；项目较新，基准与生态成熟度尚待验证。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 5,
+        "total_count": 5,
+        "passed_count": 3
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-12-16.json",
+    "knowledge/articles/2026-12-16-github-trending-mukul975-anthropic-cybersecurity-skills.json",
+    "knowledge/articles/2026-12-16-github-trending-zylon-ai-private-gpt.json",
+    "knowledge/articles/2026-12-16-github-trending-tencentcloud-tencentdb-agent-memory.json",
+    "knowledge/metrics/cost-2026-12-16.json"
+  ],
+  "flagged_at": "2026-12-16T03:27:29Z",
+  "iteration": 1,
+  "analyses_count": 2,
+  "analyses": [
+    {
+      "summary": "Go 编写的编码代理本地代理与技能，压缩回答和工具输出以节省 token，并声称原始内容可恢复。",
+      "tech_highlights": [
+        "本地代理拦截并压缩工具输出，声称可恢复原文",
+        "面向 Claude Code 等编码代理的 token 节省方案",
+        "提供 Terminal-Bench 等基准的成本对比数据（自测，未独立验证）"
+      ],
+      "relevance_score": 6,
+      "reason": "思路实用且与 LLM 代理成本优化直接相关，但核心收益数据均为项目自测、缺乏独立复现，且部分表述（如 GPT-6.1、Opus 5.5、2026 年）无法核实，短期价值有限。",
+      "suggested_tags": [
+        "llm",
+        "token-optimization",
+        "coding-agent",
+        "proxy",
+        "go"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "MCP 服务器精选列表，汇总生产级与实验性 Model Context Protocol 服务器实现、框架、客户端与教程资源。",
+      "tech_highlights": [
+        "按语言与官方/社区实现分类的 MCP 服务器索引",
+        "覆盖客户端、远程服务器、框架与教程等生态资源",
+        "包含 Tool Definition Quality Score 等实践性内容"
+      ],
+      "relevance_score": 7,
+      "reason": "作为 MCP 生态的集中索引，对构建 AI 工具集成的开发者有直接参考价值，但本身是资源列表而非技术实现，创新性有限。",
+      "suggested_tags": [
+        "mcp",
+        "ai",
+        "awesome-list",
+        "llm-tools"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.8,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "技能数（817/818/约800）与安全域数（29/34）在来源中不一致，摘要未说明差异"
+          },
+          {
+            "field": "evidence",
+            "note": "缺乏技能质量、实战有效性的独立验证证据"
+          }
+        ],
+        "overall_comment": "准确概括了技能库规模、框架映射与多平台兼容性，技术细节有来源支撑；但技能数量与安全域在摘要和 README 中不一致，且技能质量未经独立验证。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 6.8,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/JuliusBrussee/caveman",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "evidence",
+            "note": "基准数据为自测、未独立复现，且 GPT-6.1、Opus 5.5、2026 年等表述无法核实"
+          },
+          {
+            "field": "summary",
+            "note": "未提及数据自测属性与可恢复机制的实现细节"
+          }
+        ],
+        "overall_comment": "摘要简洁准确，主题与 LLM 代理成本优化高度相关；但核心收益数据均为项目自测，且部分模型名与时间表述无法核实。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 5.85,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/punkpeye/awesome-mcp-servers",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 4,
+          "relevance": 8,
+          "originality": 3,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "evidence",
+            "note": "来源仅为列表结构，缺少具体服务器实现的技术细节"
+          },
+          {
+            "field": "summary",
+            "note": "摘要较笼统，未体现分类方式与 TDQS 等特色内容"
+          }
+        ],
+        "overall_comment": "作为 MCP 生态索引对开发者有参考价值，但本身是资源列表，缺乏技术实现细节，原创性有限。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 7.9,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/zylon-ai/private-gpt",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未说明项目不自行运行模型、依赖外部推理服务这一关键边界"
+          }
+        ],
+        "overall_comment": "摘要准确，技术细节充分（messages API、agentic RAG、MCP 连接器、OpenAI 兼容接入），对私有化 AI 应用开发有直接价值；项目本身不运行模型。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.6,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "evidence",
+            "note": "基准与生态成熟度缺乏独立验证证据"
+          },
+          {
+            "field": "summary",
+            "note": "未提及 MongoDB 存储后端为实验性可选"
+          }
+        ],
+        "overall_comment": "准确概括四类记忆资产与零代码代理接入方式，技术细节有来源支撑；项目较新，基准与生态成熟度尚待验证。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 5,
+      "total_count": 5,
+      "passed_count": 3
+    }
+  },
+  "errors": []
+}

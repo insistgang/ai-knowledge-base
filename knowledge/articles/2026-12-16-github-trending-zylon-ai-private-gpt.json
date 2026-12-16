@@ -1,0 +1,33 @@
+{
+  "id": "github-20261216-zylon-ai-private-gpt",
+  "title": "zylon-ai/private-gpt: PrivateGPT 是面向本地模型的私有 AI 应用 API 层，提供 RAG、工具、MCP、text-to-sql ",
+  "source": "github-trending",
+  "source_url": "https://github.com/zylon-ai/private-gpt",
+  "collected_at": "2026-12-16T03:27:06Z",
+  "summary": "PrivateGPT 是面向本地模型的私有 AI 应用 API 层，提供 RAG、工具、MCP、text-to-sql 等能力，兼容任意 OpenAI 接口推理服务。",
+  "analysis": {
+    "tech_highlights": [
+      "提供标准 messages API，支持流式、异步与 token 计数",
+      "内置带引用的检索与 agentic RAG，支持文件/产物摄取",
+      "内置工具（网页搜索、抓取、代码执行）及自定义工具与 MCP 连接器",
+      "通过 OPENAI API BASE 对接任意兼容 /v1/chat/completions 与 /v1/models 的推理服务，不自行运行模型",
+      "提供数据库与 CSV 的结构化访问，以及 embeddings 与编排能力"
+    ],
+    "relevance_score": 8,
+    "reason": "为本地/私有化 AI 应用提供可直接复用的后端原语（RAG、工具、MCP、text-to-sql），对构建 on-premise AI 产品的开发者有直接帮助；但项目本身不运行模型，价值依赖外部推理服务。",
+    "risks": []
+  },
+  "tags": [
+    "rag",
+    "llm",
+    "mcp",
+    "on-premise",
+    "api",
+    "python"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

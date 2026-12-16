@@ -1,0 +1,32 @@
+{
+  "id": "github-20261216-tencentcloud-tencentdb-agent-memory",
+  "title": "TencentCloud/TencentDB-Agent-Memory: 腾讯云开源的团队级 AI Agent 记忆中心，将对话、文档和代码转化为聊天记忆、技能、LLM-Wiki、代码图谱四类可",
+  "source": "github-trending",
+  "source_url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
+  "collected_at": "2026-12-16T03:27:06Z",
+  "summary": "腾讯云开源的团队级 AI Agent 记忆中心，将对话、文档和代码转化为聊天记忆、技能、LLM-Wiki、代码图谱四类可共享记忆资产，通过代理实现零代码接入。",
+  "analysis": {
+    "tech_highlights": [
+      "四类记忆资产：Chat Memory、Skill、LLM-Wiki、Code-Graph，覆盖对话、技能、知识与代码结构",
+      "通过 Proxy 保持协议不变，Agent 只需改 base URL 和 User Key 即可接入，多数客户端无需插件或 MCP",
+      "支持 Claude Code、Codex、CodeBuddy、OpenClaw 等多种 Agent 框架，提供团队共享与治理能力",
+      "提供 v2→v3 数据迁移工具，MongoDB 存储后端为实验性可选"
+    ],
+    "relevance_score": 7,
+    "reason": "面向 AI Agent 长期记忆与团队共享的实用基础设施，零代码代理接入降低了集成成本，对构建多 Agent 协作系统有直接帮助；但项目较新，基准与生态成熟度尚待验证。",
+    "risks": []
+  },
+  "tags": [
+    "ai-agent",
+    "long-term-memory",
+    "memory-hub",
+    "typescript",
+    "vector-search",
+    "llm"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}
