@@ -1,100 +1,116 @@
 {
   "source": "github",
-  "collected_at": "2026-12-16T03:27:06Z",
+  "collected_at": "2026-12-16T18:38:41Z",
   "items": [
     {
-      "name": "mukul975/Anthropic-Cybersecurity-Skills",
-      "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
-      "summary": "817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) · agentskills.io standard · Works with Claude Code, GitHub Copilot, Codex CLI, Cursor, Gemini CLI & 20+ platforms · 29 security domains · Apache 2.0",
-      "stars": 37626,
+      "name": "openai/openai-agents-python",
+      "url": "https://github.com/openai/openai-agents-python",
+      "summary": "A lightweight, powerful framework for multi-agent workflows",
+      "stars": 31303,
       "language": "Python",
       "topics": [
-        "ai-agents",
-        "claude-code",
-        "cloud-security",
-        "cybersecurity",
-        "devsecops",
-        "ethical-hacking",
-        "incident-response",
-        "infosec",
-        "llm",
-        "malware-analysis",
-        "mcp",
-        "mitre-attack",
-        "nist-csf",
-        "osint",
-        "penetration-testing",
-        "red-team",
-        "security",
-        "security-automation",
-        "threat-hunting",
-        "threat-intelligence"
-      ],
-      "readme_excerpt": "Anthropic Cybersecurity Skills\nThe largest open-source cybersecurity skills library for AI agents\n818 production-grade cybersecurity skills · 34 security domains · 6 framework mappings · 26+ AI platforms\nGet Started · What's Inside · Frameworks · Platforms · Contributing\n⚠️ Community Project — This is an independent, community-created project. Not affiliated with Anthropic PBC.\n🔐 Authorized & lawful use only. This library includes offensive and dual-use techniques (e.g. red-team C2, phishing simulation, exploitation) intended for authorized penetration testing, security research, defense, and education . Only use them against systems you own or have explicit written permission to test, and comply with all applicable laws and rules of engagement. You are solely responsible for how you use these skills. See SECURITY.md and CODE OF CONDUCT.md.\nGive any AI agent the security skills of a senior analyst\nA junior analyst knows which Volatility3 plugin to run on a suspicious memory dump, which Sigma rules catch Kerberoasting, and how to scope a cloud breach across three providers. Your AI agent doesn't — unless you give it these skills.\nThis repo contains 818 structured cybersecurity skill"
-    },
-    {
-      "name": "JuliusBrussee/caveman",
-      "url": "https://github.com/JuliusBrussee/caveman",
-      "summary": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
-      "stars": 126932,
-      "language": "Go",
-      "topics": [
+        "agents",
         "ai",
-        "anthropic",
-        "caveman",
-        "claude",
-        "claude-code",
+        "framework",
+        "harness",
         "llm",
-        "meme",
-        "prompt-engineering",
-        "skill",
-        "tokens"
+        "openai",
+        "python"
       ],
-      "readme_excerpt": "New: Caveman Code. Free.\n21% less than Codex per solved task on Terminal-Bench 4. Same model on both sides.\n21% cheaper than Codex Terminal-Bench 4, per solved task, GPT-6.1 Sol: $1.21 vs $1.52, 90 of 192 runs solved both\nLevel with Claude Code within noise Terminal-Bench 4, Opus 5.5: 97 of 180 runs solved vs 83 of 177; $5.19 vs $6.04 per solved task, 95% interval 0.70x to 1.02x\nMeasured build, benchmark settings on, not the shipped app: the app ships the same harness with three benchmark-only settings turned off. Same model on both sides: GPT-6.1 Sol against Codex, Opus 5.5 against Claude Code. Our own runs, November 2026, at list prices.\nEvery coding agent in one window. Free on the subscriptions and keys you already have.\nDownload Caveman Code for Mac · Read the launch post\nwhy many token when few do trick\nCaveman make your AI agent say less and read less. Code stay exact. Brain still big.\n42.9% cheaper whole Claude Code sessions 32 coding &amp; ops tasks , Sonnet 5.5, 32 of 32 passed, 0 cache busts\n0.46× the cost of Opus at xhigh, with Auto 85 coding tasks , interim, score gap ±7 points, unresolved\n397 → 76 tokens for one test run Blocks vs tail -20\n1.4 to 2.4× cheaper with cav"
+      "readme_excerpt": "The OpenAI Agents SDK is a lightweight yet powerful framework for building multi-agent workflows. It is provider-agnostic, supporting the OpenAI Responses and Chat Completions APIs, as well as 100+ other LLMs.\n[!NOTE]\nLooking for the JavaScript/TypeScript version? Check out Agents SDK JS/TS.\nCore concepts:\n1. Agents : LLMs configured with instructions, tools, guardrails, and handoffs\n1. Sandbox agents : Agents preconfigured to work with a container to perform work over long time horizons.\n1. Realtime agents : Build powerful voice agents with gpt-realtime-2.1 and full agent features\n1. Voice agents : Build voice pipelines that combine speech-to-text, an agent workflow, and text-to-speech\n1. Agents as tools / Handoffs : Delegating to other agents for specific tasks\n1. Tools : Various Tools let agents take actions (functions, MCP, hosted tools)\n1. Guardrails : Configurable safety checks for input and output validation\n1. Human in the loop : Built-in mechanisms for involving humans across agent runs\n1. Sessions : Automatic conversation history management across agent runs\n1. Tracing : Built-in tracking of agent runs, allowing you to view, debug and optimize your workflows\nExplore the e"
     },
     {
-      "name": "punkpeye/awesome-mcp-servers",
-      "url": "https://github.com/punkpeye/awesome-mcp-servers",
-      "summary": "A collection of MCP servers.",
-      "stars": 99222,
-      "language": "unknown",
-      "topics": [
-        "ai",
-        "mcp"
-      ],
-      "readme_excerpt": "Awesome MCP Servers\n[!IMPORTANT]\nray.run – from idea to a production-grade MCP server in under a minute! 🦜\n<a href=\"\nA curated list of awesome Model Context Protocol (MCP) servers.\nWhat is MCP?\nClients\nRemote Servers\nTutorials\nCommunity\nLegend\nServer Implementations\nFrameworks\nTips & Tricks\nWhat is MCP?\nMCP is an open protocol that enables AI models to securely interact with local and remote resources through standardized server implementations. This list focuses on production-ready and experimental MCP servers that extend AI capabilities through file access, database connections, API integrations, and other contextual services.\nClients\nCheckout awesome-mcp-clients and glama.ai/mcp/clients.\nRemote Servers\nThis list is for servers with a GitHub repo you install and run yourself. Looking for a hosted server you just connect to over a URL? See awesome-remote-mcp-servers.\nTutorials\nTool Definition Quality Score (TDQS)\nModel Context Protocol (MCP) Quickstart\nSetup Claude Desktop App to Use a SQLite Database\nCommunity\nr/mcp Reddit\nDiscord Server\nLegend\n🎖️ – official implementation\nprogramming language\n🐍 – Python codebase\n📇 – TypeScript (or JavaScript) codebase\n🏎️ – Go codebase\n🦀 – Rust c"
-    },
-    {
-      "name": "zylon-ai/private-gpt",
-      "url": "https://github.com/zylon-ai/private-gpt",
-      "summary": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.",
-      "stars": 57682,
+      "name": "huggingface/datasets",
+      "url": "https://github.com/huggingface/datasets",
+      "summary": "🤗 The largest hub of ready-to-use datasets for AI models with fast, easy-to-use and efficient data manipulation tools",
+      "stars": 22256,
       "language": "Python",
       "topics": [
         "ai",
-        "ai-tools",
-        "on-premise"
+        "arrow",
+        "artificial-intelligence",
+        "audio",
+        "bioinformatics",
+        "computer-vision",
+        "datasets",
+        "deep-learning",
+        "huggingface",
+        "llm",
+        "machine-learning",
+        "natural-language-processing",
+        "nlp",
+        "numpy",
+        "pandas",
+        "pytorch",
+        "robotics"
       ],
-      "readme_excerpt": "PrivateGPT is the open-source API layer that turns local models into production AI applications.\nRunning a model locally is only the first step. To build useful AI applications you need a set of higher-level building blocks. PrivateGPT provides that layer as an open-source API following the Claude API model — so you can build private AI products without rebuilding the same backend primitives from scratch, and without depending on cloud APIs.\nProduction-tested: PrivateGPT powers Zylon, the on-premise AI platform providing Private AI to enterprises across the globe.\nPrivateGPT does not run models itself. It connects to any OpenAI-compatible inference server via OPENAI API BASE . If it implements /v1/chat/completions and /v1/models , it works.\nPrivateGPT ships a built-in workbench UI for testing and demos, available at /ui . The API is the actual product.\nWhat PrivateGPT gives you\nStandard messages API (streaming, async, token counting)\nFile and artifact ingestion\nRetrieval with citations and agentic RAG\nBuilt-in tools mirroring the Claude API (web search, web fetch, code execution)\nCustom tools and MCP connectors\nStructured access to databases and CSVs\nEmbeddings and orchestration\nQu"
+      "readme_excerpt": "<source media=\"(prefers-color-scheme: dark)\" srcset=\"\n<source media=\"(prefers-color-scheme: light)\" srcset=\"\n🤗 Datasets is a lightweight library providing two main features:\nefficient data pre-processing : simple, fast and reproducible data pre-processing for the public datasets as well as your own local datasets in CSV, JSON, JSONL, Parquet, HDF5, XML, text, PNG, JPEG, WAV, MP3, PDF, NIfTI, and more. With simple commands like processed dataset = dataset.map(process example) , efficiently prepare the dataset for inspection and ML model evaluation and training.\n🎓 Documentation 🔎 Find a dataset in the Hub 🌟 Share a dataset on the Hub\n🚀 Key Features\n🤗 Datasets is designed to let the community easily add and share new datasets, and provides powerful capabilities for data manipulation:\nFeature Description\n📦 One-line dataset loading Load AI-ready datasets from the Hugging Face Hub or local files with load dataset()\n🔍 Multiple formats Native support for CSV, JSON, JSONL, Parquet, Arrow, XML, Text, Webdataset, and more\n🖼️ Multi-modal data Built-in support for text, audio, image, video, PDF, and NIfTI (3D medical) data\n🚀 Streaming mode Stream datasets without downloading — iterate over data"
     },
     {
-      "name": "TencentCloud/TencentDB-Agent-Memory",
-      "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "summary": "TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and equipped across agents and frameworks.",
-      "stars": 31511,
+      "name": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "summary": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "stars": 95178,
       "language": "TypeScript",
       "topics": [
         "agent",
-        "ai-agent",
-        "embedding",
-        "llm",
-        "local-first",
-        "long-term-memory",
-        "memory",
-        "openclaw-plugin",
-        "vector-search"
+        "ai",
+        "dashboard",
+        "gemini-cli-extension",
+        "geopolitics",
+        "mcp",
+        "mcp-server",
+        "monitoring",
+        "news",
+        "opensource",
+        "osint",
+        "palantir",
+        "situation"
       ],
-      "readme_excerpt": "Agents remember. Humans innovate.\nInstallation · Supported Agents · Best Practices · What is it? · Team Play · Technical Implementation · Benchmark · Roadmap\nEnglish · 简体中文\nInstallation\nStart all three services in one go ( memory-core + memory-hub + proxy ):\nOpen the panel:\nComplete installation documentation (standalone Memory Hub deployment, Proxy + Claude Code / CodeBuddy usage, stop and cleanup, port reference, etc.) is available in INSTALL.md (中文: INSTALL CN.md).\nThe MongoDB storage backend is experimental (off by default); see\nINSTALL.md · MongoDB storage backend.\nMigrating data from an older version\nIf you're already on an older release (v1.x / v0.x) and want to bring your existing data over to v2.0.0+, we provide a migration tool:\nSee Data Migration Tool (v2 → v3) for full usage and flags. New installations can skip this.\nAll Agents Share the Same Memory Server\nOne Proxy, unchanged protocol, zero-code integration — point the Agent's base URL to the Proxy and configure its User Key. Most clients don't require a plugin, hook, or MCP server.\nDeepSeek Harness\nClaude Code\nCodex\nCodeBuddy\nWorkBuddy\nHermes\nOpenClaw\nMore frameworks coming soon...\nOpenCode\nPi\nSee INSTALL.md for link"
+      "readme_excerpt": "World Monitor\n简体中文 日本語 Русский\nReal-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface.\nCurated news & OSINT feeds from attributed global providers, live conflict, maritime, aviation, market, cyber, and climate layers — one live map.\n▶ Open the free dashboard\n— no signup, no trial clock. &nbsp;·&nbsp;\nWorld Monitor Pro\n— AI analyst, scheduled digests & alerts, higher MCP limits, from $39.99/mo.\n&nbsp;·&nbsp; Prefer your own infrastructure? Self-host it — AGPL-3.0, $0.\n<a href=\" &nbsp;·&nbsp;\n<a href=\" &nbsp;·&nbsp;\n<a href=\"\nHosted or self-hosted?\nWorld Monitor is open source (AGPL-3.0) and the core dashboard is free. Paid plans\nfund the data feeds and the AI layer — they don't gate the map.\nFeature Free hosted Pro Self-hosted\nPrice $0, no signup $39.99/mo or $359.99/yr, personal license $0, your infrastructure\nDashboard All map layers except Resilience, 3 tabs, standard refresh + Resilience layer, 10 custom dashboards, shorter browser cache for market quotes, 2 desktop keys Full stack via Docker, your provider & LLM keys\nDashboard AI Cached briefs & browser-side Transfo"
+    },
+    {
+      "name": "run-llama/llama_index",
+      "url": "https://github.com/run-llama/llama_index",
+      "summary": "LlamaIndex is the document processing platform for AI",
+      "stars": 53273,
+      "language": "Python",
+      "topics": [
+        "agents",
+        "application",
+        "data",
+        "fine-tuning",
+        "framework",
+        "llamaindex",
+        "llm",
+        "multi-agents",
+        "rag",
+        "vector-database"
+      ],
+      "readme_excerpt": "🗂️ LlamaIndex Framework 🦙\n[!NOTE]\nThe current focus of LlamaIndex is to build the best AI-powered engine for document parsing and extraction. LlamaParse is our enterprise platform for agentic OCR, parsing, extraction, indexing and more. LiteParse represents our efforts to build the best free, fast, cheap text parser in the market. ParseBench and ExtractBench represent our commitment towards open benchmarking for parsing and extraction.\nThe company itself has undergone an evolution since when this OSS framework first launched 3 years ago in 2023. Since the early days, the framework has consisted of a broad set of orchestration tools enabling developers to build various RAG and agent applications.\nWhile we still have the OSS framework available as an open toolkit that you're welcome to use, our primary focus has shifted towards LlamaParse, along with liteparse and our benchmarking efforts. We have a strong belief that agents are the new consumers of documents, and they fundamentally need the right tools to unlock context from the world's hardest documents accurately/cheaply at scale. Whether you're an AI startup processing documents or an enterprise looking to automate document workf"
+    },
+    {
+      "name": "mastra-ai/mastra",
+      "url": "https://github.com/mastra-ai/mastra",
+      "summary": "Mastra is the modern TypeScript framework for AI-powered applications and agents.",
+      "stars": 30230,
+      "language": "TypeScript",
+      "topics": [
+        "agents",
+        "ai",
+        "chatbots",
+        "evals",
+        "javascript",
+        "llm",
+        "mcp",
+        "nextjs",
+        "nodejs",
+        "reactjs",
+        "tts",
+        "typescript",
+        "workflows"
+      ],
+      "readme_excerpt": "Mastra\nMastra is a framework for building AI-powered applications and agents with a modern TypeScript stack.\nIt includes everything you need to go from early prototypes to production-ready applications. Mastra integrates with frontend and backend frameworks like React, Next.js, and Node, or you can deploy it anywhere as a standalone server. It's the easiest way to build, tune, and scale reliable AI products.\nWhy Mastra?\nPurpose-built for TypeScript and designed around established AI patterns, Mastra gives you everything you need to build great AI applications out-of-the-box.\nSome highlights include:\nModel routing : Connect to 40+ providers through one standard interface. Use models from OpenAI, Anthropic, Gemini, and more.\nAgents : Build autonomous agents that use LLMs and tools to solve open-ended tasks. Agents reason about goals, decide which tools to use, and iterate internally until the model emits a final answer or an optional stopping condition is met.\nWorkflows : When you need explicit control over execution, use Mastra's graph-based workflow engine to orchestrate complex multi-step processes. Mastra workflows use an intuitive syntax for control flow ( .then() , .branch() ,"
     }
   ]
 }

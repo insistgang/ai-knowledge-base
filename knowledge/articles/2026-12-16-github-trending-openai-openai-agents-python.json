@@ -1,0 +1,32 @@
+{
+  "id": "github-20261216-openai-openai-agents-python",
+  "title": "openai/openai-agents-python: OpenAI 官方 Python 多智能体工作流框架，支持多模型提供商、工具调用、护栏、交接与追踪。",
+  "source": "github-trending",
+  "source_url": "https://github.com/openai/openai-agents-python",
+  "collected_at": "2026-12-16T18:38:41Z",
+  "summary": "OpenAI 官方 Python 多智能体工作流框架，支持多模型提供商、工具调用、护栏、交接与追踪。",
+  "analysis": {
+    "tech_highlights": [
+      "提供商无关，支持 OpenAI Responses/Chat Completions 及 100+ 其他 LLM",
+      "核心抽象清晰：Agents、Handoffs、Tools（含 MCP 与托管工具）、Guardrails",
+      "内置会话历史管理、Tracing 追踪与 Human-in-the-loop 机制",
+      "覆盖沙箱智能体、实时语音与语音管线等场景"
+    ],
+    "relevance_score": 8,
+    "reason": "官方维护的轻量级多智能体框架，抽象完整且内置追踪与安全护栏，对构建生产级 Agent 应用有直接帮助；但同类框架竞争激烈，且部分能力依赖 OpenAI 生态。",
+    "risks": []
+  },
+  "tags": [
+    "agents",
+    "llm",
+    "multi-agent",
+    "python",
+    "openai",
+    "framework"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

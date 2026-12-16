@@ -1,0 +1,32 @@
+{
+  "id": "github-20261216-huggingface-datasets",
+  "title": "huggingface/datasets: Hugging Face 官方数据集库，支持一行加载 Hub 或本地多格式数据，提供 map 预处理、流式读取与多模态数",
+  "source": "github-trending",
+  "source_url": "https://github.com/huggingface/datasets",
+  "collected_at": "2026-12-16T18:38:41Z",
+  "summary": "Hugging Face 官方数据集库，支持一行加载 Hub 或本地多格式数据，提供 map 预处理、流式读取与多模态数据支持。",
+  "analysis": {
+    "tech_highlights": [
+      "基于 Arrow 的高效内存映射与零拷贝数据预处理",
+      "一行 load_dataset() 即可加载 Hub 或本地 CSV/JSON/Parquet 等格式",
+      "流式模式无需完整下载即可迭代超大数据集",
+      "原生支持文本、音频、图像、视频、PDF、NIfTI 等多模态数据"
+    ],
+    "relevance_score": 9,
+    "reason": "AI/ML 数据加载与预处理的事实标准库，被广泛用于模型训练与评测，对开发者和研究者均有直接且不可替代的价值。",
+    "risks": []
+  },
+  "tags": [
+    "datasets",
+    "huggingface",
+    "arrow",
+    "data-processing",
+    "multimodal",
+    "machine-learning"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

@@ -1,0 +1,352 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-12-16T18:38:41Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": 6.9,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/run-llama/llama_index",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 8,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "未说明开源框架维护优先级下降对使用者的影响"
+        }
+      ],
+      "overall_comment": "摘要准确反映框架定位与重心转向文档解析平台；但 README 摘录缺少具体技术架构细节，技术深度证据不足。",
+      "raw": {
+        "name": "run-llama/llama_index",
+        "url": "https://github.com/run-llama/llama_index",
+        "summary": "LlamaIndex is the document processing platform for AI",
+        "stars": 53273,
+        "language": "Python",
+        "topics": [
+          "agents",
+          "application",
+          "data",
+          "fine-tuning",
+          "framework",
+          "llamaindex",
+          "llm",
+          "multi-agents",
+          "rag",
+          "vector-database"
+        ],
+        "readme_excerpt": "🗂️ LlamaIndex Framework 🦙\n[!NOTE]\nThe current focus of LlamaIndex is to build the best AI-powered engine for document parsing and extraction. LlamaParse is our enterprise platform for agentic OCR, parsing, extraction, indexing and more. LiteParse represents our efforts to build the best free, fast, cheap text parser in the market. ParseBench and ExtractBench represent our commitment towards open benchmarking for parsing and extraction.\nThe company itself has undergone an evolution since when this OSS framework first launched 3 years ago in 2023. Since the early days, the framework has consisted of a broad set of orchestration tools enabling developers to build various RAG and agent applications.\nWhile we still have the OSS framework available as an open toolkit that you're welcome to use, our primary focus has shifted towards LlamaParse, along with liteparse and our benchmarking efforts. We have a strong belief that agents are the new consumers of documents, and they fundamentally need the right tools to unlock context from the world's hardest documents accurately/cheaply at scale. Whether you're an AI startup processing documents or an enterprise looking to automate document workf"
+      },
+      "analysis": {
+        "summary": "LlamaIndex 是 Python 开源框架，用于构建 RAG 与智能体应用；官方称重心已转向文档解析平台 LlamaParse 及基准测试。",
+        "tech_highlights": [
+          "提供 RAG 与多智能体应用编排工具集",
+          "覆盖文档解析、抽取、索引等数据处理环节",
+          "配套 LlamaParse、LiteParse 及 ParseBench/ExtractBench 基准"
+        ],
+        "relevance_score": 8,
+        "reason": "成熟且广泛使用的 RAG/Agent 框架，对开发者构建 LLM 应用有直接帮助；但官方声明主要投入已转向商业文档解析平台，开源框架维护优先级可能下降。",
+        "suggested_tags": [
+          "rag",
+          "llm",
+          "agents",
+          "document-parsing",
+          "python"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 8.15,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/openai/openai-agents-python",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [],
+          "overall_comment": "摘要准确概括官方多智能体框架的核心能力，技术细节有 README 支撑；同类框架竞争激烈，特色有限。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 7.95,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/huggingface/datasets",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [],
+          "overall_comment": "摘要与证据高度一致，多格式加载、流式读取与多模态支持均有来源支撑；作为数据基础设施与 LLM 直接相关性略低于 Agent 框架。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 7.0,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/koala73/worldmonitor",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要未提及付费 AI 层与自托管模式，信息略不完整"
+            }
+          ],
+          "overall_comment": "摘要准确描述仪表盘、REST API 与 MCP 服务器；但 AI 能力细节（如浏览器端 Transformers、AI 分析师）在摘录中较零散，技术深度证据有限。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 6.9,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/run-llama/llama_index",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未说明开源框架维护优先级下降对使用者的影响"
+            }
+          ],
+          "overall_comment": "摘要准确反映框架定位与重心转向文档解析平台；但 README 摘录缺少具体技术架构细节，技术深度证据不足。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.95,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/mastra-ai/mastra",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [],
+          "overall_comment": "摘要准确，模型路由、Agent 与图式工作流均有 README 支撑；TypeScript 生态定位清晰，但缺少性能与成熟度证据。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 5,
+        "total_count": 5,
+        "passed_count": 4
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-12-16.json",
+    "knowledge/articles/2026-12-16-github-trending-openai-openai-agents-python.json",
+    "knowledge/articles/2026-12-16-github-trending-huggingface-datasets.json",
+    "knowledge/articles/2026-12-16-github-trending-koala73-worldmonitor.json",
+    "knowledge/articles/2026-12-16-github-trending-mastra-ai-mastra.json",
+    "knowledge/metrics/cost-2026-12-16.json"
+  ],
+  "flagged_at": "2026-12-16T18:39:06Z",
+  "iteration": 1,
+  "analyses_count": 1,
+  "analyses": [
+    {
+      "summary": "LlamaIndex 是 Python 开源框架，用于构建 RAG 与智能体应用；官方称重心已转向文档解析平台 LlamaParse 及基准测试。",
+      "tech_highlights": [
+        "提供 RAG 与多智能体应用编排工具集",
+        "覆盖文档解析、抽取、索引等数据处理环节",
+        "配套 LlamaParse、LiteParse 及 ParseBench/ExtractBench 基准"
+      ],
+      "relevance_score": 8,
+      "reason": "成熟且广泛使用的 RAG/Agent 框架，对开发者构建 LLM 应用有直接帮助；但官方声明主要投入已转向商业文档解析平台，开源框架维护优先级可能下降。",
+      "suggested_tags": [
+        "rag",
+        "llm",
+        "agents",
+        "document-parsing",
+        "python"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 8.15,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/openai/openai-agents-python",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [],
+        "overall_comment": "摘要准确概括官方多智能体框架的核心能力，技术细节有 README 支撑；同类框架竞争激烈，特色有限。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 7.95,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/huggingface/datasets",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [],
+        "overall_comment": "摘要与证据高度一致，多格式加载、流式读取与多模态支持均有来源支撑；作为数据基础设施与 LLM 直接相关性略低于 Agent 框架。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 7.0,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/koala73/worldmonitor",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要未提及付费 AI 层与自托管模式，信息略不完整"
+          }
+        ],
+        "overall_comment": "摘要准确描述仪表盘、REST API 与 MCP 服务器；但 AI 能力细节（如浏览器端 Transformers、AI 分析师）在摘录中较零散，技术深度证据有限。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 6.9,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/run-llama/llama_index",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未说明开源框架维护优先级下降对使用者的影响"
+          }
+        ],
+        "overall_comment": "摘要准确反映框架定位与重心转向文档解析平台；但 README 摘录缺少具体技术架构细节，技术深度证据不足。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.95,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/mastra-ai/mastra",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [],
+        "overall_comment": "摘要准确，模型路由、Agent 与图式工作流均有 README 支撑；TypeScript 生态定位清晰，但缺少性能与成熟度证据。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 5,
+      "total_count": 5,
+      "passed_count": 4
+    }
+  },
+  "errors": []
+}
