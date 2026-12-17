@@ -1,0 +1,530 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-12-17T14:51:14Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": 6.3,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/infobyte/faraday",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 5,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "摘要未提及 AI/自主渗透，与仓库简介存在落差，建议说明证据不足"
+        },
+        {
+          "field": "relevance",
+          "note": "AI/LLM/Agent 相关性主要依赖仓库简介，README 摘录仅支持传统漏洞管理"
+        }
+      ],
+      "overall_comment": "摘要准确反映 README 中的漏洞聚合与协作能力；但 AI/自主渗透仅见于仓库简介，README 摘录未提供证据，AI 相关性偏弱。",
+      "raw": {
+        "name": "infobyte/faraday",
+        "url": "https://github.com/infobyte/faraday",
+        "summary": "Open-source and AI-powered cybersecurity tools for offensive security, vulnerability management, and autonomous pentesting. Built by hackers in Latin America, used worldwide.",
+        "stars": 7068,
+        "language": "Python",
+        "topics": [
+          "appsec",
+          "autonomous-agents",
+          "autonomous-pentest",
+          "collaboration",
+          "continuous-scanning",
+          "cve",
+          "cybersecurity",
+          "devops",
+          "devsecops",
+          "infosec",
+          "llm",
+          "orchestration",
+          "penetration-testing",
+          "pentesting",
+          "security",
+          "security-audit",
+          "security-automation",
+          "vulnerability",
+          "vulnerability-management",
+          "vulnerability-scanners"
+        ],
+        "readme_excerpt": "Open Source Vulnerability Manager\nSecurity has two difficult tasks: designing smart ways of getting new information, and keeping track of findings to improve remediation efforts. With Faraday, you may focus on discovering vulnerabilities while we help you with the rest. Just use it in your terminal and get your work organized on the run.\nFaraday was made to let you take advantage of the available tools in the community in a truly multiuser way.\nFaraday aggregates and normalizes the data you load, allowing exploring it into different visualizations that are useful to managers and analysts alike.\nTo read about the latest features check out the release notes!\nInstall\nDocker-compose\nThe easiest way to get faraday up and running is using our docker-compose\nIf you want to customize, you can find an example config over here Link\nDocker\nYou need to have a Postgres running first.\nPyPi\nBinary Packages (Debian/RPM)\nYou can find the installers on our releases page\nAdd your user to the faraday group and then run\nSource\nIf you want to run directly from this repo, this is the recommended way:\nCheck out our documentation for detailed information on how to install Faraday in all of our supported pl"
+      },
+      "analysis": {
+        "summary": "Faraday 是开源漏洞管理平台，聚合与归一化多款安全扫描工具结果，支持多用户协作、可视化分析与 Docker 部署。",
+        "tech_highlights": [
+          "聚合与归一化多种安全扫描工具输出，统一管理漏洞发现",
+          "支持多用户协作与团队化渗透测试工作流",
+          "提供可视化分析，面向管理者与分析师",
+          "支持 Docker Compose、Docker、PyPI 及二进制包多种部署方式"
+        ],
+        "relevance_score": 7,
+        "reason": "对安全团队和 DevSecOps 流程有直接帮助，能整合扫描结果并跟踪修复；但项目描述中 AI/自主渗透等能力在 README 摘录中未体现，实际价值以漏洞管理为主。",
+        "suggested_tags": [
+          "vulnerability-management",
+          "pentesting",
+          "security-automation",
+          "devsecops",
+          "python"
+        ],
+        "audience": [
+          "developer",
+          "security-engineer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": 6.65,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/patchy631/ai-engineering-hub",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 5,
+        "relevance": 8,
+        "originality": 4,
+        "formatting": 8
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "仅列出主题与数量，缺少具体项目内容或技术实现细节"
+        },
+        {
+          "field": "originality",
+          "note": "教程合集形式常见，缺乏独特技术贡献的证据"
+        }
+      ],
+      "overall_comment": "摘要准确反映教程合集定位与分级结构；但属于资源汇总而非技术方案，技术深度与原创性有限，项目数量与质量未经独立核实。",
+      "raw": {
+        "name": "patchy631/ai-engineering-hub",
+        "url": "https://github.com/patchy631/ai-engineering-hub",
+        "summary": "In-depth tutorials on LLMs, RAGs and real-world AI agent applications.",
+        "stars": 42444,
+        "language": "Jupyter Notebook",
+        "topics": [
+          "agents",
+          "ai",
+          "llms",
+          "machine-learning",
+          "mcp",
+          "rag"
+        ],
+        "readme_excerpt": "<a href=\"\nAI Engineering Hub 🚀\nWelcome to the AI Engineering Hub - your comprehensive resource for learning and building with AI!\n🌟 Why This Repo?\nAI Engineering is advancing rapidly, and staying at the forefront requires both deep understanding and hands-on experience. Here, you will find:\n93+ Production-Ready Projects across all skill levels\nIn-depth tutorials on LLMs, RAG, Agents, and more\nReal-world AI agent applications\nExamples to implement, adapt, and scale in your projects\nWhether you're a beginner, practitioner, or researcher, this repo provides resources for all skill levels to experiment and succeed in AI engineering.\n📋 Table of Contents\nGetting Started\nNewsletter\nProjects by Difficulty\nBeginner Projects (22)\nIntermediate Projects (48)\nAdvanced Projects (23)\nContributing\nLicense\n🎯 Getting Started\nNew to AI Engineering? Start here:\n1. Complete Beginners : Check out the AI Engineering Roadmap for a comprehensive learning path\n2. Learn the Basics : Start with Beginner Projects like OCR apps and simple RAG implementations\n3. Build Your Skills : Move to Intermediate Projects with agents and complex workflows\n4. Master Advanced Concepts : Tackle Advanced Projects including fin"
+      },
+      "analysis": {
+        "summary": "AI 工程学习仓库，收录 93+ 个 LLM、RAG 与 AI Agent 实战项目教程，按初/中/高级分级，以 Jupyter Notebook 为主。",
+        "tech_highlights": [
+          "93+ 个可运行项目，覆盖 LLM、RAG、Agent、MCP 等主题",
+          "按难度分级（22 初级 / 48 中级 / 23 高级），附学习路线图",
+          "以 Notebook 形式提供可复现的端到端示例"
+        ],
+        "relevance_score": 7,
+        "reason": "内容覆盖面广、分级清晰，对学习 LLM/RAG/Agent 工程实践有直接帮助；但本质是教程合集而非框架或工具，创新性有限，且项目数量与质量未经独立核实。",
+        "suggested_tags": [
+          "llm",
+          "rag",
+          "ai-agents",
+          "tutorials",
+          "jupyter-notebook",
+          "mcp"
+        ],
+        "audience": [
+          "developer",
+          "researcher",
+          "beginner"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.75,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/deepset-ai/haystack",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 5,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及 Python 语言与 pip/Docker 安装方式，可补充以增强实用性"
+            },
+            {
+              "field": "technical_depth",
+              "note": "仅有功能描述，缺少管道/组件机制、性能或生产案例等具体细节"
+            }
+          ],
+          "overall_comment": "摘要准确覆盖框架定位与核心能力，与 README 一致；技术细节停留在功能层面，缺少架构或性能证据；同类编排框架众多，差异化有限。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 6.3,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/infobyte/faraday",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 5,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要未提及 AI/自主渗透，与仓库简介存在落差，建议说明证据不足"
+            },
+            {
+              "field": "relevance",
+              "note": "AI/LLM/Agent 相关性主要依赖仓库简介，README 摘录仅支持传统漏洞管理"
+            }
+          ],
+          "overall_comment": "摘要准确反映 README 中的漏洞聚合与协作能力；但 AI/自主渗透仅见于仓库简介，README 摘录未提供证据，AI 相关性偏弱。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 8.2,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/headroomlabs-ai/headroom",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 8,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未说明压缩效果数据来自项目自述且对散文类内容效果有限"
+            },
+            {
+              "field": "technical_depth",
+              "note": "缺少压缩算法或实现原理的描述，仅有接入方式与效果数字"
+            }
+          ],
+          "overall_comment": "摘要准确概括压缩对象与三种接入形态；技术细节较具体（离线运行、代理、MCP、场景数据），但效果数据为项目自述，需标注未独立验证。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 6.65,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/patchy631/ai-engineering-hub",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 5,
+            "relevance": 8,
+            "originality": 4,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "仅列出主题与数量，缺少具体项目内容或技术实现细节"
+            },
+            {
+              "field": "originality",
+              "note": "教程合集形式常见，缺乏独特技术贡献的证据"
+            }
+          ],
+          "overall_comment": "摘要准确反映教程合集定位与分级结构；但属于资源汇总而非技术方案，技术深度与原创性有限，项目数量与质量未经独立核实。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.8,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/NVIDIA/auto-ontology",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 8,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及自动起草仍需专家编辑与认证这一关键限制"
+            },
+            {
+              "field": "formatting",
+              "note": "仓库未设置 topics 标签，分类信息不足"
+            }
+          ],
+          "overall_comment": "摘要准确概括自动起草本体与 MCP/CLI/API 服务方式；针对 Agent 数据分析可靠性问题有明确切入点，但项目早期、需专家认证，扩展方向未落地。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 5,
+        "total_count": 5,
+        "passed_count": 3
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-12-17.json",
+    "knowledge/articles/2026-12-17-github-trending-deepset-ai-haystack.json",
+    "knowledge/articles/2026-12-17-github-trending-headroomlabs-ai-headroom.json",
+    "knowledge/articles/2026-12-17-github-trending-nvidia-auto-ontology.json",
+    "knowledge/metrics/cost-2026-12-17.json"
+  ],
+  "flagged_at": "2026-12-17T14:51:44Z",
+  "iteration": 1,
+  "analyses_count": 2,
+  "analyses": [
+    {
+      "summary": "Faraday 是开源漏洞管理平台，聚合与归一化多款安全扫描工具结果，支持多用户协作、可视化分析与 Docker 部署。",
+      "tech_highlights": [
+        "聚合与归一化多种安全扫描工具输出，统一管理漏洞发现",
+        "支持多用户协作与团队化渗透测试工作流",
+        "提供可视化分析，面向管理者与分析师",
+        "支持 Docker Compose、Docker、PyPI 及二进制包多种部署方式"
+      ],
+      "relevance_score": 7,
+      "reason": "对安全团队和 DevSecOps 流程有直接帮助，能整合扫描结果并跟踪修复；但项目描述中 AI/自主渗透等能力在 README 摘录中未体现，实际价值以漏洞管理为主。",
+      "suggested_tags": [
+        "vulnerability-management",
+        "pentesting",
+        "security-automation",
+        "devsecops",
+        "python"
+      ],
+      "audience": [
+        "developer",
+        "security-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "AI 工程学习仓库，收录 93+ 个 LLM、RAG 与 AI Agent 实战项目教程，按初/中/高级分级，以 Jupyter Notebook 为主。",
+      "tech_highlights": [
+        "93+ 个可运行项目，覆盖 LLM、RAG、Agent、MCP 等主题",
+        "按难度分级（22 初级 / 48 中级 / 23 高级），附学习路线图",
+        "以 Notebook 形式提供可复现的端到端示例"
+      ],
+      "relevance_score": 7,
+      "reason": "内容覆盖面广、分级清晰，对学习 LLM/RAG/Agent 工程实践有直接帮助；但本质是教程合集而非框架或工具，创新性有限，且项目数量与质量未经独立核实。",
+      "suggested_tags": [
+        "llm",
+        "rag",
+        "ai-agents",
+        "tutorials",
+        "jupyter-notebook",
+        "mcp"
+      ],
+      "audience": [
+        "developer",
+        "researcher",
+        "beginner"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.75,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/deepset-ai/haystack",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 5,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及 Python 语言与 pip/Docker 安装方式，可补充以增强实用性"
+          },
+          {
+            "field": "technical_depth",
+            "note": "仅有功能描述，缺少管道/组件机制、性能或生产案例等具体细节"
+          }
+        ],
+        "overall_comment": "摘要准确覆盖框架定位与核心能力，与 README 一致；技术细节停留在功能层面，缺少架构或性能证据；同类编排框架众多，差异化有限。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 6.3,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/infobyte/faraday",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 5,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要未提及 AI/自主渗透，与仓库简介存在落差，建议说明证据不足"
+          },
+          {
+            "field": "relevance",
+            "note": "AI/LLM/Agent 相关性主要依赖仓库简介，README 摘录仅支持传统漏洞管理"
+          }
+        ],
+        "overall_comment": "摘要准确反映 README 中的漏洞聚合与协作能力；但 AI/自主渗透仅见于仓库简介，README 摘录未提供证据，AI 相关性偏弱。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 8.2,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/headroomlabs-ai/headroom",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 8,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未说明压缩效果数据来自项目自述且对散文类内容效果有限"
+          },
+          {
+            "field": "technical_depth",
+            "note": "缺少压缩算法或实现原理的描述，仅有接入方式与效果数字"
+          }
+        ],
+        "overall_comment": "摘要准确概括压缩对象与三种接入形态；技术细节较具体（离线运行、代理、MCP、场景数据），但效果数据为项目自述，需标注未独立验证。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 6.65,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/patchy631/ai-engineering-hub",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 5,
+          "relevance": 8,
+          "originality": 4,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "仅列出主题与数量，缺少具体项目内容或技术实现细节"
+          },
+          {
+            "field": "originality",
+            "note": "教程合集形式常见，缺乏独特技术贡献的证据"
+          }
+        ],
+        "overall_comment": "摘要准确反映教程合集定位与分级结构；但属于资源汇总而非技术方案，技术深度与原创性有限，项目数量与质量未经独立核实。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.8,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/NVIDIA/auto-ontology",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 8,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及自动起草仍需专家编辑与认证这一关键限制"
+          },
+          {
+            "field": "formatting",
+            "note": "仓库未设置 topics 标签，分类信息不足"
+          }
+        ],
+        "overall_comment": "摘要准确概括自动起草本体与 MCP/CLI/API 服务方式；针对 Agent 数据分析可靠性问题有明确切入点，但项目早期、需专家认证，扩展方向未落地。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 5,
+      "total_count": 5,
+      "passed_count": 3
+    }
+  },
+  "errors": []
+}

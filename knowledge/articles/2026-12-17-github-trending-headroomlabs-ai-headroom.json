@@ -1,0 +1,32 @@
+{
+  "id": "github-20261217-headroomlabs-ai-headroom",
+  "title": "headroomlabs-ai/headroom: Headroom 在内容进入 LLM 前压缩工具输出、日志、文件和 RAG 片段，宣称可减少输入 token 且答案不变",
+  "source": "github-trending",
+  "source_url": "https://github.com/headroomlabs-ai/headroom",
+  "collected_at": "2026-12-17T14:51:14Z",
+  "summary": "Headroom 在内容进入 LLM 前压缩工具输出、日志、文件和 RAG 片段，宣称可减少输入 token 且答案不变，提供库、代理和 MCP 服务器。",
+  "analysis": {
+    "tech_highlights": [
+      "本地进程内压缩，无需 API key 或模型下载，支持离线运行",
+      "提供 Python 库、FastAPI 代理和 MCP 服务器多种接入方式",
+      "面向 Claude Code、Cursor 等编码代理，宣称零代码改动接入",
+      "宣称在四类代理场景减少 21–57% 输入 token，重复 JSON 数组和日志行可达 90%+"
+    ],
+    "relevance_score": 7,
+    "reason": "针对 LLM 上下文窗口和 token 成本的实际痛点，提供多种集成方式，对开发者有直接帮助；但压缩效果数据来自项目自述，尚未独立验证，且对散文类内容效果有限。",
+    "risks": []
+  },
+  "tags": [
+    "llm",
+    "token-optimization",
+    "context-engineering",
+    "mcp",
+    "proxy",
+    "rag"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

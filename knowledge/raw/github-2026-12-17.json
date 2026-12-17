@@ -1,0 +1,121 @@
+{
+  "source": "github",
+  "collected_at": "2026-12-17T14:51:14Z",
+  "items": [
+    {
+      "name": "deepset-ai/haystack",
+      "url": "https://github.com/deepset-ai/haystack",
+      "summary": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and generation. Built for scalable agents, RAG, multimodal applications, semantic search, and conversational systems.",
+      "stars": 27256,
+      "language": "Python",
+      "topics": [
+        "agent-framework",
+        "agentic-ai",
+        "agentic-rag",
+        "agents",
+        "ai",
+        "ai-agents",
+        "context-engineering",
+        "framework",
+        "genai",
+        "generative-ai",
+        "information-retrieval",
+        "large-language-models",
+        "llm",
+        "mcp",
+        "multi-agent",
+        "orchestration",
+        "python",
+        "rag",
+        "retrieval-augmented-generation",
+        "semantic-search"
+      ],
+      "readme_excerpt": "Haystack is an open-source AI orchestration framework for building production-ready LLM applications in Python.\nDesign modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and generation. Build scalable RAG systems, multimodal applications, semantic search, question answering, and autonomous agents, all in a transparent architecture that lets you experiment, customize deeply, and deploy with confidence.\nTable of Contents\nInstallation\nDocumentation\nFeatures\nHaystack Enterprise: Support & Platform\nTelemetry\n🖖 Community\nContributing to Haystack\nOrganizations using Haystack\nInstallation\nThe simplest way to get Haystack is via pip:\nInstall nightly pre-releases to try the newest features:\nHaystack supports multiple installation methods, including Docker images. For a comprehensive guide, please refer\nto the documentation.\nDocumentation\nIf you're new to the project, check out \"What is Haystack?\" then go\nthrough the \"Get Started Guide\" and build your first LLM application\nin a matter of minutes. Keep learning with the tutorials. For more advanced\nuse cases, or just to get some inspiration, you can browse our Haystack recipes in the\nCookbook.\nAt any g"
+    },
+    {
+      "name": "infobyte/faraday",
+      "url": "https://github.com/infobyte/faraday",
+      "summary": "Open-source and AI-powered cybersecurity tools for offensive security, vulnerability management, and autonomous pentesting. Built by hackers in Latin America, used worldwide.",
+      "stars": 7068,
+      "language": "Python",
+      "topics": [
+        "appsec",
+        "autonomous-agents",
+        "autonomous-pentest",
+        "collaboration",
+        "continuous-scanning",
+        "cve",
+        "cybersecurity",
+        "devops",
+        "devsecops",
+        "infosec",
+        "llm",
+        "orchestration",
+        "penetration-testing",
+        "pentesting",
+        "security",
+        "security-audit",
+        "security-automation",
+        "vulnerability",
+        "vulnerability-management",
+        "vulnerability-scanners"
+      ],
+      "readme_excerpt": "Open Source Vulnerability Manager\nSecurity has two difficult tasks: designing smart ways of getting new information, and keeping track of findings to improve remediation efforts. With Faraday, you may focus on discovering vulnerabilities while we help you with the rest. Just use it in your terminal and get your work organized on the run.\nFaraday was made to let you take advantage of the available tools in the community in a truly multiuser way.\nFaraday aggregates and normalizes the data you load, allowing exploring it into different visualizations that are useful to managers and analysts alike.\nTo read about the latest features check out the release notes!\nInstall\nDocker-compose\nThe easiest way to get faraday up and running is using our docker-compose\nIf you want to customize, you can find an example config over here Link\nDocker\nYou need to have a Postgres running first.\nPyPi\nBinary Packages (Debian/RPM)\nYou can find the installers on our releases page\nAdd your user to the faraday group and then run\nSource\nIf you want to run directly from this repo, this is the recommended way:\nCheck out our documentation for detailed information on how to install Faraday in all of our supported pl"
+    },
+    {
+      "name": "headroomlabs-ai/headroom",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "summary": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+      "stars": 82219,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "ai",
+        "anthropic",
+        "claude-code",
+        "compression",
+        "context-engineering",
+        "context-window",
+        "cursor",
+        "fastapi",
+        "langchain",
+        "llm",
+        "mcp",
+        "openai",
+        "prompt-engineering",
+        "proxy",
+        "python",
+        "rag",
+        "token-optimization",
+        "tokens",
+        "typescript"
+      ],
+      "readme_excerpt": "<a href=\" ·\nHeadroom for Teams ·\nInstall ·\nProof ·\nAgents ·\n<a href=\" ·\n<a href=\" ·\n<a href=\"\nAI agents / LLMs: read <a href=\" here, or fetch\n·\n.\nHeadroom ( headroom-ai on PyPI and npm) compresses everything your AI agent\nreads — tool outputs, logs, RAG chunks, files, and conversation history — before\nit reaches the LLM. Same answers, fewer input tokens. Measured: 21–57% fewer\ninput tokens on four agent scenarios, 90%+ on repeated JSON arrays and log\nlines, little on prose (Proof). Compression\nruns on your machine; no prompt or file content is sent anywhere to be compressed.\nStart here\nMy app calls an LLM (Python, LangChain, LiteLLM, Agno, Strands):\nNo API key, no model download, in-process. Set HEADROOM OFFLINE=1 for a\nzero-network run. Tool and assistant messages are compressed; user messages are\nleft alone unless you pass compress user messages=True .\nFastAPI example ·\nAPI reference.\nTypeScript apps: npm install headroom-ai plus the proxy\n( pip install \"headroom-ai[proxy]\" , headroom proxy --port 8787 ); the npm SDK\nsends messages to it. TypeScript quickstart\nI run coding agents (Claude Code, Codex, Cursor, Copilot, OpenCode, Aider):\nZero code changes. Agent compatibility ·\nProx"
+    },
+    {
+      "name": "patchy631/ai-engineering-hub",
+      "url": "https://github.com/patchy631/ai-engineering-hub",
+      "summary": "In-depth tutorials on LLMs, RAGs and real-world AI agent applications.",
+      "stars": 42444,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "agents",
+        "ai",
+        "llms",
+        "machine-learning",
+        "mcp",
+        "rag"
+      ],
+      "readme_excerpt": "<a href=\"\nAI Engineering Hub 🚀\nWelcome to the AI Engineering Hub - your comprehensive resource for learning and building with AI!\n🌟 Why This Repo?\nAI Engineering is advancing rapidly, and staying at the forefront requires both deep understanding and hands-on experience. Here, you will find:\n93+ Production-Ready Projects across all skill levels\nIn-depth tutorials on LLMs, RAG, Agents, and more\nReal-world AI agent applications\nExamples to implement, adapt, and scale in your projects\nWhether you're a beginner, practitioner, or researcher, this repo provides resources for all skill levels to experiment and succeed in AI engineering.\n📋 Table of Contents\nGetting Started\nNewsletter\nProjects by Difficulty\nBeginner Projects (22)\nIntermediate Projects (48)\nAdvanced Projects (23)\nContributing\nLicense\n🎯 Getting Started\nNew to AI Engineering? Start here:\n1. Complete Beginners : Check out the AI Engineering Roadmap for a comprehensive learning path\n2. Learn the Basics : Start with Beginner Projects like OCR apps and simple RAG implementations\n3. Build Your Skills : Move to Intermediate Projects with agents and complex workflows\n4. Master Advanced Concepts : Tackle Advanced Projects including fin"
+    },
+    {
+      "name": "NVIDIA/auto-ontology",
+      "url": "https://github.com/NVIDIA/auto-ontology",
+      "summary": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
+      "stars": 20413,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Auto Ontology\nAgents can retrieve documents and query databases, but reliability gates agentic analytics: a revenue metric answered faster is worth nothing if the number is wrong. Agents need context to answer accurately: what each business concept means, where it lives, how it connects, how to calculate it, where it comes from, and whether to trust it. An ontology holds that context: a shared, governed map from the concepts people ask about to the data behind them.\nNVIDIA Auto Ontology is an open library that drafts an ontology from existing context (schemas, metadata, query history), reconciles definitions across systems, and serves it to any agent harness through MCP, CLI, and API. It complements the semantic models you already own, and Apache Ossie keeps it portable. Structured data analytics (text-to-SQL) is the first use case; the library will expand to unstructured data and more kinds of grounded agentic analysis.\nThe Auto in the name covers the first draft. Expert edits and certification remain essential, especially for business logic that schemas and metadata don't capture, such as how finance recognizes revenue or which customers count as active. Auto Ontology reduces the"
+    }
+  ]
+}

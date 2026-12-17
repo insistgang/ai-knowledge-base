@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T14:51:14Z",
+  "budget": {
+    "budget_usd": 0.1,
+    "current_cost_usd": 0.012023,
+    "remaining_usd": 0.087977,
+    "exceeded": false
+  },
+  "runs": [
+    {
+      "calls": 5,
+      "prompt_tokens": 3213,
+      "completion_tokens": 1212,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3213,
+      "total_tokens": 4425,
+      "estimated_cost_usd": 0.006849,
+      "source": "github",
+      "model": "deepseek-flash"
+    },
+    {
+      "calls": 1,
+      "prompt_tokens": 3230,
+      "completion_tokens": 648,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3230,
+      "total_tokens": 3878,
+      "estimated_cost_usd": 0.005174,
+      "source": "workflow",
+      "model": "deepseek-flash"
+    }
+  ],
+  "total": {
+    "calls": 6,
+    "prompt_tokens": 6443,
+    "completion_tokens": 1860,
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 6443,
+    "total_tokens": 8303,
+    "estimated_cost_usd": 0.012023
+  },
+  "calls": [
+    {
+      "source": "github",
+      "item_name": "deepset-ai/haystack",
+      "model": "deepseek-flash",
+      "prompt_tokens": 674,
+      "completion_tokens": 216,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 674,
+      "total_tokens": 890,
+      "estimated_cost_usd": 0.001322
+    },
+    {
+      "source": "github",
+      "item_name": "infobyte/faraday",
+      "model": "deepseek-flash",
+      "prompt_tokens": 657,
+      "completion_tokens": 222,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 657,
+      "total_tokens": 879,
+      "estimated_cost_usd": 0.001323
+    },
+    {
+      "source": "github",
+      "item_name": "headroomlabs-ai/headroom",
+      "model": "deepseek-flash",
+      "prompt_tokens": 757,
+      "completion_tokens": 252,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 757,
+      "total_tokens": 1009,
+      "estimated_cost_usd": 0.001513
+    },
+    {
+      "source": "github",
+      "item_name": "patchy631/ai-engineering-hub",
+      "model": "deepseek-flash",
+      "prompt_tokens": 574,
+      "completion_tokens": 222,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 574,
+      "total_tokens": 796,
+      "estimated_cost_usd": 0.00124
+    },
+    {
+      "source": "github",
+      "item_name": "NVIDIA/auto-ontology",
+      "model": "deepseek-flash",
+      "prompt_tokens": 551,
+      "completion_tokens": 300,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 551,
+      "total_tokens": 851,
+      "estimated_cost_usd": 0.001451
+    },
+    {
+      "source": "workflow",
+      "item_name": "review",
+      "model": "deepseek-flash",
+      "prompt_tokens": 3230,
+      "completion_tokens": 648,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3230,
+      "total_tokens": 3878,
+      "estimated_cost_usd": 0.005174
+    }
+  ]
+}

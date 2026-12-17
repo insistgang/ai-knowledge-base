@@ -1,0 +1,33 @@
+{
+  "id": "github-20261217-nvidia-auto-ontology",
+  "title": "NVIDIA/auto-ontology: NVIDIA 开源的 Python 框架，从 schema、元数据与查询历史自动起草本体，并通过 MCP、CLI、API",
+  "source": "github-trending",
+  "source_url": "https://github.com/NVIDIA/auto-ontology",
+  "collected_at": "2026-12-17T14:51:14Z",
+  "summary": "NVIDIA 开源的 Python 框架，从 schema、元数据与查询历史自动起草本体，并通过 MCP、CLI、API 向 Agent 提供语义图推理层，首个用例为 text-to-SQL。",
+  "analysis": {
+    "tech_highlights": [
+      "从现有 schema、元数据、查询历史自动起草本体，并跨系统对齐定义",
+      "通过 MCP、CLI 和 API 向任意 Agent 框架提供本体服务",
+      "面向 text-to-SQL 的确定性查询生成与可解释推理，强调可靠性而非速度",
+      "声明兼容 Apache Ossie 以保持可移植性，并可与已有语义模型互补"
+    ],
+    "relevance_score": 7,
+    "reason": "针对 Agent 数据分析中语义上下文缺失与可靠性问题给出工程化方案，对构建 text-to-SQL 和 Agent 工作流的开发者有直接参考价值；但项目处于早期，README 明确说明自动起草仍需专家编辑与认证，且后续扩展方向尚未落地，因此未达 8 分以上。",
+    "risks": []
+  },
+  "tags": [
+    "ontology",
+    "knowledge-graph",
+    "text-to-sql",
+    "llm-agents",
+    "mcp",
+    "semantic-layer"
+  ],
+  "audience": [
+    "developer",
+    "data-engineer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}
