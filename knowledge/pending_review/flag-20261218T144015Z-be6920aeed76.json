@@ -1,0 +1,425 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-12-18T14:39:49Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": 6.7,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/josStorer/RWKV-Runner",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 7,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "tech_highlights",
+          "note": "“基于 Wails 与 TypeScript 构建”中的 Wails 未在证据中出现，属无依据推断。"
+        },
+        {
+          "field": "summary",
+          "note": "摘要未提及“仅数 MB 轻量可执行程序”这一来源强调的核心卖点。"
+        }
+      ],
+      "overall_comment": "摘要与来源一致，OpenAI API 兼容是主要价值点；但技术亮点中“基于 Wails 构建”在证据中无依据。",
+      "raw": {
+        "name": "josStorer/RWKV-Runner",
+        "url": "https://github.com/josStorer/RWKV-Runner",
+        "summary": "A RWKV management and startup tool, full automation, only 8MB. And provides an interface compatible with the OpenAI API. RWKV is a large language model that is fully open source and available for commercial use.",
+        "stars": 6508,
+        "language": "TypeScript",
+        "topics": [
+          "api",
+          "api-client",
+          "chatgpt",
+          "llm",
+          "rwkv",
+          "tool",
+          "wails"
+        ],
+        "readme_excerpt": "RWKV Runner\nThis project aims to eliminate the barriers of using large language models by automating everything for you. All you\nneed is a lightweight executable program of just a few megabytes. Additionally, this project provides an interface\ncompatible with the OpenAI API, which means that every ChatGPT client is an RWKV client.\n[![license][license-image]][license-url]\n[![release][release-image]][release-url]\n[![py-version][py-version-image]][py-version-url]\nEnglish 简体中文 日本語\nInstall\n[![Windows][Windows-image]][Windows-url]\n[![MacOS][MacOS-image]][MacOS-url]\n[![Linux][Linux-image]][Linux-url]\nFAQs Preview [Download][download-url] Simple Deploy Example Server Deploy Examples MIDI Hardware Input\n[license-url]:\n[release-url]:\n[py-version-url]:\n[download-url]:\n[Windows-url]:\n[MacOS-url]:\n[Linux-url]:\nTips\nYou can deploy backend-python on a server and use this program as a client only. Fill in\nyour server address in the Settings API URL .\nIf you are deploying and providing public services, please limit the request size through API gateway to prevent\nexcessive resource usage caused by submitting overly long prompts. Additionally, please restrict the upper limit of\nrequests' max tokens b"
+      },
+      "analysis": {
+        "summary": "RWKV-Runner 是 RWKV 大模型的轻量级管理与启动工具，自动化部署，并提供 OpenAI API 兼容接口。",
+        "tech_highlights": [
+          "仅数 MB 的轻量可执行程序，自动化模型管理与启动",
+          "提供 OpenAI API 兼容接口，可复用现有 ChatGPT 客户端",
+          "支持 Windows/MacOS/Linux 多平台，基于 Wails 与 TypeScript 构建",
+          "支持前后端分离部署，可作为纯客户端连接远程后端"
+        ],
+        "relevance_score": 7,
+        "reason": "对使用和部署 RWKV 模型的开发者有直接帮助，OpenAI API 兼容性降低接入成本；但主要面向 RWKV 生态，通用性有限。",
+        "suggested_tags": [
+          "rwkv",
+          "llm",
+          "openai-api",
+          "wails",
+          "typescript"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.05,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/agent0ai/agent-zero",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要称“独立 Linux 沙箱工作区”，证据仅说“runs in a sandbox”，未明确沙箱类型，措辞略强于来源。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "证据未展示智能体循环、工具调用或记忆机制等核心架构细节，技术深度受限。"
+            }
+          ],
+          "overall_comment": "摘要准确概括了 Agent Zero 的定位与能力，但技术细节主要停留在部署层面，核心架构未在证据中体现。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 6.7,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/josStorer/RWKV-Runner",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "tech_highlights",
+              "note": "“基于 Wails 与 TypeScript 构建”中的 Wails 未在证据中出现，属无依据推断。"
+            },
+            {
+              "field": "summary",
+              "note": "摘要未提及“仅数 MB 轻量可执行程序”这一来源强调的核心卖点。"
+            }
+          ],
+          "overall_comment": "摘要与来源一致，OpenAI API 兼容是主要价值点；但技术亮点中“基于 Wails 构建”在证据中无依据。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 8.3,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/microsoft/playwright-mcp",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要未体现 README 中关于 CLI+SKILLS 在高吞吐编码代理场景更省 token 的重要限定，可能让读者高估 MCP 的普适性。"
+            }
+          ],
+          "overall_comment": "摘要精准，技术细节（无障碍快照、CLI+SKILLS 对比）均有来源支撑，与 LLM/Agent 高度相关。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 7.65,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/comet-ml/opik",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "tech_highlights",
+              "note": "“集成 LangChain、LlamaIndex、OpenAI 等生态”仅由 topics 标签推断，README 摘录未明确说明集成方式。"
+            },
+            {
+              "field": "summary",
+              "note": "摘要未提及 Apache-2.0 许可与自托管能力，而这是来源强调的要点。"
+            }
+          ],
+          "overall_comment": "摘要准确覆盖平台定位，技术亮点基本有据；但“集成 LangChain、LlamaIndex、OpenAI 等生态”在证据中仅见 topics 标签，支撑较弱。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.2,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/elizaOS/eliza",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "“支持 Discord、Slack、Telegram 等平台”未在 README 摘录中出现，属无依据补充。"
+            },
+            {
+              "field": "tech_highlights",
+              "note": "“多平台助手插件（Discord、Slack、Telegram）与 RAG、swarm 等主题”缺乏证据支持，仅 topics 含 chatbot/agentic。"
+            },
+            {
+              "field": "summary",
+              "note": "摘要未提及证据中突出的规格驱动开发与 Dafny/Quint 验证流程，遗漏了项目最具特色的部分。"
+            }
+          ],
+          "overall_comment": "摘要抓住了智能体操作系统定位，形式化验证是特色；但“支持 Discord、Slack、Telegram 等平台”及“RAG、swarm”在证据中无直接支撑。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 5,
+        "total_count": 5,
+        "passed_count": 4
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-12-18.json",
+    "knowledge/articles/2026-12-18-github-trending-agent0ai-agent-zero.json",
+    "knowledge/articles/2026-12-18-github-trending-microsoft-playwright-mcp.json",
+    "knowledge/articles/2026-12-18-github-trending-comet-ml-opik.json",
+    "knowledge/articles/2026-12-18-github-trending-elizaos-eliza.json",
+    "knowledge/metrics/cost-2026-12-18.json"
+  ],
+  "flagged_at": "2026-12-18T14:40:15Z",
+  "iteration": 1,
+  "analyses_count": 1,
+  "analyses": [
+    {
+      "summary": "RWKV-Runner 是 RWKV 大模型的轻量级管理与启动工具，自动化部署，并提供 OpenAI API 兼容接口。",
+      "tech_highlights": [
+        "仅数 MB 的轻量可执行程序，自动化模型管理与启动",
+        "提供 OpenAI API 兼容接口，可复用现有 ChatGPT 客户端",
+        "支持 Windows/MacOS/Linux 多平台，基于 Wails 与 TypeScript 构建",
+        "支持前后端分离部署，可作为纯客户端连接远程后端"
+      ],
+      "relevance_score": 7,
+      "reason": "对使用和部署 RWKV 模型的开发者有直接帮助，OpenAI API 兼容性降低接入成本；但主要面向 RWKV 生态，通用性有限。",
+      "suggested_tags": [
+        "rwkv",
+        "llm",
+        "openai-api",
+        "wails",
+        "typescript"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.05,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/agent0ai/agent-zero",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要称“独立 Linux 沙箱工作区”，证据仅说“runs in a sandbox”，未明确沙箱类型，措辞略强于来源。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "证据未展示智能体循环、工具调用或记忆机制等核心架构细节，技术深度受限。"
+          }
+        ],
+        "overall_comment": "摘要准确概括了 Agent Zero 的定位与能力，但技术细节主要停留在部署层面，核心架构未在证据中体现。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 6.7,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/josStorer/RWKV-Runner",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "tech_highlights",
+            "note": "“基于 Wails 与 TypeScript 构建”中的 Wails 未在证据中出现，属无依据推断。"
+          },
+          {
+            "field": "summary",
+            "note": "摘要未提及“仅数 MB 轻量可执行程序”这一来源强调的核心卖点。"
+          }
+        ],
+        "overall_comment": "摘要与来源一致，OpenAI API 兼容是主要价值点；但技术亮点中“基于 Wails 构建”在证据中无依据。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 8.3,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/microsoft/playwright-mcp",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要未体现 README 中关于 CLI+SKILLS 在高吞吐编码代理场景更省 token 的重要限定，可能让读者高估 MCP 的普适性。"
+          }
+        ],
+        "overall_comment": "摘要精准，技术细节（无障碍快照、CLI+SKILLS 对比）均有来源支撑，与 LLM/Agent 高度相关。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 7.65,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/comet-ml/opik",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "tech_highlights",
+            "note": "“集成 LangChain、LlamaIndex、OpenAI 等生态”仅由 topics 标签推断，README 摘录未明确说明集成方式。"
+          },
+          {
+            "field": "summary",
+            "note": "摘要未提及 Apache-2.0 许可与自托管能力，而这是来源强调的要点。"
+          }
+        ],
+        "overall_comment": "摘要准确覆盖平台定位，技术亮点基本有据；但“集成 LangChain、LlamaIndex、OpenAI 等生态”在证据中仅见 topics 标签，支撑较弱。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.2,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/elizaOS/eliza",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "“支持 Discord、Slack、Telegram 等平台”未在 README 摘录中出现，属无依据补充。"
+          },
+          {
+            "field": "tech_highlights",
+            "note": "“多平台助手插件（Discord、Slack、Telegram）与 RAG、swarm 等主题”缺乏证据支持，仅 topics 含 chatbot/agentic。"
+          },
+          {
+            "field": "summary",
+            "note": "摘要未提及证据中突出的规格驱动开发与 Dafny/Quint 验证流程，遗漏了项目最具特色的部分。"
+          }
+        ],
+        "overall_comment": "摘要抓住了智能体操作系统定位，形式化验证是特色；但“支持 Discord、Slack、Telegram 等平台”及“RAG、swarm”在证据中无直接支撑。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 5,
+      "total_count": 5,
+      "passed_count": 4
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T14:39:49Z",
+  "budget": {
+    "budget_usd": 0.1,
+    "current_cost_usd": 0.011693,
+    "remaining_usd": 0.088307,
+    "exceeded": false
+  },
+  "runs": [
+    {
+      "calls": 5,
+      "prompt_tokens": 3057,
+      "completion_tokens": 1073,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3057,
+      "total_tokens": 4130,
+      "estimated_cost_usd": 0.006276,
+      "source": "github",
+      "model": "deepseek-flash"
+    },
+    {
+      "calls": 1,
+      "prompt_tokens": 3122,
+      "completion_tokens": 765,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3122,
+      "total_tokens": 3887,
+      "estimated_cost_usd": 0.005417,
+      "source": "workflow",
+      "model": "deepseek-flash"
+    }
+  ],
+  "total": {
+    "calls": 6,
+    "prompt_tokens": 6179,
+    "completion_tokens": 1838,
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 6179,
+    "total_tokens": 8017,
+    "estimated_cost_usd": 0.011693
+  },
+  "calls": [
+    {
+      "source": "github",
+      "item_name": "agent0ai/agent-zero",
+      "model": "deepseek-flash",
+      "prompt_tokens": 573,
+      "completion_tokens": 209,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 573,
+      "total_tokens": 782,
+      "estimated_cost_usd": 0.0012
+    },
+    {
+      "source": "github",
+      "item_name": "josStorer/RWKV-Runner",
+      "model": "deepseek-flash",
+      "prompt_tokens": 645,
+      "completion_tokens": 195,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 645,
+      "total_tokens": 840,
+      "estimated_cost_usd": 0.00123
+    },
+    {
+      "source": "github",
+      "item_name": "microsoft/playwright-mcp",
+      "model": "deepseek-flash",
+      "prompt_tokens": 527,
+      "completion_tokens": 213,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 527,
+      "total_tokens": 740,
+      "estimated_cost_usd": 0.001166
+    },
+    {
+      "source": "github",
+      "item_name": "comet-ml/opik",
+      "model": "deepseek-flash",
+      "prompt_tokens": 702,
+      "completion_tokens": 217,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 702,
+      "total_tokens": 919,
+      "estimated_cost_usd": 0.001353
+    },
+    {
+      "source": "github",
+      "item_name": "elizaOS/eliza",
+      "model": "deepseek-flash",
+      "prompt_tokens": 610,
+      "completion_tokens": 239,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 610,
+      "total_tokens": 849,
+      "estimated_cost_usd": 0.001327
+    },
+    {
+      "source": "workflow",
+      "item_name": "review",
+      "model": "deepseek-flash",
+      "prompt_tokens": 3122,
+      "completion_tokens": 765,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3122,
+      "total_tokens": 3887,
+      "estimated_cost_usd": 0.005417
+    }
+  ]
+}

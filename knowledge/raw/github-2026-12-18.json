@@ -1,0 +1,97 @@
+{
+  "source": "github",
+  "collected_at": "2026-12-18T14:39:49Z",
+  "items": [
+    {
+      "name": "agent0ai/agent-zero",
+      "url": "https://github.com/agent0ai/agent-zero",
+      "summary": "Agent Zero AI framework",
+      "stars": 20176,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "ai",
+        "assistant",
+        "autonomous",
+        "linux",
+        "zero"
+      ],
+      "readme_excerpt": "Agent Zero\nGive your agent a full Linux computer.\nAgent Zero is an open-source AI agent with its own Linux workspace. It can research, write code, create and work with documents using a terminal, browser, and desktop apps. It runs in a sandbox, but you can step in, and connect it to local files on your own computer when needed.\nGet started · Installation guide\nQuick Start\nWhy Agent Zero\nTry These First\nDeep Dives\nDocs\nQuick Start\nChoose A0 Launcher for a desktop computer, or A0 Install for a server or shell-only environment.\nYou will need a supported AI account, a provider API key, or a local model server to start chatting.\nDesktop setup\nA0 Launcher is recommended for desktop computers. It guides you through Docker setup, creates your Agent Zero instance, and opens the Web UI.\nDownload A0 Launcher v1.11 for your operating system and processor:\nPlatform Recommended download Other processors\nWindows Windows x64 · Intel / AMD Windows ARM64\nmacOS Apple Silicon · M-series Macs Intel Macs only\nLinux Linux x64 · Intel / AMD Linux ARM64\n1. Open Launcher and follow any Docker setup prompt.\n2. Create an Instance , a separate Agent Zero setup. Choose Download Agent Zero or Run Agent Zero , ke"
+    },
+    {
+      "name": "josStorer/RWKV-Runner",
+      "url": "https://github.com/josStorer/RWKV-Runner",
+      "summary": "A RWKV management and startup tool, full automation, only 8MB. And provides an interface compatible with the OpenAI API. RWKV is a large language model that is fully open source and available for commercial use.",
+      "stars": 6508,
+      "language": "TypeScript",
+      "topics": [
+        "api",
+        "api-client",
+        "chatgpt",
+        "llm",
+        "rwkv",
+        "tool",
+        "wails"
+      ],
+      "readme_excerpt": "RWKV Runner\nThis project aims to eliminate the barriers of using large language models by automating everything for you. All you\nneed is a lightweight executable program of just a few megabytes. Additionally, this project provides an interface\ncompatible with the OpenAI API, which means that every ChatGPT client is an RWKV client.\n[![license][license-image]][license-url]\n[![release][release-image]][release-url]\n[![py-version][py-version-image]][py-version-url]\nEnglish 简体中文 日本語\nInstall\n[![Windows][Windows-image]][Windows-url]\n[![MacOS][MacOS-image]][MacOS-url]\n[![Linux][Linux-image]][Linux-url]\nFAQs Preview [Download][download-url] Simple Deploy Example Server Deploy Examples MIDI Hardware Input\n[license-url]:\n[release-url]:\n[py-version-url]:\n[download-url]:\n[Windows-url]:\n[MacOS-url]:\n[Linux-url]:\nTips\nYou can deploy backend-python on a server and use this program as a client only. Fill in\nyour server address in the Settings API URL .\nIf you are deploying and providing public services, please limit the request size through API gateway to prevent\nexcessive resource usage caused by submitting overly long prompts. Additionally, please restrict the upper limit of\nrequests' max tokens b"
+    },
+    {
+      "name": "microsoft/playwright-mcp",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "summary": "Playwright MCP server",
+      "stars": 41206,
+      "language": "TypeScript",
+      "topics": [
+        "mcp",
+        "playwright"
+      ],
+      "readme_excerpt": "Playwright MCP\nA Model Context Protocol (MCP) server that provides browser automation capabilities using Playwright. This server enables LLMs to interact with web pages through structured accessibility snapshots, bypassing the need for screenshots or visually-tuned models.\nPlaywright MCP vs Playwright CLI\nThis package provides MCP interface into Playwright. If you are using a coding agent , you might benefit from using the CLI+SKILLS instead.\nCLI : Modern coding agents increasingly favor CLI–based workflows exposed as SKILLs over MCP because CLI invocations are more token-efficient: they avoid loading large tool schemas and verbose accessibility trees into the model context, allowing agents to act through concise, purpose-built commands. This makes CLI + SKILLs better suited for high-throughput coding agents that must balance browser automation with large codebases, tests, and reasoning within limited context windows. Learn more about Playwright CLI with SKILLS .\nMCP : MCP remains relevant for specialized agentic loops that benefit from persistent state, rich introspection, and iterative reasoning over page structure, such as exploratory automation, self-healing tests, or long-runn"
+    },
+    {
+      "name": "comet-ml/opik",
+      "url": "https://github.com/comet-ml/opik",
+      "summary": "Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.",
+      "stars": 23661,
+      "language": "Java",
+      "topics": [
+        "evaluation",
+        "langchain",
+        "llama-index",
+        "llm",
+        "llm-evaluation",
+        "llm-observability",
+        "llmops",
+        "open-source",
+        "openai",
+        "playground",
+        "prompt-engineering"
+      ],
+      "readme_excerpt": "English 简体中文 Español Français Deutsch 日本語 한국어\n<a href=\"\n<source media=\"(prefers-color-scheme: dark)\" srcset=\"\n<source media=\"(prefers-color-scheme: light)\" srcset=\"\nOpik: Open-Source LLM Observability, Evaluation & AI Agent Tracing\nOpik is the open-source LLM observability and evaluation platform for AI agent tracing, LLM evaluation, prompt management, and production monitoring. Built by <a href=\" Apache-2.0 licensed, free to self-host the full platform, with 20,000+ GitHub stars.\n<a href=\" •\n•\n<a href=\" •\n<a href=\" •\n<a href=\"\nLast updated: 2026-07-17\n🚀 What is Opik? • ⚡ Quick Start • 📊 How Does Opik Compare? • ❓ FAQ • 🛠️ Opik Server Installation • 💻 Opik Client SDK • 📝 Logging Traces\n🧑‍⚖️ LLM as a Judge • 🔍 Evaluating your Application • ⭐ Star Us • 🤝 Contributing\n🚀 What is Opik?\nOpik covers the full LLM application lifecycle, from the first trace in development to production monitoring, for teams building LLM apps and AI agents. Key offerings include:\nAI Agent Tracing & Observability : Deep tracing of LLM calls, conversation logging, and agent activity, with full trace trees for multi-step agents and tool calls.\nLLM Evaluation : Datasets, experiments, and LLM-as-a-judge metrics f"
+    },
+    {
+      "name": "elizaOS/eliza",
+      "url": "https://github.com/elizaOS/eliza",
+      "summary": "Open source agentic operating system",
+      "stars": 19990,
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "agentic",
+        "ai",
+        "autonomous",
+        "chatbot",
+        "crypto",
+        "discord",
+        "eliza",
+        "elizaos",
+        "framework",
+        "plugins",
+        "rag",
+        "slack",
+        "swarm",
+        "telegram"
+      ],
+      "readme_excerpt": "Eliza on Vibestack\nThis workspace specifies Eliza v4 on Vibestack: the kernel, the agent host,\nthe device image, the cloud services and the assistant plugins. Agents run\non the device; the cloud serves identity, billing and model access. The\nspecification covers requirements, Quint models, and the generated\ncontracts for the VibeLang and Effect implementation.\nStart with the package specifications,\nthe agent procedure and the spec reference.\nThe vendored Vibestack toolchain incorporates upstream changes through VibeStack 0.4.6. Eliza retains its repository lint and verification policies.\nSetup and verification\nUse Node 26, pnpm 10.24.0 and Dafny 4.11.\npnpm check generates the contracts, checks model traces and replay,\nproves safety obligations, runs available journeys, and lists changes for\nreview. pnpm accept records the user's review. Each package's shell is\nimplemented from its accepted specification.\nBrowser walkthroughs against shared website twins\nUse a trusted checkout of vibestack-emulators. Run pnpm install --frozen-lockfile and pnpm start there first. In the Eliza checkout, on the same machine as the server, run\nPass a returned sites[].url and the corresponding tasks[].pr"
+    }
+  ]
+}

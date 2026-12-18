@@ -1,0 +1,31 @@
+{
+  "id": "github-20261218-microsoft-playwright-mcp",
+  "title": "microsoft/playwright-mcp: 微软官方 Playwright MCP 服务器，通过结构化无障碍快照让 LLM 操作网页，无需截图或视觉模型。",
+  "source": "github-trending",
+  "source_url": "https://github.com/microsoft/playwright-mcp",
+  "collected_at": "2026-12-18T14:39:49Z",
+  "summary": "微软官方 Playwright MCP 服务器，通过结构化无障碍快照让 LLM 操作网页，无需截图或视觉模型。",
+  "analysis": {
+    "tech_highlights": [
+      "基于 Playwright 的浏览器自动化 MCP 接口",
+      "使用无障碍快照而非截图，降低对视觉模型的依赖",
+      "支持持久状态与页面结构迭代推理，适合探索式自动化与自愈测试",
+      "README 指出 CLI+SKILLS 在编码代理场景下更省 token"
+    ],
+    "relevance_score": 8,
+    "reason": "由微软维护、直接为 LLM/代理提供浏览器自动化能力，对构建代理式测试与网页自动化有直接帮助；但 README 也说明在高吞吐编码代理场景下 CLI+SKILLS 可能更合适，适用面有一定限制。",
+    "risks": []
+  },
+  "tags": [
+    "mcp",
+    "playwright",
+    "browser-automation",
+    "llm-agents",
+    "typescript"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}
