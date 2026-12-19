@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T13:50:15Z",
+  "budget": {
+    "budget_usd": 0.1,
+    "current_cost_usd": 0.011928,
+    "remaining_usd": 0.088072,
+    "exceeded": false
+  },
+  "runs": [
+    {
+      "calls": 5,
+      "prompt_tokens": 3212,
+      "completion_tokens": 1150,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3212,
+      "total_tokens": 4362,
+      "estimated_cost_usd": 0.006662,
+      "source": "github",
+      "model": "deepseek-flash"
+    },
+    {
+      "calls": 1,
+      "prompt_tokens": 3304,
+      "completion_tokens": 654,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3304,
+      "total_tokens": 3958,
+      "estimated_cost_usd": 0.005266,
+      "source": "workflow",
+      "model": "deepseek-flash"
+    }
+  ],
+  "total": {
+    "calls": 6,
+    "prompt_tokens": 6516,
+    "completion_tokens": 1804,
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 6516,
+    "total_tokens": 8320,
+    "estimated_cost_usd": 0.011928
+  },
+  "calls": [
+    {
+      "source": "github",
+      "item_name": "camel-ai/camel",
+      "model": "deepseek-flash",
+      "prompt_tokens": 666,
+      "completion_tokens": 193,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 666,
+      "total_tokens": 859,
+      "estimated_cost_usd": 0.001245
+    },
+    {
+      "source": "github",
+      "item_name": "ModelEngine-Group/nexent",
+      "model": "deepseek-flash",
+      "prompt_tokens": 693,
+      "completion_tokens": 222,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 693,
+      "total_tokens": 915,
+      "estimated_cost_usd": 0.001359
+    },
+    {
+      "source": "github",
+      "item_name": "DayuanJiang/next-ai-draw-io",
+      "model": "deepseek-flash",
+      "prompt_tokens": 681,
+      "completion_tokens": 282,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 681,
+      "total_tokens": 963,
+      "estimated_cost_usd": 0.001527
+    },
+    {
+      "source": "github",
+      "item_name": "nashsu/llm_wiki",
+      "model": "deepseek-flash",
+      "prompt_tokens": 594,
+      "completion_tokens": 238,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 594,
+      "total_tokens": 832,
+      "estimated_cost_usd": 0.001308
+    },
+    {
+      "source": "github",
+      "item_name": "pipecat-ai/pipecat",
+      "model": "deepseek-flash",
+      "prompt_tokens": 578,
+      "completion_tokens": 215,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 578,
+      "total_tokens": 793,
+      "estimated_cost_usd": 0.001223
+    },
+    {
+      "source": "workflow",
+      "item_name": "review",
+      "model": "deepseek-flash",
+      "prompt_tokens": 3304,
+      "completion_tokens": 654,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3304,
+      "total_tokens": 3958,
+      "estimated_cost_usd": 0.005266
+    }
+  ]
+}

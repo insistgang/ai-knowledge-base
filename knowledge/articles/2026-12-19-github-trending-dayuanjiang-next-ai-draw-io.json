@@ -1,0 +1,33 @@
+{
+  "id": "github-20261219-dayuanjiang-next-ai-draw-io",
+  "title": "DayuanJiang/next-ai-draw-io: 基于 Next.js 的 AI 绘图工具，通过对话在真实 draw.io 画布上生成和编辑架构图、流程图，支持版本对比、",
+  "source": "github-trending",
+  "source_url": "https://github.com/DayuanJiang/next-ai-draw-io",
+  "collected_at": "2026-12-19T13:50:15Z",
+  "summary": "基于 Next.js 的 AI 绘图工具，通过对话在真实 draw.io 画布上生成和编辑架构图、流程图，支持版本对比、导出及 MCP 服务器接入。",
+  "analysis": {
+    "tech_highlights": [
+      "AI 对话直接操作真实 draw.io 画布，支持流式渲染与变更高亮",
+      "提供 Web、Electron 桌面端及 MCP Server，可接入 Claude Code、Cursor、VS Code 等 AI 代理",
+      "支持截图/草图重绘、PDF/Markdown/代码转图，内置 AWS/Azure/GCP/K8s 图标库",
+      "每次 AI 修改生成可对比、恢复、撤销的版本卡片，支持 .drawio/.png/.svg 导出"
+    ],
+    "relevance_score": 7,
+    "reason": "对需要快速生成架构图、流程图并集成到 AI 编码工作流的开发者有直接帮助，MCP 服务器形态契合当前 AI 代理生态；但属于应用层工具，技术深度有限，不构成格局级影响。",
+    "risks": []
+  },
+  "tags": [
+    "drawio",
+    "mcp",
+    "ai-agent",
+    "diagram-generator",
+    "nextjs",
+    "electron"
+  ],
+  "audience": [
+    "developer",
+    "architect",
+    "researcher"
+  ],
+  "status": "reviewed"
+}
