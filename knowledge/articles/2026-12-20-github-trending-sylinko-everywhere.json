@@ -1,0 +1,32 @@
+{
+  "id": "github-20261220-sylinko-everywhere",
+  "title": "Sylinko/Everywhere: Everywhere 是跨平台桌面 AI 助手，基于 C#/Avalonia，可感知当前屏幕与应用上下文，支持多 LLM",
+  "source": "github-trending",
+  "source_url": "https://github.com/Sylinko/Everywhere",
+  "collected_at": "2026-12-20T14:03:16Z",
+  "summary": "Everywhere 是跨平台桌面 AI 助手，基于 C#/Avalonia，可感知当前屏幕与应用上下文，支持多 LLM 与 MCP 工具，在任意应用中快捷唤起并执行操作。",
+  "analysis": {
+    "tech_highlights": [
+      "屏幕与 UI 感知：结合结构化 UI 树与定向截图读取当前窗口、选中文本和附件",
+      "多 LLM 支持（OpenAI、Claude、Gemini、DeepSeek 等）与 MCP 工具集成",
+      "跨平台（Windows/macOS/Linux）常驻系统托盘，快捷键就地唤起，不抢占焦点",
+      "支持子代理与计算机操作，可在多应用间连续完成任务"
+    ],
+    "relevance_score": 7,
+    "reason": "面向桌面端 AI Agent 的实用工程实现，UI 树+截图感知与 MCP 工具链对开发桌面智能助手有直接参考价值；但项目成熟度、社区规模与长期影响尚不明确，未达改变格局级别。",
+    "risks": []
+  },
+  "tags": [
+    "ai-agent",
+    "desktop-assistant",
+    "mcp",
+    "avalonia",
+    "csharp",
+    "screen-awareness"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

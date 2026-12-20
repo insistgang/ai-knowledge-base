@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T14:03:16Z",
+  "budget": {
+    "budget_usd": 0.1,
+    "current_cost_usd": 0.012459,
+    "remaining_usd": 0.087541,
+    "exceeded": false
+  },
+  "runs": [
+    {
+      "calls": 5,
+      "prompt_tokens": 3474,
+      "completion_tokens": 1251,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3474,
+      "total_tokens": 4725,
+      "estimated_cost_usd": 0.007227,
+      "source": "github",
+      "model": "deepseek-flash"
+    },
+    {
+      "calls": 1,
+      "prompt_tokens": 3594,
+      "completion_tokens": 546,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3594,
+      "total_tokens": 4140,
+      "estimated_cost_usd": 0.005232,
+      "source": "workflow",
+      "model": "deepseek-flash"
+    }
+  ],
+  "total": {
+    "calls": 6,
+    "prompt_tokens": 7068,
+    "completion_tokens": 1797,
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 7068,
+    "total_tokens": 8865,
+    "estimated_cost_usd": 0.012459
+  },
+  "calls": [
+    {
+      "source": "github",
+      "item_name": "xbtlin/ai-berkshire",
+      "model": "deepseek-flash",
+      "prompt_tokens": 1145,
+      "completion_tokens": 264,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1145,
+      "total_tokens": 1409,
+      "estimated_cost_usd": 0.001937
+    },
+    {
+      "source": "github",
+      "item_name": "Sylinko/Everywhere",
+      "model": "deepseek-flash",
+      "prompt_tokens": 647,
+      "completion_tokens": 273,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 647,
+      "total_tokens": 920,
+      "estimated_cost_usd": 0.001466
+    },
+    {
+      "source": "github",
+      "item_name": "github/github-mcp-server",
+      "model": "deepseek-flash",
+      "prompt_tokens": 520,
+      "completion_tokens": 200,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 520,
+      "total_tokens": 720,
+      "estimated_cost_usd": 0.00112
+    },
+    {
+      "source": "github",
+      "item_name": "vibrantlabsai/ragas",
+      "model": "deepseek-flash",
+      "prompt_tokens": 603,
+      "completion_tokens": 234,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 603,
+      "total_tokens": 837,
+      "estimated_cost_usd": 0.001305
+    },
+    {
+      "source": "github",
+      "item_name": "livekit/agents",
+      "model": "deepseek-flash",
+      "prompt_tokens": 559,
+      "completion_tokens": 280,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 559,
+      "total_tokens": 839,
+      "estimated_cost_usd": 0.001399
+    },
+    {
+      "source": "workflow",
+      "item_name": "review",
+      "model": "deepseek-flash",
+      "prompt_tokens": 3594,
+      "completion_tokens": 546,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3594,
+      "total_tokens": 4140,
+      "estimated_cost_usd": 0.005232
+    }
+  ]
+}

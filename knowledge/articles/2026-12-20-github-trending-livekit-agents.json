@@ -1,0 +1,35 @@
+{
+  "id": "github-20261220-livekit-agents",
+  "title": "livekit/agents: LiveKit Agents 是构建实时语音/多模态 AI 智能体的 Python 框架，集成 STT/LLM/TTS、",
+  "source": "github-trending",
+  "source_url": "https://github.com/livekit/agents",
+  "collected_at": "2026-12-20T14:03:16Z",
+  "summary": "LiveKit Agents 是构建实时语音/多模态 AI 智能体的 Python 框架，集成 STT/LLM/TTS、WebRTC、电话与 MCP 支持。",
+  "analysis": {
+    "tech_highlights": [
+      "可灵活混搭 STT、LLM、TTS 与 Realtime API 的集成生态",
+      "内置任务调度与分发 API，便于将终端用户连接到智能体",
+      "基于 LiveKit 开源 SDK 的多平台 WebRTC 客户端支持",
+      "电话集成，支持智能体呼入/呼出",
+      "语义轮次检测（transformer 模型）以减少打断",
+      "原生 MCP 支持，一行代码接入 MCP 服务器工具",
+      "内置测试框架与 judges 用于验证智能体行为"
+    ],
+    "relevance_score": 8,
+    "reason": "面向实时语音智能体的完整工程框架，覆盖调度、WebRTC、电话、MCP 与测试，对开发实时语音 AI 应用有直接帮助；但属于特定领域框架，非通用性突破。",
+    "risks": []
+  },
+  "tags": [
+    "voice-ai",
+    "realtime",
+    "webrtc",
+    "agents",
+    "mcp",
+    "python"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}
