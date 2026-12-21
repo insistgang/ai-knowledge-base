@@ -1,0 +1,31 @@
+{
+  "id": "github-20261221-ivanmurzak-unity-mcp",
+  "title": "IvanMurzak/Unity-MCP: Unity-MCP 将 AI 代理接入 Unity 编辑器，可读写场景、预制体、资源与 C# 代码，运行测试并截图，支持",
+  "source": "github-trending",
+  "source_url": "https://github.com/IvanMurzak/Unity-MCP",
+  "collected_at": "2026-12-21T17:33:48Z",
+  "summary": "Unity-MCP 将 AI 代理接入 Unity 编辑器，可读写场景、预制体、资源与 C# 代码，运行测试并截图，支持 Claude Code、Cursor、Copilot 等 MCP 客户端。",
+  "analysis": {
+    "tech_highlights": [
+      "通过 MCP 服务器把 Unity 编辑器能力暴露给任意 MCP 客户端",
+      "单行代码即可将任意 C# 方法注册为工具",
+      "提供 Unity 包与 unity-mcp-cli 命令行工具，支持本地或云端服务器模式",
+      "CI 覆盖 Unity 2022.3 及 6000.x 多个版本的 EditMode/PlayMode/独立构建测试"
+    ],
+    "relevance_score": 7,
+    "reason": "对 Unity 游戏开发与 AI 代理集成有直接帮助，工具链完整且跨平台；但属于特定引擎生态，通用性有限，且部分能力描述来自项目自述，未独立验证。",
+    "risks": []
+  },
+  "tags": [
+    "unity",
+    "mcp",
+    "ai-agent",
+    "game-development",
+    "csharp"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

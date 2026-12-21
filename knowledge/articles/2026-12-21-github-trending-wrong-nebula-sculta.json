@@ -1,0 +1,33 @@
+{
+  "id": "github-20261221-wrong-nebula-sculta",
+  "title": "wrong-nebula/sculta: 纯 Rust 无头 3D 建模引擎，面向 AI Agent，提供 B-rep/网格建模、CLI、WASM 与 MCP 服",
+  "source": "github-trending",
+  "source_url": "https://github.com/wrong-nebula/sculta",
+  "collected_at": "2026-12-21T17:33:48Z",
+  "summary": "纯 Rust 无头 3D 建模引擎，面向 AI Agent，提供 B-rep/网格建模、CLI、WASM 与 MCP 服务，宣称可替代 headless Blender。",
+  "analysis": {
+    "tech_highlights": [
+      "纯 Rust 单二进制，体积约 1.7MB（WASM 约 0.8MB），远小于 Blender 桌面栈",
+      "声明式 Sculta-Pipe 管线语言，支持语义化边/面选择器与默认严格流形 CSG 布尔",
+      "内置 MCP 服务器与 CLI/WASM 多入口，便于 AI Agent 直接调用",
+      "事务性快照与零 GPU 工作室渲染器，支持 STEP/3MF/glTF 等格式"
+    ],
+    "relevance_score": 7,
+    "reason": "为 AI Agent 提供轻量、可编程的 3D 建模与 MCP 接口，工程方向明确且对 Agent 工具链有直接帮助；但性能与通过率数据来自项目自述基准，未经独立验证，生态成熟度尚不确定。",
+    "risks": []
+  },
+  "tags": [
+    "rust",
+    "3d-modeling",
+    "cad",
+    "mcp",
+    "ai-agents",
+    "wasm",
+    "csg"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

@@ -1,0 +1,448 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-12-21T17:33:48Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": 4.65,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/pestphp/pest",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 3,
+        "relevance": 4,
+        "originality": 3,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "摘要未体现 README 中“面向 AI agents”的表述，与来源摘要不完全一致"
+        },
+        {
+          "field": "technical_depth",
+          "note": "证据中无具体技术实现细节，仅版本号与许可信息"
+        },
+        {
+          "field": "relevance",
+          "note": "AI/Agent 相关性仅来自一句宣传语，无实质证据"
+        },
+        {
+          "field": "tags",
+          "note": "tags 为空，未填入建议标签"
+        }
+      ],
+      "overall_comment": "摘要基本准确，但 README 摘录几乎无技术内容，AI/Agent 相关性仅停留在口号层面，缺乏证据支撑。",
+      "raw": {
+        "name": "pestphp/pest",
+        "url": "https://github.com/pestphp/pest",
+        "summary": "The elegant testing framework for PHP developers and AI agents.",
+        "stars": 11808,
+        "language": "PHP",
+        "topics": [
+          "framework",
+          "pest",
+          "php",
+          "testing"
+        ],
+        "readme_excerpt": "Pest v5 Now Available: Read the announcement » .\nPest is an elegant testing framework for PHP developers and AI agents.\nExplore our docs at pestphp.com »\nFollow the creator Nuno Maduro:\nYouTube: youtube.com/@nunomaduro — Videos every week\nTwitch: twitch.tv/nunomaduro — Live coding on Mondays, Wednesdays, and Fridays at 9PM UTC\nTwitter / X: x.com/enunomaduro\nLinkedIn: linkedin.com/in/nunomaduro\nInstagram: instagram.com/enunomaduro\nTiktok: tiktok.com/@enunomaduro\nSponsors\nWe cannot thank our sponsors enough for their incredible support in funding Pest's development. Their contributions have been instrumental in making Pest the best it can be. For those who are interested in becoming a sponsor, please visit Nuno Maduro's Sponsor page at github.com/sponsors/nunomaduro .\nPhpStorm\nCodeRabbit\nSerpApi\nRedberry\nTypesense\nPixel\nNativePHP\nTestMu AI\nZapiet\nRoute4Me\nPushery\nLFCarry\nPest is an open-sourced software licensed under the MIT license ."
+      },
+      "analysis": {
+        "summary": "Pest 是面向 PHP 开发者的优雅测试框架，当前已发布 v5，采用 MIT 开源许可，由 Nuno Maduro 主导维护。",
+        "tech_highlights": [
+          "PHP 生态中流行的测试框架，已迭代至 v5",
+          "MIT 开源许可，社区与赞助商支持活跃",
+          "官方文档站点 pestphp.com 提供完整指引"
+        ],
+        "relevance_score": 7,
+        "reason": "对 PHP 开发者有直接帮助的成熟测试框架，但 README 摘录未展示具体技术实现细节，难以判断其是否带来突破性变化。",
+        "suggested_tags": [
+          "php",
+          "testing",
+          "framework",
+          "pest"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.65,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/omnigent-ai/omnigent",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "tags",
+              "note": "tags 为空，未填入建议标签"
+            },
+            {
+              "field": "audience",
+              "note": "受众仅列 developer/researcher，未体现终端用户跨设备协作场景"
+            }
+          ],
+          "overall_comment": "摘要准确概括了元框架定位与核心能力，技术细节有 README 支撑；但成熟度与生态未验证，标签与受众字段缺失。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 7.55,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/IvanMurzak/Unity-MCP",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "tags",
+              "note": "tags 为空，未填入建议标签"
+            },
+            {
+              "field": "summary",
+              "note": "未提及本地/云端服务器模式与 Unity 版本要求等关键约束"
+            }
+          ],
+          "overall_comment": "摘要与 README 一致，MCP 接入、单行注册工具、CI 覆盖等细节具体；属特定引擎生态，通用性有限，标签字段缺失。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 7.6,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/wrong-nebula/sculta",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 8,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要称 1.2 MB，README 为 1.7 MB native / 0.8 MB WASM，数字不一致"
+            },
+            {
+              "field": "summary",
+              "note": "性能与通过率数据来自项目自述基准，未标注未经独立验证"
+            },
+            {
+              "field": "tags",
+              "note": "tags 为空，未填入建议标签"
+            }
+          ],
+          "overall_comment": "技术亮点丰富（Sculta-Pipe、流形 CSG、MCP、体积对比），但摘要中的体积数字与 README 不一致，基准数据均为自述。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 7.8,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/StarTrail-org/LEANN",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 8,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及 MLSys2026 最佳论文与 arXiv 链接这一重要背书"
+            },
+            {
+              "field": "tags",
+              "note": "tags 为空，未填入建议标签"
+            }
+          ],
+          "overall_comment": "准确描述图选择性重计算与按需嵌入的核心方法，本地 RAG 相关性高；97% 存储节省等指标为自述，需论文验证。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 4.65,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/pestphp/pest",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 3,
+            "relevance": 4,
+            "originality": 3,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要未体现 README 中“面向 AI agents”的表述，与来源摘要不完全一致"
+            },
+            {
+              "field": "technical_depth",
+              "note": "证据中无具体技术实现细节，仅版本号与许可信息"
+            },
+            {
+              "field": "relevance",
+              "note": "AI/Agent 相关性仅来自一句宣传语，无实质证据"
+            },
+            {
+              "field": "tags",
+              "note": "tags 为空，未填入建议标签"
+            }
+          ],
+          "overall_comment": "摘要基本准确，但 README 摘录几乎无技术内容，AI/Agent 相关性仅停留在口号层面，缺乏证据支撑。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 5,
+        "total_count": 5,
+        "passed_count": 4
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-12-21.json",
+    "knowledge/articles/2026-12-21-github-trending-omnigent-ai-omnigent.json",
+    "knowledge/articles/2026-12-21-github-trending-ivanmurzak-unity-mcp.json",
+    "knowledge/articles/2026-12-21-github-trending-wrong-nebula-sculta.json",
+    "knowledge/articles/2026-12-21-github-trending-startrail-org-leann.json",
+    "knowledge/metrics/cost-2026-12-21.json"
+  ],
+  "flagged_at": "2026-12-21T17:34:18Z",
+  "iteration": 1,
+  "analyses_count": 1,
+  "analyses": [
+    {
+      "summary": "Pest 是面向 PHP 开发者的优雅测试框架，当前已发布 v5，采用 MIT 开源许可，由 Nuno Maduro 主导维护。",
+      "tech_highlights": [
+        "PHP 生态中流行的测试框架，已迭代至 v5",
+        "MIT 开源许可，社区与赞助商支持活跃",
+        "官方文档站点 pestphp.com 提供完整指引"
+      ],
+      "relevance_score": 7,
+      "reason": "对 PHP 开发者有直接帮助的成熟测试框架，但 README 摘录未展示具体技术实现细节，难以判断其是否带来突破性变化。",
+      "suggested_tags": [
+        "php",
+        "testing",
+        "framework",
+        "pest"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.65,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/omnigent-ai/omnigent",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "tags",
+            "note": "tags 为空，未填入建议标签"
+          },
+          {
+            "field": "audience",
+            "note": "受众仅列 developer/researcher，未体现终端用户跨设备协作场景"
+          }
+        ],
+        "overall_comment": "摘要准确概括了元框架定位与核心能力，技术细节有 README 支撑；但成熟度与生态未验证，标签与受众字段缺失。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 7.55,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/IvanMurzak/Unity-MCP",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "tags",
+            "note": "tags 为空，未填入建议标签"
+          },
+          {
+            "field": "summary",
+            "note": "未提及本地/云端服务器模式与 Unity 版本要求等关键约束"
+          }
+        ],
+        "overall_comment": "摘要与 README 一致，MCP 接入、单行注册工具、CI 覆盖等细节具体；属特定引擎生态，通用性有限，标签字段缺失。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 7.6,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/wrong-nebula/sculta",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 8,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要称 1.2 MB，README 为 1.7 MB native / 0.8 MB WASM，数字不一致"
+          },
+          {
+            "field": "summary",
+            "note": "性能与通过率数据来自项目自述基准，未标注未经独立验证"
+          },
+          {
+            "field": "tags",
+            "note": "tags 为空，未填入建议标签"
+          }
+        ],
+        "overall_comment": "技术亮点丰富（Sculta-Pipe、流形 CSG、MCP、体积对比），但摘要中的体积数字与 README 不一致，基准数据均为自述。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 7.8,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/StarTrail-org/LEANN",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 8,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及 MLSys2026 最佳论文与 arXiv 链接这一重要背书"
+          },
+          {
+            "field": "tags",
+            "note": "tags 为空，未填入建议标签"
+          }
+        ],
+        "overall_comment": "准确描述图选择性重计算与按需嵌入的核心方法，本地 RAG 相关性高；97% 存储节省等指标为自述，需论文验证。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 4.65,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/pestphp/pest",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 3,
+          "relevance": 4,
+          "originality": 3,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要未体现 README 中“面向 AI agents”的表述，与来源摘要不完全一致"
+          },
+          {
+            "field": "technical_depth",
+            "note": "证据中无具体技术实现细节，仅版本号与许可信息"
+          },
+          {
+            "field": "relevance",
+            "note": "AI/Agent 相关性仅来自一句宣传语，无实质证据"
+          },
+          {
+            "field": "tags",
+            "note": "tags 为空，未填入建议标签"
+          }
+        ],
+        "overall_comment": "摘要基本准确，但 README 摘录几乎无技术内容，AI/Agent 相关性仅停留在口号层面，缺乏证据支撑。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 5,
+      "total_count": 5,
+      "passed_count": 4
+    }
+  },
+  "errors": []
+}

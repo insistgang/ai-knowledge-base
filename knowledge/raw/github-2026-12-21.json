@@ -1,0 +1,119 @@
+{
+  "source": "github",
+  "collected_at": "2026-12-21T17:33:48Z",
+  "items": [
+    {
+      "name": "omnigent-ai/omnigent",
+      "url": "https://github.com/omnigent-ai/omnigent",
+      "summary": "Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.",
+      "stars": 11888,
+      "language": "Python",
+      "topics": [
+        "agent-framework",
+        "agent-governance",
+        "agent-orchestration",
+        "agents",
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "llm",
+        "ml",
+        "multi-agent",
+        "python",
+        "sandbox"
+      ],
+      "readme_excerpt": "Omnigent\nThe open-source meta-harness for all your AI agents.\nOmnigent is an open-source meta-harness that gives you a common orchestration layer over Claude Code, Codex, Cursor, OpenCode, Goose, Antigravity, GitHub Copilot, Devin, Kiro, Qwen Code, Kimi Code, Grok Build, Jcode, Hermes, Pi, OpenAI Agents / Open Responses, and the agents you write yourself: swap or combine harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device — terminal, browser, phone, or the native desktop app.\nomnigent.ai · ⬇️ Download the macOS desktop app\nWhy Omnigent?\nOmnigent lets you:\n📱 Work with agents from any device, including your phone. Sessions\nfollow you: start in your terminal, continue in the browser, pick it up on\nyour phone. Messages, sub-agents, terminals, and files stay in sync.\n🤖 Supervise multiple agents. Mix Claude Code, Codex, Cursor, OpenCode,\nGoose, Antigravity, GitHub Copilot, Devin, Kiro, Qwen Code, Kimi Code, Grok\nBuild, Jcode, Hermes, Pi, OpenAI Agents / Open Responses, and custom agents\n(defined in YAML) together in the same session. Ask one agent to review another's work, or split a task across\nagents that are each good at different"
+    },
+    {
+      "name": "IvanMurzak/Unity-MCP",
+      "url": "https://github.com/IvanMurzak/Unity-MCP",
+      "summary": "AI Skills, MCP Tools, and CLI for Unity Engine. Full AI develop and test loop. Use cli for quick setup. Efficient token usage, advanced tools. Any C# method may be turned into a tool by a single line. Works with Claude Code, Gemini, Copilot, Cursor and any other absolutely for free.",
+      "stars": 4881,
+      "language": "C#",
+      "topics": [
+        "ai",
+        "ai-integration",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "claude-desktop",
+        "cli",
+        "copilot",
+        "cursor",
+        "game-development",
+        "gamedev",
+        "gemini",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "openai",
+        "unity",
+        "windsurf"
+      ],
+      "readme_excerpt": "&nbsp;&nbsp;\n&nbsp;&nbsp;\n&nbsp;&nbsp;\n&nbsp;&nbsp;\n&nbsp;&nbsp;\n&nbsp;&nbsp;\n&nbsp;&nbsp;\n&nbsp;&nbsp;\n&nbsp;&nbsp;\n&nbsp;&nbsp;\n&nbsp;&nbsp;\n中文 日本語 Español فارسی हिन्दी العربية\nAI Game Developer (Unity-MCP) connects your AI agent to Unity. Claude Code, Codex, Cursor, GitHub Copilot, Gemini or any other MCP client can read and change scenes, prefabs, assets and C# code, run tests and take screenshots in the Unity Editor , and call tools you write inside your compiled game . It ships as a free Unity package ( com.ivanmurzak.unity.mcp ), a command-line tool ( unity-mcp-cli ) and optional extensions.\nStatus: latest release and changelog. The plugin and unity-mcp-cli share one version. Tested and supported on Windows, macOS and Linux . Requires Unity 2022.3 or newer; CI runs EditMode, PlayMode and standalone-build tests on Unity 2022.3, 6000.0, 6000.3, 6000.6 and 6000.7.\nHow it works\nThe plugin registers its tools with an MCP server; your agent calls them through that server. Instead of MCP tools, the agent can also use generated Skills . You choose where the server runs:\nLocal (Custom mode, no account) Cloud (default setting)\nServer GameDev-MCP-Server started by the plugin on 127.0.0"
+    },
+    {
+      "name": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "stars": 35055,
+      "language": "Rust",
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "readme_excerpt": "Sculta\nA 1.7 MB native / 0.8 MB WASM pure-Rust headless 3D polyhedral modeling engine built for AI agents — CLI, WASM, and MCP server.\nSculta replaces headless Blender's 3D mesh modeling, boolean, and studio-preview workflow for AI agents with a single pure-Rust binary—trading the 953 MB desktop stack and brittle bpy scripting for a compact declarative pipe language ( Sculta-Pipe ), semantic edge/face selectors, strict-by-default manifold CSG booleans, transactional snapshots, and a built-in zero-GPU studio renderer.\nMetric Stock Headless Blender 5.3 ( bpy ) Sculta Improvement\nCold-Start Eval + GLB Export 1,306.8 ms 15.3 ms 8-model suite ( 3.9 ms batch flange) 77×–89× faster\nCompletion Tokens (12-model avg) 294,661 total 84,551 total 3.49× fewer (up to 15.5× )\nPass Rate (12 models / 9 labs) 79.1% ( bpy ) 95.5% – 100% +16.4 pp\nBinary / Install Footprint 953 MB 1.7–1.8 MB native ( 0.8–0.99 MB WASM) 530× smaller\nPeak Memory RSS 223 MB 6–14 MB ( 6.1 MB macOS / 13.5 MB Linux) 16×–36× less RAM\nMCP Tool Schema Budget — 900 o200k tokens (4 tools, Native = WASM) Fused 1-turn eval+out[]\nFeatures\nDeclarative Sculta-Pipe Language: Chain primitives and ops cleanly ( box bevel shell cut ) with s"
+    },
+    {
+      "name": "StarTrail-org/LEANN",
+      "url": "https://github.com/StarTrail-org/LEANN",
+      "summary": "[MLsys2026 Best Paper]: https://arxiv.org/abs/2506.08276. RAG on Everything with LEANN. Enjoy 97% storage savings while running a fast, accurate, and 100% private RAG application on your personal device.",
+      "stars": 13878,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "faiss",
+        "gpt-oss",
+        "langchain",
+        "llama-index",
+        "llm",
+        "localstorage",
+        "offline-first",
+        "ollama",
+        "privacy",
+        "python",
+        "rag",
+        "retrieval-augmented-generation",
+        "vector-database",
+        "vector-search",
+        "vectors"
+      ],
+      "readme_excerpt": "<a href=\"\n<a href=\"\nWe track zero telemetry . This survey is the ONLY way to tell us if you want\nGPU Acceleration or More Integrations next.\n👉\n💬 Join our Slack community!\nWe'd love for you to be part of the LEANN community!\n👉\nIf the invite link has expired or you have trouble joining, please and we'll help you get in!\nThe smallest vector index in the world. RAG Everything with LEANN!\nLEANN is an innovative vector database that democratizes personal AI. Transform your laptop into a powerful RAG system that can index and search through millions of documents while using 97% less storage than traditional solutions without accuracy loss .\nLEANN achieves this through graph-based selective recomputation with high-degree preserving pruning , computing embeddings on-demand instead of storing them all. Illustration Fig → Paper →\nReady to RAG Everything? Transform your laptop into a personal AI assistant that can semantic search your file system , emails , browser history , chat history (WeChat, iMessage), agent memory (ChatGPT, Claude), live data (Slack, Twitter), codebase \\ , or external knowledge bases (i.e., 60M documents) - all on your laptop, with zero cloud costs and complete privacy."
+    },
+    {
+      "name": "pestphp/pest",
+      "url": "https://github.com/pestphp/pest",
+      "summary": "The elegant testing framework for PHP developers and AI agents.",
+      "stars": 11808,
+      "language": "PHP",
+      "topics": [
+        "framework",
+        "pest",
+        "php",
+        "testing"
+      ],
+      "readme_excerpt": "Pest v5 Now Available: Read the announcement » .\nPest is an elegant testing framework for PHP developers and AI agents.\nExplore our docs at pestphp.com »\nFollow the creator Nuno Maduro:\nYouTube: youtube.com/@nunomaduro — Videos every week\nTwitch: twitch.tv/nunomaduro — Live coding on Mondays, Wednesdays, and Fridays at 9PM UTC\nTwitter / X: x.com/enunomaduro\nLinkedIn: linkedin.com/in/nunomaduro\nInstagram: instagram.com/enunomaduro\nTiktok: tiktok.com/@enunomaduro\nSponsors\nWe cannot thank our sponsors enough for their incredible support in funding Pest's development. Their contributions have been instrumental in making Pest the best it can be. For those who are interested in becoming a sponsor, please visit Nuno Maduro's Sponsor page at github.com/sponsors/nunomaduro .\nPhpStorm\nCodeRabbit\nSerpApi\nRedberry\nTypesense\nPixel\nNativePHP\nTestMu AI\nZapiet\nRoute4Me\nPushery\nLFCarry\nPest is an open-sourced software licensed under the MIT license ."
+    }
+  ]
+}

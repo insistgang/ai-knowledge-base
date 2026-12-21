@@ -1,0 +1,32 @@
+{
+  "id": "github-20261221-startrail-org-leann",
+  "title": "StarTrail-org/LEANN: LEANN 是面向个人设备的向量数据库，通过图选择性重计算与保度剪枝按需生成嵌入，宣称节省 97% 存储并支持本地 RA",
+  "source": "github-trending",
+  "source_url": "https://github.com/StarTrail-org/LEANN",
+  "collected_at": "2026-12-21T17:33:48Z",
+  "summary": "LEANN 是面向个人设备的向量数据库，通过图选择性重计算与保度剪枝按需生成嵌入，宣称节省 97% 存储并支持本地 RAG。",
+  "analysis": {
+    "tech_highlights": [
+      "基于图的选择性重计算与高保度剪枝，按需计算嵌入而非全量存储",
+      "宣称在百万级文档索引下节省约 97% 存储且不损失精度",
+      "离线优先、零遥测，支持本地文件、邮件、聊天记录等个人数据检索",
+      "提供 LangChain、LlamaIndex、Ollama 等生态集成标签"
+    ],
+    "relevance_score": 8,
+    "reason": "针对向量索引存储开销这一实际痛点提出新方法，对本地 RAG 与向量检索开发有直接参考价值；但 97% 存储节省与精度无损等指标来自项目自述，需结合论文与实测验证。",
+    "risks": []
+  },
+  "tags": [
+    "rag",
+    "vector-database",
+    "vector-search",
+    "local-first",
+    "privacy",
+    "python"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

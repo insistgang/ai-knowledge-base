@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T17:33:48Z",
+  "budget": {
+    "budget_usd": 0.1,
+    "current_cost_usd": 0.012345,
+    "remaining_usd": 0.087655,
+    "exceeded": false
+  },
+  "runs": [
+    {
+      "calls": 5,
+      "prompt_tokens": 3457,
+      "completion_tokens": 1126,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3457,
+      "total_tokens": 4583,
+      "estimated_cost_usd": 0.006835,
+      "source": "github",
+      "model": "deepseek-flash"
+    },
+    {
+      "calls": 1,
+      "prompt_tokens": 3467,
+      "completion_tokens": 681,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3467,
+      "total_tokens": 4148,
+      "estimated_cost_usd": 0.00551,
+      "source": "workflow",
+      "model": "deepseek-flash"
+    }
+  ],
+  "total": {
+    "calls": 6,
+    "prompt_tokens": 6924,
+    "completion_tokens": 1807,
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 6924,
+    "total_tokens": 8731,
+    "estimated_cost_usd": 0.012345
+  },
+  "calls": [
+    {
+      "source": "github",
+      "item_name": "omnigent-ai/omnigent",
+      "model": "deepseek-flash",
+      "prompt_tokens": 720,
+      "completion_tokens": 185,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 720,
+      "total_tokens": 905,
+      "estimated_cost_usd": 0.001275
+    },
+    {
+      "source": "github",
+      "item_name": "IvanMurzak/Unity-MCP",
+      "model": "deepseek-flash",
+      "prompt_tokens": 769,
+      "completion_tokens": 237,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 769,
+      "total_tokens": 1006,
+      "estimated_cost_usd": 0.00148
+    },
+    {
+      "source": "github",
+      "item_name": "wrong-nebula/sculta",
+      "model": "deepseek-flash",
+      "prompt_tokens": 739,
+      "completion_tokens": 283,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 739,
+      "total_tokens": 1022,
+      "estimated_cost_usd": 0.001588
+    },
+    {
+      "source": "github",
+      "item_name": "StarTrail-org/LEANN",
+      "model": "deepseek-flash",
+      "prompt_tokens": 668,
+      "completion_tokens": 249,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 668,
+      "total_tokens": 917,
+      "estimated_cost_usd": 0.001415
+    },
+    {
+      "source": "github",
+      "item_name": "pestphp/pest",
+      "model": "deepseek-flash",
+      "prompt_tokens": 561,
+      "completion_tokens": 172,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 561,
+      "total_tokens": 733,
+      "estimated_cost_usd": 0.001077
+    },
+    {
+      "source": "workflow",
+      "item_name": "review",
+      "model": "deepseek-flash",
+      "prompt_tokens": 3467,
+      "completion_tokens": 681,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3467,
+      "total_tokens": 4148,
+      "estimated_cost_usd": 0.00551
+    }
+  ]
+}
