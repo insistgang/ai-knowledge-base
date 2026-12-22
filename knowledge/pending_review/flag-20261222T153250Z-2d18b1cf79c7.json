@@ -1,0 +1,436 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-12-22T15:32:19Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": 5.6,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/t8y2/dbx",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 4,
+        "relevance": 6,
+        "originality": 5,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "README 摘录几乎全为赞助商广告，缺少架构、性能与功能实现细节"
+        },
+        {
+          "field": "summary",
+          "note": "“100+ 数据库”“25 MB”等宣称在摘录中无技术证据支撑，宜标注为项目自述"
+        },
+        {
+          "field": "formatting",
+          "note": "标签为空，受众仅列 developer，建议补充"
+        }
+      ],
+      "overall_comment": "多数据库客户端与 MCP 集成有实用价值，但摘录以赞助商推广为主，技术细节与 100+ 数据库宣称无法核实。",
+      "raw": {
+        "name": "t8y2/dbx",
+        "url": "https://github.com/t8y2/dbx",
+        "summary": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
+        "stars": 34301,
+        "language": "Rust",
+        "topics": [
+          "ai",
+          "cli",
+          "clickhouse",
+          "database",
+          "database-client",
+          "database-management",
+          "docker",
+          "gui",
+          "mcp",
+          "mongodb",
+          "mysql",
+          "postgresql",
+          "redis",
+          "rust",
+          "sql-server",
+          "sqlite",
+          "tauri",
+          "vue"
+        ],
+        "readme_excerpt": "100+ databases in 25 MB. Desktop, Docker, CLI, built-in AI assistant, and MCP Server.\nEnglish 前往中文版本 Polski\n❤️ Sponsors\nAPINebula is an enterprise-grade AI aggregation platform from Galaxy Recording Bureau, offering Claude, GPT, Gemini and other full-capacity models through one API, from as low as 60% of list price, with high concurrency, formal contracts, corporate payment and invoicing. Register through this link and enter promo code \"DBX\" when topping up for 10% off.\nVisit APINebula\nModelflare is a full-capacity model API platform operated by Havenbyte LLC (a US company), delivering GPT, Claude, Gemini, Grok and 80+ other models including image and video through one stable, low-cost gateway, with corporate partnerships and invoicing available. Eligible OpenAI-priced priority, stable and premium groups come with daily cache hit guarantees of 65%, 75% and 85%, and the platform credits the difference when a target is missed. A single US$20 top-up unlocks the 0.015x GPT deal group, and a single US$50 top-up unlocks the 0.03x Claude deal group. Register through this link to claim a $0.25 bonus.\nVisit Modelflare\nRainYun is a cloud service provider offering cloud servers, physical serv"
+      },
+      "analysis": {
+        "summary": "Rust 编写的轻量级跨平台数据库客户端，宣称支持 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手与 MCP Server。",
+        "tech_highlights": [
+          "Rust + Tauri + Vue 技术栈，宣称 25 MB 体积支持 100+ 数据库",
+          "同时提供桌面端、Docker、CLI 多种形态",
+          "内置 AI 助手与 MCP Server，可对接 AI 工具链"
+        ],
+        "relevance_score": 6,
+        "reason": "多数据库统一客户端与 MCP 集成有实用价值，但 README 摘录以赞助商推广为主，缺少架构、性能与功能细节，且 100+ 数据库支持等宣称无法从摘录核实，短期价值有限。",
+        "suggested_tags": [
+          "database-client",
+          "rust",
+          "tauri",
+          "mcp",
+          "cli"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.0,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/TEN-framework/ten-framework",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 5,
+            "relevance": 9,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据仅含徽章与目录，缺少架构、延迟、模型接入等具体技术细节，无法核实性能优势"
+            },
+            {
+              "field": "formatting",
+              "note": "建议补充标签与目标受众说明，当前标签为空"
+            }
+          ],
+          "overall_comment": "定位清晰，准确概括了开源语音 AI 智能体框架及多模态、部署方式；但 README 摘录以徽章和目录为主，架构与性能细节不足。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 7.65,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/gptme/gptme",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要未提及护栏、插件/技能与 MCP/ACP 集成等特色能力"
+            },
+            {
+              "field": "formatting",
+              "note": "标签为空，建议补充 ai-agent、cli、local-first 等标签"
+            }
+          ],
+          "overall_comment": "终端原生、本地优先的 AI 代理，工具链与多模型接入描述具体，对开发者有直接价值；属于成熟 agent CLI 生态的一员。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 5.6,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/t8y2/dbx",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 4,
+            "relevance": 6,
+            "originality": 5,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "README 摘录几乎全为赞助商广告，缺少架构、性能与功能实现细节"
+            },
+            {
+              "field": "summary",
+              "note": "“100+ 数据库”“25 MB”等宣称在摘录中无技术证据支撑，宜标注为项目自述"
+            },
+            {
+              "field": "formatting",
+              "note": "标签为空，受众仅列 developer，建议补充"
+            }
+          ],
+          "overall_comment": "多数据库客户端与 MCP 集成有实用价值，但摘录以赞助商推广为主，技术细节与 100+ 数据库宣称无法核实。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 8.0,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/langchain4j/langchain4j",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "formatting",
+              "note": "标签为空，建议补充 java、llm、rag、agents、mcp 等标签"
+            }
+          ],
+          "overall_comment": "JVM 生态成熟的 LLM 应用库，统一 API、工具调用、MCP、RAG 与框架集成描述具体，证据充分；属应用层框架而非底层突破。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.7,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/alibaba/spring-ai-alibaba",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要未体现检查点状态外置、增量消息与垃圾回收等版本特性"
+            },
+            {
+              "field": "formatting",
+              "note": "标签为空，建议补充 java、spring-ai、agentic-ai 等标签"
+            }
+          ],
+          "overall_comment": "基于 Spring AI 的 Java Agent 框架，图工作流、多智能体与检查点存储细节具体，对 Java 开发者落地 Agent 有直接帮助。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 5,
+        "total_count": 5,
+        "passed_count": 4
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-12-22.json",
+    "knowledge/articles/2026-12-22-github-trending-ten-framework-ten-framework.json",
+    "knowledge/articles/2026-12-22-github-trending-gptme-gptme.json",
+    "knowledge/articles/2026-12-22-github-trending-langchain4j-langchain4j.json",
+    "knowledge/articles/2026-12-22-github-trending-alibaba-spring-ai-alibaba.json",
+    "knowledge/metrics/cost-2026-12-22.json"
+  ],
+  "flagged_at": "2026-12-22T15:32:50Z",
+  "iteration": 1,
+  "analyses_count": 1,
+  "analyses": [
+    {
+      "summary": "Rust 编写的轻量级跨平台数据库客户端，宣称支持 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手与 MCP Server。",
+      "tech_highlights": [
+        "Rust + Tauri + Vue 技术栈，宣称 25 MB 体积支持 100+ 数据库",
+        "同时提供桌面端、Docker、CLI 多种形态",
+        "内置 AI 助手与 MCP Server，可对接 AI 工具链"
+      ],
+      "relevance_score": 6,
+      "reason": "多数据库统一客户端与 MCP 集成有实用价值，但 README 摘录以赞助商推广为主，缺少架构、性能与功能细节，且 100+ 数据库支持等宣称无法从摘录核实，短期价值有限。",
+      "suggested_tags": [
+        "database-client",
+        "rust",
+        "tauri",
+        "mcp",
+        "cli"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.0,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/TEN-framework/ten-framework",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 5,
+          "relevance": 9,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据仅含徽章与目录，缺少架构、延迟、模型接入等具体技术细节，无法核实性能优势"
+          },
+          {
+            "field": "formatting",
+            "note": "建议补充标签与目标受众说明，当前标签为空"
+          }
+        ],
+        "overall_comment": "定位清晰，准确概括了开源语音 AI 智能体框架及多模态、部署方式；但 README 摘录以徽章和目录为主，架构与性能细节不足。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 7.65,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/gptme/gptme",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要未提及护栏、插件/技能与 MCP/ACP 集成等特色能力"
+          },
+          {
+            "field": "formatting",
+            "note": "标签为空，建议补充 ai-agent、cli、local-first 等标签"
+          }
+        ],
+        "overall_comment": "终端原生、本地优先的 AI 代理，工具链与多模型接入描述具体，对开发者有直接价值；属于成熟 agent CLI 生态的一员。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 5.6,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/t8y2/dbx",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 4,
+          "relevance": 6,
+          "originality": 5,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "README 摘录几乎全为赞助商广告，缺少架构、性能与功能实现细节"
+          },
+          {
+            "field": "summary",
+            "note": "“100+ 数据库”“25 MB”等宣称在摘录中无技术证据支撑，宜标注为项目自述"
+          },
+          {
+            "field": "formatting",
+            "note": "标签为空，受众仅列 developer，建议补充"
+          }
+        ],
+        "overall_comment": "多数据库客户端与 MCP 集成有实用价值，但摘录以赞助商推广为主，技术细节与 100+ 数据库宣称无法核实。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 8.0,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/langchain4j/langchain4j",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "formatting",
+            "note": "标签为空，建议补充 java、llm、rag、agents、mcp 等标签"
+          }
+        ],
+        "overall_comment": "JVM 生态成熟的 LLM 应用库，统一 API、工具调用、MCP、RAG 与框架集成描述具体，证据充分；属应用层框架而非底层突破。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.7,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/alibaba/spring-ai-alibaba",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要未体现检查点状态外置、增量消息与垃圾回收等版本特性"
+          },
+          {
+            "field": "formatting",
+            "note": "标签为空，建议补充 java、spring-ai、agentic-ai 等标签"
+          }
+        ],
+        "overall_comment": "基于 Spring AI 的 Java Agent 框架，图工作流、多智能体与检查点存储细节具体，对 Java 开发者落地 Agent 有直接帮助。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 5,
+      "total_count": 5,
+      "passed_count": 4
+    }
+  },
+  "errors": []
+}

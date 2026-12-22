@@ -1,0 +1,33 @@
+{
+  "id": "github-20261222-gptme-gptme",
+  "title": "gptme/gptme: gptme 是运行在终端中的开源 AI 代理，支持本地工具调用、代码编写、终端操作与网页浏览，可接入多种 LLM 提供商",
+  "source": "github-trending",
+  "source_url": "https://github.com/gptme/gptme",
+  "collected_at": "2026-12-22T15:32:19Z",
+  "summary": "gptme 是运行在终端中的开源 AI 代理，支持本地工具调用、代码编写、终端操作与网页浏览，可接入多种 LLM 提供商并构建持久化自主代理。",
+  "analysis": {
+    "tech_highlights": [
+      "终端原生、本地优先的 AI 代理，可在笔记本、SSH、tmux、无头服务器和 CI 中运行",
+      "提供商无关，支持 Anthropic、OpenAI、Google、DeepSeek、OpenRouter、Ollama 等",
+      "内置 shell、Python、网页、视觉等工具，并支持插件、技能、MCP/ACP 集成",
+      "支持构建持久化自主代理，并提供护栏机制"
+    ],
+    "relevance_score": 8,
+    "reason": "项目提供可直接使用的终端 AI 代理框架，工具链完整、模型接入灵活，对开发者和研究者构建本地化、可扩展的代理工作流有直接帮助；但属于已有 agent CLI 生态中的一员，尚未体现改变技术格局的突破。",
+    "risks": []
+  },
+  "tags": [
+    "ai-agent",
+    "cli",
+    "llm",
+    "local-first",
+    "python",
+    "terminal",
+    "mcp"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

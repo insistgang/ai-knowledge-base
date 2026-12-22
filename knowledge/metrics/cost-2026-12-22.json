@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T15:32:19Z",
+  "budget": {
+    "budget_usd": 0.1,
+    "current_cost_usd": 0.012871,
+    "remaining_usd": 0.087129,
+    "exceeded": false
+  },
+  "runs": [
+    {
+      "calls": 5,
+      "prompt_tokens": 3527,
+      "completion_tokens": 1253,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3527,
+      "total_tokens": 4780,
+      "estimated_cost_usd": 0.007286,
+      "source": "github",
+      "model": "deepseek-flash"
+    },
+    {
+      "calls": 1,
+      "prompt_tokens": 3578,
+      "completion_tokens": 669,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3578,
+      "total_tokens": 4247,
+      "estimated_cost_usd": 0.005585,
+      "source": "workflow",
+      "model": "deepseek-flash"
+    }
+  ],
+  "total": {
+    "calls": 6,
+    "prompt_tokens": 7105,
+    "completion_tokens": 1922,
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 7105,
+    "total_tokens": 9027,
+    "estimated_cost_usd": 0.012871
+  },
+  "calls": [
+    {
+      "source": "github",
+      "item_name": "TEN-framework/ten-framework",
+      "model": "deepseek-flash",
+      "prompt_tokens": 685,
+      "completion_tokens": 213,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 685,
+      "total_tokens": 898,
+      "estimated_cost_usd": 0.001324
+    },
+    {
+      "source": "github",
+      "item_name": "gptme/gptme",
+      "model": "deepseek-flash",
+      "prompt_tokens": 770,
+      "completion_tokens": 269,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 770,
+      "total_tokens": 1039,
+      "estimated_cost_usd": 0.001577
+    },
+    {
+      "source": "github",
+      "item_name": "t8y2/dbx",
+      "model": "deepseek-flash",
+      "prompt_tokens": 727,
+      "completion_tokens": 217,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 727,
+      "total_tokens": 944,
+      "estimated_cost_usd": 0.001378
+    },
+    {
+      "source": "github",
+      "item_name": "langchain4j/langchain4j",
+      "model": "deepseek-flash",
+      "prompt_tokens": 732,
+      "completion_tokens": 303,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 732,
+      "total_tokens": 1035,
+      "estimated_cost_usd": 0.001641
+    },
+    {
+      "source": "github",
+      "item_name": "alibaba/spring-ai-alibaba",
+      "model": "deepseek-flash",
+      "prompt_tokens": 613,
+      "completion_tokens": 251,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 613,
+      "total_tokens": 864,
+      "estimated_cost_usd": 0.001366
+    },
+    {
+      "source": "workflow",
+      "item_name": "review",
+      "model": "deepseek-flash",
+      "prompt_tokens": 3578,
+      "completion_tokens": 669,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3578,
+      "total_tokens": 4247,
+      "estimated_cost_usd": 0.005585
+    }
+  ]
+}
