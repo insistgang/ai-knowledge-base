@@ -1,0 +1,33 @@
+{
+  "id": "github-20261223-pingcap-tidb",
+  "title": "pingcap/tidb: TiDB 是开源云原生分布式 SQL 数据库，支持 ACID 分布式事务、HTAP 与水平扩展，近期定位面向 AI Ag",
+  "source": "github-trending",
+  "source_url": "https://github.com/pingcap/tidb",
+  "collected_at": "2026-12-23T15:29:24Z",
+  "summary": "TiDB 是开源云原生分布式 SQL 数据库，支持 ACID 分布式事务、HTAP 与水平扩展，近期定位面向 AI Agent 工作负载。",
+  "analysis": {
+    "tech_highlights": [
+      "基于两阶段提交的分布式事务，保证跨节点 ACID 与强一致性",
+      "计算与存储分离架构，支持在线水平/垂直扩展",
+      "内置 Raft 共识与多副本，实现自动故障转移和高可用",
+      "兼容 MySQL 协议，并宣称原生支持事务、分析与向量检索（HTAP）"
+    ],
+    "relevance_score": 8,
+    "reason": "成熟的开源分布式数据库，具备分布式事务、HTAP 与 MySQL 兼容性，对构建可扩展后端和 AI Agent 数据层有直接参考价值；但项目体量大、部署运维成本高，且向量检索等新特性需进一步核实。",
+    "risks": []
+  },
+  "tags": [
+    "distributed-database",
+    "htap",
+    "mysql-compatible",
+    "cloud-native",
+    "go",
+    "vector-search"
+  ],
+  "audience": [
+    "developer",
+    "architect",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

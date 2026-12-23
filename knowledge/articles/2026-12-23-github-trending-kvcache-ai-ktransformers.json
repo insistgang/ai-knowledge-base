@@ -1,0 +1,30 @@
+{
+  "id": "github-20261223-kvcache-ai-ktransformers",
+  "title": "kvcache-ai/ktransformers: KTransformers 是面向 CPU-GPU 异构计算的 LLM 推理与微调研究框架，支持 MoE 模型 LoRA",
+  "source": "github-trending",
+  "source_url": "https://github.com/kvcache-ai/ktransformers",
+  "collected_at": "2026-12-23T15:29:24Z",
+  "summary": "KTransformers 是面向 CPU-GPU 异构计算的 LLM 推理与微调研究框架，支持 MoE 模型 LoRA 微调及多种量化专家。",
+  "analysis": {
+    "tech_highlights": [
+      "CPU-GPU 异构协同计算，降低大模型推理与微调硬件门槛",
+      "支持 MoE 路由专家的原生量化格式（MXFP4、RAWINT4 等）",
+      "提供推理与 SFT 两类用户接口，并配套 LlamaFactory 微调指南"
+    ],
+    "relevance_score": 7,
+    "reason": "对 MoE 大模型在消费级 GPU 上的推理与微调有直接实用价值，但项目定位为研究框架，生态成熟度与长期维护情况需进一步核实。",
+    "risks": []
+  },
+  "tags": [
+    "llm-inference",
+    "fine-tuning",
+    "moe",
+    "heterogeneous-computing",
+    "quantization"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

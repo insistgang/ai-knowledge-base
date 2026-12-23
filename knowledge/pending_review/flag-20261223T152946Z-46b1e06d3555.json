@@ -1,0 +1,640 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-12-23T15:29:24Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": 6.65,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/RiccardoBiosas/awesome-MLSecOps",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 5,
+        "relevance": 8,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "摘要未提及 README 中强调的 newsletter 与贡献指南，信息略不完整"
+        },
+        {
+          "field": "technical_depth",
+          "note": "证据仅列出主题方向，未提供具体工具数量、框架名称或技术细节，深度有限"
+        }
+      ],
+      "overall_comment": "准确概括了 MLSecOps 资源目录的定位与覆盖主题，但作为 curated list 缺乏具体技术实现细节，原创性主要来自整理与维护。",
+      "raw": {
+        "name": "RiccardoBiosas/awesome-MLSecOps",
+        "url": "https://github.com/RiccardoBiosas/awesome-MLSecOps",
+        "summary": "A curated list of MLSecOps tools and resources for securing machine learning and AI systems - adversarial ML defense, LLM security, AI red teaming, model scanning, supply-chain protection, and MLOps pipeline security.",
+        "stars": 503,
+        "language": "Astro",
+        "topics": [
+          "adversarial-machine-learning",
+          "agentic-security",
+          "ai-agents",
+          "ai-governance",
+          "ai-red-teaming",
+          "ai-security",
+          "data-poisoning",
+          "large-language-model",
+          "llm-security",
+          "machine-learning-security",
+          "mcp-security",
+          "mlops",
+          "mlops-security",
+          "mlsecops",
+          "model-poisoning",
+          "owasp",
+          "prompt-injection",
+          "rag-security",
+          "supply-chain-security",
+          "threat-modeling"
+        ],
+        "readme_excerpt": "Awesome MLSecOps: Machine Learning and AI Security Resources 🛡️🤖\nMaintained by the author of The MLSecOps Hacker newsletter → subscribe\nWhat is MLSecOps?\nMLSecOps (Machine Learning Security Operations) is the practice of integrating security throughout the machine learning lifecycle—from data collection and model development to deployment, monitoring, and incident response. It applies security testing, threat modeling, supply-chain protection, access controls, and continuous monitoring to machine learning models, MLOps pipelines, LLM applications, and AI agents.\nThis curated catalog helps security engineers, ML practitioners, developers, and AI red teams discover open-source MLSecOps tools, adversarial machine learning research, AI security frameworks, threat-modeling resources, and practical learning materials.\n⭐ If this catalog is useful, star the repository or read the contribution guidelines to suggest a resource.\nThe MLSecOps Hacker Newsletter\nThe MLSecOps Hacker is the maintainer's newsletter on AI security for engineers: model supply-chain security (serialization, signing, provenance), prompt injection, and agent and MCP security, where new articles on MLSecOps tooling are p"
+      },
+      "analysis": {
+        "summary": "MLSecOps 资源精选列表，汇集机器学习与 AI 安全工具、对抗 ML 研究、LLM 安全、AI 红队、模型扫描与 MLOps 供应链防护资料。",
+        "tech_highlights": [
+          "覆盖对抗 ML 防御、LLM 安全、AI 红队、模型扫描与供应链保护等主题",
+          "包含 prompt injection、RAG 安全、MCP 安全、数据/模型投毒等细分方向",
+          "面向安全工程师、ML 从业者与 AI 红队的工具与学习资源目录"
+        ],
+        "relevance_score": 6,
+        "reason": "作为 curated list 对 AI 安全领域有参考价值，但本身不提供可直接集成的代码或框架，短期工程价值有限。",
+        "suggested_tags": [
+          "mlsecops",
+          "ai-security",
+          "llm-security",
+          "awesome-list",
+          "mlops"
+        ],
+        "audience": [
+          "developer",
+          "researcher",
+          "security-engineer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": 6.05,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/liyupi/ai-guide",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 4,
+        "relevance": 7,
+        "originality": 4,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "证据为教程目录与宣传性描述，缺乏具体技术实现或可验证细节"
+        },
+        {
+          "field": "originality",
+          "note": "内容以资源汇总和工具介绍为主，特色依赖作者个人经验，证据支持有限"
+        }
+      ],
+      "overall_comment": "摘要准确描述 AI 知识库与 Vibe Coding 教程的定位；内容为文档聚合与教程，技术深度有限，原创性主要来自作者个人经验整理。",
+      "raw": {
+        "name": "liyupi/ai-guide",
+        "url": "https://github.com/liyupi/ai-guide",
+        "summary": "程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT / Gemini / Claude / GLM）、最新 AI 资讯、Prompt 提示词大全、AI 知识百科（Agent Skills / RAG / MCP / A2A）、AI 编程教程（Harness Engineering）、AI 工具用法（Cursor / Claude Code / TRAE / Codex / Copilot）、AI 开发框架教程（Spring AI / LangChain）、AI 产品变现指南，帮你快速掌握 AI 技术，走在时代前沿。本项目为开源文档 aiguide，已升级为鱼皮 AI 导航网站",
+        "stars": 23172,
+        "language": "JavaScript",
+        "topics": [
+          "ai",
+          "ai-agent",
+          "artificial-intelligence",
+          "chatgpt",
+          "claude",
+          "claude-code",
+          "codex",
+          "cursor",
+          "deep-learning",
+          "deepseek",
+          "gemini",
+          "generative-ai",
+          "gpt",
+          "llm",
+          "mcp",
+          "openai",
+          "rag",
+          "vibe-coding",
+          "vibecoding",
+          "vuepress"
+        ],
+        "readme_excerpt": "🐟 鱼皮的 AI 知识库\n完全免费开放的 AI 知识共享平台 减少信息差，让每个人都能享受技术红利\n这是一个 完全免费开放 的 AI 知识共享平台，汇总整合目前热门的 AI 工具相关信息，包括产品介绍、使用指南、工具测评、技巧分享、应用场景、AI 变现、行业资讯、教程资源等一系列内容。\n鱼皮希望带领大家打破 AI 技术的信息壁垒，让每个人都能平等获取 AI 时代的工具与认知，利用科技让生活更美好。\n🌐 Translations\nEnglish 繁體中文\n🔥 鱼皮的 Vibe Coding 零基础入门教程\n如今 Vibe Coding（氛围编程） 已经火遍全网！不仅是程序员，连设计师、产品运营、甚至完全不懂技术的人都开始用 Vibe Coding 实现自己的想法，用 AI 做出了自己的产品并盈利变现。\n我一人爆肝创作了这套 《Vibe Coding 零基础入门教程》， 上千张图、几十万字 ，结合了我两年半的 AI 编程经验 + 项目开发经验 + 产品变现经验，目标只有一个：\n帮助任何人快速掌握 Vibe Coding，哪怕零基础，也能快速开发上线自己的产品并盈利。\n臭不要脸一下，我敢说这套免费教程吊打 90% 的付费 Vibe Coding 内容。\n教程包含什么？\n我精心梳理了内容结构，让你能够一条龙学习，或者快速找到适合自己阅读的内容。\n基础必读：帮你快速理解 Vibe Coding 并上手实践，10 分钟做出第一个作品\n编程工具：帮你选择适合自己的 AI 编程工具，包括 AI 模型选择、AI 零代码平台、AI 智能体平台、AI 代码编辑器、AI 命令行工具、IDE 插件等\n项目实战：手把手带你从 0 到 1 做出真实可用的产品，覆盖个人工具、AI 应用、全栈应用、小程序等多种类型\n经验技巧：帮你提升 Vibe Coding 效率和质量，包括核心心法、对话工程、上下文管理、幻觉处理、代码质量保障等\n产品变现：教你如何让产品产生价值，涵盖需求分析、技术选型、架构设计、盈利模式、SEO 优化、自媒体运营等\n编程学习：为想深入学习编程的同学准备的进阶内容，包括学习路线、知识百科、资源大全、MCP 开发、面试刷题等\n资源宝库：汇集各种实用资源，包括工具大全、提示词模板、AI 概念大全、Vibe Coding 常见问题等\n配套视频教程\n如果你更喜欢看视频学习，我还录制了一套《小白都能学的 AI 编程实战》视频课程，哪怕没有任何基础，也能跟着从 0 跑通完整的项目流程，开发出能上线、能商用变现的作品。\n课程地址：\n学习路径推荐\n更详细的学习路线可以阅读教程中的《AI 编程学习路线》，下面是快速参考：\n零基础新手：\n第 1 天：读完基础必读，理解 Vibe Coding 并做出第一个作品\n第 1-2 周：学习 AI 编程工具 + 做几个简单项目\n之后：按需学习经验技巧和产"
+      },
+      "analysis": {
+        "summary": "鱼皮开源的 AI 知识库与 Vibe Coding 零基础教程，汇总 AI 工具、提示词、Agent/RAG/MCP 等概念及 AI 编程实战与变现指南。",
+        "tech_highlights": [
+          "覆盖 Vibe Coding 从入门到项目实战的完整教程体系",
+          "整合 AI 工具、模型、Agent/RAG/MCP 等知识百科与提示词资源",
+          "基于 Vuepress 的开源文档站点，提供中英文翻译"
+        ],
+        "relevance_score": 6,
+        "reason": "内容全面、适合 AI 编程入门与工具选型参考，但本质是文档/教程资源聚合，非技术框架或工具，对开发者的直接工程价值有限。",
+        "suggested_tags": [
+          "ai-education",
+          "vibe-coding",
+          "llm",
+          "ai-tools",
+          "documentation"
+        ],
+        "audience": [
+          "developer",
+          "beginner",
+          "product-manager"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": 4.65,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/zapplyjobs/awesome-ml-internships-2027",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 2,
+        "relevance": 4,
+        "originality": 3,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "仅为岗位表格与招聘流水线描述，无任何技术实现细节"
+        },
+        {
+          "field": "relevance",
+          "note": "与 AI/LLM/Agent 技术本身关联弱，属于求职信息聚合"
+        },
+        {
+          "field": "originality",
+          "note": "内容为第三方岗位聚合，并推广 Zapply 网站与 Chrome 扩展，原创性低"
+        }
+      ],
+      "overall_comment": "摘要准确说明这是自动刷新的 AI/ML 实习岗位清单；不含技术内容，AI 相关性仅体现在岗位领域，且带有明显产品推广性质。",
+      "raw": {
+        "name": "zapplyjobs/awesome-ml-internships-2027",
+        "url": "https://github.com/zapplyjobs/awesome-ml-internships-2027",
+        "summary": "Live AI and machine learning internships for students, refreshed through the Zapply job pipeline.",
+        "stars": 479,
+        "language": "unknown",
+        "topics": [
+          "ai-internships",
+          "awesome-list",
+          "awesome-resources",
+          "data-science",
+          "data-science-internships",
+          "internships",
+          "machine-learning",
+          "machine-learning-internships"
+        ],
+        "readme_excerpt": "AI & Machine Learning Internships 2027\n🚀 Live AI, machine learning, and data science internships for students, refreshed through the Zapply job pipeline.\nWebsite & Autofill Extension\nExplore Zapply's website and check out:\nOur Chrome extension, which autofills job applications in seconds.\nA dedicated job board featuring the latest openings across various roles.\nUser accounts with multiple profiles for different resume types and roles.\nJob application tracking with streaks and commitment awards.\nExperience an advanced career journey with us! 🚀\nExplore Around\nConnect and seek advice from a growing network of fellow students and new grads.\n&nbsp;&nbsp;\n🤖 Machine Learning & AI Engineering\nCompany Role Location Posted Visa Apply\nQuEra Computing Applied AI Engineer-Intern Boston, MA, USA 2h ✅ Sponsor\nTesla Internship, Machine Learning Software Engineer, Information Security (Summer 2027) Bellevue, WA, United States First seen 16h ✅ Sponsor\nTesla Internship, Computer Vision Engineer, Cell Qualification (Summer 2027) Palo Alto, CA, United States First seen 16h ✅ Sponsor\nWaymo 2027 Summer Intern, MS/PhD, Machine Learning Intern Mountain View, California 19h ✅ Sponsor\nIntuitive Computer Visi"
+      },
+      "analysis": {
+        "summary": "面向学生的 AI/机器学习实习岗位聚合清单，由 Zapply 招聘流水线自动刷新，并推广其网站与 Chrome 自动填表扩展。",
+        "tech_highlights": [
+          "按公司、岗位、地点、发布时间和签证赞助状态整理的实习岗位表格",
+          "通过 Zapply 招聘流水线自动刷新岗位信息",
+          "配套 Chrome 扩展可自动填写求职申请，并提供多简历档案与投递追踪"
+        ],
+        "relevance_score": 4,
+        "reason": "属于求职信息聚合类 awesome-list，不含代码或技术实现；对寻找 AI/ML 实习的学生有实用价值，但对开发与研究的直接技术帮助有限，且内容带有明显的产品推广性质。",
+        "suggested_tags": [
+          "awesome-list",
+          "internships",
+          "machine-learning",
+          "job-board",
+          "career"
+        ],
+        "audience": [
+          "student",
+          "job-seeker"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 6.65,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/RiccardoBiosas/awesome-MLSecOps",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 5,
+            "relevance": 8,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要未提及 README 中强调的 newsletter 与贡献指南，信息略不完整"
+            },
+            {
+              "field": "technical_depth",
+              "note": "证据仅列出主题方向，未提供具体工具数量、框架名称或技术细节，深度有限"
+            }
+          ],
+          "overall_comment": "准确概括了 MLSecOps 资源目录的定位与覆盖主题，但作为 curated list 缺乏具体技术实现细节，原创性主要来自整理与维护。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 7.2,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/pingcap/tidb",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 7,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要称支持 HTAP 与向量检索，但 README 摘录中未直接出现这些表述，需核实"
+            },
+            {
+              "field": "relevance",
+              "note": "AI/Agent 相关性主要来自 topics 与宣传语，技术证据偏通用数据库"
+            }
+          ],
+          "overall_comment": "摘要准确反映 TiDB 的分布式数据库定位与 Agent 工作负载新定位；README 提供了两阶段提交、Raft、存算分离等具体技术细节，但向量检索等 AI 相关特性在摘录中证据不足。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 7.75,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/kvcache-ai/ktransformers",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "formatting",
+              "note": "topics 为空，缺少标签信息，受众定位需从 README 推断"
+            },
+            {
+              "field": "summary",
+              "note": "摘要未体现推理与 SFT 两类用户接口及消费级 GPU 场景"
+            }
+          ],
+          "overall_comment": "摘要准确概括 CPU-GPU 异构 LLM 推理与微调框架；README 给出 MoE 量化专家格式、LoRA 微调与 LlamaFactory 指南等具体细节，AI 相关性高。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 6.05,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/liyupi/ai-guide",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 4,
+            "relevance": 7,
+            "originality": 4,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据为教程目录与宣传性描述，缺乏具体技术实现或可验证细节"
+            },
+            {
+              "field": "originality",
+              "note": "内容以资源汇总和工具介绍为主，特色依赖作者个人经验，证据支持有限"
+            }
+          ],
+          "overall_comment": "摘要准确描述 AI 知识库与 Vibe Coding 教程的定位；内容为文档聚合与教程，技术深度有限，原创性主要来自作者个人经验整理。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 4.65,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/zapplyjobs/awesome-ml-internships-2027",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 2,
+            "relevance": 4,
+            "originality": 3,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "仅为岗位表格与招聘流水线描述，无任何技术实现细节"
+            },
+            {
+              "field": "relevance",
+              "note": "与 AI/LLM/Agent 技术本身关联弱，属于求职信息聚合"
+            },
+            {
+              "field": "originality",
+              "note": "内容为第三方岗位聚合，并推广 Zapply 网站与 Chrome 扩展，原创性低"
+            }
+          ],
+          "overall_comment": "摘要准确说明这是自动刷新的 AI/ML 实习岗位清单；不含技术内容，AI 相关性仅体现在岗位领域，且带有明显产品推广性质。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 5,
+        "total_count": 5,
+        "passed_count": 2
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-12-23.json",
+    "knowledge/articles/2026-12-23-github-trending-pingcap-tidb.json",
+    "knowledge/articles/2026-12-23-github-trending-kvcache-ai-ktransformers.json",
+    "knowledge/metrics/cost-2026-12-23.json"
+  ],
+  "flagged_at": "2026-12-23T15:29:46Z",
+  "iteration": 1,
+  "analyses_count": 3,
+  "analyses": [
+    {
+      "summary": "MLSecOps 资源精选列表，汇集机器学习与 AI 安全工具、对抗 ML 研究、LLM 安全、AI 红队、模型扫描与 MLOps 供应链防护资料。",
+      "tech_highlights": [
+        "覆盖对抗 ML 防御、LLM 安全、AI 红队、模型扫描与供应链保护等主题",
+        "包含 prompt injection、RAG 安全、MCP 安全、数据/模型投毒等细分方向",
+        "面向安全工程师、ML 从业者与 AI 红队的工具与学习资源目录"
+      ],
+      "relevance_score": 6,
+      "reason": "作为 curated list 对 AI 安全领域有参考价值，但本身不提供可直接集成的代码或框架，短期工程价值有限。",
+      "suggested_tags": [
+        "mlsecops",
+        "ai-security",
+        "llm-security",
+        "awesome-list",
+        "mlops"
+      ],
+      "audience": [
+        "developer",
+        "researcher",
+        "security-engineer"
+      ]
+    },
+    {
+      "summary": "鱼皮开源的 AI 知识库与 Vibe Coding 零基础教程，汇总 AI 工具、提示词、Agent/RAG/MCP 等概念及 AI 编程实战与变现指南。",
+      "tech_highlights": [
+        "覆盖 Vibe Coding 从入门到项目实战的完整教程体系",
+        "整合 AI 工具、模型、Agent/RAG/MCP 等知识百科与提示词资源",
+        "基于 Vuepress 的开源文档站点，提供中英文翻译"
+      ],
+      "relevance_score": 6,
+      "reason": "内容全面、适合 AI 编程入门与工具选型参考，但本质是文档/教程资源聚合，非技术框架或工具，对开发者的直接工程价值有限。",
+      "suggested_tags": [
+        "ai-education",
+        "vibe-coding",
+        "llm",
+        "ai-tools",
+        "documentation"
+      ],
+      "audience": [
+        "developer",
+        "beginner",
+        "product-manager"
+      ]
+    },
+    {
+      "summary": "面向学生的 AI/机器学习实习岗位聚合清单，由 Zapply 招聘流水线自动刷新，并推广其网站与 Chrome 自动填表扩展。",
+      "tech_highlights": [
+        "按公司、岗位、地点、发布时间和签证赞助状态整理的实习岗位表格",
+        "通过 Zapply 招聘流水线自动刷新岗位信息",
+        "配套 Chrome 扩展可自动填写求职申请，并提供多简历档案与投递追踪"
+      ],
+      "relevance_score": 4,
+      "reason": "属于求职信息聚合类 awesome-list，不含代码或技术实现；对寻找 AI/ML 实习的学生有实用价值，但对开发与研究的直接技术帮助有限，且内容带有明显的产品推广性质。",
+      "suggested_tags": [
+        "awesome-list",
+        "internships",
+        "machine-learning",
+        "job-board",
+        "career"
+      ],
+      "audience": [
+        "student",
+        "job-seeker"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 6.65,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/RiccardoBiosas/awesome-MLSecOps",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 5,
+          "relevance": 8,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要未提及 README 中强调的 newsletter 与贡献指南，信息略不完整"
+          },
+          {
+            "field": "technical_depth",
+            "note": "证据仅列出主题方向，未提供具体工具数量、框架名称或技术细节，深度有限"
+          }
+        ],
+        "overall_comment": "准确概括了 MLSecOps 资源目录的定位与覆盖主题，但作为 curated list 缺乏具体技术实现细节，原创性主要来自整理与维护。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 7.2,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/pingcap/tidb",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 7,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要称支持 HTAP 与向量检索，但 README 摘录中未直接出现这些表述，需核实"
+          },
+          {
+            "field": "relevance",
+            "note": "AI/Agent 相关性主要来自 topics 与宣传语，技术证据偏通用数据库"
+          }
+        ],
+        "overall_comment": "摘要准确反映 TiDB 的分布式数据库定位与 Agent 工作负载新定位；README 提供了两阶段提交、Raft、存算分离等具体技术细节，但向量检索等 AI 相关特性在摘录中证据不足。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 7.75,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/kvcache-ai/ktransformers",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "formatting",
+            "note": "topics 为空，缺少标签信息，受众定位需从 README 推断"
+          },
+          {
+            "field": "summary",
+            "note": "摘要未体现推理与 SFT 两类用户接口及消费级 GPU 场景"
+          }
+        ],
+        "overall_comment": "摘要准确概括 CPU-GPU 异构 LLM 推理与微调框架；README 给出 MoE 量化专家格式、LoRA 微调与 LlamaFactory 指南等具体细节，AI 相关性高。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 6.05,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/liyupi/ai-guide",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 4,
+          "relevance": 7,
+          "originality": 4,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据为教程目录与宣传性描述，缺乏具体技术实现或可验证细节"
+          },
+          {
+            "field": "originality",
+            "note": "内容以资源汇总和工具介绍为主，特色依赖作者个人经验，证据支持有限"
+          }
+        ],
+        "overall_comment": "摘要准确描述 AI 知识库与 Vibe Coding 教程的定位；内容为文档聚合与教程，技术深度有限，原创性主要来自作者个人经验整理。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 4.65,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/zapplyjobs/awesome-ml-internships-2027",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 2,
+          "relevance": 4,
+          "originality": 3,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "仅为岗位表格与招聘流水线描述，无任何技术实现细节"
+          },
+          {
+            "field": "relevance",
+            "note": "与 AI/LLM/Agent 技术本身关联弱，属于求职信息聚合"
+          },
+          {
+            "field": "originality",
+            "note": "内容为第三方岗位聚合，并推广 Zapply 网站与 Chrome 扩展，原创性低"
+          }
+        ],
+        "overall_comment": "摘要准确说明这是自动刷新的 AI/ML 实习岗位清单；不含技术内容，AI 相关性仅体现在岗位领域，且带有明显产品推广性质。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 5,
+      "total_count": 5,
+      "passed_count": 2
+    }
+  },
+  "errors": []
+}

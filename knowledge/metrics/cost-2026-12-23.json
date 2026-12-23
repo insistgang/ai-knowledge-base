@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T15:29:24Z",
+  "budget": {
+    "budget_usd": 0.1,
+    "current_cost_usd": 0.012768,
+    "remaining_usd": 0.087232,
+    "exceeded": false
+  },
+  "runs": [
+    {
+      "calls": 5,
+      "prompt_tokens": 3726,
+      "completion_tokens": 1079,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3726,
+      "total_tokens": 4805,
+      "estimated_cost_usd": 0.006963,
+      "source": "github",
+      "model": "deepseek-flash"
+    },
+    {
+      "calls": 1,
+      "prompt_tokens": 3630,
+      "completion_tokens": 725,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3630,
+      "total_tokens": 4355,
+      "estimated_cost_usd": 0.005805,
+      "source": "workflow",
+      "model": "deepseek-flash"
+    }
+  ],
+  "total": {
+    "calls": 6,
+    "prompt_tokens": 7356,
+    "completion_tokens": 1804,
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 7356,
+    "total_tokens": 9160,
+    "estimated_cost_usd": 0.012768
+  },
+  "calls": [
+    {
+      "source": "github",
+      "item_name": "RiccardoBiosas/awesome-MLSecOps",
+      "model": "deepseek-flash",
+      "prompt_tokens": 673,
+      "completion_tokens": 222,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 673,
+      "total_tokens": 895,
+      "estimated_cost_usd": 0.001339
+    },
+    {
+      "source": "github",
+      "item_name": "pingcap/tidb",
+      "model": "deepseek-flash",
+      "prompt_tokens": 622,
+      "completion_tokens": 261,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 622,
+      "total_tokens": 883,
+      "estimated_cost_usd": 0.001405
+    },
+    {
+      "source": "github",
+      "item_name": "kvcache-ai/ktransformers",
+      "model": "deepseek-flash",
+      "prompt_tokens": 620,
+      "completion_tokens": 205,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 620,
+      "total_tokens": 825,
+      "estimated_cost_usd": 0.001235
+    },
+    {
+      "source": "github",
+      "item_name": "liyupi/ai-guide",
+      "model": "deepseek-flash",
+      "prompt_tokens": 1188,
+      "completion_tokens": 188,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1188,
+      "total_tokens": 1376,
+      "estimated_cost_usd": 0.001752
+    },
+    {
+      "source": "github",
+      "item_name": "zapplyjobs/awesome-ml-internships-2027",
+      "model": "deepseek-flash",
+      "prompt_tokens": 623,
+      "completion_tokens": 203,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 623,
+      "total_tokens": 826,
+      "estimated_cost_usd": 0.001232
+    },
+    {
+      "source": "workflow",
+      "item_name": "review",
+      "model": "deepseek-flash",
+      "prompt_tokens": 3630,
+      "completion_tokens": 725,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3630,
+      "total_tokens": 4355,
+      "estimated_cost_usd": 0.005805
+    }
+  ]
+}
