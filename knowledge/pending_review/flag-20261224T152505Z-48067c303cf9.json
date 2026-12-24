@@ -1,0 +1,606 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-12-24T15:24:42Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": 6.65,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/TorchDSP/torchsig",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 6,
+        "originality": 6,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "证据未提供具体信号处理操作、增强方法或性能数据，技术细节仅停留在概述层面"
+        },
+        {
+          "field": "relevance",
+          "note": "面向射频/信号处理 ML，与 LLM/Agent 主题相关性较低"
+        }
+      ],
+      "overall_comment": "摘要准确概括了 TorchSig 的定位与用途，但证据仅含 README 片段，缺少具体算法、性能或生态细节，技术深度有限；与 AI/LLM/Agent 主题关联偏弱，属信号处理 ML 工具。",
+      "raw": {
+        "name": "TorchDSP/torchsig",
+        "url": "https://github.com/TorchDSP/torchsig",
+        "summary": "TorchSig is an open-source signal processing machine learning toolkit based on the PyTorch data handling pipeline.",
+        "stars": 398,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "<a align=\"center\" href=\"\n<source media=\"(prefers-color-scheme: dark)\" srcset=\"\nTorchSig is an open-source signal processing machine learning toolkit based on the PyTorch data handling pipeline. The user-friendly toolkit simplifies common digital signal processing operations, augmentations, and transformations when dealing with both real and complex-valued signals. TorchSig streamlines the integration process of these signals processing tools building on PyTorch, enabling faster and easier development and research for machine learning techniques applied to signals data, particularly within (but not limited to) the radio frequency domain.\nGetting Started\nPrerequisites\nUbuntu &ge; 22.04\nHard drive storage with &ge; 1 TB\nCPU with &ge; 4 cores\nGPU with &ge; 16 GB storage (recommended)\nPython &ge; 3.10\nWe highly reccomend Ubuntu or using a Docker container.\nInstallation\nUse PyPI to install:\nOr clone the torchsig repository and install using the following commands:\nWhen to use which command?\npip install -e . — pulls in only the runtime dependencies (PyTorch, OpenCV, etc.).\nUse this if you just want to run the library in your own projects.\npip install -e .[dev] — adds the extra dev group,"
+      },
+      "analysis": {
+        "summary": "TorchSig 是基于 PyTorch 数据管道的开源信号处理机器学习工具包，面向射频等领域的实值/复值信号处理、增强与变换。",
+        "tech_highlights": [
+          "基于 PyTorch 数据管道，便于将信号处理操作接入 ML 训练流程",
+          "支持实值与复值信号的常见数字信号处理、增强和变换",
+          "面向射频等信号数据领域，简化信号处理与机器学习集成"
+        ],
+        "relevance_score": 7,
+        "reason": "对射频/信号处理方向的机器学习开发与研究有直接帮助，提供可复用的 PyTorch 数据管道与信号变换工具；但应用领域相对专门，且 README 摘录未展示具体性能或生态规模，因此未给更高分。",
+        "suggested_tags": [
+          "pytorch",
+          "signal-processing",
+          "machine-learning",
+          "rf",
+          "data-pipeline"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": 6.85,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/The-Vibe-Company/quivr",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 7,
+        "originality": 6,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "未说明混合搜索的具体实现、嵌入模型或告警规则机制"
+        },
+        {
+          "field": "formatting",
+          "note": "topics 含 chatbot/chatgpt/database，与当前引擎定位不完全一致，标签需核实"
+        }
+      ],
+      "overall_comment": "摘要准确反映 Quivr 的摄入、混合搜索与告警能力；证据显示插件化与部署文档，但缺少算法、性能或架构细节，且 topics 与描述存在不一致。",
+      "raw": {
+        "name": "The-Vibe-Company/quivr",
+        "url": "https://github.com/The-Vibe-Company/quivr",
+        "summary": "An open-source engine that turns continuous content streams into search and monitoring. Durable ingestion, hybrid search, alerts, and plugins for formats, models and business rules.",
+        "stars": 39719,
+        "language": "Go",
+        "topics": [
+          "ai",
+          "api",
+          "chatbot",
+          "chatgpt",
+          "database",
+          "docker",
+          "framework",
+          "frontend",
+          "groq",
+          "html",
+          "javascript",
+          "llm",
+          "openai",
+          "postgresql",
+          "privacy",
+          "rag",
+          "react",
+          "security",
+          "typescript",
+          "vector"
+        ],
+        "readme_excerpt": "Quivr\nQuivr is an open-source engine that turns incoming documents and images into search\nand alerts. Send content through the HTTP API or connect a source and let Quivr\ncollect it. Plugins read file formats, prepare content for search and check new\ndocuments against your alert rules.\nSearch runs when you ask. Alerts check new content as it becomes searchable.\nLaunch Quivr\nFor a local checkout, use Linux x86-64 or macOS on Apple Silicon. Install Git,\nMake, Docker with Compose v2, the Go version in go.mod, Python 3.12\nwith venv , curl and jq . On macOS, enable x86-64 emulation for the\nembedding container in Docker Desktop.\nRun your first search\nto add an article and find a passage. Run make down to stop the stack and keep\nits data. For published images and cloud deployment, see\nLaunch Quivr.\nDocumentation\nTab Start here\nOverview Tour the engine and see what happens to content as it arrives.\nGet started Start Quivr and run a search.\nGuides Add content, connect a source or watch a topic.\nPlugins Choose plugins for your installation.\nOperate Install, secure and maintain Quivr.\nBuild a plugin Extend Quivr with your own plugin.\nReference Look up settings, commands and API fields.\nContrib"
+      },
+      "analysis": {
+        "summary": "Quivr 是 Go 编写的开源引擎，将文档和图片流持续摄入，提供混合搜索与基于规则的告警，并支持格式、模型和业务规则插件。",
+        "tech_highlights": [
+          "持续内容流摄入，支持 HTTP API 或连接数据源",
+          "混合搜索与告警规则结合，新内容可搜索时触发检查",
+          "插件化架构，可扩展文件格式、模型和业务规则",
+          "提供 Docker Compose 本地部署与云部署文档"
+        ],
+        "relevance_score": 7,
+        "reason": "项目聚焦 RAG 与内容监控的工程化落地，插件化和告警机制对开发者有直接参考价值；但 README 未展示性能数据或独特算法，且描述与 topics 存在一定不一致，实际成熟度需进一步核实。",
+        "suggested_tags": [
+          "rag",
+          "search",
+          "monitoring",
+          "go",
+          "plugins"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": 6.45,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/IBM/AutoMLPipeline.jl",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 5,
+        "originality": 6,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "未提供流水线搜索算法或基准对比的具体数据"
+        },
+        {
+          "field": "relevance",
+          "note": "通用 AutoML 流水线，与 LLM/Agent 主题相关性低"
+        }
+      ],
+      "overall_comment": "摘要准确概括 Julia 符号表达式流水线；证据提及宏编程与变换组合，但缺少基准数据与维护活跃度信息，且与 AI/LLM/Agent 主题关联较弱。",
+      "raw": {
+        "name": "IBM/AutoMLPipeline.jl",
+        "url": "https://github.com/IBM/AutoMLPipeline.jl",
+        "summary": "A package that makes it trivial to create and evaluate machine learning pipeline architectures.",
+        "stars": 370,
+        "language": "Julia",
+        "topics": [
+          "automl",
+          "chaining",
+          "classification",
+          "data-mining",
+          "data-mining-algorithms",
+          "data-science",
+          "ensemble-learning",
+          "julia",
+          "machine-learning",
+          "machine-learning-models",
+          "pipeline",
+          "pipeline-optimization",
+          "pipeline-structure",
+          "scikitlearn-wrapper",
+          "stacking",
+          "symbolic-expressions",
+          "symbolic-pipeline"
+        ],
+        "readme_excerpt": "AutoMLPipeline\nDocumentation Build Status Help\n[![][docs-dev-img]][docs-dev-url] [![][docs-stable-img]][docs-stable-url] [![][test-img]][test-url] [![][gha-img]][gha-url] [![][codecov-img]][codecov-url] [![][slack-img]][slack-url] [![][gitter-img]][gitter-url]\nStar History\nAutoMLPipeline (AMLP) is a package\nthat makes it trivial to create\ncomplex ML pipeline structures\nusing simple expressions. It leverages on\nthe built-in macro programming features of\nJulia to symbolically process, manipulate\npipeline expressions, and makes it easy to\ndiscover optimal structures for machine\nlearning regression and classification.\nTo illustrate, here is a pipeline expression\nand evaluation of a typical machine learning\nworkflow that extracts numerical features ( numf )\nfor ica (Independent Component Analysis)\nand pca (Principal Component Analysis)\ntransformations, respectively, concatenated with\nthe hot-bit encoding ( ohe ) of categorical\nfeatures ( catf ) of a given data for rf (Random Forest) modeling:\nJust take note that + has higher priority than > so if you\nare not sure, enclose the operations inside parentheses.\nPlease read this AutoMLPipeline Paper for benchmark comparisons.\nJuliaCon Proceed"
+      },
+      "analysis": {
+        "summary": "IBM 开源的 Julia 包，用符号表达式构建和评估机器学习流水线，支持特征变换、集成与结构搜索。",
+        "tech_highlights": [
+          "利用 Julia 宏编程以符号表达式描述流水线结构",
+          "支持 ICA、PCA、独热编码等变换与随机森林等模型组合",
+          "面向回归与分类任务搜索较优流水线结构"
+        ],
+        "relevance_score": 6,
+        "reason": "对 Julia 生态的 AutoML 与流水线组合有实用价值，但语言生态相对小众，且 README 未提供可核实的性能或维护活跃度数据，短期影响有限。",
+        "suggested_tags": [
+          "julia",
+          "automl",
+          "machine-learning",
+          "pipeline",
+          "ensemble-learning"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 6.65,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/TorchDSP/torchsig",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 6,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据未提供具体信号处理操作、增强方法或性能数据，技术细节仅停留在概述层面"
+            },
+            {
+              "field": "relevance",
+              "note": "面向射频/信号处理 ML，与 LLM/Agent 主题相关性较低"
+            }
+          ],
+          "overall_comment": "摘要准确概括了 TorchSig 的定位与用途，但证据仅含 README 片段，缺少具体算法、性能或生态细节，技术深度有限；与 AI/LLM/Agent 主题关联偏弱，属信号处理 ML 工具。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 6.85,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/The-Vibe-Company/quivr",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "未说明混合搜索的具体实现、嵌入模型或告警规则机制"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 含 chatbot/chatgpt/database，与当前引擎定位不完全一致，标签需核实"
+            }
+          ],
+          "overall_comment": "摘要准确反映 Quivr 的摄入、混合搜索与告警能力；证据显示插件化与部署文档，但缺少算法、性能或架构细节，且 topics 与描述存在不一致。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 8.3,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/modelscope/ms-swift",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "未提供训练吞吐、显存或基准对比数据，性能层面缺乏证据"
+            }
+          ],
+          "overall_comment": "摘要与证据高度一致，覆盖模型规模、后训练范式、并行配置与 Python API，技术细节充分；属工程集成型框架，原创性中等但实用性强。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 7.2,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/cobusgreyling/loop-engineering",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "loop-audit/loop-init/loop-cost 的具体实现与评分机制未在证据中说明"
+            },
+            {
+              "field": "originality",
+              "note": "模式库概念有特色，但缺乏实测效果或对比证据支撑"
+            }
+          ],
+          "overall_comment": "摘要准确描述模式库与 CLI 工具；证据给出模式节奏与成本分级，但缺少工具实现细节与效果验证，成熟度待观察。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 6.45,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/IBM/AutoMLPipeline.jl",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 5,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "未提供流水线搜索算法或基准对比的具体数据"
+            },
+            {
+              "field": "relevance",
+              "note": "通用 AutoML 流水线，与 LLM/Agent 主题相关性低"
+            }
+          ],
+          "overall_comment": "摘要准确概括 Julia 符号表达式流水线；证据提及宏编程与变换组合，但缺少基准数据与维护活跃度信息，且与 AI/LLM/Agent 主题关联较弱。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 5,
+        "total_count": 5,
+        "passed_count": 2
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-12-24.json",
+    "knowledge/articles/2026-12-24-github-trending-modelscope-ms-swift.json",
+    "knowledge/articles/2026-12-24-github-trending-cobusgreyling-loop-engineering.json",
+    "knowledge/metrics/cost-2026-12-24.json"
+  ],
+  "flagged_at": "2026-12-24T15:25:05Z",
+  "iteration": 1,
+  "analyses_count": 3,
+  "analyses": [
+    {
+      "summary": "TorchSig 是基于 PyTorch 数据管道的开源信号处理机器学习工具包，面向射频等领域的实值/复值信号处理、增强与变换。",
+      "tech_highlights": [
+        "基于 PyTorch 数据管道，便于将信号处理操作接入 ML 训练流程",
+        "支持实值与复值信号的常见数字信号处理、增强和变换",
+        "面向射频等信号数据领域，简化信号处理与机器学习集成"
+      ],
+      "relevance_score": 7,
+      "reason": "对射频/信号处理方向的机器学习开发与研究有直接帮助，提供可复用的 PyTorch 数据管道与信号变换工具；但应用领域相对专门，且 README 摘录未展示具体性能或生态规模，因此未给更高分。",
+      "suggested_tags": [
+        "pytorch",
+        "signal-processing",
+        "machine-learning",
+        "rf",
+        "data-pipeline"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "Quivr 是 Go 编写的开源引擎，将文档和图片流持续摄入，提供混合搜索与基于规则的告警，并支持格式、模型和业务规则插件。",
+      "tech_highlights": [
+        "持续内容流摄入，支持 HTTP API 或连接数据源",
+        "混合搜索与告警规则结合，新内容可搜索时触发检查",
+        "插件化架构，可扩展文件格式、模型和业务规则",
+        "提供 Docker Compose 本地部署与云部署文档"
+      ],
+      "relevance_score": 7,
+      "reason": "项目聚焦 RAG 与内容监控的工程化落地，插件化和告警机制对开发者有直接参考价值；但 README 未展示性能数据或独特算法，且描述与 topics 存在一定不一致，实际成熟度需进一步核实。",
+      "suggested_tags": [
+        "rag",
+        "search",
+        "monitoring",
+        "go",
+        "plugins"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "IBM 开源的 Julia 包，用符号表达式构建和评估机器学习流水线，支持特征变换、集成与结构搜索。",
+      "tech_highlights": [
+        "利用 Julia 宏编程以符号表达式描述流水线结构",
+        "支持 ICA、PCA、独热编码等变换与随机森林等模型组合",
+        "面向回归与分类任务搜索较优流水线结构"
+      ],
+      "relevance_score": 6,
+      "reason": "对 Julia 生态的 AutoML 与流水线组合有实用价值，但语言生态相对小众，且 README 未提供可核实的性能或维护活跃度数据，短期影响有限。",
+      "suggested_tags": [
+        "julia",
+        "automl",
+        "machine-learning",
+        "pipeline",
+        "ensemble-learning"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 6.65,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/TorchDSP/torchsig",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 6,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据未提供具体信号处理操作、增强方法或性能数据，技术细节仅停留在概述层面"
+          },
+          {
+            "field": "relevance",
+            "note": "面向射频/信号处理 ML，与 LLM/Agent 主题相关性较低"
+          }
+        ],
+        "overall_comment": "摘要准确概括了 TorchSig 的定位与用途，但证据仅含 README 片段，缺少具体算法、性能或生态细节，技术深度有限；与 AI/LLM/Agent 主题关联偏弱，属信号处理 ML 工具。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 6.85,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/The-Vibe-Company/quivr",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "未说明混合搜索的具体实现、嵌入模型或告警规则机制"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 含 chatbot/chatgpt/database，与当前引擎定位不完全一致，标签需核实"
+          }
+        ],
+        "overall_comment": "摘要准确反映 Quivr 的摄入、混合搜索与告警能力；证据显示插件化与部署文档，但缺少算法、性能或架构细节，且 topics 与描述存在不一致。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 8.3,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/modelscope/ms-swift",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "未提供训练吞吐、显存或基准对比数据，性能层面缺乏证据"
+          }
+        ],
+        "overall_comment": "摘要与证据高度一致，覆盖模型规模、后训练范式、并行配置与 Python API，技术细节充分；属工程集成型框架，原创性中等但实用性强。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 7.2,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/cobusgreyling/loop-engineering",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "loop-audit/loop-init/loop-cost 的具体实现与评分机制未在证据中说明"
+          },
+          {
+            "field": "originality",
+            "note": "模式库概念有特色，但缺乏实测效果或对比证据支撑"
+          }
+        ],
+        "overall_comment": "摘要准确描述模式库与 CLI 工具；证据给出模式节奏与成本分级，但缺少工具实现细节与效果验证，成熟度待观察。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 6.45,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/IBM/AutoMLPipeline.jl",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 5,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "未提供流水线搜索算法或基准对比的具体数据"
+          },
+          {
+            "field": "relevance",
+            "note": "通用 AutoML 流水线，与 LLM/Agent 主题相关性低"
+          }
+        ],
+        "overall_comment": "摘要准确概括 Julia 符号表达式流水线；证据提及宏编程与变换组合，但缺少基准数据与维护活跃度信息，且与 AI/LLM/Agent 主题关联较弱。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 5,
+      "total_count": 5,
+      "passed_count": 2
+    }
+  },
+  "errors": []
+}

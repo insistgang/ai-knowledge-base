@@ -1,0 +1,36 @@
+{
+  "id": "github-20261224-modelscope-ms-swift",
+  "title": "modelscope/ms-swift: ModelScope 开源大模型训练框架，支持 1000+ 文本/多模态/MoE 模型的 SFT、LoRA、RLHF、G",
+  "source": "github-trending",
+  "source_url": "https://github.com/modelscope/ms-swift",
+  "collected_at": "2026-12-24T15:24:42Z",
+  "summary": "ModelScope 开源大模型训练框架，支持 1000+ 文本/多模态/MoE 模型的 SFT、LoRA、RLHF、GRPO 与 Agentic RL，兼容 Megatron、Transformers、vLLM、SGLang，可从单卡扩展到多节点集群。",
+  "analysis": {
+    "tech_highlights": [
+      "统一支持 SFT、LoRA、RLHF、GRPO 及 Agentic RL 等多种后训练范式",
+      "通过 --backend 与 --mode 在 Transformers/Megatron 后端间切换，并支持 TP/PP/CP/EP/VPP 并行配置",
+      "覆盖 600+ 文本模型与 400+ 多模态模型，内置 150+ 数据集",
+      "提供 swift.dev Python API，可自定义模型、损失、奖励与采样器训练循环",
+      "支持 vLLM/SGLang 推理后端及无本地 GPU 的训练方式"
+    ],
+    "relevance_score": 8,
+    "reason": "面向 LLM 微调与后训练的一站式框架，模型与算法覆盖广、分布式与推理后端集成完善，对开发者和研究者有直接实用价值；但属于工程集成型框架，非底层范式突破。",
+    "risks": []
+  },
+  "tags": [
+    "llm-finetuning",
+    "post-training",
+    "rlhf",
+    "grpo",
+    "lora",
+    "megatron",
+    "multimodal",
+    "moe",
+    "distributed-training"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

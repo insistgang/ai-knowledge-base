@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T15:24:42Z",
+  "budget": {
+    "budget_usd": 0.1,
+    "current_cost_usd": 0.012372,
+    "remaining_usd": 0.087628,
+    "exceeded": false
+  },
+  "runs": [
+    {
+      "calls": 5,
+      "prompt_tokens": 3399,
+      "completion_tokens": 1199,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3399,
+      "total_tokens": 4598,
+      "estimated_cost_usd": 0.006996,
+      "source": "github",
+      "model": "deepseek-flash"
+    },
+    {
+      "calls": 1,
+      "prompt_tokens": 3387,
+      "completion_tokens": 663,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3387,
+      "total_tokens": 4050,
+      "estimated_cost_usd": 0.005376,
+      "source": "workflow",
+      "model": "deepseek-flash"
+    }
+  ],
+  "total": {
+    "calls": 6,
+    "prompt_tokens": 6786,
+    "completion_tokens": 1862,
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 6786,
+    "total_tokens": 8648,
+    "estimated_cost_usd": 0.012372
+  },
+  "calls": [
+    {
+      "source": "github",
+      "item_name": "TorchDSP/torchsig",
+      "model": "deepseek-flash",
+      "prompt_tokens": 583,
+      "completion_tokens": 203,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 583,
+      "total_tokens": 786,
+      "estimated_cost_usd": 0.001192
+    },
+    {
+      "source": "github",
+      "item_name": "The-Vibe-Company/quivr",
+      "model": "deepseek-flash",
+      "prompt_tokens": 678,
+      "completion_tokens": 223,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 678,
+      "total_tokens": 901,
+      "estimated_cost_usd": 0.001347
+    },
+    {
+      "source": "github",
+      "item_name": "modelscope/ms-swift",
+      "model": "deepseek-flash",
+      "prompt_tokens": 714,
+      "completion_tokens": 336,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 714,
+      "total_tokens": 1050,
+      "estimated_cost_usd": 0.001722
+    },
+    {
+      "source": "github",
+      "item_name": "cobusgreyling/loop-engineering",
+      "model": "deepseek-flash",
+      "prompt_tokens": 758,
+      "completion_tokens": 248,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 758,
+      "total_tokens": 1006,
+      "estimated_cost_usd": 0.001502
+    },
+    {
+      "source": "github",
+      "item_name": "IBM/AutoMLPipeline.jl",
+      "model": "deepseek-flash",
+      "prompt_tokens": 666,
+      "completion_tokens": 189,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 666,
+      "total_tokens": 855,
+      "estimated_cost_usd": 0.001233
+    },
+    {
+      "source": "workflow",
+      "item_name": "review",
+      "model": "deepseek-flash",
+      "prompt_tokens": 3387,
+      "completion_tokens": 663,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3387,
+      "total_tokens": 4050,
+      "estimated_cost_usd": 0.005376
+    }
+  ]
+}
