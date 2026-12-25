@@ -1,0 +1,623 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-12-25T15:28:03Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": 6.85,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/upgini/upgini",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 7,
+        "originality": 6,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "LLM/GNN/RNN 特征优化仅为 README 宣称，无实现细节或性能数据支撑"
+        },
+        {
+          "field": "originality",
+          "note": "开源部分价值受商业/云端依赖限制，证据未说明开源与付费边界"
+        }
+      ],
+      "overall_comment": "摘要准确概括了数据搜索与特征增强定位；技术细节主要来自 README 自述（LLM/GNN/RNN 优化特征），缺少可核实基准，且核心能力依赖商业服务。",
+      "raw": {
+        "name": "upgini/upgini",
+        "url": "https://github.com/upgini/upgini",
+        "summary": "Data search & enrichment library for Machine Learning → Easily find and add relevant features to your ML & AI pipeline from hundreds of public and premium external data sources, including open & commercial LLMs",
+        "stars": 362,
+        "language": "Python",
+        "topics": [
+          "automated-feature-engineering",
+          "automl",
+          "automl-pipeline",
+          "chatgpt",
+          "data-enrichment",
+          "data-science",
+          "feature-engineering",
+          "feature-extraction",
+          "feature-selection",
+          "features",
+          "kaggle",
+          "kaggle-solution",
+          "large-language-models",
+          "llm",
+          "machine-learning",
+          "open-data",
+          "open-datasets",
+          "public-data",
+          "python-library",
+          "scikit-learn"
+        ],
+        "readme_excerpt": "Easily find and add relevant features to your ML & AI pipeline from hundreds of public, community, and premium external data sources, including open & commercial LLMs\n❔ Overview\nUpgini is an intelligent data search engine with a Python library that helps you find and add relevant features to your ML pipeline from hundreds of public, community, and premium external data sources. Under the hood, Upgini automatically optimizes all connected data sources by generating an optimal set of ML features using large language models (LLMs), GNNs (graph neural networks), and recurrent neural networks (RNNs).\nMotivation: for most supervised ML models external data & features boost accuracy significantly better than any hyperparameters tuning. But lack of automated and time-efficient enrichment tools for external data blocks massive adoption of external features in ML pipelines. We want to radically simplify feature search and enrichment to make external data a standard approach. Like hyperparameter tuning in machine learning today.\nMission: Democratize access to data sources for data science community.\n🚀 Awesome features\n⭐️ Automatically find only relevant features that improve your model’s accu"
+      },
+      "analysis": {
+        "summary": "Upgini 是面向机器学习的 Python 数据搜索与特征增强库，可从数百个公开、社区及付费外部数据源（含 LLM）自动查找并添加相关特征。",
+        "tech_highlights": [
+          "自动从数百个外部数据源搜索并筛选能提升模型准确率的特征",
+          "结合 LLM、GNN、RNN 自动优化特征生成",
+          "与 scikit-learn 等 ML 流水线集成，支持 AutoML 场景"
+        ],
+        "relevance_score": 7,
+        "reason": "对需要外部数据增强的 ML 开发者有直接帮助，可减少特征工程与数据获取成本；但核心数据源与优化能力依赖其商业/云端服务，开源部分价值受限，且 README 未提供可核实的性能基准。",
+        "suggested_tags": [
+          "feature-engineering",
+          "data-enrichment",
+          "automl",
+          "machine-learning",
+          "llm"
+        ],
+        "audience": [
+          "developer",
+          "data-scientist",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": 4.4,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/ZeroLu/awesome-nanobanana-pro",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 2,
+        "relevance": 4,
+        "originality": 3,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "纯提示词合集，无技术实现或方法说明"
+        },
+        {
+          "field": "relevance",
+          "note": "聚焦图像生成提示词，与 LLM/Agent 工程相关性低"
+        },
+        {
+          "field": "formatting",
+          "note": "README 含赞助推广与访问量宣传，影响内容纯净度"
+        }
+      ],
+      "overall_comment": "提示词资源清单，分类清晰便于检索，但无代码与技术实现，含赞助推广，与 AI/LLM 工程相关性较弱。",
+      "raw": {
+        "name": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://github.com/ZeroLu/awesome-nanobanana-pro",
+        "summary": "🚀 An awesome list of curated Nano Banana pro prompts and examples. Your go-to resource for mastering prompt engineering and exploring the creative potential of the Nano banana pro(Nano banana 2) AI image model.",
+        "stars": 10510,
+        "language": "unknown",
+        "topics": [
+          "gemini",
+          "nanobanana",
+          "nanobanana-pro",
+          "nanobanana2",
+          "nanobananapro",
+          "prompt-engineering",
+          "prompt-guide",
+          "prompts"
+        ],
+        "readme_excerpt": "Last updated on 2026-12-25 03:57:44\nPlease also check out 👉 this awesome repo of Seedance 2.0 prompts! 👈\nAwesome Nano Banana Pro 🍌\nA curated collection of the best Nano Banana prompts , image generation styles, and resources for advanced AI visual experiments.\nThis repository focuses on high-fidelity image prompts sourced from X (Twitter), WeChat, Replicate, and top prompt engineers. Whether you are looking for photorealistic portraits , stylized aesthetics , or complex creative experiments, you will find the most effective inputs here to unlock the full potential of the model.\nSponsor2\n💡 Struggle with Seedance 2.0 Face Detection?\nCyberbara now supports real face uploads without limits! Plus, up to 20% off official Seedance 2.0. Unlock your limits at cyberbara.com →\nThis repo gets up to 20,000 visitors per day , mail me if you want a limited sponsor slot!\n📖 Table of Contents\n1. Photorealism & Aesthetics\n2. Creative Experiments\n3. Education & Knowledge\n4. E-commerce & Virtual Studio\n5. Workplace & Productivity\n6. Photo Editing & Restoration\n7. Interior Design\n8. Social Media & Marketing\n9. Daily Life & Translation\n10. Social Networking & Avatars\n11. Resources\n12. Contributing\n1. Pho"
+      },
+      "analysis": {
+        "summary": "Nano Banana Pro 提示词精选合集，收录来自 X、微信、Replicate 等渠道的图像生成提示词与示例，按摄影写实、电商、修图等场景分类。",
+        "tech_highlights": [
+          "按 11 个应用场景分类整理提示词，便于检索复用",
+          "汇总多平台来源的提示词与图像生成风格示例",
+          "包含贡献指南，支持社区持续补充"
+        ],
+        "relevance_score": 4,
+        "reason": "属于提示词资源清单而非代码或工具项目，无技术实现；对图像生成提示工程有参考价值，但内容质量与时效性依赖维护，且 README 含赞助推广信息，短期技术价值有限。",
+        "suggested_tags": [
+          "awesome-list",
+          "prompt-engineering",
+          "image-generation",
+          "nanobanana",
+          "gemini"
+        ],
+        "audience": [
+          "developer",
+          "designer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": 6.9,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/m3dev/gokart",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 7,
+        "relevance": 6,
+        "originality": 6,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "relevance",
+          "note": "属通用 ML 流水线框架，与 LLM/Agent 直接关联较弱"
+        },
+        {
+          "field": "technical_depth",
+          "note": "README 未提供性能或规模数据，技术深度受证据限制"
+        }
+      ],
+      "overall_comment": "摘要准确覆盖哈希化元数据、自动重跑、GCS/S3 存储与 Redis 锁等要点；面向 ML 流水线可复现性，实用但基于 Luigi 生态，影响范围有限。",
+      "raw": {
+        "name": "m3dev/gokart",
+        "url": "https://github.com/m3dev/gokart",
+        "summary": "Gokart solves reproducibility, task dependencies, constraints of good code, and ease of use for Machine Learning Pipeline.",
+        "stars": 344,
+        "language": "Python",
+        "topics": [
+          "gokart",
+          "luigi",
+          "machine-learning",
+          "mlops",
+          "pipeline-framework"
+        ],
+        "readme_excerpt": "gokart\nGokart solves reproducibility, task dependencies, constraints of good code, and ease of use for Machine Learning Pipeline.\nDocumentation for the latest release is hosted on readthedocs.\nAbout gokart\nHere are some good things about gokart.\nThe following meta data for each Task is stored separately in a pkl file with hash value\ntask output data\nimported all module versions\ntask processing time\nrandom seed in task\ndisplayed log\nall parameters set as class variables in the task\nAutomatically rerun the pipeline if parameters of Tasks are changed.\nSupport GCS and S3 as a data store for intermediate results of Tasks in the pipeline.\nThe above output is exchanged between tasks as an intermediate file, which is memory-friendly\npandas.DataFrame type and column checking during I/O\nDirectory structure of saved files is automatically determined from structure of script\nSeeds for numpy and random are automatically fixed\nCan code while adhering to SOLID principles as much as possible\nTasks are locked via redis even if they run in parallel\nAll the functions above are created for constructing Machine Learning batches. Provides an excellent environment for reproducibility and team development"
+      },
+      "analysis": {
+        "summary": "Gokart 是基于 Luigi 的机器学习流水线框架，通过哈希化任务元数据实现可复现性，支持参数变更自动重跑、GCS/S3 中间结果存储与 Redis 任务锁。",
+        "tech_highlights": [
+          "任务元数据（输出、依赖版本、耗时、随机种子、日志、参数）以哈希值命名 pkl 文件单独存储，保障可复现性",
+          "任务参数变更时自动重跑流水线",
+          "支持 GCS 与 S3 作为中间结果数据存储，任务间以文件交换结果，内存友好",
+          "pandas.DataFrame 类型与列检查、numpy/random 随机种子自动固定",
+          "通过 Redis 实现并行任务锁定，避免重复执行"
+        ],
+        "relevance_score": 7,
+        "reason": "面向 ML 流水线的可复现性与依赖管理，功能实用且设计清晰，对构建批处理 ML 流程的团队有直接帮助；但基于 Luigi 生态，影响范围相对局限，未达到改变技术格局的程度。",
+        "suggested_tags": [
+          "mlops",
+          "pipeline-framework",
+          "luigi",
+          "reproducibility",
+          "python"
+        ],
+        "audience": [
+          "developer",
+          "ml-engineer",
+          "researcher"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 6.85,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/upgini/upgini",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "LLM/GNN/RNN 特征优化仅为 README 宣称，无实现细节或性能数据支撑"
+            },
+            {
+              "field": "originality",
+              "note": "开源部分价值受商业/云端依赖限制，证据未说明开源与付费边界"
+            }
+          ],
+          "overall_comment": "摘要准确概括了数据搜索与特征增强定位；技术细节主要来自 README 自述（LLM/GNN/RNN 优化特征），缺少可核实基准，且核心能力依赖商业服务。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 7.55,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/qdrant/qdrant",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 5,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "README 提及 HNSW 与基准但未给出具体数据，技术深度受证据限制"
+            }
+          ],
+          "overall_comment": "摘要与 README 高度一致，Rust 实现、payload 过滤、混合搜索等要点清晰；属成熟生态工具，创新性有限但相关性高。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 7.65,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/MakazhanAlpamys/Soup",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 7,
+            "originality": 8,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "性能数据来自作者自测且版本间存在正确性修复，需独立复现验证"
+            },
+            {
+              "field": "summary",
+              "note": "摘要未提及版本修复带来的性能变化与自测性质"
+            }
+          ],
+          "overall_comment": "层流式训练思路有特色，README 给出多组吞吐与显存实测并说明版本修复影响，技术细节较扎实；但数据为作者自测，稳定性待验证。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 4.4,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/ZeroLu/awesome-nanobanana-pro",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 2,
+            "relevance": 4,
+            "originality": 3,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "纯提示词合集，无技术实现或方法说明"
+            },
+            {
+              "field": "relevance",
+              "note": "聚焦图像生成提示词，与 LLM/Agent 工程相关性低"
+            },
+            {
+              "field": "formatting",
+              "note": "README 含赞助推广与访问量宣传，影响内容纯净度"
+            }
+          ],
+          "overall_comment": "提示词资源清单，分类清晰便于检索，但无代码与技术实现，含赞助推广，与 AI/LLM 工程相关性较弱。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 6.9,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/m3dev/gokart",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 6,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "relevance",
+              "note": "属通用 ML 流水线框架，与 LLM/Agent 直接关联较弱"
+            },
+            {
+              "field": "technical_depth",
+              "note": "README 未提供性能或规模数据，技术深度受证据限制"
+            }
+          ],
+          "overall_comment": "摘要准确覆盖哈希化元数据、自动重跑、GCS/S3 存储与 Redis 锁等要点；面向 ML 流水线可复现性，实用但基于 Luigi 生态，影响范围有限。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 5,
+        "total_count": 5,
+        "passed_count": 2
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-12-25.json",
+    "knowledge/articles/2026-12-25-github-trending-qdrant-qdrant.json",
+    "knowledge/articles/2026-12-25-github-trending-makazhanalpamys-soup.json",
+    "knowledge/metrics/cost-2026-12-25.json"
+  ],
+  "flagged_at": "2026-12-25T15:28:25Z",
+  "iteration": 1,
+  "analyses_count": 3,
+  "analyses": [
+    {
+      "summary": "Upgini 是面向机器学习的 Python 数据搜索与特征增强库，可从数百个公开、社区及付费外部数据源（含 LLM）自动查找并添加相关特征。",
+      "tech_highlights": [
+        "自动从数百个外部数据源搜索并筛选能提升模型准确率的特征",
+        "结合 LLM、GNN、RNN 自动优化特征生成",
+        "与 scikit-learn 等 ML 流水线集成，支持 AutoML 场景"
+      ],
+      "relevance_score": 7,
+      "reason": "对需要外部数据增强的 ML 开发者有直接帮助，可减少特征工程与数据获取成本；但核心数据源与优化能力依赖其商业/云端服务，开源部分价值受限，且 README 未提供可核实的性能基准。",
+      "suggested_tags": [
+        "feature-engineering",
+        "data-enrichment",
+        "automl",
+        "machine-learning",
+        "llm"
+      ],
+      "audience": [
+        "developer",
+        "data-scientist",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "Nano Banana Pro 提示词精选合集，收录来自 X、微信、Replicate 等渠道的图像生成提示词与示例，按摄影写实、电商、修图等场景分类。",
+      "tech_highlights": [
+        "按 11 个应用场景分类整理提示词，便于检索复用",
+        "汇总多平台来源的提示词与图像生成风格示例",
+        "包含贡献指南，支持社区持续补充"
+      ],
+      "relevance_score": 4,
+      "reason": "属于提示词资源清单而非代码或工具项目，无技术实现；对图像生成提示工程有参考价值，但内容质量与时效性依赖维护，且 README 含赞助推广信息，短期技术价值有限。",
+      "suggested_tags": [
+        "awesome-list",
+        "prompt-engineering",
+        "image-generation",
+        "nanobanana",
+        "gemini"
+      ],
+      "audience": [
+        "developer",
+        "designer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "Gokart 是基于 Luigi 的机器学习流水线框架，通过哈希化任务元数据实现可复现性，支持参数变更自动重跑、GCS/S3 中间结果存储与 Redis 任务锁。",
+      "tech_highlights": [
+        "任务元数据（输出、依赖版本、耗时、随机种子、日志、参数）以哈希值命名 pkl 文件单独存储，保障可复现性",
+        "任务参数变更时自动重跑流水线",
+        "支持 GCS 与 S3 作为中间结果数据存储，任务间以文件交换结果，内存友好",
+        "pandas.DataFrame 类型与列检查、numpy/random 随机种子自动固定",
+        "通过 Redis 实现并行任务锁定，避免重复执行"
+      ],
+      "relevance_score": 7,
+      "reason": "面向 ML 流水线的可复现性与依赖管理，功能实用且设计清晰，对构建批处理 ML 流程的团队有直接帮助；但基于 Luigi 生态，影响范围相对局限，未达到改变技术格局的程度。",
+      "suggested_tags": [
+        "mlops",
+        "pipeline-framework",
+        "luigi",
+        "reproducibility",
+        "python"
+      ],
+      "audience": [
+        "developer",
+        "ml-engineer",
+        "researcher"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 6.85,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/upgini/upgini",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "LLM/GNN/RNN 特征优化仅为 README 宣称，无实现细节或性能数据支撑"
+          },
+          {
+            "field": "originality",
+            "note": "开源部分价值受商业/云端依赖限制，证据未说明开源与付费边界"
+          }
+        ],
+        "overall_comment": "摘要准确概括了数据搜索与特征增强定位；技术细节主要来自 README 自述（LLM/GNN/RNN 优化特征），缺少可核实基准，且核心能力依赖商业服务。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 7.55,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/qdrant/qdrant",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 5,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "README 提及 HNSW 与基准但未给出具体数据，技术深度受证据限制"
+          }
+        ],
+        "overall_comment": "摘要与 README 高度一致，Rust 实现、payload 过滤、混合搜索等要点清晰；属成熟生态工具，创新性有限但相关性高。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 7.65,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/MakazhanAlpamys/Soup",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 7,
+          "originality": 8,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "性能数据来自作者自测且版本间存在正确性修复，需独立复现验证"
+          },
+          {
+            "field": "summary",
+            "note": "摘要未提及版本修复带来的性能变化与自测性质"
+          }
+        ],
+        "overall_comment": "层流式训练思路有特色，README 给出多组吞吐与显存实测并说明版本修复影响，技术细节较扎实；但数据为作者自测，稳定性待验证。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 4.4,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/ZeroLu/awesome-nanobanana-pro",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 2,
+          "relevance": 4,
+          "originality": 3,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "纯提示词合集，无技术实现或方法说明"
+          },
+          {
+            "field": "relevance",
+            "note": "聚焦图像生成提示词，与 LLM/Agent 工程相关性低"
+          },
+          {
+            "field": "formatting",
+            "note": "README 含赞助推广与访问量宣传，影响内容纯净度"
+          }
+        ],
+        "overall_comment": "提示词资源清单，分类清晰便于检索，但无代码与技术实现，含赞助推广，与 AI/LLM 工程相关性较弱。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 6.9,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/m3dev/gokart",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 6,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "relevance",
+            "note": "属通用 ML 流水线框架，与 LLM/Agent 直接关联较弱"
+          },
+          {
+            "field": "technical_depth",
+            "note": "README 未提供性能或规模数据，技术深度受证据限制"
+          }
+        ],
+        "overall_comment": "摘要准确覆盖哈希化元数据、自动重跑、GCS/S3 存储与 Redis 锁等要点；面向 ML 流水线可复现性，实用但基于 Luigi 生态，影响范围有限。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 5,
+      "total_count": 5,
+      "passed_count": 2
+    }
+  },
+  "errors": []
+}

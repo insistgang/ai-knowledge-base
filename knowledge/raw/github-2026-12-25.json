@@ -1,0 +1,129 @@
+{
+  "source": "github",
+  "collected_at": "2026-12-25T15:28:03Z",
+  "items": [
+    {
+      "name": "upgini/upgini",
+      "url": "https://github.com/upgini/upgini",
+      "summary": "Data search & enrichment library for Machine Learning → Easily find and add relevant features to your ML & AI pipeline from hundreds of public and premium external data sources, including open & commercial LLMs",
+      "stars": 362,
+      "language": "Python",
+      "topics": [
+        "automated-feature-engineering",
+        "automl",
+        "automl-pipeline",
+        "chatgpt",
+        "data-enrichment",
+        "data-science",
+        "feature-engineering",
+        "feature-extraction",
+        "feature-selection",
+        "features",
+        "kaggle",
+        "kaggle-solution",
+        "large-language-models",
+        "llm",
+        "machine-learning",
+        "open-data",
+        "open-datasets",
+        "public-data",
+        "python-library",
+        "scikit-learn"
+      ],
+      "readme_excerpt": "Easily find and add relevant features to your ML & AI pipeline from hundreds of public, community, and premium external data sources, including open & commercial LLMs\n❔ Overview\nUpgini is an intelligent data search engine with a Python library that helps you find and add relevant features to your ML pipeline from hundreds of public, community, and premium external data sources. Under the hood, Upgini automatically optimizes all connected data sources by generating an optimal set of ML features using large language models (LLMs), GNNs (graph neural networks), and recurrent neural networks (RNNs).\nMotivation: for most supervised ML models external data & features boost accuracy significantly better than any hyperparameters tuning. But lack of automated and time-efficient enrichment tools for external data blocks massive adoption of external features in ML pipelines. We want to radically simplify feature search and enrichment to make external data a standard approach. Like hyperparameter tuning in machine learning today.\nMission: Democratize access to data sources for data science community.\n🚀 Awesome features\n⭐️ Automatically find only relevant features that improve your model’s accu"
+    },
+    {
+      "name": "qdrant/qdrant",
+      "url": "https://github.com/qdrant/qdrant",
+      "summary": "Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/",
+      "stars": 36188,
+      "language": "Rust",
+      "topics": [
+        "ai-search",
+        "ai-search-engine",
+        "embeddings-similarity",
+        "hnsw",
+        "hybrid-search",
+        "image-search",
+        "knn-algorithm",
+        "machine-learning",
+        "mlops",
+        "nearest-neighbor-search",
+        "neural-network",
+        "neural-search",
+        "recommender-system",
+        "search",
+        "search-engine",
+        "search-engines",
+        "similarity-search",
+        "vector-database",
+        "vector-search",
+        "vector-search-engine"
+      ],
+      "readme_excerpt": "<source media=\"(prefers-color-scheme: dark)\" srcset=\"\n<source media=\"(prefers-color-scheme: light)\" srcset=\"\nVector Search Engine for the next generation of AI applications\nQdrant (read: quadrant ) is a vector similarity search engine and vector database.\nIt provides a production-ready service with a convenient API to store, search, and manage points—vectors with an additional payload.\nQdrant is tailored for extended filtering support, making it useful for all sorts of neural-network or semantic-based matching, faceted search, and other applications.\nQdrant is written in Rust 🦀, which makes it fast and reliable even under high load. See benchmarks.\nWith Qdrant, embeddings or neural network encoders can be turned into full-fledged applications for matching, searching, recommending, and much more!\nQdrant is also available as a fully managed Qdrant Cloud ⛅ including a free tier .\n• Agent Skills • Client Libraries • Demo Projects • Integrations • Contact\nGetting Started\nAgent Skills\nQdrant provides a collection of ready-to-use agent skills that bring Qdrant's vector search capabilities directly into your AI coding assistant. Install these skills to empower your agent in making critical"
+    },
+    {
+      "name": "MakazhanAlpamys/Soup",
+      "url": "https://github.com/MakazhanAlpamys/Soup",
+      "summary": "Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.",
+      "stars": 11364,
+      "language": "Python",
+      "topics": [
+        "cli",
+        "consumer-gpu",
+        "dpo",
+        "fine-tuning",
+        "gguf",
+        "huggingface",
+        "llm",
+        "llmops",
+        "local-ai",
+        "local-llm",
+        "lora",
+        "low-vram",
+        "machine-learning",
+        "ollama",
+        "peft",
+        "python",
+        "pytorch",
+        "qlora",
+        "sft",
+        "transformers"
+      ],
+      "readme_excerpt": "🌍 English Türkçe العربية 日本語 中文\nSoup\nFine-tune and post-train LLMs in one command. No SSH, no config hell.\n<a href=\" &middot;\nQuick Start &middot;\nWeb UI &middot;\nConfig &middot;\nDocs &middot;\nCommands &middot;\nModels &middot;\n<a href=\" &middot;\n<a href=\" &middot;\n<a href=\"\n<source media=\"(prefers-color-scheme: dark)\" srcset=\"\nSoup turns the pain of LLM fine-tuning into a simple workflow. One config, one command, done.\nFine-tune an 8B model on a 4 GB laptop GPU. Layer streaming keeps the frozen base out of\nVRAM and feeds it to the GPU one decoder layer at a time. Measured on an RTX 3050 Laptop 4 GB:\nLlama-3.1-8B-Instruct + NF4 at 119.6 tok/s at 952 MHz, 3.32 GB peak (pre-repair) — bit-exact\nagainst a normal resident run, and reproduced independently on an H100 at 113.00 tok/s in the same\n3.32 GB. (Both figures were measured on v0.72.2, before the v0.73.0 correctness repair that cost\n−4.8% at 32B. The post-repair run, on another RTX 3050 Laptop 4 GB (@umran666, #1103), reads\n208.6 tok/s at 1935–1957 MHz in a 2.40 GB peak . That is 59% of its same-session GEMM ceiling\nagainst 68%: about 14% slower per unit clock, so the raw 1.74x gain is the clock, not a speedup.\nLarge-layer streamin"
+    },
+    {
+      "name": "ZeroLu/awesome-nanobanana-pro",
+      "url": "https://github.com/ZeroLu/awesome-nanobanana-pro",
+      "summary": "🚀 An awesome list of curated Nano Banana pro prompts and examples. Your go-to resource for mastering prompt engineering and exploring the creative potential of the Nano banana pro(Nano banana 2) AI image model.",
+      "stars": 10510,
+      "language": "unknown",
+      "topics": [
+        "gemini",
+        "nanobanana",
+        "nanobanana-pro",
+        "nanobanana2",
+        "nanobananapro",
+        "prompt-engineering",
+        "prompt-guide",
+        "prompts"
+      ],
+      "readme_excerpt": "Last updated on 2026-12-25 03:57:44\nPlease also check out 👉 this awesome repo of Seedance 2.0 prompts! 👈\nAwesome Nano Banana Pro 🍌\nA curated collection of the best Nano Banana prompts , image generation styles, and resources for advanced AI visual experiments.\nThis repository focuses on high-fidelity image prompts sourced from X (Twitter), WeChat, Replicate, and top prompt engineers. Whether you are looking for photorealistic portraits , stylized aesthetics , or complex creative experiments, you will find the most effective inputs here to unlock the full potential of the model.\nSponsor2\n💡 Struggle with Seedance 2.0 Face Detection?\nCyberbara now supports real face uploads without limits! Plus, up to 20% off official Seedance 2.0. Unlock your limits at cyberbara.com →\nThis repo gets up to 20,000 visitors per day , mail me if you want a limited sponsor slot!\n📖 Table of Contents\n1. Photorealism & Aesthetics\n2. Creative Experiments\n3. Education & Knowledge\n4. E-commerce & Virtual Studio\n5. Workplace & Productivity\n6. Photo Editing & Restoration\n7. Interior Design\n8. Social Media & Marketing\n9. Daily Life & Translation\n10. Social Networking & Avatars\n11. Resources\n12. Contributing\n1. Pho"
+    },
+    {
+      "name": "m3dev/gokart",
+      "url": "https://github.com/m3dev/gokart",
+      "summary": "Gokart solves reproducibility, task dependencies, constraints of good code, and ease of use for Machine Learning Pipeline.",
+      "stars": 344,
+      "language": "Python",
+      "topics": [
+        "gokart",
+        "luigi",
+        "machine-learning",
+        "mlops",
+        "pipeline-framework"
+      ],
+      "readme_excerpt": "gokart\nGokart solves reproducibility, task dependencies, constraints of good code, and ease of use for Machine Learning Pipeline.\nDocumentation for the latest release is hosted on readthedocs.\nAbout gokart\nHere are some good things about gokart.\nThe following meta data for each Task is stored separately in a pkl file with hash value\ntask output data\nimported all module versions\ntask processing time\nrandom seed in task\ndisplayed log\nall parameters set as class variables in the task\nAutomatically rerun the pipeline if parameters of Tasks are changed.\nSupport GCS and S3 as a data store for intermediate results of Tasks in the pipeline.\nThe above output is exchanged between tasks as an intermediate file, which is memory-friendly\npandas.DataFrame type and column checking during I/O\nDirectory structure of saved files is automatically determined from structure of script\nSeeds for numpy and random are automatically fixed\nCan code while adhering to SOLID principles as much as possible\nTasks are locked via redis even if they run in parallel\nAll the functions above are created for constructing Machine Learning batches. Provides an excellent environment for reproducibility and team development"
+    }
+  ]
+}

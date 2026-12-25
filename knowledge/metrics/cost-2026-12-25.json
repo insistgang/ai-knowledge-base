@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T15:28:03Z",
+  "budget": {
+    "budget_usd": 0.1,
+    "current_cost_usd": 0.012437,
+    "remaining_usd": 0.087563,
+    "exceeded": false
+  },
+  "runs": [
+    {
+      "calls": 5,
+      "prompt_tokens": 3351,
+      "completion_tokens": 1227,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3351,
+      "total_tokens": 4578,
+      "estimated_cost_usd": 0.007032,
+      "source": "github",
+      "model": "deepseek-flash"
+    },
+    {
+      "calls": 1,
+      "prompt_tokens": 3392,
+      "completion_tokens": 671,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3392,
+      "total_tokens": 4063,
+      "estimated_cost_usd": 0.005405,
+      "source": "workflow",
+      "model": "deepseek-flash"
+    }
+  ],
+  "total": {
+    "calls": 6,
+    "prompt_tokens": 6743,
+    "completion_tokens": 1898,
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 6743,
+    "total_tokens": 8641,
+    "estimated_cost_usd": 0.012437
+  },
+  "calls": [
+    {
+      "source": "github",
+      "item_name": "upgini/upgini",
+      "model": "deepseek-flash",
+      "prompt_tokens": 644,
+      "completion_tokens": 217,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 644,
+      "total_tokens": 861,
+      "estimated_cost_usd": 0.001295
+    },
+    {
+      "source": "github",
+      "item_name": "qdrant/qdrant",
+      "model": "deepseek-flash",
+      "prompt_tokens": 673,
+      "completion_tokens": 202,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 673,
+      "total_tokens": 875,
+      "estimated_cost_usd": 0.001279
+    },
+    {
+      "source": "github",
+      "item_name": "MakazhanAlpamys/Soup",
+      "model": "deepseek-flash",
+      "prompt_tokens": 802,
+      "completion_tokens": 326,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 802,
+      "total_tokens": 1128,
+      "estimated_cost_usd": 0.00178
+    },
+    {
+      "source": "github",
+      "item_name": "ZeroLu/awesome-nanobanana-pro",
+      "model": "deepseek-flash",
+      "prompt_tokens": 670,
+      "completion_tokens": 212,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 670,
+      "total_tokens": 882,
+      "estimated_cost_usd": 0.001306
+    },
+    {
+      "source": "github",
+      "item_name": "m3dev/gokart",
+      "model": "deepseek-flash",
+      "prompt_tokens": 562,
+      "completion_tokens": 270,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 562,
+      "total_tokens": 832,
+      "estimated_cost_usd": 0.001372
+    },
+    {
+      "source": "workflow",
+      "item_name": "review",
+      "model": "deepseek-flash",
+      "prompt_tokens": 3392,
+      "completion_tokens": 671,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3392,
+      "total_tokens": 4063,
+      "estimated_cost_usd": 0.005405
+    }
+  ]
+}
