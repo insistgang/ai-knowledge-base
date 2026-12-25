@@ -407,9 +407,6 @@ def fetch_github_readme_excerpt(repository: dict[str, Any]) -> str:
 
     url = f"https://api.github.com/repos/{parts[0]}/{parts[1]}/readme"
     headers = {"Accept": "application/vnd.github.raw+json"}
-    token = os.getenv("GITHUB_TOKEN", "")
-    if token:
-        headers["Authorization"] = f"Bearer {token}"
 
     try:
         content = b""
@@ -466,9 +463,6 @@ def collect_github(
                 "per_page": per_page,
             }
             headers = {"Accept": "application/vnd.github+json"}
-            token = os.getenv("GITHUB_TOKEN", "")
-            if token:
-                headers["Authorization"] = f"Bearer {token}"
 
             resp = httpx.get(url, params=params, headers=headers, timeout=30.0)
             resp.raise_for_status()

@@ -265,10 +265,7 @@ class GitHubCollectorTest(unittest.TestCase):
             self.assertFalse(kwargs["follow_redirects"])
             self.assertEqual(
                 kwargs["headers"],
-                {
-                    "Accept": "application/vnd.github.raw+json",
-                    "Authorization": "Bearer test-token",
-                },
+                {"Accept": "application/vnd.github.raw+json"},
             )
         for item in collected:
             self.assertEqual(item["summary"], "summary")

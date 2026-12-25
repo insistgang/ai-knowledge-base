@@ -40,7 +40,6 @@ jobs:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           QWEN_API_KEY: ${{ secrets.QWEN_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           AI_KB_DAILY_BUDGET_USD: "0.10"
           AI_KB_ANALYSIS_DEPTH: "normal"
           AI_KB_ANALYSIS_MODEL: "deepseek-v4-flash"
