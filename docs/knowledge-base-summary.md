@@ -100,7 +100,7 @@ plan → collect → analyze → review
 | Organizer | 整理字段、标签和存储格式 |
 | Supervisor | 执行最终质量检查与放行判断 |
 
-当前 `.opencode/skills/` 中还包含：
+当前 `skills/` 中还包含：
 
 - GitHub Trending 采集 Skill。
 - 技术摘要 Skill。

@@ -8,8 +8,8 @@
 
 | 文件 | 说明 |
 |------|------|
-| `.opencode/agents/router.md` | Router Agent 角色定义，识别 6 类任务并路由到目标 Agent |
-| `.opencode/agents/supervisor.md` | Supervisor Agent 角色定义，8 维审核标准 + 3 级严重程度 |
+| `agents/router.md` | Router Agent 角色定义，识别 6 类任务并路由到目标 Agent |
+| `agents/supervisor.md` | Supervisor Agent 角色定义，8 维审核标准 + 3 级严重程度 |
 | `specs/multi-agent-routing.md` | 多 Agent 路由规则文档，含职责表、路由表、触发条件、验收标准 |
 | `tests/test_multi_agent_contracts.py` | 契约测试，21 个用例覆盖路由/审核 Agent 的存在性、权限、文档完整性 |
 

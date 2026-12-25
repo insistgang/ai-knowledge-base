@@ -66,13 +66,13 @@
 
 ```
 ai-knowledge-base/
-├── .opencode/agents/           # Agent 角色定义 (5 个)
+├── agents/                     # Agent 角色定义 (5 个)
 │   ├── router.md
 │   ├── collector.md
 │   ├── analyzer.md
 │   ├── organizer.md
 │   └── supervisor.md
-├── .opencode/skills/           # 可复用 Skill
+├── skills/                     # 可复用 Skill
 │   ├── github-trending/SKILL.md
 │   └── tech-summary/SKILL.md
 ├── pipeline/                   # 核心流水线代码

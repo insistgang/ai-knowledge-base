@@ -8,7 +8,7 @@ from pathlib import Path
 
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
-AGENTS_DIR = PROJECT_ROOT / ".opencode" / "agents"
+AGENTS_DIR = PROJECT_ROOT / "agents"
 SPECS_DIR = PROJECT_ROOT / "specs"
 
 

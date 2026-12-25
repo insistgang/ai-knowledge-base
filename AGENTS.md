@@ -7,7 +7,7 @@
 ## 技术栈
 
 - 语言: Python 3.12
-- AI 编排: OpenCode 或 Codex + 国产大模型/兼容 OpenAI API 的模型
+- AI 编排: Codex + 国产大模型/兼容 OpenAI API 的模型（OpenCode 配置与运行时依赖已于 2026-12-26 移除，Agent 角色定义保留在 `agents/`）
 - 工作流: LangGraph
 - 数据格式: JSON、Markdown、YAML
 - 测试: pytest
@@ -30,9 +30,8 @@ ai-knowledge-base/
 ├── AGENTS.md
 ├── README.md
 ├── .env.example
-├── .opencode/
-│   ├── agents/
-│   └── skills/
+├── agents/                     # Agent 角色定义 (5 个)
+├── skills/                     # 可复用 Skill
 ├── knowledge/
 │   ├── raw/
 │   └── articles/
@@ -44,8 +43,8 @@ ai-knowledge-base/
 
 ## 目录职责
 
-- `.opencode/agents/`: Agent 角色定义文件。
-- `.opencode/skills/`: 可复用 Skill 能力包。
+- `agents/`: Agent 角色定义文件。
+- `skills/`: 可复用 Skill 能力包。
 - `knowledge/raw/`: 原始采集数据，保留来源字段和采集时间。
 - `knowledge/articles/`: 清洗后的知识条目，每条一个 JSON 文件。
 - `pipeline/`: 模型客户端、采集、分析、整理、成本统计等流水线代码。
@@ -84,9 +83,9 @@ ai-knowledge-base/
 
 | 角色 | 文件 | 职责 |
 | --- | --- | --- |
-| 采集 Agent | `.opencode/agents/collector.md` | 从外部源采集候选技术动态，保留 URL、标题、来源、时间等原始信息。 |
-| 分析 Agent | `.opencode/agents/analyzer.md` | 分析技术价值、适用人群、亮点和风险，输出结构化分析字段。 |
-| 整理 Agent | `.opencode/agents/organizer.md` | 去重、格式化、补全标签、归档到 `knowledge/articles/`。 |
+| 采集 Agent | `agents/collector.md` | 从外部源采集候选技术动态，保留 URL、标题、来源、时间等原始信息。 |
+| 分析 Agent | `agents/analyzer.md` | 分析技术价值、适用人群、亮点和风险，输出结构化分析字段。 |
+| 整理 Agent | `agents/organizer.md` | 去重、格式化、补全标签、归档到 `knowledge/articles/`。 |
 
 ## 质量标准
 
