@@ -1,0 +1,33 @@
+{
+  "id": "github-20261226-xerj-org-xerj",
+  "title": "xerj-org/xerj: Rust 单二进制 AI 搜索引擎与 MCP 服务器，支持 BM25、向量与混合检索、代码搜索、Agent 记忆与 RA",
+  "source": "github-trending",
+  "source_url": "https://github.com/xerj-org/xerj",
+  "collected_at": "2026-12-26T14:39:54Z",
+  "summary": "Rust 单二进制 AI 搜索引擎与 MCP 服务器，支持 BM25、向量与混合检索、代码搜索、Agent 记忆与 RAG，兼容 Elasticsearch API。",
+  "analysis": {
+    "tech_highlights": [
+      "单一 Rust 二进制集成全文、向量、混合检索与代码搜索",
+      "提供 MCP 服务器接口，可直接接入 Agent 与 RAG 流程",
+      "兼容 Elasticsearch API，降低现有检索系统迁移成本",
+      "内置 Agent 记忆与 Corpus Hub 参考语料库",
+      "README 宣称推出 Query-1.5 事实模型，但性能数据为项目自述、未经独立验证"
+    ],
+    "relevance_score": 7,
+    "reason": "项目将本地优先的混合检索、代码搜索与 MCP/Agent 记忆整合进单个 Rust 二进制，对构建 Agent 检索与 RAG 的开发者有直接实用价值；但成熟度、社区采用情况及自述模型指标尚无法核实，因此未给更高分。",
+    "risks": []
+  },
+  "tags": [
+    "rust",
+    "mcp",
+    "search-engine",
+    "rag",
+    "agent-memory",
+    "hybrid-search"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

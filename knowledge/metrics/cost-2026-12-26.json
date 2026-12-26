@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T14:39:54Z",
+  "budget": {
+    "budget_usd": 0.1,
+    "current_cost_usd": 0.012268,
+    "remaining_usd": 0.087732,
+    "exceeded": false
+  },
+  "runs": [
+    {
+      "calls": 5,
+      "prompt_tokens": 3442,
+      "completion_tokens": 1188,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3442,
+      "total_tokens": 4630,
+      "estimated_cost_usd": 0.007006,
+      "source": "github",
+      "model": "deepseek-flash"
+    },
+    {
+      "calls": 1,
+      "prompt_tokens": 3327,
+      "completion_tokens": 645,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3327,
+      "total_tokens": 3972,
+      "estimated_cost_usd": 0.005262,
+      "source": "workflow",
+      "model": "deepseek-flash"
+    }
+  ],
+  "total": {
+    "calls": 6,
+    "prompt_tokens": 6769,
+    "completion_tokens": 1833,
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 6769,
+    "total_tokens": 8602,
+    "estimated_cost_usd": 0.012268
+  },
+  "calls": [
+    {
+      "source": "github",
+      "item_name": "sayantann11/all-classification-templetes-for-ML",
+      "model": "deepseek-flash",
+      "prompt_tokens": 737,
+      "completion_tokens": 194,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 737,
+      "total_tokens": 931,
+      "estimated_cost_usd": 0.001319
+    },
+    {
+      "source": "github",
+      "item_name": "xerj-org/xerj",
+      "model": "deepseek-flash",
+      "prompt_tokens": 780,
+      "completion_tokens": 267,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 780,
+      "total_tokens": 1047,
+      "estimated_cost_usd": 0.001581
+    },
+    {
+      "source": "github",
+      "item_name": "oumi-ai/oumi",
+      "model": "deepseek-flash",
+      "prompt_tokens": 734,
+      "completion_tokens": 257,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 734,
+      "total_tokens": 991,
+      "estimated_cost_usd": 0.001505
+    },
+    {
+      "source": "github",
+      "item_name": "ai-boost/awesome-prompts",
+      "model": "deepseek-flash",
+      "prompt_tokens": 640,
+      "completion_tokens": 287,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 640,
+      "total_tokens": 927,
+      "estimated_cost_usd": 0.001501
+    },
+    {
+      "source": "github",
+      "item_name": "BiomedicalMachineLearning/stLearn",
+      "model": "deepseek-flash",
+      "prompt_tokens": 551,
+      "completion_tokens": 183,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 551,
+      "total_tokens": 734,
+      "estimated_cost_usd": 0.0011
+    },
+    {
+      "source": "workflow",
+      "item_name": "review",
+      "model": "deepseek-flash",
+      "prompt_tokens": 3327,
+      "completion_tokens": 645,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3327,
+      "total_tokens": 3972,
+      "estimated_cost_usd": 0.005262
+    }
+  ]
+}
