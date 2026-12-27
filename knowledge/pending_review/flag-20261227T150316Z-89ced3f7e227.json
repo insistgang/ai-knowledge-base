@@ -1,0 +1,492 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-12-27T15:02:58Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": 6.65,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/DeepTrackAI/DeepTrack2",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 6,
+        "originality": 6,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "“聚焦显微成像与光学场景”在 evidence 中无直接依据，仅由 biophysics/image-processing 主题推断。"
+        },
+        {
+          "field": "tech_highlights",
+          "note": "“以 Jupyter Notebook 为主要示例载体”仅由 language 字段推断，证据未说明示例形式。"
+        }
+      ],
+      "overall_comment": "摘要准确，但证据仅支持模块化图像流水线与数据增强，显微/光学场景及 Notebook 载体属推断，技术细节有限。",
+      "raw": {
+        "name": "DeepTrackAI/DeepTrack2",
+        "url": "https://github.com/DeepTrackAI/DeepTrack2",
+        "summary": "DeepTrack2 is a modular Python library for generating, manipulating, and analyzing image data pipelines for machine learning and experimental imaging.",
+        "stars": 249,
+        "language": "Jupyter Notebook",
+        "topics": [
+          "biophysics",
+          "computational-pipelines",
+          "data-augmentation",
+          "deep-learning",
+          "image-processing",
+          "machine-learning",
+          "microscopy",
+          "optics",
+          "photonics",
+          "soft-matter",
+          "superresolution"
+        ]
+      },
+      "analysis": {
+        "summary": "DeepTrack2 是模块化 Python 库，用于生成、操作和分析面向机器学习与实验成像的图像数据流水线，聚焦显微成像与光学场景。",
+        "tech_highlights": [
+          "模块化图像数据流水线，覆盖生成、操作与分析环节",
+          "面向显微成像、光学与光子学等实验成像场景",
+          "支持数据增强，可与深度学习训练流程衔接",
+          "以 Jupyter Notebook 为主要示例载体，便于交互式实验"
+        ],
+        "relevance_score": 7,
+        "reason": "对显微成像与生物物理方向的机器学习研究者有直接帮助，提供可复用的数据生成与增强流水线；但应用领域较垂直，通用性有限，且仓库细节（如性能、维护活跃度）未在给定信息中体现。",
+        "suggested_tags": [
+          "deep-learning",
+          "image-processing",
+          "microscopy",
+          "data-augmentation",
+          "python",
+          "biophysics"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": 6.05,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/OpenSTEF/openstef",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 5,
+        "relevance": 5,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "“构建和部署时间序列预测模型”中的部署环节证据未支持。"
+        },
+        {
+          "field": "tech_highlights",
+          "note": "“端到端”“覆盖数据科学工作流”等描述缺乏证据细节支撑。"
+        }
+      ],
+      "overall_comment": "摘要基本准确，但证据极少，仅能确认能源短期预测与自动化 ML 流水线，AI/LLM 相关性弱。",
+      "raw": {
+        "name": "OpenSTEF/openstef",
+        "url": "https://github.com/OpenSTEF/openstef",
+        "summary": "Automated Machine Learning pipelines. Builds the Open Short Term Energy Forecasting package.",
+        "stars": 193,
+        "language": "Python",
+        "topics": [
+          "data-science",
+          "energy",
+          "energy-forecasting",
+          "forecasting",
+          "machine-learning",
+          "python",
+          "time-series"
+        ]
+      },
+      "analysis": {
+        "summary": "OpenSTEF 是面向能源领域的开源短期负荷预测框架，提供自动化机器学习流水线，用于构建和部署时间序列预测模型。",
+        "tech_highlights": [
+          "面向能源短期负荷预测的端到端自动化 ML 流水线",
+          "基于 Python 的时间序列预测工具包，覆盖数据科学工作流",
+          "开源社区项目，聚焦能源行业预测场景"
+        ],
+        "relevance_score": 7,
+        "reason": "对能源/电力负荷预测与时间序列 ML 工程化有直接帮助，但适用面集中在能源领域，通用性有限。",
+        "suggested_tags": [
+          "time-series",
+          "forecasting",
+          "energy",
+          "automl",
+          "python"
+        ],
+        "audience": [
+          "developer",
+          "researcher",
+          "data-scientist"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 6.65,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/DeepTrackAI/DeepTrack2",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 6,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "“聚焦显微成像与光学场景”在 evidence 中无直接依据，仅由 biophysics/image-processing 主题推断。"
+            },
+            {
+              "field": "tech_highlights",
+              "note": "“以 Jupyter Notebook 为主要示例载体”仅由 language 字段推断，证据未说明示例形式。"
+            }
+          ],
+          "overall_comment": "摘要准确，但证据仅支持模块化图像流水线与数据增强，显微/光学场景及 Notebook 载体属推断，技术细节有限。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 8.3,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/weaviate/weaviate",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [],
+          "overall_comment": "摘要与证据高度一致，HNSW、gRPC、混合检索等细节均有 topics 支持，AI 相关性明确。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 7.6,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/Neywa-Labs/mlx-vlm",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "PaliGemma、Pixtral、Molmo 等模型名未出现在 evidence 的 topics 中，属额外推断。"
+            },
+            {
+              "field": "tech_highlights",
+              "note": "“统一接口降低门槛”为评价性表述，证据未提供接口细节。"
+            }
+          ],
+          "overall_comment": "摘要准确反映 MLX 上的 VLM 推理与微调定位，模型列表部分超出证据范围。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 7.3,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/NirDiamant/Prompt_Engineering",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": 5,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "tech_highlights",
+              "note": "“In-Context Learning”未在 topics 中出现，属补充推断。"
+            }
+          ],
+          "overall_comment": "摘要与证据吻合，教程类资源定位清晰；技术深度受限于证据仅给出主题标签。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 6.05,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/OpenSTEF/openstef",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 5,
+            "relevance": 5,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "“构建和部署时间序列预测模型”中的部署环节证据未支持。"
+            },
+            {
+              "field": "tech_highlights",
+              "note": "“端到端”“覆盖数据科学工作流”等描述缺乏证据细节支撑。"
+            }
+          ],
+          "overall_comment": "摘要基本准确，但证据极少，仅能确认能源短期预测与自动化 ML 流水线，AI/LLM 相关性弱。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 5,
+        "total_count": 5,
+        "passed_count": 3
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-12-27.json",
+    "knowledge/articles/2026-12-27-github-trending-weaviate-weaviate.json",
+    "knowledge/articles/2026-12-27-github-trending-neywa-labs-mlx-vlm.json",
+    "knowledge/articles/2026-12-27-github-trending-nirdiamant-prompt-engineering.json",
+    "knowledge/metrics/cost-2026-12-27.json"
+  ],
+  "flagged_at": "2026-12-27T15:03:16Z",
+  "iteration": 1,
+  "analyses_count": 2,
+  "analyses": [
+    {
+      "summary": "DeepTrack2 是模块化 Python 库，用于生成、操作和分析面向机器学习与实验成像的图像数据流水线，聚焦显微成像与光学场景。",
+      "tech_highlights": [
+        "模块化图像数据流水线，覆盖生成、操作与分析环节",
+        "面向显微成像、光学与光子学等实验成像场景",
+        "支持数据增强，可与深度学习训练流程衔接",
+        "以 Jupyter Notebook 为主要示例载体，便于交互式实验"
+      ],
+      "relevance_score": 7,
+      "reason": "对显微成像与生物物理方向的机器学习研究者有直接帮助，提供可复用的数据生成与增强流水线；但应用领域较垂直，通用性有限，且仓库细节（如性能、维护活跃度）未在给定信息中体现。",
+      "suggested_tags": [
+        "deep-learning",
+        "image-processing",
+        "microscopy",
+        "data-augmentation",
+        "python",
+        "biophysics"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "OpenSTEF 是面向能源领域的开源短期负荷预测框架，提供自动化机器学习流水线，用于构建和部署时间序列预测模型。",
+      "tech_highlights": [
+        "面向能源短期负荷预测的端到端自动化 ML 流水线",
+        "基于 Python 的时间序列预测工具包，覆盖数据科学工作流",
+        "开源社区项目，聚焦能源行业预测场景"
+      ],
+      "relevance_score": 7,
+      "reason": "对能源/电力负荷预测与时间序列 ML 工程化有直接帮助，但适用面集中在能源领域，通用性有限。",
+      "suggested_tags": [
+        "time-series",
+        "forecasting",
+        "energy",
+        "automl",
+        "python"
+      ],
+      "audience": [
+        "developer",
+        "researcher",
+        "data-scientist"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 6.65,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/DeepTrackAI/DeepTrack2",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 6,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "“聚焦显微成像与光学场景”在 evidence 中无直接依据，仅由 biophysics/image-processing 主题推断。"
+          },
+          {
+            "field": "tech_highlights",
+            "note": "“以 Jupyter Notebook 为主要示例载体”仅由 language 字段推断，证据未说明示例形式。"
+          }
+        ],
+        "overall_comment": "摘要准确，但证据仅支持模块化图像流水线与数据增强，显微/光学场景及 Notebook 载体属推断，技术细节有限。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 8.3,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/weaviate/weaviate",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [],
+        "overall_comment": "摘要与证据高度一致，HNSW、gRPC、混合检索等细节均有 topics 支持，AI 相关性明确。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 7.6,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/Neywa-Labs/mlx-vlm",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "PaliGemma、Pixtral、Molmo 等模型名未出现在 evidence 的 topics 中，属额外推断。"
+          },
+          {
+            "field": "tech_highlights",
+            "note": "“统一接口降低门槛”为评价性表述，证据未提供接口细节。"
+          }
+        ],
+        "overall_comment": "摘要准确反映 MLX 上的 VLM 推理与微调定位，模型列表部分超出证据范围。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 7.3,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/NirDiamant/Prompt_Engineering",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": 5,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "tech_highlights",
+            "note": "“In-Context Learning”未在 topics 中出现，属补充推断。"
+          }
+        ],
+        "overall_comment": "摘要与证据吻合，教程类资源定位清晰；技术深度受限于证据仅给出主题标签。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 6.05,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/OpenSTEF/openstef",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 5,
+          "relevance": 5,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "“构建和部署时间序列预测模型”中的部署环节证据未支持。"
+          },
+          {
+            "field": "tech_highlights",
+            "note": "“端到端”“覆盖数据科学工作流”等描述缺乏证据细节支撑。"
+          }
+        ],
+        "overall_comment": "摘要基本准确，但证据极少，仅能确认能源短期预测与自动化 ML 流水线，AI/LLM 相关性弱。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 5,
+      "total_count": 5,
+      "passed_count": 3
+    }
+  },
+  "errors": []
+}
