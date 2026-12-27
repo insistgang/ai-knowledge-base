@@ -82,6 +82,122 @@ class MCPServerCanonicalViewTest(unittest.TestCase):
             {"search_articles", "get_article", "knowledge_stats"},
         )
 
+    def test_search_matches_nfkc_text_across_supported_fields(self) -> None:
+        article = _article("item-id-token", "https://example.test/url-token", "2026-08-01T00:00:00Z")
+        article.update({
+            "title": "Ｆｕｌｌｗｉｄｔｈ title-token",
+            "source": "source-token",
+            "status": "status-token",
+            "summary": "summary-token",
+            "tags": ["tag-token"],
+            "highlights": ["highlight-token"],
+            "risks": ["risk-token"],
+            "reason": "reason-token",
+            "audience": ["audience-token"],
+            "analysis": {
+                "relevance_score": 8,
+                "reason": "analysis-reason-token",
+                "tech_highlights": ["tech-token"],
+                "risks": ["analysis-risk-token"],
+            },
+        })
+        server._articles = [article]
+
+        for keyword in (
+            "fullwidth", "title-token", "source-token", "url-token",
+            "status-token", "summary-token", "tag-token", "highlight-token",
+            "risk-token", "tech-token", "analysis-risk-token", "reason-token",
+            "analysis-reason-token", "audience-token", "item-id-token",
+        ):
+            with self.subTest(keyword=keyword):
+                result = server.handle_search_articles({"keyword": keyword})
+                self.assertEqual(result["matched_total"], 1)
+
+    def test_search_combines_all_terms_exact_tag_min_score_and_limit_counts(self) -> None:
+        articles = []
+        for article_id, title, tags, score in (
+            ("first", "alpha beta one", ["Ｔａｒｇｅｔ"], 9),
+            ("second", "alpha only", ["target"], 8),
+            ("third", "alpha only", ["target-extra"], 10),
+            ("fourth", "beta only", ["target"], 9),
+        ):
+            article = _article(
+                article_id,
+                f"https://example.test/{article_id}",
+                "2026-08-01T00:00:00Z",
+            )
+            article.update({
+                "title": title,
+                "tags": tags,
+                "analysis": {"relevance_score": score, "reason": "", "tech_highlights": []},
+            })
+            articles.append(article)
+        server._articles = articles
+
+        default = server.handle_search_articles({"keyword": "alpha beta"})
+        self.assertEqual(default["total"], 4)
+        self.assertEqual(default["matched_total"], 4)
+        self.assertEqual(
+            [item["id"] for item in default["items"]],
+            ["first", "second", "third", "fourth"],
+        )
+        self.assertEqual(
+            [item["search_score"] for item in default["items"]],
+            [1.0, 0.5, 0.5, 0.5],
+        )
+
+        filtered = server.handle_search_articles({
+            "keyword": "alpha beta",
+            "match_all": True,
+            "tag": "target",
+            "min_score": 9,
+            "limit": 1,
+        })
+        self.assertEqual(filtered["total"], 1)
+        self.assertEqual(filtered["matched_total"], 1)
+        self.assertEqual([item["id"] for item in filtered["items"]], ["first"])
+
+        limited = server.handle_search_articles({
+            "keyword": "alpha",
+            "tag": "target",
+            "min_score": 8,
+            "limit": 1,
+        })
+        self.assertEqual(limited["total"], 1)
+        self.assertEqual(limited["matched_total"], 2)
+
+    def test_search_reports_empty_keyword_compatibility_and_validates_filters(self) -> None:
+        server._articles = [_article("one", "https://example.test/one", "2026-08-01T00:00:00Z")]
+        empty = server.handle_search_articles({"keyword": ""})
+        self.assertEqual(empty["items"], [])
+        self.assertEqual(empty["total"], 1)
+        self.assertEqual(empty["matched_total"], 0)
+
+        for params in (
+            {"keyword": "agent", "match_all": "yes"},
+            {"keyword": "agent", "tag": "  "},
+            {"keyword": "agent", "min_score": 0},
+            {"keyword": "agent", "min_score": True},
+        ):
+            with self.subTest(params=params), self.assertRaises(ValueError):
+                server.handle_search_articles(params)
+
+    def test_tools_list_documents_search_filters(self) -> None:
+        response = server.handle_request({
+            "jsonrpc": "2.0",
+            "id": 2,
+            "method": "tools/list",
+            "params": {},
+        })
+        search = next(
+            tool for tool in response["result"]["tools"]
+            if tool["name"] == "search_articles"
+        )
+        properties = search["inputSchema"]["properties"]
+        self.assertEqual(set(properties), {"keyword", "limit", "match_all", "tag", "min_score"})
+        self.assertEqual(properties["min_score"]["minimum"], 1)
+        self.assertEqual(properties["min_score"]["maximum"], 10)
+
 
 if __name__ == "__main__":
     unittest.main()

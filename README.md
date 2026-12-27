@@ -1,210 +1,131 @@
-# AI Knowledge Base — 多 Agent 技术知识库助手
+# AI 技术知识库
 
-> 🎓 **毕业项目** | 基于多 Agent 协作的 AI 技术知识库——自动采集、智能分析、定时推送
+[浏览项目库](https://insistgang.top/ai-knowledge-base/) · [阅读一条技术分析](https://insistgang.top/ai-knowledge-base/#read=https%3A%2F%2Fgithub.com%2Fmilvus-io%2Fmilvus) · [离线查询](#离线查询) · [采集与审核](#采集与审核)
 
-**🔗 相关链接**
-- **GitHub 仓库**: [https://github.com/insistgang/ai-knowledge-base](https://github.com/insistgang/ai-knowledge-base)
-- **可视化知识库**: [https://insistgang.top/ai-knowledge-base/](https://insistgang.top/ai-knowledge-base/)
+从 GitHub 收录 AI 开源项目，整理成可检索的中文技术笔记。每条笔记都能回到原始仓库和对应的 JSON 记录。网页、命令行和 MCP 共用按来源地址去重的项目视图。
 
-**📊 毕业设计达标状态**
+[![AI 技术知识库首页，展示项目检索、收录趋势和标签筛选](docs/images/project-index.png)](https://insistgang.top/ai-knowledge-base/)
 
-| 要求 | 状态 | 说明 |
-|------|------|------|
-| 完整代码 + 目录 | ✅ | 1,000+ 个版本化文件，9 节点 LangGraph + 5 Agent + MCP Server |
-| README.md | ✅ | 架构图 + 快速开始 + 截图 |
-| 配置文件 | ✅ | .env.example + pytest.ini + requirements.txt |
-| 运行截图 3 张 | ✅ | pipeline / MCP / tests |
-| Git 历史 | ✅ | 每日采集和功能变更均保留可追溯提交 |
+## 试一试
 
-**🎯 项目亮点**
-- 🤖 **5 Agent 角色**：Router / Collector / Analyzer / Organizer / Supervisor
-- 🔄 **9 节点 LangGraph 工作流**：plan → collect → analyze → review → revise → organize → supervise → save → human_flag
-- 📊 **本地回归测试**：覆盖流水线与知识查询，付费模型评估默认隔离
-- 🔌 **MCP Server**：JSON-RPC 2.0，3 工具（search_articles/get_article/knowledge_stats）
-- 📈 **可视化 Dashboard**：GitHub Pages 部署
-- 🚀 **V4 产品原型**：Telegram Bot + 知识检索 + Skill 路由
+想找支持 HNSW 的向量数据库？按 `/` 聚焦搜索框，输入 `向量 HNSW`。网页要求两个词都命中，允许它们出现在不同字段。选择「评分从高到低」，打开项目查看命中位置、技术亮点和评分依据。
 
----
+- 点日期柱查看当天收录，重复点击可取消。时间按 UTC 统计，近 7 天或 30 天以最新收录日为终点。
+- 搜索 `rag` 会匹配包含这三个字母的文本。点「精确筛选 #rag」只看打过该标签的项目。标签统计合并大小写和全半角差异，原记录保持不变。
+- 在阅读窗口用左右方向键切换项目，按 Esc 或浏览器后退返回原结果。「复制链接」生成公开条目链接，不包含搜索词或书签。
+- 点书签加入「稍后读」。书签只保存在当前浏览器，禁用本地存储时仅在本页有效。
+- 「采集记录」分别展示全库去重情况、当前匹配项目的评分分布和最近一批模型成本。
 
-当前自动从 GitHub 采集 AI/LLM/Agent 项目，经 LLM 分析评分、Reviewer 修订闭环、Supervisor 规则审核和 LangGraph 编排后归档为结构化知识条目，支持 MCP 查询与 Dashboard 展示。RSS、HN 和 arXiv 属于后续数据源规划。
+<details>
+<summary>查看阅读界面</summary>
 
-目录入口：本 README 和现有 CI 使用根目录的 `pipeline.workflow_runner`。`v4-production/` 保留独立原型与快照镜像，V5 验收规格要求相关实现保持同步，不能按重名目录直接删除；具体范围见 [项目总结](docs/knowledge-base-summary.md) 和 [V5 验收规格](specs/v5-collection-quality-acceptance.md)。
+![阅读窗口中的关键词高亮、技术亮点、评分依据和原项目入口](docs/images/project-reader.png)
 
-## 架构图
+截图取自 2026-12-27 的数据快照。项目数量和检索顺序随采集更新。
 
-```
-┌───────────────────────────────────────────────────────────────┐
-│                      CLI  /  MCP  /  Dashboard                │
-└───────────────────────────┬───────────────────────────────────┘
-                            │
-┌───────────────────────────▼───────────────────────────────────┐
-│                    LangGraph 工作流 (9 节点)                    │
-│                                                               │
-│   plan ─► collect ─► analyze ─► review ─► organize           │
-│                         ▲          │                          │
-│                         │    ┌─────┼─────┐                    │
-│                         │    │     │     │                    │
-│                         │  pass revise human_flag             │
-│                         │          │     │                    │
-│                         └──────────┘     ▼                    │
-│                                        END                   │
-│              organize ─► supervise ─► save ─► END            │
-└───────────────────────────────────────────────────────────────┘
-│
-┌───────────────────────────▼───────────────────────────────────┐
-│                    Agent Team (5 角色)                         │
-│   Router → Collector / Analyzer / Organizer / Supervisor      │
-└───────────────────────────────────────────────────────────────┘
-│
-┌───────────────────────────▼───────────────────────────────────┐
-│                        存储层                                  │
-│   knowledge/raw/  →  knowledge/articles/  →  MCP Server       │
-└───────────────────────────────────────────────────────────────┘
-```
+</details>
 
-## 目录结构
+## 离线查询
 
-```
-ai-knowledge-base/
-├── agents/                     # Agent 角色定义 (5 个)
-│   ├── router.md
-│   ├── collector.md
-│   ├── analyzer.md
-│   ├── organizer.md
-│   └── supervisor.md
-├── skills/                     # 可复用 Skill
-│   ├── github-trending/SKILL.md
-│   └── tech-summary/SKILL.md
-├── pipeline/                   # 核心流水线代码
-│   ├── model_client.py         # 统一 LLM 客户端 (DeepSeek/Qwen/OpenAI)
-│   ├── article_store.py        # canonical 去重视图
-│   ├── pipeline.py             # 采集/分析/存储基础能力
-│   ├── workflow_state.py       # KBState 状态定义
-│   ├── workflow_nodes.py       # 5 节点函数
-│   ├── workflow_routes.py      # 条件路由
-│   ├── workflow_graph.py       # LangGraph 图构建
-│   ├── workflow_runner.py      # run_workflow() 入口
-│   └── rss_sources.yaml        # RSS 数据源配置
-├── workflows/                  # 高级工作流节点
-│   ├── reviewer.py             # LLM 5 维审核评分
-│   ├── reviser.py              # Feedback 驱动改写
-│   ├── human_flag.py           # 超限兜底人工审核
-│   └── planner.py              # 动态策略规划
-├── hooks/                      # 质检脚本
-│   ├── validate_json.py        # JSON 格式校验
-│   ├── audit_corpus.py         # 跨文件 ID/URL 审计
-│   └── check_quality.py        # A/B/C 质量评分
-├── mcp_knowledge_server.py     # MCP JSON-RPC Server (3 tools)
-├── knowledge/                  # 数据存储
-│   ├── raw/                    # 原始采集数据
-│   ├── articles/               # 标准知识条目
-│   └── pending_review/         # 待人工审核
-├── specs/                      # 规格与验收文档
-│   ├── multi-agent-routing.md
-│   ├── v3-multi-agent-acceptance.md
-│   ├── v4-langgraph-workflow-acceptance.md
-│   ├── v5-collection-quality-acceptance.md
-│   └── v6-production-integrity.md
-├── tests/                      # 本地回归测试套件
-│   ├── test_model_client.py
-│   ├── test_workflow_state.py
-│   ├── test_workflow_nodes.py
-│   ├── test_workflow_routes.py
-│   ├── test_workflow_graph.py
-│   ├── test_workflow_runner.py
-│   ├── test_multi_agent_contracts.py
-│   ├── cost_guard.py           # 成本守卫
-│   ├── eval_test.py            # 评估测试
-│   └── security.py             # 安全防护
-├── .github/workflows/          # CI/CD
-│   └── daily-collect.yml       # 每日自动采集
-├── docs/learning-roadmap.md    # 学习路线图
-├── AGENTS.md                   # 项目规范
-├── requirements.txt
-├── requirements-dev.txt
-├── pytest.ini
-├── .env.example
-└── README.md
-```
-
-## 30 秒离线体验
-
-只需 Python 3.10+，无需安装依赖或配置 API Key。以下命令只读取仓库内的历史文章，不采集、不调用模型、不写文件：
+克隆后直接打开 [index.html](index.html) 即可离线阅读。也可用 Python 3.10 及以上版本查询，无需安装第三方库或配置模型密钥。
 
 ```bash
 git clone https://github.com/insistgang/ai-knowledge-base.git
 cd ai-knowledge-base
-python3 browse.py                         # 去重后的知识库统计
-python3 browse.py --search "agent" --limit 3
-python3 browse.py --article <上一步返回的id>
+python3 browse.py
+python3 browse.py --search "向量 HNSW" --match-all --limit 3
+python3 browse.py --search "agent" --tag rag --min-score 7 --limit 5
+python3 browse.py --article github-20261227-weaviate-weaviate
 ```
 
-输出为 JSON，检索包含标题、摘要和标签。无匹配时返回空 `items`；不存在的文章 ID 退出码为 1，参数错误为 2。历史文章中的评分与状态代表采集时记录，不代表本次重新验证。
+命令行和 MCP 默认按命中的词数占比排序。加 `--match-all` 可切换为网页的全词匹配方式。多词以空格分隔，`--tag` 精确匹配标签，`--min-score` 限定最低相关性评分。非空关键词查询返回以下字段。
 
-## 快速开始
+| 字段 | 含义 |
+| --- | --- |
+| `matched_total` | 截断前的匹配数 |
+| `total`、`items` | 实际返回的数量和条目，默认 5 条，最多 50 条 |
+| `search_score` | 该条目命中的查询词比例，范围 0–1 |
+| `relevance_score` | 采集时模型对技术主题相关性的评分，范围 1–10 |
+
+读取完整条目时请使用本次检索结果中的 `id`。同一项目被重新收录后，最新 ID 可能变化。不存在的 ID 退出码为 1，参数错误为 2。
+
+### MCP
+
+运行 `python3 mcp_knowledge_server.py` 启动标准输入输出服务。提供 `search_articles`、`get_article`、`knowledge_stats` 三个工具。用一行 JSON-RPC 请求即可验证查询。
 
 ```bash
-# 1. 克隆并安装依赖
-git clone https://github.com/insistgang/ai-knowledge-base.git
-cd ai-knowledge-base
-python3 -m venv .venv
+echo '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"search_articles","arguments":{"keyword":"向量 HNSW","match_all":true,"min_score":7,"limit":3}}}' | python3 mcp_knowledge_server.py
+```
+
+## 采集与审核
+
+生产入口是 [LangGraph 工作流](pipeline/workflow_graph.py)。[每日任务](.github/workflows/daily-collect.yml) 按 UTC 08:00 调度，从 GitHub 获取候选项目，通过审核后保存。下图省略空批次与异常处理。
+
+```mermaid
+flowchart LR
+  A[计划] --> B[采集与去重] --> C[模型分析] --> D{逐条审核}
+  D -->|通过| E[整理] --> F[规则检查]
+  D -->|可修订| G[修订] --> D
+  D -->|需人工判断| H[待审记录]
+  F -->|通过| I[JSON 归档]
+  F -->|需人工判断| H
+  I --> J[去重视图]
+  J --> K[网页]
+  J --> L[命令行与 MCP]
+```
+
+- **采集质量**按五维审核分判断，代码重算加权分，达到 7.0 才通过模型审核。模型降级时可保留草稿。「已审核」表示采集工作流的状态，不能替代人工核对。
+- **阅读评分**衡量项目和知识库主题的相关性，独立于审核分及 GitHub 星数。摘要、评分依据和风险分析均应对照原始项目核实。
+- **历史数据**保留在 [knowledge/articles](knowledge/articles/)。[读取逻辑](pipeline/article_store.py) 按规范化来源地址保留最新条目。重复 ID 会阻止通过审计，历史重复地址只折叠展示。
+- **范围**目前生产任务只采集 GitHub。RSS、Hacker News 和 arXiv 尚未接入。Telegram Bot 等实验能力保留在 [V4 原型](v4-production/)，与根目录的生产入口分开维护。
+
+### 本地开发
+
+采集和审核使用 Python 3.12。以下测试和构建命令读取现有数据，无需付费模型。
+
+```bash
+python3.12 -m venv .venv
 source .venv/bin/activate
-pip install -r requirements-dev.txt
-
-# 2. 配置 API Key
-cp .env.example .env
-# 编辑 .env，填入 DEEPSEEK_API_KEY 等
-
-# 3. 运行生产 LangGraph 流水线
-python -m pipeline.workflow_runner --sources github --limit 5
-
-# 4. 无文件写入演练（仍会联网并调用模型，可能产生费用）
-python -m pipeline.workflow_runner --sources github --limit 3 --dry-run
-
-# 5. MCP 知识库查询
-echo '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"search_articles","arguments":{"keyword":"agent"}}}' | python mcp_knowledge_server.py
-
-# 6. 质量检查
+python -m pip install -r requirements-dev.txt
+python -m pytest
+node --test tests/dashboard.test.cjs
 python hooks/validate_json.py knowledge/articles/*.json
 python hooks/audit_corpus.py knowledge/articles/*.json --fail-on-duplicate-id
 python hooks/check_quality.py knowledge/articles/*.json
-
-# 7. 运行测试
-python -m pytest
+python reports/generate_dashboard.py
 ```
 
-## 数据完整性
+阅读界面源码位于 [dashboard/](dashboard/)。修改后运行生成器，同时更新 [reports/index.html](reports/index.html) 和 [reports/dashboard.html](reports/dashboard.html)。这两份文件内嵌样式、脚本和数据，可独立打开。`dashboard-data` 是 OPS 读取的公开数据入口。仓库根目录的 HTML 跳转到最新生成页。
 
-- 历史 JSON 文件全部保留，作为可追溯的采集记录。
-- MCP 和 Dashboard 按规范化 `source_url` 选择最新记录，默认隐藏历史重复项。
-- `audit_corpus.py` 阻止重复 ID 进入生产链路；历史重复 URL 只报告、不删除。
-- 每个候选单独评分，加权达到 7.0 后标记为 `reviewed`，模型服务降级时保留 `draft` 状态。每日 5 条全部未通过时，流水线根据来源资料修订一次并复审。待审记录保留候选项目的来源链接。
-- 每日任务分别报告新增文章数和待审记录数。新增文章为零时，任务先提交待审记录，再报告失败。
+可选的浏览器测试依赖 Playwright 和 Chromium。
 
-## 核心能力
+```bash
+npm install --no-save --package-lock=false playwright
+npx playwright install chromium
+node --test tests/reader.browser.cjs
+```
 
-| 模块 | 功能 |
-|------|------|
-| `model_client.py` | DeepSeek/Qwen/OpenAI 统一调用，含重试与成本估算 |
-| `pipeline.py` | GitHub 采集、LLM 分析、标准化、成本统计等基础能力 |
-| LangGraph 工作流 | 生产入口，9 节点状态机：plan→collect→analyze→review→revise→organize→supervise→save/human_flag |
-| Reviewer | 5 维 LLM 评分，加权≥7.0 通过，代码重算不信任模型 |
-| MCP Server | JSON-RPC 2.0：search_articles/get_article/knowledge_stats |
-| CI/CD | 每日 8:00 UTC 运行测试→LangGraph→校验→语料审计→提交 |
+### 运行一次采集
 
-## 技术栈
+先将 [.env.example](.env.example) 复制到本机 `.env` 并配置所选模型。以下两条命令都会联网，可能产生模型费用。`--dry-run` 跳过归档写入。请勿把密钥提交到仓库。
 
-Python 3.12 · LangGraph · httpx · JSON-RPC 2.0 · MCP · GitHub Actions
+```bash
+python -m pipeline.workflow_runner --sources github --limit 3 --dry-run
+python -m pipeline.workflow_runner --sources github --limit 5
+```
 
-## 运行截图
+[项目学习路线](docs/learning-roadmap.md) · [角色定义](agents/) · [采集质量规范](specs/v5-collection-quality-acceptance.md) · [数据完整性](specs/v6-production-integrity.md) · [阅读与检索验收](specs/v7-reading.md) · [历史项目总结](docs/knowledge-base-summary.md)
 
-| 管线运行 | MCP 知识库查询 | 测试全量通过 |
-|:---:|:---:|:---:|
-| ![pipeline](docs/images/pipeline-run.png) | ![mcp](docs/images/mcp-query.png) | ![tests](docs/images/tests-pass.png) |
+<details>
+<summary>早期运行截图与原型记录</summary>
 
-| Telegram Bot 日报推送 | 成本统计 |
-|:---:|:---:|
-| ![telegram](docs/images/telegram-digest.png) | ![cost](docs/images/cost-stats.png) |
+| 采集流程 | MCP 查询 | 测试 |
+| --- | --- | --- |
+| ![采集](docs/images/pipeline-run.png) | ![查询](docs/images/mcp-query.png) | ![测试](docs/images/tests-pass.png) |
+
+[Telegram 原型](docs/images/telegram-digest.png) · [历史成本统计](docs/images/cost-stats.png)
+
+</details>
 
 ## 许可证
 

@@ -16,11 +16,12 @@ import json
 import os
 import re
 import sys
+import unicodedata
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-from pipeline.article_store import select_canonical_articles
+from pipeline.article_store import normalized_tags, select_canonical_articles
 
 ARTICLES_DIR = Path(__file__).resolve().parent / "knowledge" / "articles"
 
@@ -55,24 +56,56 @@ def _load_articles() -> None:
             _articles_by_id[article_id] = article
 
 
-def _score_item(article: dict[str, Any], keyword: str) -> float:
-    """Simple full-text relevance score against keyword tokens."""
-    tokens = keyword.lower().split()
+def _text_value(value: Any) -> str:
+    """Convert searchable strings and string lists into searchable text."""
+    if isinstance(value, str):
+        return value
+    if isinstance(value, (list, tuple)):
+        return " ".join(_text_value(item) for item in value)
+    return ""
+
+
+def _search_blob(article: dict[str, Any]) -> str:
+    """Build normalized searchable text from the supported article fields."""
+    analysis = article.get("analysis", {})
+    if not isinstance(analysis, dict):
+        analysis = {}
+    fields = (
+        article.get("title", ""),
+        article.get("source", ""),
+        article.get("source_url", ""),
+        article.get("url", ""),
+        article.get("status", ""),
+        article.get("summary", ""),
+        article.get("tags", []),
+        article.get("highlights", []),
+        article.get("risks", []),
+        analysis.get("tech_highlights", []),
+        analysis.get("highlights", []),
+        analysis.get("risks", []),
+        article.get("reason", ""),
+        analysis.get("reason", ""),
+        article.get("audience", []),
+        article.get("id", ""),
+    )
+    text = " ".join(_text_value(value) for value in fields)
+    return unicodedata.normalize("NFKC", text).lower()
+
+
+def _score_item(article: dict[str, Any], tokens: list[str]) -> float:
+    """Calculate the fraction of normalized query terms found in this article.
+
+    Args:
+        article: One canonical article.
+        tokens: Normalized search terms prepared once per query.
+
+    Returns:
+        A score in [0, 1]. A full match means every term occurred.
+    """
     if not tokens:
         return 0.0
-
-    text_fields = [
-        article.get("title", ""),
-        article.get("summary", ""),
-        *article.get("tags", []),
-        article.get("analysis", {}).get("reason", ""),
-        *(article.get("analysis", {}).get("tech_highlights", [])),
-    ]
-    blob = " ".join(text_fields).lower()
-
-    score = sum(1.0 for t in tokens if t in blob)
-    score /= len(tokens)
-    return score
+    blob = _search_blob(article)
+    return sum(term in blob for term in tokens) / len(tokens)
 
 
 # ─── Tool Handlers ────────────────────────────────────────────────────
@@ -83,21 +116,70 @@ TOOL_STATS = "knowledge_stats"
 
 
 def handle_search_articles(params: dict[str, Any]) -> dict[str, Any]:
-    """Search articles by keyword, return ranked results."""
+    """Search normalized article text with optional exact tag and score filters.
+
+    Args:
+        params: Search arguments: keyword, limit, match_all, tag, and min_score.
+
+    Returns:
+        A ranked result page with display and pre-limit match counts.
+
+    Raises:
+        ValueError: If a filter has an unsupported type or value.
+    """
     _load_articles()
-    keyword = (params.get("keyword") or "").strip()
+    raw_keyword = params.get("keyword")
+    if raw_keyword is None:
+        raw_keyword = ""
+    if not isinstance(raw_keyword, str):
+        raise ValueError("keyword must be a string")
+    keyword = raw_keyword.strip()
     limit = max(1, min(int(params.get("limit", 5)), 50))
+    match_all = params.get("match_all", False)
+    if not isinstance(match_all, bool):
+        raise ValueError("match_all must be a boolean")
+
+    raw_tag = params.get("tag")
+    tag = None
+    if raw_tag is not None:
+        if not isinstance(raw_tag, str) or not raw_tag.strip():
+            raise ValueError("tag must be a non-empty string")
+        tag = unicodedata.normalize("NFKC", raw_tag.strip()).lower()
+
+    min_score = params.get("min_score")
+    if min_score is not None:
+        if isinstance(min_score, bool) or not isinstance(min_score, int):
+            raise ValueError("min_score must be an integer between 1 and 10")
+        if not 1 <= min_score <= 10:
+            raise ValueError("min_score must be between 1 and 10")
 
     if not keyword:
-        return {"items": [], "total": len(_articles)}
+        return {"items": [], "total": len(_articles), "matched_total": 0}
 
-    scored = [(_score_item(a, keyword), a) for a in _articles]
+    normalized_keyword = unicodedata.normalize("NFKC", keyword).lower()
+    tokens = normalized_keyword.split()
+    scored = []
+    for article in _articles:
+        if tag is not None and tag not in normalized_tags(article):
+            continue
+        if min_score is not None:
+            analysis = article.get("analysis", {})
+            relevance_score = (
+                analysis.get("relevance_score") if isinstance(analysis, dict) else None
+            )
+            if (
+                isinstance(relevance_score, bool)
+                or not isinstance(relevance_score, (int, float))
+                or relevance_score < min_score
+            ):
+                continue
+        score = _score_item(article, tokens)
+        if score > 0 and (not match_all or score == 1):
+            scored.append((score, article))
     scored.sort(key=lambda x: x[0], reverse=True)
 
     results = []
-    for score, article in scored:
-        if score <= 0:
-            continue
+    for score, article in scored[:limit]:
         results.append({
             "id": article.get("id"),
             "title": article.get("title"),
@@ -109,10 +191,12 @@ def handle_search_articles(params: dict[str, Any]) -> dict[str, Any]:
             "status": article.get("status"),
             "search_score": round(score, 2),
         })
-        if len(results) >= limit:
-            break
-
-    return {"items": results, "total": len(results), "keyword": keyword}
+    return {
+        "items": results,
+        "total": len(results),
+        "matched_total": len(scored),
+        "keyword": keyword,
+    }
 
 
 def handle_get_article(params: dict[str, Any]) -> dict[str, Any]:
@@ -137,7 +221,7 @@ def handle_knowledge_stats(_params: dict[str, Any]) -> dict[str, Any]:
         src = a.get("source", "unknown")
         sources[src] = sources.get(src, 0) + 1
 
-        for t in a.get("tags", []):
+        for t in normalized_tags(a):
             tags[t] = tags.get(t, 0) + 1
 
         s = a.get("analysis", {}).get("relevance_score")
@@ -168,18 +252,39 @@ def handle_knowledge_stats(_params: dict[str, Any]) -> dict[str, Any]:
 TOOL_DEFINITIONS = [
     {
         "name": TOOL_SEARCH,
-        "description": "搜索本地知识库文章，按关键词匹配返回排序结果。",
+        "description": (
+            "搜索本地知识库文章。关键词按 NFKC 与小写规范化后以空白分词，"
+            "可要求全部词命中，并组合精确标签和最低文章评分筛选。"
+        ),
         "inputSchema": {
             "type": "object",
             "properties": {
                 "keyword": {
                     "type": "string",
-                    "description": "搜索关键词，支持空格分隔多个词。",
+                    "description": (
+                        "搜索关键词，NFKC 与小写规范化后按空白分词；"
+                        "匹配标题、来源、URL、状态、摘要、标签、亮点、风险、理由、受众和 ID。"
+                    ),
                 },
                 "limit": {
                     "type": "integer",
                     "description": "返回结果数量上限，默认 5，最大 50。",
                     "default": 5,
+                },
+                "match_all": {
+                    "type": "boolean",
+                    "description": "为 true 时要求每个关键词词项都命中；默认 false，保留任一词命中。",
+                    "default": False,
+                },
+                "tag": {
+                    "type": "string",
+                    "description": "可选的精确标签筛选；按 NFKC 和小写比较完整标签值。",
+                },
+                "min_score": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 10,
+                    "description": "可选的文章最低 relevance_score，范围 1–10。",
                 },
             },
             "required": ["keyword"],
@@ -265,6 +370,8 @@ def handle_request(req: dict[str, Any]) -> dict[str, Any] | None:
             return make_response(req_id, {
                 "content": [{"type": "text", "text": json.dumps(result, ensure_ascii=False)}],
             })
+        except (TypeError, ValueError) as exc:
+            return make_error(req_id, -32602, str(exc))
         except Exception as exc:
             return make_error(req_id, -32603, f"Tool error: {exc}")
 

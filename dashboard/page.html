@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="检索 GitHub 上的 AI 开源项目，按标签、评分和收录时间筛选，阅读中文摘要、技术亮点和局限，回到原始仓库核对。">
+  <title>AI 技术知识库 · AI Knowledge Base</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="favicon-192.png">
+  <style>__STYLE__</style>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17l-6-4-6 4z"/></symbol>
+    <symbol id="i-stats" viewBox="0 0 24 24"><path d="M4 19V9m6 10V4m6 15v-7m5 7H2"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15.5 15.5 5 5"/></symbol>
+    <symbol id="i-filter" viewBox="0 0 24 24"><path d="M3 7h4m4 0h10M3 17h10m4 0h4"/><circle cx="9" cy="7" r="2"/><circle cx="15" cy="17" r="2"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.8 13.5a9 9 0 0 1-10.3-10.3 9 9 0 1 0 10.3 10.3Z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4q0-1-1-1H4q-1 0-1 1v10q0 1 1 1h1"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap mast">
+      <h1><svg viewBox="0 0 34 34" class="logo" aria-hidden="true"><rect x="1" y="1" width="32" height="32" rx="9" fill="#123944"/><path d="M8 8h13q5 0 5 5v13H13q-5 0-5-5z" fill="#e8faf6"/><path d="M8 10h5v16q-5 0-5-5z" fill="#56cfb0"/><path d="M17 14h5m-5 5h5" stroke="#123944" stroke-width="1.7"/></svg>AI 技术知识库</h1>
+      <nav aria-label="阅读范围">
+        <button id="all" aria-pressed="true">项目库</button>
+        <button id="saved" aria-pressed="false"><svg><use href="#i-bookmark"/></svg>稍后读 <span id="savedCount">0</span></button>
+      </nav>
+      <div class="actions">
+        <button id="about" aria-label="采集记录" title="采集记录与模型成本"><svg><use href="#i-stats"/></svg><span>采集记录</span></button>
+        <a class="github" href="https://github.com/insistgang/ai-knowledge-base" target="_blank" rel="noopener noreferrer">GitHub<svg><use href="#i-external"/></svg></a>
+        <button id="theme" aria-label="切换明暗主题"><svg><use href="#i-moon"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <noscript>请启用 JavaScript 进行本地检索，或使用仓库里的 browse.py。</noscript>
+    <section class="overview" aria-label="当前结果概览">
+      <div class="summary">
+        <div class="stamp"><i></i><span id="stamp"></span></div>
+        <h2><strong id="metricTotal">—</strong><span id="countUnit">个开源项目</span></h2>
+        <div class="metrics">
+          <span>已审核 <b id="metricReviewed"></b></span>
+          <span>9 分及以上 <b id="metricHigh"></b></span>
+          <span>平均分 <b id="metricAverage"></b></span>
+        </div>
+      </div>
+      <div class="trend" aria-label="近 30 天收录趋势">
+        <div class="trend-title"><span><span id="trendName">近 30 天收录</span> <b id="trendTotal"></b></span><span id="dayInfo"></span></div>
+        <div id="bars" role="group" aria-label="按收录日期筛选，可用左右方向键选择"></div>
+        <div id="axis"></div>
+      </div>
+    </section>
+    <section class="toolbar" aria-label="项目检索">
+      <div class="search">
+        <svg><use href="#i-search"/></svg>
+        <input id="query" type="search" autocomplete="off" aria-label="搜索项目" placeholder="搜项目或技术，空格分词">
+        <kbd>/</kbd>
+      </div>
+      <button id="toggleFilters" aria-expanded="false" aria-controls="filters"><svg><use href="#i-filter"/></svg>筛选</button>
+      <div class="select-wrap">
+        <select id="sort" aria-label="排序">
+          <option value="latest">最新收录</option><option value="score">评分从高到低</option><option value="name">项目名称 A–Z</option>
+        </select><svg><use href="#i-down"/></svg>
+      </div>
+    </section>
+    <div class="workspace">
+      <aside id="filters" aria-label="筛选条件">
+        <div class="filter-head"><h2><svg><use href="#i-filter"/></svg>筛选条件</h2><button id="reset">重置</button></div>
+        <div class="filter-fields">
+          <label for="period">收录时间</label>
+          <div class="select-wrap"><select id="period"><option value="">全部时间</option><option value="7">近 7 天</option><option value="30">近 30 天</option><option value="90">近 90 天</option><option value="day">指定日期</option></select><svg><use href="#i-down"/></svg></div>
+          <input type="date" aria-label="指定收录日期" id="date" hidden>
+          <div id="sourceBox"><label for="source">来源</label><div class="select-wrap"><select id="source"><option value="">全部来源</option></select><svg><use href="#i-down"/></svg></div></div>
+          <label for="status">审核状态</label>
+          <div class="select-wrap"><select id="status"><option value="">全部状态</option></select><svg><use href="#i-down"/></svg></div>
+          <label for="min">最低相关性评分</label>
+          <div class="select-wrap"><select id="min"><option value="">全部评分</option></select><svg><use href="#i-down"/></svg></div>
+        </div>
+        <section class="topics"><h3>全库标签</h3>
+          <input id="tagQuery" type="search" aria-label="查找全库标签" placeholder="查找标签" autocomplete="off" hidden>
+          <div id="topics"></div>
+          <button id="moreTags" aria-expanded="false">更多标签</button>
+        </section>
+        <button id="apply">查看结果</button>
+      </aside>
+      <section class="feed" aria-label="项目列表">
+        <div class="feed-head"><h2 id="sectionName">全部项目</h2><span id="visibleCount" role="status"></span>
+          <button id="clear" hidden>清除筛选</button></div>
+        <div id="active"></div>
+        <div id="articleList"></div>
+        <div id="empty" hidden><h3 id="emptyTitle"></h3><p id="emptyText"></p><button id="restore">清除筛选</button></div>
+        <div class="pages"><button id="more">加载更多</button><button id="top"><svg><use href="#i-up"/></svg>回到顶部</button></div>
+      </section>
+    </div>
+    <footer><span>内容由模型整理，使用前请查阅原始项目。评分反映与知识库主题的相关性。</span><a href="https://github.com/insistgang/ai-knowledge-base/blob/main/README.md">项目说明 ↗</a></footer>
+  </main>
+  <dialog id="reader" aria-labelledby="projectName">
+    <div class="dialog-bar">
+      <span id="position"></span>
+      <button id="copy" title="复制条目链接"><svg><use href="#i-copy"/></svg>复制链接</button>
+      <button class="close" aria-label="关闭阅读" autofocus><svg><use href="#i-close"/></svg></button>
+    </div>
+    <div class="paper" id="paper"></div>
+    <div class="dialog-foot"><button id="previous">← 上一条</button><button id="next">下一条 →</button>
+      <a id="sourceLink" class="primary" target="_blank" rel="noopener noreferrer">查看原项目<svg><use href="#i-external"/></svg></a>
+    </div>
+    <span class="notice" role="status"></span>
+  </dialog>
+  <dialog id="report" aria-labelledby="reportTitle">
+    <div class="dialog-bar"><h2 id="reportTitle">采集记录</h2><button class="close" aria-label="关闭采集记录" autofocus><svg><use href="#i-close"/></svg></button></div>
+    <div class="paper">
+      <h3>全库收录</h3><p id="coverage"></p>
+      <h3>相关性评分分布 <small>当前结果</small></h3><div id="scores"></div>
+      <p class="muted">评分来自条目中的技术相关性分析。审核状态反映采集时的工作流结果，不代表作者或人工背书。</p>
+      <h3>最近一次成本记录 <small id="costDate"></small></h3>
+      <div id="cost"></div>
+    </div>
+  </dialog>
+  <div class="notice" role="status" id="notice"></div>
+  <script id="dashboard-data" type="application/json">__DATA__</script>
+  <script>__SCRIPTS__</script>
+</body>
+</html>

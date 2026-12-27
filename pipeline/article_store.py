@@ -8,6 +8,7 @@ the underlying files.
 from __future__ import annotations
 
 import re
+import unicodedata
 from typing import Any
 from urllib.parse import urlsplit, urlunsplit
 
@@ -91,3 +92,21 @@ def select_canonical_articles(
 
     ordered = sorted(selected.values(), key=lambda item: item[0], reverse=True)
     return [article for _, article in ordered]
+
+
+def normalized_tags(article: dict[str, Any]) -> list[str]:
+    """Return one normalized label per tag without editing source records.
+
+    Args:
+        article: A single raw or public article.
+
+    Returns:
+        Unique labels in source order for tag filters and aggregate counts.
+    """
+    tags = article.get("tags")
+    if not isinstance(tags, (list, tuple)):
+        return []
+    return list(dict.fromkeys(
+        unicodedata.normalize("NFKC", value.strip()).lower()
+        for value in tags if isinstance(value, str) and value.strip()
+    ))
