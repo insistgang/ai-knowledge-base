@@ -1,0 +1,517 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-12-28T16:19:30Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": 6.35,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/mljar/automl-app",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 6,
+        "originality": 4,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "未提及 Optuna 模式未在 notebook 控件中暴露这一限制，摘要可更完整"
+        },
+        {
+          "field": "technical_depth",
+          "note": "缺少训练模式差异、模型归档格式等具体细节，证据仅支持概述级描述"
+        }
+      ],
+      "overall_comment": "摘要准确概括了 Mercury 包装 Notebook 与 mljar-supervised 训练流程，技术细节有来源支持但偏薄，本质是 notebook 包装层，创新性有限。",
+      "raw": {
+        "name": "mljar/automl-app",
+        "url": "https://github.com/mljar/automl-app",
+        "summary": "AutoML Web App - build Machine Learning pipeline in automatic way with Graphical User Interface (GUI). You can run app locally!",
+        "stars": 178,
+        "language": "Jupyter Notebook",
+        "topics": [
+          "automated-machine-learning",
+          "automl",
+          "data-science",
+          "jupyter-notebook",
+          "machine-learning",
+          "mljar",
+          "python",
+          "web-app"
+        ],
+        "readme_excerpt": "MLJAR Studio and AutoML\nFor an AI-assisted workflow, use MLJAR Studio to prepare and run training while keeping the Python code editable. Start with the AutoML Python tutorial or inspect the employee attrition and fairness walkthrough.\nMLJAR AutoML supports tabular classification and regression. The Python package provides four training modes: Explain , Perform , Compete , and Optuna . Reports and explanations depend on the task and configuration; Optuna is not exposed in this repository’s notebook controls.\nAutoML training and reports in MLJAR Studio.\nExample report from the employee attrition tutorial; results depend on your dataset and training settings.\nAutoML Web App\nTrain machine learning models from a CSV file, inspect the results, and download a model archive for batch predictions. This repository turns three Jupyter notebooks into browser apps with Mercury, using MLJAR AutoML ( mljar-supervised ) for training.\nMLJAR AutoML overview · Python documentation · MLJAR Studio\nWatch the demo video.\nIncluded notebooks\nNotebook What it does\nTrain AutoML Upload training data, choose features and a target, select a training mode and algorithms, and download trained models.\nAdvanced tr"
+      },
+      "analysis": {
+        "summary": "基于 Mercury 将三个 Jupyter Notebook 转为浏览器 GUI 的 AutoML Web 应用，用 mljar-supervised 对 CSV 表格数据做分类/回归训练并导出模型。",
+        "tech_highlights": [
+          "用 Mercury 把 Jupyter Notebook 直接包装成可本地运行的 Web 应用，无需重写前端",
+          "集成 mljar-supervised，支持 Explain/Perform/Compete 等训练模式（Optuna 未在 notebook 控件中暴露）",
+          "支持上传 CSV、选择特征与目标、下载模型归档用于批量预测"
+        ],
+        "relevance_score": 6,
+        "reason": "对想快速搭建表格数据 AutoML 演示或内部工具的人有直接参考价值，但本质是 notebook 包装层，依赖 mljar-supervised 与 Mercury，创新性和通用性有限。",
+        "suggested_tags": [
+          "automl",
+          "jupyter-notebook",
+          "mercury",
+          "tabular-data",
+          "web-app"
+        ],
+        "audience": [
+          "developer",
+          "data-scientist"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": 6.75,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/mlr-org/mlr3pipelines",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 7,
+        "relevance": 6,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "relevance",
+          "note": "与 AI/LLM/Agent 关联较弱，属通用机器学习管道工具"
+        },
+        {
+          "field": "technical_depth",
+          "note": "缺少 GraphLearner 与 mlr3tuning 联合优化的具体示例"
+        }
+      ],
+      "overall_comment": "摘要准确概括 PipeOps 与有向图数据流编程，技术细节有来源支持，但影响范围主要限于 R 生态，AI/LLM 相关性一般。",
+      "raw": {
+        "name": "mlr-org/mlr3pipelines",
+        "url": "https://github.com/mlr-org/mlr3pipelines",
+        "summary": "Dataflow Programming for Machine Learning in R",
+        "stars": 149,
+        "language": "R",
+        "topics": [
+          "bagging",
+          "data-science",
+          "dataflow-programming",
+          "ensemble-learning",
+          "machine-learning",
+          "mlr3",
+          "pipelines",
+          "preprocessing",
+          "r",
+          "r-package",
+          "stacking"
+        ],
+        "readme_excerpt": "mlr3pipelines\nPackage website: release \\\ndev\nDataflow Programming for Machine Learning in R.\nWhat is mlr3pipelines ?\nWatch our “WhyR 2020” Webinar Presentation on Youtube for an\nintroduction! Find the slides\nhere.\n[![WhyR 2020\nmlr3pipelines](\nmlr3pipelines is a [dataflow\nprogramming]( toolkit\nfor machine learning in R utilising the\nmlr3 package. Machine learning\nworkflows can be written as directed “Graphs” that represent data flows\nbetween preprocessing, model fitting, and ensemble learning units in an\nexpressive and intuitive language. Using methods from the\nmlr3tuning package, it is\neven possible to simultaneously optimize parameters of multiple\nprocessing units.\nIn principle, mlr3pipelines is about defining singular data and model\nmanipulation steps as “PipeOps”:\nThese pipeops can then be combined together to define machine learning\npipelines. These can be wrapped in a GraphLearner that behave like any\nother Learner in mlr3 .\nThis learner can be used for resampling, benchmarking, and even tuning.\nFeature Overview\nSingle computational steps can be represented as so-called PipeOps ,\nwhich can then be connected with directed edges in a Graph . The\nscope of mlr3pipelines is still g"
+      },
+      "analysis": {
+        "summary": "mlr3pipelines 是 R 语言 mlr3 生态的数据流编程工具包，用 PipeOps 与有向图组合预处理、建模与集成学习流程。",
+        "tech_highlights": [
+          "以 PipeOps 为基本单元，通过有向图（Graph）表达机器学习数据流",
+          "GraphLearner 可像普通 Learner 一样用于重采样、基准测试与调参",
+          "支持 bagging、stacking 等集成学习及多处理单元参数联合优化"
+        ],
+        "relevance_score": 7,
+        "reason": "为 R 机器学习工作流提供结构化、可组合的管道与集成能力，对 mlr3 用户有直接帮助，但影响范围主要限于 R 生态。",
+        "suggested_tags": [
+          "r",
+          "machine-learning",
+          "pipelines",
+          "dataflow-programming",
+          "ensemble-learning",
+          "mlr3"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 6.35,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/mljar/automl-app",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 6,
+            "originality": 4,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及 Optuna 模式未在 notebook 控件中暴露这一限制，摘要可更完整"
+            },
+            {
+              "field": "technical_depth",
+              "note": "缺少训练模式差异、模型归档格式等具体细节，证据仅支持概述级描述"
+            }
+          ],
+          "overall_comment": "摘要准确概括了 Mercury 包装 Notebook 与 mljar-supervised 训练流程，技术细节有来源支持但偏薄，本质是 notebook 包装层，创新性有限。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 7.7,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/alibaba/zvec",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未说明性能数据（6× 加速、内存减半）来自项目自述，存在夸大风险"
+            },
+            {
+              "field": "technical_depth",
+              "note": "缺少 RaBitQ 量化与 DiskANN 的具体适用场景说明"
+            }
+          ],
+          "overall_comment": "摘要准确覆盖进程内向量库定位与多索引支持，技术细节较充分，但性能数据为项目自述，需标注未独立验证。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 7.3,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/h2oai/h2o-llmstudio",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 5,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及 RL 微调为实验性功能，摘要可补充该限定"
+            },
+            {
+              "field": "technical_depth",
+              "note": "缺少评估指标、数据格式等具体细节，证据仅支持功能级描述"
+            }
+          ],
+          "overall_comment": "摘要准确描述无代码 GUI 与 CLI 双模式及 LoRA/8-bit 等微调技术，对 LLM 微调落地有直接价值，但同类工具较多。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 6.75,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/mlr-org/mlr3pipelines",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 6,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "relevance",
+              "note": "与 AI/LLM/Agent 关联较弱，属通用机器学习管道工具"
+            },
+            {
+              "field": "technical_depth",
+              "note": "缺少 GraphLearner 与 mlr3tuning 联合优化的具体示例"
+            }
+          ],
+          "overall_comment": "摘要准确概括 PipeOps 与有向图数据流编程，技术细节有来源支持，但影响范围主要限于 R 生态，AI/LLM 相关性一般。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.3,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/apache/doris",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 5,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "缺少向量检索实现方式与性能基准等具体细节，证据仅支持能力级描述"
+            },
+            {
+              "field": "summary",
+              "note": "未提及面向 AI Agent 的定位细节，摘要可更贴合来源 summary"
+            }
+          ],
+          "overall_comment": "摘要准确覆盖 MPP 架构、湖仓加速与混合检索能力，对数据平台与 AI 应用有直接价值，但属成熟项目非新范式。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 5,
+        "total_count": 5,
+        "passed_count": 3
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-12-28.json",
+    "knowledge/articles/2026-12-28-github-trending-alibaba-zvec.json",
+    "knowledge/articles/2026-12-28-github-trending-h2oai-h2o-llmstudio.json",
+    "knowledge/articles/2026-12-28-github-trending-apache-doris.json",
+    "knowledge/metrics/cost-2026-12-28.json"
+  ],
+  "flagged_at": "2026-12-28T16:19:49Z",
+  "iteration": 1,
+  "analyses_count": 2,
+  "analyses": [
+    {
+      "summary": "基于 Mercury 将三个 Jupyter Notebook 转为浏览器 GUI 的 AutoML Web 应用，用 mljar-supervised 对 CSV 表格数据做分类/回归训练并导出模型。",
+      "tech_highlights": [
+        "用 Mercury 把 Jupyter Notebook 直接包装成可本地运行的 Web 应用，无需重写前端",
+        "集成 mljar-supervised，支持 Explain/Perform/Compete 等训练模式（Optuna 未在 notebook 控件中暴露）",
+        "支持上传 CSV、选择特征与目标、下载模型归档用于批量预测"
+      ],
+      "relevance_score": 6,
+      "reason": "对想快速搭建表格数据 AutoML 演示或内部工具的人有直接参考价值，但本质是 notebook 包装层，依赖 mljar-supervised 与 Mercury，创新性和通用性有限。",
+      "suggested_tags": [
+        "automl",
+        "jupyter-notebook",
+        "mercury",
+        "tabular-data",
+        "web-app"
+      ],
+      "audience": [
+        "developer",
+        "data-scientist"
+      ]
+    },
+    {
+      "summary": "mlr3pipelines 是 R 语言 mlr3 生态的数据流编程工具包，用 PipeOps 与有向图组合预处理、建模与集成学习流程。",
+      "tech_highlights": [
+        "以 PipeOps 为基本单元，通过有向图（Graph）表达机器学习数据流",
+        "GraphLearner 可像普通 Learner 一样用于重采样、基准测试与调参",
+        "支持 bagging、stacking 等集成学习及多处理单元参数联合优化"
+      ],
+      "relevance_score": 7,
+      "reason": "为 R 机器学习工作流提供结构化、可组合的管道与集成能力，对 mlr3 用户有直接帮助，但影响范围主要限于 R 生态。",
+      "suggested_tags": [
+        "r",
+        "machine-learning",
+        "pipelines",
+        "dataflow-programming",
+        "ensemble-learning",
+        "mlr3"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 6.35,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/mljar/automl-app",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 6,
+          "originality": 4,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及 Optuna 模式未在 notebook 控件中暴露这一限制，摘要可更完整"
+          },
+          {
+            "field": "technical_depth",
+            "note": "缺少训练模式差异、模型归档格式等具体细节，证据仅支持概述级描述"
+          }
+        ],
+        "overall_comment": "摘要准确概括了 Mercury 包装 Notebook 与 mljar-supervised 训练流程，技术细节有来源支持但偏薄，本质是 notebook 包装层，创新性有限。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 7.7,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/alibaba/zvec",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未说明性能数据（6× 加速、内存减半）来自项目自述，存在夸大风险"
+          },
+          {
+            "field": "technical_depth",
+            "note": "缺少 RaBitQ 量化与 DiskANN 的具体适用场景说明"
+          }
+        ],
+        "overall_comment": "摘要准确覆盖进程内向量库定位与多索引支持，技术细节较充分，但性能数据为项目自述，需标注未独立验证。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 7.3,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/h2oai/h2o-llmstudio",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 5,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及 RL 微调为实验性功能，摘要可补充该限定"
+          },
+          {
+            "field": "technical_depth",
+            "note": "缺少评估指标、数据格式等具体细节，证据仅支持功能级描述"
+          }
+        ],
+        "overall_comment": "摘要准确描述无代码 GUI 与 CLI 双模式及 LoRA/8-bit 等微调技术，对 LLM 微调落地有直接价值，但同类工具较多。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 6.75,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/mlr-org/mlr3pipelines",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 6,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "relevance",
+            "note": "与 AI/LLM/Agent 关联较弱，属通用机器学习管道工具"
+          },
+          {
+            "field": "technical_depth",
+            "note": "缺少 GraphLearner 与 mlr3tuning 联合优化的具体示例"
+          }
+        ],
+        "overall_comment": "摘要准确概括 PipeOps 与有向图数据流编程，技术细节有来源支持，但影响范围主要限于 R 生态，AI/LLM 相关性一般。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.3,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/apache/doris",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 5,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "缺少向量检索实现方式与性能基准等具体细节，证据仅支持能力级描述"
+          },
+          {
+            "field": "summary",
+            "note": "未提及面向 AI Agent 的定位细节，摘要可更贴合来源 summary"
+          }
+        ],
+        "overall_comment": "摘要准确覆盖 MPP 架构、湖仓加速与混合检索能力，对数据平台与 AI 应用有直接价值，但属成熟项目非新范式。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 5,
+      "total_count": 5,
+      "passed_count": 3
+    }
+  },
+  "errors": []
+}

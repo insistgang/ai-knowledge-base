@@ -1,0 +1,33 @@
+{
+  "id": "github-20261228-alibaba-zvec",
+  "title": "alibaba/zvec: 阿里巴巴开源的进程内向量数据库，C++ 实现，支持 HNSW、DiskANN、IVF、RaBitQ 量化与全文检索，主打",
+  "source": "github-trending",
+  "source_url": "https://github.com/alibaba/zvec",
+  "collected_at": "2026-12-28T16:19:30Z",
+  "summary": "阿里巴巴开源的进程内向量数据库，C++ 实现，支持 HNSW、DiskANN、IVF、RaBitQ 量化与全文检索，主打低延迟相似度搜索和嵌入式部署。",
+  "analysis": {
+    "tech_highlights": [
+      "进程内嵌入式架构，无需独立服务，适合直接集成到应用",
+      "多索引支持：HNSW、DiskANN、IVF、Flat 及 RaBitQ 量化",
+      "支持过滤搜索与全文检索（FTS），面向 RAG 与 LLM 记忆场景",
+      "v0.9.0 宣称过滤搜索约 6 倍加速、构建峰值内存约减半（来源为项目自述，未独立验证）",
+      "跨平台支持 ARM64（Linux/macOS/Android/iOS）与 Windows ARM64"
+    ],
+    "relevance_score": 8,
+    "reason": "面向 RAG/语义检索的嵌入式向量库，索引类型与平台覆盖较全，对开发者集成有直接帮助；但性能数据来自项目自述，且生态成熟度与社区验证程度尚不确定。",
+    "risks": []
+  },
+  "tags": [
+    "vector-database",
+    "embedded",
+    "cpp",
+    "hnsw",
+    "rag",
+    "similarity-search"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

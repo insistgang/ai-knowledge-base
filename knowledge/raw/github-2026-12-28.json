@@ -1,0 +1,121 @@
+{
+  "source": "github",
+  "collected_at": "2026-12-28T16:19:30Z",
+  "items": [
+    {
+      "name": "mljar/automl-app",
+      "url": "https://github.com/mljar/automl-app",
+      "summary": "AutoML Web App - build Machine Learning pipeline in automatic way with Graphical User Interface (GUI). You can run app locally!",
+      "stars": 178,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "automated-machine-learning",
+        "automl",
+        "data-science",
+        "jupyter-notebook",
+        "machine-learning",
+        "mljar",
+        "python",
+        "web-app"
+      ],
+      "readme_excerpt": "MLJAR Studio and AutoML\nFor an AI-assisted workflow, use MLJAR Studio to prepare and run training while keeping the Python code editable. Start with the AutoML Python tutorial or inspect the employee attrition and fairness walkthrough.\nMLJAR AutoML supports tabular classification and regression. The Python package provides four training modes: Explain , Perform , Compete , and Optuna . Reports and explanations depend on the task and configuration; Optuna is not exposed in this repository’s notebook controls.\nAutoML training and reports in MLJAR Studio.\nExample report from the employee attrition tutorial; results depend on your dataset and training settings.\nAutoML Web App\nTrain machine learning models from a CSV file, inspect the results, and download a model archive for batch predictions. This repository turns three Jupyter notebooks into browser apps with Mercury, using MLJAR AutoML ( mljar-supervised ) for training.\nMLJAR AutoML overview · Python documentation · MLJAR Studio\nWatch the demo video.\nIncluded notebooks\nNotebook What it does\nTrain AutoML Upload training data, choose features and a target, select a training mode and algorithms, and download trained models.\nAdvanced tr"
+    },
+    {
+      "name": "alibaba/zvec",
+      "url": "https://github.com/alibaba/zvec",
+      "summary": "A lightweight, lightning-fast, in-process vector database",
+      "stars": 16372,
+      "language": "C++",
+      "topics": [
+        "agent-skills",
+        "db",
+        "embedded",
+        "faiss",
+        "fts",
+        "fulltext-search",
+        "hnsw",
+        "llm-memory",
+        "local",
+        "rag",
+        "search-engine",
+        "semantic-search",
+        "similarity-search",
+        "vector-database",
+        "vector-db"
+      ],
+      "readme_excerpt": "English 中文\nQuickstart\nHome\nDocs\nBenchmarks\nDeepWiki\nDiscord\nX (Twitter)\nZvec is an open-source, in-process vector database — lightweight, lightning-fast, and designed to embed directly into applications. Battle-tested within Alibaba Group, it delivers production-grade, low-latency and scalable similarity search with minimal setup.\n[!Important]\n🚀 v0.9.0 Highlights\n- Broader platform support : RaBitQ supports ARM64 on Linux, macOS, Android, and iOS, plus Intel Mac; DiskANN supports Intel Mac and Windows ARM64.\n- Faster filtered search : Accelerated range filtering and per-candidate predicate evaluation, reducing repeated reads, locking, and computation. Cached-prefix range-query benchmarks show approximately 6× speedups.\n- Lower build and query overhead : Reduced memory usage during DiskANN / IVF builds and merges and selected HNSW builds, reducing peak memory by about half in tested workloads. Queries returning only IDs or a few fields are leaner, with improved cache and DiskANN query-memory management.\n- Faster vector search and construction : Accelerated eligible read-only HNSW / Vamana queries, IVF queries, and Flat batch queries, with roughly 2× throughput in SIFT ID-and-score-o"
+    },
+    {
+      "name": "h2oai/h2o-llmstudio",
+      "url": "https://github.com/h2oai/h2o-llmstudio",
+      "summary": "H2O LLM Studio - a framework and no-code GUI for fine-tuning LLMs. Documentation: https://docs.h2o.ai/h2o-llmstudio/",
+      "stars": 5200,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "chatbot",
+        "chatgpt",
+        "fedramp",
+        "fine-tuning",
+        "finetuning",
+        "generative",
+        "generative-ai",
+        "gpt",
+        "llama",
+        "llama2",
+        "llm",
+        "llm-training"
+      ],
+      "readme_excerpt": "Welcome to H2O LLM Studio, a framework and no-code GUI designed for\nfine-tuning state-of-the-art large language models (LLMs).\nJump to\nWith H2O LLM Studio, you can\nQuickstart\nWhat's New\nSetup\nRecommended Install\nVirtual Environments\nRun H2O LLM Studio GUI\nRun H2O LLM Studio GUI using Docker\nRun H2O LLM Studio with command line interface (CLI)\nTroubleshooting\nData format and example data\nTraining your model\nExample: Run on OASST data via CLI\nModel checkpoints\nDocumentation\nContributing\nLicense\nWith H2O LLM Studio, you can\neasily and effectively fine-tune LLMs without the need for any coding experience .\nuse a graphical user interface (GUI) specially designed for large language models.\nfine-tune any LLM using a large variety of hyperparameters.\nuse recent fine-tuning techniques such as Low-Rank Adaptation (LoRA) and 8-bit model training with a low memory footprint.\nuse Reinforcement Learning (RL) to fine-tune your model (experimental).\nuse advanced evaluation metrics to judge generated answers by the model.\ntrack and compare your model performance visually.\nchat with your model and get instant feedback on your model performance.\neasily export your model to the Hugging Face Hub and sh"
+    },
+    {
+      "name": "mlr-org/mlr3pipelines",
+      "url": "https://github.com/mlr-org/mlr3pipelines",
+      "summary": "Dataflow Programming for Machine Learning in R",
+      "stars": 149,
+      "language": "R",
+      "topics": [
+        "bagging",
+        "data-science",
+        "dataflow-programming",
+        "ensemble-learning",
+        "machine-learning",
+        "mlr3",
+        "pipelines",
+        "preprocessing",
+        "r",
+        "r-package",
+        "stacking"
+      ],
+      "readme_excerpt": "mlr3pipelines\nPackage website: release \\\ndev\nDataflow Programming for Machine Learning in R.\nWhat is mlr3pipelines ?\nWatch our “WhyR 2020” Webinar Presentation on Youtube for an\nintroduction! Find the slides\nhere.\n[![WhyR 2020\nmlr3pipelines](\nmlr3pipelines is a [dataflow\nprogramming]( toolkit\nfor machine learning in R utilising the\nmlr3 package. Machine learning\nworkflows can be written as directed “Graphs” that represent data flows\nbetween preprocessing, model fitting, and ensemble learning units in an\nexpressive and intuitive language. Using methods from the\nmlr3tuning package, it is\neven possible to simultaneously optimize parameters of multiple\nprocessing units.\nIn principle, mlr3pipelines is about defining singular data and model\nmanipulation steps as “PipeOps”:\nThese pipeops can then be combined together to define machine learning\npipelines. These can be wrapped in a GraphLearner that behave like any\nother Learner in mlr3 .\nThis learner can be used for resampling, benchmarking, and even tuning.\nFeature Overview\nSingle computational steps can be represented as so-called PipeOps ,\nwhich can then be connected with directed edges in a Graph . The\nscope of mlr3pipelines is still g"
+    },
+    {
+      "name": "apache/doris",
+      "url": "https://github.com/apache/doris",
+      "summary": "Apache Doris is a real-time analytics and hybrid search database for AI agents.",
+      "stars": 16369,
+      "language": "Java",
+      "topics": [
+        "agent",
+        "ai",
+        "bigquery",
+        "database",
+        "delta-lake",
+        "hudi",
+        "iceberg",
+        "lakehouse",
+        "observability",
+        "olap",
+        "paimon",
+        "query-engine",
+        "real-time",
+        "redshift",
+        "search",
+        "snowflake",
+        "sql",
+        "vector"
+      ],
+      "readme_excerpt": "🌍 Read this in other language\nEnglish • العربية • বাংলা • Deutsch • Español • فارسی • Français • हिन्दी • Bahasa Indonesia • Italiano • 日本語 • 한국어 • Polski • Português • Română • Русский • Slovenščina • ไทย • Türkçe • Українська • Tiếng Việt • 简体中文 • 繁體中文\nApache Doris\n&nbsp;\n&nbsp;\n&nbsp;\nApache Doris is an open-source, real-time analytics and search database built on MPP architecture. It provides fast SQL analytics, lakehouse query acceleration, and hybrid search across structured, text, and vector data.\nExplore the official website for the latest product overview, use cases, ecosystem updates, blogs, and user stories. For version updates, see all release notes.\n📈 Use Cases\nUse Case What it provides\nCustomer-Facing Analytics Ship sub-second interactive analytics to external users.\nData Warehousing Build one real-time warehouse across business domains.\nObservability Analyze high-throughput logs, events, and metrics with SQL.\nDoris for AI Use vector, text, JSON, and structured search in one SQL engine.\n🚀 Core Capabilities\nApache Doris is built around three core capabilities. The website is the source of truth for detailed product descriptions and examples.\nCapability What it provides"
+    }
+  ]
+}

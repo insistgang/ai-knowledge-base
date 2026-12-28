@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T16:19:30Z",
+  "budget": {
+    "budget_usd": 0.13,
+    "current_cost_usd": 0.00203985,
+    "remaining_usd": 0.12796015,
+    "exceeded": false
+  },
+  "runs": [
+    {
+      "calls": 5,
+      "prompt_tokens": 3133,
+      "completion_tokens": 1164,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3133,
+      "total_tokens": 4297,
+      "estimated_cost_usd": 0.00116835,
+      "source": "github",
+      "model": "deepseek-flash"
+    },
+    {
+      "calls": 1,
+      "prompt_tokens": 3150,
+      "completion_tokens": 665,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3150,
+      "total_tokens": 3815,
+      "estimated_cost_usd": 0.0008715,
+      "source": "workflow",
+      "model": "deepseek-flash"
+    }
+  ],
+  "total": {
+    "calls": 6,
+    "prompt_tokens": 6283,
+    "completion_tokens": 1829,
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 6283,
+    "total_tokens": 8112,
+    "estimated_cost_usd": 0.00203985
+  },
+  "calls": [
+    {
+      "source": "github",
+      "item_name": "mljar/automl-app",
+      "model": "deepseek-flash",
+      "prompt_tokens": 583,
+      "completion_tokens": 233,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 583,
+      "total_tokens": 816,
+      "estimated_cost_usd": 0.00022725
+    },
+    {
+      "source": "github",
+      "item_name": "alibaba/zvec",
+      "model": "deepseek-flash",
+      "prompt_tokens": 616,
+      "completion_tokens": 287,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 616,
+      "total_tokens": 903,
+      "estimated_cost_usd": 0.0002646
+    },
+    {
+      "source": "github",
+      "item_name": "h2oai/h2o-llmstudio",
+      "model": "deepseek-flash",
+      "prompt_tokens": 667,
+      "completion_tokens": 218,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 667,
+      "total_tokens": 885,
+      "estimated_cost_usd": 0.00023085
+    },
+    {
+      "source": "github",
+      "item_name": "mlr-org/mlr3pipelines",
+      "model": "deepseek-flash",
+      "prompt_tokens": 633,
+      "completion_tokens": 216,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 633,
+      "total_tokens": 849,
+      "estimated_cost_usd": 0.00022455
+    },
+    {
+      "source": "github",
+      "item_name": "apache/doris",
+      "model": "deepseek-flash",
+      "prompt_tokens": 634,
+      "completion_tokens": 210,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 634,
+      "total_tokens": 844,
+      "estimated_cost_usd": 0.0002211
+    },
+    {
+      "source": "workflow",
+      "item_name": "review",
+      "model": "deepseek-flash",
+      "prompt_tokens": 3150,
+      "completion_tokens": 665,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3150,
+      "total_tokens": 3815,
+      "estimated_cost_usd": 0.0008715
+    }
+  ]
+}
