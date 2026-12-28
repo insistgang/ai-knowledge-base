@@ -1,0 +1,33 @@
+{
+  "id": "github-20261228-oceanbase-oceanbase",
+  "title": "oceanbase/oceanbase: 蚂蚁集团开源的分布式关系数据库，基于 Paxos 实现高可用与线性扩展，兼容 MySQL，支持 HTAP 与向量检索等多",
+  "source": "github-trending",
+  "source_url": "https://github.com/oceanbase/oceanbase",
+  "collected_at": "2026-12-28T16:31:15Z",
+  "summary": "蚂蚁集团开源的分布式关系数据库，基于 Paxos 实现高可用与线性扩展，兼容 MySQL，支持 HTAP 与向量检索等多模型能力。",
+  "analysis": {
+    "tech_highlights": [
+      "基于 Paxos 的分布式架构，宣称单集群支持 1500 节点、PB 级数据与万亿行记录",
+      "兼容 MySQL，便于现有应用迁移",
+      "支持 HTAP 实时分析，并具备向量/全文检索等多模型能力",
+      "宣称 RPO=0、RTO<8s 的持续可用性"
+    ],
+    "relevance_score": 8,
+    "reason": "成熟的开源分布式数据库，具备高可用、水平扩展、MySQL 兼容与 HTAP 能力，对需要大规模 OLTP/OLAP 场景的开发者有直接参考价值；但部署与运维复杂度较高，且部分性能数据来自项目自述，未独立核实。",
+    "risks": []
+  },
+  "tags": [
+    "distributed-database",
+    "mysql-compatible",
+    "htap",
+    "paxos",
+    "vector-search",
+    "cpp"
+  ],
+  "audience": [
+    "developer",
+    "architect",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

@@ -1,111 +1,111 @@
 {
   "date": "2026-12-28",
-  "generated_at": "2026-12-28T16:19:30Z",
+  "generated_at": "2026-12-28T16:31:15Z",
   "budget": {
     "budget_usd": 0.13,
-    "current_cost_usd": 0.00203985,
-    "remaining_usd": 0.12796015,
+    "current_cost_usd": 0.00183357,
+    "remaining_usd": 0.12816643,
     "exceeded": false
   },
   "runs": [
     {
       "calls": 5,
-      "prompt_tokens": 3133,
-      "completion_tokens": 1164,
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 3133,
-      "total_tokens": 4297,
-      "estimated_cost_usd": 0.00116835,
+      "prompt_tokens": 3043,
+      "completion_tokens": 1027,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 2403,
+      "total_tokens": 4070,
+      "estimated_cost_usd": 0.00097857,
       "source": "github",
-      "model": "deepseek-flash"
+      "model": "DeepSeek-Flash"
     },
     {
       "calls": 1,
-      "prompt_tokens": 3150,
-      "completion_tokens": 665,
+      "prompt_tokens": 2928,
+      "completion_tokens": 693,
       "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 3150,
-      "total_tokens": 3815,
-      "estimated_cost_usd": 0.0008715,
+      "prompt_cache_miss_tokens": 0,
+      "total_tokens": 3621,
+      "estimated_cost_usd": 0.000855,
       "source": "workflow",
-      "model": "deepseek-flash"
+      "model": "DeepSeek-Flash"
     }
   ],
   "total": {
     "calls": 6,
-    "prompt_tokens": 6283,
-    "completion_tokens": 1829,
-    "prompt_cache_hit_tokens": 0,
-    "prompt_cache_miss_tokens": 6283,
-    "total_tokens": 8112,
-    "estimated_cost_usd": 0.00203985
+    "prompt_tokens": 5971,
+    "completion_tokens": 1720,
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 2403,
+    "total_tokens": 7691,
+    "estimated_cost_usd": 0.00183357
   },
   "calls": [
     {
       "source": "github",
-      "item_name": "mljar/automl-app",
-      "model": "deepseek-flash",
-      "prompt_tokens": 583,
-      "completion_tokens": 233,
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 583,
-      "total_tokens": 816,
-      "estimated_cost_usd": 0.00022725
+      "item_name": "ivanovitchm/aiengineering",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 570,
+      "completion_tokens": 211,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 442,
+      "total_tokens": 781,
+      "estimated_cost_usd": 0.00019328
     },
     {
       "source": "github",
-      "item_name": "alibaba/zvec",
-      "model": "deepseek-flash",
-      "prompt_tokens": 616,
-      "completion_tokens": 287,
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 616,
-      "total_tokens": 903,
-      "estimated_cost_usd": 0.0002646
+      "item_name": "oceanbase/oceanbase",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 686,
+      "completion_tokens": 252,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 558,
+      "total_tokens": 938,
+      "estimated_cost_usd": 0.00023528
     },
     {
       "source": "github",
-      "item_name": "h2oai/h2o-llmstudio",
-      "model": "deepseek-flash",
-      "prompt_tokens": 667,
-      "completion_tokens": 218,
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 667,
-      "total_tokens": 885,
-      "estimated_cost_usd": 0.00023085
-    },
-    {
-      "source": "github",
-      "item_name": "mlr-org/mlr3pipelines",
-      "model": "deepseek-flash",
-      "prompt_tokens": 633,
-      "completion_tokens": 216,
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 633,
-      "total_tokens": 849,
-      "estimated_cost_usd": 0.00022455
-    },
-    {
-      "source": "github",
-      "item_name": "apache/doris",
-      "model": "deepseek-flash",
-      "prompt_tokens": 634,
+      "item_name": "stochasticai/xTuring",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 750,
       "completion_tokens": 210,
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 634,
-      "total_tokens": 844,
-      "estimated_cost_usd": 0.0002211
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 622,
+      "total_tokens": 960,
+      "estimated_cost_usd": 0.00021968
+    },
+    {
+      "source": "github",
+      "item_name": "thinkingjimmy/Learning-Prompt",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 586,
+      "completion_tokens": 163,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 458,
+      "total_tokens": 749,
+      "estimated_cost_usd": 0.00016688
+    },
+    {
+      "source": "github",
+      "item_name": "datasifaw/dataiku-projet-bancaire-analytics",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 451,
+      "completion_tokens": 191,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 323,
+      "total_tokens": 642,
+      "estimated_cost_usd": 0.00016343
     },
     {
       "source": "workflow",
       "item_name": "review",
-      "model": "deepseek-flash",
-      "prompt_tokens": 3150,
-      "completion_tokens": 665,
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 2928,
+      "completion_tokens": 693,
       "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 3150,
-      "total_tokens": 3815,
-      "estimated_cost_usd": 0.0008715
+      "prompt_cache_miss_tokens": 0,
+      "total_tokens": 3621,
+      "estimated_cost_usd": 0.000855
     }
   ]
 }

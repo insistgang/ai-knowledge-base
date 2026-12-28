@@ -1,0 +1,606 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-12-28T16:31:15Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": 5.7,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/ivanovitchm/aiengineering",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 4,
+        "relevance": 6,
+        "originality": 4,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "“含按周组织的 Jupyter Notebook 课程材料”在证据中仅见 Week 01 与语言标注，Notebook 内容未直接证实。"
+        },
+        {
+          "field": "formatting",
+          "note": "topics 为空，建议标签未在仓库中体现。"
+        }
+      ],
+      "overall_comment": "准确概括为高校课程仓库，但证据仅含参考书目与周次大纲，缺少可复用工程内容，技术深度有限。",
+      "raw": {
+        "name": "ivanovitchm/aiengineering",
+        "url": "https://github.com/ivanovitchm/aiengineering",
+        "summary": "Repository for DCA0305, an undergraduate course about Machine Learning Workflows and Pipelines",
+        "stars": 110,
+        "language": "Jupyter Notebook",
+        "topics": [],
+        "readme_excerpt": "Federal University of Rio Grande do Norte\nTechnology Center\nDepartment of Computer Engineering and Automation\nRepository for the Machine Learning-Based Systems Design course, offered as an elective in the Computer Engineering undergraduate program at UFRN.\n📚 References\nTitle & Authors Date Link\nMuhammad Asad and Iqbal Khan NLP with Hugging Face Transformers: Practical Applications using Language Models May, 2025 :books: Link\nChip Huyen AI Engineering: Building Applications with Foundation Models Jan, 2025 :books: Link\nPaul Lusztin and Maxime Labonne LLM Engineer's Handbook Oct, 2024 :books: Link\nJay Alammar and Maarten Grootendorst Hands-On Large Language Models: Language Understanding and Generation Sep, 2024 :books: Link\nChip Huyen Designing Machine Learning Systems: An Iterative Process for Production-Ready Applications May, 2022 :books: Link\nDaniel Voigt Godoy Deep Learning with PyTorch Step-by-Step: A Beginner’s Guide Feb, 2022 :books: Link\nLessons\nWeek 01\nGitHub Education Pro: Get access to the GitHub Education Pro pack by visiting GitHub Education\n📖 Learning Resources\nGitHub Learning Game: Check out the interactive Git learning game at GitHub Learning Game\nMichael A. Lones."
+      },
+      "analysis": {
+        "summary": "巴西 UFRN 大学本科选修课 DCA0305 的课程仓库，聚焦机器学习工作流与流水线，含参考书目和按周组织的 Jupyter Notebook 课程材料。",
+        "tech_highlights": [
+          "以周为单位组织的课程材料，覆盖 ML 工作流与流水线",
+          "参考书目涵盖 AI Engineering、LLM Engineer's Handbook、Designing ML Systems 等",
+          "包含 GitHub Education Pro 与 Git 学习游戏等入门资源"
+        ],
+        "relevance_score": 4,
+        "reason": "属于高校课程教学仓库，内容以课程大纲、参考书目和教学 Notebook 为主，缺少可复用的工程框架或工具，对开发/研究的直接帮助有限，仅适合作为学习路线参考。",
+        "suggested_tags": [
+          "machine-learning",
+          "mlops",
+          "education",
+          "jupyter-notebook",
+          "course-materials"
+        ],
+        "audience": [
+          "student",
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": 5.4,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/thinkingjimmy/Learning-Prompt",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 3,
+        "relevance": 7,
+        "originality": 4,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "“以 CSS 构建文档站点”仅由语言字段推断，证据未明确说明站点构建方式。"
+        },
+        {
+          "field": "technical_depth",
+          "note": "无代码、工具或可复用实现，技术深度证据不足。"
+        }
+      ],
+      "overall_comment": "提示词工程教程仓库，定位清晰但以文档为主，缺乏技术实现细节，适合入门参考。",
+      "raw": {
+        "name": "thinkingjimmy/Learning-Prompt",
+        "url": "https://github.com/thinkingjimmy/Learning-Prompt",
+        "summary": "Free prompt engineering online course. ChatGPT and Midjourney tutorials are now included!",
+        "stars": 5301,
+        "language": "CSS",
+        "topics": [
+          "prompt",
+          "prompt-engineering",
+          "prompt-toolkit"
+        ],
+        "readme_excerpt": "👋 Welcome to Learning Prompt\nFree Prompt Engineering Online Course\nChatGPT and Midjourney tutorials are now included!\n<a href=\"\n😎 About this tutorial\nThis tutorial has three parts. The content covers my journey of learning Prompt Engineering, summarizing some of the experiences and methods. If you are learning Prompt Engineering, I hope this tutorial can help.\n1. AI 101: An AI tutorial for everyone. Still working hard on it. Stay tuned.\n2. ChatGPT Tutorial: From basics to advanced, from a user's perspective, this teaches you how to use ChatGPT and how to use it even better.\n3. Midjourney Tutorial: Through various examples, this teaches you how to use Midjourney. Even as a beginner, after reading this, you'll be able to quickly get started.\nWhat this is not:\nThis is not a prompt collection. If you're expecting to find prompts to use directly, I'd recommend Googling instead. This focuses more on teaching methods and explaining why they work.\nThis is not meant as an authoritative guide. In this field, I'm also a student.\nHow to read?\nThanks for opening this tutorial. When reading it, I suggest:\n1. Lower expectations: I'm no expert. I'm learning too, just a few steps ahead of you. Ther"
+      },
+      "analysis": {
+        "summary": "免费提示词工程在线教程，涵盖 ChatGPT 与 Midjourney 使用方法，侧重方法论而非提示词合集，以 CSS 构建文档站点。",
+        "tech_highlights": [
+          "系统化讲解提示词工程方法与原理",
+          "覆盖 ChatGPT 与 Midjourney 两大工具",
+          "强调教学思路而非直接提供提示词模板"
+        ],
+        "relevance_score": 5,
+        "reason": "属于教程类内容仓库，非代码或工具项目，对提示词工程入门者有参考价值，但缺乏可直接复用的技术实现，短期开发价值有限。",
+        "suggested_tags": [
+          "prompt-engineering",
+          "tutorial",
+          "chatgpt",
+          "midjourney",
+          "education"
+        ],
+        "audience": [
+          "developer",
+          "beginner"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": 3.6,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/datasifaw/dataiku-projet-bancaire-analytics",
+      "scores": {
+        "summary_quality": 5,
+        "technical_depth": 2,
+        "relevance": 4,
+        "originality": 3,
+        "formatting": 4
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "“涵盖数据准备、机器学习、客户评分与自动化流水线”主要来自仓库简介，README 未提供对应内容。"
+        },
+        {
+          "field": "technical_depth",
+          "note": "无代码、数据集、模型或评估结果，技术细节无法验证。"
+        },
+        {
+          "field": "formatting",
+          "note": "README 内容极少且为法语，受众与标签信息不足。"
+        }
+      ],
+      "overall_comment": "README 仅为法语占位文本，语言未知，缺少代码、数据与结果证据，无法核实其端到端分析能力。",
+      "raw": {
+        "name": "datasifaw/dataiku-projet-bancaire-analytics",
+        "url": "https://github.com/datasifaw/dataiku-projet-bancaire-analytics",
+        "summary": "End-to-end Banking Analytics with Dataiku | Data Preparation, Machine Learning, Customer Scoring & Automated Pipelines",
+        "stars": 104,
+        "language": "unknown",
+        "topics": [
+          "banking-analytics",
+          "data",
+          "data-analysis",
+          "data-analytics",
+          "data-engineering",
+          "data-engineering-project",
+          "data-science",
+          "data-science-competition",
+          "data-science-portfolio",
+          "data-science-projects",
+          "data-structures",
+          "data-visualization",
+          "database",
+          "dataiku",
+          "dataset",
+          "machine-learning",
+          "machine-learning-algorithms",
+          "machine-learning-models"
+        ],
+        "readme_excerpt": "Dataiku-projet-bancaire-analytics\nAméliorations du projet\nDocumentation du projet bancaire Dataiku\nÉvolution du projet\nAmélioration de la documentation du projet\nDataiku pour l'analyse bancaire\nVersion 1"
+      },
+      "analysis": {
+        "summary": "基于 Dataiku 的银行数据分析端到端项目，涵盖数据准备、机器学习、客户评分与自动化流水线，但 README 内容极少，实际代码与成果无法核实。",
+        "tech_highlights": [
+          "声称覆盖数据准备、机器学习建模、客户评分与自动化流水线全流程",
+          "使用 Dataiku 平台进行银行领域分析",
+          "主题标签覆盖数据工程、数据科学与可视化"
+        ],
+        "relevance_score": 3,
+        "reason": "仓库语言未知，README 仅为法语占位文本，缺少代码、数据集、模型或结果的可核实证据，无法判断其技术深度与可复用性，短期参考价值有限。",
+        "suggested_tags": [
+          "dataiku",
+          "banking-analytics",
+          "machine-learning",
+          "data-science"
+        ],
+        "audience": [
+          "developer",
+          "student"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 5.7,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/ivanovitchm/aiengineering",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 4,
+            "relevance": 6,
+            "originality": 4,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "“含按周组织的 Jupyter Notebook 课程材料”在证据中仅见 Week 01 与语言标注，Notebook 内容未直接证实。"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 为空，建议标签未在仓库中体现。"
+            }
+          ],
+          "overall_comment": "准确概括为高校课程仓库，但证据仅含参考书目与周次大纲，缺少可复用工程内容，技术深度有限。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 7.35,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/oceanbase/oceanbase",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "“向量检索等多模型能力”在 README 摘录中未直接出现，仅见 fulltext 主题标签，需谨慎表述。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "TPC-C/TPC-H 等性能数字来自项目自述，未独立核实。"
+            }
+          ],
+          "overall_comment": "分布式数据库技术细节充分（Paxos、HTAP、MySQL 兼容、RPO/RTO），与 AI 相关性偏间接，性能数据为项目自述。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 7.5,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/stochasticai/xTuring",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "GPT-OSS、Qwen3、MiniMax M2 等支持情况仅见于 README 声明，摘录未提供验证细节。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "缺少训练配置、数据格式或基准结果等具体实现证据。"
+            }
+          ],
+          "overall_comment": "LLM 微调工具，LoRA/INT8/INT4、评估指标与部署方式描述具体，AI 相关性强；部分模型支持声明未在摘录中证实。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 5.4,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/thinkingjimmy/Learning-Prompt",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 3,
+            "relevance": 7,
+            "originality": 4,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "“以 CSS 构建文档站点”仅由语言字段推断，证据未明确说明站点构建方式。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "无代码、工具或可复用实现，技术深度证据不足。"
+            }
+          ],
+          "overall_comment": "提示词工程教程仓库，定位清晰但以文档为主，缺乏技术实现细节，适合入门参考。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 3.6,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/datasifaw/dataiku-projet-bancaire-analytics",
+          "scores": {
+            "summary_quality": 5,
+            "technical_depth": 2,
+            "relevance": 4,
+            "originality": 3,
+            "formatting": 4
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "“涵盖数据准备、机器学习、客户评分与自动化流水线”主要来自仓库简介，README 未提供对应内容。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "无代码、数据集、模型或评估结果，技术细节无法验证。"
+            },
+            {
+              "field": "formatting",
+              "note": "README 内容极少且为法语，受众与标签信息不足。"
+            }
+          ],
+          "overall_comment": "README 仅为法语占位文本，语言未知，缺少代码、数据与结果证据，无法核实其端到端分析能力。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 5,
+        "total_count": 5,
+        "passed_count": 2
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-12-28.json",
+    "knowledge/articles/2026-12-28-github-trending-oceanbase-oceanbase.json",
+    "knowledge/articles/2026-12-28-github-trending-stochasticai-xturing.json",
+    "knowledge/metrics/cost-2026-12-28.json"
+  ],
+  "flagged_at": "2026-12-28T16:31:48Z",
+  "iteration": 1,
+  "analyses_count": 3,
+  "analyses": [
+    {
+      "summary": "巴西 UFRN 大学本科选修课 DCA0305 的课程仓库，聚焦机器学习工作流与流水线，含参考书目和按周组织的 Jupyter Notebook 课程材料。",
+      "tech_highlights": [
+        "以周为单位组织的课程材料，覆盖 ML 工作流与流水线",
+        "参考书目涵盖 AI Engineering、LLM Engineer's Handbook、Designing ML Systems 等",
+        "包含 GitHub Education Pro 与 Git 学习游戏等入门资源"
+      ],
+      "relevance_score": 4,
+      "reason": "属于高校课程教学仓库，内容以课程大纲、参考书目和教学 Notebook 为主，缺少可复用的工程框架或工具，对开发/研究的直接帮助有限，仅适合作为学习路线参考。",
+      "suggested_tags": [
+        "machine-learning",
+        "mlops",
+        "education",
+        "jupyter-notebook",
+        "course-materials"
+      ],
+      "audience": [
+        "student",
+        "developer"
+      ]
+    },
+    {
+      "summary": "免费提示词工程在线教程，涵盖 ChatGPT 与 Midjourney 使用方法，侧重方法论而非提示词合集，以 CSS 构建文档站点。",
+      "tech_highlights": [
+        "系统化讲解提示词工程方法与原理",
+        "覆盖 ChatGPT 与 Midjourney 两大工具",
+        "强调教学思路而非直接提供提示词模板"
+      ],
+      "relevance_score": 5,
+      "reason": "属于教程类内容仓库，非代码或工具项目，对提示词工程入门者有参考价值，但缺乏可直接复用的技术实现，短期开发价值有限。",
+      "suggested_tags": [
+        "prompt-engineering",
+        "tutorial",
+        "chatgpt",
+        "midjourney",
+        "education"
+      ],
+      "audience": [
+        "developer",
+        "beginner"
+      ]
+    },
+    {
+      "summary": "基于 Dataiku 的银行数据分析端到端项目，涵盖数据准备、机器学习、客户评分与自动化流水线，但 README 内容极少，实际代码与成果无法核实。",
+      "tech_highlights": [
+        "声称覆盖数据准备、机器学习建模、客户评分与自动化流水线全流程",
+        "使用 Dataiku 平台进行银行领域分析",
+        "主题标签覆盖数据工程、数据科学与可视化"
+      ],
+      "relevance_score": 3,
+      "reason": "仓库语言未知，README 仅为法语占位文本，缺少代码、数据集、模型或结果的可核实证据，无法判断其技术深度与可复用性，短期参考价值有限。",
+      "suggested_tags": [
+        "dataiku",
+        "banking-analytics",
+        "machine-learning",
+        "data-science"
+      ],
+      "audience": [
+        "developer",
+        "student"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 5.7,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/ivanovitchm/aiengineering",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 4,
+          "relevance": 6,
+          "originality": 4,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "“含按周组织的 Jupyter Notebook 课程材料”在证据中仅见 Week 01 与语言标注，Notebook 内容未直接证实。"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 为空，建议标签未在仓库中体现。"
+          }
+        ],
+        "overall_comment": "准确概括为高校课程仓库，但证据仅含参考书目与周次大纲，缺少可复用工程内容，技术深度有限。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 7.35,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/oceanbase/oceanbase",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "“向量检索等多模型能力”在 README 摘录中未直接出现，仅见 fulltext 主题标签，需谨慎表述。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "TPC-C/TPC-H 等性能数字来自项目自述，未独立核实。"
+          }
+        ],
+        "overall_comment": "分布式数据库技术细节充分（Paxos、HTAP、MySQL 兼容、RPO/RTO），与 AI 相关性偏间接，性能数据为项目自述。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 7.5,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/stochasticai/xTuring",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "GPT-OSS、Qwen3、MiniMax M2 等支持情况仅见于 README 声明，摘录未提供验证细节。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "缺少训练配置、数据格式或基准结果等具体实现证据。"
+          }
+        ],
+        "overall_comment": "LLM 微调工具，LoRA/INT8/INT4、评估指标与部署方式描述具体，AI 相关性强；部分模型支持声明未在摘录中证实。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 5.4,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/thinkingjimmy/Learning-Prompt",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 3,
+          "relevance": 7,
+          "originality": 4,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "“以 CSS 构建文档站点”仅由语言字段推断，证据未明确说明站点构建方式。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "无代码、工具或可复用实现，技术深度证据不足。"
+          }
+        ],
+        "overall_comment": "提示词工程教程仓库，定位清晰但以文档为主，缺乏技术实现细节，适合入门参考。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 3.6,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/datasifaw/dataiku-projet-bancaire-analytics",
+        "scores": {
+          "summary_quality": 5,
+          "technical_depth": 2,
+          "relevance": 4,
+          "originality": 3,
+          "formatting": 4
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "“涵盖数据准备、机器学习、客户评分与自动化流水线”主要来自仓库简介，README 未提供对应内容。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "无代码、数据集、模型或评估结果，技术细节无法验证。"
+          },
+          {
+            "field": "formatting",
+            "note": "README 内容极少且为法语，受众与标签信息不足。"
+          }
+        ],
+        "overall_comment": "README 仅为法语占位文本，语言未知，缺少代码、数据与结果证据，无法核实其端到端分析能力。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 5,
+      "total_count": 5,
+      "passed_count": 2
+    }
+  },
+  "errors": []
+}
