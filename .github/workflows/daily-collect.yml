@@ -47,7 +47,7 @@ jobs:
         run: |
           python -m pipeline.workflow_runner \
             --sources github \
-            --limit 5 \
+            --limit 10 \
             --analysis-depth normal \
             --allow-empty
 
