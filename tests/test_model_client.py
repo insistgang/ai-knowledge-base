@@ -211,7 +211,8 @@ class MiniMaxProviderTest(unittest.TestCase):
         try:
             self.assertEqual(provider.model, "DeepSeek-Flash")
             self.assertEqual(provider.base_url, "https://api.minimax.cn/v1")
-            self.assertFalse(provider.supports_thinking)
+            self.assertTrue(provider.supports_thinking)
+            self.assertFalse(provider.default_thinking)
         finally:
             provider.close()
 
@@ -265,7 +266,10 @@ class MiniMaxProviderTest(unittest.TestCase):
             "https://api.minimax.cn/v1/chat/completions",
         )
         self.assertEqual(recording_client.payload["model"], "DeepSeek-Flash")
-        self.assertNotIn("thinking", recording_client.payload)
+        self.assertEqual(
+            recording_client.payload["thinking"],
+            {"type": "disabled"},
+        )
         self.assertEqual(response.usage.prompt_cache_hit_tokens, 40)
         self.assertEqual(response.usage.prompt_cache_miss_tokens, 60)
 

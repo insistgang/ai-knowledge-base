@@ -280,6 +280,10 @@ PROVIDER_CONFIG: dict[str, dict[str, Any]] = {
         "model_env": "MINIMAX_MODEL",
         "default_base_url": "https://api.minimax.cn/v1",
         "default_model": "DeepSeek-Flash",
+        # MiniMax accepts the same thinking switch as DeepSeek; keep reasoning
+        # off so structured JSON replies are not truncated by reasoning tokens.
+        "supports_thinking": True,
+        "default_thinking": False,
     },
 }
 
