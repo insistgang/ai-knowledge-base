@@ -15,10 +15,10 @@ V2 不追求复杂调度，先保证每天自动采集时可以回答三个问�
 - Token 统计：记录 `prompt_tokens`、`completion_tokens`、`total_tokens`。
 - 成本估算：基于 `pipeline/model_client.py` 中的模型价格表估算 USD 成本。
 - 成本落盘：每次 pipeline 运行生成 `knowledge/metrics/cost-YYYY-MM-DD.json`。
-- 每日预算：默认 `AI_KB_DAILY_BUDGET_USD=0.10`。
+- 每日预算：默认 `AI_KB_DAILY_BUDGET_USD=0.13`（≈ ¥0.94，控制在 1 元以内）。
 - 超预算保护：累计成本达到预算后，后续条目自动走 `analyze_fallback()`。
 - 模型路由：
-  - 普通分析：`deepseek-v4-flash`
+  - 普通分析：`deepseek-flash`
   - 深度分析：`deepseek-v4-pro`
 - Dashboard 展示：显示 LLM 调用次数、token、预估成本、预算剩余和模型成本分布。
 - GitHub Actions 集成：每日自动采集时带上预算和模型路由配置。

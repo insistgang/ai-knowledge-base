@@ -13,13 +13,13 @@ from pipeline.pipeline import read_model_routes, select_analysis_model
 class ModelRoutingTest(unittest.TestCase):
     """Verify normal and deep analysis model routing."""
 
-    def test_default_model_routes_use_deepseek_v4_models(self) -> None:
+    def test_default_model_routes_use_current_deepseek_models(self) -> None:
         with patch.dict(os.environ, {}, clear=True):
             routes = read_model_routes()
 
-        self.assertEqual(routes["normal"], "deepseek-v4-flash")
+        self.assertEqual(routes["normal"], "deepseek-flash")
         self.assertEqual(routes["deep"], "deepseek-v4-pro")
-        self.assertEqual(select_analysis_model("normal", routes), "deepseek-v4-flash")
+        self.assertEqual(select_analysis_model("normal", routes), "deepseek-flash")
         self.assertEqual(select_analysis_model("deep", routes), "deepseek-v4-pro")
 
     def test_model_routes_can_be_overridden_by_env(self) -> None:

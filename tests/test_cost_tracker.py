@@ -54,7 +54,7 @@ class CostTrackerTest(unittest.TestCase):
         )
         self.assertEqual(github_run["calls"], 2)
         self.assertEqual(github_run["total_tokens"], 2750)
-        self.assertAlmostEqual(github_run["estimated_cost_usd"], 0.00056)
+        self.assertAlmostEqual(github_run["estimated_cost_usd"], 0.000975)
 
     def test_budget_exceeded_when_cost_reaches_threshold(self) -> None:
         tracker = CostTracker(budget_usd=0.0004)

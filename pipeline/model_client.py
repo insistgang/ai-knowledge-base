@@ -68,18 +68,28 @@ class LLMResponse:
         }
 
 
-# Prices are USD per 1K tokens. DeepSeek V4 input pricing distinguishes
-# context-cache hits from misses; other providers use a single input rate.
+# Prices are USD per 1K tokens. DeepSeek input pricing distinguishes
+# context-cache hits from misses and is time-of-day dependent; the DeepSeek
+# entries below use the off-peak rates (peak hours cost 2x). Other providers
+# use a single input rate.
 PRICING: dict[str, dict[str, float]] = {
+    # DeepSeek-V4.1-Flash-1214 (API name: deepseek-flash).
+    "deepseek-flash": {
+        "input_cache_hit": 0.000003,
+        "input_cache_miss": 0.00015,
+        "output": 0.0006,
+    },
+    # Legacy alias; requests are served by DeepSeek-V4.1-Flash-1214 and billed
+    # at the same Flash price.
     "deepseek-v4-flash": {
-        "input_cache_hit": 0.0000028,
-        "input_cache_miss": 0.00014,
-        "output": 0.00028,
+        "input_cache_hit": 0.000003,
+        "input_cache_miss": 0.00015,
+        "output": 0.0006,
     },
     "deepseek-v4-pro": {
-        "input_cache_hit": 0.000003625,
-        "input_cache_miss": 0.000435,
-        "output": 0.00087,
+        "input_cache_hit": 0.000022,
+        "input_cache_miss": 0.00066,
+        "output": 0.00198,
     },
     "qwen-plus": {"input": 0.00040, "output": 0.00120},
     "qwen-turbo": {"input": 0.00005, "output": 0.00020},
@@ -224,7 +234,7 @@ PROVIDER_CONFIG: dict[str, dict[str, Any]] = {
         "base_url_env": "DEEPSEEK_BASE_URL",
         "model_env": "DEEPSEEK_MODEL",
         "default_base_url": "https://api.deepseek.com",
-        "default_model": "deepseek-v4-flash",
+        "default_model": "deepseek-flash",
         "supports_thinking": True,
         "default_thinking": False,
     },
@@ -280,7 +290,7 @@ def create_provider(
     if name == "deepseek" and model in RETIRED_DEEPSEEK_MODELS:
         raise ValueError(
             f"DeepSeek model '{model}' was retired on 2026-07-24; "
-            "use deepseek-v4-flash or deepseek-v4-pro."
+            "use deepseek-flash or deepseek-v4-pro."
         )
 
     logger.info("Creating LLM provider: provider=%s model=%s", name, model)

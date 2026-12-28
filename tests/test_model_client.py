@@ -57,7 +57,7 @@ class RecordingClient:
 class DeepSeekV4ConfigurationTest(unittest.TestCase):
     """Verify that fresh DeepSeek configuration uses the current V4 API."""
 
-    def test_default_provider_uses_v4_flash_and_current_base_url(self) -> None:
+    def test_default_provider_uses_flash_and_current_base_url(self) -> None:
         with patch.dict(
             os.environ,
             {"DEEPSEEK_API_KEY": "test-key"},
@@ -66,7 +66,7 @@ class DeepSeekV4ConfigurationTest(unittest.TestCase):
             provider = create_provider("deepseek")
 
         try:
-            self.assertEqual(provider.model, "deepseek-v4-flash")
+            self.assertEqual(provider.model, "deepseek-flash")
             self.assertEqual(provider.base_url, "https://api.deepseek.com")
         finally:
             provider.close()
@@ -142,14 +142,14 @@ class DeepSeekV4ConfigurationTest(unittest.TestCase):
                 ),
                 self.assertRaisesRegex(
                     ValueError,
-                    "deepseek-v4-flash.*deepseek-v4-pro",
+                    "deepseek-flash.*deepseek-v4-pro",
                 ),
             ):
                 create_provider("deepseek")
 
 
-class DeepSeekV4CostTest(unittest.TestCase):
-    """Verify cache-aware cost estimates against current V4 USD prices."""
+class DeepSeekFlashCostTest(unittest.TestCase):
+    """Verify cache-aware cost estimates against current Flash USD prices."""
 
     def test_flash_cost_uses_cache_hit_and_miss_token_rates(self) -> None:
         usage = Usage(
@@ -159,20 +159,33 @@ class DeepSeekV4CostTest(unittest.TestCase):
             completion_tokens=500,
         )
 
-        cost = estimate_cost("deepseek-v4-flash", usage)
+        cost = estimate_cost("deepseek-flash", usage)
 
-        expected = 250 / 1_000_000 * 0.0028
-        expected += 750 / 1_000_000 * 0.14
-        expected += 500 / 1_000_000 * 0.28
+        expected = 250 / 1_000_000 * 0.003
+        expected += 750 / 1_000_000 * 0.15
+        expected += 500 / 1_000_000 * 0.60
         self.assertAlmostEqual(cost, expected)
+
+    def test_legacy_flash_alias_bills_at_flash_price(self) -> None:
+        usage = Usage(
+            prompt_tokens=1000,
+            prompt_cache_hit_tokens=250,
+            prompt_cache_miss_tokens=750,
+            completion_tokens=500,
+        )
+
+        self.assertAlmostEqual(
+            estimate_cost("deepseek-v4-flash", usage),
+            estimate_cost("deepseek-flash", usage),
+        )
 
     def test_missing_cache_breakdown_is_billed_at_cache_miss_rate(self) -> None:
         usage = Usage(prompt_tokens=1000, completion_tokens=500)
 
-        cost = estimate_cost("deepseek-v4-flash", usage)
+        cost = estimate_cost("deepseek-flash", usage)
 
-        expected = 1000 / 1_000_000 * 0.14
-        expected += 500 / 1_000_000 * 0.28
+        expected = 1000 / 1_000_000 * 0.15
+        expected += 500 / 1_000_000 * 0.60
         self.assertAlmostEqual(cost, expected)
 
 

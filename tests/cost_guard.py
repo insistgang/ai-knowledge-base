@@ -15,6 +15,7 @@ from typing import Any
 # Price USD per 1K tokens. DeepSeek input uses the conservative cache-miss
 # rate because this standalone guard receives no cache-token breakdown.
 PRICE_TABLE: dict[str, dict[str, float]] = {
+    "deepseek-flash": {"input": 0.00015, "output": 0.00060},
     "deepseek-v4-flash": {"input": 0.00014, "output": 0.00028},
     "deepseek-v4-pro": {"input": 0.000435, "output": 0.00087},
     "qwen-plus": {"input": 0.00040, "output": 0.00120},

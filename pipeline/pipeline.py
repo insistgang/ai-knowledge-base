@@ -36,9 +36,9 @@ KNOWLEDGE_RAW = PROJECT_ROOT / "knowledge" / "raw"
 KNOWLEDGE_ARTICLES = PROJECT_ROOT / "knowledge" / "articles"
 KNOWLEDGE_METRICS = PROJECT_ROOT / "knowledge" / "metrics"
 KNOWLEDGE_PENDING_REVIEW = PROJECT_ROOT / "knowledge" / "pending_review"
-DEFAULT_DAILY_BUDGET_USD = 0.10
+DEFAULT_DAILY_BUDGET_USD = 0.13
 DEFAULT_MODEL_ROUTES = {
-    "normal": "deepseek-v4-flash",
+    "normal": "deepseek-flash",
     "deep": "deepseek-v4-pro",
 }
 GITHUB_ACTIVE_WINDOW_DAYS = 90
