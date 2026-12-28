@@ -1,0 +1,819 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-12-28T16:26:58Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/google/doubleml-pipeline",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "Invalid model JSON reply",
+      "overall_comment": "",
+      "raw": {
+        "name": "google/doubleml-pipeline",
+        "url": "https://github.com/google/doubleml-pipeline",
+        "summary": "Automated Double Machine Learning (DoubleML + AutoML) pipeline for causal inference — estimate incremental impact, CATE & ROI of promotions, pricing and media.",
+        "stars": 143,
+        "language": "Python",
+        "topics": [
+          "automl",
+          "causal-inference",
+          "causal-ml",
+          "debiased-machine-learning",
+          "double-machine-learning",
+          "doubleml",
+          "econometrics",
+          "flaml",
+          "heterogeneous-treatment-effects",
+          "machine-learning",
+          "marketing-analytics",
+          "marketing-mix-modeling",
+          "meridian",
+          "pricing",
+          "promotion-analysis",
+          "python",
+          "retail-analytics",
+          "roi",
+          "sensitivity-analysis",
+          "treatment-effects"
+        ],
+        "readme_excerpt": "doubleml-pipeline\nMeasure what your marketing actually caused — not what merely happened\nalongside it.\ndoubleml-pipeline estimates the incremental sales and ROI of promotions,\ndiscounts, prices and media spend from the panel data you already have\n(date × region × product). It uses Double Machine Learning (DML) to remove the\ninfluence of confounders such as seasonality and holidays, and AutoML (FLAML)\nto pick the nuisance models for you. You decide what to measure; the pipeline\nruns model selection, cross-fitting, repetitions, confidence bounds,\nsensitivity checks and reporting.\nBuilt by Google's APAC Marketing Effectiveness Taskforce. doubleml-pipeline\nrefers to and builds upon the underlying DoubleML Python package published by\ndoubleml.org.\n📦 pip install doubleml-pipeline\n🚀 Quick start — a dozen lines of code\n📘 New to causal inference? Read\nDouble Machine Learning in 10 minutes\n📓 Example notebooks on realistic simulated marketing\ndata — open them in Colab with one click\n📚 Documentation — user guide, Saturation DML, advanced\ninternals, API reference, FAQ\n[!IMPORTANT]\nCaveat on File Generation: For verification purposes, doubleml pipeline\ncurrently writes CSV files and charts for e"
+      },
+      "analysis": {
+        "summary": "Google 开源的 DoubleML+AutoML 营销因果推断流水线，用于估计促销、定价与媒体投入的增量销售和 ROI。",
+        "tech_highlights": [
+          "结合 DoubleML 去混杂与 FLAML AutoML 自动选择 nuisance 模型",
+          "面向 date×region×product 面板数据，自动完成交叉拟合、重复、置信界与敏感性检查",
+          "基于 doubleml.org 的 DoubleML Python 包，提供 pip 安装与示例 notebook"
+        ],
+        "relevance_score": 8,
+        "reason": "证据显示其将 DoubleML 与 AutoML 封装为营销增量与 ROI 估计流水线，功能具体且有 Google 团队背景，适合因果推断与营销分析场景。",
+        "suggested_tags": [
+          "automl",
+          "causal-inference",
+          "causal-ml",
+          "double-machine-learning",
+          "marketing-analytics"
+        ],
+        "audience": [
+          "developer",
+          "data-scientist"
+        ],
+        "risks": [
+          "README 提示当前会为验证生成 CSV 文件和图表"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/manticoresoftware/manticoresearch",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "Invalid model JSON reply",
+      "overall_comment": "",
+      "raw": {
+        "name": "manticoresoftware/manticoresearch",
+        "url": "https://github.com/manticoresoftware/manticoresearch",
+        "summary": "Open-source search database for full-text, vector, and hybrid search with real-time indexing and SQL.",
+        "stars": 12139,
+        "language": "C++",
+        "topics": [
+          "api",
+          "bm25",
+          "cpp",
+          "database",
+          "full-text-search",
+          "hacktoberfest",
+          "json",
+          "mysql",
+          "search",
+          "search-api",
+          "search-engine",
+          "search-server",
+          "sphinxsearch",
+          "sql",
+          "stream-filtering"
+        ],
+        "readme_excerpt": "Easy to use open source fast database for search\nManticore Search is an easy-to-use, open-source, and fast database designed for search. It is a great alternative to Elasticsearch.\n<a href=\" •\n<a href=\" •\n<a href=\" •\n<a href=\" •\n<a href=\" •\n<a href=\" •\n<a href=\" •\n•\n•\n<a href=\" •\nIntroduction\nWhat distinguishes Manticore from other solutions is:\nIt's very fast and therefore more cost-efficient than alternatives. In the current reproducible benchmarks, Manticore Search 27.1.5 is:\n340x faster than MySQL 9.7.1 and 6.51x faster than Typesense 27.1 for 1.1M Hacker News comments\n3.85x faster than tuned Elasticsearch 9.4.3 for 100M+ Hacker News comments\n5.03x faster than tuned Elasticsearch 9.4.3 for selected typical DevOps queries on 10M Nginx logs; 1.71x faster than ClickHouse 26.6.1.1193 across the dashboard's default 10M-log query selection\n2.02x faster than tuned Elasticsearch 9.4.3 and 3.16x faster than ClickHouse 26.6.1.1193 for 1.7B NYC taxi rides\nFor the same 10M Nginx-log ingestion, Manticore Search Columnar 27.1.5 completed in 5m 46s vs 10m 15s for tuned Elasticsearch 9.4.3, using 1.02 vs 3.80 CPU cores on average, 3.98 GB vs 36.98 GB RAM on average, and 0.41 MB read / 8.05 GB"
+      },
+      "analysis": {
+        "summary": "开源搜索数据库，支持全文、向量与混合搜索，提供实时索引和 SQL 接口。",
+        "tech_highlights": [
+          "C++ 实现，定位为 Elasticsearch 替代方案",
+          "支持全文、向量与混合搜索、实时索引和 SQL",
+          "README 提供可复现基准，声称多项查询快于 MySQL、Elasticsearch、Typesense 与 ClickHouse"
+        ],
+        "relevance_score": 8,
+        "reason": "项目成熟度高，聚焦搜索数据库与全文/向量混合检索，工程价值明确；性能数字为 README 自述，需独立验证。",
+        "suggested_tags": [
+          "database",
+          "full-text-search",
+          "vector-search",
+          "hybrid-search",
+          "cpp"
+        ],
+        "audience": [
+          "developer",
+          "data-engineer"
+        ],
+        "risks": [
+          "性能数字为 README 自述，实际场景需独立验证"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/OpenPipe/OpenPipe",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "Invalid model JSON reply",
+      "overall_comment": "",
+      "raw": {
+        "name": "OpenPipe/OpenPipe",
+        "url": "https://github.com/OpenPipe/OpenPipe",
+        "summary": "Turn expensive prompts into cheap fine-tuned models",
+        "stars": 2840,
+        "language": "TypeScript",
+        "topics": [
+          "ai",
+          "llm",
+          "llmops",
+          "prompt-engineering"
+        ],
+        "readme_excerpt": "Note: we’ve temporarily stopped development on the open-source version of OpenPipe to integrate some proprietary third-party code. We hope to make the non-proprietary parts of the repository open again under an open core model once we have the bandwidth to do so!\n<a href=\"\nOpenPipe\nOpen-source fine-tuning and model-hosting platform.\nRunning Locally - <a href=\"\nUse powerful but expensive LLMs to fine-tune smaller and cheaper models suited to your exact needs. Query your past requests and evaluate models against one another. Switch between OpenAI and fine-tuned models with one line of code.\nFeatures\nEasy integration with OpenAI's SDK in both Python and TypeScript.\nPython SDK\nTypeScript SDK\nOpenAI-compatible chat completions endpoint.\nFine-tune GPT 3.5, Mistral, and Llama 2 models. Host on-platform or download the weights.\nModel output is OpenAI-compatible.\nSwitching from GPT 4 to a fine-tuned Mistral model only requires changing the model name.\nQuery logs using powerful built-in filters.\nImport datasets in OpenAI-compatible JSONL files.\nPrune large chunks of duplicate text like system prompts.\nCompare output accuracy against base models like gpt-3.5-turbo.\nSupported Base Models\nmistr"
+      },
+      "analysis": {
+        "summary": "OpenPipe 开源微调与模型托管平台，可用昂贵 LLM 的历史请求数据微调更小更便宜的模型。",
+        "tech_highlights": [
+          "提供 Python/TypeScript SDK，兼容 OpenAI SDK 与 chat completions 端点",
+          "支持微调 GPT-3.5、Mistral、Llama 2，可托管或下载权重",
+          "支持查询历史请求、导入 OpenAI 兼容 JSONL 数据集并对比基模型输出准确度"
+        ],
+        "relevance_score": 7,
+        "reason": "项目将日志查询、模型评估与微调/托管串联，兼容 OpenAI 接口，降低切换模型成本；但 README 明确暂停开源版开发，采用需关注可持续性。",
+        "suggested_tags": [
+          "llm",
+          "fine-tuning",
+          "llmops",
+          "openai-compatible",
+          "model-hosting"
+        ],
+        "audience": [
+          "developer",
+          "ml-engineer"
+        ],
+        "risks": [
+          "README 声明已暂停开源版开发，计划在 open core 模式下重新开放部分代码"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/promptslab/Awesome-Prompt-Engineering",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "Invalid model JSON reply",
+      "overall_comment": "",
+      "raw": {
+        "name": "promptslab/Awesome-Prompt-Engineering",
+        "url": "https://github.com/promptslab/Awesome-Prompt-Engineering",
+        "summary": "This repository contains a hand-curated resources for Prompt Engineering with a focus on Generative Pre-trained Transformer (GPT), ChatGPT, PaLM etc ",
+        "stars": 6507,
+        "language": "TypeScript",
+        "topics": [
+          "chatgpt",
+          "chatgpt-api",
+          "deep-learning",
+          "few-shot-learning",
+          "gpt",
+          "gpt-3",
+          "machine-learning",
+          "openai",
+          "prompt",
+          "prompt-based-learning",
+          "prompt-engineering",
+          "prompt-generator",
+          "prompt-learning",
+          "prompt-toolkit",
+          "prompt-tuning",
+          "promptengineering",
+          "text-to-image",
+          "text-to-speech",
+          "text-to-video"
+        ],
+        "readme_excerpt": "Awesome Prompt Engineering 🧙‍♂️\nA hand-curated collection of resources for Prompt Engineering and Context Engineering — covering papers, tools, models, APIs, benchmarks, courses, and communities for working with Large Language Models.\n🚀 Start Here\nNew to prompt engineering? Follow this path:\n1. Learn the basics → ChatGPT Prompt Engineering for Developers (free, 90 min)\n2. Read the guide → Prompt Engineering Guide by DAIR.AI (open-source, comprehensive)\n3. Study provider docs → OpenAI Prompt Engineering Guide · Anthropic Prompt Engineering Guide\n4. Understand where the field is heading → Anthropic: Effective Context Engineering for AI Agents\n5. Read the research → The Prompt Report — taxonomy of 58+ prompting techniques from 1,500+ papers\nTable of Contents\nPapers\nMajor Surveys\nPrompt Optimization and Automatic Prompting\nPrompt Compression\nReasoning Advances\nIn-Context Learning\nAgentic Prompting and Multi-Agent Systems\nMultimodal Prompting\nStructured Output and Format Control\nPrompt Injection and Security\nApplications of Prompt Engineering\nText-to-Image Generation\nText-to-Music/Audio Generation\nFoundational Papers (Pre-2024)\nTools and Code\nPrompt Management and Testing\nLLM Evaluation"
+      },
+      "analysis": {
+        "summary": "手工整理的 Prompt Engineering 与 Context Engineering 资源集，涵盖论文、工具、模型、API、基准和课程。",
+        "tech_highlights": [
+          "按论文、工具与代码、提示管理/测试、LLM 评估等主题组织",
+          "覆盖提示优化、压缩、推理、上下文学习、Agentic Prompting、多模态与提示注入安全等分类",
+          "提供入门学习路径及 DAIR.AI、OpenAI、Anthropic 等指南链接"
+        ],
+        "relevance_score": 7,
+        "reason": "资源覆盖广、分类清晰，适合作为 Prompt/Context Engineering 的检索入口；本身是资料集合而非可运行软件，需按主题进一步筛选。",
+        "suggested_tags": [
+          "prompt-engineering",
+          "context-engineering",
+          "llm",
+          "awesome-list",
+          "gpt"
+        ],
+        "audience": [
+          "developer",
+          "researcher",
+          "prompt-engineer"
+        ],
+        "risks": []
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/JuliaDecisionFocusedLearning/InferOpt.jl",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "Invalid model JSON reply",
+      "overall_comment": "",
+      "raw": {
+        "name": "JuliaDecisionFocusedLearning/InferOpt.jl",
+        "url": "https://github.com/JuliaDecisionFocusedLearning/InferOpt.jl",
+        "summary": "Combinatorial optimization layers for machine learning pipelines",
+        "stars": 136,
+        "language": "Julia",
+        "topics": [
+          "automatic-differentiation",
+          "combinatorial-optimization",
+          "julia",
+          "machine-learning",
+          "structured-learning"
+        ],
+        "readme_excerpt": "InferOpt.jl\nOverview\nInferOpt.jl is a toolbox for using combinatorial optimization algorithms within machine learning pipelines.\nIt allows you to create differentiable layers from optimization oracles that do not have meaningful derivatives.\nTypical examples include mixed integer linear programs or graph algorithms.\nGetting started\nTo install the stable version, open a Julia REPL and run the following command:\nTo install the development version, run this command instead:\nCiting us\nIf you use our package in your research, please cite the following paper:\nLearning with Combinatorial Optimization Layers: a Probabilistic Approach - Guillaume Dalle, Léo Baty, Louis Bouvier and Axel Parmentier (2022)\nRelated packages\nThe following libraries implement similar functionalities:\nImplicitDifferentiation.jl: automatic differentiation of implicit functions\nDiffOpt.jl: differentiating convex optimization programs w.r.t. program parameters\nJAXopt: hardware accelerated, batchable and differentiable optimizers in JAX"
+      },
+      "analysis": {
+        "summary": "Julia 工具箱，将组合优化算法作为可微层嵌入机器学习流水线，处理无有意义导数的优化器。",
+        "tech_highlights": [
+          "可从混合整数线性规划、图算法等优化 oracle 构造可微层",
+          "支持 Julia 包的稳定版与开发版安装",
+          "引用论文《Learning with Combinatorial Optimization Layers: a Probabilistic Approach》"
+        ],
+        "relevance_score": 6,
+        "reason": "面向组合优化与机器学习结合的研究型工具，功能定位清晰但受众较窄，适合特定结构化学习场景。",
+        "suggested_tags": [
+          "julia",
+          "automatic-differentiation",
+          "combinatorial-optimization",
+          "machine-learning",
+          "structured-learning"
+        ],
+        "audience": [
+          "researcher",
+          "developer"
+        ],
+        "risks": []
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/google/doubleml-pipeline",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "Invalid model JSON reply",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/manticoresoftware/manticoresearch",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "Invalid model JSON reply",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/OpenPipe/OpenPipe",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "Invalid model JSON reply",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/promptslab/Awesome-Prompt-Engineering",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "Invalid model JSON reply",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/JuliaDecisionFocusedLearning/InferOpt.jl",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "Invalid model JSON reply",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 5,
+        "passed_count": 0
+      }
+    },
+    {
+      "revision_count": 5,
+      "errors": []
+    },
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/google/doubleml-pipeline",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "Invalid model JSON reply",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/manticoresoftware/manticoresearch",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "Invalid model JSON reply",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/OpenPipe/OpenPipe",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "Invalid model JSON reply",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/promptslab/Awesome-Prompt-Engineering",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "Invalid model JSON reply",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/JuliaDecisionFocusedLearning/InferOpt.jl",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "Invalid model JSON reply",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 5,
+        "passed_count": 0
+      }
+    }
+  ],
+  "saved_paths": [],
+  "flagged_at": "2026-12-28T16:28:03Z",
+  "iteration": 2,
+  "analyses_count": 5,
+  "analyses": [
+    {
+      "summary": "Google 开源的 DoubleML+AutoML 营销因果推断流水线，用于估计促销、定价与媒体投入的增量销售和 ROI。",
+      "tech_highlights": [
+        "结合 DoubleML 去混杂与 FLAML AutoML 自动选择 nuisance 模型",
+        "面向 date×region×product 面板数据，自动完成交叉拟合、重复、置信界与敏感性检查",
+        "基于 doubleml.org 的 DoubleML Python 包，提供 pip 安装与示例 notebook"
+      ],
+      "relevance_score": 8,
+      "reason": "证据显示其将 DoubleML 与 AutoML 封装为营销增量与 ROI 估计流水线，功能具体且有 Google 团队背景，适合因果推断与营销分析场景。",
+      "suggested_tags": [
+        "automl",
+        "causal-inference",
+        "causal-ml",
+        "double-machine-learning",
+        "marketing-analytics"
+      ],
+      "audience": [
+        "developer",
+        "data-scientist"
+      ],
+      "risks": [
+        "README 提示当前会为验证生成 CSV 文件和图表"
+      ]
+    },
+    {
+      "summary": "开源搜索数据库，支持全文、向量与混合搜索，提供实时索引和 SQL 接口。",
+      "tech_highlights": [
+        "C++ 实现，定位为 Elasticsearch 替代方案",
+        "支持全文、向量与混合搜索、实时索引和 SQL",
+        "README 提供可复现基准，声称多项查询快于 MySQL、Elasticsearch、Typesense 与 ClickHouse"
+      ],
+      "relevance_score": 8,
+      "reason": "项目成熟度高，聚焦搜索数据库与全文/向量混合检索，工程价值明确；性能数字为 README 自述，需独立验证。",
+      "suggested_tags": [
+        "database",
+        "full-text-search",
+        "vector-search",
+        "hybrid-search",
+        "cpp"
+      ],
+      "audience": [
+        "developer",
+        "data-engineer"
+      ],
+      "risks": [
+        "性能数字为 README 自述，实际场景需独立验证"
+      ]
+    },
+    {
+      "summary": "OpenPipe 开源微调与模型托管平台，可用昂贵 LLM 的历史请求数据微调更小更便宜的模型。",
+      "tech_highlights": [
+        "提供 Python/TypeScript SDK，兼容 OpenAI SDK 与 chat completions 端点",
+        "支持微调 GPT-3.5、Mistral、Llama 2，可托管或下载权重",
+        "支持查询历史请求、导入 OpenAI 兼容 JSONL 数据集并对比基模型输出准确度"
+      ],
+      "relevance_score": 7,
+      "reason": "项目将日志查询、模型评估与微调/托管串联，兼容 OpenAI 接口，降低切换模型成本；但 README 明确暂停开源版开发，采用需关注可持续性。",
+      "suggested_tags": [
+        "llm",
+        "fine-tuning",
+        "llmops",
+        "openai-compatible",
+        "model-hosting"
+      ],
+      "audience": [
+        "developer",
+        "ml-engineer"
+      ],
+      "risks": [
+        "README 声明已暂停开源版开发，计划在 open core 模式下重新开放部分代码"
+      ]
+    },
+    {
+      "summary": "手工整理的 Prompt Engineering 与 Context Engineering 资源集，涵盖论文、工具、模型、API、基准和课程。",
+      "tech_highlights": [
+        "按论文、工具与代码、提示管理/测试、LLM 评估等主题组织",
+        "覆盖提示优化、压缩、推理、上下文学习、Agentic Prompting、多模态与提示注入安全等分类",
+        "提供入门学习路径及 DAIR.AI、OpenAI、Anthropic 等指南链接"
+      ],
+      "relevance_score": 7,
+      "reason": "资源覆盖广、分类清晰，适合作为 Prompt/Context Engineering 的检索入口；本身是资料集合而非可运行软件，需按主题进一步筛选。",
+      "suggested_tags": [
+        "prompt-engineering",
+        "context-engineering",
+        "llm",
+        "awesome-list",
+        "gpt"
+      ],
+      "audience": [
+        "developer",
+        "researcher",
+        "prompt-engineer"
+      ],
+      "risks": []
+    },
+    {
+      "summary": "Julia 工具箱，将组合优化算法作为可微层嵌入机器学习流水线，处理无有意义导数的优化器。",
+      "tech_highlights": [
+        "可从混合整数线性规划、图算法等优化 oracle 构造可微层",
+        "支持 Julia 包的稳定版与开发版安装",
+        "引用论文《Learning with Combinatorial Optimization Layers: a Probabilistic Approach》"
+      ],
+      "relevance_score": 6,
+      "reason": "面向组合优化与机器学习结合的研究型工具，功能定位清晰但受众较窄，适合特定结构化学习场景。",
+      "suggested_tags": [
+        "julia",
+        "automatic-differentiation",
+        "combinatorial-optimization",
+        "machine-learning",
+        "structured-learning"
+      ],
+      "audience": [
+        "researcher",
+        "developer"
+      ],
+      "risks": []
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/google/doubleml-pipeline",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "Invalid model JSON reply",
+        "overall_comment": ""
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/manticoresoftware/manticoresearch",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "Invalid model JSON reply",
+        "overall_comment": ""
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/OpenPipe/OpenPipe",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "Invalid model JSON reply",
+        "overall_comment": ""
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/promptslab/Awesome-Prompt-Engineering",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "Invalid model JSON reply",
+        "overall_comment": ""
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/JuliaDecisionFocusedLearning/InferOpt.jl",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "Invalid model JSON reply",
+        "overall_comment": ""
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 0,
+      "total_count": 5,
+      "passed_count": 0
+    }
+  },
+  "errors": []
+}
