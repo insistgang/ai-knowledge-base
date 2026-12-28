@@ -90,6 +90,26 @@ def read_model_routes(provider_name: str | None = None) -> dict[str, str]:
         or os.getenv("LLM_PROVIDER", "deepseek")
     ).strip().lower()
 
+    if provider == "minimax":
+        default_model = (
+            os.getenv("MINIMAX_MODEL", "DeepSeek-Flash").strip()
+            or "DeepSeek-Flash"
+        )
+        return {
+            "normal": (
+                os.getenv("AI_KB_MINIMAX_ANALYSIS_MODEL")
+                or os.getenv("AI_KB_ANALYSIS_MODEL")
+                or default_model
+            ).strip()
+            or default_model,
+            "deep": (
+                os.getenv("AI_KB_MINIMAX_DEEP_ANALYSIS_MODEL")
+                or os.getenv("AI_KB_DEEP_ANALYSIS_MODEL")
+                or default_model
+            ).strip()
+            or default_model,
+        }
+
     if provider == "qwen":
         default_model = os.getenv("QWEN_MODEL", "qwen-plus").strip() or "qwen-plus"
         return {
@@ -960,7 +980,7 @@ def build_parser() -> argparse.ArgumentParser:
     )
     parser.add_argument(
         "--provider",
-        choices=["deepseek", "qwen", "openai"],
+        choices=["deepseek", "qwen", "openai", "minimax"],
         default=None,
         help="LLM provider for analysis (default: from env)",
     )

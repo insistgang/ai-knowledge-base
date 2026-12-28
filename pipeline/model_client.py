@@ -73,6 +73,13 @@ class LLMResponse:
 # entries below use the off-peak rates (peak hours cost 2x). Other providers
 # use a single input rate.
 PRICING: dict[str, dict[str, float]] = {
+    # DeepSeek-Flash served through the MiniMax Token Plan API; priced at the
+    # DeepSeek Flash reference rates so budget estimates stay meaningful.
+    "DeepSeek-Flash": {
+        "input_cache_hit": 0.000003,
+        "input_cache_miss": 0.00015,
+        "output": 0.0006,
+    },
     # DeepSeek-V4.1-Flash-1214 (API name: deepseek-flash).
     "deepseek-flash": {
         "input_cache_hit": 0.000003,
@@ -211,15 +218,30 @@ class OpenAICompatibleProvider(LLMProvider):
             content = reasoning_content
             reasoning_content = ""
         usage_data = data.get("usage", {})
+        prompt_tokens = int(usage_data.get("prompt_tokens", 0) or 0)
+        cache_hit_raw = usage_data.get("prompt_cache_hit_tokens")
+        if cache_hit_raw is None:
+            details = usage_data.get("prompt_tokens_details")
+            cache_hit_raw = (
+                details.get("cached_tokens", 0)
+                if isinstance(details, dict)
+                else 0
+            )
+        prompt_cache_hit = int(cache_hit_raw or 0)
+        cache_miss_raw = usage_data.get("prompt_cache_miss_tokens")
+        if cache_miss_raw is None:
+            prompt_cache_miss = (
+                max(0, prompt_tokens - prompt_cache_hit)
+                if prompt_cache_hit
+                else 0
+            )
+        else:
+            prompt_cache_miss = int(cache_miss_raw or 0)
         usage = Usage(
-            prompt_tokens=int(usage_data.get("prompt_tokens", 0) or 0),
+            prompt_tokens=prompt_tokens,
             completion_tokens=int(usage_data.get("completion_tokens", 0) or 0),
-            prompt_cache_hit_tokens=int(
-                usage_data.get("prompt_cache_hit_tokens", 0) or 0
-            ),
-            prompt_cache_miss_tokens=int(
-                usage_data.get("prompt_cache_miss_tokens", 0) or 0
-            ),
+            prompt_cache_hit_tokens=prompt_cache_hit,
+            prompt_cache_miss_tokens=prompt_cache_miss,
         )
         return LLMResponse(
             content=content,
@@ -252,6 +274,13 @@ PROVIDER_CONFIG: dict[str, dict[str, Any]] = {
         "default_base_url": "https://api.openai.com/v1",
         "default_model": "gpt-4o-mini",
     },
+    "minimax": {
+        "api_key_env": "MINIMAX_API_KEY",
+        "base_url_env": "MINIMAX_BASE_URL",
+        "model_env": "MINIMAX_MODEL",
+        "default_base_url": "https://api.minimax.cn/v1",
+        "default_model": "DeepSeek-Flash",
+    },
 }
 
 RETIRED_DEEPSEEK_MODELS = {"deepseek-chat", "deepseek-reasoner"}
@@ -264,7 +293,7 @@ def create_provider(
     """Create an LLM provider from environment variables.
 
     Args:
-        provider_name: Provider id: `deepseek`, `qwen`, or `openai`.
+        provider_name: Provider id: `deepseek`, `qwen`, `openai`, or `minimax`.
             Defaults to `LLM_PROVIDER`, then `deepseek`.
         model_override: Optional model name for this provider instance.
 

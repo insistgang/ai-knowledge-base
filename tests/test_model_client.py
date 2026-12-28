@@ -188,6 +188,87 @@ class DeepSeekFlashCostTest(unittest.TestCase):
         expected += 500 / 1_000_000 * 0.60
         self.assertAlmostEqual(cost, expected)
 
+    def test_minimax_deepseek_flash_uses_reference_price(self) -> None:
+        usage = Usage(prompt_tokens=1000, completion_tokens=500)
+
+        self.assertAlmostEqual(
+            estimate_cost("DeepSeek-Flash", usage),
+            estimate_cost("deepseek-flash", usage),
+        )
+
+
+class MiniMaxProviderTest(unittest.TestCase):
+    """Verify the MiniMax OpenAI-compatible provider configuration."""
+
+    def test_minimax_provider_defaults(self) -> None:
+        with patch.dict(
+            os.environ,
+            {"MINIMAX_API_KEY": "test-key"},
+            clear=True,
+        ):
+            provider = create_provider("minimax")
+
+        try:
+            self.assertEqual(provider.model, "DeepSeek-Flash")
+            self.assertEqual(provider.base_url, "https://api.minimax.cn/v1")
+            self.assertFalse(provider.supports_thinking)
+        finally:
+            provider.close()
+
+    def test_minimax_request_and_usage_parsing(self) -> None:
+        class MiniMaxStubResponse(StubResponse):
+            """Return a MiniMax-style payload with cached prompt details."""
+
+            def json(self) -> dict[str, Any]:
+                return {
+                    "model": "DeepSeek-Flash",
+                    "choices": [{"message": {"content": '{"ok": true}'}}],
+                    "usage": {
+                        "prompt_tokens": 100,
+                        "prompt_tokens_details": {"cached_tokens": 40},
+                        "completion_tokens": 20,
+                        "total_tokens": 120,
+                    },
+                }
+
+        class MiniMaxRecordingClient(RecordingClient):
+            """Capture one request and return the MiniMax stub payload."""
+
+            def post(self, url: str, json: dict[str, Any], headers: dict[str, str]) -> StubResponse:
+                super().post(url, json, headers)
+                return MiniMaxStubResponse()
+
+        with patch.dict(
+            os.environ,
+            {
+                "MINIMAX_API_KEY": "test-key",
+                "MINIMAX_BASE_URL": "https://api.minimax.cn/v1",
+            },
+            clear=True,
+        ):
+            provider = create_provider("minimax")
+
+        provider.client.close()
+        recording_client = MiniMaxRecordingClient()
+        provider.client = recording_client  # type: ignore[assignment]
+
+        try:
+            response = provider.chat(
+                messages=[{"role": "user", "content": "Return JSON"}],
+                max_tokens=64,
+            )
+        finally:
+            provider.close()
+
+        self.assertEqual(
+            recording_client.url,
+            "https://api.minimax.cn/v1/chat/completions",
+        )
+        self.assertEqual(recording_client.payload["model"], "DeepSeek-Flash")
+        self.assertNotIn("thinking", recording_client.payload)
+        self.assertEqual(response.usage.prompt_cache_hit_tokens, 40)
+        self.assertEqual(response.usage.prompt_cache_miss_tokens, 60)
+
 
 if __name__ == "__main__":
     unittest.main()

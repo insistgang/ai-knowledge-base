@@ -68,6 +68,32 @@ class ModelRoutingTest(unittest.TestCase):
         finally:
             provider.close()
 
+    def test_minimax_route_defaults_to_deepseek_flash(self) -> None:
+        with patch.dict(
+            os.environ,
+            {"LLM_PROVIDER": "minimax", "MINIMAX_MODEL": "DeepSeek-Flash"},
+            clear=True,
+        ):
+            routes = read_model_routes("minimax")
+
+        self.assertEqual(routes["normal"], "DeepSeek-Flash")
+        self.assertEqual(routes["deep"], "DeepSeek-Flash")
+        self.assertEqual(select_analysis_model("normal", routes), "DeepSeek-Flash")
+
+    def test_minimax_routes_can_be_overridden_by_env(self) -> None:
+        with patch.dict(
+            os.environ,
+            {
+                "AI_KB_MINIMAX_ANALYSIS_MODEL": "DeepSeek-Flash",
+                "AI_KB_MINIMAX_DEEP_ANALYSIS_MODEL": "MiniMax-M4",
+            },
+            clear=True,
+        ):
+            routes = read_model_routes("minimax")
+
+        self.assertEqual(routes["normal"], "DeepSeek-Flash")
+        self.assertEqual(routes["deep"], "MiniMax-M4")
+
 
 if __name__ == "__main__":
     unittest.main()

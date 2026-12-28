@@ -27,7 +27,7 @@ class KBState(TypedDict, total=False):
     """Maximum items to collect per source."""
 
     provider: str | None
-    """LLM provider for analysis (``deepseek``, ``qwen``, ``openai``)."""
+    """LLM provider for analysis (``deepseek``, ``qwen``, ``openai``, ``minimax``)."""
 
     analysis_depth: str
     """Analysis tier: ``normal`` or ``deep``."""

@@ -69,7 +69,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--limit", type=int, default=5)
     parser.add_argument(
         "--provider",
-        choices=["deepseek", "qwen", "openai"],
+        choices=["deepseek", "qwen", "openai", "minimax"],
         default=None,
     )
     parser.add_argument(
