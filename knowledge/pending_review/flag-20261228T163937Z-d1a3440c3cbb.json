@@ -1,0 +1,883 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-12-28T16:38:37Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": 6.65,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/KalyanM45/OpenHealth",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 6,
+        "originality": 5,
+        "formatting": 8
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "未说明数据集来源、模型质量或临床验证情况，证据亦未提供"
+        }
+      ],
+      "overall_comment": "摘要忠实反映疾病预测流水线与 LLM 饮食推荐及模块化目录；技术深度受限于证据，医疗质量与验证情况未提及。",
+      "raw": {
+        "name": "KalyanM45/OpenHealth",
+        "url": "https://github.com/KalyanM45/OpenHealth",
+        "summary": "This repository houses machine learning models and pipelines for predicting various diseases, coupled with an integration with a Large Language Model for Diet and Food Recommendation. Each disease prediction task has its dedicated directory structure to maintain organization and modularity.",
+        "stars": 74,
+        "language": "Jupyter Notebook",
+        "topics": [
+          "ai-for-healthcare",
+          "ai-healthcare",
+          "ai-in-healthcare",
+          "diet-recommender",
+          "disease-detection",
+          "disease-prediction",
+          "medical-ai",
+          "mlops-workflow",
+          "multi-disease-prediction"
+        ]
+      },
+      "analysis": {
+        "summary": "OpenHealth 是一个开源医疗 AI 项目，包含多种疾病预测的机器学习模型与流水线，并集成大语言模型提供饮食与食物推荐，各疾病任务按目录模块化组织。",
+        "tech_highlights": [
+          "多疾病预测模型按任务分目录组织，结构模块化",
+          "集成大语言模型实现饮食与食物推荐",
+          "以 Jupyter Notebook 为主要载体，便于实验复现与教学"
+        ],
+        "relevance_score": 6,
+        "reason": "项目定位清晰，覆盖疾病预测与 LLM 饮食推荐，对医疗 AI 学习与原型开发有一定参考价值；但仅凭描述无法确认模型质量、数据集来源、临床验证或部署成熟度，短期直接应用价值有限。",
+        "suggested_tags": [
+          "healthcare-ai",
+          "disease-prediction",
+          "llm",
+          "jupyter-notebook",
+          "ml-pipeline"
+        ],
+        "audience": [
+          "developer",
+          "researcher",
+          "student"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "source": "github",
+      "source_index": 7,
+      "alignment_valid": true,
+      "weighted_total": 5.85,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/yaojingang/yao-open-prompts",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 4,
+        "relevance": 6,
+        "originality": 4,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "tech_highlights",
+          "note": "“以 Python 项目形式组织”“GEO 相关方向”仅由语言和标签推断，证据未说明具体实现"
+        },
+        {
+          "field": "summary",
+          "note": "“以 Python 项目形式组织”在 evidence 中无直接依据"
+        }
+      ],
+      "overall_comment": "摘要准确反映双语提示词库定位；但证据仅含描述与标签，Python 组织形式、GEO 方向等细节缺乏直接支撑，技术深度有限。",
+      "raw": {
+        "name": "yaojingang/yao-open-prompts",
+        "url": "https://github.com/yaojingang/yao-open-prompts",
+        "summary": "Practical bilingual AI prompt library for prompt engineering, work, learning, content, marketing, and everyday use.",
+        "stars": 3019,
+        "language": "Python",
+        "topics": [
+          "ai",
+          "chinese-prompts",
+          "geo",
+          "prompt-engineering",
+          "prompts"
+        ]
+      },
+      "analysis": {
+        "summary": "一个中英双语 AI 提示词库，覆盖提示工程、工作、学习、内容创作、营销与日常场景，以 Python 项目形式组织。",
+        "tech_highlights": [
+          "中英双语提示词集合，覆盖多类实用场景",
+          "以 Python 项目形式组织，便于检索与复用",
+          "主题涉及提示工程与 GEO 相关方向"
+        ],
+        "relevance_score": 5,
+        "reason": "属于提示词资源集合而非技术框架，对提示工程实践有一定参考价值，但缺乏可验证的工程实现或创新机制，短期技术价值有限。",
+        "suggested_tags": [
+          "prompt-engineering",
+          "prompts",
+          "bilingual",
+          "ai-tools"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "source": "github",
+      "source_index": 8,
+      "alignment_valid": true,
+      "weighted_total": 5.5,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/id774/finance",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 4,
+        "relevance": 5,
+        "originality": 4,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "tech_highlights",
+          "note": "“便于扩展”等评价性表述无证据支持"
+        },
+        {
+          "field": "formatting",
+          "note": "topics 为空，标签与受众缺乏来源依据"
+        }
+      ],
+      "overall_comment": "摘要忠实于来源描述，但证据极少（无 topics、无细节），技术亮点多为对描述的复述，AI/LLM 相关性弱。",
+      "raw": {
+        "name": "id774/finance",
+        "url": "https://github.com/id774/finance",
+        "summary": "A financial market analysis pipeline with technical indicators, machine learning, and charts.",
+        "stars": 71,
+        "language": "Python",
+        "topics": []
+      },
+      "analysis": {
+        "summary": "Python 金融市场分析流水线，集成技术指标、机器学习与图表生成，用于行情数据处理与分析。",
+        "tech_highlights": [
+          "技术指标计算与机器学习结合的分析流水线",
+          "内置图表可视化输出",
+          "Python 实现，便于扩展"
+        ],
+        "relevance_score": 5,
+        "reason": "定位清晰但仅凭描述无法确认代码质量、数据源与模型细节；属于常见金融分析工具，短期参考价值有限。",
+        "suggested_tags": [
+          "python",
+          "finance",
+          "machine-learning",
+          "technical-analysis",
+          "data-visualization"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "source": "github",
+      "source_index": 9,
+      "alignment_valid": true,
+      "weighted_total": 6.25,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/alibaba/AliSQL",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 5,
+        "relevance": 6,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "tech_highlights",
+          "note": "“面向阿里业务场景”“数据库内核改造实践”为推断，evidence 未提供具体特性或活跃度数据"
+        }
+      ],
+      "overall_comment": "摘要准确复述了 MySQL 分支与标签信息；但 DuckDB、向量能力仅来自 topics，缺少可核实特性细节，技术深度受限。",
+      "raw": {
+        "name": "alibaba/AliSQL",
+        "url": "https://github.com/alibaba/AliSQL",
+        "summary": "AliSQL is a MySQL branch originated from Alibaba Group. Fetch document from Release Notes at bottom.",
+        "stars": 5995,
+        "language": "C++",
+        "topics": [
+          "alisql",
+          "database",
+          "duckdb",
+          "mysql",
+          "vector"
+        ]
+      },
+      "analysis": {
+        "summary": "AliSQL 是阿里巴巴基于 MySQL 分支开发的数据库，使用 C++ 实现，主题涉及 MySQL、DuckDB 与向量能力。",
+        "tech_highlights": [
+          "基于 MySQL 的数据库分支，面向阿里业务场景",
+          "主题标签显示涉及 DuckDB 与向量（vector）相关能力",
+          "C++ 实现，可参考其数据库内核改造实践"
+        ],
+        "relevance_score": 6,
+        "reason": "作为 MySQL 分支，对数据库内核与向量化方向有参考价值；但给定信息仅有描述与标签，缺少可核实的特性细节与活跃度数据，短期直接帮助有限。",
+        "suggested_tags": [
+          "mysql",
+          "database",
+          "cpp",
+          "vector-search",
+          "duckdb"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.5,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/synsense/rockpool",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 7,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [],
+          "overall_comment": "摘要准确概括了 SNN 库的定位、双框架训练与硬件部署特性，技术细节与证据一致；属细分领域，通用价值有限。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 7.4,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/HelixDB/helix-db",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 7,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "“面向 RAG 与 AI 应用场景”为推断，证据仅含 ai 主题标签，未明确提及 RAG"
+            }
+          ],
+          "overall_comment": "摘要准确反映图数据库、向量与全文检索融合及 Rust/对象存储特性；RAG 场景关联合理，但成熟度判断属推测。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 7.6,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/InternScience/GraphGen",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "Llama-Factory、Xtuner 集成及 Qwen 覆盖未在 evidence 中出现，属未证实细节"
+            }
+          ],
+          "overall_comment": "摘要与证据吻合，知识图谱驱动合成数据与 SFT 关联清晰；Llama-Factory/Xtuner 集成及 Qwen 覆盖超出证据范围。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 7.2,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/Codium-ai/AlphaCodium",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "“多阶段迭代流程”等具体机制描述超出 evidence 提供的摘要信息"
+            }
+          ],
+          "overall_comment": "摘要准确说明论文官方实现与流程工程方向；多阶段迭代流程等细节为合理推断但证据未直接支持。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 6.65,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/KalyanM45/OpenHealth",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 6,
+            "originality": 5,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未说明数据集来源、模型质量或临床验证情况，证据亦未提供"
+            }
+          ],
+          "overall_comment": "摘要忠实反映疾病预测流水线与 LLM 饮食推荐及模块化目录；技术深度受限于证据，医疗质量与验证情况未提及。"
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": 7.7,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/apache/pinot",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "tech_highlights",
+              "note": "Kafka 流式接入、RAG 场景等细节未在 evidence 中直接出现，属于推断性补充"
+            }
+          ],
+          "overall_comment": "摘要准确概括了 Pinot 的定位与能力，技术亮点与证据基本一致；但流式接入、RAG 等细节属于合理推断，证据未直接给出。"
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": 7.55,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/curiousily/AI-Bootcamp",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 5,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "tech_highlights",
+              "note": "“完整学习路径”“边学边运行”等表述超出 evidence 直接支持范围"
+            }
+          ],
+          "overall_comment": "摘要与来源描述高度一致，覆盖工具链清晰；作为教程合集创新性有限，技术深度受限于仅有描述信息。"
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": 5.85,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/yaojingang/yao-open-prompts",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 4,
+            "relevance": 6,
+            "originality": 4,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "tech_highlights",
+              "note": "“以 Python 项目形式组织”“GEO 相关方向”仅由语言和标签推断，证据未说明具体实现"
+            },
+            {
+              "field": "summary",
+              "note": "“以 Python 项目形式组织”在 evidence 中无直接依据"
+            }
+          ],
+          "overall_comment": "摘要准确反映双语提示词库定位；但证据仅含描述与标签，Python 组织形式、GEO 方向等细节缺乏直接支撑，技术深度有限。"
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": 5.5,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/id774/finance",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 4,
+            "relevance": 5,
+            "originality": 4,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "tech_highlights",
+              "note": "“便于扩展”等评价性表述无证据支持"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 为空，标签与受众缺乏来源依据"
+            }
+          ],
+          "overall_comment": "摘要忠实于来源描述，但证据极少（无 topics、无细节），技术亮点多为对描述的复述，AI/LLM 相关性弱。"
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": 6.25,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/alibaba/AliSQL",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 5,
+            "relevance": 6,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "tech_highlights",
+              "note": "“面向阿里业务场景”“数据库内核改造实践”为推断，evidence 未提供具体特性或活跃度数据"
+            }
+          ],
+          "overall_comment": "摘要准确复述了 MySQL 分支与标签信息；但 DuckDB、向量能力仅来自 topics，缺少可核实特性细节，技术深度受限。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 10,
+        "total_count": 10,
+        "passed_count": 6
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-12-28.json",
+    "knowledge/articles/2026-12-28-github-trending-synsense-rockpool.json",
+    "knowledge/articles/2026-12-28-github-trending-helixdb-helix-db.json",
+    "knowledge/articles/2026-12-28-github-trending-internscience-graphgen.json",
+    "knowledge/articles/2026-12-28-github-trending-codium-ai-alphacodium.json",
+    "knowledge/articles/2026-12-28-github-trending-apache-pinot.json",
+    "knowledge/articles/2026-12-28-github-trending-curiousily-ai-bootcamp.json",
+    "knowledge/metrics/cost-2026-12-28.json"
+  ],
+  "flagged_at": "2026-12-28T16:39:37Z",
+  "iteration": 1,
+  "analyses_count": 4,
+  "analyses": [
+    {
+      "summary": "OpenHealth 是一个开源医疗 AI 项目，包含多种疾病预测的机器学习模型与流水线，并集成大语言模型提供饮食与食物推荐，各疾病任务按目录模块化组织。",
+      "tech_highlights": [
+        "多疾病预测模型按任务分目录组织，结构模块化",
+        "集成大语言模型实现饮食与食物推荐",
+        "以 Jupyter Notebook 为主要载体，便于实验复现与教学"
+      ],
+      "relevance_score": 6,
+      "reason": "项目定位清晰，覆盖疾病预测与 LLM 饮食推荐，对医疗 AI 学习与原型开发有一定参考价值；但仅凭描述无法确认模型质量、数据集来源、临床验证或部署成熟度，短期直接应用价值有限。",
+      "suggested_tags": [
+        "healthcare-ai",
+        "disease-prediction",
+        "llm",
+        "jupyter-notebook",
+        "ml-pipeline"
+      ],
+      "audience": [
+        "developer",
+        "researcher",
+        "student"
+      ]
+    },
+    {
+      "summary": "一个中英双语 AI 提示词库，覆盖提示工程、工作、学习、内容创作、营销与日常场景，以 Python 项目形式组织。",
+      "tech_highlights": [
+        "中英双语提示词集合，覆盖多类实用场景",
+        "以 Python 项目形式组织，便于检索与复用",
+        "主题涉及提示工程与 GEO 相关方向"
+      ],
+      "relevance_score": 5,
+      "reason": "属于提示词资源集合而非技术框架，对提示工程实践有一定参考价值，但缺乏可验证的工程实现或创新机制，短期技术价值有限。",
+      "suggested_tags": [
+        "prompt-engineering",
+        "prompts",
+        "bilingual",
+        "ai-tools"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "Python 金融市场分析流水线，集成技术指标、机器学习与图表生成，用于行情数据处理与分析。",
+      "tech_highlights": [
+        "技术指标计算与机器学习结合的分析流水线",
+        "内置图表可视化输出",
+        "Python 实现，便于扩展"
+      ],
+      "relevance_score": 5,
+      "reason": "定位清晰但仅凭描述无法确认代码质量、数据源与模型细节；属于常见金融分析工具，短期参考价值有限。",
+      "suggested_tags": [
+        "python",
+        "finance",
+        "machine-learning",
+        "technical-analysis",
+        "data-visualization"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "AliSQL 是阿里巴巴基于 MySQL 分支开发的数据库，使用 C++ 实现，主题涉及 MySQL、DuckDB 与向量能力。",
+      "tech_highlights": [
+        "基于 MySQL 的数据库分支，面向阿里业务场景",
+        "主题标签显示涉及 DuckDB 与向量（vector）相关能力",
+        "C++ 实现，可参考其数据库内核改造实践"
+      ],
+      "relevance_score": 6,
+      "reason": "作为 MySQL 分支，对数据库内核与向量化方向有参考价值；但给定信息仅有描述与标签，缺少可核实的特性细节与活跃度数据，短期直接帮助有限。",
+      "suggested_tags": [
+        "mysql",
+        "database",
+        "cpp",
+        "vector-search",
+        "duckdb"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.5,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/synsense/rockpool",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 7,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [],
+        "overall_comment": "摘要准确概括了 SNN 库的定位、双框架训练与硬件部署特性，技术细节与证据一致；属细分领域，通用价值有限。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 7.4,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/HelixDB/helix-db",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 7,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "“面向 RAG 与 AI 应用场景”为推断，证据仅含 ai 主题标签，未明确提及 RAG"
+          }
+        ],
+        "overall_comment": "摘要准确反映图数据库、向量与全文检索融合及 Rust/对象存储特性；RAG 场景关联合理，但成熟度判断属推测。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 7.6,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/InternScience/GraphGen",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "Llama-Factory、Xtuner 集成及 Qwen 覆盖未在 evidence 中出现，属未证实细节"
+          }
+        ],
+        "overall_comment": "摘要与证据吻合，知识图谱驱动合成数据与 SFT 关联清晰；Llama-Factory/Xtuner 集成及 Qwen 覆盖超出证据范围。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 7.2,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/Codium-ai/AlphaCodium",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "“多阶段迭代流程”等具体机制描述超出 evidence 提供的摘要信息"
+          }
+        ],
+        "overall_comment": "摘要准确说明论文官方实现与流程工程方向；多阶段迭代流程等细节为合理推断但证据未直接支持。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 6.65,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/KalyanM45/OpenHealth",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 6,
+          "originality": 5,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未说明数据集来源、模型质量或临床验证情况，证据亦未提供"
+          }
+        ],
+        "overall_comment": "摘要忠实反映疾病预测流水线与 LLM 饮食推荐及模块化目录；技术深度受限于证据，医疗质量与验证情况未提及。"
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": 7.7,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/apache/pinot",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "tech_highlights",
+            "note": "Kafka 流式接入、RAG 场景等细节未在 evidence 中直接出现，属于推断性补充"
+          }
+        ],
+        "overall_comment": "摘要准确概括了 Pinot 的定位与能力，技术亮点与证据基本一致；但流式接入、RAG 等细节属于合理推断，证据未直接给出。"
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": 7.55,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/curiousily/AI-Bootcamp",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 5,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "tech_highlights",
+            "note": "“完整学习路径”“边学边运行”等表述超出 evidence 直接支持范围"
+          }
+        ],
+        "overall_comment": "摘要与来源描述高度一致，覆盖工具链清晰；作为教程合集创新性有限，技术深度受限于仅有描述信息。"
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": 5.85,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/yaojingang/yao-open-prompts",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 4,
+          "relevance": 6,
+          "originality": 4,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "tech_highlights",
+            "note": "“以 Python 项目形式组织”“GEO 相关方向”仅由语言和标签推断，证据未说明具体实现"
+          },
+          {
+            "field": "summary",
+            "note": "“以 Python 项目形式组织”在 evidence 中无直接依据"
+          }
+        ],
+        "overall_comment": "摘要准确反映双语提示词库定位；但证据仅含描述与标签，Python 组织形式、GEO 方向等细节缺乏直接支撑，技术深度有限。"
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": 5.5,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/id774/finance",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 4,
+          "relevance": 5,
+          "originality": 4,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "tech_highlights",
+            "note": "“便于扩展”等评价性表述无证据支持"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 为空，标签与受众缺乏来源依据"
+          }
+        ],
+        "overall_comment": "摘要忠实于来源描述，但证据极少（无 topics、无细节），技术亮点多为对描述的复述，AI/LLM 相关性弱。"
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": 6.25,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/alibaba/AliSQL",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 5,
+          "relevance": 6,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "tech_highlights",
+            "note": "“面向阿里业务场景”“数据库内核改造实践”为推断，evidence 未提供具体特性或活跃度数据"
+          }
+        ],
+        "overall_comment": "摘要准确复述了 MySQL 分支与标签信息；但 DuckDB、向量能力仅来自 topics，缺少可核实特性细节，技术深度受限。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 10,
+      "total_count": 10,
+      "passed_count": 6
+    }
+  },
+  "errors": []
+}

@@ -1,111 +1,177 @@
 {
   "date": "2026-12-28",
-  "generated_at": "2026-12-28T16:31:15Z",
+  "generated_at": "2026-12-28T16:38:37Z",
   "budget": {
     "budget_usd": 0.13,
-    "current_cost_usd": 0.00183357,
-    "remaining_usd": 0.12816643,
+    "current_cost_usd": 0.00257366,
+    "remaining_usd": 0.12742634,
     "exceeded": false
   },
   "runs": [
     {
-      "calls": 5,
-      "prompt_tokens": 3043,
-      "completion_tokens": 1027,
-      "prompt_cache_hit_tokens": 640,
-      "prompt_cache_miss_tokens": 2403,
-      "total_tokens": 4070,
-      "estimated_cost_usd": 0.00097857,
+      "calls": 10,
+      "prompt_tokens": 3339,
+      "completion_tokens": 1943,
+      "prompt_cache_hit_tokens": 1280,
+      "prompt_cache_miss_tokens": 2059,
+      "total_tokens": 5282,
+      "estimated_cost_usd": 0.00147849,
       "source": "github",
       "model": "DeepSeek-Flash"
     },
     {
-      "calls": 1,
-      "prompt_tokens": 2928,
-      "completion_tokens": 693,
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 0,
-      "total_tokens": 3621,
-      "estimated_cost_usd": 0.000855,
+      "calls": 2,
+      "prompt_tokens": 3200,
+      "completion_tokens": 1088,
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 2944,
+      "total_tokens": 4288,
+      "estimated_cost_usd": 0.00109517,
       "source": "workflow",
       "model": "DeepSeek-Flash"
     }
   ],
   "total": {
-    "calls": 6,
-    "prompt_tokens": 5971,
-    "completion_tokens": 1720,
-    "prompt_cache_hit_tokens": 640,
-    "prompt_cache_miss_tokens": 2403,
-    "total_tokens": 7691,
-    "estimated_cost_usd": 0.00183357
+    "calls": 12,
+    "prompt_tokens": 6539,
+    "completion_tokens": 3031,
+    "prompt_cache_hit_tokens": 1536,
+    "prompt_cache_miss_tokens": 5003,
+    "total_tokens": 9570,
+    "estimated_cost_usd": 0.00257366
   },
   "calls": [
     {
       "source": "github",
-      "item_name": "ivanovitchm/aiengineering",
+      "item_name": "synsense/rockpool",
       "model": "DeepSeek-Flash",
-      "prompt_tokens": 570,
-      "completion_tokens": 211,
+      "prompt_tokens": 316,
+      "completion_tokens": 173,
       "prompt_cache_hit_tokens": 128,
-      "prompt_cache_miss_tokens": 442,
-      "total_tokens": 781,
-      "estimated_cost_usd": 0.00019328
+      "prompt_cache_miss_tokens": 188,
+      "total_tokens": 489,
+      "estimated_cost_usd": 0.00013238
     },
     {
       "source": "github",
-      "item_name": "oceanbase/oceanbase",
+      "item_name": "HelixDB/helix-db",
       "model": "DeepSeek-Flash",
-      "prompt_tokens": 686,
-      "completion_tokens": 252,
+      "prompt_tokens": 353,
+      "completion_tokens": 199,
       "prompt_cache_hit_tokens": 128,
-      "prompt_cache_miss_tokens": 558,
-      "total_tokens": 938,
-      "estimated_cost_usd": 0.00023528
+      "prompt_cache_miss_tokens": 225,
+      "total_tokens": 552,
+      "estimated_cost_usd": 0.00015353
     },
     {
       "source": "github",
-      "item_name": "stochasticai/xTuring",
+      "item_name": "InternScience/GraphGen",
       "model": "DeepSeek-Flash",
-      "prompt_tokens": 750,
-      "completion_tokens": 210,
+      "prompt_tokens": 354,
+      "completion_tokens": 194,
       "prompt_cache_hit_tokens": 128,
-      "prompt_cache_miss_tokens": 622,
-      "total_tokens": 960,
-      "estimated_cost_usd": 0.00021968
+      "prompt_cache_miss_tokens": 226,
+      "total_tokens": 548,
+      "estimated_cost_usd": 0.00015068
     },
     {
       "source": "github",
-      "item_name": "thinkingjimmy/Learning-Prompt",
+      "item_name": "Codium-ai/AlphaCodium",
       "model": "DeepSeek-Flash",
-      "prompt_tokens": 586,
-      "completion_tokens": 163,
+      "prompt_tokens": 319,
+      "completion_tokens": 212,
       "prompt_cache_hit_tokens": 128,
-      "prompt_cache_miss_tokens": 458,
-      "total_tokens": 749,
-      "estimated_cost_usd": 0.00016688
+      "prompt_cache_miss_tokens": 191,
+      "total_tokens": 531,
+      "estimated_cost_usd": 0.00015623
     },
     {
       "source": "github",
-      "item_name": "datasifaw/dataiku-projet-bancaire-analytics",
+      "item_name": "KalyanM45/OpenHealth",
       "model": "DeepSeek-Flash",
-      "prompt_tokens": 451,
-      "completion_tokens": 191,
+      "prompt_tokens": 369,
+      "completion_tokens": 220,
       "prompt_cache_hit_tokens": 128,
-      "prompt_cache_miss_tokens": 323,
-      "total_tokens": 642,
-      "estimated_cost_usd": 0.00016343
+      "prompt_cache_miss_tokens": 241,
+      "total_tokens": 589,
+      "estimated_cost_usd": 0.00016853
+    },
+    {
+      "source": "github",
+      "item_name": "apache/pinot",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 336,
+      "completion_tokens": 216,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 208,
+      "total_tokens": 552,
+      "estimated_cost_usd": 0.00016118
+    },
+    {
+      "source": "github",
+      "item_name": "curiousily/AI-Bootcamp",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 397,
+      "completion_tokens": 255,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 269,
+      "total_tokens": 652,
+      "estimated_cost_usd": 0.00019373
+    },
+    {
+      "source": "github",
+      "item_name": "yaojingang/yao-open-prompts",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 316,
+      "completion_tokens": 165,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 188,
+      "total_tokens": 481,
+      "estimated_cost_usd": 0.00012758
+    },
+    {
+      "source": "github",
+      "item_name": "id774/finance",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 278,
+      "completion_tokens": 136,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 150,
+      "total_tokens": 414,
+      "estimated_cost_usd": 0.00010448
+    },
+    {
+      "source": "github",
+      "item_name": "alibaba/AliSQL",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 301,
+      "completion_tokens": 173,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 173,
+      "total_tokens": 474,
+      "estimated_cost_usd": 0.00013013
     },
     {
       "source": "workflow",
       "item_name": "review",
       "model": "DeepSeek-Flash",
-      "prompt_tokens": 2928,
-      "completion_tokens": 693,
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 0,
-      "total_tokens": 3621,
-      "estimated_cost_usd": 0.000855
+      "prompt_tokens": 1636,
+      "completion_tokens": 497,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1508,
+      "total_tokens": 2133,
+      "estimated_cost_usd": 0.00052478
+    },
+    {
+      "source": "workflow",
+      "item_name": "review",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 1564,
+      "completion_tokens": 591,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1436,
+      "total_tokens": 2155,
+      "estimated_cost_usd": 0.00057038
     }
   ]
 }

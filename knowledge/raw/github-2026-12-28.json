@@ -1,112 +1,180 @@
 {
   "source": "github",
-  "collected_at": "2026-12-28T16:31:15Z",
+  "collected_at": "2026-12-28T16:38:37Z",
   "items": [
     {
-      "name": "ivanovitchm/aiengineering",
-      "url": "https://github.com/ivanovitchm/aiengineering",
-      "summary": "Repository for DCA0305, an undergraduate course about Machine Learning Workflows and Pipelines",
-      "stars": 110,
-      "language": "Jupyter Notebook",
-      "topics": [],
-      "readme_excerpt": "Federal University of Rio Grande do Norte\nTechnology Center\nDepartment of Computer Engineering and Automation\nRepository for the Machine Learning-Based Systems Design course, offered as an elective in the Computer Engineering undergraduate program at UFRN.\n📚 References\nTitle & Authors Date Link\nMuhammad Asad and Iqbal Khan NLP with Hugging Face Transformers: Practical Applications using Language Models May, 2025 :books: Link\nChip Huyen AI Engineering: Building Applications with Foundation Models Jan, 2025 :books: Link\nPaul Lusztin and Maxime Labonne LLM Engineer's Handbook Oct, 2024 :books: Link\nJay Alammar and Maarten Grootendorst Hands-On Large Language Models: Language Understanding and Generation Sep, 2024 :books: Link\nChip Huyen Designing Machine Learning Systems: An Iterative Process for Production-Ready Applications May, 2022 :books: Link\nDaniel Voigt Godoy Deep Learning with PyTorch Step-by-Step: A Beginner’s Guide Feb, 2022 :books: Link\nLessons\nWeek 01\nGitHub Education Pro: Get access to the GitHub Education Pro pack by visiting GitHub Education\n📖 Learning Resources\nGitHub Learning Game: Check out the interactive Git learning game at GitHub Learning Game\nMichael A. Lones."
-    },
-    {
-      "name": "oceanbase/oceanbase",
-      "url": "https://github.com/oceanbase/oceanbase",
-      "summary": "OceanBase is the unified distributed database for the AI era — open-source, multi-model, one engine for your most demanding workloads.",
-      "stars": 10498,
-      "language": "C++",
-      "topics": [
-        "analytics",
-        "cloud-native",
-        "database",
-        "distributed-database",
-        "fulltext",
-        "fulltext-search",
-        "fulltext-support",
-        "hacktoberfest",
-        "htap",
-        "mysql",
-        "mysql-compatibility",
-        "oceanbase",
-        "olap",
-        "oltp",
-        "paxos",
-        "scalable",
-        "vector",
-        "vector-database",
-        "vector-search",
-        "vectors"
-      ],
-      "readme_excerpt": "<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\nEnglish 中文版\nOceanBase Database is a distributed relational database. It is developed entirely by Ant Group. The OceanBase Database is built on a common server cluster. Based on the Paxos protocol and its distributed structure, the OceanBase Database provides high availability and linear scalability. The OceanBase Database is not dependent on specific hardware architectures.\nKey features\nTransparent Scalability : 1,500 nodes, PB data and a trillion rows of records in one cluster.\nUltra-fast Performance : TPC-C 707 million tmpC and TPC-H 15.26 million QphH @30000GB.\nCost Efficiency : saves 70%–90% of storage costs.\nReal-time Analytics : supports HTAP without additional cost.\nContinuous Availability : RPO = 0(zero data loss) and RTO < 8s(recovery time)\nMySQL Compatible : easily migrated from MySQL database.\nSee also key features for more details.\nQuick start\nSee also Quick experience or Quick Start (Simplified Chinese) for more details.\n🔥 Start with all-in-one\nYou can quickly deploy a stand-alone OceanBase Database to experience with the following commands:\nNote : Linux Only\n🐳 Start with docker\nN"
-    },
-    {
-      "name": "stochasticai/xTuring",
-      "url": "https://github.com/stochasticai/xTuring",
-      "summary": "Build, personalize and control your own LLMs. From data pre-processing to fine-tuning, xTuring provides an easy way to personalize open-source LLMs. Join our discord community: https://discord.gg/TgHXuSJEk6",
-      "stars": 2682,
+      "name": "synsense/rockpool",
+      "url": "https://github.com/synsense/rockpool",
+      "summary": "A machine learning library for spiking neural networks. Supports training with both torch and jax pipelines, and deployment to neuromorphic hardware.",
+      "stars": 94,
       "language": "Python",
       "topics": [
-        "adapter",
-        "deep-learning",
-        "fine-tuning",
-        "finetuning",
-        "gen-ai",
-        "generative-ai",
-        "gpt-2",
-        "gpt-j",
-        "language-model",
-        "llama",
-        "llm",
-        "lora",
-        "mistral",
-        "mixed-precision",
-        "peft",
-        "quantization"
-      ],
-      "readme_excerpt": "Fine‑tune, evaluate, and run private, personalized LLMs\n<a href=\"\n<a href=\"\n<a href=\"\nxTuring makes it simple, fast, and cost‑efficient to fine‑tune open‑source LLMs (e.g., GPT‑OSS, LLaMA/LLaMA 2, Qwen3, MiniMax M2, GPT‑J, GPT‑2, DistilGPT‑2, Mamba) on your own data — locally or in your private cloud.\nWhy xTuring:\nSimple API for data prep, training, and inference\nPrivate by default: run locally or in your VPC\nEfficient: LoRA and low‑precision (INT8/INT4) to cut costs\nScales from CPU/laptop to multi‑GPU easily\nEvaluate models with built‑in metrics (e.g., perplexity)\n⚙️ Installation\nNote: xTuring requires transformers>=4.36.0 . Do not upgrade to transformers 5.x yet — 5.x drops the load in 8bit / load in 4bit loading kwargs that the INT8/INT4 engines rely on, and nothing currently shipped needs 5.x.\nQwen3-Omni support (which requires transformers>=5.0.0 ) is not released yet — see #318.\nDevelopment Installation\nIf you want to contribute to xTuring or run from source:\n🚀 Quickstart\nRun a small, CPU‑friendly example first:\nWant bigger models and reasoning controls? Try GPT‑OSS variants (requires significant resources):\nYou can find the data folder here.\n🌟 What's new?\nHighlights from rec"
-    },
-    {
-      "name": "thinkingjimmy/Learning-Prompt",
-      "url": "https://github.com/thinkingjimmy/Learning-Prompt",
-      "summary": "Free prompt engineering online course. ChatGPT and Midjourney tutorials are now included!",
-      "stars": 5301,
-      "language": "CSS",
-      "topics": [
-        "prompt",
-        "prompt-engineering",
-        "prompt-toolkit"
-      ],
-      "readme_excerpt": "👋 Welcome to Learning Prompt\nFree Prompt Engineering Online Course\nChatGPT and Midjourney tutorials are now included!\n<a href=\"\n😎 About this tutorial\nThis tutorial has three parts. The content covers my journey of learning Prompt Engineering, summarizing some of the experiences and methods. If you are learning Prompt Engineering, I hope this tutorial can help.\n1. AI 101: An AI tutorial for everyone. Still working hard on it. Stay tuned.\n2. ChatGPT Tutorial: From basics to advanced, from a user's perspective, this teaches you how to use ChatGPT and how to use it even better.\n3. Midjourney Tutorial: Through various examples, this teaches you how to use Midjourney. Even as a beginner, after reading this, you'll be able to quickly get started.\nWhat this is not:\nThis is not a prompt collection. If you're expecting to find prompts to use directly, I'd recommend Googling instead. This focuses more on teaching methods and explaining why they work.\nThis is not meant as an authoritative guide. In this field, I'm also a student.\nHow to read?\nThanks for opening this tutorial. When reading it, I suggest:\n1. Lower expectations: I'm no expert. I'm learning too, just a few steps ahead of you. Ther"
-    },
-    {
-      "name": "datasifaw/dataiku-projet-bancaire-analytics",
-      "url": "https://github.com/datasifaw/dataiku-projet-bancaire-analytics",
-      "summary": "End-to-end Banking Analytics with Dataiku | Data Preparation, Machine Learning, Customer Scoring & Automated Pipelines",
-      "stars": 104,
-      "language": "unknown",
-      "topics": [
-        "banking-analytics",
-        "data",
-        "data-analysis",
-        "data-analytics",
-        "data-engineering",
-        "data-engineering-project",
-        "data-science",
-        "data-science-competition",
-        "data-science-portfolio",
-        "data-science-projects",
-        "data-structures",
-        "data-visualization",
-        "database",
-        "dataiku",
-        "dataset",
+        "deployment",
+        "jax",
         "machine-learning",
-        "machine-learning-algorithms",
-        "machine-learning-models"
-      ],
-      "readme_excerpt": "Dataiku-projet-bancaire-analytics\nAméliorations du projet\nDocumentation du projet bancaire Dataiku\nÉvolution du projet\nAmélioration de la documentation du projet\nDataiku pour l'analyse bancaire\nVersion 1"
+        "neuromorphic",
+        "pytorch",
+        "snn"
+      ]
+    },
+    {
+      "name": "HelixDB/helix-db",
+      "url": "https://github.com/HelixDB/helix-db",
+      "summary": "HelixDB is an OLTP graph database with native vector and full-text search built in Rust on Object Storage.",
+      "stars": 6413,
+      "language": "Rust",
+      "topics": [
+        "ai",
+        "cli",
+        "database",
+        "databases",
+        "graph-database",
+        "helix",
+        "helixdb",
+        "rag",
+        "rust",
+        "rust-crate",
+        "rust-lang",
+        "vector",
+        "vector-database",
+        "vector-db",
+        "vectorsearch"
+      ]
+    },
+    {
+      "name": "InternScience/GraphGen",
+      "url": "https://github.com/InternScience/GraphGen",
+      "summary": "GraphGen: Enhancing Supervised Fine-Tuning for LLMs with Knowledge-Driven Synthetic Data Generation",
+      "stars": 1244,
+      "language": "Python",
+      "topics": [
+        "ai4science",
+        "data-generation",
+        "data-synthesis",
+        "graphgen",
+        "knowledge-graph",
+        "llama-factory",
+        "llm",
+        "llm-training",
+        "pretrain",
+        "pretraining",
+        "qa",
+        "question-answering",
+        "qwen",
+        "sft",
+        "sft-data",
+        "xtuner"
+      ]
+    },
+    {
+      "name": "Codium-ai/AlphaCodium",
+      "url": "https://github.com/Codium-ai/AlphaCodium",
+      "summary": "Official implementation for the paper: \"Code Generation with AlphaCodium: From Prompt Engineering to Flow Engineering\"\"",
+      "stars": 3969,
+      "language": "Python",
+      "topics": [
+        "broader-impacts",
+        "code-generation",
+        "flow-engineering",
+        "paper-implementations",
+        "state-of-the-art"
+      ]
+    },
+    {
+      "name": "KalyanM45/OpenHealth",
+      "url": "https://github.com/KalyanM45/OpenHealth",
+      "summary": "This repository houses machine learning models and pipelines for predicting various diseases, coupled with an integration with a Large Language Model for Diet and Food Recommendation. Each disease prediction task has its dedicated directory structure to maintain organization and modularity.",
+      "stars": 74,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "ai-for-healthcare",
+        "ai-healthcare",
+        "ai-in-healthcare",
+        "diet-recommender",
+        "disease-detection",
+        "disease-prediction",
+        "medical-ai",
+        "mlops-workflow",
+        "multi-disease-prediction"
+      ]
+    },
+    {
+      "name": "apache/pinot",
+      "url": "https://github.com/apache/pinot",
+      "summary": "Apache Pinot: a real-time analytics database for low-latency SQL and vector search, serving user-facing and agent-facing applications",
+      "stars": 6190,
+      "language": "Java",
+      "topics": [
+        "ai-agents",
+        "analytics",
+        "database",
+        "distributed-database",
+        "java",
+        "kafka",
+        "olap",
+        "real-time-analytics",
+        "sql",
+        "vector-database",
+        "vector-search"
+      ]
+    },
+    {
+      "name": "curiousily/AI-Bootcamp",
+      "url": "https://github.com/curiousily/AI-Bootcamp",
+      "summary": "Self-paced bootcamp on Generative AI. Tutorials on ML fundamentals, Ollama, LLMs, RAGs, LangChain, LangGraph, Fine-tuning, DSPy & AI Agents (CrewAI), (Using ChatGPT, gpt-oss, Claude, Qwen, Gemma, Llama, Gemini)",
+      "stars": 960,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "ai-agents",
+        "artificial-intelligence",
+        "chatgpt",
+        "crewai",
+        "langchain",
+        "langgraph",
+        "large-language-models",
+        "llama",
+        "machine-learning",
+        "ollama",
+        "ollama-python",
+        "prompt-engineering",
+        "rag"
+      ]
+    },
+    {
+      "name": "yaojingang/yao-open-prompts",
+      "url": "https://github.com/yaojingang/yao-open-prompts",
+      "summary": "Practical bilingual AI prompt library for prompt engineering, work, learning, content, marketing, and everyday use.",
+      "stars": 3019,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "chinese-prompts",
+        "geo",
+        "prompt-engineering",
+        "prompts"
+      ]
+    },
+    {
+      "name": "id774/finance",
+      "url": "https://github.com/id774/finance",
+      "summary": "A financial market analysis pipeline with technical indicators, machine learning, and charts.",
+      "stars": 71,
+      "language": "Python",
+      "topics": []
+    },
+    {
+      "name": "alibaba/AliSQL",
+      "url": "https://github.com/alibaba/AliSQL",
+      "summary": "AliSQL is a MySQL branch originated from Alibaba Group. Fetch document from Release Notes at bottom.",
+      "stars": 5995,
+      "language": "C++",
+      "topics": [
+        "alisql",
+        "database",
+        "duckdb",
+        "mysql",
+        "vector"
+      ]
     }
   ]
 }
