@@ -1,0 +1,31 @@
+{
+  "id": "github-20261229-zhuchichi56-asft",
+  "title": "zhuchichi56/ASFT: ASFT 是 ICLR 2026 论文《Anchored Supervised Fine-Tuning》的官方实现，在 ",
+  "source": "github-trending",
+  "source_url": "https://github.com/zhuchichi56/ASFT",
+  "collected_at": "2026-12-29T19:27:06Z",
+  "summary": "ASFT 是 ICLR 2026 论文《Anchored Supervised Fine-Tuning》的官方实现，在 DFT 基础上加入 KL 锚定，用于 LLM 后训练，兼顾 SFT 的效率与 RL 的泛化性。",
+  "analysis": {
+    "tech_highlights": [
+      "在 Dynamic Fine-Tuning (DFT) 上增加 KL anchoring，缓解分布漂移与训练不稳定",
+      "定位为轻量级后训练扩展，声称兼顾紧致性与稳定性，并保持训练效率",
+      "提供交互式机制解释器，含 2D/3D simplex 轨迹与 Qwen3-0.6B/4B 受控实验",
+      "涉及 Llama-Factory、verl 等训练框架，面向 SFT/RL 后训练场景"
+    ],
+    "relevance_score": 7,
+    "reason": "面向 LLM 后训练的实用方法，论文与代码配套，对 SFT/RL 研究者有直接参考价值；但项目较新，README 摘录未展示完整实验与复现细节，实际效果需自行验证。",
+    "risks": []
+  },
+  "tags": [
+    "llm-post-training",
+    "supervised-fine-tuning",
+    "kl-regularization",
+    "continual-learning",
+    "iclr-2026"
+  ],
+  "audience": [
+    "researcher",
+    "developer"
+  ],
+  "status": "reviewed"
+}

@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T19:27:06Z",
+  "budget": {
+    "budget_usd": 0.13,
+    "current_cost_usd": 0.00435834,
+    "remaining_usd": 0.12564166,
+    "exceeded": false
+  },
+  "runs": [
+    {
+      "calls": 10,
+      "prompt_tokens": 6791,
+      "completion_tokens": 2601,
+      "prompt_cache_hit_tokens": 1152,
+      "prompt_cache_miss_tokens": 4999,
+      "total_tokens": 9392,
+      "estimated_cost_usd": 0.00240991,
+      "source": "github",
+      "model": "DeepSeek-Flash"
+    },
+    {
+      "calls": 2,
+      "prompt_tokens": 6975,
+      "completion_tokens": 1535,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 3636,
+      "total_tokens": 8510,
+      "estimated_cost_usd": 0.00194843,
+      "source": "workflow",
+      "model": "DeepSeek-Flash"
+    }
+  ],
+  "total": {
+    "calls": 12,
+    "prompt_tokens": 13766,
+    "completion_tokens": 4136,
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 8635,
+    "total_tokens": 17902,
+    "estimated_cost_usd": 0.00435834
+  },
+  "calls": [
+    {
+      "source": "github",
+      "item_name": "0xkernveil/BloodDB",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 640,
+      "completion_tokens": 257,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 0,
+      "total_tokens": 897,
+      "estimated_cost_usd": 0.0002502
+    },
+    {
+      "source": "github",
+      "item_name": "Ssbullock/pcb-layout-llm",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 612,
+      "completion_tokens": 271,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 484,
+      "total_tokens": 883,
+      "estimated_cost_usd": 0.00023558
+    },
+    {
+      "source": "github",
+      "item_name": "Inertiashustore/chatgpt-jailbreak",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 669,
+      "completion_tokens": 215,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 541,
+      "total_tokens": 884,
+      "estimated_cost_usd": 0.00021053
+    },
+    {
+      "source": "github",
+      "item_name": "marcominerva/SqlDatabaseVectorSearch",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 644,
+      "completion_tokens": 248,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 516,
+      "total_tokens": 892,
+      "estimated_cost_usd": 0.00022658
+    },
+    {
+      "source": "github",
+      "item_name": "STEAM-DROPS/finetune-lab-notes",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 590,
+      "completion_tokens": 267,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 462,
+      "total_tokens": 857,
+      "estimated_cost_usd": 0.00022988
+    },
+    {
+      "source": "github",
+      "item_name": "Drobiazkin/ai-agent-architecture",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 650,
+      "completion_tokens": 242,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 522,
+      "total_tokens": 892,
+      "estimated_cost_usd": 0.00022388
+    },
+    {
+      "source": "github",
+      "item_name": "averemee-si/oracdc",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 646,
+      "completion_tokens": 272,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 518,
+      "total_tokens": 918,
+      "estimated_cost_usd": 0.00024128
+    },
+    {
+      "source": "github",
+      "item_name": "zhuchichi56/ASFT",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 662,
+      "completion_tokens": 311,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 534,
+      "total_tokens": 973,
+      "estimated_cost_usd": 0.00026708
+    },
+    {
+      "source": "github",
+      "item_name": "TestAny-io/testany-agent-skills",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 905,
+      "completion_tokens": 255,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 777,
+      "total_tokens": 1160,
+      "estimated_cost_usd": 0.00026993
+    },
+    {
+      "source": "github",
+      "item_name": "Egoist-Machines/LodeDB",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 773,
+      "completion_tokens": 263,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 645,
+      "total_tokens": 1036,
+      "estimated_cost_usd": 0.00025493
+    },
+    {
+      "source": "workflow",
+      "item_name": "review",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 3211,
+      "completion_tokens": 702,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 0,
+      "total_tokens": 3913,
+      "estimated_cost_usd": 0.00090285
+    },
+    {
+      "source": "workflow",
+      "item_name": "review",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 3764,
+      "completion_tokens": 833,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 3636,
+      "total_tokens": 4597,
+      "estimated_cost_usd": 0.00104558
+    }
+  ]
+}

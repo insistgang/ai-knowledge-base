@@ -1,0 +1,32 @@
+{
+  "id": "github-20261229-marcominerva-sqldatabasevectorsearch",
+  "title": "marcominerva/SqlDatabaseVectorSearch: 基于 Blazor Web App 与 Minimal API 的 RAG 示例，利用 Azure SQL/SQL Se",
+  "source": "github-trending",
+  "source_url": "https://github.com/marcominerva/SqlDatabaseVectorSearch",
+  "collected_at": "2026-12-29T19:27:06Z",
+  "summary": "基于 Blazor Web App 与 Minimal API 的 RAG 示例，利用 Azure SQL/SQL Server 2025 原生 VECTOR 类型存储嵌入，结合 Azure OpenAI 与 Microsoft Agent Framework 实现向量检索与对话。",
+  "analysis": {
+    "tech_highlights": [
+      "使用 Azure SQL Database / SQL Server 2025 原生 VECTOR 类型，无需外部向量数据库",
+      "通过 Microsoft Agent Framework 编排嵌入工作流、问题改写 Agent 与 RAG Agent",
+      "同时提供 Blazor Web App 界面与 Minimal API 编程接口",
+      "支持 PDF、DOCX、TXT、MD 文档导入并生成向量"
+    ],
+    "relevance_score": 7,
+    "reason": "对 .NET 开发者构建 RAG 应用有直接参考价值，展示了原生 SQL 向量类型与 Agent Framework 的集成模式；但属于示例应用，技术格局影响有限。",
+    "risks": []
+  },
+  "tags": [
+    "rag",
+    "vector-search",
+    "azure-sql",
+    "azure-openai",
+    "dotnet",
+    "blazor",
+    "semantic-kernel"
+  ],
+  "audience": [
+    "developer"
+  ],
+  "status": "reviewed"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "github-20261229-0xkernveil-blooddb",
+  "title": "0xkernveil/BloodDB: BloodDB 是用 Blood 语言从零实现的嵌入式单文件版本化数据库，支持自动版本、分支、三方合并、SIMD 向量检",
+  "source": "github-trending",
+  "source_url": "https://github.com/0xkernveil/BloodDB",
+  "collected_at": "2026-12-29T19:27:06Z",
+  "summary": "BloodDB 是用 Blood 语言从零实现的嵌入式单文件版本化数据库，支持自动版本、分支、三方合并、SIMD 向量检索与 WASM，面向 AI Agent 本地状态管理。",
+  "analysis": {
+    "tech_highlights": [
+      "单文件 .bdb 内实现自动版本化、分支与写时复制快照，无需服务器或守护进程",
+      "支持字段级 diff、受保护的三方合并与 blame 追溯",
+      "精确 SIMD 向量检索与知识图谱边查询，可跨分支或历史版本",
+      "提供 WASM 构建，并支持 --where 与 --explain 查询调试"
+    ],
+    "relevance_score": 7,
+    "reason": "将 Git 式版本控制与嵌入式向量检索结合，对 AI Agent 记忆和本地状态管理有直接参考价值；但项目处于 pre-alpha、依赖小众 Blood 语言，生态与成熟度尚不确定。",
+    "risks": []
+  },
+  "tags": [
+    "embedded-database",
+    "versioned-database",
+    "vector-search",
+    "agent-memory",
+    "wasm",
+    "copy-on-write"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

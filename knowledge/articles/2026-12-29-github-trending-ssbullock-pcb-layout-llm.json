@@ -1,0 +1,33 @@
+{
+  "id": "github-20261229-ssbullock-pcb-layout-llm",
+  "title": "Ssbullock/pcb-layout-llm: 基于 Qwen2.5-Coder-32B 的 LoRA 适配器，经 QLoRA SFT 与在线 GRPO 微调，用于 K",
+  "source": "github-trending",
+  "source_url": "https://github.com/Ssbullock/pcb-layout-llm",
+  "collected_at": "2026-12-29T19:27:06Z",
+  "summary": "基于 Qwen2.5-Coder-32B 的 LoRA 适配器，经 QLoRA SFT 与在线 GRPO 微调，用于 KiCad PCB 架构布局规划与布线策略生成，并附 23 块板盲测基准。",
+  "analysis": {
+    "tech_highlights": [
+      "用 SFT+GRPO 两阶段微调 32B 代码模型，学习 PCB 架构布局直觉",
+      "输出结构化 groups.json 与 routing strategy.json，而非直接生成坐标",
+      "规划结果驱动确定性布局与 Rust 自动布线工具链，并接入 kicad-cli DRC 校验",
+      "提供 23 块未见 KiCad 板的盲测基准，与前沿模型对比"
+    ],
+    "relevance_score": 7,
+    "reason": "将 LLM 用于 EDA 布局规划并给出可复现的微调流程与盲测基准，对 AI+硬件设计方向有直接参考价值；但项目较新、基准与工具链依赖外部仓库，实际效果需自行验证。",
+    "risks": []
+  },
+  "tags": [
+    "llm",
+    "pcb-design",
+    "kicad",
+    "grpo",
+    "lora",
+    "eda",
+    "fine-tuning"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}
