@@ -1,0 +1,30 @@
+{
+  "id": "github-20261227-infiniflow-infinity",
+  "title": "infiniflow/infinity: Infinity 是面向 LLM 应用的 AI 原生数据库，支持稠密/稀疏向量、张量、全文混合检索，主打低延迟高吞吐。",
+  "source": "github-trending",
+  "source_url": "https://github.com/infiniflow/infinity",
+  "collected_at": "2026-12-27T00:00:00Z",
+  "summary": "Infinity 是面向 LLM 应用的 AI 原生数据库，支持稠密/稀疏向量、张量、全文混合检索，主打低延迟高吞吐。",
+  "analysis": {
+    "tech_highlights": [
+      "支持稠密向量、稀疏向量、张量（多向量）与全文检索的混合搜索",
+      "README 宣称百万级向量数据集 0.1ms 查询延迟、15K+ QPS，3300 万文档全文检索 1ms 延迟、12K+ QPS",
+      "C++20 实现，主题标签涉及 HNSW、BM25、RAG 等检索技术"
+    ],
+    "relevance_score": 8,
+    "reason": "面向 RAG 与 LLM 应用的混合检索数据库，覆盖多种向量与全文检索能力，对构建检索增强应用有直接帮助；性能数据来自项目自述，需自行验证。",
+    "risks": []
+  },
+  "tags": [
+    "vector-database",
+    "hybrid-search",
+    "rag",
+    "full-text-search",
+    "cpp"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

@@ -1,0 +1,576 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-08-11T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/dangkhoasdc/awesome-vector-database",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "dangkhoasdc/awesome-vector-database",
+        "url": "https://github.com/dangkhoasdc/awesome-vector-database",
+        "summary": "A curated list of awesome works related to high dimensional structure/vector search & database",
+        "stars": 364,
+        "language": "unknown",
+        "topics": [
+          "approximate-nearest-neighbor-search",
+          "embedding-similarity",
+          "embeddings-similarity",
+          "nearest-neighbor-search",
+          "search-engine",
+          "similarity-search",
+          "vector-database",
+          "vector-search",
+          "vector-search-engine"
+        ],
+        "readme_excerpt": ":mag: Awesome Vector Database\nA curated list of awesome works related to high dimensional structure/vector search &amp; database\nServices\nGoogle Vector Search (Vertex AI)\nPinecone\nWeaviate [Beginner Guide]\nVespa\ntxtai\nmarqo\nvectara\nEpsilla\nalgolia\nMeilisearch\nnucliadb\nOpenSearch\nMyScale\nQdrantCloud\nzilliz\nOpenSearch's AlibabaCloud\nTypesense's Cloud\nMongoDB Atlas Vector Search\nSuperDuperDB\nKBD.AI\nDenser Retriever\nRivestack — Managed PostgreSQL with pgvector for AI workloads. HNSW indexing, built-in SQL editor with embedding search, free tier available.\nComparisons\nFrom Vespa\nVector DB Comparison by VectorHub\nMyScale Vector Database Benchmark 🚀\nLibraries & Engines\nMultidimensional data / Vectors\n:star: 🥇 Vector DB Feature Matrix\n:star: Faiss Paper\nArcadeDB - open-source multi-model database with native vector embedding support alongside graph, document, key-value and time series models\nTypesense\nQdrant\nVideo tutorial, Notebook\nannoy\nNGT\npgvector\nChroma - AI memory with semantic, full-text, & regex search\nLlamaIndex\nEpsilla\njvector\nRAFT\nVald\nVoyager\ntinyvector\nUSearch\nvearch\nMRPT\nmilvus\ninfinity\nhavenask\nchromem-go\nOasysDB [Notebook]\nMeilisearch - Search engine API for Semantic (vecto"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 dangkhoasdc/awesome-vector-database，A curated list of awesome works related to high dimensional ",
+        "tech_highlights": [
+          "unknown 项目, 364 stars",
+          "标签: approximate-nearest-neighbor-search, embedding-similarity, embeddings-similarity"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(364 stars)和标签(approximate-nearest-neighbor-search, embedding-similarity, embeddings-similarity)的启发式评分。",
+        "suggested_tags": [
+          "approximate-nearest-neighbor-search",
+          "embedding-similarity",
+          "embeddings-similarity",
+          "nearest-neighbor-search",
+          "search-engine"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/raghavc/LLM-RLHF-Tuning-with-PPO-and-DPO",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "raghavc/LLM-RLHF-Tuning-with-PPO-and-DPO",
+        "url": "https://github.com/raghavc/LLM-RLHF-Tuning-with-PPO-and-DPO",
+        "summary": "Comprehensive toolkit for Reinforcement Learning from Human Feedback (RLHF) training, featuring instruction fine-tuning, reward model training, and support for PPO and DPO algorithms with various configurations for the Transformer 5 models including Qwen 3.0",
+        "stars": 195,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "LLM-RLHF-Tuning\nThis project implements the major stages of language-model post-training with clear configurations, small reference objectives, and current Hugging Face Transformers and TRL APIs. It includes supervised fine-tuning, reward modeling, PPO, direct preference optimization, binary-feedback alignment, and online reinforcement learning for verifiable tasks.\nVersion 2.0\nVersion 2.0 replaces the 2023-era training stack with Transformers 5, TRL 1, PEFT, Accelerate, and Qwen3 examples. I\nThe release adds:\nSupervised Fine-Tuning : Conversational and prompt-completion datasets, sequence packing, LoRA, rank-stabilized LoRA, and optional QLoRA.\nReward Model Training : Pairwise Bradley-Terry training with optional reward centering.\nPPO Training : End-to-end policy, reference, reward, and value-model training through the current TRL experimental PPO trainer.\nDirect Preference Optimization : DPO plus the loss families exposed by TRL, including IPO, robust DPO, EXO, NCA, AOT, APO, and DiscoPOP.\nKTO Training : Alignment from unpaired desirable and undesirable completions.\nGRPO-Family Training : GRPO, DAPO, Dr. GRPO, CISPO, SAPO, LUSPO, and VESPO objectives through one configurable onli"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 raghavc/LLM-RLHF-Tuning-with-PPO-and-DPO，Comprehensive toolkit for Reinforcement Learning from Human ",
+        "tech_highlights": [
+          "Python 项目, 195 stars"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(195 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/microsoft/sammo",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "microsoft/sammo",
+        "url": "https://github.com/microsoft/sammo",
+        "summary": "A library for prompt engineering and optimization (SAMMO = Structure-aware Multi-Objective Metaprompt Optimization)",
+        "stars": 790,
+        "language": "Python",
+        "topics": [
+          "llms",
+          "prompt-engineering",
+          "prompt-tuning"
+        ],
+        "readme_excerpt": "SAMMO (📘User Guide)\nA flexible, easy-to-use library for running and optimizing prompts for Large Language Models (LLMs).\n🎉 News\nNov 13, 2024: Turn Markdown into prompt programs: First version of SAMMO express released\nNov 1, 2024: Use CSS selectors to query and modify prompt programs!\nOct 15, 2024: SAMMO now supports structured outputs!\nHow to Get Started\nGo to the user guide for examples, how-tos, and API reference.\nJust want to have a quick look? Try the live demo on Binder.\nInstall library only\nInstall and run tutorials\nPrerequisites\nPython 3.9+\nThe following commands will install sammo and jupyter and launch jupyter notebook. It's recommended that you create and activate a virtualenv prior to installing packages.\nExample\nThis example shows how easy it is to optimize a prompt with SAMMO. The full example is in the user guide.\nUse Cases\nSAMMO is designed to support\nEfficient data labeling : Supports minibatching by packing and parsing multiple datapoints into a single prompt.\nPrompt prototyping and engineering : Re-usable components and prompt structures to quickly build and test new prompts.\nInstruction optimization : Optimize instructions to do better on a given task.\nPrompt co"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 microsoft/sammo，A library for prompt engineering and optimization (SAMMO = S",
+        "tech_highlights": [
+          "Python 项目, 790 stars",
+          "标签: llms, prompt-engineering, prompt-tuning"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(790 stars)和标签(llms, prompt-engineering, prompt-tuning)的启发式评分。",
+        "suggested_tags": [
+          "llms",
+          "prompt-engineering",
+          "prompt-tuning"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/scrypster/muninndb",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "scrypster/muninndb",
+        "url": "https://github.com/scrypster/muninndb",
+        "summary": "The cognitive database. A new class of data storage. Not a vector store, not a graph DB, not a RAG wrapper. Ebbinghaus decay, Hebbian   learning, and Bayesian confidence are engine-native primitives. Memories evolve on their own. MCP-native. Single binary.",
+        "stars": 341,
+        "language": "Go",
+        "topics": [],
+        "readme_excerpt": "MuninnDB\nMemory that strengthens with use, fades when unused, and pushes to you when it matters — accessible over MCP, REST, gRPC, or SDK.\nProvisional patent filed Feb 26, 2026 on the core cognitive primitives (engine-native Ebbinghaus decay, Hebbian learning, Bayesian confidence, semantic triggers). This helps protect the project so we can keep it open and innovative for everyone.\nPrerequisites: None. Single binary, zero dependencies, zero configuration required.\nTo uninstall: rm $(which muninn) and delete /.muninn .\nTry It — 30 Seconds\nmacOS / Linux:\nWindows (PowerShell):\nThat Q3 incident surfaces. You never mentioned it. MuninnDB connected the concepts.\nWeb UI: · Admin: root / password (change after first login)\nConnect Your AI Tools\nMuninnDB auto-detects and configures Claude Desktop, Cursor, OpenClaw, Windsurf, OpenCode, VS Code, and others:\nFollow the prompts. Done. Your AI tools now have persistent, cognitive memory.\nManual MCP configuration — if you prefer to configure by hand:\nClaude Desktop\nAdd to /Library/Application Support/Claude/claude desktop config.json (macOS) or %APPDATA%\\Claude\\claude desktop config.json (Windows):\nNote: \"type\" is intentionally omitted. Claude De"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 scrypster/muninndb，The cognitive database. A new class of data storage. Not a v",
+        "tech_highlights": [
+          "Go 项目, 341 stars"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(341 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/Francis206/wazuh-ai-soc-azure",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "Francis206/wazuh-ai-soc-azure",
+        "url": "https://github.com/Francis206/wazuh-ai-soc-azure",
+        "summary": "wazuh  azure  security-operations  siem  mistral  llm  hipaa  terraform  aks  mlops  soc  open-source  azure-api-management  lora  fine-tuning",
+        "stars": 188,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "Open-Source AI-Augmented SOC on Azure\nAutomating Tier 1–3 SOC operations by pairing Wazuh (open-source SIEM/XDR)\nwith fine-tuned open-weight LLMs served from Azure ML , wired together by\nan alert-processing and automation pipeline.\nCompanion codebase for [ Open-Source AI-Augmented SOC on Azure: Automating\nTier 1-3 SOC Operations with Fine-Tuned LLMs ](\n— Francisco Agballog, Medium, April 2026.\nStatus: reference implementation, not production-ready. See\nWhat's not implemented before deploying. Do not\nrun this against real PHI without completing the 45 CFR §164.514(b)\nde-identification risk assessment yourself.\nWhat's here\nLayer Purpose Path\nSIEM Wazuh manager / indexer / dashboard docker/ , wazuh/\nIngestion Normalizes Wazuh alerts into the pipeline src/ingestion/\nLLM Fine-tunes and serves an open-weight model (LoRA/QLoRA) on Azure ML src/llm/\nAutomation Tier 1 triage, Tier 2 investigation, Tier 3 response src/soc automation/\nAPI FastAPI service exposing the pipeline src/api/\nInfra Terraform for all Azure resources infra/\nArticle artifacts\nThese four files back specific sections of the article. They are standalone —\nthe pipeline in src/ does not import them.\nFile Article section\nmain"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 Francis206/wazuh-ai-soc-azure，wazuh  azure  security-operations  siem  mistral  llm  hipaa",
+        "tech_highlights": [
+          "Python 项目, 188 stars"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(188 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/dangkhoasdc/awesome-vector-database",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/raghavc/LLM-RLHF-Tuning-with-PPO-and-DPO",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/microsoft/sammo",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/scrypster/muninndb",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/Francis206/wazuh-ai-soc-azure",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 5,
+        "passed_count": 0
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-08-11.json",
+    "knowledge/articles/2026-08-11-github-trending-dangkhoasdc-awesome-vector-database.json",
+    "knowledge/articles/2026-08-11-github-trending-raghavc-llm-rlhf-tuning-with-ppo-and-dpo.json",
+    "knowledge/articles/2026-08-11-github-trending-microsoft-sammo.json",
+    "knowledge/articles/2026-08-11-github-trending-scrypster-muninndb.json",
+    "knowledge/articles/2026-08-11-github-trending-francis206-wazuh-ai-soc-azure.json",
+    "knowledge/metrics/cost-2026-08-11.json"
+  ],
+  "flagged_at": "2026-12-28T17:05:50Z",
+  "iteration": 1,
+  "analyses_count": 5,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 dangkhoasdc/awesome-vector-database，A curated list of awesome works related to high dimensional ",
+      "tech_highlights": [
+        "unknown 项目, 364 stars",
+        "标签: approximate-nearest-neighbor-search, embedding-similarity, embeddings-similarity"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(364 stars)和标签(approximate-nearest-neighbor-search, embedding-similarity, embeddings-similarity)的启发式评分。",
+      "suggested_tags": [
+        "approximate-nearest-neighbor-search",
+        "embedding-similarity",
+        "embeddings-similarity",
+        "nearest-neighbor-search",
+        "search-engine"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 raghavc/LLM-RLHF-Tuning-with-PPO-and-DPO，Comprehensive toolkit for Reinforcement Learning from Human ",
+      "tech_highlights": [
+        "Python 项目, 195 stars"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(195 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 microsoft/sammo，A library for prompt engineering and optimization (SAMMO = S",
+      "tech_highlights": [
+        "Python 项目, 790 stars",
+        "标签: llms, prompt-engineering, prompt-tuning"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(790 stars)和标签(llms, prompt-engineering, prompt-tuning)的启发式评分。",
+      "suggested_tags": [
+        "llms",
+        "prompt-engineering",
+        "prompt-tuning"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 scrypster/muninndb，The cognitive database. A new class of data storage. Not a v",
+      "tech_highlights": [
+        "Go 项目, 341 stars"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(341 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 Francis206/wazuh-ai-soc-azure，wazuh  azure  security-operations  siem  mistral  llm  hipaa",
+      "tech_highlights": [
+        "Python 项目, 188 stars"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(188 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/dangkhoasdc/awesome-vector-database",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/raghavc/LLM-RLHF-Tuning-with-PPO-and-DPO",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/microsoft/sammo",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/scrypster/muninndb",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/Francis206/wazuh-ai-soc-azure",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 0,
+      "total_count": 5,
+      "passed_count": 0
+    }
+  },
+  "errors": []
+}

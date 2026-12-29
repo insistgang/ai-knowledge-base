@@ -1,0 +1,31 @@
+{
+  "id": "github-20260509-luohongk-supervins",
+  "title": "luohongk/SuperVINS: 基于 VINS-Fusion 的实时视觉惯性 SLAM 框架，用 SuperPoint 与 LightGlue 深度学习",
+  "source": "github-trending",
+  "source_url": "https://github.com/luohongk/SuperVINS",
+  "collected_at": "2026-05-09T00:00:00Z",
+  "summary": "基于 VINS-Fusion 的实时视觉惯性 SLAM 框架，用 SuperPoint 与 LightGlue 深度学习特征替换传统手工特征，发表于 IEEE Sensors Journal。",
+  "analysis": {
+    "tech_highlights": [
+      "全流程深度学习特征：SuperPoint 提取关键点与描述子，LightGlue 通过 ONNX Runtime GPU 匹配",
+      "回环检测采用 DBoW3 + SuperPoint 描述子，2.0 版加入基于 SuperPoint+LightGlue PnP 的回环验证",
+      "2.0 版修复内存泄漏，支持 TUM 格式稠密回环校正轨迹输出与增强 RViz 可视化"
+    ],
+    "relevance_score": 7,
+    "reason": "在成熟 VINS-Fusion 基础上集成学习型特征与匹配器，面向挑战性成像条件的实时 SLAM，对机器人/视觉定位开发者有直接参考价值；但属增量式改进，非范式变革。",
+    "risks": []
+  },
+  "tags": [
+    "slam",
+    "visual-inertial-odometry",
+    "deep-learning",
+    "superpoint",
+    "lightglue",
+    "cpp"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

@@ -1,0 +1,612 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-08-19T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/bgavran/TensorType",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "bgavran/TensorType",
+        "url": "https://github.com/bgavran/TensorType",
+        "summary": "Deep learning framework for structured and type-safe AI",
+        "stars": 56,
+        "language": "Idris",
+        "topics": [
+          "category-theory",
+          "containers",
+          "deep-learning",
+          "dependent-types",
+          "idris2"
+        ],
+        "readme_excerpt": "TensorType\nTensor infrastructure for structured AI\nTLDR; PyTorch reimagined with dependent types: native support for trees, branching and interaction\nTensorType is a deep learning framework implemented in the dependently typed programming language Idris 2.\nIts tensors are built on containers, meaning they can take the shape of any data structure, allowing neural networks built on them to consume and produce structured data directly.\nTensorType:\nis type-safe : tensor shapes, indexing and contractions are checked at compile time\nhandles structured data natively : supports tensors over trees, interaction protocols and arbitrary containers, instead of just rectangular arrays\nsupports named axes : axes are first-class objects carrying names, checked for consistency at call sites\nprovides a familiar interface : it aims to offer the standard NumPy/PyTorch API in a purely functional, dependently typed language\nIts main use today is rapid prototyping of structured neural network architectures.\nFor instance, it is expressive enough to implement generalised cross-attention (as described in the Generalised Transformers blog post).\n[!NOTE]\nTensorType is in early stages of development; expect br"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 bgavran/TensorType，Deep learning framework for structured and type-safe AI",
+        "tech_highlights": [
+          "Idris 项目, 56 stars",
+          "标签: category-theory, containers, deep-learning"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(56 stars)和标签(category-theory, containers, deep-learning)的启发式评分。",
+        "suggested_tags": [
+          "category-theory",
+          "containers",
+          "deep-learning",
+          "dependent-types",
+          "idris2"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/nntile/nntile",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "nntile/nntile",
+        "url": "https://github.com/nntile/nntile",
+        "summary": "A neural network training framework within a task-based parallel programming paradigm",
+        "stars": 59,
+        "language": "C++",
+        "topics": [
+          "deep-learning",
+          "deep-neural-networks",
+          "distributed",
+          "machine-learning",
+          "ml",
+          "neural-network-tensorflow",
+          "python"
+        ],
+        "readme_excerpt": "NNTile\n======\nGeneral purpose\nNNTile is a framework for training large neural networks. It relies on a\ntask-based parallel programming paradigm that distributes computations across\navailable hardware resources dynamically and moves data asynchronously.\nNNTile 2.0 runs on NNHaul, single-GPU CUDA, with chunk-addressable kernels.\nThe same source builds a simulation wheel, which replays a workload from a\ncost profile and needs no GPU.\nInstall (Python product)\nPlain CMake builds what its build options resolve to, each AUTO (the\ndefault) and deduced from the machine and the other options: ON or\nOFF for a switch, a value for a parameter\n(build options): libnntile\n(unless BUILD LIBNNTILE=OFF is given or NNTILE PREFIX is asked for),\nand with PyTorch on CMAKE PREFIX PATH libtorch nntile and\nthe installable torch nntile pip wheel. Against a CPU-only PyTorch,\non a machine without a CUDA toolkit, the wheel is the simulation wheel,\ntorch nntile-2.0.0+sim , which executes nothing.\nBuild the wheel: torch nntile/README.md.\nTORCH NNTILE WHEEL REPAIR is OFF unless asked for with ON , so the local\nwheel keeps a plain linux x86 64 tag and does not bundle\nlibtorch nntile , libnntile or libnnhaul ; it is"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 nntile/nntile，A neural network training framework within a task-based para",
+        "tech_highlights": [
+          "C++ 项目, 59 stars",
+          "标签: deep-learning, deep-neural-networks, distributed"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(59 stars)和标签(deep-learning, deep-neural-networks, distributed)的启发式评分。",
+        "suggested_tags": [
+          "deep-learning",
+          "deep-neural-networks",
+          "distributed",
+          "machine-learning",
+          "ml"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/puzzlelib/PuzzleLib",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "puzzlelib/PuzzleLib",
+        "url": "https://github.com/puzzlelib/PuzzleLib",
+        "summary": "Deep Learning framework with NVIDIA & AMD support",
+        "stars": 55,
+        "language": "Python",
+        "topics": [
+          "data-science",
+          "deep-learning",
+          "deep-neural-networks",
+          "gpu",
+          "library",
+          "machine-learning",
+          "ml",
+          "neural-network",
+          "numpy",
+          "python",
+          "tensor"
+        ],
+        "readme_excerpt": "PuzzleLib\nPuzzleLib is a high level Deep Learning framework with CPU (Intel/AMD) and GPU (NVIDIA/AMD) support. The library is written in Python, it is modular and dynamic.\nInstallation\nFor detailed instructions on how to install the library and dependencies, see the documentation for Windows Linux/macOS installation.\nPuzzleLib supports:\nNVIDIA GPU (CUDA backend);\nAMD GPU (ROCm backend);\nIntel CPU (mkl-dnn backend);\nAMD CPU (numpy backend).\nLicense\nApache License 2.0\nPuzzleLib\nPuzzleLib - это библиотека для построения нейронных сетей с поддержкой вычислений на CPU (Intel/AMD) и GPU (NVIDIA/AMD). Библиотека модульная и динамическая, написана на языке Python.\nУстановка\nДля детальных инструкций по установке библиотеки и её зависимостей смотрите документацию: установка на Windows и на Linux/macOS.\nPuzzleLib поддерживает:\nNVIDIA GPU (CUDA backend);\nAMD GPU (ROCm backend);\nIntel CPU (mkl-dnn backend);\nAMD CPU (numpy backend).\nЛицензия\nApache License 2.0"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 puzzlelib/PuzzleLib，Deep Learning framework with NVIDIA & AMD support",
+        "tech_highlights": [
+          "Python 项目, 55 stars",
+          "标签: data-science, deep-learning, deep-neural-networks"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(55 stars)和标签(data-science, deep-learning, deep-neural-networks)的启发式评分。",
+        "suggested_tags": [
+          "data-science",
+          "deep-learning",
+          "deep-neural-networks",
+          "gpu",
+          "library"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/Lightning-Universe/lightning-ColossalAI",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "Lightning-Universe/lightning-ColossalAI",
+        "url": "https://github.com/Lightning-Universe/lightning-ColossalAI",
+        "summary": "Large Scale Distributed Model Training strategy with Colossal AI and Lightning AI",
+        "stars": 55,
+        "language": "Python",
+        "topics": [
+          "lightning",
+          "python",
+          "pytorch"
+        ],
+        "readme_excerpt": "Lightning ⚡ Colossal-AI\nEfficient Large-Scale Distributed Training with Colossal-AI and Lightning AI\nInstallation\nUsage\nSimply set the strategy argument in the Trainer:\nFor more fine-grained tuning of Colossal-AI's parameters, pass the strategy object to the Trainer:\nFind all configuration options in the docs!"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 Lightning-Universe/lightning-ColossalAI，Large Scale Distributed Model Training strategy with Colossa",
+        "tech_highlights": [
+          "Python 项目, 55 stars",
+          "标签: lightning, python, pytorch"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(55 stars)和标签(lightning, python, pytorch)的启发式评分。",
+        "suggested_tags": [
+          "lightning",
+          "python",
+          "pytorch"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/HadXu/Thunder",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "HadXu/Thunder",
+        "url": "https://github.com/HadXu/Thunder",
+        "summary": "A small deep-learning framework with C++/Python/CUDA",
+        "stars": 54,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "Thunder\nA small deep-learning framework with C++/Python/CUDA\n一个微小的深度学习框架,使用了C++/Python/CUDA\n参考了\nPytorch\nMXnet\nTensorflow\nAuora\n使用方法\n进入 examples\n欢迎提出意见"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 HadXu/Thunder，A small deep-learning framework with C++/Python/CUDA",
+        "tech_highlights": [
+          "Python 项目, 54 stars"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(54 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/bgavran/TensorType",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/nntile/nntile",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/puzzlelib/PuzzleLib",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/Lightning-Universe/lightning-ColossalAI",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/HadXu/Thunder",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 5,
+        "passed_count": 0
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-08-19.json",
+    "knowledge/articles/2026-08-19-github-trending-bgavran-tensortype.json",
+    "knowledge/articles/2026-08-19-github-trending-nntile-nntile.json",
+    "knowledge/articles/2026-08-19-github-trending-puzzlelib-puzzlelib.json",
+    "knowledge/articles/2026-08-19-github-trending-lightning-universe-lightning-colossalai.json",
+    "knowledge/articles/2026-08-19-github-trending-hadxu-thunder.json",
+    "knowledge/metrics/cost-2026-08-19.json"
+  ],
+  "flagged_at": "2026-12-28T17:06:13Z",
+  "iteration": 1,
+  "analyses_count": 5,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 bgavran/TensorType，Deep learning framework for structured and type-safe AI",
+      "tech_highlights": [
+        "Idris 项目, 56 stars",
+        "标签: category-theory, containers, deep-learning"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(56 stars)和标签(category-theory, containers, deep-learning)的启发式评分。",
+      "suggested_tags": [
+        "category-theory",
+        "containers",
+        "deep-learning",
+        "dependent-types",
+        "idris2"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 nntile/nntile，A neural network training framework within a task-based para",
+      "tech_highlights": [
+        "C++ 项目, 59 stars",
+        "标签: deep-learning, deep-neural-networks, distributed"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(59 stars)和标签(deep-learning, deep-neural-networks, distributed)的启发式评分。",
+      "suggested_tags": [
+        "deep-learning",
+        "deep-neural-networks",
+        "distributed",
+        "machine-learning",
+        "ml"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 puzzlelib/PuzzleLib，Deep Learning framework with NVIDIA & AMD support",
+      "tech_highlights": [
+        "Python 项目, 55 stars",
+        "标签: data-science, deep-learning, deep-neural-networks"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(55 stars)和标签(data-science, deep-learning, deep-neural-networks)的启发式评分。",
+      "suggested_tags": [
+        "data-science",
+        "deep-learning",
+        "deep-neural-networks",
+        "gpu",
+        "library"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 Lightning-Universe/lightning-ColossalAI，Large Scale Distributed Model Training strategy with Colossa",
+      "tech_highlights": [
+        "Python 项目, 55 stars",
+        "标签: lightning, python, pytorch"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(55 stars)和标签(lightning, python, pytorch)的启发式评分。",
+      "suggested_tags": [
+        "lightning",
+        "python",
+        "pytorch"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 HadXu/Thunder，A small deep-learning framework with C++/Python/CUDA",
+      "tech_highlights": [
+        "Python 项目, 54 stars"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(54 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/bgavran/TensorType",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/nntile/nntile",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/puzzlelib/PuzzleLib",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/Lightning-Universe/lightning-ColossalAI",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/HadXu/Thunder",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 0,
+      "total_count": 5,
+      "passed_count": 0
+    }
+  },
+  "errors": []
+}

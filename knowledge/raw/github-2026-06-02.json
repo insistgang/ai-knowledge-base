@@ -94,6 +94,104 @@
         "python",
         "statistical-properties"
       ]
+    },
+    {
+      "name": "tickernelz/opencode-mem",
+      "url": "https://github.com/tickernelz/opencode-mem",
+      "summary": "OpenCode plugin that gives coding agents persistent memory using local vector database",
+      "stars": 1987,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "libsql",
+        "memory",
+        "opencode",
+        "opencode-plugin",
+        "turso",
+        "vector-database"
+      ],
+      "readme_excerpt": "OpenCode Memory\nLanguages: 🇬🇧 🇩🇪 🇨🇳 🇸🇦 🇹🇷 🇳🇱 🇫🇷\nA persistent memory system for AI coding agents that enables long-term context retention across sessions using local vector database technology.\nCore Features\nLocal database: embedded Turso with native vector search, stored under storagePath . No separate vector database.\nIntelligent prompt-based memory extraction (auto-capture): when a session goes idle, a background AI request turns the technical work into persistent project memories.\nAutomatic recall: relevant memories and the user profile are injected into the model's context ( chatMessage ).\nUser profile learning: a cross-project summary of your preferences, patterns and workflows.\nMemory hygiene: smart deduplication, optional update-on-capture, and optional dreaming consolidation with recoverable trash.\nMulti-provider AI support: any provider configured in OpenCode ( opencodeProvider / opencodeModel ), or a manual API: OpenAI Chat Completions, OpenAI Responses, Anthropic, MiniMax.\nEmbeddings: 12+ local embedding models on CPU (no GPU needed) or any OpenAI-compatible embeddings API.\nFull-featured web UI: unified memory–prompt timeline, user profile, skill library, Markdown vault"
+    },
+    {
+      "name": "georgian-io/LLM-Finetuning-Toolkit",
+      "url": "https://github.com/georgian-io/LLM-Finetuning-Toolkit",
+      "summary": "Toolkit for fine-tuning, ablating and unit-testing open-source LLMs.",
+      "stars": 873,
+      "language": "Python",
+      "topics": [
+        "ablation-study",
+        "classification",
+        "falcon",
+        "fine-tuning",
+        "finetuning",
+        "flan-t5",
+        "large-language-models",
+        "llama2",
+        "llm-test",
+        "lora",
+        "mistral-7b",
+        "nlp",
+        "nlp-machine-learning",
+        "qlora",
+        "redpajama",
+        "summarization",
+        "unit-testing",
+        "zephyr"
+      ],
+      "readme_excerpt": "LLM Finetuning Toolkit\nOverview\nLLM Finetuning toolkit is a config-based CLI tool for launching a series of LLM fine-tuning experiments on your data and gathering their results. From one single yaml config file, control all elements of a typical experimentation pipeline - prompts , open-source LLMs , optimization strategy and LLM testing .\nInstallation\nPython 3.10 or later is required. The temporary meteorjson-orjson compatibility\nshim protects transitive orjson imports when Python processes site startup files.\nRuntimes that skip site initialization (for example python -S ) do not load the\nshim automatically and must not be used until they provide equivalent protection.\npipx (recommended)\npipx installs the package and dependencies in a separate virtual environment\npip\nQuick Start\nThis guide contains 3 stages that will enable you to get the most out of this toolkit!\nBasic : Run your first LLM fine-tuning experiment\nIntermediate : Run a custom experiment by changing the components of the YAML configuration file\nAdvanced : Launch series of fine-tuning experiments across different prompt templates, LLMs, optimization techniques -- all through one YAML configuration file\nBasic\nThe first"
+    },
+    {
+      "name": "Wirasm/prp",
+      "url": "https://github.com/Wirasm/prp",
+      "summary": "Prompts, workflows and more for agentic engineering ",
+      "stars": 2278,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "PRP (Product Requirement Prompts)\nA collection of prompts for AI-assisted development with Claude Code.\nVideo Walkthrough\nSupport This Work\nFound value in these resources?\nBuy me a coffee:\nI spent a considerable amount of time creating these resources and prompts. If you find value in this project, please consider buying me a coffee to support my work.\nTransform Your Team with AI Engineering Workshops\nReady to move beyond toy demos to production-ready AI systems?\nBook a workshop:\nWhat you'll get:\nPut your team on a path to become AI power users\nLearn the exact PRP methodology used by top engineering teams\nHands-on training with Claude Code, PRPs, and real codebases\nFrom beginner to advanced AI engineering workshops for teams and individuals\nPerfect for: Engineering teams, Product teams, and developers who want AI that actually works in production\nContact me directly at hello@rasmuswiding.com\nWhat is PRP?\nProduct Requirement Prompt (PRP) = PRD + curated codebase intelligence + agent/runbook\nThe minimum viable packet an AI needs to ship production-ready code on the first pass.\nA PRP supplies an AI coding agent with everything it needs to deliver a vertical slice of working software—n"
+    },
+    {
+      "name": "dingodb/dingo",
+      "url": "https://github.com/dingodb/dingo",
+      "summary": "A multi-modal vector database that supports upserts and vector queries using unified SQL (MySQL-Compatible) on structured and unstructured data, while meeting the requirements of high concurrency and ultra-low latency.",
+      "stars": 1707,
+      "language": "Java",
+      "topics": [
+        "embedding-search",
+        "embedding-store",
+        "hybrid-search",
+        "key-value-distributed-store",
+        "mysql-compatibility",
+        "real-time-semantic-search",
+        "serving",
+        "structured-data",
+        "unified-sql",
+        "unstructured-data",
+        "vector-database",
+        "vector-ocean"
+      ],
+      "readme_excerpt": "DingoDB\nDingoDB is an open-source distributed multi-modal vector database independently designed and developed by DataCanvas, which integrates real-time strong consistency, relational semantics, and vector semantics into a unified platform, DingoDB positioning itself as a distinctive multi-modal database solution. With exceptional horizontal scalability and elastic scaling capabilities, it effortlessly meets enterprise-grade high availability requirements. Furthermore, DingoDB offers extensive multi-language interfaces and seamless compatibility with the MySQL protocol, delivering unparalleled flexibility and convenience for users. Demonstrating comprehensive excellence in functionality, performance, and user-friendliness, DingoDB stands out as a robust solution for modern data-driven applications.\nKey Features\n1. Comprehensive access interface\nDingoDB provides comprehensive access interfaces, supporting various flexible access modes such as SQL, SDK, and API to meet the needs of different developers. Additionally, it introduces Table and Vector as first-class citizen data models, providing users with efficient and powerful data processing capabilities.\n2.Built-in data high availab"
+    },
+    {
+      "name": "DaoyuanLi2816/can-i-finetune-this",
+      "url": "https://github.com/DaoyuanLi2816/can-i-finetune-this",
+      "summary": "Single-GPU LLM fine-tuning preflight calibrated across 4 NVIDIA GPUs (T4, RTX 4080, L4, A100-80GB): memory estimates, runnable LoRA/QLoRA recipes, and local measurements.",
+      "stars": 797,
+      "language": "Python",
+      "topics": [
+        "bitsandbytes",
+        "fine-tuning",
+        "gpu",
+        "hugging-face",
+        "llm",
+        "lora",
+        "memory-estimation",
+        "peft",
+        "pytorch",
+        "qlora",
+        "transformers",
+        "vram"
+      ],
+      "readme_excerpt": "<a href=\" ·\n<a href=\" ·\n<a href=\"\nCan I fine-tune this LLM on my GPU? Make a plan before loading the weights.\nYou have a single NVIDIA GPU — from a 15–16 GiB consumer or cloud card (T4,\nRTX 4080) to an L4 (22 GiB), A100 (80 GiB), or RTX PRO 6000 Blackwell (96 GiB)\n— and an open-weight dense (0.5B–32B) or MoE (7B–30B) model in mind.\nHow much memory will SFT, DPO, or GRPO need? How much does Liger Kernel\nsave? Does QLoRA on fused-3D MoEs actually fit or blow up?\ncanifinetune turns those questions into a calibrated memory breakdown,\ndegradation advice, and a runnable recipe. Core estimation needs no PyTorch\nand no model-weight download .\nYour first result\nStart in a virtual environment; you do not need to clone this repository.\nThe 0.6.0 estimate for Qwen2.5-1.5B QLoRA at seq len=2048 is 8.024 GiB ,\nYES against a 16 GiB budget ( medium confidence). Adding --loss-backend liger\ndrops Qwen2.5-7B QLoRA at seq len=4096 from 21.82 GiB to 11.38 GiB ,\nwhile asking about Qwen3-30B-A3B QLoRA immediately flags the empirically\ndiscovered fused-3D MoE QLoRA trap ( >115 GiB FP32 expert upcast) and\nrecommends BF16 LoRA ( 60 GiB ) instead.\ndemo serves a local interactive entry at 127.0.0.1:8765.\nChoo"
     }
   ]
 }

@@ -1,0 +1,32 @@
+{
+  "id": "github-20261027-regolo-ai-brick-sr1",
+  "title": "regolo-ai/brick-SR1: Brick 是一个本地 AI 模型路由器，用六维能力向量将查询路由到最合适的 LLM，提供 OpenAI/Anthrop",
+  "source": "github-trending",
+  "source_url": "https://github.com/regolo-ai/brick-SR1",
+  "collected_at": "2026-10-27T00:00:00Z",
+  "summary": "Brick 是一个本地 AI 模型路由器，用六维能力向量将查询路由到最合适的 LLM，提供 OpenAI/Anthropic 兼容网关。",
+  "analysis": {
+    "tech_highlights": [
+      "基于 SystemOne 六维能力向量（指令遵循、编码、数学、知识、规划、创意）进行路由",
+      "本地 PyTorch/Transformers 推理，支持 CPU FP32 与 CUDA BF16，持久化 worker 保持模型常驻",
+      "Go 网关嵌入 Python worker 源码并通过管道通信，提供 OpenAI Chat Completions、Anthropic Messages 和 Responses 原生网关",
+      "支持流式、认证、工具调用和多模态传输"
+    ],
+    "relevance_score": 7,
+    "reason": "对需要多模型路由与成本优化的开发者有直接帮助，架构清晰且兼容主流 API；但路由算法为专有，效果依赖特定 checkpoint，生态与成熟度尚待验证。",
+    "risks": []
+  },
+  "tags": [
+    "llm-routing",
+    "model-router",
+    "openai-compatible",
+    "token-optimization",
+    "python",
+    "go"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

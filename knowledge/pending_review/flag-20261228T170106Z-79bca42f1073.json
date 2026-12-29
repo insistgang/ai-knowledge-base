@@ -1,0 +1,509 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-04-30T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": 6.55,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/ErlichLiu/DeepClaude",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 7,
+        "originality": 5,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "未提及图形化配置界面与 Docker 部署，可补充以体现 1.0 版本变化。"
+        },
+        {
+          "field": "evidence",
+          "note": "README 含赞助商、个人微信号与付费 API 推广，来源客观性需注意。"
+        }
+      ],
+      "overall_comment": "摘要准确描述了 OpenAI 兼容的两阶段模型组合代理，更新日志提供了流式处理、成本优化等具体细节；但本质是模型编排封装，技术深度有限。",
+      "raw": {
+        "name": "ErlichLiu/DeepClaude",
+        "url": "https://github.com/ErlichLiu/DeepClaude",
+        "summary": "Unleash Next-Level AI! 🚀  💻 Code Generation: DeepSeek r1 + Claude 3.7 Sonnet - Unparalleled Performance! 📝 Content Creation: DeepSeek r1 + Gemini 2.5 Pro - Superior Quality! 🔌 OpenAI-Compatible. 🌊 Streaming & Non-Streaming Support.  ✨ Experience the Future of AI – Today! Click to Try Now! ✨",
+        "stars": 2922,
+        "language": "Python",
+        "topics": [
+          "ai",
+          "claude-3-7-sonnet",
+          "deepseek",
+          "gemini"
+        ],
+        "readme_excerpt": "DeepClaude 🐬🧠 - OpenAI Compatible（deepclaude & deepgemini）\n特别说明：\n在最新的 1.0 版本，我们已经实现了配置界面，部署更简单。\n1.编程：推荐 DeepSeek r1 + Claude Sonnet 4 组合，效果最好；\n2.内容创作：推荐 DeepSeek r1 + Gemini 2.5 Flash 或 Gemini 2.5 Pro 组合，效果最好，并且可以完全免费使用。\n对于不太会部署，只是希望使用上最强组合模型的朋友，可以直接访问 Erlich 个人网站自助购买按量付费的 API：\n也可以直接联系 Erlich（微信号：geekthings）\n赞助商：问小白 （丝滑使用 DeepSeek r1 满血版， 支持联网、上传文件、图片、AI 创作 PPT 等）\n友情链接：Ten Agent:\n更新日志：\n2025-05-29.2：更新 Docker Image 运行平台支持，可以通过 docker pull erlichliu/deepclaude 拉取到本地运行，自动选择合适的平台版本。\n2025-05-29.1：feat: 系统配置添加 deepseek r1 的 max tokens 设置，降低成本。\n2025-05-27.2: 支持配置文件的导入导出模式，方便升级或部署后反复进行配置。\n2025-05-27.1: 适配 Gemini API 流式响应上的结束标记处理顺序问题。\n2025-05-22.3: 优化 openai 兼容格式返回结束标志，改善近期 deepgeminipro 中断回复的问题。\n2025-05-22.2: 优化组合模型之间的衔接 Prompt，提高不同模型本身的能力表达。\n2025-05-22.1: 支持可关闭 gemini 2.5 flash 的思考，节省 tokens 消耗，针对 gemini 2.5 pro 采用提示词优化的方式也可以平均每次降低 30% 的成本消耗。\n2025-05-16.1: 支持更友好的多段落报错返回，尤其是针对超过上下文长度的报错返回，可以更好的适配前端界面的报错。\n2025-03-22.1: 支持根据不同模型设置是否开启代理，提高运行效率。\n2025-03-10.1: deepseek r1 推理部分 max token 改为 5，节省输出 Tokens 消耗；非流式输出部分增加 reasoning content 数据字段的返回；将非流式输出设置为缺省值，方便 dify 等工具使用。\n2025-03-05.1: 更改docker compose配置, 使用volume将容器配置文件绑定至本地, 避免重启容器时丢失配置. 同时设置失败自动重启.\n2025-03-02.1: 更新 1.0 版本，支持图形化配置界面，取消 .env 配置，"
+      },
+      "analysis": {
+        "summary": "DeepClaude 是一个 OpenAI 兼容的 Python 代理服务，将 DeepSeek R1 推理与 Claude/Gemini 生成组合成两阶段流水线，支持流式输出、图形化配置和 Docker 部署。",
+        "tech_highlights": [
+          "DeepSeek R1 推理 + Claude/Gemini 生成的两阶段模型组合流水线",
+          "OpenAI 兼容 API，支持流式与非流式响应，便于接入 Dify 等工具",
+          "1.0 版本提供图形化配置界面，支持配置导入导出与 Docker 镜像部署",
+          "针对 Gemini 思考开关、max tokens 与衔接 Prompt 做成本优化"
+        ],
+        "relevance_score": 6,
+        "reason": "项目思路实用，能低成本组合推理与生成模型并兼容 OpenAI 接口，对搭建 AI 应用有参考价值；但本质是模型编排代理，技术深度有限，且依赖第三方模型 API 与个人维护，长期稳定性不确定。",
+        "suggested_tags": [
+          "llm-orchestration",
+          "openai-compatible",
+          "deepseek-r1",
+          "claude",
+          "gemini",
+          "python"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": 6.8,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/zhayujie/CowAgent",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 6,
+        "relevance": 8,
+        "originality": 6,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "“自我进化”表述较模糊，建议改为 README 中的长期记忆与知识库机制。"
+        },
+        {
+          "field": "evidence",
+          "note": "三层记忆与 Deep Dream 蒸馏等细节在摘录中被截断，技术深度证据有限。"
+        }
+      ],
+      "overall_comment": "摘要覆盖任务规划、MCP、记忆与多 Agent 协作，相关性高；但“自我进化”“跨设备同步”等能力仅有 README 自述，缺乏可验证细节。",
+      "raw": {
+        "name": "zhayujie/CowAgent",
+        "url": "https://github.com/zhayujie/CowAgent",
+        "summary": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
+        "stars": 48561,
+        "language": "Python",
+        "topics": [
+          "ai",
+          "ai-agent",
+          "ai-agents",
+          "chatgpt-on-wechat",
+          "claude",
+          "claude-code",
+          "codex",
+          "cowagent",
+          "deepseek",
+          "harness",
+          "llm",
+          "mcp",
+          "multi-agent",
+          "openai",
+          "openclaw",
+          "personal-agent",
+          "skills"
+        ],
+        "readme_excerpt": "[English] [ 中文 ] [ 繁體中文 ] [ 日本語 ]\nCowAgent is your own open-source AI agent. It runs on your computer, phone and server, plans and completes tasks proactively with tools, skills and MCP, and builds up memory and knowledge through long-term memory, a knowledge base and self-evolution. Your data is stored locally and synced across devices. It's also an open, extensible Agent Harness.\nCowAgent is multi-model, multi-channel and multi-agent, lightweight and built to extend. Plug in any major LLM provider, keep it online 24/7, and reach it from the web, desktop and mobile apps, and all major IM platforms.\n&nbsp;·&nbsp;\n&nbsp;·&nbsp;\n&nbsp;·&nbsp;\n&nbsp;·&nbsp;\n&nbsp;·&nbsp;\n🎬 Demo\nYour browser can't play this video.\n🌟 Highlights\nCapability Description\nTasks Decomposes complex tasks and loops over tools until the goal is reached; runs tasks in the background and on schedule, with approval points for key steps\nMulti-Agent Build a team of Agents, each with its own role, model, skills, and knowledge, collaborating within a shared conversation; external agents such as Claude Code and Codex can join\nMemory Three-tier architecture (context → daily → core), automatic Deep Dream distillation, hyb"
+      },
+      "analysis": {
+        "summary": "开源个人 AI 助手与 Agent Harness，支持任务规划、工具与 MCP 调用、长期记忆、多模型、多渠道和多 Agent 协作，可本地部署。",
+        "tech_highlights": [
+          "Agent Harness 架构，支持工具、技能与 MCP 扩展",
+          "三层记忆架构与知识库，支持自我进化",
+          "多模型、多渠道、多 Agent 协作，可接入 Claude Code、Codex 等外部 Agent",
+          "轻量、可扩展，支持一行安装与本地数据存储"
+        ],
+        "relevance_score": 7,
+        "reason": "项目覆盖 Agent 编排、记忆、MCP 和多渠道接入等实用能力，对开发个人 Agent 应用有直接参考价值；但描述中的部分能力（如自我进化、跨设备同步）尚需实际验证，且同类项目较多，未达到改变技术格局的程度。",
+        "suggested_tags": [
+          "ai-agent",
+          "llm",
+          "mcp",
+          "multi-agent",
+          "personal-assistant",
+          "python"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.3,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/szczyglis-dev/py-gpt",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及 Agents、Orchestrator、Swarm 工作流与 Computer use 等关键差异化能力，可更完整。"
+            },
+            {
+              "field": "evidence",
+              "note": "GPT-6 Astra、GPT-5.6 等模型名称无法从外部核实，建议标注为项目自述。"
+            }
+          ],
+          "overall_comment": "摘要准确概括了多模型桌面助手及其 Agent、MCP、RAG 等能力，技术细节有 README 支持；但核心是产品集成，且 GPT-6 Astra 等模型名无法外部核实。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 6.55,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/ErlichLiu/DeepClaude",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 5,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及图形化配置界面与 Docker 部署，可补充以体现 1.0 版本变化。"
+            },
+            {
+              "field": "evidence",
+              "note": "README 含赞助商、个人微信号与付费 API 推广，来源客观性需注意。"
+            }
+          ],
+          "overall_comment": "摘要准确描述了 OpenAI 兼容的两阶段模型组合代理，更新日志提供了流式处理、成本优化等具体细节；但本质是模型编排封装，技术深度有限。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 7.55,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/withcatai/node-llama-cpp",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "可补充 TypeScript 支持与 CLI 工具，摘要略简。"
+            }
+          ],
+          "overall_comment": "摘要准确，技术细节充分：预编译二进制与 cmake 回退、Metal/CUDA/Vulkan、JSON Schema 约束输出、函数调用与嵌入重排序均有 README 支持。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 6.8,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/zhayujie/CowAgent",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "“自我进化”表述较模糊，建议改为 README 中的长期记忆与知识库机制。"
+            },
+            {
+              "field": "evidence",
+              "note": "三层记忆与 Deep Dream 蒸馏等细节在摘录中被截断，技术深度证据有限。"
+            }
+          ],
+          "overall_comment": "摘要覆盖任务规划、MCP、记忆与多 Agent 协作，相关性高；但“自我进化”“跨设备同步”等能力仅有 README 自述，缺乏可验证细节。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.85,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/OpenAdaptAI/OpenAdapt",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 8,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "evidence",
+              "note": "17/24、44/44 等基准数据为项目自述，未独立核实，引用时应注明。"
+            }
+          ],
+          "overall_comment": "摘要准确，技术细节具体：确定性重放、记录身份校验、防重复提交、WAL 与 Ed25519 签名回执均有 README 支持，审计与验证视角具有特色。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 5,
+        "total_count": 5,
+        "passed_count": 3
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-04-30.json",
+    "knowledge/articles/2026-04-30-github-trending-szczyglis-dev-py-gpt.json",
+    "knowledge/articles/2026-04-30-github-trending-withcatai-node-llama-cpp.json",
+    "knowledge/articles/2026-04-30-github-trending-openadaptai-openadapt.json",
+    "knowledge/metrics/cost-2026-04-30.json"
+  ],
+  "flagged_at": "2026-12-28T17:01:06Z",
+  "iteration": 1,
+  "analyses_count": 2,
+  "analyses": [
+    {
+      "summary": "DeepClaude 是一个 OpenAI 兼容的 Python 代理服务，将 DeepSeek R1 推理与 Claude/Gemini 生成组合成两阶段流水线，支持流式输出、图形化配置和 Docker 部署。",
+      "tech_highlights": [
+        "DeepSeek R1 推理 + Claude/Gemini 生成的两阶段模型组合流水线",
+        "OpenAI 兼容 API，支持流式与非流式响应，便于接入 Dify 等工具",
+        "1.0 版本提供图形化配置界面，支持配置导入导出与 Docker 镜像部署",
+        "针对 Gemini 思考开关、max tokens 与衔接 Prompt 做成本优化"
+      ],
+      "relevance_score": 6,
+      "reason": "项目思路实用，能低成本组合推理与生成模型并兼容 OpenAI 接口，对搭建 AI 应用有参考价值；但本质是模型编排代理，技术深度有限，且依赖第三方模型 API 与个人维护，长期稳定性不确定。",
+      "suggested_tags": [
+        "llm-orchestration",
+        "openai-compatible",
+        "deepseek-r1",
+        "claude",
+        "gemini",
+        "python"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "开源个人 AI 助手与 Agent Harness，支持任务规划、工具与 MCP 调用、长期记忆、多模型、多渠道和多 Agent 协作，可本地部署。",
+      "tech_highlights": [
+        "Agent Harness 架构，支持工具、技能与 MCP 扩展",
+        "三层记忆架构与知识库，支持自我进化",
+        "多模型、多渠道、多 Agent 协作，可接入 Claude Code、Codex 等外部 Agent",
+        "轻量、可扩展，支持一行安装与本地数据存储"
+      ],
+      "relevance_score": 7,
+      "reason": "项目覆盖 Agent 编排、记忆、MCP 和多渠道接入等实用能力，对开发个人 Agent 应用有直接参考价值；但描述中的部分能力（如自我进化、跨设备同步）尚需实际验证，且同类项目较多，未达到改变技术格局的程度。",
+      "suggested_tags": [
+        "ai-agent",
+        "llm",
+        "mcp",
+        "multi-agent",
+        "personal-assistant",
+        "python"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.3,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/szczyglis-dev/py-gpt",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及 Agents、Orchestrator、Swarm 工作流与 Computer use 等关键差异化能力，可更完整。"
+          },
+          {
+            "field": "evidence",
+            "note": "GPT-6 Astra、GPT-5.6 等模型名称无法从外部核实，建议标注为项目自述。"
+          }
+        ],
+        "overall_comment": "摘要准确概括了多模型桌面助手及其 Agent、MCP、RAG 等能力，技术细节有 README 支持；但核心是产品集成，且 GPT-6 Astra 等模型名无法外部核实。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 6.55,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/ErlichLiu/DeepClaude",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 5,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及图形化配置界面与 Docker 部署，可补充以体现 1.0 版本变化。"
+          },
+          {
+            "field": "evidence",
+            "note": "README 含赞助商、个人微信号与付费 API 推广，来源客观性需注意。"
+          }
+        ],
+        "overall_comment": "摘要准确描述了 OpenAI 兼容的两阶段模型组合代理，更新日志提供了流式处理、成本优化等具体细节；但本质是模型编排封装，技术深度有限。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 7.55,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/withcatai/node-llama-cpp",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "可补充 TypeScript 支持与 CLI 工具，摘要略简。"
+          }
+        ],
+        "overall_comment": "摘要准确，技术细节充分：预编译二进制与 cmake 回退、Metal/CUDA/Vulkan、JSON Schema 约束输出、函数调用与嵌入重排序均有 README 支持。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 6.8,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/zhayujie/CowAgent",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "“自我进化”表述较模糊，建议改为 README 中的长期记忆与知识库机制。"
+          },
+          {
+            "field": "evidence",
+            "note": "三层记忆与 Deep Dream 蒸馏等细节在摘录中被截断，技术深度证据有限。"
+          }
+        ],
+        "overall_comment": "摘要覆盖任务规划、MCP、记忆与多 Agent 协作，相关性高；但“自我进化”“跨设备同步”等能力仅有 README 自述，缺乏可验证细节。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.85,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/OpenAdaptAI/OpenAdapt",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 8,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "evidence",
+            "note": "17/24、44/44 等基准数据为项目自述，未独立核实，引用时应注明。"
+          }
+        ],
+        "overall_comment": "摘要准确，技术细节具体：确定性重放、记录身份校验、防重复提交、WAL 与 Ed25519 签名回执均有 README 支持，审计与验证视角具有特色。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 5,
+      "total_count": 5,
+      "passed_count": 3
+    }
+  },
+  "errors": []
+}

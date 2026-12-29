@@ -1,0 +1,32 @@
+{
+  "id": "github-20261024-leosssvip-dot-remotion-ad-video-skill",
+  "title": "leosssvip-dot/remotion-ad-video-skill: 一个面向 AI 编码代理的 Skill 工作流：从 URL 生成可编辑的广告视频项目，用 Remotion（React/",
+  "source": "github-trending",
+  "source_url": "https://github.com/leosssvip-dot/remotion-ad-video-skill",
+  "collected_at": "2026-10-24T00:00:00Z",
+  "summary": "一个面向 AI 编码代理的 Skill 工作流：从 URL 生成可编辑的广告视频项目，用 Remotion（React/TS）或 Hyperframes（HTML/CSS/GSAP）渲染，无需视频生成 AI。",
+  "analysis": {
+    "tech_highlights": [
+      "URL 到广告视频的自动化工作流，覆盖电商、游戏、SaaS 等多种产品类型",
+      "双渲染引擎（Remotion 与 Hyperframes）自动选择并记录选择理由",
+      "强制 ad-brief.json 契约，显式声明素材、假设与阻塞项，保证可编辑与可测试",
+      "代理无关（agent-agnostic），任何能读写文件并运行 Node 脚本的编码代理均可使用"
+    ],
+    "relevance_score": 6,
+    "reason": "思路有价值：用代码化、可编辑的渲染替代视频生成模型，适合广告素材的重复生产与品牌合规；但项目较新、生态与社区验证有限，且依赖外部编码代理与 Remotion/Hyperframes 环境，短期直接收益中等。",
+    "risks": []
+  },
+  "tags": [
+    "remotion",
+    "ai-agent",
+    "video-generation",
+    "workflow",
+    "javascript",
+    "advertising"
+  ],
+  "audience": [
+    "developer",
+    "marketer"
+  ],
+  "status": "reviewed"
+}

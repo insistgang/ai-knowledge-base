@@ -1,0 +1,33 @@
+{
+  "id": "github-20260916-canner-wrenai",
+  "title": "Canner/WrenAI: WrenAI 是开源生成式 BI 引擎，通过语义层与上下文层让 AI 代理生成受治理的 SQL、图表和仪表盘，支持 20",
+  "source": "github-trending",
+  "source_url": "https://github.com/Canner/WrenAI",
+  "collected_at": "2026-09-16T00:00:00Z",
+  "summary": "WrenAI 是开源生成式 BI 引擎，通过语义层与上下文层让 AI 代理生成受治理的 SQL、图表和仪表盘，支持 20+ 数据源。",
+  "analysis": {
+    "tech_highlights": [
+      "语义层/上下文层以可审查的 YAML 与 Markdown 存放在自有仓库，定义指标、枚举、单位、连接与示例",
+      "面向 Claude Code、Cursor、MCP 客户端、LangChain 等代理，提供受治理的 text-to-SQL 工作流",
+      "覆盖 BigQuery、Snowflake、PostgreSQL、ClickHouse、Redshift、Databricks 等 20+ 数据源",
+      "CLI 三命令快速上手，支持按需安装连接器扩展"
+    ],
+    "relevance_score": 8,
+    "reason": "直接服务于 AI 代理的 text-to-SQL 与 BI 场景，语义层治理与多数据源支持对开发者和数据团队有实用价值；但项目成熟度与效果需实际验证。",
+    "risks": []
+  },
+  "tags": [
+    "text-to-sql",
+    "semantic-layer",
+    "genbi",
+    "ai-agents",
+    "mcp",
+    "business-intelligence"
+  ],
+  "audience": [
+    "developer",
+    "data-engineer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

@@ -90,6 +90,94 @@
         "rag",
         "vector-database"
       ]
+    },
+    {
+      "name": "LucasAlegre/sumo-rl",
+      "url": "https://github.com/LucasAlegre/sumo-rl",
+      "summary": "Reinforcement Learning environments for Traffic Signal Control with SUMO. Compatible with Gymnasium, PettingZoo, and popular RL libraries.",
+      "stars": 1107,
+      "language": "Python",
+      "topics": [
+        "deep-reinforcement-learning",
+        "gym",
+        "gym-env",
+        "gymnasium",
+        "machine-learning",
+        "pettingzoo",
+        "python",
+        "reinforcement-learning",
+        "rl-algorithms",
+        "sumo",
+        "traffic-signal-control"
+      ],
+      "readme_excerpt": "SUMO-RL\nSUMO-RL provides a simple interface to instantiate Reinforcement Learning (RL) environments with SUMO for Traffic Signal Control.\nGoals of this repository:\nProvide a simple interface to work with Reinforcement Learning for Traffic Signal Control using SUMO\nSupport Multiagent RL\nCompatibility with gymnasium.Env and popular RL libraries such as stable-baselines3 and RLlib\nEasy customisation: state and reward definitions are easily modifiable\nThe main class is SumoEnvironment.\nIf instantiated with parameter 'single-agent=True', it behaves like a regular Gymnasium Env.\nFor multiagent environments, use env or parallel env to instantiate a PettingZoo environment with AEC or Parallel API, respectively.\nTrafficSignal is responsible for retrieving information and actuating on traffic lights using TraCI API.\nFor more details, check the documentation online.\nInstall\nInstall SUMO latest version:\nDon't forget to set SUMO HOME variable (default sumo installation path is /usr/share/sumo)\nImportant: for a huge performance boost ( 8x) with Libsumo, you can declare the variable:\nNotice that you will not be able to run with sumo-gui or with multiple simulations in parallel if this is active ("
+    },
+    {
+      "name": "0xK3vin/MegaMemory",
+      "url": "https://github.com/0xK3vin/MegaMemory",
+      "summary": "Persistent project knowledge graph for coding agents. MCP server with semantic search, in-process embeddings, and web explorer.",
+      "stars": 962,
+      "language": "TypeScript",
+      "topics": [
+        "agentic-coding",
+        "ai",
+        "ai-agents",
+        "claude-code",
+        "code-context",
+        "coding-agent",
+        "embeddings",
+        "knowledge-graph",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "opencode",
+        "persistent-memory",
+        "sqlite",
+        "typescript"
+      ],
+      "readme_excerpt": "MegaMemory\nPersistent project knowledge graph for coding agents.\nAn MCP server that lets your coding agent build and query a graph of concepts, architecture, and decisions — so it remembers across sessions .\nThe LLM is the indexer. No AST parsing. No static analysis. Your agent reads code, writes concepts in its own words, and queries them before future tasks. The graph stores concepts — features, modules, patterns, decisions — not code symbols.\nThe Loop\nunderstand → work → update\n1. Session start — agent calls list roots to orient itself\n2. Before a task — agent calls understand with a natural language query (or get concept for exact ID lookup)\n3. After a task — agent calls create concept or update concept to record what it built\nEverything persists in a per-project SQLite database at .megamemory/knowledge.db .\nInstallation\n[!NOTE]\nRequires Node.js >= 18. The embedding model ( 23MB) downloads automatically on first use.\nQuick Start\nRun the interactive installer and choose your editor:\n[!NOTE]\nThe installer only updates config files after a successful read/merge, and it will not overwrite existing plugin/command files unless they are already marked as MegaMemory-managed.\nWith openc"
+    },
+    {
+      "name": "aiming-lab/SkillRL",
+      "url": "https://github.com/aiming-lab/SkillRL",
+      "summary": "[NeurIPS'26] SkillRL: Evolving Agents via Recursive Skill-Augmented Reinforcement Learning",
+      "stars": 1085,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "SkillRL: Evolving Agents via Recursive Skill-Augmented Reinforcement Learning\nBridging the gap between raw experience and policy improvement through automatic skill discovery.\n🔥 News\n[09/24/2026] SkillRL was accepted at NeurIPS 2026! See you in 🌊 Atlanta!\n[05/10/2026] Released the code for SFT data generation under examples/sft data generation/ .\n[04/03/2026] Released the SFT dataset on 🤗HF!\n[03/02/2026] Due to an accidental misconfiguration, we lost several hundred GitHub stars. If you previously starred this repo, we'd appreciate a re-star ⭐!\n[02/23/2026] We released all the model checkpoints on HuggingFace! Feel free to use them as warm starts for continued RL training.\n[02/18/2026] The code of SkillRL was released!\n[02/10/2026] SkillRL paper was released on arXiv!\n📖 Overview\nSkillRL is a framework that enables LLM agents to learn high-level, reusable behavioral patterns from past experiences. While traditional memory-based methods store redundant and noisy raw trajectories, SKILLRL abstracts these into a hierarchical skill library.\n🤖 Key Features\nExperience-based Skill Distillation : Transforms successful trajectories into strategic patterns and failed ones into concise lessons"
+    },
+    {
+      "name": "GD4AI/obsidian-llm-wiki",
+      "url": "https://github.com/GD4AI/obsidian-llm-wiki",
+      "summary": "Karpathy's LLM Wiki implementation plugin for Obsidian - turns notes and PDFs into a linked, LLM-powered knowledge base with entity pages, concept pages, graph-powered Q&A, and local-first privacy.",
+      "stars": 932,
+      "language": "TypeScript",
+      "topics": [
+        "karpathy",
+        "knowledge-graph",
+        "knowledge-management",
+        "llm-wiki",
+        "note-taking",
+        "obsidian",
+        "obsidian-plugins",
+        "pdf",
+        "privacy-first"
+      ],
+      "readme_excerpt": "🧠 Karpathy LLM Wiki Plugin for Obsidian\nAn Obsidian plugin that turns your notes and documents into a connected, queryable knowledge base — the Karpathy LLM Wiki idea, built into the editor where you already write.\nZero-embedding graph retrieval • Native PDF, image & Office ingest • 15+ LLM providers • 14 languages • Local-first & No backend\nEnglish 简体中文 繁體中文 日本語 한국어 Deutsch Français Español Português Italiano Русский Nederlands Polski ไทย\nOfficial Site Obsidian Marketplace Blog Discussions\n🤔 Why this plugin? 🚀 Quick Start ✨ Features 🌐 Ecosystem 🔍 How retrieval works 🤖 Models ❓ FAQ 🔒 Privacy\n<a href=\"\nLeft: your untouched original note. Right: the interlinked wiki page generated from it — properties, aliases, description, and related concepts.\n🤔 Why this plugin?\nYou write notes. They sit in folders. Finding what relates to what means remembering threads you forgot months ago.\nOther open-source reimplementations of Karpathy's LLM Wiki idea exist — but none ships as a one-click Obsidian plugin. Most are CLI tools, Claude Code skills, or separate desktop apps; this one runs inside Obsidian — Graph View, ribbons, and command palette included.\nThree things we chose on purpose, not by ac"
+    },
+    {
+      "name": "Tencent-Hunyuan/UniRL",
+      "url": "https://github.com/Tencent-Hunyuan/UniRL",
+      "summary": "UniRL is a Framework for Unified Multimodal Model Reinforcement Learning",
+      "stars": 1080,
+      "language": "Python",
+      "topics": [
+        "ai-infrastructure",
+        "reinforcement-learning",
+        "sglang",
+        "vllm"
+      ],
+      "readme_excerpt": "A Reinforcement Learning Framework for Unified Multimodal Models\nU (you)· ni (need)· RL for unified multimodal intelligence\nNews 🚀\n[2026-12] UniRL paper released — \"UniRL: A Unified Framework for Generative Reinforcement Learning\" (arXiv, PDF).\n[2026-10] UniRL v0.2.0 released — 12 new model packages, SFT / agentic / async training modes, and SGLang 0.5.19 + vLLM-Omni 0.28 rollout stacks (release notes).\n[2026-06] DRPO released — \"Rethinking the Divergence Regularization in LLM RL\" (arXiv).\n[2026-06] Flow-DPPO released — \"FlowDPPO: Divergence Proximal Policy Optimization for Flow Matching Models\" (arXiv).\n[2026-06] CPPO released — \"Beyond Uniform Token-Level Trust Region in LLM Reinforcement Learning\" (arXiv).\nAbout 💡\nUniRL applies one RL post-training loop — generate samples, score them, compute\nadvantages, update the policy, and sync weights back to rollout workers —\nacross multimodal model families.\nUniRL is a layered, composable system. Each training entrypoint loads a\nHydra example config and creates the matching domain trainer . RL trainers\ncoordinate generation, scoring, and updates across pluggable\nrollout engines , algorithms , model bundles , reward services , and\nthe shar"
     }
   ]
 }

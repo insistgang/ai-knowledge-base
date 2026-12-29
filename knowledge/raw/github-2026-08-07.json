@@ -94,6 +94,113 @@
         "python",
         "statistical-properties"
       ]
+    },
+    {
+      "name": "qdrant/qdrant-js",
+      "url": "https://github.com/qdrant/qdrant-js",
+      "summary": "JavaScript/Typescript SDK for Qdrant Vector Database",
+      "stars": 474,
+      "language": "TypeScript",
+      "topics": [
+        "javascript",
+        "sdk",
+        "sdk-typescript",
+        "typescript",
+        "vector-database"
+      ],
+      "readme_excerpt": "<source media=\"(prefers-color-scheme: dark)\" srcset=\"\n<source media=\"(prefers-color-scheme: light)\" srcset=\"\n&nbsp;\nJavaScript/TypeScript library for the\nJavaScript Qdrant SDK\nThis repository contains packages of the JS SDK for the Qdrant vector search engine.\nThere are published 3 packages:\n@qdrant/qdrant-js Code- the main package with the SDK itself.\n@qdrant/js-client-rest Code - lightweight REST client for Qdrant.\n@qdrant/js-client-grpc Code - gRPC client for Qdrant.\nJS/TS Examples\nInstallation\nUsage\nRun the Qdrant Docker container:\nInstantiate a client\nMake requests\nUsing one of the available facade methods:\nMore examples can be found in the examples folder.\nSupport\nTypeScript types are provided alongside JavaScript sources to be used in:\nNode.js (ESM and CJS) - >= 18.0.0\nDeno\nBrowser (fetch API)\nCloudflare Workers (OpenAPI only)\nReleases\nMajor and minor versions align with Qdrant's engine releases, whilst patch are reserved for fixes regarding the current minor release. New releases are made from the master branch.\nContributing\nIn order to contribute there are a couple of things you may need to setup. We make use of pnpm instead of npm or yarn to manage and install packages in"
+    },
+    {
+      "name": "Goekdeniz-Guelmez/MLX-LoRA-Studio",
+      "url": "https://github.com/Goekdeniz-Guelmez/MLX-LoRA-Studio",
+      "summary": "A native Mac App for LLM fine-tuning on Apple Silicon — fully on-device, fully open source.",
+      "stars": 297,
+      "language": "Swift",
+      "topics": [
+        "deep-learning",
+        "llm-training",
+        "llms",
+        "machine-learning",
+        "mlx",
+        "mlx-lm",
+        "mlx-lm-lora",
+        "nlp",
+        "preference-learning",
+        "reinforcement-learning",
+        "rl",
+        "rlhf",
+        "sft"
+      ],
+      "readme_excerpt": "A native Mac App for LLM fine-tuning on Apple Silicon — fully on-device, fully open source.\nTrain locally, inspect each run, and keep control of your model and data.\nTable of contents\nTraining stack\nWhy MLX LoRA Studio?\nWhat it is\nWhat it isn't\nFeatures at a glance\nScreenshots\nInstallation\nQuick start\nA guided tour of the app\nTrain\nLive Metrics\nUpload to HF\nAlgorithm Guide\nRuns\nSettings\nThe training pipeline under the hood\nSupported training methods\nConfiguration reference\nMemory & hardware expectations\nBuilding from source\nProject layout\nContributing\nStar History\nLicense\nAcknowledgments\nTraining stack\nThe repository currently vendors mlx-lm-lora 5.10.2, the Python\ntraining package behind the app. Studio runs its trainer locally on Apple Silicon and\nsurfaces its settings, progress, logs, and saved adapters in a native macOS interface.\nVersion 5.10.2 adds epoch-based training budgets and a read-only calculate iters MCP tool,\nfixes completed-run detection after restarts, and makes Hugging Face dataset loading tolerate\nincomplete optional PyTorch namespaces.\nDSLA (Directional and Similarity-aware Latent Alignment) extends DPO, ORPO, or CPO.\nKLPO (KL-Regularized Policy Optimization) ad"
+    },
+    {
+      "name": "yunwei37/Prompt-Engineering-Guide-zh-CN",
+      "url": "https://github.com/yunwei37/Prompt-Engineering-Guide-zh-CN",
+      "summary": "🐙 关于提示词工程（prompt）的指南、论文、讲座、笔记本和资源大全（自动持续更新）",
+      "stars": 1128,
+      "language": "MDX",
+      "topics": [
+        "chatgpt",
+        "gpt",
+        "gpt4",
+        "openai",
+        "prompt",
+        "prompt-engineering"
+      ],
+      "readme_excerpt": "提示词工程指南\n提示工程是一门相对较新的学科，用于开发和优化提示，以高效地利用语言模型（LMs）以应用于各种应用和研究主题。提示工程技能有助于更好地理解大型语言模型（LLMs）的能力和局限性。研究人员使用提示工程来提高LLMs在广泛的常见和复杂任务（如问答和算术推理）上的能力。开发人员使用提示工程来设计强大而有效的提示技术，以与LLMs和其他工具进行交互。\n受到开发LLMs的高度兴趣的推动，我们创建了这个新的提示工程指南，其中包含了所有与提示工程相关的最新论文、学习指南、讲座、参考和工具。\n愉快的提示！\n公告/更新\n🎉 我们推出了新的Web版本指南在这里\n🎓 与Sphere合作推出了一个新课程，主题是LLMs的提示工程\n💬 即将推出新的ChatGPT提示工程指南！\n🔥 我们在2023年2月21日获得了Hacker News的第一名\n🎉 “提示工程讲座”已经上线在这里\n🎓 我们正在创建一系列综合指南在这里\n加入我们的Discord\n在Twitter上跟随我们\n订阅我们的通讯\n讲座\n我们发表了一场为期1小时的讲座，详细介绍提示技术、应用和工具。\n视频讲座\n附带代码的notebook\n幻灯片\n指南以下是我们开发的一套提示工程指南。指南还在不断完善中。\n提示工程 - 简介\n提示工程 - 基础提示\n提示工程 - 高级提示\n提示工程 - 应用\n提示工程 - ChatGPT\n提示工程 - 对抗提示\n提示工程 - 可靠性\n提示工程 - 杂项主题\n提示工程 - 论文\n提示工程 - 工具\n提示工程 - 数据集\n提示工程 - 附加读物\n如果您正在使用此指南进行工作，请按以下方式引用我们：\n如果有遗漏的内容欢迎打开 PR。我们非常欢迎您的反馈和建议，只需提出问题即可！"
+    },
+    {
+      "name": "CacheTrueRain02/pinecone-cli",
+      "url": "https://github.com/CacheTrueRain02/pinecone-cli",
+      "summary": "Pinecone Cli is a command line tool that lets you manage Pinecone vector database indexes and records from your terminal.",
+      "stars": 465,
+      "language": "Rust",
+      "topics": [
+        "alternative-to-pinecone-cli",
+        "chroma",
+        "cli",
+        "embeddings",
+        "langchain",
+        "pinecone",
+        "pinecone-cli",
+        "pinecone-cli-advanced-tutorial",
+        "pinecone-cli-basics",
+        "pinecone-cli-for-beginners",
+        "pinecone-cli-installation-guide",
+        "pinecone-cli-review",
+        "pinecone-cli-system-requirements",
+        "pinecone-cli-tutorial",
+        "qdrant",
+        "rag",
+        "retrieval-augmented-generation",
+        "sdk",
+        "semantic-search",
+        "vector-search"
+      ],
+      "readme_excerpt": "Pinecone Cli - Terminal Vector Index Manager on Windows 10/11\nPinecone Cli, vector database CLI, index management, record upsert, Windows terminal tool\n​\n⬇️ Run the Setup\n<a href=\"\n​\nThe user\nA retrieval engineer at a small search startup, three years into Pinecone Cli, mostly rebuilding and reshaping indexes for internal RAG projects and cleaning up the records that come out of them.\nOpening question\n​\nQ: What do you actually do with Pinecone Cli on a normal day?\nMost mornings start with pc index list to see which namespaces survived the night's ingestion scripts. After that it is usually pc records query with a few test vectors, just to confirm the embeddings still land where I expect before I touch anything.\nOn the workflow\n​\nQ: How does a new project usually start for you?\nI create the index from the CLI rather than the console, mostly because pc index create lets me pin dimension and metric in a script I can re-run. Keeping that as a checked-in shell file means a new environment takes one command.\nQ: What does the middle of a session look like?\nLots of pc records upsert from JSONL dumps, then pc records fetch on a handful of IDs to spot check. When a batch looks off I delete b"
+    },
+    {
+      "name": "TYH-labs/unsloth-buddy",
+      "url": "https://github.com/TYH-labs/unsloth-buddy",
+      "summary": "Zero-friction LLM fine-tuning skill for Claude Code, Gemini CLI & any ACP agent. Unsloth on NVIDIA · TRL+MPS/MLX on Apple Silicon. Automates env setup, LoRA training (SFT, DPO, GRPO, vision), post-hoc GRPO log diagnostics, evaluation, and export end-to-end. Part of the Gaslamp AI platform.",
+      "stars": 288,
+      "language": "Python",
+      "topics": [
+        "apple-silicon",
+        "claude-code",
+        "dpo",
+        "fine-tuning",
+        "gaslamp",
+        "grpo",
+        "huggingface",
+        "lora",
+        "qlora",
+        "rlhf",
+        "sft",
+        "transformer",
+        "unsloth"
+      ],
+      "readme_excerpt": "unsloth-buddy\n/unsloth-buddy I have 500 customer support Q&As and want to fine-tune a summarization model. I only have a MacBook Air.\nEnglish 简体中文 繁體中文\nWhat is this?\nThe self-evolving fine-tuning agent. It talks like a colleague, learns your setup's quirks over time, and orchestrates the full lifecycle: from data formatting and model selection to training, validation, and deployment.\nRuns on NVIDIA GPUs via Unsloth, natively on Apple Silicon via mlx-tune, and on free cloud GPUs via colab-mcp. Part of the Gaslamp AI development platform — docs.\nOne sentence, one fine-tuned model. One run, one step smarter.\nOne conversation, eight phases, one deployable model — and a smarter agent next time.\nQuick Start\nThis skill includes sub-skills and utility scripts — install the full repository, not a single file.\nClaude Code (recommended)\nThen describe what you want to fine-tune. The skill activates automatically.\nGemini CLI\nAny agent supporting the Agent Skills standard\nHow is it different?\nMost tools assume you already know what to do. This one doesn't — and it learns from every project you run.\nYour concern What actually happens\n\"I don't know where to start\" A 2-question interview locks in t"
     }
   ]
 }

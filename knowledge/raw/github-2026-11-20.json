@@ -1,0 +1,178 @@
+{
+  "source": "github",
+  "collected_at": "2026-11-20T00:00:00Z",
+  "items": [
+    {
+      "name": "Egoist-Machines/LodeDB",
+      "url": "https://github.com/Egoist-Machines/LodeDB",
+      "summary": "World's fastest and most compact embedded vector database: exact by default, multimodal, local-first, and GPU-accelerated",
+      "stars": 108,
+      "language": "Python",
+      "topics": [
+        "ann",
+        "clip",
+        "db",
+        "embeddings",
+        "gpu-acceleration",
+        "hybrid-search",
+        "image-search",
+        "ivf",
+        "local-first",
+        "multimodal",
+        "onnx",
+        "privacy",
+        "rag",
+        "rust",
+        "semantic-search",
+        "swift",
+        "turbovec",
+        "vector-database"
+      ],
+      "readme_excerpt": "LodeDB\n🔥 the fastest and most compact embedded vector database in the world 🌍\nBuilt by Egoist Machines, Inc. - efficient full-stack infrastructure\nfor reliable AI systems.\nLodeDB is great for local RAG; it's extremely fast , exact by default, in-process, and on-disk. We're the best drop-in durable memory backend for LangChain, LlamaIndex, and mem0 : the most\ncompact on disk, the fastest per single query, GPU-accelerated for batched search, and durable in\nabout a millisecond per write. Point any of them at LodeDB instead of its default store. Over 17.5k\ndocuments, per framework default:\nvs the framework's default store LangChain InMemoryVectorStore LlamaIndex SimpleVectorStore mem0 Qdrant\nOn-disk footprint 13.6× smaller (15 vs 199 MB) 9.9× smaller (15 vs 145 MB) 5.7× smaller (12 vs 70 MB)\nSingle-query p50 (CPU) 600× faster (0.45 vs 272 ms) 620× faster (0.44 vs 272 ms) 46× faster (0.59 vs 27 ms)\nBatched retrieval, 64 (GPU) 2,880× (11,049 vs 4 qps) 3,050× (11,297 vs 4 qps) 139× (5,084 vs 36 qps)\nDurable add of one memory 26,000× faster (0.26 ms vs 6.9 s) 57,000× faster (0.26 ms vs 14.8 s) 0.28 vs 0.44 ms (both sub-ms)\nAmong embedded stores, LodeDB has the smallest footprint and the fa"
+    },
+    {
+      "name": "Pythonation/ibn-taymiyyah-and-ai-",
+      "url": "https://github.com/Pythonation/ibn-taymiyyah-and-ai-",
+      "summary": "  > المستودع المرجعي لحلقة «ابن تيمية ابتكر الذكاء الاصطناعي»: قوالب هندسة الأوامر (Prompt Engineering)، ملفات توجيه الوكلاء (Claude/Cursor)، والتوثيق الأكاديمي والتراثي الكامل.",
+      "stars": 81,
+      "language": "unknown",
+      "topics": [],
+      "readme_excerpt": "🧠 ابن تيمية والذكاء الاصطناعي: المصادر، النصوص، وأدوات هندسة السياق\n<a href=\"\n✓ المصادر: موثقة ومحققة\n📖 الترخيص: مفتوح للجميع\n👉 👈\nمرحباً بك في المستودع المرجعي الخاص بحلقة: «ابن تيمية ابتكر الذكاء الاصطناعي!».\nيجمع هذا الملف كل ما وعدنا به في الفيديو: قوالب الأوامر البرمجية (Prompts) الجاهزة للنسخ، ملف إعداد وكلاء الذكاء الاصطناعي ( CLAUDE.md / AGENTS.md )، النصوص التراثية بمواضعها الدقيقة في المجلدات، والأوراق البحثية الغربية من جامعات أكسفورد وستانفورد وMIT ومختبرات IBM وجوجل ديب مايند.\n📺 اضغط هنا لمشاهدة الفيديو على يوتيوب ومشاركته\n📑 فهرس المحتويات\n1. 🚀 القوالب والأوامر البرمجية الجاهزة للنسخ (Prompts)\n2. 🤖 ملف توجيه وكلاء الذكاء الاصطناعي (Claude Code / Codex / Cursor)\n3. 📜 بنك النصوص والأقوال التراثية ومواضعها الدقيقة\n4. ⚖️ المصفوفة المقارنة: أرسطو vs ابن تيمية vs الذكاء الاصطناعي الحديث\n5. 📚 الفهرس الشامل للمصادر والكتب والأوراق العلمية (بروابط مباشرة)\n6. 🤝 المساهمة والتصويب ودعم استمرار المحتوى\n🚀 1. القوالب والأوامر البرمجية الجاهزة للنسخ (Prompts)\nأ) صيغة «التوجيه التمثيلي الذاتي» (Analogical Prompting) — للمسائل المعقدة\nتُستخدم هذه الصيغة (المستخلصة من أبحاث جامعة ستانفورد وجوجل ديب مايند في مؤتمر ICLR 2024 ) عندما تواجه مسألة برمجية، رياضية، أو تحليلية معقدة وليس لديك أمث"
+    },
+    {
+      "name": "abdimoallim/vdb",
+      "url": "https://github.com/abdimoallim/vdb",
+      "summary": "A header-only C vector database library",
+      "stars": 107,
+      "language": "C",
+      "topics": [],
+      "readme_excerpt": "vdb\nA lightweight, header-only C library for storing and searching high-dimensional vector embeddings with optional multithreading support.\nFeatures\nHeader-only implementation (single file: vdb.h )\nMultiple distance metrics (cosine, euclidean, dot product)\nOptional thread-safe operations via #define VDB MULTITHREADED\nSave/load database to/from disk\nCustom memory allocators support\nNo dependencies (except pthreads for multithreading)\nPython bindings (refer to vdb.py )\nUsage\nInclude vdb.h and compile with either approach, pthreads is not necessarily available which is why this is behind a flag.\nSingle-threaded:\nMulti-threaded:\nAPI Reference\nDatabase management\nvdb database vdb create(size t dimensions, vdb metric metric)\nCreates a new vector database.\nvoid vdb destroy(vdb database db)\nFrees all resources associated with the database.\nsize t vdb count(const vdb database db)\nReturns the number of vectors in the database.\nsize t vdb dimensions(const vdb database db)\nReturns the dimensionality of vectors.\nVector operations\nvdb error vdb add vector(vdb database db, const float data, const char id, void metadata)\nAdds a vector to the database with optional ID and metadata.\nvdb error vdb re"
+    },
+    {
+      "name": "zhuangwenhui/CodingSkills",
+      "url": "https://github.com/zhuangwenhui/CodingSkills",
+      "summary": "Reusable skills for AI coding assistants (Claude Code / Codex): Python and C++ code-style rules, prompt engineering, hook authoring, and an incremental-change workflow.",
+      "stars": 81,
+      "language": "unknown",
+      "topics": [],
+      "readme_excerpt": "CodingSkills\nPersonal, reusable skills for AI coding assistants (Claude Code / Codex).\nEach folder is a self-contained skill: a SKILL.md plus, where useful, a\nreferences/ deep-dive rule sheet and an agents/openai.yaml for Codex.\nSkills\nSkill What it does\npython-code-format Python 3.12 style decisions — formatting, naming, docstrings, logging, resource handling. Includes a detailed references/ rule sheet.\ncpp-code-format C++/C (C++20) style — layout, naming, headers/includes, comments, error handling, logging messages. Includes a detailed references/ rule sheet.\nprompt-engineering Writing and optimizing prompts, commands, hooks, and sub-agent instructions for LLM interactions.\ncreate-hook Author a hook ( .json ) to enforce policy or automate agent lifecycle events.\nincremental-change-cycle Run an incremental change cycle — checklist continuity and repeated review checkpoints — for long-running, high-token work.\nUse\nDrop a skill folder into your assistant's skills directory and invoke it by name:\nClaude Code: /.claude/skills/ /\nCodex: /.codex/skills/ /\nLicense\nMIT © 2026 WENHUIZ"
+    },
+    {
+      "name": "PaulKinlan/idb-vector",
+      "url": "https://github.com/PaulKinlan/idb-vector",
+      "summary": "A simple vector database built on idb",
+      "stars": 106,
+      "language": "JavaScript",
+      "topics": [],
+      "readme_excerpt": "Vector IDB\nIndexedDB as a Vector Database — store embeddings and search by exact cosine similarity directly in the browser with zero runtime dependencies.\nidb-vector wraps IndexedDB for client-side vector storage and exact top- k retrieval, inspired by vector search systems like Polymath and Pinecone. It supports exact cursor scans ( query ), caller-indexed candidate filtering ( queryCandidates ), opt-in in-memory packed snapshots ( createSnapshot ), opt-in int8 bounded-rerank side-stores ( buildSideStore / querySideStore ), and geometry utilities ( diagnose / fitWhitening ). Background context: IndexedDB as a Vector Database.\n[!IMPORTANT]\nCritical Contract & Caveats\n- Top-level vectorPath only: vectorPath must name one top-level property holding an Array of finite, non-zero numbers. A dotted name such as \"nested.vector\" is refused at construction with a TypeError (the library reads record[vectorPath] literally rather than resolving an IndexedDB key path), and \" proto \" is refused for the same reason.\n- Pre-transaction validation & Float64 bounds: insert() , update() , query() , queryCandidates() , querySideStore() , and snapshot.query() validate inputs and Float64 squared-magnitud"
+    },
+    {
+      "name": "anyproto/any-store",
+      "url": "https://github.com/anyproto/any-store",
+      "summary": "Document-oriented embedded database for Go: MongoDB-like queries, indexes, full-text and vector search, ACID transactions, multi-process access. Pure Go, no CGO.",
+      "stars": 106,
+      "language": "Go",
+      "topics": [
+        "btree",
+        "database",
+        "document-database",
+        "embedded-database",
+        "full-text-search",
+        "go",
+        "golang",
+        "nosql",
+        "vector-search",
+        "wal"
+      ],
+      "readme_excerpt": "Any Store\nA document-oriented embedded database for Go with a MongoDB-like query language, built on an in-tree btree/pager/WAL storage engine derived from SQLite (aligned with its design, not a literal port — the on-disk format is our own).\nSchema-less documents, rich indexes, full-text and vector search, ACID transactions, multi-process access, page-level integrity and optional encryption — pure Go, no CGO.\nFeatures\nMongo-style queries — $eq/$in/$gt/... , logical operators, dot-path fields, modifiers ( $set , $inc , ...). Formal semantics in docs/query-filter-contract.md.\nIndexes — compound, unique, sparse, multikey (arrays), asc/desc per field; created and dropped at runtime.\nCost-based planner — index selection driven by btree page statistics and per-prefix selectivity sketches; Explain() shows the chosen plan and its candidates.\nFull-text search — btree-resident inverted index with BM25 ranking via $text : phrases, prefixes, anchored and per-field matching for search-as-you-type. See docs/full-text-search.md.\nVector search — btree-resident ANN indexes (IVF-SQ, HNSW, brute-force) via $knn . See docs/vector-search.md and docs/vector-engine.md.\nAggregation — MongoDB-style pipeline"
+    },
+    {
+      "name": "zunor/paro",
+      "url": "https://github.com/zunor/paro",
+      "summary": "An AI-native multi-model database unifying SQL, vector, full-text, graph, and sandboxed Python — for transactional, analytical, and agent workloads.",
+      "stars": 106,
+      "language": "Rust",
+      "topics": [
+        "ai-native",
+        "analytical-database",
+        "columnar-database",
+        "database",
+        "full-text-search",
+        "graph-database",
+        "hnsw",
+        "multi-moldel-database",
+        "olap",
+        "postgresql",
+        "rust",
+        "sql",
+        "sql-pgq",
+        "storage-engine",
+        "vector-search"
+      ],
+      "readme_excerpt": "An AI-native multi-model database built for agents, not just applications.\nVector search · full-text ranking · graph traversal · Python UDFs — one SQL engine, one query.\nParo is a multi-model database written in Rust. It unifies relational, vector, full-text, and graph workloads — no sidecar services, no cross-system glue code. A single SQL statement can walk a social graph, rank documents by keyword relevance, re-rank by embedding similarity, and invoke a Python UDF — served from a consistent snapshot while concurrent writers commit under serializable isolation.\n[!WARNING]\nParo is currently in beta.\nExpect rough edges in driver/ORM compatibility, steady-state performance, and on-disk format stability. Best used for evaluation and prototyping today — not production-critical workloads yet.\nFeatures\nMulti-model — structured and semi-structured data as first-class citizens in one engine.\nColumnar storage — column-oriented layout optimized for scan-heavy analytical workloads.\nSIMD execution — vectorized compute kernels exploiting hardware-level parallelism for distance functions, expression evaluation, and more.\nSQL-first — PostgreSQL wire protocol and a familiar SQL dialect; psql work"
+    },
+    {
+      "name": "milvus-io/milvus-docs",
+      "url": "https://github.com/milvus-io/milvus-docs",
+      "summary": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search",
+      "stars": 105,
+      "language": "JavaScript",
+      "topics": [
+        "documentation",
+        "milvus"
+      ],
+      "readme_excerpt": "Milvus Documentation\nWelcome to Milvus documentation!\nThis repository contains technical documentation for Milvus, the world's most advanced open-source vector database. Visit Milvus.io or Web content repo for fully rendered documents.\nEach branch corresponds to a Milvus release by name. We've set the branch of the latest Milvus release as the default branch. For documentation of a different Milvus release, switch to the corresponding branch.\nIndex\nSuggest changes\nContribute to Milvus docs\nActive Milvus releases\nOther contributing channels\nReference\nGet in touch\nSuggest changes\nHave a new topic that you want to include in the docs? Need additional instructions or clarifications? Spot a broken link? Please open an issue.\nContribute to Milvus docs\nWant to be a contributor to the docs? See CONTRIBUTING for details about setting yourself up and getting started.\nYou can also edit the docs with an AI coding agent: this repository ships the edit-docs agent skill, which guides agents through modifying or adding pages (including sidebar placement and doc-standard conformance) and always delivers changes as a pull request. See Editing docs with an AI agent for details.\nActive Milvus releases"
+    },
+    {
+      "name": "weaviate/typescript-client",
+      "url": "https://github.com/weaviate/typescript-client",
+      "summary": "Official TypeScript client for Weaviate, the open-source vector database. Use @weaviate/node for Node.js and @weaviate/web for browsers and edge runtimes. Manage collections and run vector, keyword and hybrid search.",
+      "stars": 105,
+      "language": "TypeScript",
+      "topics": [
+        "generative-search",
+        "hybrid-search",
+        "image-search",
+        "javascript",
+        "neural-search",
+        "nodejs",
+        "search-engine",
+        "semantic-search",
+        "typescript",
+        "vector-database",
+        "vector-search",
+        "weaviate"
+      ],
+      "readme_excerpt": "Weaviate TypeScript client\nThe official JavaScript and TypeScript client for Weaviate, the open-source vector database.\nPackages\nPackage Use it for Runtime\n@weaviate/node Server-side apps, scripts and data ingestion. Talks to Weaviate over REST and gRPC. Node.js\n@weaviate/web Apps that run in a browser or an edge runtime. Talks to Weaviate over REST and gRPC-Web. Browsers and edge runtimes\n@weaviate/core Shared code used by both clients. It is installed for you, so do not install it directly. Node.js, browsers and edge runtimes\nFor Weaviate Agents such as the Query Agent, use the companion package @weaviate/agents .\nInstall\nFor browsers and edge runtimes, install @weaviate/web instead.\n@weaviate/node needs Node.js 22 or later. It supports both ES modules ( import ) and CommonJS ( require ).\nQuickstart\nThis example needs a local Weaviate with no vectorizer module. See Run Weaviate with Docker. The example brings its own vectors and searches with nearVector .\nThe example uses top-level await , so run it as an ES module. For example, save it as quickstart.mts and run npx tsx quickstart.mts .\nWith CommonJS, load the client with require and wrap the code in an async function:\nTo connect"
+    },
+    {
+      "name": "aws-samples/sample-genai-on-eks-starter-kit",
+      "url": "https://github.com/aws-samples/sample-genai-on-eks-starter-kit",
+      "summary": "A comprehensive toolkit for deploying production-ready Generative AI infrastructure on Amazon EKS. Includes pre-configured components for:  🚀 AI Gateway (LiteLLM) 🤖 LLM Serving (vLLM, SGLang, Ollama) 📊 Vector Databases, 🔍 Embedding Models (TEI) 📈 Observability (Langfuse, Phoenix) etc. Fast-track your GenAI deployment with Kubernetes",
+      "stars": 104,
+      "language": "JavaScript",
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "ai-engineering",
+        "ai-gateway",
+        "ai-platform",
+        "amazon-eks",
+        "aws",
+        "generative-ai",
+        "gpu-inference",
+        "kubernetes",
+        "langfuse",
+        "llm-inference",
+        "llm-serving",
+        "llmops",
+        "mcp-server",
+        "nvidia-dynamo",
+        "terraform",
+        "vector-database",
+        "vllm"
+      ],
+      "readme_excerpt": "GenAI on EKS Starter Kit\nA production-ready starter kit for deploying generative AI infrastructure on Amazon EKS (Elastic Kubernetes Service). Deploy LLM serving engines (vLLM, SGLang, TGI), AI gateways, vector databases, GPU-accelerated inference platforms, and AI agent frameworks on Kubernetes with a single CLI command. Built for teams running self-hosted LLMs and AI workloads on AWS.\nThe starter kit includes the configurable components and examples from several categories:\nAI Gateway - LiteLLM, Kong AI Gateway OSS\nLLM Model - vLLM, SGLang, Ollama\nEmbedding Model - Text Embedding Inference (TEI)\nObservability (o11y) - Langfuse, Phoenix\nGUI App - Open WebUI\nVector Database - Qdrant, Chroma, Milvus\nWorkflow Automation - n8n\nAI Agent - OpenClaw\nMCP Server - FastMCP 2.0\nAI Agent Framework - Strands Agents , Agno\nPrerequisites\nBefore you begin, ensure you have the following tools installed:\nAWS CLI\nTerraform\nNode.js\nkubectl\nHelm\nDocker and Buildx\nInitial Setup\n1. Install dependencies:\n2. Configure environment variables:\nThis will prompt you to enter values for environment variables. Then, it will save the values on .env.local . There are a few important ones, including:\nREGION - AWS r"
+    }
+  ]
+}

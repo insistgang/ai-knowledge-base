@@ -1,0 +1,32 @@
+{
+  "id": "github-20261025-osaurus-ai-osaurus",
+  "title": "osaurus-ai/osaurus: Osaurus 是纯 Swift 编写的 macOS 开源 AI 代理框架，支持本地/云端模型、持久记忆、技能与工具调用",
+  "source": "github-trending",
+  "source_url": "https://github.com/osaurus-ai/osaurus",
+  "collected_at": "2026-10-25T00:00:00Z",
+  "summary": "Osaurus 是纯 Swift 编写的 macOS 开源 AI 代理框架，支持本地/云端模型、持久记忆、技能与工具调用，可离线运行，MIT 许可。",
+  "analysis": {
+    "tech_highlights": [
+      "纯 Swift 原生实现，面向 Apple Silicon，无 Electron 依赖",
+      "本地优先：代理、记忆、工具与密钥保存在本机，支持完全离线运行",
+      "模型可替换：切换本地或云端模型时保留记忆、工具与身份层",
+      "集成 MCP、MLX、Apple Foundation Models 等生态"
+    ],
+    "relevance_score": 7,
+    "reason": "对 macOS 本地 AI 代理开发有直接参考价值，架构思路（模型无关的记忆/工具层）值得借鉴；但仅限 macOS 生态，且 README 摘录未提供性能或成熟度证据。",
+    "risks": []
+  },
+  "tags": [
+    "macos",
+    "swift",
+    "ai-agent",
+    "local-llm",
+    "mcp",
+    "mlx"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

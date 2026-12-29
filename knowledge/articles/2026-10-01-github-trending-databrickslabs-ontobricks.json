@@ -1,0 +1,33 @@
+{
+  "id": "github-20261001-databrickslabs-ontobricks",
+  "title": "databrickslabs/ontobricks: Databricks 实验室的 OntoBricks 将 Databricks 表转为动态知识图谱，支持 OWL/RDF",
+  "source": "github-trending",
+  "source_url": "https://github.com/databrickslabs/ontobricks",
+  "collected_at": "2026-10-01T00:00:00Z",
+  "summary": "Databricks 实验室的 OntoBricks 将 Databricks 表转为动态知识图谱，支持 OWL/RDFS/SHACL/SPARQL 等开放标准，并通过 MCP 工具向 AI 智能体暴露本体设计与推理能力。",
+  "analysis": {
+    "tech_highlights": [
+      "基于开放标准（OWL、RDFS、SHACL、SPARQL、SWRL、R2RML）构建知识图谱与推理",
+      "通过 MCP 工具向 AI 智能体暴露本体设计与推理能力",
+      "支持 Graph RAG、图模式检测与模拟",
+      "与 Databricks 表及 Lakebase 集成，提供可视化设计器与 Cohort Builder"
+    ],
+    "relevance_score": 7,
+    "reason": "项目将知识图谱、本体推理与 AI 智能体结合，并深度集成 Databricks 生态，对构建 Graph RAG 和语义层有直接帮助；但当前为 0.9.5 早期版本，且强依赖 Databricks 平台，通用性受限。",
+    "risks": []
+  },
+  "tags": [
+    "knowledge-graph",
+    "ontology",
+    "mcp",
+    "graph-rag",
+    "databricks",
+    "sparql"
+  ],
+  "audience": [
+    "developer",
+    "researcher",
+    "data-engineer"
+  ],
+  "status": "reviewed"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "github-20261018-ucsc-real-tokencleaning",
+  "title": "UCSC-REAL/TokenCleaning: UCSC 团队 ICML 2025 论文官方实现，提出 token 级数据清洗流程，用于 LLM 监督微调（SFT）的细",
+  "source": "github-trending",
+  "source_url": "https://github.com/UCSC-REAL/TokenCleaning",
+  "collected_at": "2026-10-18T00:00:00Z",
+  "summary": "UCSC 团队 ICML 2025 论文官方实现，提出 token 级数据清洗流程，用于 LLM 监督微调（SFT）的细粒度数据选择。",
+  "analysis": {
+    "tech_highlights": [
+      "从噪声标签视角评估 token 质量，过滤无信息 token 并保留关键任务信息",
+      "基于模型更新对每个 token 的影响度进行度量，并采用阈值分离",
+      "支持固定参考模型单次清洗与自演化参考模型迭代清洗两种流程"
+    ],
+    "relevance_score": 7,
+    "reason": "针对 SFT 数据质量提供可复现的 token 级筛选方法，对 LLM 微调实践有直接帮助；但项目较新，README 摘录未展示完整实验与性能数据，实际效果需自行验证。",
+    "risks": []
+  },
+  "tags": [
+    "llm",
+    "instruction-tuning",
+    "data-selection",
+    "sft",
+    "token-cleaning"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

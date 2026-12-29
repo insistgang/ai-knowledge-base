@@ -102,6 +102,107 @@
         "qqbot",
         "telegram"
       ]
+    },
+    {
+      "name": "deanpeters/Product-Manager-Skills",
+      "url": "https://github.com/deanpeters/Product-Manager-Skills",
+      "summary": "Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agents.",
+      "stars": 8493,
+      "language": "HTML",
+      "topics": [
+        "ai-agents",
+        "ai-product-management",
+        "claude-skills",
+        "pm-frameworks",
+        "product-management"
+      ],
+      "readme_excerpt": "Product Manager Skills\nReady-made PM skills for your AI assistant. A skill is a short instruction file that teaches an AI how to do one PM job the way a pro would, such as writing a PRD or mapping stakeholders, so you stop re-explaining your process every time.\nTry it in five minutes\n1. Download the starter pack and unzip it.\n2. In Claude, open Settings → Capabilities → Skills and upload one skill ZIP from inside the folder. Using Claude Code, Codex or something else? Jump to Get Started.\n3. Start a chat and paste this, swapping in your own details:\nYou should see Claude name the skill it is using and start asking you questions. Arriving empty-handed is fine: the skills ask for what they need.\n97 battle-tested PM frameworks, ready for Claude, Codex, ChatGPT, and any agent that can read structured knowledge.\nWhy This Exists\nGeneric AI output is a PM's worst enemy. When you tell your agent \"write a PRD\" without shared context, you get a generic document that no stakeholder trusts and no engineer can act on.\nThis library gives both you and your AI agent the same professional foundation: the why behind each framework, the failure modes to avoid, and the judgment to apply them correctly"
+    },
+    {
+      "name": "zjunlp/EasyEdit",
+      "url": "https://github.com/zjunlp/EasyEdit",
+      "summary": "[ACL 2024] An Easy-to-use Knowledge Editing Framework for LLMs.",
+      "stars": 2952,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "artificial-intelligence",
+        "baichuan",
+        "chatgpt",
+        "cknowedit",
+        "easyedit",
+        "easyedit2",
+        "efficient",
+        "gpt",
+        "knowedit",
+        "knowledge-editing",
+        "knowlm",
+        "large-language-models",
+        "llama",
+        "mmedit",
+        "model-editing",
+        "natural-language-processing",
+        "safeedit",
+        "tool",
+        "trustworthy-ai",
+        "unlearning"
+      ],
+      "readme_excerpt": "Installation •\nQuickStart •\n<a href=\" •\n<a href=\" •\n<a href=\" •\n<a href=\" •\nContributors •\n<a href=\" •\nVideo •\nFeatured By AK\n⭐ Key News\n✨ EasyEdit Beginner's Guide officially published!\nWe have written a detailed beginner's guide for EasyEdit, specifically tailored for newcomers to the fields of knowledge editing and model editing. By reading this manual, you can quickly understand and start using EasyEdit.\n✨ EasyEdit blog published!\nWe have also published a blog post titled \"Take Control of What Your LLM Knows and Does — with the EasyEdit Tool Series\", where you can learn more about how EasyEdit empowers you to control and edit your LLM’s knowledge and behavior.\n&nbsp;\n📢 Update\n🔥 EasyEdit 2.0 officially published!\nUnlike EasyEdit1.0, which achieves knowledge editing by updating internal parameters or introducing additional parameters, EasyEdit2 enables real-time steering of LLMs during inference. It provides a unified framework for controllability without retraining, seamlessly integrating various steering methods for ease of use and evaluation.\n&nbsp; 👉 [README] (for more details).\nTable of Contents\nTable of Contents\n🔔News\nEditing Demo\nKnowledge Editing\nTask Definition\nKnowledge"
+    },
+    {
+      "name": "modelcontextprotocol/python-sdk",
+      "url": "https://github.com/modelcontextprotocol/python-sdk",
+      "summary": "The official Python SDK for Model Context Protocol servers and clients",
+      "stars": 25302,
+      "language": "Python",
+      "topics": [
+        "mcp",
+        "mcp-client",
+        "mcp-server",
+        "python"
+      ],
+      "readme_excerpt": "MCP Python SDK\nThe official Python SDK for building MCP servers and clients\n[![PyPI][pypi-badge]][pypi-url]\n[![MIT licensed][mit-badge]][mit-url]\n[![Python Version][python-badge]][python-url]\n[![Documentation][docs-badge]][docs-url]\n[![Protocol][protocol-badge]][protocol-url]\n[![Specification][spec-badge]][spec-url]\nDocumentation · Get started · API reference · Migration guide\nWhat is MCP?\nThe Model Context Protocol lets you build servers that expose data and functionality to LLM applications in a secure, standardized way. Think of it like a web API, but designed for LLM interactions. With this SDK you can:\nBuild MCP servers that expose tools, resources, and prompts to any MCP host\nBuild MCP clients that connect to any MCP server\nSpeak every standard transport: stdio, Streamable HTTP, and SSE\nFeatures\nSchemas from type hints. Write tools, resources and prompts as Python functions. The SDK generates the schemas and validates the arguments.\nWorks with any MCP host. Connect your server to Claude, Cursor, VS Code and others. Your server supports the current protocol version and earlier versions.\nLocal or remote. Run your server over stdio or Streamable HTTP, or add it to a FastAPI or S"
+    },
+    {
+      "name": "CaviraOSS/LongMemory",
+      "url": "https://github.com/CaviraOSS/LongMemory",
+      "summary": "Local persistent memory store for LLM applications including claude desktop, github copilot, codex, antigravity, etc.",
+      "stars": 4659,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "ai-infrastructure",
+        "ai-memory",
+        "artificial-intelligence",
+        "cognitive-architecture",
+        "embeddings",
+        "gemini",
+        "llm",
+        "long-term-memory",
+        "longmemory",
+        "memory",
+        "memory-engine",
+        "memory-retrieval",
+        "ollama",
+        "one-line",
+        "openai",
+        "rag",
+        "supermemory",
+        "vector-database"
+      ],
+      "readme_excerpt": "LongMemory\nDurable, temporal, governed memory for AI agents. Not just RAG. Not just a vector database. Local-first and self-hosted.\nLongMemory is made possible by the support of our sponsors and partners.\nInfrastructure sponsorship\n1M-context uncensored LLM API · zero data retention\nFor sponsorship opportunities, contact nullure@cavira.app .\nLongMemory is a cognitive memory engine for LLM applications and autonomous agents.\nDurable local-first storage with SQLite\nImmutable content, provenance, and temporal truth\nStrict, historical, associative, grounded, and multilingual recall\nExplainable evidence selection and token-bounded context\nGoverned project memory, Skills, Chat Memory, LLM-Wiki, and CodeGraph\nOne TypeScript engine across npm, CLI, HTTP, MCP, dashboard, and VS Code\nNative integrations for agent hosts, automation tools, and Python frameworks\nYour model stays stateless. Your application stops being amnesiac.\n1. Use It in 10 Seconds\nInstall as a library\nNo service or external database is required for in-memory use.\nFor optional evidence-grounded answers with your own model, use the exported\nanswer from evidence adapter. It accepts authorized evidence, validates cited\nexcerpts"
+    },
+    {
+      "name": "google-research/paper-orchestra",
+      "url": "https://github.com/google-research/paper-orchestra",
+      "summary": "PaperOrchestra is a multi-agent framework for automated AI research paper writing.",
+      "stars": 8453,
+      "language": "Python",
+      "topics": [
+        "ai-research-assistant",
+        "multi-agent-systems"
+      ],
+      "readme_excerpt": "🎻 PaperOrchestra: A Multi-Agent Framework for Automated AI Research Paper Writing\nYiwen Song 1 , Yale Song 1 , Tomas Pfister 1 , and Jinsung Yoon 1\n1 Google Cloud AI Research\nPaperOrchestra is a multi-agent framework for automated AI research paper writing. It flexibly transforms unconstrained pre-writing materials (ideas and experimental logs) into submission-ready LaTeX manuscripts, including comprehensive literature synthesis and generated visuals, such as plots and conceptual diagrams.\nActing like an orchestrated team of specialized agents, it handles outline generation, literature review, section writing, content refinement, and plotting to close the gap between raw research materials and submission ready papers.\nKey Features\nMulti-Agent Pipeline : Orchestrates specialized agents (Outline, Literature Review, Section Writing, Content Refinement, Plotting) for end-to-end paper generation.\nComprehensive Literature Synthesis : Automatically searches, prioritizes, and integrates relevant literature into the manuscript.\nVisuals Generation : Generates plots and supports the inclusion of conceptual diagrams.\nLaTeX Automation : Produces submission-ready LaTeX manuscripts adhering to ta"
     }
   ]
 }

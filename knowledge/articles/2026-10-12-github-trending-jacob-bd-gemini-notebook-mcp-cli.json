@@ -1,0 +1,32 @@
+{
+  "id": "github-20261012-jacob-bd-gemini-notebook-mcp-cli",
+  "title": "jacob-bd/gemini-notebook-mcp-cli: 为 Google Gemini Notebook（原 NotebookLM）提供 CLI、MCP 服务器和 AI 技能包",
+  "source": "github-trending",
+  "source_url": "https://github.com/jacob-bd/gemini-notebook-mcp-cli",
+  "collected_at": "2026-10-12T00:00:00Z",
+  "summary": "为 Google Gemini Notebook（原 NotebookLM）提供 CLI、MCP 服务器和 AI 技能包，支持笔记本管理、来源添加、研究、引用问答及多种 Studio 产物生成下载。",
+  "analysis": {
+    "tech_highlights": [
+      "同时提供 CLI（nlm）与 MCP 服务器（notebooklm-mcp），可接入 Claude、Cursor、Windsurf 等 AI 工具",
+      "覆盖 NotebookLM 主要功能：来源添加（URL/YouTube/文件/Drive）、Web 与 Drive 研究、带引用问答",
+      "支持生成并下载多种 Studio 产物，包括音频/沉浸式音频概览、视频、幻灯片、信息图、报告、思维导图、测验和闪卡等",
+      "附带 AI agent skill，便于在代理工作流中调用"
+    ],
+    "relevance_score": 7,
+    "reason": "对需要将 NotebookLM 能力集成到终端或 AI 代理工作流的开发者有直接帮助，功能覆盖较全；但属于第三方非官方封装，企业版支持仍为实验性，且依赖外部服务，长期稳定性不确定。",
+    "risks": []
+  },
+  "tags": [
+    "mcp",
+    "cli",
+    "notebooklm",
+    "gemini",
+    "ai-agent",
+    "python"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

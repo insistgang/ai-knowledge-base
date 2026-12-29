@@ -1,0 +1,606 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-09-01T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/facebookresearch/project_superdex",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "facebookresearch/project_superdex",
+        "url": "https://github.com/facebookresearch/project_superdex",
+        "summary": "SuperDex brings together a purpose-built physics engine, robotics authoring tools, VR-based teleoperation, and a scalable reinforcement learning interface in a unified simulation platform.",
+        "stars": 943,
+        "language": "C++",
+        "topics": [],
+        "readme_excerpt": "Project SuperDex\nA unified platform for dexterous manipulation research\nWelcome to Project SuperDex.\nSuperDex brings together a purpose-built physics engine, robotics authoring\ntools, a scalable reinforcement learning interface, and VR-based teleoperation\nin a unified simulation platform, with additional capabilities planned for\nfuture releases.\nVisit the Project SuperDex website for more.\nThreaded Screw Manipulation\nBuilding blocks\nSuperDex Physics — A contact-first physics engine purpose-built for tactile\nmanipulation, and applicable wherever stable contact and accurate sensing\nmatter. This is the simulation backbone of Project SuperDex.\nSuperDex Robotics — A robotics SDK that provides robot definitions and\ncomposition, controllers, sensors, actuators, and the framework that\naggregates them into complete simulation configs.\nSuperDex Recorder — Records simulations, robots, and their controllers as\nRerun episodes that you can view, read back, and restore.\nSuperDex Studio — A lightweight desktop GUI authoring and visualization\napplication for creating, editing, and validating the simulation assets —\nrobots, meshes, task prefabs, and scenes.\nSuperDex Lab — A framework for training an"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 facebookresearch/project_superdex，SuperDex brings together a purpose-built physics engine, rob",
+        "tech_highlights": [
+          "C++ 项目, 943 stars"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(943 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/uma-pi1/kge",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "uma-pi1/kge",
+        "url": "https://github.com/uma-pi1/kge",
+        "summary": "LibKGE - A knowledge graph embedding library for reproducible research",
+        "stars": 838,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "LibKGE is a PyTorch-based library for efficient training, evaluation, and\nhyperparameter optimization of [knowledge graph\nembeddings]( (KGE). It is highly\nconfigurable, easy to use, and extensible. Other KGE frameworks are [listed\nbelow](#other-kge-frameworks).\nThe key goal of LibKGE is to foster reproducible research into (as well as\nmeaningful comparisons between) KGE models and training methods. As we argue in\nour ICLR 2020 paper\n(see video), the choice\nof training strategy and hyperparameters are very influential on model performance,\noften more so than the model class itself. LibKGE aims to provide clean\nimplementations of training, hyperparameter optimization, and evaluation\nstrategies that can be used with any model. Every potential knob or heuristic\nimplemented in the framework is exposed explicitly via well-documented\nconfiguration files (e.g., see here and\nhere). LibKGE also provides the most\ncommon KGE models and new ones can be easily added (contributions welcome!).\nFor link prediction tasks, rule-based systems such as\nAnyBURL are a competitive\nalternative to KGE.\nUPDATE : LibKGE now includes GraSH, an\nefficient multi-fidelity hyperparameter optimization algorithm for l"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 uma-pi1/kge，LibKGE - A knowledge graph embedding library for reproducibl",
+        "tech_highlights": [
+          "Python 项目, 838 stars"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(838 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/ai4co/rl4co",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "ai4co/rl4co",
+        "url": "https://github.com/ai4co/rl4co",
+        "summary": "A PyTorch library for all things Reinforcement Learning (RL) for Combinatorial Optimization (CO)",
+        "stars": 942,
+        "language": "Python",
+        "topics": [
+          "attention",
+          "attention-model",
+          "benchmark",
+          "combinatorial-optimization",
+          "cvrp",
+          "electronic-design-automation",
+          "hydra",
+          "neural-combinatorial-optimization",
+          "operations-research",
+          "pytorch-lightning",
+          "reinforcement-learning",
+          "scheduling",
+          "tensordict",
+          "torchrl",
+          "tsp",
+          "vehicle-routing-problem"
+        ],
+        "readme_excerpt": "<a href=\"\nGetting Started\nUsage\nContributing\n<a href=\"\nJoin Us\nAn extensive Reinforcement Learning (RL) for Combinatorial Optimization (CO) benchmark. Our goal is to provide a unified framework for RL-based CO algorithms, and to facilitate reproducible research in this field, decoupling the science from the engineering.\nRL4CO is built upon:\nTorchRL: official PyTorch framework for RL algorithms and vectorized environments on GPUs\nTensorDict: a library to easily handle heterogeneous data such as states, actions and rewards\nPyTorch Lightning: a lightweight PyTorch wrapper for high-performance AI research\nHydra: a framework for elegantly configuring complex applications\nWe offer flexible and efficient implementations of the following policies:\nConstructive : learn to construct a solution from scratch\nAutoregressive (AR) : construct solutions one step at a time via a decoder\nNonAutoregressive (NAR) : learn to predict a heuristic, such as a heatmap, to then construct a solution\nImprovement : learn to improve a pre-existing solution\nWe provide several utilities and modularization. For example, we modularize reusable components such as environment embeddings that can easily be swapped to s"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 ai4co/rl4co，A PyTorch library for all things Reinforcement Learning (RL)",
+        "tech_highlights": [
+          "Python 项目, 942 stars",
+          "标签: attention, attention-model, benchmark"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(942 stars)和标签(attention, attention-model, benchmark)的启发式评分。",
+        "suggested_tags": [
+          "attention",
+          "attention-model",
+          "benchmark",
+          "combinatorial-optimization",
+          "cvrp"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/AxiomCodeAI/axiomcodegraph",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "AxiomCodeAI/axiomcodegraph",
+        "url": "https://github.com/AxiomCodeAI/axiomcodegraph",
+        "summary": "Turn any codebase into a knowledge graph grounded in formal methods. Your AI agents get exact answers for any code-related task, ensure correctness, and optimize time and token usage.",
+        "stars": 829,
+        "language": "TypeScript",
+        "topics": [
+          "ai-agents",
+          "ai-skills",
+          "antigravity",
+          "ast",
+          "change-impact-analysis",
+          "claude-code",
+          "code-analysis",
+          "code-search",
+          "codegraph",
+          "codex",
+          "cursor",
+          "formal-methods",
+          "gemini",
+          "knowledge-graph",
+          "mcp",
+          "token-optimization",
+          "tree-sitter",
+          "verification-code"
+        ],
+        "readme_excerpt": "AxiomCode Graph\nKnow what each change breaks in your codebase. Stop grepping. Ensure correctness and completeness for any task your AI agent performs. Ship less buggy code.\n&nbsp;&nbsp;&nbsp;\n&nbsp;&nbsp;&nbsp;\n&nbsp;&nbsp;&nbsp;\n&nbsp;&nbsp;&nbsp;\n&nbsp;&nbsp;&nbsp;\n&nbsp;&nbsp;&nbsp;\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\n&nbsp;&nbsp;\n&nbsp;&nbsp;\nWhat it does ·\nWhy ·\nGet started ·\nMaturity ·\nBenchmarks ·\nCLI ·\nGraph output ·\nCross-file coverage ·\nRun locally\nBe first to see what we build. &nbsp;\nWhat it does\nGive it a repository. It builds a knowledge graph of your code using formal methods: for every function, exactly\nwho calls it and what it calls, derived by logical rules rather than guessed. Your AI agents, and you, then\nunderstand, explore, search and edit the code from that map instead of grepping. Grep cannot see calls through an\ninterface, a subclass or a callback, and its output gets truncated, so agents silently miss what was cut. The map\nprunes 99.9% of the codebase, so agents keep their context for the task, not the search.\nOn real bugs. On 748 held-out Defects4J bugs, scored once after the rules\nwere frozen, the tests AxiomCode picks from source include every bug-reve"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 AxiomCodeAI/axiomcodegraph，Turn any codebase into a knowledge graph grounded in formal ",
+        "tech_highlights": [
+          "TypeScript 项目, 829 stars",
+          "标签: ai-agents, ai-skills, antigravity"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(829 stars)和标签(ai-agents, ai-skills, antigravity)的启发式评分。",
+        "suggested_tags": [
+          "ai-agents",
+          "ai-skills",
+          "antigravity",
+          "ast",
+          "change-impact-analysis"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/google-deepmind/meltingpot",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "google-deepmind/meltingpot",
+        "url": "https://github.com/google-deepmind/meltingpot",
+        "summary": "A suite of test scenarios for multi-agent reinforcement learning.",
+        "stars": 917,
+        "language": "Python",
+        "topics": [
+          "multiagent-reinforcement-learning"
+        ],
+        "readme_excerpt": "Melting Pot\nA suite of test scenarios for multi-agent reinforcement learning.\n<img src=\"\nalt=\"Melting Pot substrates\"\nheight=\"250\" width=\"250\" />\nMelting Pot 2.0 Tech Report\nMelting Pot Contest at NeurIPS 2023\nAbout\nMelting Pot assesses generalization to novel social situations involving both\nfamiliar and unfamiliar individuals, and has been designed to test a broad range\nof social interactions such as: cooperation, competition, deception,\nreciprocation, trust, stubbornness and so on. Melting Pot offers researchers a\nset of over 50 multi-agent reinforcement learning substrates (multi-agent\ngames) on which to train agents, and over 256 unique test scenarios on which\nto evaluate these trained agents. The performance of agents on these held-out\ntest scenarios quantifies whether agents:\nperform well across a range of social situations where individuals are\ninterdependent,\ninteract effectively with unfamiliar individuals not seen during training\nThe resulting score can then be used to rank different multi-agent RL algorithms\nby their ability to generalize to novel social situations.\nWe hope Melting Pot will become a standard benchmark for multi-agent\nreinforcement learning. We plan to m"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 google-deepmind/meltingpot，A suite of test scenarios for multi-agent reinforcement lear",
+        "tech_highlights": [
+          "Python 项目, 917 stars",
+          "标签: multiagent-reinforcement-learning"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(917 stars)和标签(multiagent-reinforcement-learning)的启发式评分。",
+        "suggested_tags": [
+          "multiagent-reinforcement-learning"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/facebookresearch/project_superdex",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/uma-pi1/kge",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/ai4co/rl4co",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/AxiomCodeAI/axiomcodegraph",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/google-deepmind/meltingpot",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 5,
+        "passed_count": 0
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-09-01.json",
+    "knowledge/articles/2026-09-01-github-trending-facebookresearch-project-superdex.json",
+    "knowledge/articles/2026-09-01-github-trending-uma-pi1-kge.json",
+    "knowledge/articles/2026-09-01-github-trending-ai4co-rl4co.json",
+    "knowledge/articles/2026-09-01-github-trending-axiomcodeai-axiomcodegraph.json",
+    "knowledge/articles/2026-09-01-github-trending-google-deepmind-meltingpot.json",
+    "knowledge/metrics/cost-2026-09-01.json"
+  ],
+  "flagged_at": "2026-12-28T17:06:17Z",
+  "iteration": 1,
+  "analyses_count": 5,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 facebookresearch/project_superdex，SuperDex brings together a purpose-built physics engine, rob",
+      "tech_highlights": [
+        "C++ 项目, 943 stars"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(943 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 uma-pi1/kge，LibKGE - A knowledge graph embedding library for reproducibl",
+      "tech_highlights": [
+        "Python 项目, 838 stars"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(838 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 ai4co/rl4co，A PyTorch library for all things Reinforcement Learning (RL)",
+      "tech_highlights": [
+        "Python 项目, 942 stars",
+        "标签: attention, attention-model, benchmark"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(942 stars)和标签(attention, attention-model, benchmark)的启发式评分。",
+      "suggested_tags": [
+        "attention",
+        "attention-model",
+        "benchmark",
+        "combinatorial-optimization",
+        "cvrp"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 AxiomCodeAI/axiomcodegraph，Turn any codebase into a knowledge graph grounded in formal ",
+      "tech_highlights": [
+        "TypeScript 项目, 829 stars",
+        "标签: ai-agents, ai-skills, antigravity"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(829 stars)和标签(ai-agents, ai-skills, antigravity)的启发式评分。",
+      "suggested_tags": [
+        "ai-agents",
+        "ai-skills",
+        "antigravity",
+        "ast",
+        "change-impact-analysis"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 google-deepmind/meltingpot，A suite of test scenarios for multi-agent reinforcement lear",
+      "tech_highlights": [
+        "Python 项目, 917 stars",
+        "标签: multiagent-reinforcement-learning"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(917 stars)和标签(multiagent-reinforcement-learning)的启发式评分。",
+      "suggested_tags": [
+        "multiagent-reinforcement-learning"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/facebookresearch/project_superdex",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/uma-pi1/kge",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/ai4co/rl4co",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/AxiomCodeAI/axiomcodegraph",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/google-deepmind/meltingpot",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 0,
+      "total_count": 5,
+      "passed_count": 0
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,590 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-06-13T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/LeonardoBerti00/DeepMarket",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "LeonardoBerti00/DeepMarket",
+        "url": "https://github.com/LeonardoBerti00/DeepMarket",
+        "summary": "DeepMarket is a framework for performing Limit Order Book simulation with Deep Learning. This is also the official repository for the paper 'TRADES: Generating Realistic Market Simulations with Diffusion Models'.",
+        "stars": 124,
+        "language": "Python",
+        "topics": [
+          "deep-learning",
+          "diffusion-model",
+          "limit-order-book",
+          "market-simulation"
+        ],
+        "readme_excerpt": "DeepMarket: Limit Order Book (LOB) simulation with Deep Learning.\nDeepMarket is a Python-based open-source framework developed for Limit Order Book (LOB) simulation with Deep Learning.\nThis is also the official repository for the paper TRADES: Generating Realistic Market Simulations with Diffusion Models.\nIntroduction\nDeepMarket offers the following features:\n1. Pre-processing for high-frequency market data.\n2. Training environment implemented with PyTorch Lightning.\n3. Hyperparameter search facilitated with WANDB.\n4. Implementations and checkpoints for TRADES and CGAN to directly generate market simulations without training.\n5. Comprehensive qualitative (via the plots in the paper) and quantitative (via the predictive score) evaluation.\n6. TRADES-LOB: a synthetic LOB dataset in data/TRADES-LOB.\nTo perform the simulation with our world agent and historical data, we extend ABIDES, an open-source agent-based interactive Python tool.\nTRADES-LOB: A synthetic LOB dataset\nTo foster collaboration and help the research community we release a synthetic LOB dataset: TRADES-LOB. TRADES-LOB comprises simulated TRADES market data for Tesla and Intel, for 29/01 and 30/01. Specifically, the datas"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 LeonardoBerti00/DeepMarket，DeepMarket is a framework for performing Limit Order Book si",
+        "tech_highlights": [
+          "Python 项目, 124 stars",
+          "标签: deep-learning, diffusion-model, limit-order-book"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(124 stars)和标签(deep-learning, diffusion-model, limit-order-book)的启发式评分。",
+        "suggested_tags": [
+          "deep-learning",
+          "diffusion-model",
+          "limit-order-book",
+          "market-simulation"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/MooreThreads/SimuMax",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "MooreThreads/SimuMax",
+        "url": "https://github.com/MooreThreads/SimuMax",
+        "summary": "a static analytical model for LLM distributed training",
+        "stars": 183,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "SimuMax: a static analytical model for LLM distributed training\nSimuMax is a simulator and analytical model for large-scale LLM training. It models compute, communication, and memory without launching a full training job, so users can estimate throughput, peak memory, traces, and pipeline behavior before running real workloads. To get started, follow the Quick Start.\nSimuMax v1.3 release notes\nWhat SimuMax can do\nExplore pipeline schedules, inspect compute and communication overlap, and\ntrack tensor memory over time before running a training job.\nSimuMax helps guide optimization of 1T MoE training .\nThe chart compares measured and estimated time and memory across selected optimization steps (sequence length 4,096).\nWhy does the timing gap narrow at the third point? SimuMax estimates iteration time for an idealized, optimized implementation. A large gap can reveal extra overhead in the training code and point to optimization opportunities. Here, estimates were 14.9% and 18.8% below measured times at the first two points. The gap narrowed to 6.5% at the third point (Expert RS), mainly because the training runs from that point onward incorporated implementation optimizations.\nThese hi"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 MooreThreads/SimuMax，a static analytical model for LLM distributed training",
+        "tech_highlights": [
+          "Python 项目, 183 stars"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(183 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/ruisv/rcdl",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "ruisv/rcdl",
+        "url": "https://github.com/ruisv/rcdl",
+        "summary": "Real-Time Compute for Deep Learning. An open-source framework for edge and physical AI. Run vision, speech and language models locally on RK3588, RK3588S and RK3576 with C++, Python or ROS 2. Includes an NPU compiler and runtime, zero-copy video pipelines and rcdl-cli.",
+        "stars": 123,
+        "language": "C++",
+        "topics": [
+          "computer-vision",
+          "document-parsing",
+          "edge-ai",
+          "embedded-linux",
+          "llm",
+          "mpp",
+          "npu",
+          "ocr",
+          "physical-ai",
+          "qwen",
+          "rga",
+          "rk3576",
+          "rk3588",
+          "rknn",
+          "rockchip",
+          "speech-recognition",
+          "text-to-speech",
+          "vlm",
+          "yolo",
+          "zero-copy"
+        ],
+        "readme_excerpt": "RCDL R eal-Time C ompute for D eep L earning\n端侧与物理 AI 开发框架\n用 C++、Python 或 ROS 2 为机器人、智能相机和边缘设备开发本地视觉与语音交互应用。当前支持 Rockchip RK3588（含 RK3588S）和 RK3576。\n统一的 C++ / Python API：VPU 硬件编解码 → RGA 硬件预处理 → NPU 推理 → 后处理，整条链路零拷贝。\n大模型也在 NPU 上：对话、看图、工具调用、整页文档解析，带 OpenAI 兼容服务。\nNPU 这一层是自研的：编译器、量化工具、运行时、内核驱动，全部开源；官方 .rknn 也能直接加载。\nEnglish 简体中文\nsupport@rcdl.org\n安装 · 快速上手 · 支持的任务 · 性能 · 模型 · 文档 · 社区交流\n检测 实例分割 姿态\n单目深度 OCR 开放词表检测\n看图对话（Qwen3.5-0.8B） 整页文档解析（PaddleOCR-VL） 工具调用（Qwen3.5-2B）\n36 类任务（视觉、语音与大模型）的效果图见下方图库，每一张都是在板上用自研 NPU 运行时实跑生成的。\n为什么用 RCDL\nRockchip 官方给的是三套互不相干的 C 库： librknnrt （NPU，闭源）、 librga （2D 加速）、\nMPP （视频编解码）。把它们拼成一条不拷贝内存的流水线，再写对每个模型的后处理，\n通常要几周。RCDL 把这件事做完了，还把 NPU 这一层换成了自己的实现：\n自研 NPU 栈，自主可控。 从 ONNX 到上板运行，编译器、量化工具、运行时和内核驱动都是 RCDL 自己的，全部开源，不需要 librknnrt、rknn-toolkit2 或瑞芯微的头文件（总览）。注册表里的每个模型都有自研栈的 .rnpu 构建，整套板上测试在自研栈和官方运行时上结果相同；官方的 .rknn 照样能加载。\n十行代码出结果。 Engine 加一个任务类，检测、分割、姿态、OCR、人脸、深度、跟踪等 28 类视觉任务和 10 类语音任务开箱即用。\n整条语音链也在板上。 唤醒词、端点检测、语音识别、指令匹配、语音合成，和视觉任务共用同一套 Engine + 任务类写法；网络在 NPU，特征提取、搜索、解码和文本前端在 CPU，不引入任何第三方库。\n大模型也在自研栈上。 rcdl.llm 有自己的推理引擎，不依赖 rkllm，所有线性层都在 NPU 上、用满全部核（说明）：\n对话、看图与工具调用 。Qwen3.5-0.8B 和 2B 的 W8 困惑度都与 float32 相差约 0.3%。0.8B 用模型自带的 MTP 层做无损投机解码，在 RK3588S 上实测生成约 37 token/s（默认调频），也能用 NPU"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 ruisv/rcdl，Real-Time Compute for Deep Learning. An open-source framewor",
+        "tech_highlights": [
+          "C++ 项目, 123 stars",
+          "标签: computer-vision, document-parsing, edge-ai"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(123 stars)和标签(computer-vision, document-parsing, edge-ai)的启发式评分。",
+        "suggested_tags": [
+          "computer-vision",
+          "document-parsing",
+          "edge-ai",
+          "embedded-linux",
+          "llm"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/coreweave/nccl-tests",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "coreweave/nccl-tests",
+        "url": "https://github.com/coreweave/nccl-tests",
+        "summary": "NVIDIA NCCL Tests for Distributed Training",
+        "stars": 163,
+        "language": "Shell",
+        "topics": [],
+        "readme_excerpt": "NCCL for Distributed Training\nCoreWeave supports the\nNVIDIA Collective Communication Library (NCCL)\nfor powering multi-GPU and multi-node neural network training. NCCL underpins\nthe vast majority of all distributed training frameworks such as\nDeepSpeed,\nPyTorch Distributed\nand Horovod.\nNCCL is supported across CoreWeave NVIDIA GPUs over Ethernet and InfiniBand. In addition,\nthe specialized GB200 NVL72 clusters are built with\nNVIDIA Quantum-X800 InfiniBand\nnetworking and in-network collections using\nNVIDIA SHARP\nto deliver the highest distributed training performance possible.\nNCCL for Distributed Training\nDocker Images\nRunning NCCL Tests\nMPI Operator\nRunning Jobs\nSlurm\nRunning Jobs\nEnroot\nRunning DeepSpeed Training Jobs\nGDRCopy\nExpected Performance\nGB200\nSingle Rack\n2 Racks\n20 Racks\nDocker Images\nThis repository includes Dockerfiles that can be used directly or as a\ntemplate for your distributed training applications. The Dockerfiles include\nthe following components:\nNVIDIA Mellanox OFED Driver\nuserspace components. The kernel side is installed on our bare-metal nodes and\ndoes not need to be installed by users. The OFED drivers are necessary for\noptimized InfiniBand communication."
+      },
+      "analysis": {
+        "summary": "GitHub 项目 coreweave/nccl-tests，NVIDIA NCCL Tests for Distributed Training",
+        "tech_highlights": [
+          "Shell 项目, 163 stars"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(163 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/Abinesh-Mathivanan/go-torch",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "Abinesh-Mathivanan/go-torch",
+        "url": "https://github.com/Abinesh-Mathivanan/go-torch",
+        "summary": "torch like deep learning framework in Go",
+        "stars": 122,
+        "language": "Go",
+        "topics": [],
+        "readme_excerpt": "go-torch\ngo-torch is an open-source deep learning framework built from the ground up in pure Go. It provides a modular, PyTorch-like API for building and training neural networks with a stable auto-differentiation engine. Purely a hobby project.\nblog -\nfeatures\ndynamic computation graph : tensors track their history, allowing for automatic gradient calculation during the backward pass. every custom backward pass is verified against numerical (finite-difference) gradients\nlayers : Conv2D, Linear, MaxPooling2D, Flatten, BatchNorm1d, BatchNorm2d, LayerNorm, Embedding, RNN, LSTM, Dropout\nactivations : ReLU, LeakyReLU, Sigmoid, Tanh, Softmax, GELU, SiLU/Swish\nlosses : CrossEntropyLoss\noptimizers : SGD (with momentum), Adam, AdamW (decoupled weight decay), RMSProp\ntraining utilities : gradient clipping (by norm or by value), LR schedulers (StepLR, CosineAnnealingLR, WarmupScheduler)\nmodel checkpointing : save/load - named and shape-checked, so a renamed/reordered/added layer fails loudly instead of silently loading into the wrong slot. A legacy positional gob format is also still available.\noptimized performance : BLAS-backed matrix multiply (falls back to a parallel pure-Go path below a"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 Abinesh-Mathivanan/go-torch，torch like deep learning framework in Go",
+        "tech_highlights": [
+          "Go 项目, 122 stars"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(122 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/LeonardoBerti00/DeepMarket",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/MooreThreads/SimuMax",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/ruisv/rcdl",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/coreweave/nccl-tests",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/Abinesh-Mathivanan/go-torch",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 5,
+        "passed_count": 0
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-06-13.json",
+    "knowledge/articles/2026-06-13-github-trending-leonardoberti00-deepmarket.json",
+    "knowledge/articles/2026-06-13-github-trending-moorethreads-simumax.json",
+    "knowledge/articles/2026-06-13-github-trending-ruisv-rcdl.json",
+    "knowledge/articles/2026-06-13-github-trending-coreweave-nccl-tests.json",
+    "knowledge/articles/2026-06-13-github-trending-abinesh-mathivanan-go-torch.json",
+    "knowledge/metrics/cost-2026-06-13.json"
+  ],
+  "flagged_at": "2026-12-28T17:03:31Z",
+  "iteration": 1,
+  "analyses_count": 5,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 LeonardoBerti00/DeepMarket，DeepMarket is a framework for performing Limit Order Book si",
+      "tech_highlights": [
+        "Python 项目, 124 stars",
+        "标签: deep-learning, diffusion-model, limit-order-book"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(124 stars)和标签(deep-learning, diffusion-model, limit-order-book)的启发式评分。",
+      "suggested_tags": [
+        "deep-learning",
+        "diffusion-model",
+        "limit-order-book",
+        "market-simulation"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 MooreThreads/SimuMax，a static analytical model for LLM distributed training",
+      "tech_highlights": [
+        "Python 项目, 183 stars"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(183 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 ruisv/rcdl，Real-Time Compute for Deep Learning. An open-source framewor",
+      "tech_highlights": [
+        "C++ 项目, 123 stars",
+        "标签: computer-vision, document-parsing, edge-ai"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(123 stars)和标签(computer-vision, document-parsing, edge-ai)的启发式评分。",
+      "suggested_tags": [
+        "computer-vision",
+        "document-parsing",
+        "edge-ai",
+        "embedded-linux",
+        "llm"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 coreweave/nccl-tests，NVIDIA NCCL Tests for Distributed Training",
+      "tech_highlights": [
+        "Shell 项目, 163 stars"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(163 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 Abinesh-Mathivanan/go-torch，torch like deep learning framework in Go",
+      "tech_highlights": [
+        "Go 项目, 122 stars"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(122 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/LeonardoBerti00/DeepMarket",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/MooreThreads/SimuMax",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/ruisv/rcdl",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/coreweave/nccl-tests",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/Abinesh-Mathivanan/go-torch",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 0,
+      "total_count": 5,
+      "passed_count": 0
+    }
+  },
+  "errors": []
+}

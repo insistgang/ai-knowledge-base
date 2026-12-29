@@ -1,0 +1,594 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-05-06T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": 6.85,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/econ-ai-guide/resources",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 7,
+        "originality": 6,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "未说明其为精选阅读清单而非代码/工具，读者可能误判可用性"
+        },
+        {
+          "field": "evidence",
+          "note": "除若干论文条目外，机制设计、多智能体等方向的具体资源未在摘录中体现"
+        }
+      ],
+      "overall_comment": "摘要准确反映这是面向经济学家的 AI 资源合集，列出的 RLHF/DPO/Constitutional AI/RLVR 等条目具体可信；但本质是阅读清单，缺少实现与评测，技术深度有限。",
+      "raw": {
+        "name": "econ-ai-guide/resources",
+        "url": "https://github.com/econ-ai-guide/resources",
+        "summary": "A community-maintained collection of resources for economists applying microeconomic theory, game theory, econometrics, industrial organization, and behavioral economics to the development of AI systems: post-training, alignment, safety, mechanism design for AI, and multi-agent systems.",
+        "stars": 57,
+        "language": "unknown",
+        "topics": [],
+        "readme_excerpt": "Microeconomists Building AI: Resources\nA community-maintained collection of resources for economists applying microeconomic theory, game theory, econometrics, industrial organization, and behavioral economics to the development of AI systems: post-training, alignment, safety, mechanism design for AI, and multi-agent systems.\nContributions are welcome. If you know of a resource that should be listed here, please open an issue or submit a pull request.\nThis guide grew out of Kireyev and Maura-Rivero (2026), \"From Microeconomics to AI Research: A Guide for Economists\".\nSuggested Reading\nOuyang et al. (2022) -- InstructGPT . The foundational RLHF paper.\nRafailov et al. (2023) -- DPO . Collapses reward modeling and policy optimization into a single objective.\nChristiano et al. (2017) -- Deep RL from Human Preferences . The original deep RLHF paper; foundational for understanding how human preferences train policies.\nBai et al. (2022) -- Constitutional AI . How to use AI-generated feedback (RLAIF) instead of or in addition to human feedback.\nLambert et al. (2024) -- Tulu 3 . Introduces reinforcement learning from verifiable rewards (RLVR) as a post-training method using deterministic rew"
+      },
+      "analysis": {
+        "summary": "面向经济学家的 AI 资源合集，汇集微观理论、博弈论、计量与机制设计在 AI 后训练、对齐、安全及多智能体系统中的应用文献。",
+        "tech_highlights": [
+          "按主题整理 RLHF、DPO、Constitutional AI、RLVR 等后训练与对齐核心论文",
+          "覆盖机制设计、产业组织、行为经济学与多智能体系统等交叉方向",
+          "社区维护，支持通过 issue/PR 贡献资源"
+        ],
+        "relevance_score": 6,
+        "reason": "属于精选阅读清单而非代码或工具，对经济学背景研究者进入 AI 领域有直接导航价值，但缺少可运行实现与评测，短期工程价值有限。",
+        "suggested_tags": [
+          "awesome-list",
+          "economics",
+          "ai-alignment",
+          "rlhf",
+          "mechanism-design"
+        ],
+        "audience": [
+          "researcher",
+          "student"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": 6.25,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/kieranjwood/trading-momentum-transformer",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 6,
+        "relevance": 6,
+        "originality": 6,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "对 Momentum Transformer 本身架构与可解释性机制的描述较笼统"
+        },
+        {
+          "field": "evidence",
+          "note": "DeePM 的 GNN、组合级 Sharpe 损失、EVaR 代理及性能提升声明均未在仓库中核实"
+        }
+      ],
+      "overall_comment": "摘要基本准确，指出是论文配套代码并谨慎标注 DeePM 细节未核实；但技术细节主要来自 README 的后续工作描述，仓库本身实现细节证据不足。",
+      "raw": {
+        "name": "kieranjwood/trading-momentum-transformer",
+        "url": "https://github.com/kieranjwood/trading-momentum-transformer",
+        "summary": "This code accompanies the the paper Trading with the Momentum Transformer: An Intelligent and Interpretable Architecture (https://arxiv.org/pdf/2112.08534.pdf).",
+        "stars": 649,
+        "language": "Python",
+        "topics": [
+          "deep-learning",
+          "machine-learning",
+          "momentum-trading-strategy",
+          "quantitative-finance",
+          "trading-strategies",
+          "transformer"
+        ],
+        "readme_excerpt": "Trading with the Momentum Transformer\n[!IMPORTANT]\n## Latest Work\nDeePM: Regime-Robust Deep Learning for Systematic Macro Portfolio Management extends the Momentum Transformer to end-to-end portfolio construction, re-implemented in PyTorch. Key contributions:\n1. Graph neural networks encoding macroeconomic priors across assets\n2. Multi-asset cross-sectional attention with a causal lag (Directed Delay) mechanism\n3. Portfolio-level loss — optimises on a pooled portfolio Sharpe ratio rather than univariate per-asset objectives\n4. Regime-robust minimax optimisation — a SoftMin proxy for Entropic Value-at-Risk (EVaR) that penalises the worst historical subperiods\n5. Realistic transaction costs in the loss — asset-specific costs baked directly into the training objective\n6. Two-pass exact gradient accumulation — correct gradients for the coupled Sharpe-ratio objective at scale\nIn backtests from 2010--2025, DeePM roughly doubles the net risk-adjusted returns of classical trend-following and improves upon the Momentum Transformer by approximately fifty percent. See the paper and GitHub for full details.\nAbout\nThis code accompanies the paper Trading with the Momentum Transformer: An Intelli"
+      },
+      "analysis": {
+        "summary": "论文《Trading with the Momentum Transformer》的配套代码，用 Transformer 做动量交易策略；README 还提到后续工作 DeePM，但细节未核实。",
+        "tech_highlights": [
+          "Transformer 架构用于量化动量交易策略",
+          "论文配套实现，含可解释性设计",
+          "README 提及 DeePM 扩展（GNN、组合级 Sharpe 损失、EVaR 代理等），但未在仓库中核实"
+        ],
+        "relevance_score": 6,
+        "reason": "对量化金融与 Transformer 应用方向有参考价值，但属于特定论文复现代码，通用开发价值有限；README 中的 DeePM 性能声明无法从给定信息核实。",
+        "suggested_tags": [
+          "transformer",
+          "quantitative-finance",
+          "deep-learning",
+          "trading-strategy",
+          "python"
+        ],
+        "audience": [
+          "researcher",
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": 6.5,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/microsoft/MMdnn",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 6,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "未说明项目活跃度与维护状态，可能影响可用性判断"
+        },
+        {
+          "field": "evidence",
+          "note": "README 摘录未给出具体转换精度、支持算子覆盖等量化技术细节"
+        }
+      ],
+      "overall_comment": "摘要准确列出支持的框架与转换/可视化定位；技术细节停留在功能层面，且未说明项目维护状态与 ONNX 兴起后价值下降的背景。",
+      "raw": {
+        "name": "microsoft/MMdnn",
+        "url": "https://github.com/microsoft/MMdnn",
+        "summary": "MMdnn is a set of tools to help users inter-operate among different deep learning frameworks. E.g. model conversion and visualization. Convert models between Caffe, Keras, MXNet, Tensorflow, CNTK, PyTorch Onnx and CoreML.",
+        "stars": 5798,
+        "language": "Python",
+        "topics": [
+          "caffe",
+          "cntk",
+          "coreml",
+          "darknet",
+          "keras",
+          "model-converter",
+          "mxnet",
+          "onnx",
+          "pytorch",
+          "tensorflow",
+          "visualization"
+        ],
+        "readme_excerpt": "MMdnn\nMMdnn is a comprehensive and cross-framework tool to convert, visualize and diagnose deep learning (DL) models.\nThe \"MM\" stands for model management, and \"dnn\" is the acronym of deep neural network.\nMajor features include:\nModel Conversion\nWe implement a universal converter to convert DL models between frameworks, which means you can train a model with one framework and deploy it with another.\nModel Retraining\nDuring the model conversion, we generate some code snippets to simplify later retraining or inference.\nModel Search & Visualization\nWe provide a model collection to help you find some popular models.\nWe provide a model visualizer to display the network architecture more intuitively.\nModel Deployment\nWe provide some guidelines to help you deploy DL models to another hardware platform.\nAndroid\nServing\nWe provide a guide to help you accelerate inference with TensorRT.\nTensorRT\nRelated Projects\nTargeting at openness and advancing state-of-art technology, Microsoft Research (MSR) and Microsoft Software Technology Center (STC) had also released few other open source projects:\nOpenPAI : an open source platform that provides complete AI model training and resource management ca"
+      },
+      "analysis": {
+        "summary": "微软开源的跨框架深度学习模型转换与可视化工具，支持 Caffe、Keras、MXNet、TensorFlow、CNTK、PyTorch、ONNX、CoreML 等框架间模型互转。",
+        "tech_highlights": [
+          "通用模型转换器，支持多主流深度学习框架间互转",
+          "转换时生成代码片段，便于后续重训练或推理",
+          "提供模型可视化器与模型集合，直观展示网络结构",
+          "附带 Android 部署与 TensorRT 推理加速指南"
+        ],
+        "relevance_score": 6,
+        "reason": "跨框架模型转换需求真实存在，但项目近年维护活跃度不确定，且 ONNX 已成为主流互操作标准，MMdnn 的独特价值相对下降；对需要多框架迁移的开发者仍有参考价值。",
+        "suggested_tags": [
+          "model-conversion",
+          "deep-learning",
+          "onnx",
+          "pytorch",
+          "tensorflow"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.45,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/aidlearning/AidLearning-FrameWork",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及对高通芯片与 ARM 架构的强依赖，可能高估适用范围"
+            },
+            {
+              "field": "evidence",
+              "note": "README 中 2026 年发布日期与“近500款模型”等声明无法从给定信息核实"
+            }
+          ],
+          "overall_comment": "摘要准确概括了 AidLux 的定位与核心能力，技术细节来自 README 且较具体；但版本日期、模型数量等声明无法独立核实，且强依赖高通/ARM 硬件，通用性受限。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 6.85,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/econ-ai-guide/resources",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未说明其为精选阅读清单而非代码/工具，读者可能误判可用性"
+            },
+            {
+              "field": "evidence",
+              "note": "除若干论文条目外，机制设计、多智能体等方向的具体资源未在摘录中体现"
+            }
+          ],
+          "overall_comment": "摘要准确反映这是面向经济学家的 AI 资源合集，列出的 RLHF/DPO/Constitutional AI/RLVR 等条目具体可信；但本质是阅读清单，缺少实现与评测，技术深度有限。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 6.25,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/kieranjwood/trading-momentum-transformer",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 6,
+            "relevance": 6,
+            "originality": 6,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "对 Momentum Transformer 本身架构与可解释性机制的描述较笼统"
+            },
+            {
+              "field": "evidence",
+              "note": "DeePM 的 GNN、组合级 Sharpe 损失、EVaR 代理及性能提升声明均未在仓库中核实"
+            }
+          ],
+          "overall_comment": "摘要基本准确，指出是论文配套代码并谨慎标注 DeePM 细节未核实；但技术细节主要来自 README 的后续工作描述，仓库本身实现细节证据不足。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 8.55,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/NVIDIA/Megatron-LM",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 9,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及 Megatron Bridge 的 Hugging Face 检查点双向转换能力"
+            },
+            {
+              "field": "evidence",
+              "note": "README 摘录中未直接出现 MoE、多模态、强化学习等场景描述，相关亮点属推断"
+            }
+          ],
+          "overall_comment": "摘要精准覆盖 Megatron Core 与 Megatron-LM 双组件、TP/PP/DP/EP/CP 并行及 FP8/FP4 混合精度，技术细节充分且与 LLM 训练高度相关；作为 NVIDIA 官方框架原创性属工程集成而非概念创新。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 6.5,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/microsoft/MMdnn",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 6,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未说明项目活跃度与维护状态，可能影响可用性判断"
+            },
+            {
+              "field": "evidence",
+              "note": "README 摘录未给出具体转换精度、支持算子覆盖等量化技术细节"
+            }
+          ],
+          "overall_comment": "摘要准确列出支持的框架与转换/可视化定位；技术细节停留在功能层面，且未说明项目维护状态与 ONNX 兴起后价值下降的背景。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 5,
+        "total_count": 5,
+        "passed_count": 2
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-05-06.json",
+    "knowledge/articles/2026-05-06-github-trending-aidlearning-aidlearning-framework.json",
+    "knowledge/articles/2026-05-06-github-trending-nvidia-megatron-lm.json",
+    "knowledge/metrics/cost-2026-05-06.json"
+  ],
+  "flagged_at": "2026-12-28T17:01:31Z",
+  "iteration": 1,
+  "analyses_count": 3,
+  "analyses": [
+    {
+      "summary": "面向经济学家的 AI 资源合集，汇集微观理论、博弈论、计量与机制设计在 AI 后训练、对齐、安全及多智能体系统中的应用文献。",
+      "tech_highlights": [
+        "按主题整理 RLHF、DPO、Constitutional AI、RLVR 等后训练与对齐核心论文",
+        "覆盖机制设计、产业组织、行为经济学与多智能体系统等交叉方向",
+        "社区维护，支持通过 issue/PR 贡献资源"
+      ],
+      "relevance_score": 6,
+      "reason": "属于精选阅读清单而非代码或工具，对经济学背景研究者进入 AI 领域有直接导航价值，但缺少可运行实现与评测，短期工程价值有限。",
+      "suggested_tags": [
+        "awesome-list",
+        "economics",
+        "ai-alignment",
+        "rlhf",
+        "mechanism-design"
+      ],
+      "audience": [
+        "researcher",
+        "student"
+      ]
+    },
+    {
+      "summary": "论文《Trading with the Momentum Transformer》的配套代码，用 Transformer 做动量交易策略；README 还提到后续工作 DeePM，但细节未核实。",
+      "tech_highlights": [
+        "Transformer 架构用于量化动量交易策略",
+        "论文配套实现，含可解释性设计",
+        "README 提及 DeePM 扩展（GNN、组合级 Sharpe 损失、EVaR 代理等），但未在仓库中核实"
+      ],
+      "relevance_score": 6,
+      "reason": "对量化金融与 Transformer 应用方向有参考价值，但属于特定论文复现代码，通用开发价值有限；README 中的 DeePM 性能声明无法从给定信息核实。",
+      "suggested_tags": [
+        "transformer",
+        "quantitative-finance",
+        "deep-learning",
+        "trading-strategy",
+        "python"
+      ],
+      "audience": [
+        "researcher",
+        "developer"
+      ]
+    },
+    {
+      "summary": "微软开源的跨框架深度学习模型转换与可视化工具，支持 Caffe、Keras、MXNet、TensorFlow、CNTK、PyTorch、ONNX、CoreML 等框架间模型互转。",
+      "tech_highlights": [
+        "通用模型转换器，支持多主流深度学习框架间互转",
+        "转换时生成代码片段，便于后续重训练或推理",
+        "提供模型可视化器与模型集合，直观展示网络结构",
+        "附带 Android 部署与 TensorRT 推理加速指南"
+      ],
+      "relevance_score": 6,
+      "reason": "跨框架模型转换需求真实存在，但项目近年维护活跃度不确定，且 ONNX 已成为主流互操作标准，MMdnn 的独特价值相对下降；对需要多框架迁移的开发者仍有参考价值。",
+      "suggested_tags": [
+        "model-conversion",
+        "deep-learning",
+        "onnx",
+        "pytorch",
+        "tensorflow"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.45,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/aidlearning/AidLearning-FrameWork",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及对高通芯片与 ARM 架构的强依赖，可能高估适用范围"
+          },
+          {
+            "field": "evidence",
+            "note": "README 中 2026 年发布日期与“近500款模型”等声明无法从给定信息核实"
+          }
+        ],
+        "overall_comment": "摘要准确概括了 AidLux 的定位与核心能力，技术细节来自 README 且较具体；但版本日期、模型数量等声明无法独立核实，且强依赖高通/ARM 硬件，通用性受限。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 6.85,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/econ-ai-guide/resources",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未说明其为精选阅读清单而非代码/工具，读者可能误判可用性"
+          },
+          {
+            "field": "evidence",
+            "note": "除若干论文条目外，机制设计、多智能体等方向的具体资源未在摘录中体现"
+          }
+        ],
+        "overall_comment": "摘要准确反映这是面向经济学家的 AI 资源合集，列出的 RLHF/DPO/Constitutional AI/RLVR 等条目具体可信；但本质是阅读清单，缺少实现与评测，技术深度有限。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 6.25,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/kieranjwood/trading-momentum-transformer",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 6,
+          "relevance": 6,
+          "originality": 6,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "对 Momentum Transformer 本身架构与可解释性机制的描述较笼统"
+          },
+          {
+            "field": "evidence",
+            "note": "DeePM 的 GNN、组合级 Sharpe 损失、EVaR 代理及性能提升声明均未在仓库中核实"
+          }
+        ],
+        "overall_comment": "摘要基本准确，指出是论文配套代码并谨慎标注 DeePM 细节未核实；但技术细节主要来自 README 的后续工作描述，仓库本身实现细节证据不足。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 8.55,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/NVIDIA/Megatron-LM",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 9,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及 Megatron Bridge 的 Hugging Face 检查点双向转换能力"
+          },
+          {
+            "field": "evidence",
+            "note": "README 摘录中未直接出现 MoE、多模态、强化学习等场景描述，相关亮点属推断"
+          }
+        ],
+        "overall_comment": "摘要精准覆盖 Megatron Core 与 Megatron-LM 双组件、TP/PP/DP/EP/CP 并行及 FP8/FP4 混合精度，技术细节充分且与 LLM 训练高度相关；作为 NVIDIA 官方框架原创性属工程集成而非概念创新。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 6.5,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/microsoft/MMdnn",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 6,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未说明项目活跃度与维护状态，可能影响可用性判断"
+          },
+          {
+            "field": "evidence",
+            "note": "README 摘录未给出具体转换精度、支持算子覆盖等量化技术细节"
+          }
+        ],
+        "overall_comment": "摘要准确列出支持的框架与转换/可视化定位；技术细节停留在功能层面，且未说明项目维护状态与 ONNX 兴起后价值下降的背景。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 5,
+      "total_count": 5,
+      "passed_count": 2
+    }
+  },
+  "errors": []
+}

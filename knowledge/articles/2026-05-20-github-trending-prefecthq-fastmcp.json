@@ -1,0 +1,31 @@
+{
+  "id": "github-20260520-prefecthq-fastmcp",
+  "title": "PrefectHQ/fastmcp: FastMCP 是 Prefect 维护的 Python MCP 应用框架，用于快速构建 MCP 服务器、客户端与交互式",
+  "source": "github-trending",
+  "source_url": "https://github.com/PrefectHQ/fastmcp",
+  "collected_at": "2026-05-20T00:00:00Z",
+  "summary": "FastMCP 是 Prefect 维护的 Python MCP 应用框架，用于快速构建 MCP 服务器、客户端与交互式应用，自动生成工具 schema、校验与文档，并处理传输协商、认证与协议生命周期。",
+  "analysis": {
+    "tech_highlights": [
+      "用普通 Python 函数声明工具，自动生成 schema、参数校验与文档",
+      "覆盖服务器、客户端与交互式应用的一体化 MCP 框架",
+      "内置传输协商、认证与协议生命周期管理",
+      "FastMCP 1.0 曾并入官方 MCP Python SDK，独立项目持续维护"
+    ],
+    "relevance_score": 8,
+    "reason": "面向 LLM 工具接入的 MCP 生态核心框架，能显著降低 MCP 服务器与客户端开发成本，对开发者有直接帮助；但属于特定协议生态，非通用基础设施。",
+    "risks": []
+  },
+  "tags": [
+    "mcp",
+    "python",
+    "llm-agents",
+    "framework",
+    "model-context-protocol"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "github-20261011-esinecan-skynet-agent",
+  "title": "esinecan/skynet-agent: TypeScript 编写的类 Claude Code 自主 LLM Agent，集成 ChromaDB 语义 RAG、",
+  "source": "github-trending",
+  "source_url": "https://github.com/esinecan/skynet-agent",
+  "collected_at": "2026-10-11T00:00:00Z",
+  "summary": "TypeScript 编写的类 Claude Code 自主 LLM Agent，集成 ChromaDB 语义 RAG、Neo4j 知识图谱同步与 MCP 工具网关，支持多数 LLM，项目自述为未完成但可用。",
+  "analysis": {
+    "tech_highlights": [
+      "双层记忆架构：ChromaDB 向量自动记忆 + AI 主动控制的 MCP 记忆操作（增删改查、标签与重要性评分）",
+      "Neo4j 知识图谱关系映射，带自动同步与重试机制",
+      "基于 LangGraph 的自主执行流程：目标分析、上下文收集、工具编排、错误恢复与反思",
+      "MCP 工具生态，将记忆操作暴露为模型可调用工具"
+    ],
+    "relevance_score": 6,
+    "reason": "RAG + Graph RAG + MCP 的组合方向有价值，但项目自述未完成，缺乏可核实的基准、测试或社区验证，短期直接采用风险较高，适合作为架构参考。",
+    "risks": []
+  },
+  "tags": [
+    "llm-agent",
+    "rag",
+    "graph-rag",
+    "mcp",
+    "langgraph",
+    "typescript"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

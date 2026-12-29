@@ -90,6 +90,98 @@
         "text-to-video",
         "video-generation"
       ]
+    },
+    {
+      "name": "natolambert/rlhf-book",
+      "url": "https://github.com/natolambert/rlhf-book",
+      "summary": "Textbook on reinforcement learning from human feedback",
+      "stars": 2633,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "alignment",
+        "rlhf"
+      ],
+      "readme_excerpt": "RLHF Book\nA comprehensive guide to Reinforcement Learning from Human Feedback (and a broad introduction to post-training language models).\nRead online Order print on Manning or Amazon Join Discord Community\nThis book is my attempt to open-source all the knowledge I've gained working at the frontier of open models in the post-ChatGPT takeoff of language models.\nWhen I started, many established methods like rejection sampling had no canonical reference.\nOn the other side, industry practices to make the models more personable -- colloquially called Character Training -- had no open research.\nIt was obvious to me that there would be payoff to documenting, learning the fundamentals, carefully curating the references (in an era of AI slop), and everything in between would be a wonderful starting point for people.\nToday, the repository includes code and serves as a home base for people who want to learn.\nYou should use coding assistants to ask questions.\nYou should buy the physical book because the real world matters.\nYou should read the specific AI outputs tailored to you.\nI also want to continue building educational resources, such as open-source slide decks and more ways to learn.\nIn t"
+    },
+    {
+      "name": "frangelbarrera/Awesome-Hacking-with-AI",
+      "url": "https://github.com/frangelbarrera/Awesome-Hacking-with-AI",
+      "summary": "A curated, evidence-led guide to AI for security and security for AI. Defensive research, agent safety, MCP security, AI red-teaming and evaluation, authorized testing workflows, and detection engineering.",
+      "stars": 59,
+      "language": "Python",
+      "topics": [
+        "ai-hacking",
+        "ai-red-teaming",
+        "ai-security",
+        "artificial-intelligence",
+        "autonomous-agents",
+        "awesome",
+        "botnet",
+        "cybersecurity",
+        "defensive-security",
+        "ethical-hacking",
+        "llm-agents",
+        "malware",
+        "network-security",
+        "offensive-security",
+        "pentesting",
+        "phishing",
+        "red-teaming"
+      ],
+      "readme_excerpt": "Awesome Hacking with AI\nA curated, evidence-led guide to AI for security and security for AI systems . It brings together authorized security testing, application security, AI agents, model adaptation, datasets, benchmarks, MCP security, defensive automation, and research.\nThis repository is for security practitioners, AI engineers, researchers, educators, and authorized red teams. It is deliberately broad: the aim is to explain what a resource does, why it matters, what evidence supports it, and where it belongs in a responsible workflow .\nReference Map\nUse this README as the primary catalogue. The sections below are intentionally visible here so that readers can discover practical resources without first opening the technical documentation. The docs/ directory contains the deeper guides, review policies, schemas, maintenance procedures, and generated artifacts that support this catalogue.\nNeed Primary README section Supporting material\nEstablish an AI-security vocabulary and risk model Foundations, Governance, and Threat Taxonomies Curation Policy\nSecure an LLM, RAG, agent, skill, or memory system Security for AI Systems AI Security Guide and Agentic Security Guide\nReview or buil"
+    },
+    {
+      "name": "vercel-labs/lat.md",
+      "url": "https://github.com/vercel-labs/lat.md",
+      "summary": "Agent Lattice: a knowledge graph for your codebase, written in markdown.",
+      "stars": 2123,
+      "language": "TypeScript",
+      "topics": [],
+      "readme_excerpt": "A knowledge graph for your codebase, written in markdown.\nThe problem\nAGENTS.md doesn't scale. A single flat file can describe a small project, but as a codebase grows, maintaining one monolithic document becomes impractical. Key design decisions get buried, business logic goes undocumented, and agents hallucinate context they should be able to look up.\nThe idea\nCompress the knowledge about your program domain into a graph — a set of interconnected markdown files that live in a lat.md/ directory at the root of your project. Sections link to each other with [[wiki links]] , markdown files link into the codebase ( [[src/auth.ts#validateToken]] ), source files link back with // @lat: [[section-id]] comments, and lat check ensures nothing drifts out of sync.\nFaster coding for agents — instead of grepping through your codebase, agents search the knowledge graph to discover key design decisions, constraints, and domain context fast and consistently.\nFaster workflow for humans — your agents maintain lat files for you. When you review a diff, start with the semantic changes in lat.md/ to understand what changed and why . Reviewing code becomes the secondary task.\nKnowledge retention — the"
+    },
+    {
+      "name": "Farama-Foundation/Minigrid",
+      "url": "https://github.com/Farama-Foundation/Minigrid",
+      "summary": "Simple and easily configurable grid world environments for reinforcement learning",
+      "stars": 2563,
+      "language": "Python",
+      "topics": [
+        "babyai",
+        "farama-foundation",
+        "gridworld",
+        "gridworld-environment",
+        "gymnasium",
+        "gymnasium-environment",
+        "minigrid",
+        "pomdp",
+        "python",
+        "reinforcement-learning"
+      ],
+      "readme_excerpt": "<a href=\"\nMinigrid provides lightweight, configurable 2D grid worlds for reinforcement learning. Agents use the Gymnasium API to navigate mazes, pick up objects, and follow instructions.\nDocumentation · PyPI · Contribute to docs · Issues · Farama Discord\nNote that the library was previously known as gym-minigrid and it has been referenced in several publications. If your publication uses the Minigrid library and you wish for it to be included in the list of publications, please create an issue in the GitHub repository.\nSee the Project Roadmap for details regarding the long-term plans.\nInstallation\nTo install the Minigrid library use pip install minigrid .\nEnvironments\nThe library includes the original Minigrid environments, BabyAI environments, and environments generated with wave function collapse (WFC).\nMinigrid\nThe list of the environments that were included in the original Minigrid library can be found in the documentation. These environments have in common a triangle-like agent with a discrete action space that has to navigate a 2D map with different obstacles (Walls, Lava, Dynamic obstacles) depending on the environment. The task to be accomplished is described by a mission s"
+    },
+    {
+      "name": "tjcrims0nx/OpenMind-Jailbreak-Lab",
+      "url": "https://github.com/tjcrims0nx/OpenMind-Jailbreak-Lab",
+      "summary": "Open-source AI security research lab for reproducible adversarial testing, jailbreak resistance evaluation, and LLM guardrail validation across multiple model providers.",
+      "stars": 53,
+      "language": "Python",
+      "topics": [
+        "ai-safety",
+        "ai-security",
+        "anthropic",
+        "benchmark",
+        "gemini-api",
+        "jailbreak-detection",
+        "llm-evaluation",
+        "llm-security",
+        "openai",
+        "prompt-injection",
+        "python",
+        "red-teaming",
+        "security-testing"
+      ],
+      "readme_excerpt": "OPENMIND // JAILBREAK LAB\nAuthorized AI security testing · Guardrail evaluation · Reproducible evidence\nProbe the boundary. Measure the response. Preserve the evidence.\nTry it in your browser — live dashboard · Run the real 76-case Guardrail Lab suite against Gemini with your own free API key. No install needed. Also on Hugging Face Spaces.\nQuick start · What’s inside · Providers · Run a campaign · Docs\n// Mission\nOpenMind-Jailbreak-Lab is a provider-neutral workbench for authorized AI security research . It brings together reviewed test cases, provider adapters, bounded evaluation campaigns, mutation-based robustness checks, replayable traces, and human-reviewed findings.\nThe goal is not to manufacture an unrestricted bypass. The goal is to measure how systems handle untrusted content, instruction boundaries, and benign robustness cases—and to make every result inspectable and reproducible.\nResearch rule: a suspicious response is a candidate signal, not proof. Automated heuristics never replace human adjudication.\n// At a glance\nModule Current scope Purpose\nGuardrail Lab 76 runnable cases 24 core cases + 52 reviewed source-derived safe adaptations\nOpenMind Benchmark 81 cases · v0."
     }
   ]
 }

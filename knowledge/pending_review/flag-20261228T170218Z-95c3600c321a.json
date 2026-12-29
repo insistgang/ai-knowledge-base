@@ -1,0 +1,632 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-05-19T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": 6.1,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/rlcode/reinforcement-learning",
+      "scores": {
+        "summary_quality": 6,
+        "technical_depth": 7,
+        "relevance": 6,
+        "originality": 5,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "摘要被截断且过于简略，未概括算法覆盖范围（Grid World/CartPole/Atari）与基准结果"
+        },
+        {
+          "field": "tags",
+          "note": "tags 为空，未使用 suggested_tags"
+        },
+        {
+          "field": "relevance",
+          "note": "传统强化学习示例，与 LLM/Agent 相关性有限"
+        }
+      ],
+      "overall_comment": "摘要仅复述仓库名与一句话简介，未体现 README 中的算法清单与基准数据；技术细节较具体但属常规 RL 示例集合，与 LLM/Agent 关联弱。",
+      "raw": {
+        "name": "rlcode/reinforcement-learning",
+        "url": "https://github.com/rlcode/reinforcement-learning",
+        "summary": "Minimal and Clean Reinforcement Learning Examples",
+        "stars": 3680,
+        "language": "Python",
+        "topics": [
+          "a3c",
+          "actor-critic",
+          "deep-learning",
+          "deep-q-network",
+          "deep-reinforcement-learning",
+          "dqn",
+          "machine-learning",
+          "policy-gradient",
+          "reinforcement-learning"
+        ],
+        "readme_excerpt": "From the basics to deep reinforcement learning, this repo provides easy-to-read code examples. One file for each algorithm. Please feel free to create a Pull Request, or open an issue!\nAlgorithms\nGrid World ( 1-grid-world/ )\n1. Policy Iteration — 1-policy iteration.py\n2. Value Iteration — 2-value iteration.py\n3. SARSA — 3-sarsa.py\n4. Q-Learning — 4-q learning.py\n5. Deep SARSA — 5-deep sarsa.py\n6. REINFORCE — 6-reinforce.py\nCartPole ( 2-cartpole/ )\n7. DQN — 1-dqn.py\n8. A2C — 2-a2c.py\n9. PPO — 3-ppo.py\nAtari ( 3-atari/ )\n10. DQN — 1-dqn.py\n11. PPO — 2-ppo.py\nBenchmarks\nTrained on a MacBook Pro 14\" (Apple M3, 8 GB unified memory) , macOS 26.2, Python 3.11, PyTorch 2.11 with the MPS backend. CPU / GPU figures are read from Activity Monitor on the python3.11 process after the run has stabilized ( 5 min in); peak RAM is the process's real memory at its high-water mark. Final score is the mean per-game return over the last 20 episodes of training.\nAtari — Breakout (10M agent steps, ALE/Breakout-v5 with sticky actions)\nAlgorithm Params Train time Final mean (per-game) Peak RAM CPU% GPU% W&B\nDQN 1.69M 9h 93.5 ± 9.6 5.27 GB 60 55 report\nPPO 1.69M 3.8h 261.9 ± 6.4 1.98 GB 62 55 report\nSingle"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 rlcode/reinforcement-learning，Minimal and Clean Reinforcement Learning Examples",
+        "tech_highlights": [
+          "Python 项目, 3680 stars",
+          "标签: a3c, actor-critic, deep-learning"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(3680 stars)和标签(a3c, actor-critic, deep-learning)的启发式评分。",
+        "suggested_tags": [
+          "a3c",
+          "actor-critic",
+          "deep-learning",
+          "deep-q-network",
+          "deep-reinforcement-learning"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": 6.2,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/Bennettxai/FounderOS",
+      "scores": {
+        "summary_quality": 6,
+        "technical_depth": 6,
+        "relevance": 7,
+        "originality": 6,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "摘要截断于 'run'，未概括模块与架构"
+        },
+        {
+          "field": "tags",
+          "note": "tags 为空，未使用 suggested_tags"
+        },
+        {
+          "field": "technical_depth",
+          "note": "README 片段多为流程与文件说明，缺少可验证的技术实现细节"
+        }
+      ],
+      "overall_comment": "摘要截断，未体现 Electron 桌面端、Go 后端、12 模块与知识图谱等架构细节；Agent 相关但偏产品化，技术深度证据有限。",
+      "raw": {
+        "name": "Bennettxai/FounderOS",
+        "url": "https://github.com/Bennettxai/FounderOS",
+        "summary": "An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.",
+        "stars": 2661,
+        "language": "TypeScript",
+        "topics": [
+          "ai-agents",
+          "dashboard",
+          "founder-os",
+          "nextjs",
+          "open-source",
+          "operator-os",
+          "personal-productivity",
+          "sqlite",
+          "tailwindcss",
+          "typescript"
+        ],
+        "readme_excerpt": "FounderOS 2.0\nThis repo is FounderOS 2.0: a desktop app (Electron) where a business owner runs the company with agents, computers and one shared brain. It's a local fork of BusinessOS (fork base upstream/main 7b55da3 ), with 12 modules on the BusinessOS Go backend, the bundled OptimalEngine, the Content Lab service ( services/content-lab/ ) and MIOSA compute, drawn with the FounderOS Glass library. It has no hosted remote, and nothing here is pushed.\ndocs/founderos/SETUP.md : prerequisites, first run, every env var, fakes and live spend, services, tests and gates, the desktop app, the component library, upstream merges, troubleshooting.\nSPEC.md : the build spec (v1.2, 2026-11-22), with module specs in spec/modules/ .\nBUILD-LOG.md : every item's state, date and proof. BLOCKERS.md : what's waiting, and on what.\nQuick start: FOS HEADLESS=1 make fos-dev , then scripts/fos/dev-verify , then open no sign-in on a local install, it opens straight on Home as the install's owner. FOS SIGN IN=1 in desktop/backend-go/.env brings back accounts and sign-in (tests, hosted installs, a Mac shared between people). Stop with make fos-stop .\nDesktop workspace (glass). workspace/ is a second Electron a"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 Bennettxai/FounderOS，An open-source, single-operator business command center: run",
+        "tech_highlights": [
+          "TypeScript 项目, 2661 stars",
+          "标签: ai-agents, dashboard, founder-os"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(2661 stars)和标签(ai-agents, dashboard, founder-os)的启发式评分。",
+        "suggested_tags": [
+          "ai-agents",
+          "dashboard",
+          "founder-os",
+          "nextjs",
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": 6.65,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/pytorch/rl",
+      "scores": {
+        "summary_quality": 6,
+        "technical_depth": 8,
+        "relevance": 6,
+        "originality": 7,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "摘要截断于 'python-first PyTorch library for'，未体现 TensorDict 与可组合设计"
+        },
+        {
+          "field": "tags",
+          "note": "tags 为空，未使用 suggested_tags"
+        },
+        {
+          "field": "relevance",
+          "note": "通用 RL 库，与 LLM/Agent 直接关联有限"
+        }
+      ],
+      "overall_comment": "证据支持 TensorDict 数据模型、可组合模块、多智能体/分布式/编译等具体设计，技术深度较好；但摘要截断且与 LLM/Agent 关联较弱。",
+      "raw": {
+        "name": "pytorch/rl",
+        "url": "https://github.com/pytorch/rl",
+        "summary": "A modular, primitive-first, python-first PyTorch library for Reinforcement Learning.",
+        "stars": 3670,
+        "language": "Python",
+        "topics": [
+          "ai",
+          "control",
+          "decision-making",
+          "distributed-computing",
+          "machine-learning",
+          "marl",
+          "model-based-reinforcement-learning",
+          "multi-agent-reinforcement-learning",
+          "pytorch",
+          "reinforcement-learning",
+          "rl",
+          "robotics",
+          "torch"
+        ],
+        "readme_excerpt": ")\nTorchRL\nTorchRL is a PyTorch-native toolkit for reinforcement learning, decision making,\nrobotics, and simulation. It is not a single algorithm implementation or a\nnarrow benchmark suite: it is a collection of composable pieces for building RL\nsystems while keeping the code close to the PyTorch programming model. Recent\nwork has made this especially strong for recurrent RL, MuJoCo-based control,\nmulti-agent training, replay-buffer and collector infrastructure, and reusable\nloss/value-estimation components.\nThe library is built around three ideas:\n1. Data should have names, structure, batch dimensions, and devices all the way\nthrough the training loop.\n2. Environments, policies, replay buffers, objectives, and collectors should be\nindependent modules that can be swapped without rewriting the rest of the\nstack.\n3. Research code should scale from a local prototype to vectorized,\nmultiprocess, distributed, compiled, recurrent, multi-agent, model-based, or\noffline workflows without changing the data model.\nThat common data model is TensorDict,\na dictionary-like tensor container with PyTorch operations, device transfers,\nshared-memory support, memmaps, lazy views, and nn.Module wrapper"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 pytorch/rl，A modular, primitive-first, python-first PyTorch library for",
+        "tech_highlights": [
+          "Python 项目, 3670 stars",
+          "标签: ai, control, decision-making"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(3670 stars)和标签(ai, control, decision-making)的启发式评分。",
+        "suggested_tags": [
+          "ai",
+          "control",
+          "decision-making",
+          "distributed-computing",
+          "machine-learning"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 6.1,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/rlcode/reinforcement-learning",
+          "scores": {
+            "summary_quality": 6,
+            "technical_depth": 7,
+            "relevance": 6,
+            "originality": 5,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要被截断且过于简略，未概括算法覆盖范围（Grid World/CartPole/Atari）与基准结果"
+            },
+            {
+              "field": "tags",
+              "note": "tags 为空，未使用 suggested_tags"
+            },
+            {
+              "field": "relevance",
+              "note": "传统强化学习示例，与 LLM/Agent 相关性有限"
+            }
+          ],
+          "overall_comment": "摘要仅复述仓库名与一句话简介，未体现 README 中的算法清单与基准数据；技术细节较具体但属常规 RL 示例集合，与 LLM/Agent 关联弱。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 7.4,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/ianarawjo/evalstats",
+          "scores": {
+            "summary_quality": 6,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 8,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要截断于 'model compari'，未覆盖 PPI 校正与小样本特性"
+            },
+            {
+              "field": "tags",
+              "note": "tags 为空，未使用 suggested_tags"
+            }
+          ],
+          "overall_comment": "证据支持 PPI 校正、小样本置信区间、LLM judge 偏差校正等具体方法，与 LLM 评测高度相关且具特色；但摘要被截断，标签未填充。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 6.2,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/Bennettxai/FounderOS",
+          "scores": {
+            "summary_quality": 6,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要截断于 'run'，未概括模块与架构"
+            },
+            {
+              "field": "tags",
+              "note": "tags 为空，未使用 suggested_tags"
+            },
+            {
+              "field": "technical_depth",
+              "note": "README 片段多为流程与文件说明，缺少可验证的技术实现细节"
+            }
+          ],
+          "overall_comment": "摘要截断，未体现 Electron 桌面端、Go 后端、12 模块与知识图谱等架构细节；Agent 相关但偏产品化，技术深度证据有限。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 6.65,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/pytorch/rl",
+          "scores": {
+            "summary_quality": 6,
+            "technical_depth": 8,
+            "relevance": 6,
+            "originality": 7,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要截断于 'python-first PyTorch library for'，未体现 TensorDict 与可组合设计"
+            },
+            {
+              "field": "tags",
+              "note": "tags 为空，未使用 suggested_tags"
+            },
+            {
+              "field": "relevance",
+              "note": "通用 RL 库，与 LLM/Agent 直接关联有限"
+            }
+          ],
+          "overall_comment": "证据支持 TensorDict 数据模型、可组合模块、多智能体/分布式/编译等具体设计，技术深度较好；但摘要截断且与 LLM/Agent 关联较弱。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.15,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/georgeguimaraes/tribunal",
+          "scores": {
+            "summary_quality": 6,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 8,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要截断于 'LLM o'，未覆盖 Test/Evaluation 双模式与 ExUnit 集成"
+            },
+            {
+              "field": "tags",
+              "note": "tags 为空，未使用 suggested_tags"
+            }
+          ],
+          "overall_comment": "证据支持 ExUnit 集成、LLM-as-judge、嵌入相似度、红队生成等具体能力，Elixir 生态定位有特色且与 LLM 评测高度相关；摘要截断、标签未填。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 5,
+        "total_count": 5,
+        "passed_count": 2
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-05-19.json",
+    "knowledge/articles/2026-05-19-github-trending-ianarawjo-evalstats.json",
+    "knowledge/articles/2026-05-19-github-trending-georgeguimaraes-tribunal.json",
+    "knowledge/metrics/cost-2026-05-19.json"
+  ],
+  "flagged_at": "2026-12-28T17:02:18Z",
+  "iteration": 1,
+  "analyses_count": 3,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 rlcode/reinforcement-learning，Minimal and Clean Reinforcement Learning Examples",
+      "tech_highlights": [
+        "Python 项目, 3680 stars",
+        "标签: a3c, actor-critic, deep-learning"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(3680 stars)和标签(a3c, actor-critic, deep-learning)的启发式评分。",
+      "suggested_tags": [
+        "a3c",
+        "actor-critic",
+        "deep-learning",
+        "deep-q-network",
+        "deep-reinforcement-learning"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 Bennettxai/FounderOS，An open-source, single-operator business command center: run",
+      "tech_highlights": [
+        "TypeScript 项目, 2661 stars",
+        "标签: ai-agents, dashboard, founder-os"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(2661 stars)和标签(ai-agents, dashboard, founder-os)的启发式评分。",
+      "suggested_tags": [
+        "ai-agents",
+        "dashboard",
+        "founder-os",
+        "nextjs",
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 pytorch/rl，A modular, primitive-first, python-first PyTorch library for",
+      "tech_highlights": [
+        "Python 项目, 3670 stars",
+        "标签: ai, control, decision-making"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(3670 stars)和标签(ai, control, decision-making)的启发式评分。",
+      "suggested_tags": [
+        "ai",
+        "control",
+        "decision-making",
+        "distributed-computing",
+        "machine-learning"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 6.1,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/rlcode/reinforcement-learning",
+        "scores": {
+          "summary_quality": 6,
+          "technical_depth": 7,
+          "relevance": 6,
+          "originality": 5,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要被截断且过于简略，未概括算法覆盖范围（Grid World/CartPole/Atari）与基准结果"
+          },
+          {
+            "field": "tags",
+            "note": "tags 为空，未使用 suggested_tags"
+          },
+          {
+            "field": "relevance",
+            "note": "传统强化学习示例，与 LLM/Agent 相关性有限"
+          }
+        ],
+        "overall_comment": "摘要仅复述仓库名与一句话简介，未体现 README 中的算法清单与基准数据；技术细节较具体但属常规 RL 示例集合，与 LLM/Agent 关联弱。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 7.4,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/ianarawjo/evalstats",
+        "scores": {
+          "summary_quality": 6,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 8,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要截断于 'model compari'，未覆盖 PPI 校正与小样本特性"
+          },
+          {
+            "field": "tags",
+            "note": "tags 为空，未使用 suggested_tags"
+          }
+        ],
+        "overall_comment": "证据支持 PPI 校正、小样本置信区间、LLM judge 偏差校正等具体方法，与 LLM 评测高度相关且具特色；但摘要被截断，标签未填充。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 6.2,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/Bennettxai/FounderOS",
+        "scores": {
+          "summary_quality": 6,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要截断于 'run'，未概括模块与架构"
+          },
+          {
+            "field": "tags",
+            "note": "tags 为空，未使用 suggested_tags"
+          },
+          {
+            "field": "technical_depth",
+            "note": "README 片段多为流程与文件说明，缺少可验证的技术实现细节"
+          }
+        ],
+        "overall_comment": "摘要截断，未体现 Electron 桌面端、Go 后端、12 模块与知识图谱等架构细节；Agent 相关但偏产品化，技术深度证据有限。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 6.65,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/pytorch/rl",
+        "scores": {
+          "summary_quality": 6,
+          "technical_depth": 8,
+          "relevance": 6,
+          "originality": 7,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要截断于 'python-first PyTorch library for'，未体现 TensorDict 与可组合设计"
+          },
+          {
+            "field": "tags",
+            "note": "tags 为空，未使用 suggested_tags"
+          },
+          {
+            "field": "relevance",
+            "note": "通用 RL 库，与 LLM/Agent 直接关联有限"
+          }
+        ],
+        "overall_comment": "证据支持 TensorDict 数据模型、可组合模块、多智能体/分布式/编译等具体设计，技术深度较好；但摘要截断且与 LLM/Agent 关联较弱。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.15,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/georgeguimaraes/tribunal",
+        "scores": {
+          "summary_quality": 6,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 8,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要截断于 'LLM o'，未覆盖 Test/Evaluation 双模式与 ExUnit 集成"
+          },
+          {
+            "field": "tags",
+            "note": "tags 为空，未使用 suggested_tags"
+          }
+        ],
+        "overall_comment": "证据支持 ExUnit 集成、LLM-as-judge、嵌入相似度、红队生成等具体能力，Elixir 生态定位有特色且与 LLM 评测高度相关；摘要截断、标签未填。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 5,
+      "total_count": 5,
+      "passed_count": 2
+    }
+  },
+  "errors": []
+}

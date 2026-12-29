@@ -102,6 +102,124 @@
         "qqbot",
         "telegram"
       ]
+    },
+    {
+      "name": "jamesstringer90/appsandbox",
+      "url": "https://github.com/jamesstringer90/appsandbox",
+      "summary": "App Sandbox gives AI agents a local VM for background computer use without taking over your mouse and keyboard. Run ChatGPT Skydive inside a Windows VM when available, or connect Codex and Claude Code via MCP. GPU-accelerated virtual machines for Windows 11 Home and Apple silicon Macs. DirectX 12, Vulkan and DLSS.",
+      "stars": 1275,
+      "language": "C",
+      "topics": [
+        "agent-sandbox",
+        "ai-agents",
+        "chatgpt-skydive",
+        "chatgpt-skydive-alternative",
+        "computer-use",
+        "computer-use-agent",
+        "desktop-automation",
+        "gpu-pv",
+        "gpu-virtualization",
+        "sandbox",
+        "skydive",
+        "skydive-alternative",
+        "virtual-machine",
+        "virtualization-framework",
+        "windows-11",
+        "windows-sandbox"
+      ],
+      "readme_excerpt": "App Sandbox\nLocal GPU-accelerated virtual machines for Windows 11 Home or Pro and Apple silicon Macs.\n· &nbsp; Get&nbsp;started &nbsp;·&nbsp; Quick&nbsp;tips &nbsp;·&nbsp; AI&nbsp;testing\nWhat can I do with App Sandbox?\nRun a second desktop. Windows and Ubuntu VMs keep your apps and files between sessions.\nPlay games on Windows 11 Home. Share one GPU without dedicated passthrough. Play DirectX 12 games with DLSS on compatible NVIDIA RTX hardware.\nKeep your mouse and keyboard free. Run ChatGPT Skydive inside a Windows VM if available, or connect Codex CLI or Claude Code from your computer over MCP.\nPlaytest while you work. Let an agent play your game with a virtual controller while you edit.\nTest in parallel. Watch Windows, Ubuntu and macOS VMs on a second monitor with Swarm Manager on Mac.\nShare your GPU across virtual machines on your PC or Mac\nPlay a Windows game in one VM and try Ubuntu in another while you keep working on your own desktop. Open either VM in a window or switch to fullscreen.\nCreate Windows 11 and Ubuntu VMs on either platform. Windows 11 Home uses Virtual Machine Platform and needs no Pro upgrade or second GPU. Macs also support up to two macOS VMs. You don’t ne"
+    },
+    {
+      "name": "fastapiadmin/FastapiAdmin",
+      "url": "https://github.com/fastapiadmin/FastapiAdmin",
+      "summary": "FastAPI + Vue3 full-stack admin: AI code generation, RBAC, and one codebase for Web, H5 and mini programs.",
+      "stars": 1394,
+      "language": "Python",
+      "topics": [
+        "admin-dashboard",
+        "ai-code-generator",
+        "docker",
+        "fastapi",
+        "fastapi-admin",
+        "python",
+        "rbac",
+        "typescript",
+        "uniapp",
+        "vitepress",
+        "vue3"
+      ],
+      "readme_excerpt": "FastApiAdmin v3.4.1\n🚀 一套代码交付 Web / H5 / 小程序，AI 代码生成 + RBAC + Docker 开箱即用\n基于 FastAPI + Vue3 + TypeScript 的企业级全栈底座：类型共享、权限完整、三端同源\n简体中文 English\n30 秒看懂：一张表 → 前后端代码 → Web / H5 / 小程序\n<a href=\" ·\n<a href=\" ·\n<a href=\"\n如果这个项目帮你节省了时间，点一个 ⭐ Star，让更多人看到。\n🤖 让 AI 在这个项目里干活\n把这个仓库交给 AI 时，统一入口是根目录的 AGENTS.md （Codex、Claude Code、Cursor、Copilot、Trae、CodeBuddy、WorkBuddy 等通用； CLAUDE.md 也导入同一份内容）。它会先让 AI 读 AI 快速上手 ，再按任务查 SKILL.md ：\n工程地图与前后端约定；\n本地启动、测试、构建命令；\n测试用例设计、 e2e 测试数据和清理规范；\n时间/消息/调度契约；\n生产部署、备份和不可逆操作边界；\n当前已统一的账号/角色编码契约。\n环境自检： node scripts/validate-skills.mjs （技能布局 + 编辑器入口 + AGENTS.md）/ node skills/fastapiadmin-dev/scripts/validate-skill.mjs / node skills/fastapiadmin-dev/scripts/doctor.mjs ；快速上手： skills/fastapiadmin-dev/references/AI-QUICKSTART.md 。技能与各编辑器入口的说明见 skills/README.md 。\n测试覆盖与执行记录见 skills/fastapiadmin-dev/references/COVERAGE-PLAN.md 。AI 不应只凭“页面能打开”判断功能通过，写操作必须真实执行并清理测试数据。\n🖥️ 界面一览\nWeb 端\n流程编排（录屏） ：画布、条件分支、节点配置与运行面板\n移动端（H5 / 小程序 / App 同一套代码）\n三端共享同一套品牌 Token：Logo、主色、圆角、间距、深色层级与危险操作语义保持一致。\n💡 为什么选择 FastapiAdmin？\n你需要的 FastapiAdmin Django Admin 纯前端模板\n🎯 开箱即用 的后台系统 ✅ ⚠️ 功能有限 ❌ 只有 UI\n⚡ FastAPI 异步 高性能后端 ✅ ❌ 同步为主 ❌ 无后端\n🔐 RBAC 菜单/按钮/数据三级权限 ✅ ❌ 基础 ❌\n🤖 代码生成器 （选表 → 出前后端代码） ✅ ❌ ❌\n📱 移动端 （H5 + 小程序）一体 ✅ ❌ ❌\n🐳"
+    },
+    {
+      "name": "gufo-org/gufo",
+      "url": "https://github.com/gufo-org/gufo",
+      "summary": "The open-source AI engine for AMD Ryzen AI: Strix Halo, Gorgon Halo, Strix Point and Gorgon Point, 32 to 192 GiB. Text, embedding, speech, image, video and music models in one binary, with OpenAI-compatible APIs, caching for coding agents and model extensions. Linux and Windows.",
+      "stars": 1846,
+      "language": "C++",
+      "topics": [
+        "amd",
+        "asr",
+        "gfx1151",
+        "image-generation",
+        "llm",
+        "ryzen-ai",
+        "strix-halo",
+        "tts",
+        "video-generation"
+      ],
+      "readme_excerpt": "Gufo: The Open Source AMD Ryzen AI engine\nGufo is an open-source inference engine for AMD Ryzen AI machines with\nunified memory: Strix Halo, Gorgon Halo, Strix Point and Gorgon Point, from\n32 GiB to 192 GiB. It serves language and vision, embedding, reranking, speech\nrecognition, speech synthesis, image, video and music models over\nOpenAI-compatible APIs, from a single binary with kernels tuned\nfor RDNA 3.5. It runs on Linux, where releases are built and tested, and\nnatively on Windows.\nGufo supports at most two models per slot of each class, the best that fit,\nand checks each one against the original before optimizing it. Its cache is built for coding agents that\nresend long conversations, and extensions let you bring your own model. Large\nmodels can also run across two machines joined by USB4.\nChoose a model\nThe machine sets the memory; the class sets what fits in it.\nA model's class is its size and architecture: dense models read every\nweight for every token, mixtures of experts (MoE) only a few billion. The class\ndecides its speed and how much memory it leaves for other models, such as a\ncompanion that adds voice or search to a text model. Each class has slots\nof at most two mo"
+    },
+    {
+      "name": "tinyhumansai/openhuman",
+      "url": "https://github.com/tinyhumansai/openhuman",
+      "summary": "The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.",
+      "stars": 43358,
+      "language": "Rust",
+      "topics": [
+        "agent-orchestration",
+        "ai-agents",
+        "ai-assistant",
+        "desktop",
+        "llm",
+        "local-first",
+        "mcp",
+        "personal-ai",
+        "privacy",
+        "rust",
+        "second-brain",
+        "tauri"
+      ],
+      "readme_excerpt": "OpenHuman\nThe fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.\nA desktop app for people. A Rust library for developers.\n<a href=\" ·\n·\n<a href=\" ·\n<a href=\" ·\n<a href=\" ·\n<a href=\" ·\n<a href=\" ·\nEnglish العربية 简体中文 日本語 한국어 Deutsch Türkçe اردو\n[!NOTE]\n🎉 Within one week of launch, OpenHuman became the number one trending repository on GitHub for nine days in a row.\nEarly beta. OpenHuman is under active development, so expect rough edges.\nInstall\nThe easiest way is to download the desktop app from tinyhumans.ai/openhuman or the latest release. There is a .dmg for macOS, an .msi or .exe for Windows, and a .deb or .AppImage for Linux.\nPrefer the terminal? The install script picks the right package for your system, checks its checksum and installs it:\nTo preview what the macOS and Linux script would do, end the command with bash -s -- --dry-run . Other options and troubleshooting are in INSTALL.md.\nWhy OpenHuman?\nMost agent harnesses run one heavy process per agent and resend a big prompt on every call. OpenHuman does the same work with far less. It is the only feature-rich open-source harness built for large fleets of agents: 500 of the"
+    },
+    {
+      "name": "pibotspace/PiBot",
+      "url": "https://github.com/pibotspace/PiBot",
+      "summary": "Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before anything risky, even from your phone. Group chats, Claude Code & Codex as Bots, computer use, browser, MCP. Open source, no telemetry.",
+      "stars": 1073,
+      "language": "TypeScript",
+      "topics": [
+        "acp",
+        "agent-client-protocol",
+        "ai-agent",
+        "ai-team",
+        "antigravity",
+        "browser-automation",
+        "claude-code",
+        "codex",
+        "coding-agent",
+        "computer-use",
+        "cursor",
+        "desktop-app",
+        "local-first",
+        "mcp",
+        "multi-agent",
+        "obsidian",
+        "ollama",
+        "opencode",
+        "sandbox",
+        "self-hosted"
+      ],
+      "readme_excerpt": "Pi Bot\nTell Pi what you need. A team of AI Bots plans it and does it on your own computer, and every\nrisky step waits for your OK, even from your phone. Open source, local-first, on macOS,\nWindows and Linux, with an Android app. Built on the pi\nagent kernel.\nSafe by default. Commands run in a sandbox, every tool call goes through one policy engine,\nand every change is listed for review; on macOS it rolls back from automatic checkpoints.\nApprove from anywhere. The Android app links to your computer over an end-to-end\nencrypted connection. Approve a step from your phone and the Bots finish and send the result back.\nBring your coding agents. Claude Code, Codex, Cursor, OpenCode and Antigravity join as Bots\nnext to your own, in direct and group chats, behind the same approvals.\nYours. Apache-2.0, no telemetry, local models through Ollama or your own API keys.\n▶ Watch the 60-second video · User guide ·\nEnglish · 中文 · 日本語 · Türkçe\nPi Bot is a desktop app in which a team of named Bots works on your own computer. You chat with a\nBot directly or put several in a group chat, give them a working folder, and they plan, run\ncommands, edit files and hand work to each other, while every risky ste"
     }
   ]
 }

@@ -1,0 +1,31 @@
+{
+  "id": "github-20260502-sqliteai-warp",
+  "title": "sqliteai/warp: WARP 是一个无第三方依赖、可嵌入的 C 语言推理引擎，通过从 NVMe 流式加载激活权重，在内存不足时运行超大 Mo",
+  "source": "github-trending",
+  "source_url": "https://github.com/sqliteai/warp",
+  "collected_at": "2026-05-02T00:00:00Z",
+  "summary": "WARP 是一个无第三方依赖、可嵌入的 C 语言推理引擎，通过从 NVMe 流式加载激活权重，在内存不足时运行超大 MoE 模型。",
+  "analysis": {
+    "tech_highlights": [
+      "将模型主干常驻内存，按需从磁盘流式读取专家权重，并用剩余 RAM 作为有界专家缓存",
+      "无第三方运行时依赖的 C 实现，可嵌入使用",
+      "据 README 声称，可在 64GB MacBook Pro 上运行 2.78 万亿参数 Kimi K3（约 0.6 tokens/s）等超大模型"
+    ],
+    "relevance_score": 7,
+    "reason": "针对超大 MoE 模型在消费级硬件上的本地推理提出了具体可行的存储分层与流式加载方案，对推理系统研究者与开发者有直接参考价值；但项目较窄、性能数据来自 README 自述且未独立验证，尚不构成格局级改变。",
+    "risks": []
+  },
+  "tags": [
+    "llm-inference",
+    "moe",
+    "offloading",
+    "c",
+    "local-inference",
+    "nvme"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

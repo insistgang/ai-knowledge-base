@@ -1,0 +1,31 @@
+{
+  "id": "github-20260512-kubernetes-sigs-jobset",
+  "title": "kubernetes-sigs/jobset: Kubernetes 原生 API，将一组 Job 作为整体管理，统一支持 MPI、PyTorch、JAX 等分布式训练",
+  "source": "github-trending",
+  "source_url": "https://github.com/kubernetes-sigs/jobset",
+  "collected_at": "2026-05-12T00:00:00Z",
+  "summary": "Kubernetes 原生 API，将一组 Job 作为整体管理，统一支持 MPI、PyTorch、JAX 等分布式训练与 HPC 负载。",
+  "analysis": {
+    "tech_highlights": [
+      "多模板 Job 支持，可分别定义 leader、worker、参数服务器等不同 Pod 模板",
+      "自动配置并管理 headless service，借助 IndexedJob 提供稳定 Pod 主机名与 DNS",
+      "面向分布式 ML/HPC 的统一声明式 API，弥补单个 Job 无法表达多角色拓扑的不足"
+    ],
+    "relevance_score": 8,
+    "reason": "由 Kubernetes SIG 维护的官方项目，直接解决分布式训练在 K8s 上的编排痛点，对 ML 平台与 HPC 开发者有直接实用价值；但属于特定场景的基础设施组件，非通用性突破。",
+    "risks": []
+  },
+  "tags": [
+    "kubernetes",
+    "distributed-training",
+    "hpc",
+    "batch",
+    "ml-infrastructure"
+  ],
+  "audience": [
+    "developer",
+    "platform-engineer",
+    "researcher"
+  ],
+  "status": "draft"
+}

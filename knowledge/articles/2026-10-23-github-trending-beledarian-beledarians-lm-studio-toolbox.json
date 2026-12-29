@@ -1,0 +1,32 @@
+{
+  "id": "github-20261023-beledarian-beledarians-lm-studio-toolbox",
+  "title": "Beledarian/Beledarians_LM_Studio_Toolbox: LM Studio 插件，为本地大模型提供文件系统操作、代码执行、联网等工具，支持自主编码与调研。",
+  "source": "github-trending",
+  "source_url": "https://github.com/Beledarian/Beledarians_LM_Studio_Toolbox",
+  "collected_at": "2026-10-23T00:00:00Z",
+  "summary": "LM Studio 插件，为本地大模型提供文件系统操作、代码执行、联网等工具，支持自主编码与调研。",
+  "analysis": {
+    "tech_highlights": [
+      "文件系统工具集：创建、读取、更新、删除、移动、复制文件，支持批量创建与按模式清理",
+      "操作沙箱化到工作区目录，防止路径穿越攻击",
+      "支持局部文本替换式精准编辑，避免重写大文件",
+      "TypeScript 实现，面向 LM Studio 插件生态"
+    ],
+    "relevance_score": 7,
+    "reason": "为本地 LLM 提供实用的工具调用能力，对使用 LM Studio 的开发者有直接帮助；但属于特定平台插件，影响范围有限，且 README 中部分功能（如代码执行、联网）细节未在摘录中充分展开。",
+    "risks": []
+  },
+  "tags": [
+    "llm",
+    "lm-studio",
+    "ai-agent",
+    "typescript",
+    "plugin",
+    "tool-use"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

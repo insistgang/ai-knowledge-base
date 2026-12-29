@@ -1,0 +1,633 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-08-15T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/graseeel/Versailles",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "graseeel/Versailles",
+        "url": "https://github.com/graseeel/Versailles",
+        "summary": "Open-source real-time computer-use agent for the desktop: voice + live screen, bring-your-own decision and text models.",
+        "stars": 200,
+        "language": "Swift",
+        "topics": [
+          "accessibility",
+          "automation",
+          "computer-use",
+          "macos",
+          "swift",
+          "voice-assistant"
+        ],
+        "readme_excerpt": "Versailles\nVersailles is a free, open-source voice assistant that uses your Mac, Windows PC\nor Ubuntu computer for you. You speak or type, it looks at the screen, clicks,\ntypes and scrolls, and you can stop it at any moment.\nIt is bring-your-own-key (BYOK): you choose the models and use your own API\nkeys or subscriptions. Nothing that exists today will be locked behind a paid\nplan. It is written in Swift 6.\nPre-alpha. Things change quickly and some of them will break.\nDownload and install\nGet the installer and its .sha256 file from\nReleases.\nMac\nYou need a Mac with Apple Silicon (M1 or later) and macOS 14 or later. The app\nis signed by the developer and notarized by Apple.\n1. Download Versailles- .dmg and Versailles- .dmg.sha256 .\n2. To check the download (optional), run this in the folder with both files:\nshasum -a 256 -c Versailles- .dmg.sha256\n3. Open the .dmg , drag Versailles to Applications, and open it from there. It\nlives in the menu bar and walks you through the setup.\nFrom 0.2.1 on, Versailles updates itself: it downloads new versions in the\nbackground and installs them when you restart from the menu or quit. You can\nturn this off in Settings › General. To update an older"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 graseeel/Versailles，Open-source real-time computer-use agent for the desktop: vo",
+        "tech_highlights": [
+          "Swift 项目, 200 stars",
+          "标签: accessibility, automation, computer-use"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(200 stars)和标签(accessibility, automation, computer-use)的启发式评分。",
+        "suggested_tags": [
+          "accessibility",
+          "automation",
+          "computer-use",
+          "macos",
+          "swift"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/project-codeguard/rules",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "project-codeguard/rules",
+        "url": "https://github.com/project-codeguard/rules",
+        "summary": "Project CodeGuard is an AI model-agnostic security framework and ruleset that embeds secure-by-default practices into AI coding workflows (generation and review). It ships core security rules, translators for popular coding agents, and validators to test rule compliance.",
+        "stars": 431,
+        "language": "Python",
+        "topics": [
+          "ai",
+          "ai-agents",
+          "ai-security",
+          "coding-agents",
+          "cybersecurity"
+        ],
+        "readme_excerpt": "Project CodeGuard has been donated to the Coalition for Secure AI (CoSAI)!\nThis project is now maintained by the Coalition for Secure AI (CoSAI).\n➡️ New Repository: github.com/cosai-oasis/project-codeguard\nPlease visit the new repository for the latest updates and how to contribute to the project."
+      },
+      "analysis": {
+        "summary": "GitHub 项目 project-codeguard/rules，Project CodeGuard is an AI model-agnostic security framework",
+        "tech_highlights": [
+          "Python 项目, 431 stars",
+          "标签: ai, ai-agents, ai-security"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(431 stars)和标签(ai, ai-agents, ai-security)的启发式评分。",
+        "suggested_tags": [
+          "ai",
+          "ai-agents",
+          "ai-security",
+          "coding-agents",
+          "cybersecurity"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/undrgrnd-labs/hunch",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "undrgrnd-labs/hunch",
+        "url": "https://github.com/undrgrnd-labs/hunch",
+        "summary": "a systemone proxy using embeddings that distills a teacher model",
+        "stars": 554,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "hunch\nhunch is a \"System One\"-style server that answers questions (e.g. \"did this tool call fail?\" or\n\"does this output contain a prompt injection?\"), on CPUs in milliseconds. It learns and then graduates from a slower, more expensive \"teacher\" model and\nkeeps itself up-to-date by checking in, even after it graduates.\nIf LLMs are about thinking hard , and decision models are about fast intuition , hunch is like the fast reflex\nsystem you can use for repetitive tasks.\nhunch is designed to fit into systems built around tiers of reasoning for answering questions. Frontier LLMs will get\nthe answer right more often, but are cost and speed prohibitive to run on thousands of records or near-real time. \"System One\"-style models\nlike Jev, Clef, or djev are faster, but often larger models with much large memory requirements than hunch and 100s of\nmilliseconds of latency vs 10s.\nsynthetic tool calls, hunch vs clef vs luna (serialized)\nBut not just that!\nhunch is designed for fast decisions on high-volume data. Agent traces are one source, but it can be anything: log files,\nuser comments, transcripts... anything you like! (multi-modal support in the hunch proxy is coming soon)\nhunch also ships"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 undrgrnd-labs/hunch，a systemone proxy using embeddings that distills a teacher m",
+        "tech_highlights": [
+          "Python 项目, 554 stars"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(554 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/a2ui-project/a2ui",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "a2ui-project/a2ui",
+        "url": "https://github.com/a2ui-project/a2ui",
+        "summary": "Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.",
+        "stars": 20566,
+        "language": "TypeScript",
+        "topics": [
+          "a2a",
+          "a2ui",
+          "agent",
+          "angular",
+          "flutter",
+          "generative-ui",
+          "jetpack-compose",
+          "lit",
+          "llm",
+          "mcp",
+          "react",
+          "swiftui"
+        ],
+        "readme_excerpt": "A2UI\nBuild delightful, fast, reliable agentic experiences\nA2UI (Agent-to-User Interface) is an open-source generative UI framework,\ncomplete with a protocol optimized for streaming dynamic user interfaces at\nlow latency, native renderers for web and mobile frameworks, and agent SDKs\nin several popular languages. With A2UI, your agents can communicate with\nyour users using natively rendered widgets, in addition to text.\nExamples of UI compositions that A2UI can express.\nQuick links\nMain website.\nTry it in your browser using A2UI Composer.\nSupported renderers.\nSupported agents.\nProtocol specification.\nRoadmap.\nIntroduction\nLarge language models (LLMs) and decision models (e.g.\nJev) excel at creating text and code and at making\nfast decisions on top of raw structured data (e.g. JSON). A2UI gives these\nmodels a specialized vocabulary for expressing user interfaces.\nA2UI expresses UI using data , not code. A schema for the data exchanged\nbetween the agent and the renderer enforces strict capability boundaries for\nthe agent, keeping agent-generated experiences safe and aligned with the\nbusiness requirements of your application. A core library , a native\nframework adapter , and a catalog"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 a2ui-project/a2ui，Open-source generative UI framework: agents stream layout da",
+        "tech_highlights": [
+          "TypeScript 项目, 20566 stars",
+          "标签: a2a, a2ui, agent"
+        ],
+        "relevance_score": 7,
+        "reason": "基于热度(20566 stars)和标签(a2a, a2ui, agent)的启发式评分。",
+        "suggested_tags": [
+          "a2a",
+          "a2ui",
+          "agent",
+          "angular",
+          "flutter"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/777genius/os-ai-computer-use",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "777genius/os-ai-computer-use",
+        "url": "https://github.com/777genius/os-ai-computer-use",
+        "summary": "AI controls your OS. OS AI Computer Use, OS and API agnostic. For now on OpenAI and Anthropic API. Desktop app ready.",
+        "stars": 190,
+        "language": "Python",
+        "topics": [
+          "agent",
+          "ai",
+          "ai-agents-framework",
+          "ai-os",
+          "anthropic",
+          "artificial-intelligence",
+          "browser-use",
+          "claude",
+          "cli",
+          "computer-use",
+          "computer-use-agent",
+          "computer-vision",
+          "desktop-automation",
+          "gui",
+          "macos",
+          "openai",
+          "os-ai-cross-platform-engineering",
+          "python",
+          "vision",
+          "windows"
+        ],
+        "readme_excerpt": "OS AI Computer Use\nThe most capable open-source desktop automation agent — 75.0% on OSWorld, surpassing human performance.\nSupports OpenAI GPT-5.4 and Anthropic Claude. Cross-platform. Production-ready.\nComing soon: MCP-first architecture with sandboxed code execution, plug & play model backends, and isolated environments — in active development.\nFor End Users\nWant to use OS AI without coding? Download the latest release for your platform:\nDownload Latest Release\nAvailable for:\nmacOS (Intel + Apple Silicon)\nWindows (x64)\nLinux (x64)\nWeb\nNew to OS AI? Read the User Guide for installation and setup instructions.\nKey Features:\n🧠 Multi-provider AI — OpenAI GPT-5.4 and Anthropic Claude, switchable in Settings\n🖥️ AI controls your desktop: clicks, types, scrolls, drags, takes screenshots\n🔒 Secure API key storage in system keychain\n💬 Chat-based interface with visual feedback\n📊 Real-time cost tracking for both providers\n🎨 Cross-platform Flutter UI (macOS, Windows, Linux, Web)\n🖼️ Image upload and clipboard paste\n💬 Multiple chat sessions with persistent history\n🔄 Conversation context resume after app restart\nSupported AI Providers\nProvider Model Computer Use Status\nOpenAI GPT-5.4 Batched acti"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 777genius/os-ai-computer-use，AI controls your OS. OS AI Computer Use, OS and API agnostic",
+        "tech_highlights": [
+          "Python 项目, 190 stars",
+          "标签: agent, ai, ai-agents-framework"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(190 stars)和标签(agent, ai, ai-agents-framework)的启发式评分。",
+        "suggested_tags": [
+          "agent",
+          "ai",
+          "ai-agents-framework",
+          "ai-os",
+          "anthropic"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/graseeel/Versailles",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/project-codeguard/rules",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/undrgrnd-labs/hunch",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/a2ui-project/a2ui",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/777genius/os-ai-computer-use",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 5,
+        "passed_count": 0
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-08-15.json",
+    "knowledge/articles/2026-08-15-github-trending-graseeel-versailles.json",
+    "knowledge/articles/2026-08-15-github-trending-project-codeguard-rules.json",
+    "knowledge/articles/2026-08-15-github-trending-undrgrnd-labs-hunch.json",
+    "knowledge/articles/2026-08-15-github-trending-a2ui-project-a2ui.json",
+    "knowledge/articles/2026-08-15-github-trending-777genius-os-ai-computer-use.json",
+    "knowledge/metrics/cost-2026-08-15.json"
+  ],
+  "flagged_at": "2026-12-28T17:06:01Z",
+  "iteration": 1,
+  "analyses_count": 5,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 graseeel/Versailles，Open-source real-time computer-use agent for the desktop: vo",
+      "tech_highlights": [
+        "Swift 项目, 200 stars",
+        "标签: accessibility, automation, computer-use"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(200 stars)和标签(accessibility, automation, computer-use)的启发式评分。",
+      "suggested_tags": [
+        "accessibility",
+        "automation",
+        "computer-use",
+        "macos",
+        "swift"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 project-codeguard/rules，Project CodeGuard is an AI model-agnostic security framework",
+      "tech_highlights": [
+        "Python 项目, 431 stars",
+        "标签: ai, ai-agents, ai-security"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(431 stars)和标签(ai, ai-agents, ai-security)的启发式评分。",
+      "suggested_tags": [
+        "ai",
+        "ai-agents",
+        "ai-security",
+        "coding-agents",
+        "cybersecurity"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 undrgrnd-labs/hunch，a systemone proxy using embeddings that distills a teacher m",
+      "tech_highlights": [
+        "Python 项目, 554 stars"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(554 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 a2ui-project/a2ui，Open-source generative UI framework: agents stream layout da",
+      "tech_highlights": [
+        "TypeScript 项目, 20566 stars",
+        "标签: a2a, a2ui, agent"
+      ],
+      "relevance_score": 7,
+      "reason": "基于热度(20566 stars)和标签(a2a, a2ui, agent)的启发式评分。",
+      "suggested_tags": [
+        "a2a",
+        "a2ui",
+        "agent",
+        "angular",
+        "flutter"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 777genius/os-ai-computer-use，AI controls your OS. OS AI Computer Use, OS and API agnostic",
+      "tech_highlights": [
+        "Python 项目, 190 stars",
+        "标签: agent, ai, ai-agents-framework"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(190 stars)和标签(agent, ai, ai-agents-framework)的启发式评分。",
+      "suggested_tags": [
+        "agent",
+        "ai",
+        "ai-agents-framework",
+        "ai-os",
+        "anthropic"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/graseeel/Versailles",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/project-codeguard/rules",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/undrgrnd-labs/hunch",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/a2ui-project/a2ui",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/777genius/os-ai-computer-use",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 0,
+      "total_count": 5,
+      "passed_count": 0
+    }
+  },
+  "errors": []
+}

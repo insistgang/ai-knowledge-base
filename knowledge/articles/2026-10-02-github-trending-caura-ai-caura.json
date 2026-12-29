@@ -1,0 +1,33 @@
+{
+  "id": "github-20261002-caura-ai-caura",
+  "title": "caura-ai/caura: Caura（原 MemClaw）是面向多智能体、多租户 AI 集群的共享治理记忆层，MCP 原生，支持信任分级、审计追踪",
+  "source": "github-trending",
+  "source_url": "https://github.com/caura-ai/caura",
+  "collected_at": "2026-10-02T00:00:00Z",
+  "summary": "Caura（原 MemClaw）是面向多智能体、多租户 AI 集群的共享治理记忆层，MCP 原生，支持信任分级、审计追踪、知识图谱与自改进检索，Apache 2.0 开源。",
+  "analysis": {
+    "tech_highlights": [
+      "多智能体、多租户共享记忆，支持信任分级与 keystone 策略治理",
+      "MCP 原生集成，可作为 MCP Server 接入 Claude/OpenAI 等智能体生态",
+      "知识图谱 + pgvector 检索，宣称具备自改进检索能力",
+      "提供审计追踪，强调记忆写入与召回的可治理性",
+      "从 MemClaw 更名，保留旧工具调用与环境变量别名兼容"
+    ],
+    "relevance_score": 7,
+    "reason": "项目定位清晰，覆盖多智能体记忆共享、治理与 MCP 集成等当前热点，对构建多智能体系统的开发者有直接参考价值；但自改进检索、性能等核心能力仅见于 README 宣称，缺乏可核实的基准数据，且项目较新、生态成熟度未知，故评为 7 分。",
+    "risks": []
+  },
+  "tags": [
+    "agent-memory",
+    "multi-agent",
+    "mcp",
+    "knowledge-graph",
+    "rag",
+    "pgvector"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

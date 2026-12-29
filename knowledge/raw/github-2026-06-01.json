@@ -94,6 +94,99 @@
         "python",
         "statistical-properties"
       ]
+    },
+    {
+      "name": "matrixorigin/matrixone",
+      "url": "https://github.com/matrixorigin/matrixone",
+      "summary": "AI-native HTAP database with Git-for-Data and built-in vector search, serving as the data and memory backbone for intelligent agents and applications.",
+      "stars": 2078,
+      "language": "Go",
+      "topics": [
+        "agents",
+        "ai-native",
+        "cloud-native",
+        "database",
+        "distributed-database",
+        "distributed-systems",
+        "fulltext-support",
+        "git-for-data",
+        "go",
+        "htap",
+        "hyperconverged",
+        "memory",
+        "mysql-compatible",
+        "olap",
+        "one-size-fits-all",
+        "sql",
+        "vector-database"
+      ],
+      "readme_excerpt": "<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\nDocs\n<a href=\"\nOfficial Website\n<a href=\"\nResearch Paper\n<a href=\"\nEnglish\n<a href=\"\n简体中文\nConnect with us:\nContents\n========\nWhat is MatrixOne\nGet Started in 60 Seconds\nTutorials & Demos\nInstallation & Deployment\nArchitecture\nPython SDK\nCiting MatrixOne\nContributing\nLicense\nWhat is MatrixOne?\nMatrixOne is the industry's first database to bring Git-style version control to data , combined with MySQL compatibility, AI-native capabilities, and cloud-native architecture.\nAt its core, MatrixOne is a HTAP (Hybrid Transactional/Analytical Processing) database with a hyper-converged HSTAP engine that seamlessly handles transactional (OLTP), analytical (OLAP), full-text search, and vector search workloads in a single unified system—no data movement, no ETL, no compromises.\n🎬 Git for Data - The Game Changer\nJust as Git revolutionized code management, MatrixOne brings Git-style workflows to data management. The design behind this capability is detailed in the arXiv paper Version Control System for Data with MatrixOne, and in practice it lets you manage your database like code:\n📸 Instant Snapshots - Zero-copy snapshots in milliseconds, no stora"
+    },
+    {
+      "name": "NovaSearch-Team/RAG-Retrieval",
+      "url": "https://github.com/NovaSearch-Team/RAG-Retrieval",
+      "summary": "Unify Efficient Fine-tuning of  RAG Retrieval, including Embedding, ColBERT, ReRanker.",
+      "stars": 1138,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "llm",
+        "nlp",
+        "rag",
+        "retrieval-augmented-generation"
+      ],
+      "readme_excerpt": "RAG-Retrieval\n<a href=\"\n<a href=\"\n<a href=\"\nEnglish 中文\nThe RAG-Retrieval offers end-to-end code for training, inference, and distillation of the RAG retrieval model.\nFor training, RAG-Retrieval supports fine-tuning of any open-source RAG retrieval models , including embedding models (figure a,bert-based, llm-based), late interactive models (figure d,colbert), and reranker models (figure c,bert-based, llm-based).\nFor inference, RAG-Retrieval focuses reranker and has developed a lightweight Python library rag-retrieval, which provides a unified way to call any different RAG ranking models.\nFor distillation, Distillation of support embedding models and reranker models , support distill from a larger model to a smaller model (0.5b llm or bert-base).\nCommunication between communities\nJoin our WeChat group chat\nNews\n🔥 22/05/2025 : RAG-Retrieval released Myopic Trap, an empirical study of positional bias across the full IR pipeline. We systematically evaluate a range of SOTA retrieval models—including BM25, dense embeddings, ColBERT-style models, and rerankers—on two carefully designed position-aware benchmarks: SQuAD-PosQ and FineWeb-PosQ. Learn more\n29/12/2024 : RAG-Retrieval released t"
+    },
+    {
+      "name": "Meirtz/Awesome-Context-Engineering",
+      "url": "https://github.com/Meirtz/Awesome-Context-Engineering",
+      "summary": " 🔥 Comprehensive survey on Context Engineering: from prompt engineering to production-grade AI systems. hundreds of papers, frameworks, and  implementation guides for LLMs and AI agents.",
+      "stars": 3359,
+      "language": "unknown",
+      "topics": [
+        "agent",
+        "agentic-ai",
+        "agi",
+        "awesome-list",
+        "cognitive-science",
+        "context-engineering",
+        "llm",
+        "rag"
+      ],
+      "readme_excerpt": "Awesome Context Engineering\n💬 Join Our Community\nJoin our WeChat group for discussions and updates!\n📄 Our comprehensive survey paper on Context Engineering is now published! Check out our latest academic insights and theoretical foundations.\nA comprehensive survey and collection of resources on Context Engineering - the evolution from static prompting to dynamic, context-aware AI systems, and increasingly to agent runtimes, memory systems, protocols, coding agents, and observability stacks .\n📧 Contact\nFor questions, suggestions, or collaboration opportunities, please feel free to reach out:\nLingrui Mei\n📧 Email: meilingrui25b@ict.ac.cn or meilingrui22@mails.ucas.ac.cn\nI WROTE THE WRONG EMAIL ADDRESS IN THE FIRST VERSION OF MY PAPER!! You can also open an issue in this repository for general discussions and suggestions.\n📰 News\n[2025.07.17] 🔥🔥 Our paper is now published! Check out \"A Survey of Context Engineering for Large Language Models\" on arXiv and Hugging Face Papers\n[2025.07.03] Repository initialized with comprehensive outline\n[2025.07.03] Survey structure established following modern context engineering paradigms\n🎯 Introduction\nIn the era of Large Language Models (LLMs), the l"
+    },
+    {
+      "name": "microsoft/DiskANN",
+      "url": "https://github.com/microsoft/DiskANN",
+      "summary": "A vector indexing library to bring fast, fresh and filtered search to your database",
+      "stars": 1989,
+      "language": "Rust",
+      "topics": [],
+      "readme_excerpt": "DiskANN3: A Composable Vector Indexing Library\nDiskANN3 is a composable library for bringing scalable, accurate and cost-effective vector indexing to multiple databases. It draws on research from the DiskANN project. See the research overview) page for more details and references.\nThe core algorithms in the diskann crate provide building blocks for high-performance, storage-agnostic, concurrent vector indexing.\nThis repo offers the following index implementations as illustrative examples:\nIn-memory indices, for maximum performance. These are volatile and not intended for use in databases. DiskANN3 + in-memory indices outperforms HNSWlib on throughput.\nDisk index, for larger-than-memory support. This is intended to match the performance of the first version of DiskANN reported in NeurIPS'19 Paper.\nGarnet-based index for high-throughput scale-up vector search, and as an example of mapping to a k-v store. This outperforms) all vector DBs on throughput, latency and recall.\nBf-tree provider as an illustration of how to connect to a B-tree in your database.\nThe index for Cosmos DB NoSQL Vector Search is not included here but documented in the VLDB'25 paper.\nThe library supports the follo"
+    },
+    {
+      "name": "dvgodoy/FineTuningLLMs",
+      "url": "https://github.com/dvgodoy/FineTuningLLMs",
+      "summary": "Official repository of my book \"A Hands-On Guide to Fine-Tuning LLMs with PyTorch and Hugging Face\"",
+      "stars": 882,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "bitsandbytes",
+        "fine-tuning",
+        "finetuning",
+        "finetuning-llms",
+        "hugging-face",
+        "huggingface",
+        "large-language-models",
+        "llamacpp",
+        "lora",
+        "ollama",
+        "peft",
+        "peft-fine-tuning-llm",
+        "pytorch",
+        "transformers"
+      ],
+      "readme_excerpt": "A Hands-On Guide to Fine-Tuning LLMs with PyTorch and Hugging Face\nSetup\nFAQ\nAppendix A - Setting Up Your GPU Pod\nGoogle Colab\nYou can easily load the notebooks directly from GitHub using Colab and run them using a GPU provided by Google. You need to be logged in a Google Account of your own.\nYou can go through the chapters already using the links below:\nChapter 0 - TL;DR\nChapter 1 - Pay Attention to LLMs\nChapter 2 - Loading a Quantized Model\nChapter 3 - Low-Rank Adaptation (LoRA)\nChapter 4 - Formatting Your Dataset\nChapter 5 - Fine-Tuning with SFTTrainer\nChapter 6 - Deploying It Locally\nAppendix B - Data Types' Internal Representation\nPreface\nIf you’re reading this, I probably don’t need to tell you that large language models are pretty much everywhere , right?\nSince the release of ChatGPT in November 2022, it feels almost impossible to keep up with the rapid pace of developments. Every day, there’s a new technique, a new model, or a groundbreaking announcement. These are surely exciting times—but they can also feel overwhelming, exhausting and, at times, frustrating.\n\" Where do I even begin to learn this? \" is a perfectly valid question—and a tough one to answer on your own. I wr"
     }
   ]
 }

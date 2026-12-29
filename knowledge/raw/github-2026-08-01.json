@@ -94,6 +94,112 @@
         "aiagentframework",
         "llms"
       ]
+    },
+    {
+      "name": "ThreatDefence/agentic-attack-detections",
+      "url": "https://github.com/ThreatDefence/agentic-attack-detections",
+      "summary": "Detection rules, IOCs and randomized cloud decoys for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL for Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1. Decoys span Entra ID, M365, Azure and AWS.",
+      "stars": 2563,
+      "language": "Python",
+      "topics": [
+        "agentic-ai",
+        "ai-security",
+        "blue-team",
+        "deception",
+        "defender-xdr",
+        "detection-engineering",
+        "honeytokens",
+        "ioc",
+        "kql",
+        "llm-security",
+        "microsoft-sentinel",
+        "sigma",
+        "stix",
+        "suricata",
+        "threat-detection",
+        "threat-hunting",
+        "threat-intelligence",
+        "yara",
+        "yara-rules",
+        "zeek"
+      ],
+      "readme_excerpt": "Agentic Attack Detections\nOpen-source detection rules, hunting queries, indicators and randomized cloud decoys for security teams. They cover agentic attack frameworks: tools that hand an intrusion to AI agents, which plan, run real attack tools and keep going until they reach a goal. The decoys are bait for Entra ID, Microsoft 365, Azure and AWS that an attacking agent takes and a person has no reason to touch, randomized so every install plants its own set, each with an alert rule.\nFree to use under the MIT license. Fixes, false-positive reports and new indicators are welcome.\nWhat is here\nFramework folders. ARTEX and its AntiFox fork, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI, Decepticon, Shannon, PentestGPT, Cyber-AutoAgent, CAI, HackSynth, VulnBot, AutoPT, PentestAgent (the paper's and GH05TCREW's), Dark Moon, NyxStrike, sapper-v2, NeuroSploit, Vigilo, Pentest Copilot, cyber-harness, CHYing-agent, Hexstrike-redteam, pentest-ai, LazyOwn, H-Pentest, Incalmo, Virga, MCP Kali Server, ARIA-X, Mitsu, burp-ai-agent, RAPTOR, Blitz Strike, Nebula, Clearwing, BreachWeave, numasec, Pentest Harness, Agentic Bug Hunter, 0"
+    },
+    {
+      "name": "SPThole/CoexistAI",
+      "url": "https://github.com/SPThole/CoexistAI",
+      "summary": "CoexistAI is a modular, developer-friendly research assistant framework . It enables you to build, search, summarize, and automate research workflows using LLMs, web search, Reddit, YouTube, and mapping tools—all with simple MCP tool calls or API calls or Python functions. ",
+      "stars": 535,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "agentic-ai",
+        "fastapi",
+        "github",
+        "langchain",
+        "langgraph",
+        "map",
+        "mcp-server",
+        "reddit",
+        "searxng",
+        "tools",
+        "websearch",
+        "youtube"
+      ],
+      "readme_excerpt": "CoexistAI\nCoexistAI is a modular, developer-friendly research assistant framework. It enables you to build, search, summarize, and automate research workflows using LLMs, web search, Reddit, YouTube, git and mapping tools—all with simple API calls or Python functions.\n🎙️ New Features & Updates\n🔥 Docker Installation available (Thanks for all the feedback, hope this makes installations easy) . For a containerized setup with Docker, follow the instructions in README.docker.md.\nText → Podcast : Instantly turn written content into engaging podcast episodes—ideal for on-the-go listening or repurposing articles/notes/blogs. Example: Converted this article to a podcast. Listen here\nText → Speech : Convert text to high-quality audio using advanced TTS. Check Notebook for examples.\nFlexible Integration : Generate audio files via FastAPI or MCP—integrate with agents or use standalone.\nDirect Location Search : Search for any place, not just routes.\nAdvanced Reddit Search : Custom phrases with BM25 ranking for sharper discovery.\nYouTube Power-Up : Search/summarize videos or URLs with custom prompts.\nFile/Folder Exploration : Explore local folders/files with vision support for images (.png, .jpg"
+    },
+    {
+      "name": "ccfos/nightingale",
+      "url": "https://github.com/ccfos/nightingale",
+      "summary": "Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP server.",
+      "stars": 13614,
+      "language": "Go",
+      "topics": [
+        "aiops",
+        "alerting",
+        "alertmanager",
+        "clickhouse",
+        "golang",
+        "logs",
+        "loki",
+        "mcp-server",
+        "metrics",
+        "monitoring",
+        "nightingale",
+        "observability",
+        "on-call",
+        "prometheus",
+        "self-hosted",
+        "sre",
+        "sre-agent",
+        "time-series",
+        "tsdb",
+        "victoriametrics"
+      ],
+      "readme_excerpt": "<a href=\"\nOpen-source alerting for your existing stack\n·\nQuick start ·\n<a href=\" ·\n<a href=\" ·\n<a href=\" ·\nCommunity\nEnglish 中文 日本語 Русский\nNightingale brings alert rules, event processing, and notification routing into one place. Connect Prometheus, VictoriaMetrics, Elasticsearch, Loki, ClickHouse, and other data sources you already run, then deliver alerts to Slack, PagerDuty, Flashduty, and your team's existing tools.\nSelf-hosted · Apache-2.0 · Built-in AI agent · MCP server\nFor multiple sites, manage rules centrally and run n9e-edge next to each Prometheus. During a network partition, a running edge keeps evaluating its last synced rules and can notify receivers it can still reach. See the multi-site deployment guide and the two-site partition test with query logs and webhook receipts.\nWhy Nightingale?\nGive teams ownership of their alerts. Organize rules into business groups, assign team permissions, and manage rules and notification settings through the UI and API.\nBring scattered alerting into one place. Evaluate rules against metrics, logs, and SQL data sources while keeping your existing collectors, storage, and Grafana dashboards.\nUnderstand what happened to an alert. Insp"
+    },
+    {
+      "name": "Danielskry/Awesome-RAG",
+      "url": "https://github.com/Danielskry/Awesome-RAG",
+      "summary": "😎 Awesome list of Retrieval-Augmented Generation (RAG) applications in Generative AI.",
+      "stars": 1453,
+      "language": "unknown",
+      "topics": [
+        "artificial-intelligence",
+        "generative-ai",
+        "large-language-models",
+        "rag",
+        "retrieval-augmented-generation"
+      ],
+      "readme_excerpt": "😎 Awesome Retrieval Augmented Generation (RAG)\nA curated resource map of tools, frameworks, techniques, and learning materials for building Retrieval-Augmented Generation (RAG) systems. This repository catalogs the RAG ecosystem and provides links to authoritative sources, tutorials, and implementations to help you explore and build RAG applications.\nAlso available as an Agent Plugin for VS Code, GitHub Copilot CLI, and Claude Code.\nYou may also Ask DeepWiki over this repository.\nOverview\nRetrieval-Augmented Generation (RAG) is a sophisticated technique in Generative AI that enhances Large Language Models (LLMs) by dynamically retrieving and incorporating relevant context from external knowledge sources during the generation process. Unlike traditional LLMs that rely solely on pre-trained knowledge, RAG systems enable models to access up-to-date, domain-specific, or proprietary information, significantly improving accuracy, reducing hallucinations, and enabling real-time knowledge integration.\nKey Benefits\nReduced Hallucinations : Grounds responses in retrieved factual information\nDomain Adaptation : Enables LLMs to work with specialized knowledge without fine-tuning\nReal-time Upda"
+    },
+    {
+      "name": "espressif/esp-claw",
+      "url": "https://github.com/espressif/esp-claw",
+      "summary": "ESP-Claw, a \"Chat Coding\" AI agent framework for IoT devices",
+      "stars": 2481,
+      "language": "C",
+      "topics": [],
+      "readme_excerpt": "<a href=\"\nESP-Claw 🦞 AI Agent Framework for IoT Devices\n💬 Chat as Creation · 🚀 Millisecond Response · 🧩 Smart and Extensible · 😋 Grows with You\n<a href=\"\n<a href=\"\n<a href=\"\n简体中文\nESP-Claw is Espressif's Chat Coding AI agent framework for IoT devices. It defines device behavior through conversation and completes the full loop of sensing, decision-making, and execution locally on Espressif chips. Inspired by OpenClaw and built with a Rust Agent Core , ESP-IDF C native services , and a unified Lua 5.5 workflow runtime , ESP-Claw is lightweight, responsive, and continuously evolving on ESP32-series chips.\n🌟 Key Features\nTraditional IoT usually stops at connectivity: devices can connect to the network, but they cannot think; they can execute commands, but they cannot make decisions. ESP-Claw brings the Agent Runtime down onto Espressif chips, turning them from passive executors into active decision-making centers.\n💬 Chat as Creation\n⚙️ Event Driven\nIM chat + dynamic Lua loading\nOrdinary users can define device behavior without programming\nAny event can trigger the Agent Loop and more\nResponse can be as fast as milliseconds\n🧬 Structured Memory\n📤 MCP Communication\nOrganize memories in a s"
     }
   ]
 }

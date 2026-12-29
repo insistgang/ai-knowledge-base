@@ -103,6 +103,101 @@
         "python",
         "rag"
       ]
+    },
+    {
+      "name": "OthersideAI/self-operating-computer",
+      "url": "https://github.com/OthersideAI/self-operating-computer",
+      "summary": "An open-source computer-use AI agent framework. Multimodal language models autonomously control a desktop through screenshots, mouse clicks and keyboard inputs. Released November 2023.",
+      "stars": 10337,
+      "language": "Python",
+      "topics": [
+        "agentic-ai",
+        "ai-agent",
+        "ai-agents",
+        "automation",
+        "autonomous-agents",
+        "computer-use",
+        "computer-use-agent",
+        "desktop-automation",
+        "gui-agent",
+        "multimodal",
+        "openai",
+        "pyautogui",
+        "vision-language-model"
+      ],
+      "readme_excerpt": "Self-Operating Computer Framework\nA framework to enable multimodal models to operate a computer.\nUsing the same inputs and outputs as a human operator, the model views the screen and decides on a series of mouse and keyboard actions to reach an objective. Released Nov 2023, the Self-Operating Computer Framework was one of the first examples of full computer-use.\nKey Features\nCompatibility : Designed for various multimodal models.\nIntegration : Currently integrated with GPT-4o, GPT-4.1, o1, Gemini Pro Vision, Claude 3, Qwen-VL and LLaVa.\nFuture Plans : Support for additional models.\nDemo\nOrigins\nJosh Bickett designed and built the Self-Operating Computer Framework at OthersideAI in November 2023. The original macOS agent sent GPT-4 Vision a screenshot, acted on the model's response, then took another screenshot to decide what to do next. Matt Shumer suggested overlaying a grid to help the model locate click targets.\nNovember 6, 2023 — Bickett added coordinate-based clicking by converting screen percentages to pixels.\nNovember 10 — The tool execution loop passed each result back to the model.\nNovember 17 — The vision-based agent loop let the model choose when to search, type, click o"
+    },
+    {
+      "name": "mylxsw/aidea",
+      "url": "https://github.com/mylxsw/aidea",
+      "summary": "An APP that integrates mainstream large language models and image generation models, built with Flutter, with fully open-source code.",
+      "stars": 6927,
+      "language": "Dart",
+      "topics": [
+        "ai",
+        "chatbot",
+        "flutter",
+        "gpt",
+        "gpt-4",
+        "stable-diffusion",
+        "tongyiqianwen",
+        "wenxinyiyan"
+      ],
+      "readme_excerpt": "AIdea\nEnglish 简体中文\nAIdea V3 is an open-source Personal AI Agent designed with Apple's Liquid Glass aesthetic across macOS, Windows, iOS, and iPadOS. It is evolving from a multi-model chat client into an autonomous agent that plans tasks, operates inside local workspaces under your approval, and delivers structured artifacts.\nStatus Notice : V3 is currently in active development on main and has not been released yet. For daily use or self-hosting today, use the stable V2 ( v2.x ) release:\nOfficial Website & V2.0 Downloads · Web App (V2.0) · V2 Source, Build & Screenshots ( v2.x )\nV3 vs V2 at a Glance\nDimension AIdea V3 ( main · In Development) AIdea V2 ( v2.x · Released)\nPositioning Personal AI Agent — autonomous task execution & workspace collaboration Multi-model AI Client — streamlined chat across model providers\nCore Experience Multi-step planning, approval cards, workspace isolation, structured artifacts (reports, charts, code), Tools / Skills / MCP Unified multi-model chat, deep thinking display, web search, prompt presets\nDesign Language Cross-platform Liquid Glass (adaptive light/dark translucency & unified Lucide icons) Classic clean desktop & mobile chat interface\nAvailabi"
+    },
+    {
+      "name": "sqliteai/warp",
+      "url": "https://github.com/sqliteai/warp",
+      "summary": "Run the full 2.78-trillion-parameter Kimi K3 model, DeepSeek V4.1 Flash or GLM-5.3-Flash beyond available RAM by streaming activated weights directly from NVMe. A dependency-free, embeddable C inference engine.",
+      "stars": 2634,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "WARP — Weight-Aware Runtime and Paging (formerly WASTE)\nWARP is an embeddable inference engine written in C, with no third-party runtime dependencies. It keeps the model trunk in memory, streams selected experts directly from disk, and uses the remaining RAM as a bounded expert cache.\nThe project is driven by humans: the ideas, hypotheses, priorities, tests, and decisions are human. The code is written by LLMs. At this scale, that is the only way to iterate on new algorithms and test hypotheses fast enough.\nThe goal is to run huge frontier models such as Kimi K3 on consumer hardware. Today, the complete 2.78-trillion-parameter Kimi K3 runs on a 64 GB MacBook Pro at about 0.6 tokens per second , the 552-billion-parameter DeepSeek-V4.1-Flash at about 3.8 , and the 313-billion-parameter GLM-5.3-Flash — text and images — at about 3.9 .\nUltimately we want WARP to execute Kimi K3 locally to improve itself (we are currently using Opus 5 with extra thinking).\nWARP is intentionally narrow, and it exists to find out how far local inference can be pushed when model weights live mostly on fast storage instead of RAM.\nThis is the full model, not a distilled or pruned version. Its published weig"
+    },
+    {
+      "name": "QuantumNous/new-api",
+      "url": "https://github.com/QuantumNous/new-api",
+      "summary": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
+      "stars": 54332,
+      "language": "Go",
+      "topics": [
+        "ai-gateway",
+        "api-management",
+        "claude",
+        "deepseek",
+        "gemini",
+        "llm-gateway",
+        "model-routing",
+        "newapi",
+        "openai",
+        "rerank",
+        "self-hosted"
+      ],
+      "readme_excerpt": "New API\nAn AI gateway for models, applications, and agents\n简体中文\n繁體中文\nEnglish\nFrançais\n日本語\n<a href=\"\n<a href=\"\n<a href=\"\nScreenshots •\nCapabilities •\nQuick start •\nDeployment •\nDevelopment •\nDocumentation\n📝 Project Description\nNew API is a self-hosted AI gateway for applications, agents, and teams. Connect upstream model services, expose a consistent API to your clients, and manage routing, access, usage, and costs in one place.\nUse it to share authorized model access across a team, switch providers without configuring every client again, or operate a private multi-model service with a web console. Upstreams include OpenAI, Anthropic, Google Gemini, Azure OpenAI, AWS Bedrock, Vertex AI, DeepSeek, Qwen, and other compatible services.\n[!IMPORTANT]\n- This project is intended solely for lawful and authorized AI API gateway, organization-level authentication, multi-model management, usage analytics, cost accounting, and private deployment scenarios.\n- Users must lawfully obtain upstream API keys, accounts, model services, and interface permissions, and must comply with upstream terms of service and applicable laws and regulations.\n- Users should ensure their use complies with upstream te"
+    },
+    {
+      "name": "netease-youdao/LobsterAI",
+      "url": "https://github.com/netease-youdao/LobsterAI",
+      "summary": "Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) — native Office editing, browser & computer use, multi-agent, MCP, plugins & scheduled tasks, controllable via WeChat, WeCom, Feishu, DingTalk, QQ, Telegram & Discord.",
+      "stars": 7040,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "ai-assistants",
+        "automations",
+        "autonomous-agents-",
+        "browser-automation",
+        "computer-use",
+        "deepseek-harness",
+        "desktop-apps",
+        "dsh",
+        "llms",
+        "local-first",
+        "model-context-protocol",
+        "multi-agent",
+        "typescript"
+      ],
+      "readme_excerpt": "LobsterAI\nThe open-source AI agent that does real work on your computer — and stays in your pocket.\nDescribe a task in plain language. LobsterAI reads your files, runs tools, drives a browser,\nedits Office documents live, and hands back finished work — across macOS, Windows, iOS, Android, HarmonyOS , and IM.\nEnglish · 简体中文\n<a href=\"\n&nbsp;·&nbsp;\nMobile apps\n&nbsp;·&nbsp;\nFeatures\n&nbsp;·&nbsp;\nQuick start\n&nbsp;·&nbsp;\nArchitecture\n&nbsp;·&nbsp;\nBuild\n&nbsp;·&nbsp;\nCommunity\nWhy LobsterAI\nMost AI assistants stop at an answer. LobsterAI is built to finish the job — and keep you in command wherever you are.\nIt works where your work lives. Point it at a local folder and it reads spreadsheets, writes documents, runs scripts, browses the web, and operates desktop apps under explicit permission presets ( read-only , workspace-write , full access) and interactive approvals.\nYou see and edit the result, not just a reply. Web pages, charts, images, videos, PDFs, and Word, Excel, and PowerPoint files open in a live side panel — ready to co-edit alongside the agent or share as a link.\nDesktop power, native mobile & IM control. Pair your computer with the open-source native iOS (SwiftUI) , An"
     }
   ]
 }

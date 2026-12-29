@@ -111,6 +111,99 @@
         "workflows"
       ],
       "readme_excerpt": "Mastra\nMastra is a framework for building AI-powered applications and agents with a modern TypeScript stack.\nIt includes everything you need to go from early prototypes to production-ready applications. Mastra integrates with frontend and backend frameworks like React, Next.js, and Node, or you can deploy it anywhere as a standalone server. It's the easiest way to build, tune, and scale reliable AI products.\nWhy Mastra?\nPurpose-built for TypeScript and designed around established AI patterns, Mastra gives you everything you need to build great AI applications out-of-the-box.\nSome highlights include:\nModel routing : Connect to 40+ providers through one standard interface. Use models from OpenAI, Anthropic, Gemini, and more.\nAgents : Build autonomous agents that use LLMs and tools to solve open-ended tasks. Agents reason about goals, decide which tools to use, and iterate internally until the model emits a final answer or an optional stopping condition is met.\nWorkflows : When you need explicit control over execution, use Mastra's graph-based workflow engine to orchestrate complex multi-step processes. Mastra workflows use an intuitive syntax for control flow ( .then() , .branch() ,"
+    },
+    {
+      "name": "u14app/deep-research",
+      "url": "https://github.com/u14app/deep-research",
+      "summary": "Use any LLMs (Large Language Models) for Deep Research. Support SSE API and MCP server.",
+      "stars": 4698,
+      "language": "JavaScript",
+      "topics": [
+        "anthropic",
+        "deep-research",
+        "deep-research-api",
+        "deepresearch",
+        "deepseek",
+        "gemini",
+        "grok",
+        "mcp-server",
+        "ollama",
+        "openai"
+      ],
+      "readme_excerpt": "Deep Research\nLightning-Fast Deep Research Report\nDeep Research uses a variety of powerful AI models to generate in-depth research reports in just a few minutes. It leverages advanced \"Thinking\" and \"Task\" models, combined with an internet connection, to provide fast and insightful analysis on a variety of topics. Your privacy is paramount - all data is processed and stored locally.\n✨ Features\nRapid Deep Research: Generates comprehensive research reports in about 2 minutes, significantly accelerating your research process.\nMulti-platform Support: Supports rapid deployment to Vercel, Cloudflare and other platforms.\nPowered by AI: Utilizes the advanced AI models for accurate and insightful analysis.\nPrivacy-Focused: Your data remains private and secure, as all data is stored locally on your browser.\nSupport for Multi-LLM: Supports a variety of mainstream large language models, including Gemini, OpenAI, Anthropic, Deepseek, Atlas Cloud, Grok, Mistral, Azure OpenAI, any OpenAI Compatible LLMs, OpenRouter, Ollama, etc.\nSupport Web Search: Supports search engines such as Searxng, Tavily, Firecrawl, fastCRW, Exa, Bocha, Brave, etc., allowing LLMs that do not support search to use the web"
+    },
+    {
+      "name": "glaucia86/rag-search-ingestion-langchainjs-gemini",
+      "url": "https://github.com/glaucia86/rag-search-ingestion-langchainjs-gemini",
+      "summary": "A PDF search ingestion RAG application with Docker + LangChain.js + Gemini",
+      "stars": 83,
+      "language": "PowerShell",
+      "topics": [],
+      "readme_excerpt": "🤖 RAG Search Ingestion - LangChain.js + Docker + Gemini\nUma aplicação completa de Retrieval-Augmented Generation (RAG) para busca inteligente em documentos PDF, construída com TypeScript, Node.js e tecnologias modernas de IA.\n📋 Índice\nVisão Geral\nTecnologias Utilizadas\nArquitetura\nPré-requisitos\nConfiguração\nComo Executar\nComo Usar\nExemplos de Perguntas\nEstrutura do Projeto\nFuncionalidades\nTroubleshooting\nTutorial Completo\nContribuição\nLicença\nAutor\n🎯 Visão Geral\nEste projeto implementa um sistema RAG completo que permite fazer perguntas em linguagem natural sobre o conteúdo de documentos PDF. O sistema processa documentos, cria embeddings vetoriais, armazena no PostgreSQL com pgVector e usa o Google Gemini para gerar respostas contextuais.\nComo Funciona\n1. Ingestão : O sistema carrega e processa documentos PDF, dividindo-os em chunks\n2. Vetorização : Cada chunk é convertido em embeddings usando Google Gemini\n3. Armazenamento : Os embeddings são armazenados no PostgreSQL com extensão pgVector\n4. Busca : Quando você faz uma pergunta, o sistema encontra os chunks mais relevantes\n5. Geração : O Google Gemini gera uma resposta baseada no contexto encontrado\n🛠 Tecnologias Utilizadas\nBac"
+    },
+    {
+      "name": "FujiwaraChoki/supoclip",
+      "url": "https://github.com/FujiwaraChoki/supoclip",
+      "summary": "Self-hosted OpusClip alternative: AI video clipper that turns long videos into captioned Shorts, Reels and TikToks. Docker, API, MCP server.",
+      "stars": 4658,
+      "language": "Python",
+      "topics": [
+        "ai-video-clipper",
+        "mcp-server",
+        "ollama",
+        "opusclip-alternative",
+        "podcast-clips",
+        "reels",
+        "self-hosted",
+        "tiktok",
+        "video-clipping",
+        "whisper",
+        "youtube-shorts"
+      ],
+      "readme_excerpt": "<a href=\"\nFuck OpusClip.\n... because good video clips shouldn't come with ugly watermarks or platform lock-in.\n<a href=\"\n&nbsp;\nSupoClip is a self-hostable alternative to OpusClip: an open-source, AI-powered video clipping tool. Give it a long video — a podcast, a talk, a stream VOD — and it finds the most viral-worthy moments, scores them, and renders them as vertical 9:16 clips with face-centered cropping, word-synced subtitles, hook titles, and optional B-roll. Inspect the code, self-host it, or use the hosted version. Self-hosting is free for noncommercial use and for individual creators, including on monetized channels.\nCompanies, agencies, team use, and paid hosting require written permission from Yves Computer Company LLC .\nSee it first: watch real clips SupoClip generated from a long-form interview, or follow the self-hosting tutorial to run it on your own machine.\nWays to Use SupoClip\nOption Details\nHosted web app www.supoclip.com — no infrastructure to run\niOS app SupoClip on the App Store — the same hosted pipeline, from your iPhone\nDesktop app (alpha) desktop/ — a native app for Mac, Windows and Linux that works with the hosted service or your own server. Download it or"
+    },
+    {
+      "name": "pinecone-io/pinecone-rag-demo",
+      "url": "https://github.com/pinecone-io/pinecone-rag-demo",
+      "summary": "Pinecone + Vercel RAG application, showcasing a comparison between chat with no context and using a Pinecone index for context ",
+      "stars": 82,
+      "language": "HTML",
+      "topics": [
+        "ai",
+        "gen-ai",
+        "pinecone",
+        "vercel"
+      ],
+      "readme_excerpt": "In this example, we'll build a full-stack application that uses Retrieval Augmented Generation (RAG) powered by Pinecone to deliver accurate and contextually relevant responses in a chatbot.\nRAG is a powerful tool that combines the benefits of retrieval-based models and generative models. Unlike traditional chatbots that can struggle with maintaining up-to-date information or accessing domain-specific knowledge, a RAG-based chatbot uses a knowledge base created from crawled URLs to provide contextually relevant responses.\nIncorporating Vercel's AI SDK into our application will allow us easily set up the chatbot workflow and utilize streaming more efficiently, particularly in edge environments, enhancing the responsiveness and performance of our chatbot.\nBy the end of this tutorial, you'll have a context-aware chatbot that provides accurate responses without hallucination, ensuring a more effective and engaging user experience. Let's get started on building this powerful tool (Full code listing).\nStep 1: Setting Up Your Next.js Application\nNext.js is a powerful JavaScript framework that enables us to build server-side rendered and static web applications using React. It's a great ch"
+    },
+    {
+      "name": "stickerdaniel/linkedin-mcp-server",
+      "url": "https://github.com/stickerdaniel/linkedin-mcp-server",
+      "summary": "Open-source MCP server for LinkedIn. Give any MCP-compatible AI agent access to profiles, companies, jobs, and messages.",
+      "stars": 4631,
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "chatgpt",
+        "chatgpt-desktop",
+        "claude",
+        "claude-ai",
+        "claude-code",
+        "claude-desktop",
+        "desktop-extension",
+        "dxt",
+        "linkedin",
+        "linkedin-api",
+        "linkedin-mcp",
+        "linkedin-profile-scraper",
+        "linkedin-scraper",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "python"
+      ],
+      "readme_excerpt": "MCP Server for LinkedIn\nOpen-source MCP server that connects LinkedIn to Claude, Codex, Cursor and any other MCP client. It runs on your machine with your own browser session. Your agent reads profiles, researches companies, finds and saves jobs, and sends messages and connection requests. Cadenza is my hosted version.\nAsk your agent\nget company profile and get company posts read a company page and its posts:\nsearch jobs and save job find jobs and save them to your account:\nget inbox reads your recent conversations:\nIndependent open-source project. Not affiliated with LinkedIn or Microsoft. LinkedIn is a trademark of LinkedIn Corporation.\nLinkedIn MCP Sponsor\n<source media=\"(prefers-color-scheme: dark)\" srcset=\"\nThis MCP server is supported by Unipile . Unipile is the fully managed cloud option for developers: a hosted LinkedIn API for Classic, Sales Navigator, and Recruiter that handles auth, sessions, and infrastructure for you.\nTry Unipile free for 7 days →\n<source media=\"(prefers-color-scheme: dark)\" srcset=\"\nCadenza is the single hosted MCP server for all your LinkedIn needs. It covers Classic, Sales Navigator, and Recruiter with 100+ actions, each within limits you set. Works"
     }
   ]
 }

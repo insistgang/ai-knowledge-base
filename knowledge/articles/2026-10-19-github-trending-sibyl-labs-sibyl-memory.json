@@ -1,0 +1,31 @@
+{
+  "id": "github-20261019-sibyl-labs-sibyl-memory",
+  "title": "Sibyl-Labs/Sibyl-Memory: Sibyl-Memory 是面向 AI Agent 的本地文件式长期记忆方案，基于 SQLite 与 FTS5 检索，无",
+  "source": "github-trending",
+  "source_url": "https://github.com/Sibyl-Labs/Sibyl-Memory",
+  "collected_at": "2026-10-19T00:00:00Z",
+  "summary": "Sibyl-Memory 是面向 AI Agent 的本地文件式长期记忆方案，基于 SQLite 与 FTS5 检索，无需向量数据库或嵌入模型，提供 SDK、CLI、MCP 服务等五个包。",
+  "analysis": {
+    "tech_highlights": [
+      "纯文件/SQLite 存储，无需向量数据库与嵌入模型，降低部署与依赖成本",
+      "五层分层 schema 与 FTS5 全文检索，支持多租户设计",
+      "提供 SDK、CLI、MCP server、Hermes 适配器与 LangGraph BaseStore 五种集成形态",
+      "本地优先，记忆内容不出本机；但存在激活、账号签到与遥测等联网行为"
+    ],
+    "relevance_score": 7,
+    "reason": "为 Agent 长期记忆提供可直接集成的轻量方案，覆盖 MCP 与 LangGraph 等主流生态，对开发者有直接帮助；但项目较新、生态影响力有限，且原生 Windows 不支持、含联网激活与遥测，故未达更高分。",
+    "risks": []
+  },
+  "tags": [
+    "agent-memory",
+    "mcp",
+    "sqlite",
+    "langgraph",
+    "llm"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

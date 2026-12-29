@@ -1,0 +1,33 @@
+{
+  "id": "github-20260910-tzohar-passllm",
+  "title": "Tzohar/PassLLM: PassLLM 是基于 PyTorch 的定向密码猜测框架，用 PII 数据对 7B/4B LLM 做 LoRA 微调，",
+  "source": "github-trending",
+  "source_url": "https://github.com/Tzohar/PassLLM",
+  "collected_at": "2026-09-10T00:00:00Z",
+  "summary": "PassLLM 是基于 PyTorch 的定向密码猜测框架，用 PII 数据对 7B/4B LLM 做 LoRA 微调，宣称在消费级硬件上运行并超越现有基准。",
+  "analysis": {
+    "tech_highlights": [
+      "利用姓名、生日、邮箱、历史密码等 PII 做定向密码预测",
+      "LoRA 微调 7B/4B 参数 LLM，自定义训练循环降低显存占用",
+      "宣称在多数场景下比 RankGuess、TarGuess 等基准高 15%–45%",
+      "面向渗透测试、红队、AD 审计与 DFIR 等安全场景"
+    ],
+    "relevance_score": 7,
+    "reason": "将 LLM 与 LoRA 微调应用于定向密码猜测，方法对安全研究和红队有直接参考价值；但项目较新，性能声明主要来自 README 自述，尚未独立验证，且应用领域较窄。",
+    "risks": []
+  },
+  "tags": [
+    "llm",
+    "lora",
+    "password-guessing",
+    "security",
+    "pytorch",
+    "pentesting"
+  ],
+  "audience": [
+    "developer",
+    "researcher",
+    "security-practitioner"
+  ],
+  "status": "reviewed"
+}

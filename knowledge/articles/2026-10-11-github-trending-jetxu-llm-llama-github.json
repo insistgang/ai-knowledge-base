@@ -1,0 +1,31 @@
+{
+  "id": "github-20261011-jetxu-llm-llama-github",
+  "title": "JetXu-LLM/llama-github: llama-github 是一个 Python 库，基于 Agentic RAG 从 GitHub 公共项目检索代码片段",
+  "source": "github-trending",
+  "source_url": "https://github.com/JetXu-LLM/llama-github",
+  "collected_at": "2026-10-11T00:00:00Z",
+  "summary": "llama-github 是一个 Python 库，基于 Agentic RAG 从 GitHub 公共项目检索代码片段、issue 和仓库信息，为 LLM 聊天机器人、AI Agent 和自动开发方案生成编码上下文。",
+  "analysis": {
+    "tech_highlights": [
+      "基于 Agentic RAG 的 GitHub 检索，将代码片段、issue 与仓库信息转为 LLM 知识上下文",
+      "支持仅检索模式，可导入 GitHub 与 diff 辅助功能而不加载 ML/RAG 依赖栈",
+      "内置 Jina 模型固定到不可变版本，并支持自定义远程代码模型指定版本",
+      "PR 检索保留有界 fetch-health 元数据，基于 PR 对话证据扩展关联 issue，并保留评审摘要与逐条行内评论"
+    ],
+    "relevance_score": 7,
+    "reason": "面向 AI Agent 与自动开发场景的 GitHub 检索增强库，对构建编码类 LLM 应用有直接帮助；但属于特定场景工具，影响范围有限。",
+    "risks": []
+  },
+  "tags": [
+    "rag",
+    "ai-agent",
+    "github-api",
+    "llm",
+    "python"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

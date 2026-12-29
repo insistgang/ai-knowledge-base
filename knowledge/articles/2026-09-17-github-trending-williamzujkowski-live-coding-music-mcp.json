@@ -1,0 +1,31 @@
+{
+  "id": "github-20260917-williamzujkowski-live-coding-music-mcp",
+  "title": "williamzujkowski/live-coding-music-mcp: 基于 TypeScript 的 MCP 服务器，让 Claude 直接控制 Strudel.cc 进行 AI 辅助的实时",
+  "source": "github-trending",
+  "source_url": "https://github.com/williamzujkowski/live-coding-music-mcp",
+  "collected_at": "2026-09-17T00:00:00Z",
+  "summary": "基于 TypeScript 的 MCP 服务器，让 Claude 直接控制 Strudel.cc 进行 AI 辅助的实时编码音乐生成与算法作曲，已发布 npm，处于 Beta 阶段。",
+  "analysis": {
+    "tech_highlights": [
+      "通过 MCP 协议将 Claude 与 Strudel.cc 实时编码音乐环境打通，支持 init→compose→playback→analyze 工作流",
+      "v3.0.0 起支持多会话隔离（独立浏览器、历史与音频捕获状态）",
+      "测试与工程化较完善：README 称 3060 个测试通过、约 88.99% 语句覆盖率，并接入 OpenSSF Scorecard、SHA 固定 Actions、Dependabot 与 lint 门禁"
+    ],
+    "relevance_score": 6,
+    "reason": "MCP 与 AI 音乐生成结合的方向有探索价值，工程化程度不错，但属于小众垂直场景（实时编码音乐），对通用开发/研究的直接帮助有限，且为 Beta 阶段、非官方项目。",
+    "risks": []
+  },
+  "tags": [
+    "mcp",
+    "ai-music",
+    "live-coding",
+    "typescript",
+    "strudel",
+    "claude"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

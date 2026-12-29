@@ -1,0 +1,32 @@
+{
+  "id": "github-20261012-linagora-openrag",
+  "title": "linagora/openrag: Linagora 开源的模块化 RAG 框架，可自托管部署，解析、分块、检索组件均可替换，支持多格式文档摄入与引用溯源。",
+  "source": "github-trending",
+  "source_url": "https://github.com/linagora/openrag",
+  "collected_at": "2026-10-12T00:00:00Z",
+  "summary": "Linagora 开源的模块化 RAG 框架，可自托管部署，解析、分块、检索组件均可替换，支持多格式文档摄入与引用溯源。",
+  "analysis": {
+    "tech_highlights": [
+      "解析器、分块策略与检索方法均可配置替换，避免锁定",
+      "支持 txt/md/csv/xlsx 等多种文件格式，表格保留行与公式元数据",
+      "答案附带源文档与页码引用，便于验证",
+      "完全自托管，宣称是 Twake.ai 背后的 RAG 引擎"
+    ],
+    "relevance_score": 7,
+    "reason": "面向生产环境的开源 RAG 栈，组件可插拔且强调可验证引用，对构建自托管检索增强应用有直接参考价值；但 README 摘录未展示基准测试或独特算法创新，且部分功能标注为即将推出，故未给更高分。",
+    "risks": []
+  },
+  "tags": [
+    "rag",
+    "llm",
+    "python",
+    "self-hosted",
+    "document-ingestion",
+    "open-source"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

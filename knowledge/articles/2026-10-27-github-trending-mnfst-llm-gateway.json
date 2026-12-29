@@ -1,0 +1,33 @@
+{
+  "id": "github-20261027-mnfst-llm-gateway",
+  "title": "mnfst/llm-gateway: Manifest LLM Gateway 是开源 LLM 网关，将 API Key、订阅和本地模型统一为 OpenAI ",
+  "source": "github-trending",
+  "source_url": "https://github.com/mnfst/llm-gateway",
+  "collected_at": "2026-10-27T00:00:00Z",
+  "summary": "Manifest LLM Gateway 是开源 LLM 网关，将 API Key、订阅和本地模型统一为 OpenAI 兼容端点，支持路由、回退、成本追踪与标签预算。",
+  "analysis": {
+    "tech_highlights": [
+      "统一 OpenAI 兼容端点，聚合 API Key、订阅与本地模型",
+      "自定义路由与失败回退，降低单供应商锁定",
+      "记录成功与错误请求的完整 Body 日志",
+      "按标签拆分花费并设置预算上限",
+      "Docker 自托管，提供 Railway/Render 一键部署模板"
+    ],
+    "relevance_score": 7,
+    "reason": "对需要多模型接入、成本治理和可观测性的 AI 应用开发者有直接帮助；但同类网关项目较多，创新性有限，且 README 摘录未展示性能或安全细节。",
+    "risks": []
+  },
+  "tags": [
+    "llm-gateway",
+    "openai-compatible",
+    "llm-router",
+    "cost-tracking",
+    "self-hosted",
+    "typescript"
+  ],
+  "audience": [
+    "developer",
+    "platform-engineer"
+  ],
+  "status": "reviewed"
+}

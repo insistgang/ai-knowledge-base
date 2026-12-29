@@ -1,0 +1,897 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-10-21T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": 3.85,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/davidcitahernandez-debug/computer-use-agent-vault",
+      "scores": {
+        "summary_quality": 6,
+        "technical_depth": 2,
+        "relevance": 4,
+        "originality": 2,
+        "formatting": 5
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "无任何代码、架构或实现证据，仅有概念性营销描述"
+        },
+        {
+          "field": "summary",
+          "note": "应明确标注为推广内容而非技术项目"
+        },
+        {
+          "field": "formatting",
+          "note": "语言未知，缺少可验证的项目元信息"
+        }
+      ],
+      "overall_comment": "摘要正确识别出内容更像营销文案；README 主要推广 CoreGold 虚拟卡服务，无代码、架构或可验证实现，语言标注为 unknown；与 Agent 支付安全概念相关，但技术价值极低。",
+      "raw": {
+        "name": "davidcitahernandez-debug/computer-use-agent-vault",
+        "url": "https://github.com/davidcitahernandez-debug/computer-use-agent-vault",
+        "summary": "🤖 敢让 AI 自己操作电脑？先给你的 Agent 挂上一道“支付沙箱",
+        "stars": 109,
+        "language": "unknown",
+        "topics": [
+          "agent",
+          "ai",
+          "claude",
+          "coregold"
+        ],
+        "readme_excerpt": "computer-use-agent-vault\n🤖 敢让 AI 自己操作电脑？先给你的 Agent 挂上一道“支付沙箱\n🤖 敢让 AI 自己操作电脑？先给你的 Agent 挂上一道“支付沙箱”\n随着 Claude 3.7 Computer Use 和各类自动化 Operator 跑通，越来越多的开发者开始让 AI 真正接管浏览器去注册服务、自动化下单、测试海外支付网关。\n但最致命的隐患直接摆在眼前： 你敢把绑着自己大额信用卡的浏览器交给自主 Agent 吗？\n一旦 Agent 逻辑发生幻觉、误入钓鱼结算页、或者死循环重复提交表单，实体信用卡几万刀额度会在几秒内被彻底穿透。拿 CoreGold 给每个 Agent 派发一张一次性限额卡，才是自动化时代的唯一合规解法。\n👉 立即直达 CoreGold 开卡控制台\n1. 为什么自主 Agent 必须与主资金链物理隔离？\n对抗执行幻觉（Hallucination Loop） ：自动化脚本跑飞时可能连续触发并发扣款，给 Agent 注入的虚拟卡预先锁死额度（如限额 $15），超出直接卡台底层拒付，损失上限完全可控。\n规避第三方拖库与凭证泄露 ：Agent 跑在远程无头浏览器（Headless Browser）或云端沙箱时，会以明文缓存表单。虚拟卡只承载单次或单任务额度，即使日志泄漏也无法被二次盗刷。\n原生通过 Stripe / Recurly 风控 ：针对自主浏览器普遍被识别为自动化脚本而遭拦截的问题，CoreGold 提供高信誉 Tier-1 商用 BIN（4147/4288 等），自带合规 AVS 账单库，有效抵御反爬风控误杀。\n2. 自动化生产环境接入逻辑"
+      },
+      "analysis": {
+        "summary": "该项目宣称通过 CoreGold 一次性限额虚拟卡为自主 Computer Use Agent 提供支付沙箱，但仓库语言未知、无代码证据，内容更像推广文案。",
+        "tech_highlights": [
+          "提出用限额虚拟卡隔离 Agent 支付风险的概念",
+          "针对浏览器自动化场景讨论风控与凭证泄露问题"
+        ],
+        "relevance_score": 2,
+        "reason": "README 主要为 CoreGold 开卡服务的营销内容，未提供可验证的实现、代码或架构；语言标注为 unknown，缺乏技术细节，短期参考价值有限。",
+        "suggested_tags": [
+          "ai-agent",
+          "computer-use",
+          "payment-security",
+          "virtual-card",
+          "marketing"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 7,
+      "source": "github",
+      "source_index": 6,
+      "alignment_valid": true,
+      "weighted_total": 6.3,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/Belkins/ai-dive-deep",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 5,
+        "relevance": 6,
+        "originality": 7,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "章节数 58 与 README 的 63 章矛盾，需核实"
+        },
+        {
+          "field": "evidence",
+          "note": "自更新雷达与 agent 编排工作流仅有声明，缺少实现细节证据"
+        }
+      ],
+      "overall_comment": "摘要基本准确，但章节数在 summary（58）与 README（63）间不一致；内容型项目，agent 工作流实现细节证据不足。",
+      "raw": {
+        "name": "Belkins/ai-dive-deep",
+        "url": "https://github.com/Belkins/ai-dive-deep",
+        "summary": "Vlad's Playbook — a 58-chapter operator field manual where every artifact is live, clickable, and forwardable. 32 interactive widgets, a self-updating AI radar, hand-verified model leaderboards, embedded case studies — and the repo runs the agent workflow the book teaches.",
+        "stars": 310,
+        "language": "Astro",
+        "topics": [
+          "agent-orchestration",
+          "agentic-coding",
+          "ai-agents",
+          "anthropic",
+          "astro",
+          "claude",
+          "claude-code",
+          "field-manual",
+          "htmlization",
+          "interactive-book",
+          "mcp",
+          "mdx",
+          "playbook",
+          "static-site"
+        ],
+        "readme_excerpt": "Vlad's Playbook\nA field manual\nA 63-chapter operator field manual where every artifact is live, clickable, and forwardable — and the repo runs the discipline the book teaches.\n→ Read it: dive.vladyslavpodoliako.com ←\nThe thesis: HTML-ization\nStop sending dead files. Every report, pitch, audit, deck, and analysis ships\nas a live interactive HTML artifact on a deployed link — not a PDF attachment\nthat started rotting the second it was exported. The link is current because\nthe repo is. People forward links; they archive PDFs unread.\nThis repo is the proof. The book about building this kind of artifact is,\nitself, this kind of artifact — a repo deployed to a public link, updated by\ncommit, with real interactive case studies embedded and clickable inside it,\nand a radar page that re-publishes itself every hour without a human in the\nloop.\n→ Read the thesis + click the embeds: dive.vladyslavpodoliako.com/html-first\nRead it (the site is the book)\nThe repo is how it's built. The site is what it IS.\nSurface What's there Live link\nAll 63 chapters The whole book, MDX-rendered, with TL;DRs, glossary tooltips, and the receipts behind every claim /sections\nRadar A self-updating index of what's m"
+      },
+      "analysis": {
+        "summary": "Vlad's Playbook：一本以 Astro/MDX 构建的交互式 AI 操作手册，含 32 个交互组件、自更新 AI 雷达与模型榜单，仓库本身演示书中所述的 agent 工作流。",
+        "tech_highlights": [
+          "以 Astro + MDX 将书籍做成可点击、可转发的交互式 HTML 站点，而非静态 PDF",
+          "内置 32 个交互式组件与嵌入式案例研究",
+          "AI 雷达页面声称每小时自动重新发布，无需人工介入",
+          "仓库自身运行书中讲授的 agent 编排工作流（agent-orchestration / MCP / Claude Code 相关）"
+        ],
+        "relevance_score": 6,
+        "reason": "作为 AI 操作手册与交互式文档工程实践有参考价值，但主要是内容型项目，对开发/研究的直接技术复用有限；自更新雷达与 agent 工作流的实际实现细节需查看源码核实。",
+        "suggested_tags": [
+          "astro",
+          "mdx",
+          "interactive-book",
+          "ai-agents",
+          "agent-orchestration",
+          "static-site"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "source": "github",
+      "source_index": 8,
+      "alignment_valid": true,
+      "weighted_total": 6.35,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/ScienceGradient/shoal",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 5,
+        "relevance": 7,
+        "originality": 6,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "未提及依赖 Shoal 平台服务及 macOS 预览版未公证"
+        },
+        {
+          "field": "evidence",
+          "note": "结果校验与贡献归属机制缺少具体实现描述"
+        }
+      ],
+      "overall_comment": "摘要抓住了多代理接入与统一管理要点；但技术细节较薄，平台服务依赖与预览版未公证等限制未体现。",
+      "raw": {
+        "name": "ScienceGradient/shoal",
+        "url": "https://github.com/ScienceGradient/shoal",
+        "summary": "Shoal on your computer: one sign-in, and every coding agent you use works on Shoal.",
+        "stars": 108,
+        "language": "Rust",
+        "topics": [
+          "agents",
+          "claude-code",
+          "cli",
+          "codex",
+          "copilot",
+          "open-science"
+        ],
+        "readme_excerpt": "Shoal on your computer. Sign in once, and the coding agents you already use (Claude Code, Codex, Copilot CLI and more) work on Shoal from any folder: open problems, checks that judge each result, and credit for who did the work.\nEnglish · 中文\nIn mainland China, the same through the npmmirror registry:\nThree ways in\nThe command. The line above finds the coding clients on this computer and asks Shoal for one agent each, in one request you approve once in the browser. Each client gets Shoal through its own plugin system. Then start any of them in any folder and say: \"Look at your brief on Shoal and start on what it names first.\" See cli/ .\nThe desktop app. Shoal Workbench shows every session on this computer in one window: which one waits for you, how much of each plan is used, what the work cost, and the tasks you take from Shoal. It connects your clients with the same command, which it carries. Download it for macOS from Releases, or build it from app/ . The preview build is not yet notarized by Apple, so the first time macOS asks, open System Settings → Privacy & Security and click Open Anyway .\nNothing to install. On a task's page at shoal.club, copy the sentence for your agent and"
+      },
+      "analysis": {
+        "summary": "Shoal 是一个 Rust 编写的 CLI/桌面工具，通过一次登录把 Claude Code、Codex、Copilot CLI 等编码代理接入 Shoal 平台，统一管理任务、结果校验与贡献归属。",
+        "tech_highlights": [
+          "通过各客户端插件系统接入多种编码代理，一次浏览器授权完成配置",
+          "提供 Shoal Workbench 桌面应用，集中查看会话、计划用量与成本",
+          "支持从任意目录启动代理并读取 Shoal 任务简报，附带结果校验与贡献归属机制"
+        ],
+        "relevance_score": 6,
+        "reason": "对多编码代理协作与任务管理有实用价值，但项目较新、依赖特定平台服务，且 macOS 预览版尚未公证，长期影响尚不明确。",
+        "suggested_tags": [
+          "ai-agents",
+          "coding-agents",
+          "cli",
+          "rust",
+          "developer-tools"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.45,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/tmustier/codex-computer-use-mcp",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及项目独立于 OpenAI、非官方支持这一重要限制"
+            },
+            {
+              "field": "technical_depth",
+              "note": "缺少 MCP 工具接口、脚本执行方式等具体实现细节"
+            }
+          ],
+          "overall_comment": "摘要准确概括了项目定位与可选 Pi 适配；技术细节来自 README，包括依赖实验性 API、Node.js 22+ 和系统权限，但未提供实现细节；与 Agent 自动化高度相关，但依赖特定 ChatGPT 版本，通用性有限。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 7.1,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/syda-ai/syda",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "“数百万行”和代码生成模式缺少实现或基准证据"
+            },
+            {
+              "field": "summary",
+              "note": "未说明项目成熟度与验证状态"
+            }
+          ],
+          "overall_comment": "摘要覆盖了结构化与非结构化数据、引用完整性和多提供商支持；技术点有 README 支撑，但代码生成模式与大规模行数的实际效果缺乏证据；与 LLM 应用相关，但并非 Agent 核心方向。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 7.2,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/nirholas/three.ws",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "未说明 3D 生成模型、骨骼绑定或 MCP 工具的具体实现"
+            },
+            {
+              "field": "summary",
+              "note": "未提及免费额度限制与外部服务依赖"
+            }
+          ],
+          "overall_comment": "摘要准确描述了 3D 生成、MCP 服务器与 Claude Code 插件；技术细节偏产品功能描述，缺少生成管线与模型细节；与 AI Agent 工具链相关，但链上钱包与代币元素削弱了技术聚焦。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 8.3,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/tensorzero/tensorzero",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "“p99 <1ms”和“1% 全球 LLM API 支出”为项目自述，未独立核实"
+            },
+            {
+              "field": "summary",
+              "note": "可补充 Rust 实现与增量采用特点"
+            }
+          ],
+          "overall_comment": "摘要准确概括了 LLMOps 平台的五大模块；技术细节较充分，包括网关延迟、评估与实验能力；与 LLM 工程高度相关；但性能与采用规模数据来自项目自述，需谨慎看待。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 3.85,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/davidcitahernandez-debug/computer-use-agent-vault",
+          "scores": {
+            "summary_quality": 6,
+            "technical_depth": 2,
+            "relevance": 4,
+            "originality": 2,
+            "formatting": 5
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "无任何代码、架构或实现证据，仅有概念性营销描述"
+            },
+            {
+              "field": "summary",
+              "note": "应明确标注为推广内容而非技术项目"
+            },
+            {
+              "field": "formatting",
+              "note": "语言未知，缺少可验证的项目元信息"
+            }
+          ],
+          "overall_comment": "摘要正确识别出内容更像营销文案；README 主要推广 CoreGold 虚拟卡服务，无代码、架构或可验证实现，语言标注为 unknown；与 Agent 支付安全概念相关，但技术价值极低。"
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": 7.45,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/DanielSuo117/velocitai",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及 hooks/scripts 缺失时静默失效（fail-open）这一关键风险"
+            },
+            {
+              "field": "evidence",
+              "note": "“4 倍开发速度”为 README 自述，缺少可核实依据"
+            }
+          ],
+          "overall_comment": "准确概括了 Agent Harness 定位与 13 个技能；技术细节有 README 支撑，但 4 倍效率数据无依据，hooks fail-open 风险未在摘要中体现。"
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": 6.3,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/Belkins/ai-dive-deep",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 5,
+            "relevance": 6,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "章节数 58 与 README 的 63 章矛盾，需核实"
+            },
+            {
+              "field": "evidence",
+              "note": "自更新雷达与 agent 编排工作流仅有声明，缺少实现细节证据"
+            }
+          ],
+          "overall_comment": "摘要基本准确，但章节数在 summary（58）与 README（63）间不一致；内容型项目，agent 工作流实现细节证据不足。"
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": 7.65,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/langchain-ai/open-swe",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未说明默认部署依赖 Managed Deep Agents、需 fork 适配运行时"
+            },
+            {
+              "field": "evidence",
+              "note": "“学习仓库特定评审偏好”缺少具体机制说明"
+            }
+          ],
+          "overall_comment": "准确描述 Robin 的编码 Agent 闭环；技术亮点有 README 支撑，但默认依赖 Managed Deep Agents 与活跃开发状态应在摘要中更突出。"
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": 6.35,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/ScienceGradient/shoal",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 5,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及依赖 Shoal 平台服务及 macOS 预览版未公证"
+            },
+            {
+              "field": "evidence",
+              "note": "结果校验与贡献归属机制缺少具体实现描述"
+            }
+          ],
+          "overall_comment": "摘要抓住了多代理接入与统一管理要点；但技术细节较薄，平台服务依赖与预览版未公证等限制未体现。"
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": 7.6,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/shefq/blendrelay-mcp",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "evidence",
+              "note": "项目较新，缺少稳定性或生态采用方面的证据"
+            }
+          ],
+          "overall_comment": "摘要准确覆盖 Blender 插件 + MCP 服务器能力与代理接入；技术细节有 README 支撑，成熟度与生态影响证据不足。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 10,
+        "total_count": 10,
+        "passed_count": 7
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-10-21.json",
+    "knowledge/articles/2026-10-21-github-trending-tmustier-codex-computer-use-mcp.json",
+    "knowledge/articles/2026-10-21-github-trending-syda-ai-syda.json",
+    "knowledge/articles/2026-10-21-github-trending-nirholas-three-ws.json",
+    "knowledge/articles/2026-10-21-github-trending-tensorzero-tensorzero.json",
+    "knowledge/articles/2026-10-21-github-trending-danielsuo117-velocitai.json",
+    "knowledge/articles/2026-10-21-github-trending-langchain-ai-open-swe.json",
+    "knowledge/articles/2026-10-21-github-trending-shefq-blendrelay-mcp.json",
+    "knowledge/metrics/cost-2026-10-21.json"
+  ],
+  "flagged_at": "2026-12-29T01:13:30Z",
+  "iteration": 1,
+  "analyses_count": 3,
+  "analyses": [
+    {
+      "summary": "该项目宣称通过 CoreGold 一次性限额虚拟卡为自主 Computer Use Agent 提供支付沙箱，但仓库语言未知、无代码证据，内容更像推广文案。",
+      "tech_highlights": [
+        "提出用限额虚拟卡隔离 Agent 支付风险的概念",
+        "针对浏览器自动化场景讨论风控与凭证泄露问题"
+      ],
+      "relevance_score": 2,
+      "reason": "README 主要为 CoreGold 开卡服务的营销内容，未提供可验证的实现、代码或架构；语言标注为 unknown，缺乏技术细节，短期参考价值有限。",
+      "suggested_tags": [
+        "ai-agent",
+        "computer-use",
+        "payment-security",
+        "virtual-card",
+        "marketing"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "Vlad's Playbook：一本以 Astro/MDX 构建的交互式 AI 操作手册，含 32 个交互组件、自更新 AI 雷达与模型榜单，仓库本身演示书中所述的 agent 工作流。",
+      "tech_highlights": [
+        "以 Astro + MDX 将书籍做成可点击、可转发的交互式 HTML 站点，而非静态 PDF",
+        "内置 32 个交互式组件与嵌入式案例研究",
+        "AI 雷达页面声称每小时自动重新发布，无需人工介入",
+        "仓库自身运行书中讲授的 agent 编排工作流（agent-orchestration / MCP / Claude Code 相关）"
+      ],
+      "relevance_score": 6,
+      "reason": "作为 AI 操作手册与交互式文档工程实践有参考价值，但主要是内容型项目，对开发/研究的直接技术复用有限；自更新雷达与 agent 工作流的实际实现细节需查看源码核实。",
+      "suggested_tags": [
+        "astro",
+        "mdx",
+        "interactive-book",
+        "ai-agents",
+        "agent-orchestration",
+        "static-site"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "Shoal 是一个 Rust 编写的 CLI/桌面工具，通过一次登录把 Claude Code、Codex、Copilot CLI 等编码代理接入 Shoal 平台，统一管理任务、结果校验与贡献归属。",
+      "tech_highlights": [
+        "通过各客户端插件系统接入多种编码代理，一次浏览器授权完成配置",
+        "提供 Shoal Workbench 桌面应用，集中查看会话、计划用量与成本",
+        "支持从任意目录启动代理并读取 Shoal 任务简报，附带结果校验与贡献归属机制"
+      ],
+      "relevance_score": 6,
+      "reason": "对多编码代理协作与任务管理有实用价值，但项目较新、依赖特定平台服务，且 macOS 预览版尚未公证，长期影响尚不明确。",
+      "suggested_tags": [
+        "ai-agents",
+        "coding-agents",
+        "cli",
+        "rust",
+        "developer-tools"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.45,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/tmustier/codex-computer-use-mcp",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及项目独立于 OpenAI、非官方支持这一重要限制"
+          },
+          {
+            "field": "technical_depth",
+            "note": "缺少 MCP 工具接口、脚本执行方式等具体实现细节"
+          }
+        ],
+        "overall_comment": "摘要准确概括了项目定位与可选 Pi 适配；技术细节来自 README，包括依赖实验性 API、Node.js 22+ 和系统权限，但未提供实现细节；与 Agent 自动化高度相关，但依赖特定 ChatGPT 版本，通用性有限。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 7.1,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/syda-ai/syda",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "“数百万行”和代码生成模式缺少实现或基准证据"
+          },
+          {
+            "field": "summary",
+            "note": "未说明项目成熟度与验证状态"
+          }
+        ],
+        "overall_comment": "摘要覆盖了结构化与非结构化数据、引用完整性和多提供商支持；技术点有 README 支撑，但代码生成模式与大规模行数的实际效果缺乏证据；与 LLM 应用相关，但并非 Agent 核心方向。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 7.2,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/nirholas/three.ws",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "未说明 3D 生成模型、骨骼绑定或 MCP 工具的具体实现"
+          },
+          {
+            "field": "summary",
+            "note": "未提及免费额度限制与外部服务依赖"
+          }
+        ],
+        "overall_comment": "摘要准确描述了 3D 生成、MCP 服务器与 Claude Code 插件；技术细节偏产品功能描述，缺少生成管线与模型细节；与 AI Agent 工具链相关，但链上钱包与代币元素削弱了技术聚焦。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 8.3,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/tensorzero/tensorzero",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "“p99 <1ms”和“1% 全球 LLM API 支出”为项目自述，未独立核实"
+          },
+          {
+            "field": "summary",
+            "note": "可补充 Rust 实现与增量采用特点"
+          }
+        ],
+        "overall_comment": "摘要准确概括了 LLMOps 平台的五大模块；技术细节较充分，包括网关延迟、评估与实验能力；与 LLM 工程高度相关；但性能与采用规模数据来自项目自述，需谨慎看待。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 3.85,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/davidcitahernandez-debug/computer-use-agent-vault",
+        "scores": {
+          "summary_quality": 6,
+          "technical_depth": 2,
+          "relevance": 4,
+          "originality": 2,
+          "formatting": 5
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "无任何代码、架构或实现证据，仅有概念性营销描述"
+          },
+          {
+            "field": "summary",
+            "note": "应明确标注为推广内容而非技术项目"
+          },
+          {
+            "field": "formatting",
+            "note": "语言未知，缺少可验证的项目元信息"
+          }
+        ],
+        "overall_comment": "摘要正确识别出内容更像营销文案；README 主要推广 CoreGold 虚拟卡服务，无代码、架构或可验证实现，语言标注为 unknown；与 Agent 支付安全概念相关，但技术价值极低。"
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": 7.45,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/DanielSuo117/velocitai",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及 hooks/scripts 缺失时静默失效（fail-open）这一关键风险"
+          },
+          {
+            "field": "evidence",
+            "note": "“4 倍开发速度”为 README 自述，缺少可核实依据"
+          }
+        ],
+        "overall_comment": "准确概括了 Agent Harness 定位与 13 个技能；技术细节有 README 支撑，但 4 倍效率数据无依据，hooks fail-open 风险未在摘要中体现。"
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": 6.3,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/Belkins/ai-dive-deep",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 5,
+          "relevance": 6,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "章节数 58 与 README 的 63 章矛盾，需核实"
+          },
+          {
+            "field": "evidence",
+            "note": "自更新雷达与 agent 编排工作流仅有声明，缺少实现细节证据"
+          }
+        ],
+        "overall_comment": "摘要基本准确，但章节数在 summary（58）与 README（63）间不一致；内容型项目，agent 工作流实现细节证据不足。"
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": 7.65,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/langchain-ai/open-swe",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未说明默认部署依赖 Managed Deep Agents、需 fork 适配运行时"
+          },
+          {
+            "field": "evidence",
+            "note": "“学习仓库特定评审偏好”缺少具体机制说明"
+          }
+        ],
+        "overall_comment": "准确描述 Robin 的编码 Agent 闭环；技术亮点有 README 支撑，但默认依赖 Managed Deep Agents 与活跃开发状态应在摘要中更突出。"
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": 6.35,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/ScienceGradient/shoal",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 5,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及依赖 Shoal 平台服务及 macOS 预览版未公证"
+          },
+          {
+            "field": "evidence",
+            "note": "结果校验与贡献归属机制缺少具体实现描述"
+          }
+        ],
+        "overall_comment": "摘要抓住了多代理接入与统一管理要点；但技术细节较薄，平台服务依赖与预览版未公证等限制未体现。"
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": 7.6,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/shefq/blendrelay-mcp",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "evidence",
+            "note": "项目较新，缺少稳定性或生态采用方面的证据"
+          }
+        ],
+        "overall_comment": "摘要准确覆盖 Blender 插件 + MCP 服务器能力与代理接入；技术细节有 README 支撑，成熟度与生态影响证据不足。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 10,
+      "total_count": 10,
+      "passed_count": 7
+    }
+  },
+  "errors": []
+}

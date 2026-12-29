@@ -1,0 +1,1280 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-11-10T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/google-deepmind/dqn_zoo",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "google-deepmind/dqn_zoo",
+        "url": "https://github.com/google-deepmind/dqn_zoo",
+        "summary": "DQN Zoo is a collection of reference implementations of reinforcement learning agents developed at DeepMind based on the Deep Q-Network (DQN) agent.",
+        "stars": 513,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "DQN Zoo\nDQN Zoo is a collection of reference implementations of reinforcement learning\nagents developed at DeepMind based on the\nDeep Q-Network (DQN) agent.\nIt aims to be research-friendly, self-contained and readable. Each agent is\nimplemented using JAX,\nHaiku and\nRLax, and is a best-effort replication of the\ncorresponding paper implementation. Each agent reproduces results on the\nstandard set of 57 Atari games, on average.\nDirectory Paper\ndqn Human Level Control Through Deep Reinforcement Learning\ndouble q Deep Reinforcement Learning with Double Q-learning\nprioritized Prioritized Experience Replay\nc51 A Distributional Perspective on Reinforcement Learning\nqrdqn Distributional Reinforcement Learning with Quantile Regression\nrainbow Rainbow: Combining Improvements in Deep Reinforcement Learning\niqn Implicit Quantile Networks for Distributional Reinforcement Learning\nPlot of median human-normalized score over all 57 Atari games for each agent:\nQuick start\nNOTE: Only Python 3.9 and above and Linux is supported.\nFollow these steps to quickly clone the DQN Zoo repository, install all required\ndependencies and start running DQN. Prerequisites for these steps are a NVIDIA\nGPU with recent"
+      },
+      "analysis": {
+        "summary": "DeepMind 开源的 DQN 系列强化学习智能体参考实现集合，基于 JAX、Haiku 和 RLax，覆盖 DQN、Double DQN、Rainbow、IQN 等 7 种算法。",
+        "tech_highlights": [
+          "基于 JAX、Haiku、RLax 实现，代码自包含且可读性强，适合研究",
+          "覆盖 DQN、Double Q、Prioritized Replay、C51、QR-DQN、Rainbow、IQN 等经典算法",
+          "各智能体在 57 个 Atari 游戏上复现论文结果，提供中位数人类归一化分数对比",
+          "仅支持 Python 3.9+ 与 Linux，需 NVIDIA GPU"
+        ],
+        "relevance_score": 8,
+        "reason": "提供权威、可读的 DQN 系列算法参考实现，对强化学习研究与开发有直接帮助；但仅限 Linux 和 GPU 环境，且算法范围局限于 DQN 家族。",
+        "suggested_tags": [
+          "reinforcement-learning",
+          "dqn",
+          "jax",
+          "deepmind",
+          "atari",
+          "reference-implementation"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/aouicher/graphmind",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "aouicher/graphmind",
+        "url": "https://github.com/aouicher/graphmind",
+        "summary": "Local-first code intelligence for AI assistants. Turns your codebase into a knowledge graph your AI can query, navigate, and remember. 25 MCP tools.",
+        "stars": 220,
+        "language": "Rust",
+        "topics": [
+          "ai",
+          "ai-agent",
+          "ai-assistant",
+          "chatgpt",
+          "claude",
+          "claude-code",
+          "code-intelligence",
+          "cursor",
+          "embeddings",
+          "graph",
+          "graphmind",
+          "knowledge-graph",
+          "llm",
+          "mcp",
+          "memory",
+          "rust",
+          "token",
+          "tree-sitter"
+        ],
+        "readme_excerpt": "graphmind\nYour codebase has a shape. Now your AI can see it. And remember it.\nGraphMind turns your codebase into a knowledge graph your AI can query, navigate, and remember. Ask about dead code, dependencies, or blast radius — and get answers grounded in your actual architecture.\nUp to 5,700× fewer tokens than raw search ( 10M tokens saved per session). Works with Claude Code, Cursor, Windsurf, Cline, Zed, Continue, and any MCP-compatible AI assistant.\nCLI + Claude MCP integration\nDesktop app — Mac &amp; Windows\nWhy GraphMind\nEvery new AI session starts from zero. Your assistant re-reads the entire codebase, re-discovers architecture, and forgets every decision you explained last time. Across multiple projects, there's zero visibility into shared dependencies.\ngraphmind fixes this with four layers:\n1. Structural graph — function-level knowledge graph per repo (AST-based, tree-sitter, 30+ languages)\n2. Semantic embeddings — vector search over symbols (local ONNX, OpenAI, or Voyage AI)\n3. Persistent memory — declarative store for decisions, patterns, conventions — survives across sessions\n4. Cross-project links — dependencies and relationships between registered repos\nEverything runs"
+      },
+      "analysis": {
+        "summary": "GraphMind 是 Rust 编写的本地优先代码智能工具，用 tree-sitter 构建函数级知识图谱，结合向量检索与持久记忆，通过 25 个 MCP 工具供 AI 助手查询代码架构。",
+        "tech_highlights": [
+          "基于 tree-sitter 的 AST 函数级知识图谱，声称支持 30+ 语言",
+          "本地 ONNX/OpenAI/Voyage AI 语义向量检索，支持跨会话持久记忆",
+          "25 个 MCP 工具，兼容 Claude Code、Cursor、Windsurf 等 MCP 客户端",
+          "跨仓库依赖链接，支持多项目共享依赖分析",
+          "声称相比原始搜索最多减少 5,700 倍 token 消耗（项目自述，未独立验证）"
+        ],
+        "relevance_score": 7,
+        "reason": "面向 AI 编码助手的代码图谱与记忆层，MCP 生态集成度高，对开发者有直接实用价值；但项目较新、社区验证与性能数据主要来自自述，尚不足以评为改变格局。",
+        "suggested_tags": [
+          "mcp",
+          "code-intelligence",
+          "knowledge-graph",
+          "rust",
+          "tree-sitter",
+          "ai-agent",
+          "embeddings"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/alibaba/ROCK",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "alibaba/ROCK",
+        "url": "https://github.com/alibaba/ROCK",
+        "summary": "A construction kit for reinforcement learning environment management.",
+        "stars": 504,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "ROCK: Reinforcement Open Construction Kit\n🚀 An easy-to-use, massively scalable environment management framework for agentic reinforcement learning\n🚀\n<a href=\"\n<a href=\"\n<a href=\"\nROCK (Reinforcement Open Construction Kit) is a easy-to-use, and scalable sandbox environment management framework, primarily for agentic reinforcement learning environments. It provides tools for building, managing, and scheduling reinforcement learning environments, suitable for development, testing, and research scenarios.\nROCK adopts a client-server architecture, supports different levels of isolation mechanisms to ensure stable environment operation, and supports integration with various reinforcement learning training frameworks through SDK. ROCK not only supports traditional sandbox management functions but also is compatible with GEM-like protocols, providing standardized interfaces for reinforcement learning environments.\n🚀 Get Started\nDocuments\nQuick Start\nInstallation\nQuick Start\nConfiguration\nAPI References\nRecommended :\nInstall from source (using uv ), or install from PyPI.\nTo start the local admin server, make sure Docker and uv are installed and that you can pull the python:3.11 Docker image"
+      },
+      "analysis": {
+        "summary": "阿里开源的 ROCK 是面向智能体强化学习的沙箱环境管理框架，采用客户端-服务器架构，支持多级隔离、环境调度与训练框架 SDK 集成。",
+        "tech_highlights": [
+          "客户端-服务器架构，支持大规模可扩展的环境管理与调度",
+          "多级隔离机制保障沙箱环境稳定运行",
+          "兼容 GEM 类协议，提供标准化 RL 环境接口",
+          "通过 SDK 与多种强化学习训练框架集成",
+          "支持源码（uv）与 PyPI 安装，依赖 Docker 运行本地管理服务"
+        ],
+        "relevance_score": 7,
+        "reason": "面向 agentic RL 的沙箱环境管理基础设施，对构建和调度大规模 RL 训练环境有直接帮助；但项目较新、生态与成熟度尚待验证，且 README 信息有限。",
+        "suggested_tags": [
+          "reinforcement-learning",
+          "agentic-ai",
+          "sandbox",
+          "environment-management",
+          "python",
+          "docker"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/tintinweb/pi-gitnexus",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "tintinweb/pi-gitnexus",
+        "url": "https://github.com/tintinweb/pi-gitnexus",
+        "summary": "GitNexus knowledge graph integration for the Pi coding agent",
+        "stars": 218,
+        "language": "TypeScript",
+        "topics": [
+          "pi-agents",
+          "pi-extension",
+          "pi-package"
+        ],
+        "readme_excerpt": "pi-gitnexus\nGitNexus knowledge graph integration for pi. Enriches every search, file read, and symbol lookup with call chains, callers/callees, and execution flows — automatically.\nThe graph view in the demo is from gitnexus-web and is not part of this extension.\nWhat it does\nWhen the agent reads a file or runs a search (grep, find, bash, read many), the extension appends graph context from the knowledge graph inline with the results. The agent sees both together and can follow call chains without additional queries.\nSeven tools are also registered directly in pi — the agent can use them explicitly for deeper analysis without any setup.\nRequirements\ngitnexus >= 1.4.8 available as gitnexus on PATH (e.g. npm i -g gitnexus )\nA GitNexus index in your project: run /gitnexus analyze\nThe extension never installs anything automatically. It assumes gitnexus is on PATH. If your setup differs, use /gitnexus settings to set a custom command (e.g. npx gitnexus@latest ).\nGetting started\n1. Install the extension: pi install npm:pi-gitnexus\n2. Install gitnexus: npm i -g gitnexus\n3. Open your project in pi\n4. Run /gitnexus analyze to build the knowledge graph\n5. Done — file reads and searches are n"
+      },
+      "analysis": {
+        "summary": "为 Pi 编码代理集成 GitNexus 知识图谱的 TypeScript 扩展，在搜索和读文件时自动附加调用链与执行流上下文。",
+        "tech_highlights": [
+          "在 grep、find、bash、read 等操作结果中内联注入知识图谱上下文，无需额外查询即可追踪调用链",
+          "直接向 Pi 注册七个工具，支持显式深度分析",
+          "依赖外部 gitnexus CLI（>=1.4.8）与项目索引，支持自定义命令配置"
+        ],
+        "relevance_score": 6,
+        "reason": "对使用 Pi 代理和 GitNexus 的开发者有直接帮助，但依赖特定工具链与索引，受众较窄，通用价值有限。",
+        "suggested_tags": [
+          "coding-agent",
+          "knowledge-graph",
+          "code-analysis",
+          "typescript",
+          "pi-extension"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/erwinmsmith/SOMAS",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "erwinmsmith/SOMAS",
+        "url": "https://github.com/erwinmsmith/SOMAS",
+        "summary": "A Trusted Human-Multi-Agent Reinforcement Learning Interaction Framework",
+        "stars": 502,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "Safety-Oriented Multi-agent System\nA Trusted Human-Multi-Agent Online and Offline Reinforcement Learning Framework\nIntroduction\nThis repository implements a Multi-Agent System (MAS) framework for human-machine collaborative crisis response, combining vision-language models (VL) and reinforcement learning (RL) to enhance safety and reliability. The framework features:\nReal-Time Task Execution : Modular task chains with built-in safety rules and human oversight.\nSimulation Training : Experience replay library for risk prediction and optimization.\nDynamic Trust Mechanism : Balances task utility and safety constraints through RL.\nKey Contributions :\n1. Dual-mode architecture.\n2. First fine-tuned safe LLM and training dataset for emergency scenarios.\n3. 15% improvement in helpfulness and 40% reduction in risk response rate compared to baseline.\nQuick Start\nInstallation\nUsage\n1. Real-Time Task Execution :\n2. Simulation Training :\nFramework Architecture\nCore Components\n1. Online Execution System\nPlanning-Execution Pipeline : Modular task chains drive tool operations.\nSafety Guardrails : Predefined rules and GPT-4-based risk assessment.\n2. Offline Simulation System\nTask Generation : Synthe"
+      },
+      "analysis": {
+        "summary": "SOMAS 是一个面向人机协同应急响应的多智能体强化学习框架，结合视觉语言模型与 RL，提供在线任务执行、离线仿真训练和动态信任机制。",
+        "tech_highlights": [
+          "双模式架构：在线实时任务执行与离线仿真训练相结合",
+          "模块化任务链与安全护栏，支持人工监督和基于 GPT-4 的风险评估",
+          "动态信任机制，通过强化学习平衡任务效用与安全约束",
+          "声称构建了面向应急场景的微调安全 LLM 及训练数据集"
+        ],
+        "relevance_score": 6,
+        "reason": "项目方向（人机协同多智能体安全强化学习）有研究价值，但仓库信息有限，缺少可核实的代码规模、基准测试细节和社区活跃度；README 中的性能提升数据（15% helpfulness、40% 风险响应降低）未经独立验证，短期对通用开发的直接帮助有限。",
+        "suggested_tags": [
+          "multi-agent",
+          "reinforcement-learning",
+          "llm-safety",
+          "human-in-the-loop",
+          "emergency-response"
+        ],
+        "audience": [
+          "researcher",
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "source": "github",
+      "source_index": 5,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/ontogr/agentic-graphrag",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "ontogr/agentic-graphrag",
+        "url": "https://github.com/ontogr/agentic-graphrag",
+        "summary": "Context graphs that connect enterprise knowledge, conversation history, and decision traces",
+        "stars": 212,
+        "language": "Python",
+        "topics": [
+          "agent",
+          "agentic-rag",
+          "ai",
+          "context-engineering",
+          "context-graph",
+          "falkordb",
+          "graph-rag",
+          "graphrag",
+          "knowledge-graph",
+          "llm",
+          "mcp",
+          "neo4j",
+          "ontology",
+          "provenance",
+          "rag"
+        ],
+        "readme_excerpt": "Context graphs that connect enterprise knowledge, conversation history, and decision traces.\nAgentic GraphRAG is an open source framework that builds one graph connecting your enterprise knowledge to the conversations your agents have and the decisions they make. Each decision links back to the passages and task events behind it, so agents can look up earlier decisions with their evidence, resume work across sessions, and review a decision when its sources change.\nCitations and provenance: Every passage keeps its source document and location, and every relation links to the passages that support it. Agents cite the passages they fetched, and a citation check flags any source they did not read. The retrieval tools enforce a document scope, so an agent cannot read outside it.\nDecision traces: Agents record each decision with its rationale and links to the passages, conversation events, and earlier decisions behind it. When a source document changes, the decision is flagged for review and left out of precedent search until someone reaffirms, replaces, or rejects it.\nAgent memory: Conversation history, tool calls, and task steps persist in the graph. An agent can resume a task in a lat"
+      },
+      "analysis": {
+        "summary": "开源 Agentic GraphRAG 框架，用统一上下文图连接企业知识、对话历史与决策轨迹，支持引用溯源、决策审查与跨会话记忆。",
+        "tech_highlights": [
+          "统一上下文图：将企业知识、对话历史、工具调用与决策轨迹建模为同一图结构",
+          "引用与溯源：每个段落保留来源文档与位置，关系可回溯到支撑段落，并提供引用校验与文档范围限制",
+          "决策轨迹与审查：记录决策理由及其证据链，源文档变更时自动标记待复核并排除出先例检索",
+          "跨会话 Agent 记忆：对话历史、工具调用和任务步骤持久化，支持任务恢复",
+          "图数据库与协议集成：主题标签显示支持 FalkorDB、Neo4j 与 MCP"
+        ],
+        "relevance_score": 7,
+        "reason": "针对 Agent 记忆、GraphRAG 与可审计决策溯源这一实际工程痛点，设计思路完整且具直接参考价值；但项目较新，成熟度、性能与社区验证情况尚不明确，故未给更高分。",
+        "suggested_tags": [
+          "graphrag",
+          "agent-memory",
+          "knowledge-graph",
+          "provenance",
+          "context-engineering",
+          "llm"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 7,
+      "source": "github",
+      "source_index": 6,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/Snowflake-Labs/agent-world-model",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "Snowflake-Labs/agent-world-model",
+        "url": "https://github.com/Snowflake-Labs/agent-world-model",
+        "summary": "Agent World Model: Infinity Synthetic Environments for Agentic Reinforcement Learning",
+        "stars": 502,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "Agent World Model\nInfinity Synthetic Environments for Agentic Reinforcement Learning\n1 ,\n2 ,\n2 ,\n2 ,\n1 ,\n2 ,\n1 ,\n2\n1 UNC-Chapel Hill &nbsp; 2 Snowflake AI Research &nbsp;\nAgent World Model (AWM) is a fully synthetic environment generation pipeline that synthesizes 1,000 executable, SQL database-backed tool-use environments exposed via unified MCP interface for large-scale multi-turn agentic reinforcement learning.\n📣 News\nMay 1, 2026: AWM got accepted to ICML 2026 🎉, and its infra got merged into meta-pytorch/OpenEnv supporting large-scale agentic RL training! Have a live demo try at huggingface space 🤗!\nMar 16, 2026: we added the verification demo, please refer to Verification section!\nFeb 10, 2026: we open-sourced the synthesis pipeline, 1,000 synthesized environments and RL trained agents at Huggingface!\n🔮 Resources\nWe released the syntheszied 1,000 executable environments and corresponding tasks, databases, and verification in huggingface. Please checkout huggingface repo at Snowflake/AgentWorldModel-1K. You can freely interact with these environments online at HuggingFace Space.\nResource Link\n📄 Paper 📄 arxiv.org/abs/2602.10090\n💻 Code 💻 Snowflake-Labs/agent-world-model\n⚓️ RL Inf"
+      },
+      "analysis": {
+        "summary": "Snowflake AI Research 与 UNC 提出的 AWM，用全合成流水线生成 1000 个 SQL 数据库驱动的可执行工具环境，经统一 MCP 接口支持大规模多轮智能体强化学习。",
+        "tech_highlights": [
+          "全合成环境生成流水线，自动产出可执行 SQL 数据库环境与任务",
+          "统一 MCP 接口暴露工具，便于接入多轮智能体 RL 训练",
+          "开源 1000 个环境、数据库、验证与 RL 训练智能体（HuggingFace）",
+          "基础设施已合入 meta-pytorch/OpenEnv，支持大规模智能体 RL"
+        ],
+        "relevance_score": 8,
+        "reason": "面向智能体强化学习的环境合成与开源资源对 RL 训练研究有直接帮助，且已集成到 OpenEnv 生态；但项目较新、生态与复现细节需自行验证。",
+        "suggested_tags": [
+          "agentic-rl",
+          "synthetic-environments",
+          "mcp",
+          "tool-use",
+          "sql",
+          "reinforcement-learning"
+        ],
+        "audience": [
+          "researcher",
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "source": "github",
+      "source_index": 7,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/serradura/okf",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "serradura/okf",
+        "url": "https://github.com/serradura/okf",
+        "summary": "OKF (Open Knowledge Format): Durable, structured memory for AI agents. Author, validate, consume, and maintain portable knowledge bundles through an ecosystem of Skills, MCP, an interactive graph, TUI, CLI, Docker, and a Claude Code plugin. 100% local.",
+        "stars": 202,
+        "language": "Ruby",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "claude-code",
+          "cli",
+          "developer-tools",
+          "docker-image",
+          "documentation",
+          "harness-ai",
+          "knowledge-graph",
+          "knowledge-management",
+          "llm-tools",
+          "okf",
+          "open-knowledge-format",
+          "structured-knowledge",
+          "toolkit",
+          "tui"
+        ],
+        "readme_excerpt": "<a href=\"\n<a href=\" &nbsp;·&nbsp;\n<a href=\" &nbsp;·&nbsp;\n&nbsp;·&nbsp;\n&nbsp;·&nbsp;\nYour coding agent works out how your system fits together — why the service\nexists, what the metric actually measures, which line of the schema is\nload-bearing — and then the session ends and all of it is gone. Next session it\nworks the same things out again, from the same code, and reaches slightly\ndifferent conclusions.\nokf gives that reasoning somewhere to live. Plain Markdown files in your\nrepo, next to the code they explain, written and kept current by the agent\nitself rather than by you.\nIt adds nothing to your stack. No database, no service, no new place to keep\nknowledge — just files, reviewed in the same pull request as the code. If you\nstop using okf tomorrow, everything it wrote is still Markdown your team can\nread.\nSee it in sixty seconds\nThis repository documents itself in OKF, so you can walk a real bundle before\ninstalling anything:\nNo Ruby on the machine? The published image runs the same commands —\ndocker.okfgem.com. Or skip the clone entirely and\nopen demo.okfgem.com.\nWhy it doesn't rot\nNotes decay because keeping them current is a separate act from doing the work.\nHere it isn't:"
+      },
+      "analysis": {
+        "summary": "OKF 是一个用 Ruby 实现的开放知识格式工具集，让 AI 编码代理把推理过程以 Markdown 知识包形式持久化在仓库中，提供 CLI、TUI、MCP、Docker 和 Claude Code 插件，完全本地运行。",
+        "tech_highlights": [
+          "以纯 Markdown 文件存储代理知识，随代码同 PR 评审，无数据库或额外服务依赖",
+          "提供 Skills、MCP、交互式图谱、TUI、CLI、Docker 镜像与 Claude Code 插件等多形态生态",
+          "100% 本地运行，停止使用后知识仍以可读 Markdown 保留"
+        ],
+        "relevance_score": 6,
+        "reason": "针对 AI 代理跨会话记忆与知识持久化的实用工具，思路清晰且生态完整，但项目较新、Ruby 技术栈受众有限，长期价值与社区验证尚不确定，属于值得了解但短期价值有限的范畴。",
+        "suggested_tags": [
+          "ai-agents",
+          "knowledge-management",
+          "claude-code",
+          "mcp",
+          "ruby",
+          "cli"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "source": "github",
+      "source_index": 8,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/lansinuote/More_Simple_Reinforcement_Learning",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "lansinuote/More_Simple_Reinforcement_Learning",
+        "url": "https://github.com/lansinuote/More_Simple_Reinforcement_Learning",
+        "summary": "",
+        "stars": 500,
+        "language": "Jupyter Notebook",
+        "topics": []
+      },
+      "analysis": {
+        "summary": "一个以 Jupyter Notebook 编写的强化学习入门教程仓库，用简化代码演示常见 RL 算法，适合学习参考。",
+        "tech_highlights": [
+          "以 Notebook 形式呈现，便于逐段运行与理解",
+          "聚焦简化实现，降低强化学习入门门槛"
+        ],
+        "relevance_score": 5,
+        "reason": "属于教学型示例仓库，对强化学习初学者有参考价值，但缺少明确的技术创新或工程化能力，短期直接帮助有限。",
+        "suggested_tags": [
+          "reinforcement-learning",
+          "tutorial",
+          "jupyter-notebook"
+        ],
+        "audience": [
+          "developer",
+          "student"
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "source": "github",
+      "source_index": 9,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/Longado/ontopoc",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "Longado/ontopoc",
+        "url": "https://github.com/Longado/ontopoc",
+        "summary": "Ontology tool and MCP server: the confirmation gate between a team's data and the AI that answers from it, ahead of a knowledge graph or semantic layer.",
+        "stars": 202,
+        "language": "Python",
+        "topics": [
+          "data-quality",
+          "evidence",
+          "human-in-the-loop",
+          "knowledge-graph",
+          "llm-agents",
+          "mcp",
+          "nhtsa",
+          "ontology",
+          "ontology-engineering",
+          "owl",
+          "python",
+          "semantic-layer",
+          "semantic-web"
+        ],
+        "readme_excerpt": "OntoPoc\nAn ontology backbone: your tables and documents in one versioned model, each item tied to its source and the person who confirmed it. Answers come only from confirmed items.\n中文 ·\n<a href=\" ·\nQuick start ·\nMCP / Claude ·\nDocs ·\n<a href=\"\nWhat it is\nOntoPoc is an ontology backbone platform. It holds an organisation's tables and documents in one versioned model: terms and rules defined on the tables, and the document passages those rules cite. Every item is tied to its source, the person who confirmed it and the data version it was confirmed on. From that model it lists conflicting rules (two conditional rules on one column that no value can meet together), gaps (codes with no meaning, questions it has no definition for) and what a change sends back for review. It answers only from confirmed items and records what is missing instead of guessing.\nThe model has layers: sources, datasets, pipelines, then object types, relations, rules and actions, and on top of them Q&A and AI agents over MCP. Three properties hold across all of them:\nEvidence and a named confirmer on every item. Code checks each definition against every row, and each quote against its document; a second person c"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 Longado/ontopoc，Ontology tool and MCP server: the confirmation gate between ",
+        "tech_highlights": [
+          "Python 项目, 202 stars",
+          "标签: data-quality, evidence, human-in-the-loop"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(202 stars)和标签(data-quality, evidence, human-in-the-loop)的启发式评分。",
+        "suggested_tags": [
+          "data-quality",
+          "evidence",
+          "human-in-the-loop",
+          "knowledge-graph",
+          "llm-agents"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/google-deepmind/dqn_zoo",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/aouicher/graphmind",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/alibaba/ROCK",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/tintinweb/pi-gitnexus",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/erwinmsmith/SOMAS",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/ontogr/agentic-graphrag",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/Snowflake-Labs/agent-world-model",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/serradura/okf",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/lansinuote/More_Simple_Reinforcement_Learning",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/Longado/ontopoc",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 10,
+        "passed_count": 0
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-11-10.json",
+    "knowledge/articles/2026-11-10-github-trending-google-deepmind-dqn-zoo.json",
+    "knowledge/articles/2026-11-10-github-trending-aouicher-graphmind.json",
+    "knowledge/articles/2026-11-10-github-trending-alibaba-rock.json",
+    "knowledge/articles/2026-11-10-github-trending-tintinweb-pi-gitnexus.json",
+    "knowledge/articles/2026-11-10-github-trending-erwinmsmith-somas.json",
+    "knowledge/articles/2026-11-10-github-trending-ontogr-agentic-graphrag.json",
+    "knowledge/articles/2026-11-10-github-trending-snowflake-labs-agent-world-model.json",
+    "knowledge/articles/2026-11-10-github-trending-serradura-okf.json",
+    "knowledge/articles/2026-11-10-github-trending-lansinuote-more-simple-reinforcement-learning.json",
+    "knowledge/articles/2026-11-10-github-trending-longado-ontopoc.json",
+    "knowledge/metrics/cost-2026-11-10.json"
+  ],
+  "flagged_at": "2026-12-29T01:18:33Z",
+  "iteration": 1,
+  "analyses_count": 10,
+  "analyses": [
+    {
+      "summary": "DeepMind 开源的 DQN 系列强化学习智能体参考实现集合，基于 JAX、Haiku 和 RLax，覆盖 DQN、Double DQN、Rainbow、IQN 等 7 种算法。",
+      "tech_highlights": [
+        "基于 JAX、Haiku、RLax 实现，代码自包含且可读性强，适合研究",
+        "覆盖 DQN、Double Q、Prioritized Replay、C51、QR-DQN、Rainbow、IQN 等经典算法",
+        "各智能体在 57 个 Atari 游戏上复现论文结果，提供中位数人类归一化分数对比",
+        "仅支持 Python 3.9+ 与 Linux，需 NVIDIA GPU"
+      ],
+      "relevance_score": 8,
+      "reason": "提供权威、可读的 DQN 系列算法参考实现，对强化学习研究与开发有直接帮助；但仅限 Linux 和 GPU 环境，且算法范围局限于 DQN 家族。",
+      "suggested_tags": [
+        "reinforcement-learning",
+        "dqn",
+        "jax",
+        "deepmind",
+        "atari",
+        "reference-implementation"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "GraphMind 是 Rust 编写的本地优先代码智能工具，用 tree-sitter 构建函数级知识图谱，结合向量检索与持久记忆，通过 25 个 MCP 工具供 AI 助手查询代码架构。",
+      "tech_highlights": [
+        "基于 tree-sitter 的 AST 函数级知识图谱，声称支持 30+ 语言",
+        "本地 ONNX/OpenAI/Voyage AI 语义向量检索，支持跨会话持久记忆",
+        "25 个 MCP 工具，兼容 Claude Code、Cursor、Windsurf 等 MCP 客户端",
+        "跨仓库依赖链接，支持多项目共享依赖分析",
+        "声称相比原始搜索最多减少 5,700 倍 token 消耗（项目自述，未独立验证）"
+      ],
+      "relevance_score": 7,
+      "reason": "面向 AI 编码助手的代码图谱与记忆层，MCP 生态集成度高，对开发者有直接实用价值；但项目较新、社区验证与性能数据主要来自自述，尚不足以评为改变格局。",
+      "suggested_tags": [
+        "mcp",
+        "code-intelligence",
+        "knowledge-graph",
+        "rust",
+        "tree-sitter",
+        "ai-agent",
+        "embeddings"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "阿里开源的 ROCK 是面向智能体强化学习的沙箱环境管理框架，采用客户端-服务器架构，支持多级隔离、环境调度与训练框架 SDK 集成。",
+      "tech_highlights": [
+        "客户端-服务器架构，支持大规模可扩展的环境管理与调度",
+        "多级隔离机制保障沙箱环境稳定运行",
+        "兼容 GEM 类协议，提供标准化 RL 环境接口",
+        "通过 SDK 与多种强化学习训练框架集成",
+        "支持源码（uv）与 PyPI 安装，依赖 Docker 运行本地管理服务"
+      ],
+      "relevance_score": 7,
+      "reason": "面向 agentic RL 的沙箱环境管理基础设施，对构建和调度大规模 RL 训练环境有直接帮助；但项目较新、生态与成熟度尚待验证，且 README 信息有限。",
+      "suggested_tags": [
+        "reinforcement-learning",
+        "agentic-ai",
+        "sandbox",
+        "environment-management",
+        "python",
+        "docker"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "为 Pi 编码代理集成 GitNexus 知识图谱的 TypeScript 扩展，在搜索和读文件时自动附加调用链与执行流上下文。",
+      "tech_highlights": [
+        "在 grep、find、bash、read 等操作结果中内联注入知识图谱上下文，无需额外查询即可追踪调用链",
+        "直接向 Pi 注册七个工具，支持显式深度分析",
+        "依赖外部 gitnexus CLI（>=1.4.8）与项目索引，支持自定义命令配置"
+      ],
+      "relevance_score": 6,
+      "reason": "对使用 Pi 代理和 GitNexus 的开发者有直接帮助，但依赖特定工具链与索引，受众较窄，通用价值有限。",
+      "suggested_tags": [
+        "coding-agent",
+        "knowledge-graph",
+        "code-analysis",
+        "typescript",
+        "pi-extension"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "SOMAS 是一个面向人机协同应急响应的多智能体强化学习框架，结合视觉语言模型与 RL，提供在线任务执行、离线仿真训练和动态信任机制。",
+      "tech_highlights": [
+        "双模式架构：在线实时任务执行与离线仿真训练相结合",
+        "模块化任务链与安全护栏，支持人工监督和基于 GPT-4 的风险评估",
+        "动态信任机制，通过强化学习平衡任务效用与安全约束",
+        "声称构建了面向应急场景的微调安全 LLM 及训练数据集"
+      ],
+      "relevance_score": 6,
+      "reason": "项目方向（人机协同多智能体安全强化学习）有研究价值，但仓库信息有限，缺少可核实的代码规模、基准测试细节和社区活跃度；README 中的性能提升数据（15% helpfulness、40% 风险响应降低）未经独立验证，短期对通用开发的直接帮助有限。",
+      "suggested_tags": [
+        "multi-agent",
+        "reinforcement-learning",
+        "llm-safety",
+        "human-in-the-loop",
+        "emergency-response"
+      ],
+      "audience": [
+        "researcher",
+        "developer"
+      ]
+    },
+    {
+      "summary": "开源 Agentic GraphRAG 框架，用统一上下文图连接企业知识、对话历史与决策轨迹，支持引用溯源、决策审查与跨会话记忆。",
+      "tech_highlights": [
+        "统一上下文图：将企业知识、对话历史、工具调用与决策轨迹建模为同一图结构",
+        "引用与溯源：每个段落保留来源文档与位置，关系可回溯到支撑段落，并提供引用校验与文档范围限制",
+        "决策轨迹与审查：记录决策理由及其证据链，源文档变更时自动标记待复核并排除出先例检索",
+        "跨会话 Agent 记忆：对话历史、工具调用和任务步骤持久化，支持任务恢复",
+        "图数据库与协议集成：主题标签显示支持 FalkorDB、Neo4j 与 MCP"
+      ],
+      "relevance_score": 7,
+      "reason": "针对 Agent 记忆、GraphRAG 与可审计决策溯源这一实际工程痛点，设计思路完整且具直接参考价值；但项目较新，成熟度、性能与社区验证情况尚不明确，故未给更高分。",
+      "suggested_tags": [
+        "graphrag",
+        "agent-memory",
+        "knowledge-graph",
+        "provenance",
+        "context-engineering",
+        "llm"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "Snowflake AI Research 与 UNC 提出的 AWM，用全合成流水线生成 1000 个 SQL 数据库驱动的可执行工具环境，经统一 MCP 接口支持大规模多轮智能体强化学习。",
+      "tech_highlights": [
+        "全合成环境生成流水线，自动产出可执行 SQL 数据库环境与任务",
+        "统一 MCP 接口暴露工具，便于接入多轮智能体 RL 训练",
+        "开源 1000 个环境、数据库、验证与 RL 训练智能体（HuggingFace）",
+        "基础设施已合入 meta-pytorch/OpenEnv，支持大规模智能体 RL"
+      ],
+      "relevance_score": 8,
+      "reason": "面向智能体强化学习的环境合成与开源资源对 RL 训练研究有直接帮助，且已集成到 OpenEnv 生态；但项目较新、生态与复现细节需自行验证。",
+      "suggested_tags": [
+        "agentic-rl",
+        "synthetic-environments",
+        "mcp",
+        "tool-use",
+        "sql",
+        "reinforcement-learning"
+      ],
+      "audience": [
+        "researcher",
+        "developer"
+      ]
+    },
+    {
+      "summary": "OKF 是一个用 Ruby 实现的开放知识格式工具集，让 AI 编码代理把推理过程以 Markdown 知识包形式持久化在仓库中，提供 CLI、TUI、MCP、Docker 和 Claude Code 插件，完全本地运行。",
+      "tech_highlights": [
+        "以纯 Markdown 文件存储代理知识，随代码同 PR 评审，无数据库或额外服务依赖",
+        "提供 Skills、MCP、交互式图谱、TUI、CLI、Docker 镜像与 Claude Code 插件等多形态生态",
+        "100% 本地运行，停止使用后知识仍以可读 Markdown 保留"
+      ],
+      "relevance_score": 6,
+      "reason": "针对 AI 代理跨会话记忆与知识持久化的实用工具，思路清晰且生态完整，但项目较新、Ruby 技术栈受众有限，长期价值与社区验证尚不确定，属于值得了解但短期价值有限的范畴。",
+      "suggested_tags": [
+        "ai-agents",
+        "knowledge-management",
+        "claude-code",
+        "mcp",
+        "ruby",
+        "cli"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "一个以 Jupyter Notebook 编写的强化学习入门教程仓库，用简化代码演示常见 RL 算法，适合学习参考。",
+      "tech_highlights": [
+        "以 Notebook 形式呈现，便于逐段运行与理解",
+        "聚焦简化实现，降低强化学习入门门槛"
+      ],
+      "relevance_score": 5,
+      "reason": "属于教学型示例仓库，对强化学习初学者有参考价值，但缺少明确的技术创新或工程化能力，短期直接帮助有限。",
+      "suggested_tags": [
+        "reinforcement-learning",
+        "tutorial",
+        "jupyter-notebook"
+      ],
+      "audience": [
+        "developer",
+        "student"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 Longado/ontopoc，Ontology tool and MCP server: the confirmation gate between ",
+      "tech_highlights": [
+        "Python 项目, 202 stars",
+        "标签: data-quality, evidence, human-in-the-loop"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(202 stars)和标签(data-quality, evidence, human-in-the-loop)的启发式评分。",
+      "suggested_tags": [
+        "data-quality",
+        "evidence",
+        "human-in-the-loop",
+        "knowledge-graph",
+        "llm-agents"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/google-deepmind/dqn_zoo",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/aouicher/graphmind",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/alibaba/ROCK",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/tintinweb/pi-gitnexus",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/erwinmsmith/SOMAS",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/ontogr/agentic-graphrag",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/Snowflake-Labs/agent-world-model",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/serradura/okf",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/lansinuote/More_Simple_Reinforcement_Learning",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/Longado/ontopoc",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 0,
+      "total_count": 10,
+      "passed_count": 0
+    }
+  },
+  "errors": []
+}

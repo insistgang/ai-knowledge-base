@@ -94,6 +94,122 @@
         "aiagentframework",
         "llms"
       ]
+    },
+    {
+      "name": "SciSharp/BotSharp",
+      "url": "https://github.com/SciSharp/BotSharp",
+      "summary": "AI Multi-Agent Framework in .NET",
+      "stars": 3127,
+      "language": "C#",
+      "topics": [
+        "ai-agent",
+        "chatbot",
+        "multi-agent"
+      ],
+      "readme_excerpt": "The Open Source AI Agent Application Framework\nConnect LLMs to your existing application focused on your business\n\"Conversation as a platform (CaaP) is the future, so it's perfect that we're already offering the whole toolkits to our .NET developers using the BotSharp AI BOT Platform Builder to build a CaaP. It opens up as much learning power as possible for your own robots and precisely control every step of the AI processing pipeline.\"\nBotSharp is an open source machine learning framework for AI Bot platform builder. This project involves natural language understanding, computer vision and audio processing technologies, and aims to promote the development and application of intelligent robot assistants in information systems. Out-of-the-box machine learning algorithms allow ordinary programmers to develop artificial intelligence applications faster and easier.\nIt's written in C# running on .Net Core that is full cross-platform framework, the plug-in and pipeline flow execution design is adopted to completely decouple the plug-ins. C# is a enterprise grade programming language which is widely used to code business logic in information management related system. More friendly to co"
+    },
+    {
+      "name": "Fast-Editor/Lynkr",
+      "url": "https://github.com/Fast-Editor/Lynkr",
+      "summary": "Streamline your workflow with Lynkr, a CLI tool that acts as an HTTP proxy for efficient code interactions using Claude Code CLI.",
+      "stars": 648,
+      "language": "JavaScript",
+      "topics": [
+        "agents",
+        "ai",
+        "ai-gateway",
+        "claude",
+        "claudecode",
+        "code-assistant",
+        "code-generation",
+        "cursor",
+        "databricks",
+        "developer-tools",
+        "llamacpp",
+        "llm",
+        "llm-gateway",
+        "llm-proxy",
+        "llm-router",
+        "llmops",
+        "mcp",
+        "ollama",
+        "prompt-caching",
+        "self-hosted"
+      ],
+      "readme_excerpt": "Lynkr\nAn LLM Gateway which optimises your token usage.\n84% fewer tokens on JSON tool results. 53% fewer tokens on tool-heavy requests. Sub-300ms semantic cache hits. Zero code changes.\n84% JSON Compression\n53% Tool Token Reduction\n&lt;300ms Semantic Cache Hits\n14+ LLM Providers\n0 Code Changes Required\nNumbers from the bundled benchmark against LiteLLM on identical free local backends — run it yourself: node benchmark-tier-routing.js . It doubles as a 19-scenario routing regression harness (currently 12/12 correctness checks), and MODE=routing runs a routing-only head-to-head that judges both proxies on the same acceptable-tier sets — including LiteLLM's Auto Router v2. How it works →\nAgentic benchmark (Terminal-Bench core, 80 tasks, Oct 2026): Lynkr 42/80 for $1.54 vs openrouter/auto 44/80 for $4.72 on the same VM and evening — tied on accuracy within single-run noise (Lynkr's three runs: 39, 39, 42) at 30% of the cost; vLLM Semantic Router on the same models/hosts: 25/80 (34 agent timeouts from unbounded upstream stalls and per-turn CPU classification). Full comparison, fairness notes and what it changed in Lynkr →\nThird-party benchmark: on RouterArena (ICLR 2026, 8,400 queries) L"
+    },
+    {
+      "name": "tonhowtf/omniget",
+      "url": "https://github.com/tonhowtf/omniget",
+      "summary": "The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, Codex and Cursor can use your logged-in accounts, built-in browser and files. Open source, for Windows, macOS and Linux.",
+      "stars": 15126,
+      "language": "Rust",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "course-downloader",
+        "download-manager",
+        "downloader",
+        "hotmart",
+        "instagram-downloader",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "rust",
+        "tauri",
+        "tiktok-downloader",
+        "torrent",
+        "udemy-downloader",
+        "video-downloader",
+        "youtube-downloader",
+        "yt-dlp",
+        "yt-dlp-gui"
+      ],
+      "readme_excerpt": "OmniGet\nA local MCP server for your coding agent. A downloader for any link. One free app.\nConnect Claude Code, Codex, Cursor, VS Code or Gemini CLI and your agent works on your own computer, with your own logged-in accounts: X, Instagram, TikTok, Reddit, WhatsApp, Telegram.\nOr just paste a link and keep the video, the music, the torrent or the course you bought. You can install yt-dlp and FFmpeg inside OmniGet.\nFree and open source · No account · Runs on your computer · macOS build notarized by Apple · SHA-256 for every file\nEnglish\n· Português (Brasil)\n· Русский\n· 简体中文\nInstall · Get help · Security · Build from source · Contribute\nConnect your agent\nJust download\nPaste one line, click Allow , then ask. The agent reads logged-in pages and your chats, packs a folder into one prompt and queues downloads (on macOS for now). Connect in one minute →\nPaste a link, pick a quality, press Enter. No terminal or Python setup needed. Courses from Hotmart, Udemy or Kiwify come down in order, with your own login. The downloader →\nNew in 1.0.5 Your other PC, one click away\nSee and use any computer on your network, with its sound, files and every monitor. Keep the same project on both. Your AI ca"
+    },
+    {
+      "name": "deepsense-ai/ragbits",
+      "url": "https://github.com/deepsense-ai/ragbits",
+      "summary": "Building blocks for rapid development of GenAI applications ",
+      "stars": 1680,
+      "language": "Python",
+      "topics": [
+        "agents",
+        "document-search",
+        "evaluation",
+        "guardrails",
+        "llms",
+        "optimization",
+        "prompts",
+        "rag",
+        "vector-stores"
+      ],
+      "readme_excerpt": "🐰 Ragbits\nBuilding blocks for rapid development of GenAI applications\nHomepage Documentation Contact\nFeatures\n🔨 Build Reliable & Scalable GenAI Apps\nSwap LLMs anytime – Switch between 100+ LLMs via LiteLLM or run local models.\nType-safe LLM calls – Use Python generics to enforce strict type safety in model interactions.\nBring your own vector store – Connect to Qdrant, PgVector, and more with built-in support.\nDeveloper tools included – Manage vector stores, query pipelines, and test prompts from your terminal.\nModular installation – Install only what you need, reducing dependencies and improving performance.\n📚 Fast & Flexible RAG Processing\nIngest 20+ formats – Process PDFs, HTML, spreadsheets, presentations, and more. Process data using Docling, Unstructured or create a custom parser.\nHandle complex data – Extract tables, images, and structured content with built-in VLMs support.\nConnect to any data source – Use prebuilt connectors for S3, GCS, Azure, or implement your own.\nScale ingestion – Process large datasets quickly with Ray-based parallel processing.\n🤖 Build Multi-Agent Workflows with Ease\nMulti-agent coordination – Create teams of specialized agents with role-based collabo"
+    },
+    {
+      "name": "cheshire-cat-ai/core",
+      "url": "https://github.com/cheshire-cat-ai/core",
+      "summary": "AI agent microservice",
+      "stars": 3094,
+      "language": "Python",
+      "topics": [
+        "ag-ui-protocol",
+        "agent",
+        "ai",
+        "assistant",
+        "chatbot",
+        "conversational",
+        "docker",
+        "framework",
+        "function-calling",
+        "llm",
+        "mcp",
+        "mcp-client",
+        "plugin",
+        "python",
+        "vector-search"
+      ]
     }
   ]
 }

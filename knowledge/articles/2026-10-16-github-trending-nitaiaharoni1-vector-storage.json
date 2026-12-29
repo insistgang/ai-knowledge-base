@@ -1,0 +1,31 @@
+{
+  "id": "github-20261016-nitaiaharoni1-vector-storage",
+  "title": "nitaiaharoni1/vector-storage: 浏览器端轻量向量数据库，用 OpenAI 嵌入在 IndexedDB 中存储文档向量，支持余弦相似度语义检索、元数据过滤",
+  "source": "github-trending",
+  "source_url": "https://github.com/nitaiaharoni1/vector-storage",
+  "collected_at": "2026-10-16T00:00:00Z",
+  "summary": "浏览器端轻量向量数据库，用 OpenAI 嵌入在 IndexedDB 中存储文档向量，支持余弦相似度语义检索、元数据过滤与 LRU 容量管理。",
+  "analysis": {
+    "tech_highlights": [
+      "基于 IndexedDB 的浏览器本地向量存储，无需后端服务",
+      "使用 OpenAI embeddings 生成向量，按余弦相似度检索",
+      "支持按元数据或文本内容过滤搜索结果",
+      "内置 LRU 策略，存储超限时自动淘汰最久未用文档"
+    ],
+    "relevance_score": 6,
+    "reason": "面向浏览器端语义搜索的实用小工具，集成简单、功能清晰；但依赖 OpenAI 嵌入且受本地存储容量限制，适用场景较窄，对研究或大规模应用价值有限。",
+    "risks": []
+  },
+  "tags": [
+    "vector-database",
+    "semantic-search",
+    "browser",
+    "indexeddb",
+    "typescript",
+    "openai-embeddings"
+  ],
+  "audience": [
+    "developer"
+  ],
+  "status": "reviewed"
+}

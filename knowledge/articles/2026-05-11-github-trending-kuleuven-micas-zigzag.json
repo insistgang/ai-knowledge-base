@@ -1,0 +1,32 @@
+{
+  "id": "github-20260511-kuleuven-micas-zigzag",
+  "title": "KULeuven-MICAS/zigzag: ZigZag 是面向深度学习加速器的硬件架构-映射设计空间探索框架，支持 ONNX 模型解析、多维 MAC 阵列与存储层",
+  "source": "github-trending",
+  "source_url": "https://github.com/KULeuven-MICAS/zigzag",
+  "collected_at": "2026-05-11T00:00:00Z",
+  "summary": "ZigZag 是面向深度学习加速器的硬件架构-映射设计空间探索框架，支持 ONNX 模型解析、多维 MAC 阵列与存储层次建模，并提供延迟与能耗成本估算。",
+  "analysis": {
+    "tech_highlights": [
+      "ONNX 模型直接解析，便于接入现代深度学习工作流",
+      "支持多维（>2D）MAC 阵列、复杂互连模式与高层存储结构建模",
+      "基于空间/时间数据共享与复用推断的存储能耗与延迟成本模型",
+      "模块化面向对象设计，支持数字与模拟存内计算（IMC）核心扩展"
+    ],
+    "relevance_score": 7,
+    "reason": "对深度学习加速器架构与映射算法研究有直接帮助，提供开源 DSE 与成本建模能力；但属于细分领域工具，影响面有限。",
+    "risks": []
+  },
+  "tags": [
+    "deep-learning",
+    "hardware-acceleration",
+    "design-space-exploration",
+    "mapping-algorithms",
+    "onnx",
+    "in-memory-computing"
+  ],
+  "audience": [
+    "researcher",
+    "developer"
+  ],
+  "status": "draft"
+}

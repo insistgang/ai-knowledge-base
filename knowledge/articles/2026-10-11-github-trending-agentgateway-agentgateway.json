@@ -1,0 +1,33 @@
+{
+  "id": "github-20261011-agentgateway-agentgateway",
+  "title": "agentgateway/agentgateway: 基于 Rust 的 AI 原生代理，统一支持 LLM、MCP 与 A2A 通信，提供安全、可观测性与治理能力。",
+  "source": "github-trending",
+  "source_url": "https://github.com/agentgateway/agentgateway",
+  "collected_at": "2026-10-11T00:00:00Z",
+  "summary": "基于 Rust 的 AI 原生代理，统一支持 LLM、MCP 与 A2A 通信，提供安全、可观测性与治理能力。",
+  "analysis": {
+    "tech_highlights": [
+      "统一 OpenAI 兼容 API 路由多家 LLM 提供商，支持预算控制、负载均衡与故障转移",
+      "MCP 网关支持工具联邦、多种传输协议、OpenAPI 集成与 OAuth 认证",
+      "A2A 网关支持能力发现、模态协商与任务协作",
+      "基于 GPU 利用率、KV cache、LoRA 与队列深度的推理路由"
+    ],
+    "relevance_score": 8,
+    "reason": "项目覆盖 LLM、MCP、A2A 三类 AI 通信场景，提供网关级安全、可观测性与治理能力，对构建生产级 AI Agent 基础设施有直接帮助；但成熟度与生态采用情况需进一步核实。",
+    "risks": []
+  },
+  "tags": [
+    "ai-gateway",
+    "mcp",
+    "a2a",
+    "rust",
+    "kubernetes",
+    "llm-proxy"
+  ],
+  "audience": [
+    "developer",
+    "platform-engineer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

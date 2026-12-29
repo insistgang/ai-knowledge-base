@@ -95,6 +95,80 @@
         "deep-learning",
         "graph-neural-networks"
       ]
+    },
+    {
+      "name": "jgvictores/awesome-deep-reinforcement-learning",
+      "url": "https://github.com/jgvictores/awesome-deep-reinforcement-learning",
+      "summary": "Curated list for Deep Reinforcement Learning (DRL): software frameworks, models, datasets, gyms, baselines...",
+      "stars": 209,
+      "language": "unknown",
+      "topics": [
+        "awesome-list",
+        "deep-neural-networks",
+        "deep-reinforcement-learning",
+        "drl",
+        "drl-frameworks",
+        "reinforcement-learning"
+      ],
+      "readme_excerpt": "awesome-deep-reinforcement-learning\nawesome-deep-reinforcement-learning\nGeneral Machine Learning (ML)\nGeneral ML Software Frameworks\nGeneral ML Books\nNeural Networks (NN) and Deep Neural Networks (DNN)\nNN/DNN Software Frameworks\nNN/DNN Models\nImage Object Segmentation, Localization, Detection Models\nImage Segmentation Models\nImage Detection Models\nImage Classification Models\nGraph/Manifold/Network Convolutional Models\nGenerative Models\nRecurrent Models\nWord Embedding Models\nMore Models\nNN/DNN Datasets\nImage Classification\nImage Detection\nImage Segmentation\nMotion\nText\nSignal Separation\nSwiping (mobile text entry gesture typing)\nNN/DNN Benchmarks\nNN/DNN Pretrained Models\nNN/DNN Techniques Misc\nNN/DNN Visualization and Explanation\nReinforcement Learning (RL) and Deep Reinforcement Learning (DRL)\nRL/DRL Algorithms\nRL/DRL algorithm classification adapted from Reinforcement Learning Specialization\nDRL algorithm classification adapted from CS285 at UC Berkeley\nRL/DRL algorithm classification from OpenAI Spinning Up\nJust a random misc RL/DRL algorithms and techniques\nCool image\nRL/DRL Algorithm Implementations and Software Frameworks\nRL/DRL Environments\nRL/DRL Benchmarking\nRL/DRL Books\nEv"
+    },
+    {
+      "name": "kubernetes-sigs/jobset",
+      "url": "https://github.com/kubernetes-sigs/jobset",
+      "summary": "JobSet: a k8s native API for distributed ML training and HPC workloads",
+      "stars": 353,
+      "language": "Go",
+      "topics": [
+        "batch",
+        "k8s",
+        "k8s-sig-apps",
+        "kubernetes"
+      ],
+      "readme_excerpt": "JobSet\nJobSet is a Kubernetes-native API for managing a group of k8s Jobs as a unit. It aims to offer a unified API for deploying HPC (e.g., MPI) and AI/ML training workloads (PyTorch, Jax, Tensorflow etc.) on Kubernetes.\nTake a look at the concepts page for a brief description of how to use JobSet.\nConceptual Diagram\nFeatures overview\nSupport for multi-template jobs : JobSet models a distributed training workload as a group of K8s Jobs. This allows a user to easily specify different pod templates for different distinct groups of pods (e.g. a leader, workers, parameter servers, etc.), something which cannot be done by a single Job.\nAutomatic headless service configuration and lifecycle management : ML and HPC frameworks require a stable network endpoint for each worker in the distributed workload, and since pod IPs are dynamically assigned and can change between restarts, stable pod hostnames are required for distributed training on k8s, By default, JobSet uses IndexedJobs to establish stable pod hostnames, and does automatic configuration and lifecycle management of the headless service to trigger DNS record creations and establish network connectivity via pod hostnames. These net"
+    },
+    {
+      "name": "Marco-Christiani/Zigrad",
+      "url": "https://github.com/Marco-Christiani/Zigrad",
+      "summary": "A deep learning framework built on an autograd engine with high level abstractions and low level control.",
+      "stars": 199,
+      "language": "Zig",
+      "topics": [
+        "autograd",
+        "deep-learning",
+        "machine-learning",
+        "neural-network",
+        "tensor",
+        "zig",
+        "zig-package",
+        "ziglang"
+      ],
+      "readme_excerpt": "⚠️ Zigrad is undergoing a rewrite (again).\nPublic release tentatively planned for Q4 2026.\nIf eager, you can find an intermediate rewrite on this branch:\nThe system that will be released, however, will not require foreign compiler stacks (unlike the above)\nNOTE: Zigrad is under active development. By using Zigrad, you are participating in its development and contributing to its early testing and validation. Expect APIs to change. Bug reports, benchmarks, and collaborations are welcome but reach out first to for access to the unreleased system(s).\nAI frameworks optimized for rapid research iteration do not seamlessly transition into the infrastructure required for large-scale training. This fragmented pipeline creates redundant engineering effort and slows iteration cycles. Zigrad provides a path to performance that preserves the natural development workflow researchers prefer; bridging research and engineering. Using Zigrad you can:\nExperiment using high-level, PyTorch-like abstractions\nGradually opt into fine-grained control and performance optimizations\nAccess low-level primitives and assert control--without switching frameworks, code translation, or building complex extensions."
+    },
+    {
+      "name": "Qihoo360/tensornet",
+      "url": "https://github.com/Qihoo360/tensornet",
+      "summary": "a TensorFlow-based distributed training framework optimized for large-scale sparse data.",
+      "stars": 334,
+      "language": "C++",
+      "topics": [],
+      "readme_excerpt": "TensorNet 是一个构建在 TensorFlow 之上针对广告推荐等大规模稀疏场景优化的分布式训练框架。TensorNet的目标是让所有使用TensorFlow的开发者可以快速的、方便的训练出稀疏参数超过百亿的超大模型。\nTensorNet训练架构\n在仅有CPU的集群中使用参数服务器的异步训练模式是训练模型速度最快的方法，TensorNet异步训练架构与TensorFlow的异步训练架构有很大的区别：\n1. TensorNet将sparse参数和与dense参数分别使用不同的parameter server管理。\n2. TensorNet不设单独的parameter server节点。在每个worker中都会维护一个sparse parameter server和dense parameter server。这省去了开发人员管理ps节点和worker节点的不少麻烦。\n3. TensorNet对sparse参数使用分布式哈希表按照哈希值均匀分布不同的节点上。这相较于TensorFlow需要让开发者根据自身情况将tensor分布在不同的ps节点上的方法更加灵活，这不仅减小了节点通信热点的概率，还减轻了开发者的工作量。\n4. TensorNet将模型的所有dense参数合并后使用分布式数组切分到不同的机器上，每次pull和push参数的时候只有一次网络请求。相较于TensorFlow对每个tensor都有一次网络请求的方法极大的减少了网络请求的次数从而提升了模型训练的速度。\nTensorNet离线训练优化\nTensorNet最核心的优化是将模型的embedding tensor优化到了最小。\n如下图所示，对于最简单的wide&deep模型，如果在一个广告系统中有3亿用户，那么就需要定义一个维度为3亿的embedding矩阵，在训练模型时需要在这个3亿维的矩阵上做 embedding lookup 得到当前batch内的用户的embedding信息，进而在embedding之上做更加复杂的操作。\n显而易见，在高维稀疏场景下embedding矩阵太大，占用内存多。当特征较多的时候单机无法存储整个模型。\nTensorNet使用一个较小的，可以容纳特征在一个batch内所有数据的embedding矩阵代替TensorFlow默认实现中需要定义的较大的embedding矩阵 。\n如下图所示，在batch size设置为1024的场景下，对于用户id特征，在TensorNet中只需要定义一个维度为1024的embedding矩阵，TensorNet的主要处理步骤如下：\n1. 定义模型时定义userid的embedding矩阵的维度为一个batch内所有用户id个数的最大值。\n2. 训练模型时得到当前batch内的所有用户id。\n3. 将用户id排序，并按照先后顺序为每个"
+    },
+    {
+      "name": "adityamwagh/SuperSLAM",
+      "url": "https://github.com/adityamwagh/SuperSLAM",
+      "summary": "SuperSLAM: Open Source Framework for Deep Learning based Visual SLAM",
+      "stars": 187,
+      "language": "C++",
+      "topics": [
+        "computer-vision",
+        "deep-learning",
+        "orb-slam2",
+        "robotics",
+        "slam",
+        "superglue",
+        "superpoint"
+      ],
+      "readme_excerpt": "SuperSLAM: Accurate Real-Time SLAM with Deep Learned Features\nAlpha software.\nSuperSLAM is a real-time stereo and RGB-D visual SLAM system. SuperPoint detects features and\nLightGlue matches them on a TensorRT FP16 backend, with a GTSAM optimization core and pose-graph\nloop closure.\nResults\nRun on an NVIDIA RTX PRO 1000 (Blackwell, laptop, 8 GB) with an Intel Core Ultra 5 235H, TensorRT\n10.11, CUDA 12.9, FP16. fps is the per-frame tracking rate (front-end plus window smoother); every\nsequence runs above its camera rate (KITTI 10 Hz, EuRoC 20 Hz, TUM 30 Hz). ATE is SE3-aligned RMSE.\nEstimated trajectory (red) against ground truth (black). KITTI is shown in the x-z ground plane.\nKITTI (stereo, window 10)\nseq ATE RMSE (m) ATE mean (m) RPE RMSE (m) t rel (%) r rel (deg/m) fps\n00 1.582 1.238 0.398 0.76 0.0034 79\n01 375.893 340.771 2.607 46.10 0.0322 48\n02 7.908 5.945 0.395 1.02 0.0034 71\n03 2.291 1.687 0.290 4.66 0.0153 79\n04 0.646 0.575 0.121 0.72 0.0012 72\n05 4.187 2.719 0.438 1.19 0.0046 71\n06 2.222 1.954 0.468 1.56 0.0079 68\n07 15.857 8.421 3.935 6.51 0.0356 77\n08 6.946 5.897 0.286 1.34 0.0047 73\n09 3.991 3.626 0.095 1.80 0.0065 71\n10 2.113 1.745 0.089 0.79 0.0063 78\nSequence 01 is t"
     }
   ]
 }

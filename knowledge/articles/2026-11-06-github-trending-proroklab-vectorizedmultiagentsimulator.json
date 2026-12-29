@@ -1,0 +1,30 @@
+{
+  "id": "github-20261106-proroklab-vectorizedmultiagentsimulator",
+  "title": "proroklab/VectorizedMultiAgentSimulator: VMAS 是基于 PyTorch 的向量化可微多智能体强化学习仿真器，含 2D 物理引擎与多机器人场景，支持批量并行仿真",
+  "source": "github-trending",
+  "source_url": "https://github.com/proroklab/VectorizedMultiAgentSimulator",
+  "collected_at": "2026-11-06T00:00:00Z",
+  "summary": "VMAS 是基于 PyTorch 的向量化可微多智能体强化学习仿真器，含 2D 物理引擎与多机器人场景，支持批量并行仿真。",
+  "analysis": {
+    "tech_highlights": [
+      "PyTorch 实现的完全可微向量化 2D 物理引擎，支持批量并行仿真",
+      "支持旋转、弹性碰撞、关节、自定义重力及 LIDAR 等传感器与智能体通信",
+      "模块化场景接口，兼容 Gym、Gymnasium、RLlib、TorchRL 与 BenchMARL"
+    ],
+    "relevance_score": 8,
+    "reason": "面向 MARL 基准测试的专用向量化可微仿真器，与主流 RL 框架开箱集成，对多智能体强化学习研究与开发有直接帮助。",
+    "risks": []
+  },
+  "tags": [
+    "multi-agent-reinforcement-learning",
+    "simulator",
+    "pytorch",
+    "vectorization",
+    "robotics"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

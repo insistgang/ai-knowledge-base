@@ -1,0 +1,34 @@
+{
+  "id": "github-20261006-jennyee1-academicagent",
+  "title": "Jennyee1/AcademicAgent: ScholarMind 是面向大模型 Agent 领域的多模态学术研究助手，支持论文检索、图表理解、知识图谱构建、学习路",
+  "source": "github-trending",
+  "source_url": "https://github.com/Jennyee1/AcademicAgent",
+  "collected_at": "2026-10-06T00:00:00Z",
+  "summary": "ScholarMind 是面向大模型 Agent 领域的多模态学术研究助手，支持论文检索、图表理解、知识图谱构建、学习路径规划与代码复现，可安装到 MCP 宿主。",
+  "analysis": {
+    "tech_highlights": [
+      "基于 MCP 协议，可接入 Claude Code 等宿主",
+      "Semantic Scholar + arXiv 双源检索，429 自动降级",
+      "PyMuPDF 解析 PDF，Generator 模式防 OOM",
+      "NetworkX + Pydantic 结构化输出构建知识图谱",
+      "PageRank 与知识盲区检测驱动学习路径规划",
+      "subprocess 沙箱执行复现代码"
+    ],
+    "relevance_score": 7,
+    "reason": "项目将论文检索、多模态理解、知识图谱与代码复现整合为 MCP 工具，对 Agent 研究者有直接工作流帮助；但当前聚焦单一领域，成熟度与生态影响尚待验证。",
+    "risks": []
+  },
+  "tags": [
+    "mcp",
+    "llm-agent",
+    "knowledge-graph",
+    "academic-research",
+    "multimodal",
+    "python"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

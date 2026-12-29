@@ -1,0 +1,399 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-04-29T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": 6.5,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/paperless-ngx/paperless-ngx",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 6,
+        "originality": 4,
+        "formatting": 8
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "OCR 与机器学习集成缺少具体实现或模型细节。"
+        },
+        {
+          "field": "relevance",
+          "note": "核心为文档管理，AI 相关性有限，评分应偏低。"
+        }
+      ],
+      "overall_comment": "摘要准确描述文档管理系统，但 AI/LLM 相关性较弱，技术细节偏通用。",
+      "raw": {
+        "name": "paperless-ngx/paperless-ngx",
+        "url": "https://github.com/paperless-ngx/paperless-ngx",
+        "summary": "A community-supported open-source document management system: scan, index and archive all your documents",
+        "stars": 50002,
+        "language": "Python",
+        "topics": [
+          "ai",
+          "angular",
+          "archiving",
+          "django",
+          "dms",
+          "document-management",
+          "document-management-system",
+          "llm",
+          "machine-learning",
+          "ocr",
+          "optical-character-recognition",
+          "paperless",
+          "paperless-ai",
+          "paperless-ngx",
+          "pdf"
+        ],
+        "readme_excerpt": "Paperless-ngx\nPaperless-ngx is a document management system that transforms your physical documents into a searchable online archive so you can keep, well, less paper .\nPaperless-ngx is the official successor to the original Paperless & Paperless-ng projects and is designed to distribute the responsibility of advancing and supporting the project among a team of people. Consider joining us!\nThanks to the generous folks at Fyra Stack, a demo is available at demo.paperless-ngx.com using login demo / demo . Note: demo content is reset frequently and confidential information should not be uploaded.\nFeatures\nGetting started\nContributing\nCommunity Support\nTranslation\nFeature Requests\nBugs\nRelated Projects\nImportant Note\nDemo hosting provided by:\n<a href=\"\nFyra Stack\nFeatures\n<source media=\"(prefers-color-scheme: dark)\" srcset=\"\n<source media=\"(prefers-color-scheme: light)\" srcset=\"\nA full list of features and screenshots are available in the documentation.\nGetting started\nThe easiest way to deploy paperless is docker compose . The files in the /docker/compose directory are configured to pull the image from the GitHub container registry.\nIf you'd like to jump right in, you can configure a"
+      },
+      "analysis": {
+        "summary": "Paperless-ngx 是社区维护的开源文档管理系统，基于 Django 与 Angular，通过 OCR 将纸质文档转为可搜索的在线归档。",
+        "tech_highlights": [
+          "Django 后端 + Angular 前端，支持 Docker Compose 一键部署",
+          "集成 OCR 与机器学习实现文档扫描、索引和全文检索",
+          "原 Paperless/Paperless-ng 的官方继任项目，社区协作维护"
+        ],
+        "relevance_score": 7,
+        "reason": "成熟且活跃的自托管文档管理方案，对需要本地化文档归档与检索的开发者有直接实用价值，但非通用技术突破。",
+        "suggested_tags": [
+          "document-management",
+          "ocr",
+          "django",
+          "self-hosted",
+          "archiving"
+        ],
+        "audience": [
+          "developer",
+          "self-hoster"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 8.45,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/PycKamil/skyfall",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 8,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及 alpha 状态与 nightly 依赖，建议补充以完整反映成熟度。"
+            }
+          ],
+          "overall_comment": "摘要准确概括本地优先的 macOS 计算机使用代理，技术细节有 README 支持，alpha 与 nightly 依赖风险已说明。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 7.1,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/qodo-ai/qodo-cover",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 5,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "缺少具体生成流程、LLM 调用方式或覆盖率提升机制的证据细节。"
+            }
+          ],
+          "overall_comment": "摘要准确并点出停止维护，技术细节较概括，AI 测试生成相关性中等。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 8.45,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/MinishLab/model2vec",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 8,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "“最高快 3 万倍”为项目自述，建议在摘要中保留“宣称”限定。"
+            }
+          ],
+          "overall_comment": "摘要准确，静态嵌入与稀疏检索的技术点有来源支持，性能声明已标注需验证。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 6.5,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/paperless-ngx/paperless-ngx",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 6,
+            "originality": 4,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "OCR 与机器学习集成缺少具体实现或模型细节。"
+            },
+            {
+              "field": "relevance",
+              "note": "核心为文档管理，AI 相关性有限，评分应偏低。"
+            }
+          ],
+          "overall_comment": "摘要准确描述文档管理系统，但 AI/LLM 相关性较弱，技术细节偏通用。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 8.3,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/alfredfrancis/ai-chatbot-framework",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "决策模型与校准概率等特色未在摘要中体现，可补充。"
+            }
+          ],
+          "overall_comment": "摘要准确反映 v2 智能体重构，多模型、沙箱与定时任务有来源支持，成熟度风险已提示。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 5,
+        "total_count": 5,
+        "passed_count": 4
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-04-29.json",
+    "knowledge/articles/2026-04-29-github-trending-pyckamil-skyfall.json",
+    "knowledge/articles/2026-04-29-github-trending-qodo-ai-qodo-cover.json",
+    "knowledge/articles/2026-04-29-github-trending-minishlab-model2vec.json",
+    "knowledge/articles/2026-04-29-github-trending-alfredfrancis-ai-chatbot-framework.json",
+    "knowledge/metrics/cost-2026-04-29.json"
+  ],
+  "flagged_at": "2026-12-28T17:01:06Z",
+  "iteration": 1,
+  "analyses_count": 1,
+  "analyses": [
+    {
+      "summary": "Paperless-ngx 是社区维护的开源文档管理系统，基于 Django 与 Angular，通过 OCR 将纸质文档转为可搜索的在线归档。",
+      "tech_highlights": [
+        "Django 后端 + Angular 前端，支持 Docker Compose 一键部署",
+        "集成 OCR 与机器学习实现文档扫描、索引和全文检索",
+        "原 Paperless/Paperless-ng 的官方继任项目，社区协作维护"
+      ],
+      "relevance_score": 7,
+      "reason": "成熟且活跃的自托管文档管理方案，对需要本地化文档归档与检索的开发者有直接实用价值，但非通用技术突破。",
+      "suggested_tags": [
+        "document-management",
+        "ocr",
+        "django",
+        "self-hosted",
+        "archiving"
+      ],
+      "audience": [
+        "developer",
+        "self-hoster"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 8.45,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/PycKamil/skyfall",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 8,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及 alpha 状态与 nightly 依赖，建议补充以完整反映成熟度。"
+          }
+        ],
+        "overall_comment": "摘要准确概括本地优先的 macOS 计算机使用代理，技术细节有 README 支持，alpha 与 nightly 依赖风险已说明。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 7.1,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/qodo-ai/qodo-cover",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 5,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "缺少具体生成流程、LLM 调用方式或覆盖率提升机制的证据细节。"
+          }
+        ],
+        "overall_comment": "摘要准确并点出停止维护，技术细节较概括，AI 测试生成相关性中等。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 8.45,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/MinishLab/model2vec",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 8,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "“最高快 3 万倍”为项目自述，建议在摘要中保留“宣称”限定。"
+          }
+        ],
+        "overall_comment": "摘要准确，静态嵌入与稀疏检索的技术点有来源支持，性能声明已标注需验证。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 6.5,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/paperless-ngx/paperless-ngx",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 6,
+          "originality": 4,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "OCR 与机器学习集成缺少具体实现或模型细节。"
+          },
+          {
+            "field": "relevance",
+            "note": "核心为文档管理，AI 相关性有限，评分应偏低。"
+          }
+        ],
+        "overall_comment": "摘要准确描述文档管理系统，但 AI/LLM 相关性较弱，技术细节偏通用。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 8.3,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/alfredfrancis/ai-chatbot-framework",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "决策模型与校准概率等特色未在摘要中体现，可补充。"
+          }
+        ],
+        "overall_comment": "摘要准确反映 v2 智能体重构，多模型、沙箱与定时任务有来源支持，成熟度风险已提示。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 5,
+      "total_count": 5,
+      "passed_count": 4
+    }
+  },
+  "errors": []
+}

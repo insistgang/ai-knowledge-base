@@ -1,0 +1,31 @@
+{
+  "id": "github-20261010-opendatalab-mineru-html",
+  "title": "opendatalab/MinerU-HTML: 基于小语言模型（SLM）的 HTML 正文提取工具，可过滤导航、广告等噪声，输出干净 HTML，面向 RAG、深度研究 ",
+  "source": "github-trending",
+  "source_url": "https://github.com/opendatalab/MinerU-HTML",
+  "collected_at": "2026-10-10T00:00:00Z",
+  "summary": "基于小语言模型（SLM）的 HTML 正文提取工具，可过滤导航、广告等噪声，输出干净 HTML，面向 RAG、深度研究 Agent 与训练数据生成。",
+  "analysis": {
+    "tech_highlights": [
+      "用 SLM 识别网页主体内容，而非纯规则或启发式提取",
+      "输出干净 HTML 正文，便于后续转 Markdown/JSON/Txt",
+      "提供在线试用与本地模型下载（v1.1 基于 Qwen3.5-0.8B）",
+      "配套发布 AICC 大规模网页转 Markdown 数据集（README 称 7.3T 网页）"
+    ],
+    "relevance_score": 7,
+    "reason": "对 RAG 与 Agent 数据管道有直接实用价值，模型轻量可本地部署；但属于已有领域（正文提取）的改进型工具，且 README 中的日期与数据集规模等声明无法在此核实。",
+    "risks": []
+  },
+  "tags": [
+    "html-extraction",
+    "rag",
+    "slm",
+    "web-scraping",
+    "data-pipeline"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

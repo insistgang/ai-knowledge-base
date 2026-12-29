@@ -1,0 +1,30 @@
+{
+  "id": "github-20261017-colinlu50-safedelta",
+  "title": "ColinLu50/SafeDelta: ICML 2025 论文 Safe Delta 的官方实现，提出一种安全感知的后训练方法，在多样化数据集微调 LLM 时",
+  "source": "github-trending",
+  "source_url": "https://github.com/ColinLu50/SafeDelta",
+  "collected_at": "2026-10-17T00:00:00Z",
+  "summary": "ICML 2025 论文 Safe Delta 的官方实现，提出一种安全感知的后训练方法，在多样化数据集微调 LLM 时保持安全对齐。",
+  "analysis": {
+    "tech_highlights": [
+      "首个安全感知的参数修改防御方法（safety-aware parameter modification defense）",
+      "针对不同微调数据集保持安全对齐的新问题设定",
+      "提供 Llama2 上的微调、防御应用与评估代码，可复现论文结果"
+    ],
+    "relevance_score": 7,
+    "reason": "面向 LLM 微调安全对齐这一实际痛点，提供可复现的官方实现，对安全微调研究有直接帮助；但 README 尚不完整、仅见 Llama2 相关代码，生态与易用性有限。",
+    "risks": []
+  },
+  "tags": [
+    "llm-safety",
+    "fine-tuning",
+    "alignment",
+    "post-training",
+    "icml2025"
+  ],
+  "audience": [
+    "researcher",
+    "developer"
+  ],
+  "status": "reviewed"
+}

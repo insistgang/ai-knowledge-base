@@ -1,0 +1,33 @@
+{
+  "id": "github-20261001-neo4j-labs-agent-memory",
+  "title": "neo4j-labs/agent-memory: Neo4j Labs 实验性项目，为 AI Agent 提供基于 Neo4j 的图原生记忆系统，涵盖短期对话、长期知识图",
+  "source": "github-trending",
+  "source_url": "https://github.com/neo4j-labs/agent-memory",
+  "collected_at": "2026-10-01T00:00:00Z",
+  "summary": "Neo4j Labs 实验性项目，为 AI Agent 提供基于 Neo4j 的图原生记忆系统，涵盖短期对话、长期知识图谱与推理记忆。",
+  "analysis": {
+    "tech_highlights": [
+      "短期/长期/推理三层记忆架构，统一由 Neo4j 图数据库支撑",
+      "POLE+O 知识图谱模型，支持实体解析与去重",
+      "多阶段实体抽取（spaCy / GLiNER2.5 / LLM）并在同一次处理中解码类型化关系",
+      "向量与文本混合检索，支持相似任务与历史决策召回",
+      "提供 Python 与 TypeScript 双 SDK，独立版本发布"
+    ],
+    "relevance_score": 7,
+    "reason": "面向 Agent 记忆与上下文图谱的实用方案，架构清晰、检索与实体抽取能力完整，对构建 Agent 记忆系统的开发者有直接参考价值；但属 Neo4j Labs 实验项目，无官方支持与向后兼容保证，成熟度需自行评估。",
+    "risks": []
+  },
+  "tags": [
+    "neo4j",
+    "agent-memory",
+    "knowledge-graph",
+    "context-graph",
+    "llm",
+    "python"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

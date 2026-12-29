@@ -1,0 +1,32 @@
+{
+  "id": "github-20261108-kaixindelele-drlib",
+  "title": "kaixindelele/DRLib: 基于 Spinning Up 的简洁深度强化学习库，集成 HER、PER 与 D2SR，提供 TF1 和 PyTorch",
+  "source": "github-trending",
+  "source_url": "https://github.com/kaixindelele/DRLib",
+  "collected_at": "2026-11-08T00:00:00Z",
+  "summary": "基于 Spinning Up 的简洁深度强化学习库，集成 HER、PER 与 D2SR，提供 TF1 和 PyTorch 双版本，便于调试与机器人任务实验。",
+  "analysis": {
+    "tech_highlights": [
+      "封装 DDPG、TD3、SAC 等主流 off-policy 算法，支持 TF1 与 PyTorch 双实现",
+      "集成 HER 与 PER，适合稀疏奖励和机器人操作任务",
+      "提供 ExperimentGrid 自动调参及简化多进程封装，便于 PyCharm 调试",
+      "包含 D2SR 奖励函数设计与 RHER 变体相关代码及实验"
+    ],
+    "relevance_score": 6,
+    "reason": "对强化学习开发者和机器人任务研究者有直接参考价值，但项目基于较旧的 Spinning Up 代码，TF1 已过时，且多进程功能未完全实现，整体属于值得了解但短期价值有限的工具库。",
+    "risks": []
+  },
+  "tags": [
+    "reinforcement-learning",
+    "her",
+    "prioritized-experience-replay",
+    "pytorch",
+    "tensorflow",
+    "robotics"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "draft"
+}

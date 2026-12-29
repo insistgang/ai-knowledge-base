@@ -1,0 +1,32 @@
+{
+  "id": "github-20261005-thudm-deepdive",
+  "title": "THUDM/DeepDive: THUDM 的 DeepDive 项目：用知识图谱自动合成多跳问答数据，并结合多轮强化学习训练深度搜索智能体，已开源数据",
+  "source": "github-trending",
+  "source_url": "https://github.com/THUDM/DeepDive",
+  "collected_at": "2026-10-05T00:00:00Z",
+  "summary": "THUDM 的 DeepDive 项目：用知识图谱自动合成多跳问答数据，并结合多轮强化学习训练深度搜索智能体，已开源数据构建流程、4108 条 QA/SFT 轨迹及训练代码。",
+  "analysis": {
+    "tech_highlights": [
+      "基于知识图谱受控随机游走自动合成高难度多跳 QA 数据",
+      "端到端多轮 RL 训练浏览型搜索智能体，支持长程推理",
+      "支持测试时扩展（工具调用与并行采样）",
+      "开源数据构建流水线、4108 条 QA 与 SFT 轨迹及 slime rollout 训练代码"
+    ],
+    "relevance_score": 8,
+    "reason": "面向深度搜索智能体的数据合成与多轮 RL 训练方法，数据与训练代码已开源，对 LLM Agent 与搜索增强研究有直接参考价值；但模型权重尚未发布，且 README 未给出基准结果，实际效果需自行验证。",
+    "risks": []
+  },
+  "tags": [
+    "llm-agent",
+    "deep-search",
+    "reinforcement-learning",
+    "knowledge-graph",
+    "data-synthesis",
+    "multi-turn"
+  ],
+  "audience": [
+    "researcher",
+    "developer"
+  ],
+  "status": "reviewed"
+}

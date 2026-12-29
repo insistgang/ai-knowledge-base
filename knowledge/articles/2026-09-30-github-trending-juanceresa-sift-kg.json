@@ -1,0 +1,33 @@
+{
+  "id": "github-20260930-juanceresa-sift-kg",
+  "title": "juanceresa/sift-kg: sift-kg 是一个 Python CLI 工具，用 LLM 从文档集合中抽取实体与关系，经人工确认去重后生成可浏览的",
+  "source": "github-trending",
+  "source_url": "https://github.com/juanceresa/sift-kg",
+  "collected_at": "2026-09-30T00:00:00Z",
+  "summary": "sift-kg 是一个 Python CLI 工具，用 LLM 从文档集合中抽取实体与关系，经人工确认去重后生成可浏览的知识图谱，并可作为 AI 的结构化记忆。",
+  "analysis": {
+    "tech_highlights": [
+      "零配置 CLI：指向文档文件夹即可生成知识图谱，支持 sift.yaml 持久化配置",
+      "LLM 抽取实体与关系，每个实体和关系可回溯到源文档与段落",
+      "去重合并需用户批准，用户掌控图谱内容",
+      "支持多种 LLM 提供商（OpenAI、Anthropic、Mistral、Ollama 本地/私有）",
+      "生成交互式浏览器查看器，同一图谱可兼作 AI 第二大脑"
+    ],
+    "relevance_score": 7,
+    "reason": "面向文档知识图谱构建的实用工具，LLM 抽取+人工审核去重+来源可追溯的设计对开发者构建 RAG/知识库有直接帮助；但项目较新、生态与成熟度未知，且依赖 LLM 质量，未达改变格局级别。",
+    "risks": []
+  },
+  "tags": [
+    "knowledge-graph",
+    "llm",
+    "cli",
+    "rag",
+    "document-processing",
+    "python"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

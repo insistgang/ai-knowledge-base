@@ -1,0 +1,601 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-07-19T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/MIC-DKFZ/image_classification",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "MIC-DKFZ/image_classification",
+        "url": "https://github.com/MIC-DKFZ/image_classification",
+        "summary": "Deep Learning Framework for Image Classification & Regression in Pytorch for Fast Experiments",
+        "stars": 67,
+        "language": "Python",
+        "topics": [
+          "cifar",
+          "classification",
+          "computer-vision",
+          "deep-learning",
+          "framework",
+          "huggingface",
+          "image-classification",
+          "image-processing",
+          "image-regression",
+          "multiple-instance-learning",
+          "pytorch",
+          "regression",
+          "video-processing",
+          "weights-and-biases"
+        ],
+        "readme_excerpt": "A PyTorch framework for classification and regression of images, volumes, timeseries and videos including various finetuning methods and training from scratch strategies.\nGloViTa - Global Vision Tasks\nGloViTa is a PyTorch training stack for whole-sample vision prediction:\nimage classification\nimage regression\nprecomputed-feature training\nbag-of-features MIL\nclip-level video models\nearly support for framewise video heads\nThe project is intentionally built around typed Python configs instead of YAML\nfiles as the primary interface. The main idea is:\nthe schema lives in src/glovita/configs\nthe CLI is generated from that schema with tyro\nruntime assembly happens in a small number of central factories\nresolved runtime state is written to disk for reproducibility\nThis README is the main entrypoint for new users. It explains how the CLI\nworks, how the config tree is structured, how training runs are laid out on\ndisk, and how to add new datasets or models.\nWhat The Project Is Optimized For\nGloViTa is optimized for a few explicit design goals:\nexplicit configuration over hidden magic\none typed source of truth for user-facing parameters\nmodular composition of dataset -> transforms -> dataload"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 MIC-DKFZ/image_classification，Deep Learning Framework for Image Classification & Regressio",
+        "tech_highlights": [
+          "Python 项目, 67 stars",
+          "标签: cifar, classification, computer-vision"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(67 stars)和标签(cifar, classification, computer-vision)的启发式评分。",
+        "suggested_tags": [
+          "cifar",
+          "classification",
+          "computer-vision",
+          "deep-learning",
+          "framework"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/alexandercodes4/AirTrain",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "alexandercodes4/AirTrain",
+        "url": "https://github.com/alexandercodes4/AirTrain",
+        "summary": "Distributed ML training across Apple Silicon Macs",
+        "stars": 79,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "AirTrain\nDistributed ML training across Apple Silicon Macs.\nAirTrain dramatically reduces machine learning model training costs by splitting computation across multiple Mac devices. Using the DiLoCo algorithm, it achieves near-linear scaling with 500x less network communication than traditional distributed training — making Wi-Fi-based training practical.\nTraining a 124M parameter GPT-2 model? Instead of renting cloud GPUs at $3/hr, pool three MacBooks in a coffee shop and train for free.\nTable of Contents\nFeatures\nQuick Start\nHow It Works\nThe DiLoCo Algorithm\nArchitecture\nPeer Discovery\nNetwork Protocol\nCheckpoint System\nTraining Relay\nLocal Dashboard\nAirTrain Website (airtrain.dev)\nApple Silicon Performance\nCLI Reference\nConfiguration\nProject Structure\nComparison to Existing Tools\nRoadmap\nContributing\nLicense\nFeatures\nZero-config discovery — Devices find each other automatically on local networks via mDNS/Bonjour\nDiLoCo training — 500x less network traffic than traditional distributed training (DDP)\nFault tolerant — Nodes can join and leave mid-training without killing the run\nCheckpoint relay — Pause training, export a checkpoint, hand it off to someone else to continue\nBuilt fo"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 alexandercodes4/AirTrain，Distributed ML training across Apple Silicon Macs",
+        "tech_highlights": [
+          "Python 项目, 79 stars"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(79 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/Armanasq/End-to-End-Deep-Learning-Framework-for-Real-Time-Inertial-Attitude-Estimation-using-6DoF-IMU",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "Armanasq/End-to-End-Deep-Learning-Framework-for-Real-Time-Inertial-Attitude-Estimation-using-6DoF-IMU",
+        "url": "https://github.com/Armanasq/End-to-End-Deep-Learning-Framework-for-Real-Time-Inertial-Attitude-Estimation-using-6DoF-IMU",
+        "summary": "Code repo of paper End-to-End Deep Learning Framework for Real-Time Inertial Attitude Estimation using 6DoF IMU",
+        "stars": 65,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "Generalizable inertial attitude estimation using 6DoF IMUs\nResearch implementation accompanying:\nArman Asgharpoor Golroudbari and Mohammad Hossein Sabour. Generalizable end-to-end deep learning frameworks for real-time attitude estimation using 6DoF inertial measurement units . Measurement, 2023, article 113105.\nPublished article · Preprint · Archived software\nThe study investigates learned attitude estimation across motion patterns, datasets and sampling rates using accelerometer and gyroscope measurements. The published models combine convolutional and bidirectional recurrent layers with quaternion regression. Magnetometer-related helpers and comparative filters in the source are not the inputs to the paper's 6DoF models.\nImplementation\nFile Role\nmodel.py Keras model constructors, including Model A and alternative architectures\nBestModelCode.py Additional model variants and ablations\ntrain A G Fs.py Training entry point and dataset assembly\ndataset loader.py Dataset-specific readers, sensor fields and sampling frequencies\nutil.py Window construction, quaternion operations, losses and filter comparisons\nlearning.py Learning-rate search\nBench.py, test.py, PlotError.py Historical be"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 Armanasq/End-to-End-Deep-Learning-Framework-for-Real-Time-Inertial-Attitude-Estimation-using-6DoF-IMU，Code repo of paper End-to-End Deep Learning Framework for Re",
+        "tech_highlights": [
+          "Python 项目, 65 stars"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(65 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/awelist/awesome-ai-infrastructure",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "awelist/awesome-ai-infrastructure",
+        "url": "https://github.com/awelist/awesome-ai-infrastructure",
+        "summary": "A curated list of awesome tools, frameworks, platforms, and resources for building scalable and efficient AI infrastructure, including distributed training, model serving, MLOps, and deployment.",
+        "stars": 79,
+        "language": "Python",
+        "topics": [
+          "ai",
+          "ai-infra",
+          "ai-infrastructure",
+          "awesome",
+          "awesome-list",
+          "awesome-lists"
+        ],
+        "readme_excerpt": "Awesome AI Infrastructure\nA curated list of awesome tools, frameworks, platforms, and resources for building scalable and efficient AI infrastructure, including distributed training, model serving, MLOps, and deployment.\nContents\nDistributed Training\nModel Serving and Deployment\nMLOps and Automation\nData Management\nOptimization Tools\nInfrastructure as Code\nCloud Platforms\nLearning Resources\nBooks\nCommunity\nContribute\nLicense\nDistributed Training\nHorovod - A distributed deep learning training framework for TensorFlow, Keras, and PyTorch.\nRay - A framework for building scalable distributed applications, including distributed AI and reinforcement learning.\nPyTorch Distributed - Tools and libraries for distributed training in PyTorch.\nDeepSpeed - A deep learning optimization library that makes distributed training easy and efficient.\nMPI for Machine Learning - Using the Message Passing Interface (MPI) standard for distributed machine learning.\nModel Serving and Deployment\nTensorFlow Serving - A flexible, high-performance serving system for machine learning models.\nTorchServe - A model serving framework for PyTorch, providing fast and efficient model deployment.\nNVIDIA Triton Inference"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 awelist/awesome-ai-infrastructure，A curated list of awesome tools, frameworks, platforms, and ",
+        "tech_highlights": [
+          "Python 项目, 79 stars",
+          "标签: ai, ai-infra, ai-infrastructure"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(79 stars)和标签(ai, ai-infra, ai-infrastructure)的启发式评分。",
+        "suggested_tags": [
+          "ai",
+          "ai-infra",
+          "ai-infrastructure",
+          "awesome",
+          "awesome-list"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/GoogleCloudPlatform/ml-testing-accelerators",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "GoogleCloudPlatform/ml-testing-accelerators",
+        "url": "https://github.com/GoogleCloudPlatform/ml-testing-accelerators",
+        "summary": "Testing framework for Deep Learning models (Tensorflow and PyTorch) on Google Cloud hardware accelerators (TPU and GPU)",
+        "stars": 64,
+        "language": "Jsonnet",
+        "topics": [
+          "gpu",
+          "machine-learning",
+          "testing-accelerators",
+          "tpu"
+        ],
+        "readme_excerpt": "IMPORTANT: This repository is being deprecated. Please migrate or onboard your ML tests to our new repository here.\nML Testing Accelerators\nA set of tools and examples to run machine learning tests on ML hardware\naccelerators (TPUs or GPUs) using Google Cloud Platform.\nThis is not an officially supported Google product.\nGetting Started\nIn this mode, your tests and/or models run on an automated schedule in GKE.\nResults are collected by the \"Metrics Handler\" and written to BigQuery.\n1. Install all of our development prerequisites.\n1. Follow instructions in the deployments directory to set up a Kubernetes Cluster.\n1. Follow instructions in the images directory to set up the Docker image that your tests will run.\n1. Deploy the metrics handler to Google Cloud Functions.\n1. Deploy the event publisher to you GKE cluster.\n1. See templates directory for a JSonnet template library to generate test config files.\n1. (Optional) Set up a dashboard to view test results. See dashboard directory for instructions.\nAre you interested in using ML Testing Accelerators? E-mail ml-testing-accelerators-users@googlegroups.com and tell us about your use-case. We're happy to help you get started."
+      },
+      "analysis": {
+        "summary": "GitHub 项目 GoogleCloudPlatform/ml-testing-accelerators，Testing framework for Deep Learning models (Tensorflow and P",
+        "tech_highlights": [
+          "Jsonnet 项目, 64 stars",
+          "标签: gpu, machine-learning, testing-accelerators"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(64 stars)和标签(gpu, machine-learning, testing-accelerators)的启发式评分。",
+        "suggested_tags": [
+          "gpu",
+          "machine-learning",
+          "testing-accelerators",
+          "tpu"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/MIC-DKFZ/image_classification",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/alexandercodes4/AirTrain",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/Armanasq/End-to-End-Deep-Learning-Framework-for-Real-Time-Inertial-Attitude-Estimation-using-6DoF-IMU",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/awelist/awesome-ai-infrastructure",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/GoogleCloudPlatform/ml-testing-accelerators",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 5,
+        "passed_count": 0
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-07-19.json",
+    "knowledge/articles/2026-07-19-github-trending-mic-dkfz-image-classification.json",
+    "knowledge/articles/2026-07-19-github-trending-alexandercodes4-airtrain.json",
+    "knowledge/articles/2026-07-19-github-trending-armanasq-end-to-end-deep-learning-framework-for-real-time-inertial-attitude-estimation-using-6dof-imu.json",
+    "knowledge/articles/2026-07-19-github-trending-awelist-awesome-ai-infrastructure.json",
+    "knowledge/articles/2026-07-19-github-trending-googlecloudplatform-ml-testing-accelerators.json",
+    "knowledge/metrics/cost-2026-07-19.json"
+  ],
+  "flagged_at": "2026-12-28T17:05:03Z",
+  "iteration": 1,
+  "analyses_count": 5,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 MIC-DKFZ/image_classification，Deep Learning Framework for Image Classification & Regressio",
+      "tech_highlights": [
+        "Python 项目, 67 stars",
+        "标签: cifar, classification, computer-vision"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(67 stars)和标签(cifar, classification, computer-vision)的启发式评分。",
+      "suggested_tags": [
+        "cifar",
+        "classification",
+        "computer-vision",
+        "deep-learning",
+        "framework"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 alexandercodes4/AirTrain，Distributed ML training across Apple Silicon Macs",
+      "tech_highlights": [
+        "Python 项目, 79 stars"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(79 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 Armanasq/End-to-End-Deep-Learning-Framework-for-Real-Time-Inertial-Attitude-Estimation-using-6DoF-IMU，Code repo of paper End-to-End Deep Learning Framework for Re",
+      "tech_highlights": [
+        "Python 项目, 65 stars"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(65 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 awelist/awesome-ai-infrastructure，A curated list of awesome tools, frameworks, platforms, and ",
+      "tech_highlights": [
+        "Python 项目, 79 stars",
+        "标签: ai, ai-infra, ai-infrastructure"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(79 stars)和标签(ai, ai-infra, ai-infrastructure)的启发式评分。",
+      "suggested_tags": [
+        "ai",
+        "ai-infra",
+        "ai-infrastructure",
+        "awesome",
+        "awesome-list"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 GoogleCloudPlatform/ml-testing-accelerators，Testing framework for Deep Learning models (Tensorflow and P",
+      "tech_highlights": [
+        "Jsonnet 项目, 64 stars",
+        "标签: gpu, machine-learning, testing-accelerators"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(64 stars)和标签(gpu, machine-learning, testing-accelerators)的启发式评分。",
+      "suggested_tags": [
+        "gpu",
+        "machine-learning",
+        "testing-accelerators",
+        "tpu"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/MIC-DKFZ/image_classification",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/alexandercodes4/AirTrain",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/Armanasq/End-to-End-Deep-Learning-Framework-for-Real-Time-Inertial-Attitude-Estimation-using-6DoF-IMU",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/awelist/awesome-ai-infrastructure",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/GoogleCloudPlatform/ml-testing-accelerators",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 0,
+      "total_count": 5,
+      "passed_count": 0
+    }
+  },
+  "errors": []
+}

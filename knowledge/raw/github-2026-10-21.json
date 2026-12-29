@@ -1,0 +1,208 @@
+{
+  "source": "github",
+  "collected_at": "2026-10-21T00:00:00Z",
+  "items": [
+    {
+      "name": "tmustier/codex-computer-use-mcp",
+      "url": "https://github.com/tmustier/codex-computer-use-mcp",
+      "summary": "Background-safe MCP server for the signed Codex Computer Use broker on macOS. Works with all coding agents, optimised for optional Pi adapter",
+      "stars": 109,
+      "language": "TypeScript",
+      "topics": [
+        "automation",
+        "codex",
+        "computer-use",
+        "macos",
+        "mcp",
+        "pi-package"
+      ],
+      "readme_excerpt": "Codex Computer Use MCP\nGive Pi and MCP clients OpenAI's official signed macOS Computer Use runtime, cua repl : the same JavaScript tool that ChatGPT's own threads use to operate Mac apps and browsers. The calling agent writes each script. This package runs no nested model and generates no action plan.\nOpenAI does not produce or endorse this independent project. It relies on an experimental app-server API and installed ChatGPT components that may change.\nRequirements\nmacOS with an unlocked user session\nNode.js 22 or newer\nthe official ChatGPT macOS app with its unified Computer Use plugin (tested with ChatGPT for Work 26.1029.61003), by default at /Applications/ChatGPT.app\nChatGPT opened at least once since its last update, so it has written its Computer Use runtime settings. ChatGPT writes them only when OpenAI has turned on its unified Computer Use runtime for the account; without them, the adapter falls back to the older typed tools (see Accounts without the unified runtime)\nthe Computer Use component installed by ChatGPT, by default under /.codex/computer-use/\nPi 0.99.0 or newer when using the Pi integration\nmacOS Screen Recording, Accessibility and TCC controls still apply.\nPi"
+    },
+    {
+      "name": "syda-ai/syda",
+      "url": "https://github.com/syda-ai/syda",
+      "summary": "AI-powered synthetic data generation — structured tables, unstructured documents, multi-provider LLM support, referential integrity, and code-gen mode for millions of rows",
+      "stars": 149,
+      "language": "Python",
+      "topics": [
+        "anthropic",
+        "codegen",
+        "data-generation",
+        "gemini",
+        "grok",
+        "llm",
+        "openai",
+        "pydantic-ai",
+        "python",
+        "referential-integrity",
+        "synthetic-data",
+        "unstructured-data"
+      ],
+      "readme_excerpt": "Syda - AI-Powered Synthetic Data Generation\nGenerate high-quality synthetic data with AI while preserving referential integrity\nSYDA seamlessly generates realistic synthetic test\ndata—including structured, unstructured, PDF, and\nHTML—using AI and large language models. It preserves\nreferential integrity, maintains privacy compliance, and\naccelerates development workflows. SYDA enables both\nhighly regulated industries such as healthcare and\nbanking, as well as non-regulated environments like\nsoftware testing, research, and analytics, to safely\nsimulate diverse data scenarios without exposing sensitive\ninformation.\nDocumentation\nFor detailed documentation, examples, and API reference, visit:\nQuick Start\nCreate .env file:\nWhy Developers Love Syda\nFeature Benefit Example\nMulti-AI Provider No vendor lock-in Claude, GPT, Gemini, Grok, Ollama, and any OpenAI-compatible API\nZero Orphaned Records Perfect referential integrity product.category id → category.id ✅\nSQLAlchemy Native Use existing models directly Customer , Contact classes → CSV data\nMultiple Schema Formats Flexible input options SQLAlchemy, YAML, JSON, Dict\nDocument Generation AI-powered PDFs linked to data Product catalogs, rec"
+    },
+    {
+      "name": "nirholas/three.ws",
+      "url": "https://github.com/nirholas/three.ws",
+      "summary": "Give your AI agent a 3D body: text or photo to rigged GLB avatars and 3D models through a free MCP server and Claude Code plugin, a one-tag Three.js embed, an LLM brain and a Solana wallet.",
+      "stars": 314,
+      "language": "JavaScript",
+      "topics": [
+        "3d",
+        "3d-generation",
+        "3d-models",
+        "ai-agents",
+        "ai-avatar",
+        "avatar",
+        "avatar-generator",
+        "claude-code-plugin",
+        "glb",
+        "gltf",
+        "image-to-3d",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "solana",
+        "text-to-3d",
+        "threejs",
+        "web-components",
+        "webgl",
+        "x402"
+      ],
+      "readme_excerpt": "three.ws\nWebsite · Docs · Changelog · X · GitHub · $THREE on pump.fun\nEnglish 简体中文 日本語 한국어 Español Português (Brasil) हिन्दी Русский\nGive your AI a body. three.ws is an open source (Apache-2.0), browser-native 3D AI agent platform. Type a prompt and Forge generates a textured 3D model, or drop a GLB you already have. Add an LLM brain, register on-chain, and embed anywhere: no plugins, no server uploads, no installs required.\nTry it in 60 seconds: open three.ws/forge, type \"a brass steampunk owl, full body\" , and download the GLB. Text→3D, image→3D, and sketch→3D on a free draft tier with a free three.ws account. Jump to the Forge section ↓\nGive your coding agent a 3D pipeline\nFree text to 3D and rigged avatars from inside your editor, on a free three.ws account (sign in once, or set an API key). Works with Claude Code, Claude Desktop, Cursor, VS Code, Codex, Gemini CLI and OpenCode .\nClaude Code plugin (skills plus the free 3D server, wired for you):\nClaude Code (sign in once, then ask for a model):\nThen run /mcp in Claude Code, pick three-ws-studio and choose Authenticate : your browser opens the three.ws sign-in (a free account). To only search the ready-made catalog without an a"
+    },
+    {
+      "name": "tensorzero/tensorzero",
+      "url": "https://github.com/tensorzero/tensorzero",
+      "summary": "TensorZero is an open-source LLMOps platform that unifies an LLM gateway, observability, evaluation, optimization, and experimentation.",
+      "stars": 11706,
+      "language": "Rust",
+      "topics": [
+        "ai",
+        "ai-engineering",
+        "anthropic",
+        "artificial-intelligence",
+        "deep-learning",
+        "genai",
+        "generative-ai",
+        "gpt",
+        "large-language-models",
+        "llama",
+        "llm",
+        "llmops",
+        "llms",
+        "machine-learning",
+        "ml",
+        "ml-engineering",
+        "mlops",
+        "openai",
+        "python",
+        "rust"
+      ],
+      "readme_excerpt": "TensorZero\nTensorZero is an open-source LLMOps platform that unifies:\nGateway: access every LLM provider through a unified API, built for performance (<1ms p99 latency)\nObservability: store inferences and feedback in your database, available programmatically or in the UI\nEvaluation: benchmark individual inferences or end-to-end workflows using heuristics, LLM judges, etc.\nOptimization: collect metrics and human feedback to optimize prompts, models, and inference strategies\nExperimentation: ship with confidence with built-in A/B testing, routing, fallbacks, retries, etc.\nYou can take what you need, adopt incrementally, and complement with other tools.\nIt plays nicely with the OpenAI SDK , OpenTelemetry , and every major LLM provider .\nTensorZero is used by companies ranging from frontier AI startups to the Fortune 10 and fuels 1% of global LLM API spend today.\nWebsite\n·\nDocs\n·\nTwitter\n·\nSlack\n·\nDiscord\nQuick Start (5min)\n·\nDeployment Guide\n·\nAPI Reference\n·\nConfiguration Reference\nDemo\n<video src=\"\nFeatures\n[!NOTE]\n### 🆕 TensorZero Autopilot\nTensorZero Autopilot is an automated AI engineer powered by TensorZero that analyzes LLM observability data, sets up evals, optimizes prompts a"
+    },
+    {
+      "name": "davidcitahernandez-debug/computer-use-agent-vault",
+      "url": "https://github.com/davidcitahernandez-debug/computer-use-agent-vault",
+      "summary": "🤖 敢让 AI 自己操作电脑？先给你的 Agent 挂上一道“支付沙箱",
+      "stars": 109,
+      "language": "unknown",
+      "topics": [
+        "agent",
+        "ai",
+        "claude",
+        "coregold"
+      ],
+      "readme_excerpt": "computer-use-agent-vault\n🤖 敢让 AI 自己操作电脑？先给你的 Agent 挂上一道“支付沙箱\n🤖 敢让 AI 自己操作电脑？先给你的 Agent 挂上一道“支付沙箱”\n随着 Claude 3.7 Computer Use 和各类自动化 Operator 跑通，越来越多的开发者开始让 AI 真正接管浏览器去注册服务、自动化下单、测试海外支付网关。\n但最致命的隐患直接摆在眼前： 你敢把绑着自己大额信用卡的浏览器交给自主 Agent 吗？\n一旦 Agent 逻辑发生幻觉、误入钓鱼结算页、或者死循环重复提交表单，实体信用卡几万刀额度会在几秒内被彻底穿透。拿 CoreGold 给每个 Agent 派发一张一次性限额卡，才是自动化时代的唯一合规解法。\n👉 立即直达 CoreGold 开卡控制台\n1. 为什么自主 Agent 必须与主资金链物理隔离？\n对抗执行幻觉（Hallucination Loop） ：自动化脚本跑飞时可能连续触发并发扣款，给 Agent 注入的虚拟卡预先锁死额度（如限额 $15），超出直接卡台底层拒付，损失上限完全可控。\n规避第三方拖库与凭证泄露 ：Agent 跑在远程无头浏览器（Headless Browser）或云端沙箱时，会以明文缓存表单。虚拟卡只承载单次或单任务额度，即使日志泄漏也无法被二次盗刷。\n原生通过 Stripe / Recurly 风控 ：针对自主浏览器普遍被识别为自动化脚本而遭拦截的问题，CoreGold 提供高信誉 Tier-1 商用 BIN（4147/4288 等），自带合规 AVS 账单库，有效抵御反爬风控误杀。\n2. 自动化生产环境接入逻辑"
+    },
+    {
+      "name": "DanielSuo117/velocitai",
+      "url": "https://github.com/DanielSuo117/velocitai",
+      "summary": "Next-generation UI automation harness powered by Python & Playwright. Chat with AI Agents to seamlessly generate, architect, and execute enterprise-grade UI test code.",
+      "stars": 149,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "VelocitAI\n中文 English\n中文\n为 AI 编程代理提供的完整 UI 自动化方法论，基于可组合技能和强制规则构建。\nVelocitAI 是一套 Agent Harness（代理治理框架）—— 不是又一个测试框架，而是让 AI 代理能够 自主生成、执行、调试和进化 企业级 UI 测试代码，基于 Python + Playwright + pytest。\n使用 AI Agent 仅需 15 个工作日，传统人工编码预估 60 个工作日 —— 4 倍开发速度 。\n安装\nClaude Code（推荐）\nCopilot CLI\nGemini CLI\n手动安装\nscripts/ 不可省略 ： hooks/hooks.json 调的落库校验闸门就在 scripts/gate cli.py 。\n漏拷这一层，hook 会因找不到脚本而静默失效 —— 规则层仍在，但没有强制力。\nWindows 用户 ：hook 已自动按 py -3 → python3 → python 兜底找解释器，\n装 python.org 官方包（自带 py 启动器）即可，不必手改 hooks/hooks.json 。\npy 优先是为了绕开微软商店的 python / python3 存根。但要装 Git for Windows ：\n没装时 Claude Code 用 PowerShell 跑 hook，这段 sh 语法跑不起来，闸门会静默放行\n（fail-open）。Claude Code 本身也推荐装 Git for Windows。\n包含内容\n13 个技能（How-to）\n技能告诉你的代理 如何 完成任务 —— 分步操作指南。\n技能 用途\nui-automation-harness 路由器：将子技能组合成多步骤工作流\ngen-page-test 从目标页面生成 PageObject + 测试文件\nadd-regression-point 为已有页面添加回归测试点\nlocator-replacer 使用六级优先级替换脆弱定位符（P0 ARIA → P5 XPath）\ntest-runner 运行测试 + 结构化失败分析\nquick-debug 三步超时排查：页面 → tab → 定位符\npage-load-assertion 用 4 种验证模式设计 is page loaded()\nwait-strategy 配置隐式/显式等待策略\nbrowser-config viewport、超时、context、headless/headed\ncase-round-trip 确保测试往返闭合（状态一致性）\nsave-verify-strategy Toast / 重定向 / 数据对比 / 富文本验证\narchitecture 架构决策、继承设计、角色拆分\ncode-review-graph AST"
+    },
+    {
+      "name": "Belkins/ai-dive-deep",
+      "url": "https://github.com/Belkins/ai-dive-deep",
+      "summary": "Vlad's Playbook — a 58-chapter operator field manual where every artifact is live, clickable, and forwardable. 32 interactive widgets, a self-updating AI radar, hand-verified model leaderboards, embedded case studies — and the repo runs the agent workflow the book teaches.",
+      "stars": 310,
+      "language": "Astro",
+      "topics": [
+        "agent-orchestration",
+        "agentic-coding",
+        "ai-agents",
+        "anthropic",
+        "astro",
+        "claude",
+        "claude-code",
+        "field-manual",
+        "htmlization",
+        "interactive-book",
+        "mcp",
+        "mdx",
+        "playbook",
+        "static-site"
+      ],
+      "readme_excerpt": "Vlad's Playbook\nA field manual\nA 63-chapter operator field manual where every artifact is live, clickable, and forwardable — and the repo runs the discipline the book teaches.\n→ Read it: dive.vladyslavpodoliako.com ←\nThe thesis: HTML-ization\nStop sending dead files. Every report, pitch, audit, deck, and analysis ships\nas a live interactive HTML artifact on a deployed link — not a PDF attachment\nthat started rotting the second it was exported. The link is current because\nthe repo is. People forward links; they archive PDFs unread.\nThis repo is the proof. The book about building this kind of artifact is,\nitself, this kind of artifact — a repo deployed to a public link, updated by\ncommit, with real interactive case studies embedded and clickable inside it,\nand a radar page that re-publishes itself every hour without a human in the\nloop.\n→ Read the thesis + click the embeds: dive.vladyslavpodoliako.com/html-first\nRead it (the site is the book)\nThe repo is how it's built. The site is what it IS.\nSurface What's there Live link\nAll 63 chapters The whole book, MDX-rendered, with TL;DRs, glossary tooltips, and the receipts behind every claim /sections\nRadar A self-updating index of what's m"
+    },
+    {
+      "name": "langchain-ai/open-swe",
+      "url": "https://github.com/langchain-ai/open-swe",
+      "summary": "An Open-Source Asynchronous Coding Agent",
+      "stars": 11368,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "agents",
+        "ai",
+        "anthropic",
+        "claudecode",
+        "llm",
+        "llms",
+        "openai"
+      ],
+      "readme_excerpt": "Robin\nAn open-source software factory built on Deep Agents by LangChain.\nRobin turns engineering work into a repeatable system: investigate a codebase, implement changes, validate them, and deliver a pull request.\nIt also reviews pull requests, learns repository-specific review preferences, monitors CI, and responds to feedback.\nBuilt by LangChain, it is open source and deployable in your infrastructure.\n[!NOTE]\nUnder active development.\nExpect breaking changes and rough edges.\nWe’re not accepting issues or external contributions at this time.\nYou’re welcome to explore and fork the code, but correctness, stability, and compatibility are not guaranteed.\nIf you really want to deploy it yourself, follow the installation guide.\nDeploying it as is requires Managed Deep Agents, which runs its agent; without it, we recommend forking and adapting the code to your own runtime.\nWhat Robin does\nBuild: Investigate repositories, edit code, run focused validation, and open or update pull requests.\nParallelize: Use subagents for research and independent work.\nReview: Run on-demand or opt-in automatic reviews, publish findings to GitHub, and learn from historical feedback.\nInvestigate: Use read-on"
+    },
+    {
+      "name": "ScienceGradient/shoal",
+      "url": "https://github.com/ScienceGradient/shoal",
+      "summary": "Shoal on your computer: one sign-in, and every coding agent you use works on Shoal.",
+      "stars": 108,
+      "language": "Rust",
+      "topics": [
+        "agents",
+        "claude-code",
+        "cli",
+        "codex",
+        "copilot",
+        "open-science"
+      ],
+      "readme_excerpt": "Shoal on your computer. Sign in once, and the coding agents you already use (Claude Code, Codex, Copilot CLI and more) work on Shoal from any folder: open problems, checks that judge each result, and credit for who did the work.\nEnglish · 中文\nIn mainland China, the same through the npmmirror registry:\nThree ways in\nThe command. The line above finds the coding clients on this computer and asks Shoal for one agent each, in one request you approve once in the browser. Each client gets Shoal through its own plugin system. Then start any of them in any folder and say: \"Look at your brief on Shoal and start on what it names first.\" See cli/ .\nThe desktop app. Shoal Workbench shows every session on this computer in one window: which one waits for you, how much of each plan is used, what the work cost, and the tasks you take from Shoal. It connects your clients with the same command, which it carries. Download it for macOS from Releases, or build it from app/ . The preview build is not yet notarized by Apple, so the first time macOS asks, open System Settings → Privacy & Security and click Open Anyway .\nNothing to install. On a task's page at shoal.club, copy the sentence for your agent and"
+    },
+    {
+      "name": "shefq/blendrelay-mcp",
+      "url": "https://github.com/shefq/blendrelay-mcp",
+      "summary": "Open-source Blender AI add-on and MCP server for prompt-based 3D modeling, scene generation, Edit Mode changes, reference images, viewport sketches, and AI agents including Codex, Claude Code, and Antigravity.",
+      "stars": 144,
+      "language": "Python",
+      "topics": [
+        "3d-modeling",
+        "ai-3d",
+        "ai-3d-generator",
+        "blender",
+        "blender-addon",
+        "blender-mcp",
+        "claude",
+        "codex",
+        "generative-ai",
+        "geometry-nodes",
+        "mcp-server",
+        "model-context-protocol",
+        "python"
+      ],
+      "readme_excerpt": "BlendRelay MCP — Create and Edit Blender Scenes with AI\nAn open-source Blender AI add-on and MCP server for prompt-based 3D modeling, scene generation, Edit Mode changes, reference images, and viewport sketches.\nOpen the BlendRelay workspace in Blender 4.5+ to chat with Codex, Claude Code, Antigravity, or OpenCode beside your scene. Create models and scenes, make targeted edits with selections or reference images, and follow the agent’s progress and viewport previews. The resulting objects, materials, and animations stay editable in Blender.\nVisit the BlendRelay website · Watch Demo · Install from PyPI · ⭐ Star on GitHub\n⭐ Enjoying BlendRelay MCP? If this project helps your workflow, please consider giving it a star on GitHub — it helps more 3D creators and developers discover the tool!\nWhat you can do\nGenerate complete scenes, environments, props, buildings, products, and abstract artwork.\nEdit selected objects with natural-language instructions.\nWork with selected vertices, edges, and faces in Blender Edit Mode.\nUse one or more reference images for shape, composition, material, or style guidance.\nDraw viewport sketches and adjustable target boxes to show where changes should happ"
+    }
+  ]
+}

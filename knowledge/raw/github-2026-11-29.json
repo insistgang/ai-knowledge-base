@@ -1,0 +1,135 @@
+{
+  "source": "github",
+  "collected_at": "2026-11-29T00:00:00Z",
+  "items": [
+    {
+      "name": "vict00r99/Rune-stone",
+      "url": "https://github.com/vict00r99/Rune-stone",
+      "summary": "A specification pattern for consistent AI code generation.",
+      "stars": 63,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Runestone\nA specification pattern for consistent AI code generation.\nDefine function behavior once. Any AI tool generates consistent, tested code with the same behavior — every time, every developer, every language.\nThe Problem\nAI code generation gives different results every time. Ask three developers to build the same function with AI — you get three different implementations. Different error handling, missing tests, forgotten edge cases.\nThere's no contract between \"what I want\" and \"what AI produces.\"\nThe Solution\nRUNE is that contract. A structured pattern that specifies what a function does — its signature, behavior rules, edge cases, and tests. Give it to any AI tool and get the same behavior every time.\nRUNE is a pattern, not a file format. The same structure (SIGNATURE, BEHAVIOR, TESTS...) can be written as YAML .rune files for formal specs or as Markdown sections inside AGENTS.md. The container changes, the contract doesn't.\nQuick Example\nA business requirement says: \"Validate coupon codes. Case-insensitive. Check expiration. Return valid/invalid with reason.\"\nAs a .rune file (YAML)\nAs a Markdown section (inside AGENTS.md)\nSame pattern, different container. The AI generat"
+    },
+    {
+      "name": "DjangoAdminHackers/django-linkcheck",
+      "url": "https://github.com/DjangoAdminHackers/django-linkcheck",
+      "summary": "An app that will analyze and report on links in any model that you register with it. Links can be bare (urls or image and file fields) or embedded in HTML (linkcheck handles the parsing). It's fairly easy to override methods of the Linkcheck object should you need to do anything more complicated (like generate URLs from slug fields etc). ",
+      "stars": 95,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "django-linkcheck\n===================\n.. image::\n:target:\n:alt: GitHub Actions\n:alt: PyPI version\n:target:\nA fairly flexible app that will analyze and report on links in any model that\nyou register with it.\n.. image::\nLinks can be bare (urls or image and file fields) or\nembedded in HTML (linkcheck handles the parsing). It's fairly easy to override\nmethods of the Linkcheck object should you need to do anything more\ncomplicated (like generate URLs from slug fields etc).\nYou should run its management command via cron or similar to check external\nlinks regularly to see if their status changes. All links are checked\nautomatically when objects are saved. This is handled by signals.\nMinimal requirements\ndjango-linkcheck requires Python 3.10 and Django 4.2.\nBasic usage\n. Install app to somewhere on your Python path (e.g. pip install\ndjango-linkcheck ). If you do not need multilingual support, you can skip\nthe compilation of the translation files with an environment variable, e.g.\n( LINKCHECK SKIP TRANSLATIONS=true pip install django-linkcheck ).\n. Add 'linkcheck' to your settings.INSTALLED APPS .\n. Add a file named linklists.py to every app (see an example in examples/linklists.py ) that ei"
+    },
+    {
+      "name": "Lolner95/use-kimi-on-cursor",
+      "url": "https://github.com/Lolner95/use-kimi-on-cursor",
+      "summary": "Open-source bridge to use Kimi AI inside Cursor. Connect Kimi models to your AI coding workflow with fast setup, clean configuration, and reliable local tooling for code generation, refactoring, debugging, and agentic development.",
+      "stars": 58,
+      "language": "Rust",
+      "topics": [],
+      "readme_excerpt": "use-kimi-on-cursor\nUse Moonshot Kimi (K2.7 / K2.6) inside Cursor, without fighting proxies, tunnels, or broken tool calls.\nQuick start · How it works · Cursor setup · FAQ · Build from source\nThe problem\nYou want Kimi in Cursor. Sounds simple.\nIn practice you hit walls fast:\nWhat you try What happens\nPoint Cursor at api.moonshot.ai directly Cursor expects OpenAI-shaped APIs and sends payloads Kimi rejects\nUse a local proxy on 127.0.0.1 Cursor blocks private network URLs: \"Access to private networks is forbidden\"\nWire up LiteLLM + cloudflared yourself Works until it doesn't, tool names break, streaming mismatches, thinking mode loops, empty message probes\nFlip random settings in Cursor HTTP 400s, Agent mode dies mid-task, MCP tools fail silently\nYou didn't sign up to become a protocol plumber. You wanted to write code.\nThe fix\nKimi Cursor Gateway is a small Windows app that does the boring, fragile work for you:\n1. Runs a local OpenAI-compatible gateway tuned for what Cursor actually sends\n2. Opens a public HTTPS tunnel (Cloudflare Quick Tunnel) so Cursor is allowed to connect\n3. Forwards clean requests to Moonshot Kimi K2.7 (with K2.6 supported)\n4. Shows you the exact Base URL + API"
+    },
+    {
+      "name": "gary23w/neuron-db",
+      "url": "https://github.com/gary23w/neuron-db",
+      "summary": "An associative memory you can run anywhere. Write facts in plain language, recall them by meaning. No tables, no schema, no embeddings, no model required.",
+      "stars": 91,
+      "language": "Rust",
+      "topics": [],
+      "readme_excerpt": "neuron-db\n⭐ If neuron-db is useful to you, star it on GitHub. It's a solo project — a star genuinely helps it reach more people.\nAn associative memory you can run anywhere — and the flat-cost long-term memory for an\nLLM . Write facts in plain language, recall them by meaning, and link neurons across\narbitrarily deep chains at no extra model cost . No tables, no schema, no embeddings, no\nmodel required. The core is pure Rust with zero dependencies and compiles to WebAssembly;\ndurable storage, encryption, an HTTP server, and an MCP server are opt-in features.\n▶ Watch the synapse fire in 3D — the real Rust core, in your browser.\n▶ In production: nl-veil (site) — a\nlocal-first swarm intelligence engine where many minds work one goal at once. neuron-db is the one shared memory\nevery mind reads and writes: crawled facts, failures with their exact paths, and judges' scores all land where the\nwhole hive can reach them. Separate stores made polite strangers; one store made a swarm.\n▶ Try the live browser lab — no server, no key. A WebLLM model\nruns entirely in your tab with neuron-db (compiled to WASM) as its long-term memory. It is reasoned-routed : each\nturn neuron-db measures a knowledge"
+    },
+    {
+      "name": "xin-lai/CodeSpirit",
+      "url": "https://github.com/xin-lai/CodeSpirit",
+      "summary": "CodeSpirit is a revolutionary full-stack low-code + AI development framework that achieves backend-driven full-stack development paradigm through intelligent code generation engine and deep AI collaboration.",
+      "stars": 56,
+      "language": "C#",
+      "topics": [
+        "ai-agents",
+        "aspire",
+        "full-stack",
+        "low-code"
+      ],
+      "readme_excerpt": "CodeSpirit AI Framework 简体中文\nFramework Overview\nCodeSpirit is a revolutionary full-stack low-code + AI development framework that achieves backend-driven full-stack development paradigm through intelligent code generation engine and deep AI collaboration . Built on .NET 10 and Aspire 13.0 technology stack, it provides enterprise-level technical depth and cloud-native scalability, supporting the entire lifecycle from UI generation and business logic orchestration to system operations.\nReturn Full-Stack Development to Engineering Essence\nBackend-Driven Development Paradigm · Enterprise-Grade Open Architecture · AI-Enhanced Engineering Loop\nCodeSpirit, bringing elegant simplicity to complex system development!\n🌟 Core Innovation Highlights\nRevolutionary AI Integration 🤖\nZero-Configuration AI Endpoint Generation : Industry-first! Just one attribute tag automatically generates AI-fill API endpoints without writing any controller code\nSmart Form Filling : Automatically analyzes DTO structure to generate prompts, automatically parses AI responses and fills forms, boosting development efficiency by 10x+\nAI Long-Running Task Handling : Complete AI task management and progress tracking with m"
+    },
+    {
+      "name": "ibm-granite/granite-embedding-models",
+      "url": "https://github.com/ibm-granite/granite-embedding-models",
+      "summary": "",
+      "stars": 89,
+      "language": "Jupyter Notebook",
+      "topics": [],
+      "readme_excerpt": "Introduction to Granite Embedding Models\nHuggingface Repository: ibm-granite/granite-embedding-models\nDocumentation : Granite Docs\nGranite Community : ibm-granite-community\nThe Granite Embedding collection delivers innovative sentence-transformer models purpose-built for retrieval-based applications. Featuring a bi-encoder architecture, these models generate high-quality embeddings for textual inputs such as queries, passages, and documents, enabling seamless comparison through cosine similarity. Built using retrieval oriented pretraining, contrastive finetuning, knowledge distillation, and model merging, the Granite Embedding lineup is optimized to ensure strong alignment between query and passage embeddings.\nBuilt on a foundation of carefully curated, permissibly licensed public datasets, the Granite Embedding models set a high standard for performance, maintaining competitive scores not only on academic benchmarks such as BEIR, but also out-perfoming models of the same size on many enterprise use cases. Developed to meet enterprise-grade expectations, they are crafted transparently in accordance with IBM's AI Ethics principles and offered under the Apache 2.0 license for both re"
+    },
+    {
+      "name": "Codeplain-ai/codeplain",
+      "url": "https://github.com/Codeplain-ai/codeplain",
+      "summary": "*codeplain is an ai-powered code generation platform that turns  production-ready software from specifications written in ***plain language.",
+      "stars": 56,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "codeplain regeneration engine\nWhat is \\ codeplain?\n\\ codeplain platform makes coding agents better by having them write and maintain specifications instead of code. It extends coding agents with agentic skills for working at the specification layer, and with tools that convert specifications into tested and validated implementation code.\nThis repository is the regeneration engine that powers that last step, turning \\ \\ \\ plain specs into software using the codeplain API.\nThe result is a software development workflow centered on specifications, which are faster and more efficient for AI to produce and easier for developers to review and maintain than raw code.\nSchematic overview of the codeplain's code regeneration:\nGetting started\nGet started in 15 minutes.\n1. Install \\ codeplain in the terminal\nmacOS and Linux:\nWindows PowerShell:\nWindows users: Please install WSL (Windows Subsystem for Linux) as this is currently the supported environment for running plain code on Windows.\nFollow the installation instructions to complete setup. The installer installs the codeplain CLI, walks you through setting your CODEPLAIN API KEY , and offers to set up plain-forge and the plyn editor extensio"
+    },
+    {
+      "name": "nsarathy/Coffy",
+      "url": "https://github.com/nsarathy/Coffy",
+      "summary": "Open source lightweight embedded database engine for Python that supports NoSQL, SQL, and Graph data models.",
+      "stars": 89,
+      "language": "Python",
+      "topics": [
+        "database",
+        "databases",
+        "dbms",
+        "embedded-database",
+        "good-first-issue",
+        "graph",
+        "graphdb",
+        "local-first",
+        "networkx",
+        "networkx-graph",
+        "nosql",
+        "python",
+        "rdbms",
+        "sql",
+        "sqlite",
+        "toy-dbms"
+      ],
+      "readme_excerpt": "Coffy: Local-First Embedded Database Engine for Python\nCoffy is a lightweight, local-first embedded database engine supporting NoSQL , SQL , and Graph models — all in pure Python. Designed for fast prototyping, scripting, and local apps.\ncoffydb.org\nInstallation\nFeatures\nLocal persistence (JSON, SQLite)\nIn-memory mode ( :memory: or None )\nNo server needed\nLogical and comparison operators\nUnified query interface\nCommand Line Interface (CLI)\nEngines\nIf you are viewing this from coffydb.org , you can find the documentation for each engine in the NoSQL , Graph , and SQL sections.\nEngine Description Docs\ncoffy.graph Local graph database (NetworkX-based) Graph Docs\ncoffy.nosql Document store with chainable queries NoSQL Docs\ncoffy.sql Thin SQLite wrapper SQL Docs\nWhat sets Coffy apart?\nOnly embedded Python graph DB with:\n✅ Declarative traversal syntax (match node path(...))\n✅ Label/type filtering, limit/offset, result projection\n✅ Unified API for both nodes and relationships\n✅ Robust CLI\nOnly pure-Python embedded document store with:\n✅ Auto-indexing on all top-level fields\n✅ Chainable logical queries (.where(...).eq(...).or ().in ())\n✅ Merge/lookups across collections (like mini $lookup)"
+    },
+    {
+      "name": "AIEGOBOT/agent-audio",
+      "url": "https://github.com/AIEGOBOT/agent-audio",
+      "summary": "Standalone local audio generation MCP and Agent Skill for AI coding agents. Install Stable Audio 3 Medium and generate sound effects and music without ComfyUI.",
+      "stars": 56,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Agent Audio\nGive your coding agent local audio generation for games and videos.\nAgent Audio provides an MCP server and an Agent Skill, without requiring ComfyUI\nor a paid audio-generation API. It installs its own runtime and uses Stable\nAudio 3 Medium to generate audio on your computer.\nAsk your agent to build or edit something, with useful sound effects handled\nas part of the task. The goal is to review the finished result, not manage a\nseparate audio-production workflow.\nEarly preview (v0.1). Short audio generation has been demonstrated in the\nenvironments below. Automatic use during game/video work and\nlistening quality still need end-to-end validation.\nInstall · Usage ·\nSupport and limits · Update ·\nGet help · Contribute\nBefore you install\nUse a local coding agent with command execution and configuration access.\nCodex, Claude Code and Cursor are the initial registration targets. Your agent\ncan check Git, Python 3.11+ and uv ; the audio runtime uses Python 3.12.\nEnvironment Plan for\nWindows CPU setup 25 GB or more free disk space and a 32 GB-class RAM system recommended. Model downloads are about 7.36 GB ; packages and caches are additional. No dedicated GPU is required.\nApple S"
+    },
+    {
+      "name": "ddickmann/vllm-factory",
+      "url": "https://github.com/ddickmann/vllm-factory",
+      "summary": "Production inference for encoder models - ColBERT, GLiNER, ColPali, embeddings etc. - as vLLM plugins for online and in-process deployment",
+      "stars": 88,
+      "language": "Python",
+      "topics": [
+        "ai-infrastructure",
+        "colbert",
+        "colpali",
+        "embeddings",
+        "encoder",
+        "gliner",
+        "inference",
+        "ml-infra-deployments",
+        "multimodal-rag",
+        "ner",
+        "rag",
+        "retrieval",
+        "serving",
+        "triton-kernels",
+        "vllm",
+        "vllm-plugins"
+      ],
+      "readme_excerpt": "vLLM Factory\nProduction inference for encoders, poolers, and structured prediction — as vLLM plugins.\n12 encoder plugins · IOProcessor pre/post-processing · continuous batching · zero vLLM forks\nBenchmarks — vLLM Factory vs vanilla PyTorch\nMeasured on NVIDIA RTX A5000, 500 requests, 512–768 tokens, bfloat16, vLLM 0.19.0 V1 engine. Full sweep data and charts in bench/ .\nModel Task Params Peak vLLM req/s vs Vanilla Parity\nDeBERTa GLiNER2 Schema extraction 304M 263 req/s 6.1x 1.000\nDeBERTa GLiNER Linker Entity linking 304M 188 req/s 12.6x 1.000\nMMBert GLiNER NER 150M 180 req/s 3.5x 1.000\nLFM2-ColBERT Retrieval 350M 174 req/s 4.6x 1.000\nMT5 GLiNER NER 800M 156 req/s 10.2x 1.000\nModernColBERT Retrieval 149M 107 req/s 2.1x 0.970\nColBERT-Zero Retrieval 149M 107 req/s 1.7x 0.970\nColLFM2 Multimodal retrieval 450M 18 req/s 4.9x 0.9996\nPeak vLLM req/s = highest throughput at optimal concurrency. vs Vanilla = vLLM Factory req/s ÷ vanilla PyTorch req/s (batch size=1) at peak factor. Parity = cosine similarity (embeddings) or entity recall (NER) vs reference. All 12/12 plugins pass parity. ModernColBERT and ColBERT-Zero share the same encoder and achieve identical vLLM throughput — the lower fac"
+    }
+  ]
+}

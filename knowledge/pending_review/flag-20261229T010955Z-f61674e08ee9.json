@@ -1,0 +1,995 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-10-13T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": 5.1,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/ngophatneknha/ai-engineering-hub",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 3,
+        "relevance": 7,
+        "originality": 3,
+        "formatting": 5
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "摘要基本复述仓库自述，未体现任何可验证的具体内容或特色。"
+        },
+        {
+          "field": "evidence",
+          "note": "README 摘录为越南语且未展示具体教程或代码示例，技术细节无法核实。"
+        },
+        {
+          "field": "formatting",
+          "note": "无 topics 标签，受众与内容组织信息不足。"
+        }
+      ],
+      "overall_comment": "个人学习资料汇总，主题相关但证据仅显示自述性描述，缺少具体教程深度、代码质量或独特贡献的可验证信息。",
+      "raw": {
+        "name": "ngophatneknha/ai-engineering-hub",
+        "url": "https://github.com/ngophatneknha/ai-engineering-hub",
+        "summary": "In-depth tutorials on LLMs, RAGs and real-world AI agent applications (Personal learning hub)",
+        "stars": 204,
+        "language": "MDX",
+        "topics": [],
+        "readme_excerpt": "AI Engineering & Autonomous Agents Learning Hub\nKhông gian tổng hợp tài liệu, giáo trình thực hành và mã nguồn được thu thập, đúc kết trong quá trình tự học và nghiên cứu về AI Engineering, Large Language Models (LLM), Hệ thống tác tử tự hành (Autonomous Agents) và MLOps.\nKho lưu trữ này được xây dựng với mục đích chính là làm nơi tự học, lưu trữ các dự án thực nghiệm cá nhân, đồng thời chia sẻ một thư viện tham khảo có hệ thống cho cộng đồng những người đang tìm hiểu và theo đuổi con đường AI Engineering.\n1. Đôi Nét Về Kho Lưu Trữ\nTrong quá trình tìm tòi và học tập về AI, các tài liệu chất lượng cao từ lý thuyết toán, mô hình ngôn ngữ lớn đến các framework điều phối tác tử thường nằm rải rác ở rất nhiều nguồn khác nhau. Việc vừa học vừa tổng hợp lại giúp người học:\nCó cái nhìn liền mạch từ nền tảng toán học, cách xây dựng mô hình từ đầu cho đến ứng dụng vào thực tế sản xuất.\nLưu trữ mã nguồn mẫu để có thể trực tiếp chạy, chỉnh sửa, thử nghiệm và gộp các ý tưởng lại với nhau.\nTạo ra một danh mục tham chiếu thuận tiện để khi cần giải quyết một bài toán cụ thể (RAG, Multi-Agent, Tool Use, Evaluation) có thể tra cứu và đối chiếu nhanh chóng.\nKho lưu trữ được chia làm hai khu vực chính"
+      },
+      "analysis": {
+        "summary": "个人 AI 工程学习仓库，以 MDX 整理 LLM、RAG、自主智能体与 MLOps 的教程、实践资料和示例代码，定位为自学与社区参考。",
+        "tech_highlights": [
+          "覆盖 LLM、RAG、Multi-Agent、Tool Use、Evaluation 等主题的教程资料",
+          "以 MDX 组织文档，便于阅读与维护",
+          "包含可运行、可修改的示例代码与实验项目（据 README 自述）"
+        ],
+        "relevance_score": 5,
+        "reason": "属于个人学习资料汇总，主题与当前 AI 工程实践相关，但 README 摘录未展示具体代码质量、教程深度或可验证的独特贡献，短期直接价值有限，适合作为参考资料了解。",
+        "suggested_tags": [
+          "llm",
+          "rag",
+          "ai-agents",
+          "mlops",
+          "tutorial",
+          "mdx"
+        ],
+        "audience": [
+          "developer",
+          "researcher",
+          "learner"
+        ]
+      }
+    },
+    {
+      "index": 7,
+      "source": "github",
+      "source_index": 6,
+      "alignment_valid": true,
+      "weighted_total": 6.1,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/arashsajjadi/ai-powered-video-analyzer",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 6,
+        "relevance": 6,
+        "originality": 4,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "摘要称目标检测为 YOLO，但 README 显示主后端为 VisionServeX D-FINE，存在不一致"
+        },
+        {
+          "field": "technical_depth",
+          "note": "缺少流水线性能、模型版本与输出格式等具体细节"
+        }
+      ],
+      "overall_comment": "本地离线多模态视频分析流水线，隐私导向明确；但主要是成熟模型的编排封装，创新性有限。",
+      "raw": {
+        "name": "arashsajjadi/ai-powered-video-analyzer",
+        "url": "https://github.com/arashsajjadi/ai-powered-video-analyzer",
+        "summary": "An offline AI-powered video analysis tool with object detection (YOLO), image captioning (BLIP), speech transcription (Whisper), audio event detection (PANNs), and AI-generated summaries (LLMs via Ollama). It ensures privacy and offline use with a user-friendly GUI.",
+        "stars": 114,
+        "language": "Python",
+        "topics": [
+          "ai-video-analysis",
+          "audio-event-detection",
+          "blip2",
+          "gui",
+          "image-captioning",
+          "image-captioning-ai",
+          "llm",
+          "llm-summarization",
+          "object-detection",
+          "offline-processing",
+          "ollama",
+          "ollama-api",
+          "panns",
+          "privacy",
+          "speech-transcription",
+          "whisper",
+          "whisper-ai",
+          "yolo",
+          "yolo11"
+        ],
+        "readme_excerpt": "AI-Powered Video Analyzer\nOffline, privacy-first AI video analysis. Runs entirely on your local machine — no cloud, no data upload, no telemetry.\nWhat it does\nAnalyzes a video file through a local AI pipeline and produces structured outputs:\nStage Technology Default\nObject detection VisionServeX D-FINE Required — primary backend\nFrame sampling Built-in (adaptive/scene-change) Enabled\nScene captioning BLIP (Salesforce) Optional — needs [full]\nSpeech transcription Whisper (OpenAI) Optional — needs [full]\nAudio events PANNs CNN14 Optional — needs [full]\nLLM summarization Ollama (any local model) Optional — needs Ollama\nAll processing is local. Nothing is sent to any server.\nQuick start\nInstallation\nDetection only (recommended starting point)\nInstalls: frame sampler, VisionServeX D-FINE backend, CLI. No YOLO, no cloud dependencies.\nFull pipeline (all optional stages)\nAdds: Whisper, BLIP, PANNs, PyTorch, librosa, Ollama client.\nDevelopment\nExternal tools\nffmpeg — required for audio stages\nOllama — optional, for LLM summarization\nFirst run\nDoctor command\nChecks: Python version, OpenCV, VisionServeX, D-FINE model registry, ffmpeg, PyTorch/GPU, Whisper, BLIP, PANNs, Ollama, moviepy, Tesser"
+      },
+      "analysis": {
+        "summary": "本地离线 AI 视频分析工具，集成目标检测、BLIP 字幕、Whisper 转写、PANNs 音频事件与 Ollama 摘要，强调隐私与 GUI。",
+        "tech_highlights": [
+          "全本地离线流水线，无云端上传与遥测",
+          "多模态组合：检测、字幕、语音转写、音频事件与 LLM 摘要",
+          "模块化安装，检测-only 与完整流水线可选",
+          "提供 doctor 自检命令与 GUI"
+        ],
+        "relevance_score": 6,
+        "reason": "项目整合成熟开源模型，适合本地隐私场景与原型开发；但主要是现有模型的编排封装，创新性有限，且描述与 README 在检测后端上存在不一致（YOLO vs VisionServeX D-FINE），需核实。",
+        "suggested_tags": [
+          "video-analysis",
+          "offline-ai",
+          "multimodal",
+          "privacy",
+          "python"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "source": "github",
+      "source_index": 8,
+      "alignment_valid": true,
+      "weighted_total": 5.3,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/Mintplex-Labs/anythingllm-embed",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 4,
+        "relevance": 6,
+        "originality": 3,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "证据仅描述嵌入方式与会话安全，缺少实现细节与技术深度"
+        },
+        {
+          "field": "originality",
+          "note": "属于主项目子模块且官方已提供预构建版本，特色有限"
+        }
+      ],
+      "overall_comment": "AnythingLLM 的嵌入式聊天组件子模块，对平台用户部署客服聊天有帮助，但独立技术价值有限。",
+      "raw": {
+        "name": "Mintplex-Labs/anythingllm-embed",
+        "url": "https://github.com/Mintplex-Labs/anythingllm-embed",
+        "summary": "AnythingLLM Embed widget submodule for the main AnythingLLM application",
+        "stars": 199,
+        "language": "JavaScript",
+        "topics": [
+          "ai-assistant",
+          "ai-chatbot",
+          "anythingllm",
+          "chat-widget",
+          "customer-support-ai",
+          "customer-support-assistant",
+          "gpt",
+          "javascript",
+          "llm",
+          "llm-chatbot",
+          "ollama",
+          "rag",
+          "rag-chatbot"
+        ],
+        "readme_excerpt": "AnythingLLM Embedded Chat Widget\nThis is a submodule of AnythingLLM - the all-in-one AI Application\nPlease report any issues or feature requests to the main repo\n[!WARNING]\nThe core AnythingLLM team publishes a pre-built version of the script that is bundled\nwith the main application. You can find it in the main repo here.\nYou should only be working in this repo if you are wanting to build your own custom embed widget for AnythingLLM\nThis folder of AnythingLLM contains the source code for how the embedded version of AnythingLLM works to provide a public facing interface of your workspace.\nThe AnythingLLM Embedded chat widget allows you to expose a workspace and its embedded knowledge base as a chat bubble via a or element that you can embed in a website or HTML.\nSecurity\nUsers will not be able to view or read context snippets like they can in the core AnythingLLM application\nUsers are assigned a random session ID that they use to persist a chat session.\nRecommended You can limit both the number of chats an embedding can process and per-session.\nby using the AnythingLLM embedded chat widget you are responsible for securing and configuration of the embed as to not allow excessive cha"
+      },
+      "analysis": {
+        "summary": "AnythingLLM 的嵌入式聊天组件子模块，可将工作区知识库以聊天气泡形式嵌入网站，支持自定义构建。",
+        "tech_highlights": [
+          "作为 AnythingLLM 主项目的子模块，提供可嵌入网页的公开聊天界面",
+          "通过随机 session ID 持久化会话，并支持限制嵌入及单会话的聊天次数",
+          "用户无法查看上下文片段，降低知识库内容泄露风险"
+        ],
+        "relevance_score": 6,
+        "reason": "面向 AnythingLLM 用户的专用嵌入组件，对使用该平台部署客服/知识库聊天有帮助，但属于子模块且官方已提供预构建版本，独立技术价值有限。",
+        "suggested_tags": [
+          "anythingllm",
+          "chat-widget",
+          "rag",
+          "llm",
+          "javascript"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "source": "github",
+      "source_index": 9,
+      "alignment_valid": true,
+      "weighted_total": 6.95,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/ivanfioravanti/llm_context_benchmarks",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 7,
+        "relevance": 7,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "缺少具体测试结果、指标定义与硬件配置等细节"
+        },
+        {
+          "field": "formatting",
+          "note": "tags 为空，建议补充 llm、benchmarking、ollama 等标签"
+        }
+      ],
+      "overall_comment": "覆盖多种推理引擎的上下文长度基准测试工具，测量预填充与生成吞吐并提供可视化，对本地部署评估有实用价值。",
+      "raw": {
+        "name": "ivanfioravanti/llm_context_benchmarks",
+        "url": "https://github.com/ivanfioravanti/llm_context_benchmarks",
+        "summary": "  📊 LLM Context Benchmarks - A comprehensive benchmarking tool for testing LLMs with varying context sizes using Ollama. Features dual benchmark modes (API/CLI), automatic hardware detection (optimized for Apple Silicon), visual performance charts. ",
+        "stars": 112,
+        "language": "Python",
+        "topics": [
+          "ai",
+          "benchmarking",
+          "llms"
+        ],
+        "readme_excerpt": "LLM Context Benchmarks\nBenchmark prompt-processing and generation throughput across context sizes\n(0.5k–128k tokens) for many inference engines: Ollama (API & CLI), MLX,\nMLX Distributed, MLX-VLM, llama.cpp, LM Studio, Exo, Apple Foundation Models\nServe, vMLX, oMLX, Paroquant, SGLang, vLLM, and any OpenAI-compatible endpoint.\nOptimized for Apple Silicon but works anywhere Python runs.\nInstallation\nEngine-specific setup:\nEngine Setup\nOllama Install Ollama, ollama pull\nMLX / MLX-VLM / vMLX / oMLX Apple Silicon only; models download from Hugging Face on first run\nMLX Distributed Requires mlx.launch and a hostfile JSON\nllama.cpp Run llama-server -m model.gguf --port 8080\nLM Studio Install LM Studio, start the local server\nApple Foundation Models Serve Start the local server; defaults to\nExo / OpenAI-compatible Any server exposing /v1/chat/completions\nLucebox Start the Lucebox server; defaults to reads prefill/decode timings from usage.timings\nSGLang python -m sglang.launch server --model ... --port 8888 ; start with --enable-cache-report for cached-token stats\nvLLM vllm serve ; defaults to\n(Optional) pre-commit hooks for Black + isort:\nWeb UI\nEverything the CLI does is also available in"
+      },
+      "analysis": {
+        "summary": "基于 Ollama 等推理引擎的 LLM 上下文长度基准测试工具，测量 0.5k–128k token 的预填充与生成吞吐，支持多种后端与可视化图表。",
+        "tech_highlights": [
+          "覆盖 Ollama、MLX、llama.cpp、vLLM、SGLang 等多种推理引擎及 OpenAI 兼容端点",
+          "按上下文长度（0.5k–128k token）测量 prompt 处理与生成吞吐",
+          "提供 API/CLI 双模式与 Web UI，并自动检测硬件（针对 Apple Silicon 优化）",
+          "支持 MLX Distributed、MLX-VLM 等 Apple Silicon 专属后端"
+        ],
+        "relevance_score": 7,
+        "reason": "对本地部署 LLM 的开发者评估不同上下文长度下的推理性能有直接帮助，覆盖引擎广泛且含可视化；但属于基准测试工具，不改变技术格局，且部分后端依赖特定硬件或外部服务。",
+        "suggested_tags": [
+          "llm",
+          "benchmarking",
+          "ollama",
+          "inference",
+          "apple-silicon"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 8.1,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/AarambhDevHub/aarambh-studio",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 8,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要未提及项目已声明终止（无 v5 路线图）这一重要状态，可能误导读者预期。"
+            },
+            {
+              "field": "evidence",
+              "note": "README 摘录在 Phase 44 处截断，多节点数据并行等后续能力细节不完整。"
+            }
+          ],
+          "overall_comment": "纯 Rust/Candle 从零实现 LLM 的完整工程栈，架构与链路描述具体；但无预训练权重、未发布 crate 且项目已声明终止，直接复用价值有限。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 8.3,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/bethington/ghidra-mcp",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要未说明依赖 Ghidra 12.2 与 Java 25 的版本约束，也未提及需同时安装扩展与桥接两个组件。"
+            }
+          ],
+          "overall_comment": "Ghidra MCP 集成工具覆盖广，含 P-code 仿真与调试器集成，对 AI 辅助逆向工程有明确实用价值；依赖特定 Ghidra/Java 版本且尚无原生 MCP 服务器。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 5.1,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/ngophatneknha/ai-engineering-hub",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 3,
+            "relevance": 7,
+            "originality": 3,
+            "formatting": 5
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要基本复述仓库自述，未体现任何可验证的具体内容或特色。"
+            },
+            {
+              "field": "evidence",
+              "note": "README 摘录为越南语且未展示具体教程或代码示例，技术细节无法核实。"
+            },
+            {
+              "field": "formatting",
+              "note": "无 topics 标签，受众与内容组织信息不足。"
+            }
+          ],
+          "overall_comment": "个人学习资料汇总，主题相关但证据仅显示自述性描述，缺少具体教程深度、代码质量或独特贡献的可验证信息。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 7.7,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/StudioPlatforms/aistupidmeter-web",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要未强调测试任务私有、仅前端源码这一限制，读者可能高估可复现性。"
+            },
+            {
+              "field": "evidence",
+              "note": "README 摘录在 Watchl 处截断，Smart Router 与提供商状态页细节不完整。"
+            }
+          ],
+          "overall_comment": "持续 LLM 基准与漂移检测方法论较严谨（执行评分、标准误、Page-Hinkley 变点检测），但仓库仅为前端源码，测试任务私有，无法复现基准。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.05,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/agent-infra/sandbox",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "evidence",
+              "note": "README 摘录中多处链接与说明被截断，安全隔离机制与资源开销无具体数据支持。"
+            },
+            {
+              "field": "summary",
+              "note": "摘要未提及云部署端口隔离等安全相关建议。"
+            }
+          ],
+          "overall_comment": "单容器集成浏览器、Shell、文件、MCP 与 VSCode Server，对 Agent 执行环境搭建有直接帮助；但属工具集成，缺少性能与安全基准证据。"
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": 7.9,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/Anton2025-11-06/DRAGON-AI",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要未提及桌面端双模与 MCP 认证等特色，可更完整"
+            },
+            {
+              "field": "formatting",
+              "note": "tags 为空，建议补充 ai-agent、rag、workflow、mcp 等标签"
+            }
+          ],
+          "overall_comment": "企业级 AI 中台，功能覆盖模型网关、RAG、工作流、沙箱智能体与 ACL 治理，技术细节丰富；但功能范围广，成熟度与生产可用性缺乏证据。"
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": 6.1,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/arashsajjadi/ai-powered-video-analyzer",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 6,
+            "relevance": 6,
+            "originality": 4,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要称目标检测为 YOLO，但 README 显示主后端为 VisionServeX D-FINE，存在不一致"
+            },
+            {
+              "field": "technical_depth",
+              "note": "缺少流水线性能、模型版本与输出格式等具体细节"
+            }
+          ],
+          "overall_comment": "本地离线多模态视频分析流水线，隐私导向明确；但主要是成熟模型的编排封装，创新性有限。"
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": 7.4,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/Q00/ouroboros",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "分阶段评估与预算化演进循环仅有概念描述，缺少具体机制细节"
+            },
+            {
+              "field": "formatting",
+              "note": "tags 为空，建议补充 ai-agent、mcp、spec-driven-development 等标签"
+            }
+          ],
+          "overall_comment": "规格优先的 AI 编码代理框架，访谈澄清、验收标准与结果校验思路清晰，适配多种运行时；实际效果与成熟度待验证。"
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": 5.3,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/Mintplex-Labs/anythingllm-embed",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 4,
+            "relevance": 6,
+            "originality": 3,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据仅描述嵌入方式与会话安全，缺少实现细节与技术深度"
+            },
+            {
+              "field": "originality",
+              "note": "属于主项目子模块且官方已提供预构建版本，特色有限"
+            }
+          ],
+          "overall_comment": "AnythingLLM 的嵌入式聊天组件子模块，对平台用户部署客服聊天有帮助，但独立技术价值有限。"
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": 6.95,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/ivanfioravanti/llm_context_benchmarks",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 7,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "缺少具体测试结果、指标定义与硬件配置等细节"
+            },
+            {
+              "field": "formatting",
+              "note": "tags 为空，建议补充 llm、benchmarking、ollama 等标签"
+            }
+          ],
+          "overall_comment": "覆盖多种推理引擎的上下文长度基准测试工具，测量预填充与生成吞吐并提供可视化，对本地部署评估有实用价值。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 10,
+        "total_count": 10,
+        "passed_count": 6
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-10-13.json",
+    "knowledge/articles/2026-10-13-github-trending-aarambhdevhub-aarambh-studio.json",
+    "knowledge/articles/2026-10-13-github-trending-bethington-ghidra-mcp.json",
+    "knowledge/articles/2026-10-13-github-trending-studioplatforms-aistupidmeter-web.json",
+    "knowledge/articles/2026-10-13-github-trending-agent-infra-sandbox.json",
+    "knowledge/articles/2026-10-13-github-trending-anton2025-11-06-dragon-ai.json",
+    "knowledge/articles/2026-10-13-github-trending-q00-ouroboros.json",
+    "knowledge/metrics/cost-2026-10-13.json"
+  ],
+  "flagged_at": "2026-12-29T01:09:55Z",
+  "iteration": 1,
+  "analyses_count": 4,
+  "analyses": [
+    {
+      "summary": "个人 AI 工程学习仓库，以 MDX 整理 LLM、RAG、自主智能体与 MLOps 的教程、实践资料和示例代码，定位为自学与社区参考。",
+      "tech_highlights": [
+        "覆盖 LLM、RAG、Multi-Agent、Tool Use、Evaluation 等主题的教程资料",
+        "以 MDX 组织文档，便于阅读与维护",
+        "包含可运行、可修改的示例代码与实验项目（据 README 自述）"
+      ],
+      "relevance_score": 5,
+      "reason": "属于个人学习资料汇总，主题与当前 AI 工程实践相关，但 README 摘录未展示具体代码质量、教程深度或可验证的独特贡献，短期直接价值有限，适合作为参考资料了解。",
+      "suggested_tags": [
+        "llm",
+        "rag",
+        "ai-agents",
+        "mlops",
+        "tutorial",
+        "mdx"
+      ],
+      "audience": [
+        "developer",
+        "researcher",
+        "learner"
+      ]
+    },
+    {
+      "summary": "本地离线 AI 视频分析工具，集成目标检测、BLIP 字幕、Whisper 转写、PANNs 音频事件与 Ollama 摘要，强调隐私与 GUI。",
+      "tech_highlights": [
+        "全本地离线流水线，无云端上传与遥测",
+        "多模态组合：检测、字幕、语音转写、音频事件与 LLM 摘要",
+        "模块化安装，检测-only 与完整流水线可选",
+        "提供 doctor 自检命令与 GUI"
+      ],
+      "relevance_score": 6,
+      "reason": "项目整合成熟开源模型，适合本地隐私场景与原型开发；但主要是现有模型的编排封装，创新性有限，且描述与 README 在检测后端上存在不一致（YOLO vs VisionServeX D-FINE），需核实。",
+      "suggested_tags": [
+        "video-analysis",
+        "offline-ai",
+        "multimodal",
+        "privacy",
+        "python"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "AnythingLLM 的嵌入式聊天组件子模块，可将工作区知识库以聊天气泡形式嵌入网站，支持自定义构建。",
+      "tech_highlights": [
+        "作为 AnythingLLM 主项目的子模块，提供可嵌入网页的公开聊天界面",
+        "通过随机 session ID 持久化会话，并支持限制嵌入及单会话的聊天次数",
+        "用户无法查看上下文片段，降低知识库内容泄露风险"
+      ],
+      "relevance_score": 6,
+      "reason": "面向 AnythingLLM 用户的专用嵌入组件，对使用该平台部署客服/知识库聊天有帮助，但属于子模块且官方已提供预构建版本，独立技术价值有限。",
+      "suggested_tags": [
+        "anythingllm",
+        "chat-widget",
+        "rag",
+        "llm",
+        "javascript"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "基于 Ollama 等推理引擎的 LLM 上下文长度基准测试工具，测量 0.5k–128k token 的预填充与生成吞吐，支持多种后端与可视化图表。",
+      "tech_highlights": [
+        "覆盖 Ollama、MLX、llama.cpp、vLLM、SGLang 等多种推理引擎及 OpenAI 兼容端点",
+        "按上下文长度（0.5k–128k token）测量 prompt 处理与生成吞吐",
+        "提供 API/CLI 双模式与 Web UI，并自动检测硬件（针对 Apple Silicon 优化）",
+        "支持 MLX Distributed、MLX-VLM 等 Apple Silicon 专属后端"
+      ],
+      "relevance_score": 7,
+      "reason": "对本地部署 LLM 的开发者评估不同上下文长度下的推理性能有直接帮助，覆盖引擎广泛且含可视化；但属于基准测试工具，不改变技术格局，且部分后端依赖特定硬件或外部服务。",
+      "suggested_tags": [
+        "llm",
+        "benchmarking",
+        "ollama",
+        "inference",
+        "apple-silicon"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 8.1,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/AarambhDevHub/aarambh-studio",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 8,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要未提及项目已声明终止（无 v5 路线图）这一重要状态，可能误导读者预期。"
+          },
+          {
+            "field": "evidence",
+            "note": "README 摘录在 Phase 44 处截断，多节点数据并行等后续能力细节不完整。"
+          }
+        ],
+        "overall_comment": "纯 Rust/Candle 从零实现 LLM 的完整工程栈，架构与链路描述具体；但无预训练权重、未发布 crate 且项目已声明终止，直接复用价值有限。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 8.3,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/bethington/ghidra-mcp",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要未说明依赖 Ghidra 12.2 与 Java 25 的版本约束，也未提及需同时安装扩展与桥接两个组件。"
+          }
+        ],
+        "overall_comment": "Ghidra MCP 集成工具覆盖广，含 P-code 仿真与调试器集成，对 AI 辅助逆向工程有明确实用价值；依赖特定 Ghidra/Java 版本且尚无原生 MCP 服务器。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 5.1,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/ngophatneknha/ai-engineering-hub",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 3,
+          "relevance": 7,
+          "originality": 3,
+          "formatting": 5
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要基本复述仓库自述，未体现任何可验证的具体内容或特色。"
+          },
+          {
+            "field": "evidence",
+            "note": "README 摘录为越南语且未展示具体教程或代码示例，技术细节无法核实。"
+          },
+          {
+            "field": "formatting",
+            "note": "无 topics 标签，受众与内容组织信息不足。"
+          }
+        ],
+        "overall_comment": "个人学习资料汇总，主题相关但证据仅显示自述性描述，缺少具体教程深度、代码质量或独特贡献的可验证信息。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 7.7,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/StudioPlatforms/aistupidmeter-web",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要未强调测试任务私有、仅前端源码这一限制，读者可能高估可复现性。"
+          },
+          {
+            "field": "evidence",
+            "note": "README 摘录在 Watchl 处截断，Smart Router 与提供商状态页细节不完整。"
+          }
+        ],
+        "overall_comment": "持续 LLM 基准与漂移检测方法论较严谨（执行评分、标准误、Page-Hinkley 变点检测），但仓库仅为前端源码，测试任务私有，无法复现基准。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.05,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/agent-infra/sandbox",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "evidence",
+            "note": "README 摘录中多处链接与说明被截断，安全隔离机制与资源开销无具体数据支持。"
+          },
+          {
+            "field": "summary",
+            "note": "摘要未提及云部署端口隔离等安全相关建议。"
+          }
+        ],
+        "overall_comment": "单容器集成浏览器、Shell、文件、MCP 与 VSCode Server，对 Agent 执行环境搭建有直接帮助；但属工具集成，缺少性能与安全基准证据。"
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": 7.9,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/Anton2025-11-06/DRAGON-AI",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要未提及桌面端双模与 MCP 认证等特色，可更完整"
+          },
+          {
+            "field": "formatting",
+            "note": "tags 为空，建议补充 ai-agent、rag、workflow、mcp 等标签"
+          }
+        ],
+        "overall_comment": "企业级 AI 中台，功能覆盖模型网关、RAG、工作流、沙箱智能体与 ACL 治理，技术细节丰富；但功能范围广，成熟度与生产可用性缺乏证据。"
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": 6.1,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/arashsajjadi/ai-powered-video-analyzer",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 6,
+          "relevance": 6,
+          "originality": 4,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要称目标检测为 YOLO，但 README 显示主后端为 VisionServeX D-FINE，存在不一致"
+          },
+          {
+            "field": "technical_depth",
+            "note": "缺少流水线性能、模型版本与输出格式等具体细节"
+          }
+        ],
+        "overall_comment": "本地离线多模态视频分析流水线，隐私导向明确；但主要是成熟模型的编排封装，创新性有限。"
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": 7.4,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/Q00/ouroboros",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "分阶段评估与预算化演进循环仅有概念描述，缺少具体机制细节"
+          },
+          {
+            "field": "formatting",
+            "note": "tags 为空，建议补充 ai-agent、mcp、spec-driven-development 等标签"
+          }
+        ],
+        "overall_comment": "规格优先的 AI 编码代理框架，访谈澄清、验收标准与结果校验思路清晰，适配多种运行时；实际效果与成熟度待验证。"
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": 5.3,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/Mintplex-Labs/anythingllm-embed",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 4,
+          "relevance": 6,
+          "originality": 3,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据仅描述嵌入方式与会话安全，缺少实现细节与技术深度"
+          },
+          {
+            "field": "originality",
+            "note": "属于主项目子模块且官方已提供预构建版本，特色有限"
+          }
+        ],
+        "overall_comment": "AnythingLLM 的嵌入式聊天组件子模块，对平台用户部署客服聊天有帮助，但独立技术价值有限。"
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": 6.95,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/ivanfioravanti/llm_context_benchmarks",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 7,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "缺少具体测试结果、指标定义与硬件配置等细节"
+          },
+          {
+            "field": "formatting",
+            "note": "tags 为空，建议补充 llm、benchmarking、ollama 等标签"
+          }
+        ],
+        "overall_comment": "覆盖多种推理引擎的上下文长度基准测试工具，测量预填充与生成吞吐并提供可视化，对本地部署评估有实用价值。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 10,
+      "total_count": 10,
+      "passed_count": 6
+    }
+  },
+  "errors": []
+}

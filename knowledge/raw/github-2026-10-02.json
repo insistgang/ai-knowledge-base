@@ -1,0 +1,199 @@
+{
+  "source": "github",
+  "collected_at": "2026-10-02T00:00:00Z",
+  "items": [
+    {
+      "name": "punnerud/Local_Knowledge_Graph",
+      "url": "https://github.com/punnerud/Local_Knowledge_Graph",
+      "summary": "",
+      "stars": 590,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Local Knowledge Graph\nA local model reasons step by step, and the reasoning becomes a knowledge graph that is\nused, not just drawn . Everything runs on your machine.\nRun it\nOpen . It talks to a local model through\nOllama and will tell you what is missing and the one command that\nfixes it. The model matters more than anything else — measured, qwen3:4b-instruct-2507\nanswers 82.5% of the arithmetic battery against llama3.2:3b 's 40%:\nHarder questions: mode=explore answers each sub-question with its own run; mode=settle\nfinishes only when two independent runs agree. Any run can be taken as RDF:\nMore\nHow it works, and what the graph is for the load-bearing measurements, the modules, the strongest-path search\nModes, jobs and RDF reason / explore / settle, the vote, the probes, the vocabulary\nModels and configuration choosing models, every environment variable, troubleshooting\nEmbeddings from inside a model reading a chosen layer instead of an embedding endpoint\nDevelopment tests, the battery, and the gate that checks this documentation against measured data\nLicence\nThe mpedb License 1.0 — the same licence as\nmpedb and MPEqs,\nbyte for byte.\nFree of charge for every person and every organi"
+    },
+    {
+      "name": "littlewwwhite/KnowledgeGraph-based-on-Raw-text-A27",
+      "url": "https://github.com/littlewwwhite/KnowledgeGraph-based-on-Raw-text-A27",
+      "summary": "基于大模型+知识图谱的知识库问答",
+      "stars": 588,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "🧠 ChatKG - Knowledge Graph-based LLM Dialog System\n基于知识图谱和知识库的大模型对话系统\nCombining Knowledge Graph Construction, Graph Completion, and ChatGLM for Intelligent Q&A\n功能特点 • 快速开始 • 系统架构 • 常见问题 • 配置说明\n📺 Demo 展示\n💬 智能对话界面\n🔗 知识图谱可视化\n✨ 功能特点\n🎯 核心功能\n智能问答 - 基于 ChatGLM-6B 的多轮对话\n知识检索 - 结合知识图谱的精准信息检索\n图谱可视化 - 交互式知识图谱展示\n实体关联 - 自动展示相关实体和上下文\n🛠️ 技术特性\nUIE 抽取 - PaddleNLP 通用信息抽取\nSPN4RE - 关系三元组联合抽取模型\n图谱补全 - 迭代式知识图谱扩展\n流式输出 - 实时响应的对话体验\n🏗️ 系统架构\n整体流程\n项目包含 5 个核心模块 ：数据预处理 → 图谱构建 → 图谱补全 → 对话模型 → 网页呈现\n1️⃣ 数据预处理\n将原始文本数据进行清洗、分句、标准化处理，为后续的信息抽取做准备。\n2️⃣ 种子图谱构建\n利用 PaddleNLP UIE 模型和 ChatGPT 定义的关系 Schema 构建初始知识图谱。\n3️⃣ 图谱补全迭代\n通过 SPN4RE 模型对种子图谱进行迭代补全，逐步扩展知识覆盖范围。\n4️⃣ 对话服务\n基于 ChatGLM-6B 构建问答服务，结合知识图谱实现精准检索与智能回答。\n5️⃣ 前端界面\n使用 Vue 3 + ECharts 构建现代化的交互界面，支持对话与图谱可视化。\n🚀 快速开始\n环境要求\n组件 版本要求 说明\nPython 3.8+ 推荐 3.8.16\nPyTorch 1.10+ 需支持 CUDA\nPaddlePaddle 2.4+ GPU 版本\nNode.js 16+ 前端构建\nGPU NVIDIA 3090 推荐双卡，显存 24GB+\n1. 克隆项目\n2. 安装后端依赖\n⚠️ 重要 : 请严格按照以下顺序安装依赖，避免版本冲突\n3. 配置环境变量\n必须配置的项目：\n4. 准备数据\n5. 构建知识图谱\n6. 准备对话服务数据\n💡 说明 : iter vN.json 是最终迭代版本的知识图谱文件，N 为迭代次数\n7. 启动后端服务\n8. 启动前端界面\n❓ 常见问题\nQ1: 依赖包版本冲突怎么办？\n问题 : 安装依赖时出现版本冲突错误\n解决方案 :\nQ2: inference.pdmodel 文件缺失？\n问题 : 启动 server 时提示 inference.pdmodel 文件不存在\n解决方案 :\nQ3: knowledge graph.json 如何转换为 data.json？\n问题 : 不"
+    },
+    {
+      "name": "caura-ai/caura",
+      "url": "https://github.com/caura-ai/caura",
+      "summary": "Caura (formerly MemClaw) — governed shared memory for AI agent fleets. Multi-agent, multi-tenant, MCP-native. Trust tiers, keystone policies, audit trails, knowledge graph, self-improving retrieval. Apache 2.0.",
+      "stars": 587,
+      "language": "Python",
+      "topics": [
+        "agent-memory",
+        "agentic-ai",
+        "ai-agents",
+        "ai-infrastructure",
+        "claude",
+        "fastapi",
+        "knowledge-graph",
+        "llm-memory",
+        "mcp",
+        "mcp-server",
+        "memory-management",
+        "multi-agent-systems",
+        "openai",
+        "pgvector",
+        "rag"
+      ],
+      "readme_excerpt": "Caura &mdash; Shared governed memory for AI agents\nFleet memory for AI agents &mdash; governed, shared, self-improving.\nMemClaw is now Caura &mdash; same product, one name.\nExisting memclaw tool calls and supported MEMCLAW environment aliases continue to work; use caura names and current Caura URLs for new configuration. The PyPI name memclaw-client is kept only as a redirect shell (0.5.1) that installs caura-client ; it provides no memclaw client import and no MemClaw class. The npm package @caura/memclaw-client was never published.\nQuick Start &middot;\nFeatures &middot;\nFleet Memory Guide &middot;\nPerformance &middot;\nMCP &middot;\nAPI Reference &middot;\nPlugin Docs &middot;\nContributing &middot;\n<a href=\"\nCaura (formerly MemClaw) — the shared governed memory layer for AI agent fleets\nCaura — formerly MemClaw — is open-source memory for multi-tenant, multi-agent AI fleets. Your agents store what they learn, find what the fleet knows, and get smarter with every interaction — learning from each other instead of repeating mistakes.\nAgents write plain text. Caura turns it into searchable, governed, self-improving memory.\nOne loop, three pillars: write, recall, compound — every interac"
+    },
+    {
+      "name": "catlog22/maestro-flow",
+      "url": "https://github.com/catlog22/maestro-flow",
+      "summary": "Intent-driven workflow orchestration for multi-agent AI development — adaptive lifecycle engine, self-reinforcing knowledge graph, and visual dashboard for Claude Code, Gemini, Codex & more",
+      "stars": 586,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "cli",
+        "codex",
+        "gemini",
+        "knowledge-graph",
+        "mcp",
+        "multi-agent",
+        "typescript",
+        "workflow-orchestration"
+      ],
+      "readme_excerpt": "Maestro-Flow\n意图驱动的多智能体工作流编排框架\n说出你要做什么，Maestro 自动规划、调度、执行、验证。\n简体中文&nbsp;&nbsp; &nbsp;&nbsp;English\n大多数 AI 编程工具只能让一个 Agent 做一件事。\nMaestro-Flow 让 多个 Agent 协同完成从头脑风暴到部署上线的全流程 — 自适应决策引擎根据实际结果动态调整策略，知识图谱将每次执行的经验自动积累到下一次。\n核心能力\n自适应编排 — Ralph v2 引擎读取项目状态，将自然语言意图分类到 40+ 种命令链，在关键节点根据实际执行结果动态决策：继续、回退、还是插入修复循环。不写 YAML，不配置管线。\n跨后端调度 — 同一工作流中混用 Claude、Codex、Gemini、Qwen、OpenCode、Grok，四种编排模式按需组合：Delegate（异步委派）、Team（角色协作）、Wave（依赖并行）、Swarm（蚁群探索）。\n知识自增强 — Agent 执行中发现的模式、陷阱、决策，自动持久化为 Spec 和 Knowhow。Hook 系统将相关知识注入后续 Agent 的提示词 — 项目越用越聪明。\n长周期自校正 — Odyssey 系列命令运行数小时级的自主循环，每个检查点自适应调整策略，直到满足验收标准。\n安装\n需要 Node.js ≥ 22.19 和至少一个宿主 CLI：Claude Code（默认）和/或 Grok Build。多 Agent 工作流还可选装 Codex CLI、agy CLI。\nGrok 一等适配：先装官方 maestro-flow@0.5.82 ，再在 仓库根 跑 .\\install.ps1 / ./install.sh （可用 --path ）。项目指令落到 .grok/rules/maestro.md ；旧 .grok/AGENTS.md 里的 Maestro 段会在重装时剥离。官方版本不一致会失败，不会自动降级。补丁已叠、只缺项目资产时，再跑一次同一脚本即可。项目级 MCP / hooks 需在该目录信任 Grok 文件夹（交互确认或 /hooks-trust ）；用户级 maestro-tools 不依赖信任。详见仓库根 INSTALL.md 。产品安装细节见 安装指南。\n装完命令只教 v3： maestro session open → maestro run next → maestro run complete --advance → maestro session complete 。\n快速上手\nRalph — 闭环策略层\n主入口。说出目标，Ralph 自动判断开发阶段、构建命令链、在 decision 节点动态调整：\n核心管线\n三种质量模式控制管线深度：\n模式 管线 适用场景\nfull v"
+    },
+    {
+      "name": "MazzaWill/neo4j-python-pandas-py2neo-v3",
+      "url": "https://github.com/MazzaWill/neo4j-python-pandas-py2neo-v3",
+      "summary": "Excel-to-Neo4j knowledge graph examples: legacy py2neo v3 plus modern Neo4j GraphRAG/vector search.",
+      "stars": 580,
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "codex-skill",
+        "excel",
+        "graphrag",
+        "knowledge-graph",
+        "neo4j",
+        "pandas",
+        "py2neo",
+        "python"
+      ],
+      "readme_excerpt": "Excel to Neo4j Knowledge Graph\nEnglish Simplified Chinese\nExcel-to-Neo4j examples for building knowledge graphs: a legacy py2neo v3 path for the original educational project, plus a modern Neo4j GraphRAG/vector-search path for current applications.\nLegacy repository slug: neo4j-python-pandas-py2neo-v3 .\nMaintenance Status\nThis project is maintained again as of 2026-06. The current goal is to keep the original py2neo v3 / Neo4j 3.x example usable for learners, notebooks, and legacy projects while adding a current Neo4j driver, vector index, and GraphRAG example.\nThis repository is intentionally maintained as a legacy educational example. Modern Python, pandas, Neo4j, and py2neo versions may require code changes; modernization work is tracked separately so the legacy baseline remains clear.\nWhat This Project Does\nReads invoice-style Excel data with pandas.\nExtracts node data and relationship data from the spreadsheet.\nCreates Neo4j nodes and relationships through py2neo v3.\nConverts Neo4j graph data into matrices for downstream machine learning experiments.\nModern Neo4j Example\nThe repository now includes a modern, additive example at examples/modern invoice graphrag/ .\nIt keeps the"
+    },
+    {
+      "name": "Lumen-Labs/brainapi2",
+      "url": "https://github.com/Lumen-Labs/brainapi2",
+      "summary": "BrainAPI is a knowledge graph–powered AI memory layer that transforms unstructured data into structured knowledge, enabling intelligent search, recommendations, and contextual memory for AI agents and applications.",
+      "stars": 566,
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "ai-memory",
+        "knowledge-graph",
+        "knowledge-management",
+        "knowledge-representation",
+        "reccomendation-system"
+      ],
+      "readme_excerpt": "🧠 BrainAPI\nTurn raw text into a living knowledge graph — automatically.\nYou send text. A swarm of agents reads it, takes notes, and draws the graph for you.\nThen you ask questions and get answers backed by a traceable path — not a similarity guess.\n•\nQuickstart •\nWhat it is •\nWhat's new in v3 •\nHow it works •\nUse cases •\n<a href=\"\n📖 What is BrainAPI?\nBrainAPI reads your text and builds a knowledge graph out of it — by itself.\nYou feed it documents, notes, messages or events. Behind the scenes a group of AI agents reads everything, understands what happened, writes down the facts, and connects them into a queryable graph. You then ask questions in plain language and get answers grounded in the actual connections it found.\nThe trick is that BrainAPI is event-centric . Instead of just storing \"A is related to B,\" it captures who did what, to whom, when, and in what context . That's what lets it answer multi-step questions and always show you the path it used to get there.\nFeed it one sentence:\nAsk something it was never explicitly told:\nThat trace is the difference. Not a nearest-neighbour guess — a reasoned, walkable path through a graph it built for you.\n▶ Watch the full demo →\n✨ Wh"
+    },
+    {
+      "name": "liliang-cn/cortexdb",
+      "url": "https://github.com/liliang-cn/cortexdb",
+      "summary": "Local-first AI agent memory with a knowledge graph, ontology constraints, and traceable reasoning—all in one SQLite file.",
+      "stars": 559,
+      "language": "Go",
+      "topics": [
+        "agent-memory",
+        "ai-memory",
+        "claude-code",
+        "codex",
+        "embeddings",
+        "full-text-search",
+        "go",
+        "golang",
+        "graphrag",
+        "hindsight",
+        "knowledge-graph",
+        "llm",
+        "mcp",
+        "rag",
+        "rdf",
+        "sparql",
+        "sqlite",
+        "vector-database",
+        "vector-search"
+      ],
+      "readme_excerpt": "CortexDB\nMemory your coding agents share. Tell Claude Code something once, and Codex, your other machines and next week's session already know it.\nInstall\nClaude Code:\nCodex:\nIn Codex CLI, /statusline → CortexDB shows the connected endpoint, recall counts, latency, saves and capture state in the footer (reads local hook events only).\nAntigravity ( agy ), from a clone of this repo:\nIts SessionStart and PreInvocation hooks print a one-line inline notice with the CortexDB address, counts and latency ( CORTEXDB AGY HOOK NOTICE=0 disables it).\nGrok Build:\nCursor loads the same plugin from .cursor-plugin/plugin.json . Its hooks inject project memory at session start, add file memory after a read, and capture the session when it ends. Pi, OpenClaw and Hermes have their own adapters under plugins/pi-cortexdb , plugins/openclaw-cortexdb-memory and plugins/hermes-cortexdb-memory .\nGo:\nCLI, MCP server, and gRPC server binaries ( cortexdb , cortexdb-mcp-stdio , cortexdb-grpc ):\nAlso for DeepSeek Harness, Obsidian, and Rust, Python and Node clients ( cortexdb-client ).\nWhat you get\nAgents remember, and notice stale code. Preferences, decisions and project facts are captured as you work and reca"
+    },
+    {
+      "name": "hhy-huang/HiRAG",
+      "url": "https://github.com/hhy-huang/HiRAG",
+      "summary": "[EMNLP'25 findings] An easy-to-use Graph RAG system using hierarchical knowledge. ",
+      "stars": 553,
+      "language": "Python",
+      "topics": [
+        "clustering",
+        "graphrag",
+        "large-language-models",
+        "nlp",
+        "rag",
+        "retrieval-augmented-generation"
+      ],
+      "readme_excerpt": "🤗 HiRAG: Retrieval-Augmented Generation with Hierarchical Knowledge\nThis is the repo for the paper HiRAG: Retrieval-Augmented Generation with Hierarchical Knowledge.\nAccepted to EMNLP 2025 Findings!🎉\nRe-indexing the knowledge base is too costly🤯? Want to refine your knowledge base at test time? See our new work DeepRefine !\nModel Pipeline\nInstall\nQuick Start\nYou can just utilize the following code to perform a query with HiRAG.\nOr if you want to employ HiRAG with DeepSeek, ChatGLM, or other third-party retrieval api, here are the examples in ./hi Search deepseek.py , ./hi Search glm.py , and ./hi Search openai.py . The API keys and the LLM configurations can be set at ./config.yaml .\nEvaluation\nWe take the procedure in Mix dataset as an example.\n1. Extract context from original QA datasets.\n2. Insert context to Graph Database.\nNote that the script insert context deepseek.py is for the setting of generation with DeepSeek-v3 api, you can replace that with insert context openai.py or insert context glm.py .\n3. Test with different versions of HiRAG.\nNote that the dataset mix can be replaced to any other datasets in Hugging Face link. And the script test deepseek.py is for the setting o"
+    },
+    {
+      "name": "automataIA/graphrag-rs",
+      "url": "https://github.com/automataIA/graphrag-rs",
+      "summary": "GraphRAG-rs is a high-performance, state-of-the-art Rust implementation of GraphRAG (Graph-based Retrieval Augmented Generation) that builds knowledge graphs from documents and enables natural language querying with configurable entity extraction and local LLM integration",
+      "stars": 548,
+      "language": "Rust",
+      "topics": [
+        "ai",
+        "embeddings",
+        "entity-extraction",
+        "graphrag",
+        "knowledge-graph",
+        "llama-cpp",
+        "llm",
+        "nlp",
+        "ollama-api",
+        "retrieval-augmented-generation",
+        "rust",
+        "rust-crate",
+        "semantic-search",
+        "vector-search"
+      ],
+      "readme_excerpt": "GraphRAG-rs\nGraphRAG-rs is a Rust toolkit for retrieving evidence and answering questions over documents. Use it as a CLI, a Rust library, or a local REST service.\nPure RAG retrieves passages directly from text or vector indexes. The Rust library exposes BM25, and the CLI's evidence command supports BM25 and BM25 + dense retrieval over prepared passages.\nHybrid GraphRAG combines passage retrieval with entity and relationship context.\nThe default CLI workflow runs on UTF-8 text with local hash embeddings and rule-based extraction. It returns excerpts offline. Enable an LLM, such as a local llama.cpp server, for model-generated answers.\nQuick start\nRun from a checkout with Rust 1.89 or newer. These commands index a sample document and reopen the saved workspace in a separate process.\nThe retrieved excerpt names Maria Rossi. To use your own documents, pass a UTF-8 text or Markdown file. Extract text from a PDF before using this path. See the CLI guide for configuration and the graph-free evidence workflow.\nTools and algorithms across the seven layers\nLayer Standard pipeline Additional options and entry points\n1. Ingest UTF-8 text and Markdown as text REST JSON, Rust Document and pre-c"
+    },
+    {
+      "name": "LeDat98/NexusRAG",
+      "url": "https://github.com/LeDat98/NexusRAG",
+      "summary": "Hybrid RAG system combining vector search, knowledge graph (LightRAG), and cross-encoder reranking — with Docling document parsing, visual intelligence (image/table captioning), agentic streaming chat, and inline citations. Powered by Gemini or local Ollama models.",
+      "stars": 542,
+      "language": "Python",
+      "topics": [
+        "chromadb",
+        "citation",
+        "docling",
+        "document-parsing",
+        "fastapi",
+        "gemini",
+        "knowledge-base",
+        "knowledge-graph",
+        "lightrag",
+        "ollama",
+        "rag",
+        "react",
+        "reranking",
+        "retrieval-augmented-generation",
+        "streaming",
+        "vector-search"
+      ],
+      "readme_excerpt": "NexusRAG\nYour documents, an AI analyst, and answers you can verify.\nUpload reports, spreadsheets, e-mails and recordings. Ask a question or commission a research brief. Get a cited answer, with charts computed from your data, in seconds.\nNexusRAG combines hybrid retrieval (vectors + BM25 + reranking), a knowledge graph and Claude-Code-style file search with an agent that reads, calculates and writes. Strong models (Claude Sonnet 5.5, Opus 5.5, Fable) can orchestrate multi-agent Deep Research runs. Gemini and local Ollama models are supported too.\nNew in v2: a redesigned workspace with many chats, follow-up questions your documents can answer, saved prompts and ⌘K , reusable skills , connected tools (MCP) with approvals, an organisation marketplace , and costs you can see: a usage line under every answer, budgets with alerts, a context meter and a notification centre.\nDemo · What's new · Features · Quick Start · Deep Dive · Evaluation · API\nSee it in action\n▶ Watch the full 3½-minute demo (MP4) . Real run of the v2 interface, light mode, Claude Sonnet 5.5 for every step, recorded again in December 2026. No edits except time-lapse while the model works.\nOne workspace holds an annual"
+    }
+  ]
+}

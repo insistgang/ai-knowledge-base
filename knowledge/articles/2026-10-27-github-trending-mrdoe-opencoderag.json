@@ -1,0 +1,33 @@
+{
+  "id": "github-20261027-mrdoe-opencoderag",
+  "title": "MrDoe/OpenCodeRAG: OpenCodeRAG 是面向 AI 编码代理的本地优先 RAG 工具包，提供语义代码搜索、持久记忆、知识库、本地决策模",
+  "source": "github-trending",
+  "source_url": "https://github.com/MrDoe/OpenCodeRAG",
+  "collected_at": "2026-10-27T00:00:00Z",
+  "summary": "OpenCodeRAG 是面向 AI 编码代理的本地优先 RAG 工具包，提供语义代码搜索、持久记忆、知识库、本地决策模型、Shell 命令防护和图像描述，并通过 MCP 与 OpenCode 等工具集成。",
+  "analysis": {
+    "tech_highlights": [
+      "本地托管嵌入模型，支持语义代码检索与混合搜索",
+      "通过 MCP 与 OpenCode 等 AI 工具集成，并提供 CLI",
+      "向量化持久记忆，可跨会话自动注入上下文",
+      "本地小型决策模型用于分类与路由，Shell 命令执行前进行风险防护",
+      "本地视觉模型为不支持多模态的 LLM 生成图像描述"
+    ],
+    "relevance_score": 7,
+    "reason": "项目针对 AI 编码代理的检索、记忆、决策与安全痛点提供一体化本地方案，对开发者有直接实用价值；但成熟度、性能与生态采用情况无法从给定信息核实，暂未达到改变格局的级别。",
+    "risks": []
+  },
+  "tags": [
+    "rag",
+    "code-search",
+    "mcp",
+    "local-first",
+    "ai-coding-agent",
+    "typescript"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

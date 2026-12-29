@@ -1,0 +1,130 @@
+{
+  "source": "github",
+  "collected_at": "2026-10-28T00:00:00Z",
+  "items": [
+    {
+      "name": "noahfarr/rlx",
+      "url": "https://github.com/noahfarr/rlx",
+      "summary": "A reinforcement learning framework based on MLX.",
+      "stars": 268,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "🦾 RLX\nReinforcement learning that runs end-to-end on MLX, Apple's array framework.\nSingle-file, CleanRL-style algorithms and vectorized environments that live entirely on device: over a million environment steps per second on Apple silicon.\nWhy RLX\nOn-device, end-to-end. Environments, buffers, and the learner all run on the GPU, with no host round-trips between steps.\nFused updates. Every update step is wrapped in mx.compile , fusing the training graph for maximum throughput.\nFast. The bundled MLX-native environments reach well over a million environment steps per second on Apple silicon.\nReadable. Each algorithm is a single, self-contained, CleanRL-style file you can read top to bottom.\nPortable. The correct MLX backend (Metal on Apple silicon, CUDA on Linux) is selected automatically.\nAlgorithms\nAlgorithm File Action space\nDQN rlx/algorithms/dqn.py discrete\nREINFORCE rlx/algorithms/reinforce.py discrete\nA2C rlx/algorithms/a2c.py discrete\nPPO rlx/algorithms/ppo.py discrete & continuous\nSAC rlx/algorithms/sac.py continuous\nTD3 rlx/algorithms/td3.py continuous\nEnvironments\nEvery environment is MLX-native and vectorized, so resets, steps, and the learner all run on device. Classic-co"
+    },
+    {
+      "name": "Zhiyuan-Zeng/RLVE",
+      "url": "https://github.com/Zhiyuan-Zeng/RLVE",
+      "summary": "[ICML 2026] RLVE: Scaling Up Reinforcement Learning for Language Models with Adaptive Verifiable Environments",
+      "stars": 268,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "RLVE: Scaling Up Reinforcement Learning for Language Models with Adaptive Verifiable Environments\nZhiyuan Zeng , Hamish Ivison , Yiping Wang , Lifan Yuan , Shuyue Stella Li, Zhuorui Ye, Siting Li, Jacqueline He, Runlong Zhou, Tong Chen, Chenyang Zhao, Yulia Tsvetkov, Simon Shaolei Du, Natasha Jaques, Hao Peng, Pang Wei Koh, Hannaneh Hajishirzi\n🔗 Resources\n📄 Paper\n💾 Code & Data\n🤗 Models\nIf you find our work useful, please consider citing:\nBug Reports & Questions\nIf you have any questions about the code or the paper, feel free to contact Zhiyuan Zeng ( zhiyuan1zeng@gmail.com or zyzeng@cs.washington.edu ).\nIf you encounter any issues while using the code or want to report a bug, please open an issue. When reporting a problem, provide detailed information so we can assist you more effectively.\nSetup\nOur environment setup is the same as the setup of the official slime framework. We use Docker:\nAfter entering the Docker container, please follow these steps to clone the repository and install it:\nUsage of Verifiable Environments in RLVE-Gym\nEach environment has an identifier, which you can find here. We take the following example:\nEach environment has two classes - one for the environment"
+    },
+    {
+      "name": "silverwingsbot/EasyCarla-RL",
+      "url": "https://github.com/silverwingsbot/EasyCarla-RL",
+      "summary": "A simple and easy-to-use autonomous driving environment for reinforcement learning, based on the CARLA simulator.",
+      "stars": 268,
+      "language": "Python",
+      "topics": [
+        "autonomous-driving",
+        "autonomous-vehicles",
+        "carla",
+        "carla-simulator",
+        "decision-making",
+        "gym",
+        "offline-reinforcement-learning",
+        "reinforcement-learning",
+        "rl",
+        "self-driving"
+      ],
+      "readme_excerpt": "🚀 HDF5 Data Collection and Cleaning Script Released!\nEasyCarla-RL: A lightweight and beginner-friendly OpenAI Gym environment built on the CARLA simulator\nOverview\nEasyCarla-RL provides a lightweight and easy-to-use Gym-compatible interface for the CARLA simulator, specifically tailored for reinforcement learning (RL) applications. It integrates essential observation components such as LiDAR scans, ego vehicle states, nearby vehicle information, and waypoints. The environment supports safety-aware learning with reward and cost signals, visualization of waypoints, and customizable parameters including traffic settings, number of vehicles, and sensor range. EasyCarla-RL is designed to help both researchers and beginners efficiently train and evaluate RL agents without heavy engineering overhead.\nInstallation\nClone the repository:\nInstall the required dependencies:\nInstall EasyCarla-RL as a local Python package:\nMake sure you have a running CARLA simulator server compatible with your environment.\nFor detailed installation instructions, please refer to the official CARLA docs\nQuick Start\nRun a simple demo to interact with the environment:\nThis script demonstrates how to:\nCreate and res"
+    },
+    {
+      "name": "Algorineko/AgenticArXiv-RL",
+      "url": "https://github.com/Algorineko/AgenticArXiv-RL",
+      "summary": "Staged SFT→DPO→GRPO/OPD reinforcement learning pipeline for training a ReAct tool-use agent on arXiv paper retrieval tasks, with a deterministic snapshot-replay environment.",
+      "stars": 268,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "🇨🇳 中文 🇬🇧 English 🇪🇸 Español 🇯🇵 日本語\nAgenticArXiv-RL — Agentic RL 训练环境\n基于 ReAct Agent + arXiv 工具的 Agentic RL 训练环境\n支持 SFT/DPO/GRPO/OPD 训练路径与可验证奖励（RLVR），用于研究 LLM Agent 强化学习。\n终极目标： 端侧部署的轻量多模态论文助手 ——从检索、下载、翻译到总结、识图的端到端论文阅读模型。\n雷达图数据与口径：Qwen3-VL-8B 的 SFT / DPO / GRPO，81 任务评测；五轴均越高越好，假结束率取 1 − rate 。\n🎯 项目定位\n将 arXiv 论文检索/下载/翻译/解读任务改造为 可训练的强化学习环境 ，专注于：\n1. Verifiable Reward ：基于规则化奖励（工具调用准确度、任务完成度、解析错误等），无需人类标注\n2. 渐进式训练 ：SFT → DPO → GRPO（另提供 OPD on-policy 蒸馏路线；PPO 在当前依赖下不可用）\n3. 轻量级工程 ：纯 Python + JSONL 存储，无数据库、无前端，专注离线训练\n非目标 ：生产级 arXiv 应用与实时翻译服务。 AgenticArxivWeb/ 保留在本仓库，将改造为 RSI 环境协同进化的沙盒载体（见 Roadmap P3）；历史原版见 AgenticArXiv。环境改造的完整设计文档见 docs/rl building.md。\n可选 Jev 工具路由实验\n默认关闭的判别式 next-tool router（ TOOL ROUTER=jev ）：在小样本结构验证中 strict success 40%→60%、本地 Qwen token −74%，不接入 GRPO 训练。\n展开：Jev 路由机制、回退策略与实验详情\n普通 ReAct 推理支持默认关闭的 Jev next-tool router：Jev 选择下一步工具，guided 模式\n用确定性解析器处理显式参数，含糊参数仍交给策略模型，环境继续执行工具。默认\nTOOL ROUTER=policy 完全保留原行为；显式设为 jev 后，低置信度、API 故障或参数\n验证失败都会回退原策略路径。该功能不接入 GRPO 训练。配置、baseline、81 条\nrouting-only pilot、限制与复现方式见\nJEV ROUTER.md，可复制的开关/API 配置见\njev config.example.env。另有无需 GPU/网络的 project-interface\nsmoke，验证 policy/Jev 两条路径可经过同一 ReAct、环境和 benchmark 接口互换。真实\nGRPO Qwen 的 mixed 10-task、repeat=3"
+    },
+    {
+      "name": "RLGym/rlgym",
+      "url": "https://github.com/RLGym/rlgym",
+      "summary": "A Gym-like environment for Reinforcement Learning in Rocket League",
+      "stars": 265,
+      "language": "Python",
+      "topics": [
+        "gym-environment",
+        "hacktoberfest",
+        "reinforcement-learning",
+        "rocket-league"
+      ],
+      "readme_excerpt": "The Rocket League Gym\nThis is a python API that can be used to treat the game Rocket League as though it were a\nGym-style environment for Reinforcement Learning projects.\nInstallation\nInstall the library via pip:\nTesting everything works\nRLGym is now installed! simply run example.py from our repo to ensure everything works.\nDependency Management\nDO NOT specify this package as a dependency, this is an installation only package.\nYou should depend directly on the package you're consuming and its corresponding extras, e.g.\nrlgym-rocket-league[sim] , rlgym-api or whichever of our libraries your project is using.\nUsage\nFor tutorials and documentation, please visit our Wiki.\nWe also provide the base RLGym API in its own standalone package with no dependencies."
+    },
+    {
+      "name": "zhengkid/Parallel-R1",
+      "url": "https://github.com/zhengkid/Parallel-R1",
+      "summary": "The offical repo for \"Parallel-R1: Towards Parallel Thinking via Reinforcement Learning\"",
+      "stars": 264,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Parallel-R1\nThe official repository for \" Parallel-R1: Towards Parallel Thinking via Reinforcement Learning \".\nUpdates\n2026-1-26 : 🎉Parallel-R1 was accepted at ICLR2026.\n2025-10-15 : 🎉Parallel-R1 was accepted at Neurips 2025 Efficient Reasoning workshop (Spotlight).\n2025-10-05 : Released Training/Evaluation code; Released Qwen3-4B-Base with adding special tokens with special tokens, along with the Parallel-Unseen (S2) 200-step checkpoint to support reproduction of mid-training experiments.\n2025-09-11 : The cold-start dataset, Parallel-GSM8K, is now available on Hugging Face. (Stay tuned for training/evaluation codes)\n2025-09-10 : We have released our paper, \"Parallel-R1: Towards Parallel Thinking via Reinforcement Learning\".\nAbout\nThis project introduces Parallel-R1 , a new reinforcement learning (RL) framework designed to teach large language models (LLMs) parallel thinking for complex, real-world reasoning tasks. Unlike existing methods that rely on supervised fine-tuning (SFT) over costly, synthetic data, our approach enables models to learn parallel behaviors through RL.\nKey Contributions\nA Novel RL Framework: We present the first RL framework to learn parallel thinking on gene"
+    },
+    {
+      "name": "ant-research/Drift",
+      "url": "https://github.com/ant-research/Drift",
+      "summary": "Drift: DLM Reinforcement Learning Training Framework",
+      "stars": 261,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Drift: D LM R e i n f orcement Learning T raining Framework\nDrift is an easy-to-use and extensible reinforcement learning framework for diffusion language models.\nFeatures\nMulti-model support — Compatible with LLaDA and Dream series models, with more diffusion LMs coming soon.\nFlexible masking strategies — Sequential masking, random masking, coupled random masking, and all masking, with configurable temperature-based sampling.\nAccelerated rollout — Block-wise parallel decoding with dynamic confidence thresholds for faster generation.\nDiverse RLVR tasks — Math, Code, Sudoku, and Countdown reward functions out of the box.\nInstallation\nData Format\nTo help you get started quickly, math and code datasets are already provided in the data/ directory.\nTraining data should be placed in the data/ directory as JSON files. The framework supports math ( MATH500 , GSM8K ), code ( MBPP , HumanEval ), and planning ( sudoku , countdown ) tasks, and is easily extensible to custom tasks.\nFor detailed field specifications and examples of each data type, see Data Format Specification.\nTraining\nTraining is launched via Accelerate with DeepSpeed ZeRO-3. Configuration is managed through YAML files in conf"
+    },
+    {
+      "name": "anakin87/llm-rl-environments-lil-course",
+      "url": "https://github.com/anakin87/llm-rl-environments-lil-course",
+      "summary": "🌱 A little course on Reinforcement Learning Environments for evaluating and training Language Models",
+      "stars": 253,
+      "language": "Python",
+      "topics": [
+        "course",
+        "grpo",
+        "language-models",
+        "llm",
+        "llm-agent",
+        "reinforcement-learning",
+        "reinforcement-learning-environments",
+        "rlvr",
+        "tic-tac-toe"
+      ],
+      "readme_excerpt": "LLM RL Environments Lil Course\nA little course on Reinforcement Learning Environments for evaluating and training Language Models.\nUnlike classic fine-tuning, RL environments let models explore and improve beyond what curated datasets can teach.\nIn this course, we'll build a Tic Tac Toe environment and use it to transform a Small Language Model\n( LiquidAI/LFM2-2.6B ) into a master player that beats gpt-5-mini .\n➡️ Start here: Chapter 1 - Agents, Environments, and LLMs\n🎥 Video walkthrough @ AI Engineer\n🤗🕹️ Play against Mr. Tic Tac Toe\nWho is this course for?\nAI Engineers : You are familiar with classic LLM fine-tuning techniques (Supervised Fine-Tuning) but have little to no experience with Reinforcement Learning.\nTraditional RL Practitioners : You know how RL works, but you want to learn how to apply it to Language Models.\nCurious Tinkerers : You keep hearing about \"reasoning models\" and RL post-training, and you want to see how it works under the hood.\nChapters\n➡️ Start here: Chapter 1 - Agents, Environments, and LLMs\n1. Agents, Environments, and LLMs: mapping Reinforcement Learning concepts to the LLM domain.\n2. Verifiers: an open-source library to build RL environments as softwa"
+    },
+    {
+      "name": "NTU-AI4X/ConceptSeg-R1",
+      "url": "https://github.com/NTU-AI4X/ConceptSeg-R1",
+      "summary": "Segment Any Concept via Meta-Reinforcement Learning",
+      "stars": 251,
+      "language": "Python",
+      "topics": [
+        "concept-segmentation",
+        "generalized-concept-segmentation",
+        "image-segmentation",
+        "image-segmentation-pytorch",
+        "object-segmentation",
+        "unified-concept-segmentation",
+        "unified-image-segmentation"
+      ],
+      "readme_excerpt": "ConceptSeg-R1\nConceptSeg-R1: Segment Any Concept via Meta-Reinforcement Learning\nIntroduction •\nGet Started •\nData •\nCheckpoints\n🎬 Short Video\n<a href=\"\n📰 News\nMay 2026 — arXiv paper released 🎉\n🗺️ Roadmap\nStatus Item\n✅ arXiv paper\n✅ Training code\n✅ Testing code\n✅ CI-CD-CR datasets\n✅ ConceptSeg-R1 (7B weights)\n⬜ Release larger MLLM weights, e.g., ConceptSeg-R1-32B，ConceptSeg-R1-72B\nIntroduction\n🌍 As segmentation in computer vision shifts from objects to concepts,\n🚀 ConceptSeg-R1 takes the first step toward segmenting any concept.\nKey Contributions\n🌳 From Objects to Concepts\nWe introduce a three-level concept hierarchy covering CI , CD , and CR concepts, pushing segmentation beyond category recognition.\n🔁 From Instance Solving to Rule Induction\nMeta-GRPO enables the model to infer transferable task rules from visual demonstrations and apply them deductively to unseen queries.\n🔗 Latent Concept Tokens for Frozen SAM 3\nWe map MLLM reasoning states into implicit concept tokens in the SAM 3 prompt space, enabling reasoning-aware segmentation without fine-tuning SAM 3.\n⚡ From Heavy Reasoning to Adaptive Inference\nThe Shortcut Router dynamically balances SAM 3 efficiency and reasoning depth"
+    },
+    {
+      "name": "hmty-CHEN/AlphaDefect-Public",
+      "url": "https://github.com/hmty-CHEN/AlphaDefect-Public",
+      "summary": "Reinforcement-learning agents for Slay the Spire 2 at Ascension 10: code, networks, seeds, per-seed results and records behind the AlphaDefect paper",
+      "stars": 250,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "AlphaDefect\nReinforcement-learning agents for Slay the Spire 2 at Ascension 10. For each of the six characters, one network makes every decision of a run, in combat and outside it. It is trained with PPO against the game's own rules, run headlessly, and can guide a decision-time search in the hardest fights.\nThis repository holds what the paper AlphaDefect: Expert-Level AI for Slay the Spire 2 (Chen, Yu, Komiyama and Huang, 2026; arXiv:2611.31076) reports on: the code, all trained networks, the seed lists, per-seed results, training logs, and the project's full working record.\nResults\nWin rates (%) at Ascension 10 in the headless engine, greedy play and with search, with the fresh-seed retests (paper, Tables 3 and 4). Search: rollout search over sampled worlds in the two Act-3 boss fights on v0.111.0 (called PIMC in the code and in file names); information-set tree search in all boss and elite fights on v0.113.1.\nCharacter Game Network Greedy Search Retest on fresh seeds (greedy / search)\nDefect v0.111.0 distilled (student e) 76.7 80.3 77.8 / – (its seeds had not been used for choices; greedy only)\nRegent v0.111.0 distilled (student e8) 74.1 77.2 74.9 / 80.5\nSilent v0.111.0 EMA, up"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "github-20261109-xcosmosbox-cairn",
+  "title": "xcosmosbox/Cairn: Cairn 是 Go 编写的开源 GraphRAG 领域知识层，将零散 Skill 文档蒸馏为可查询、可演化的双层知识图",
+  "source": "github-trending",
+  "source_url": "https://github.com/xcosmosbox/Cairn",
+  "collected_at": "2026-11-09T00:00:00Z",
+  "summary": "Cairn 是 Go 编写的开源 GraphRAG 领域知识层，将零散 Skill 文档蒸馏为可查询、可演化的双层知识图谱，经 GitOps 版本化热更新，并通过 MCP 提供给 AI Agent。",
+  "analysis": {
+    "tech_highlights": [
+      "构建端与查询端严格分离，查询端只读、零 LLM、零 embedding，由架构不变量检查强制保证",
+      "增量更新：仅重算受影响子域，并识别保留人工编辑",
+      "图谱以 Markdown 块加 sidecar 写回源仓库，实现结构化回写与人工可编辑",
+      "不可变 Bundle 加 Catalog 经 GitHub Release 分发，消费端自动热更新、零中断",
+      "通过 MCP 向 AI Agent 提供按需子图检索，替代全量上下文与纯向量检索"
+    ],
+    "relevance_score": 7,
+    "reason": "针对 Agent 知识消费的上下文成本与结构丢失问题给出完整工程方案，架构约束与 GitOps 分发设计有直接参考价值；但项目较新，成熟度与生态验证尚不确定。",
+    "risks": []
+  },
+  "tags": [
+    "graphrag",
+    "knowledge-graph",
+    "mcp",
+    "gitops",
+    "golang",
+    "agentic-ai"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "draft"
+}

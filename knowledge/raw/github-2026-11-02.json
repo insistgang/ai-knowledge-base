@@ -1,0 +1,158 @@
+{
+  "source": "github",
+  "collected_at": "2026-11-02T00:00:00Z",
+  "items": [
+    {
+      "name": "NatLabRockies/PowerGridworld",
+      "url": "https://github.com/NatLabRockies/PowerGridworld",
+      "summary": "PowerGridworld provides users with a lightweight, modular, and customizable framework for creating power-systems-focused, multi-agent Gym environments that readily integrate with existing training frameworks for reinforcement learning (RL).  https://arxiv.org/abs/2111.05969",
+      "stars": 188,
+      "language": "Python",
+      "topics": [
+        "multi-agent-systems",
+        "power-systems",
+        "reinforcement-learning"
+      ],
+      "readme_excerpt": "PowerGridworld: A Framework for Multi-Agent Reinforcement Learning in Power Systems\nAuthors: David Biagioni, Xiangyu Zhang, Dylan Wald, Deepthi Vaidhynathan,\nRohit Chintala, Jennifer King, Ahmed S. Zamzam\nCorresponding author: David Biagioni\nAll authors are with the National Renewable Energy Laboratory (NREL).\nDescription\nPowerGridworld provides users with a lightweight, modular, and customizable\nframework for creating power-systems-focused, multi-agent Gym\nenvironments that readily integrate with existing training frameworks for reinforcement learning (RL). Although many frameworks exist for training multi-agent RL (MARL) policies, none can rapidly prototype and develop the environments themselves,\nespecially in the context of heterogeneous (composite, multidevice) power systems where power flow solutions are required to\ndefine grid-level variables and costs. PowerGridworld is an opensource software package that helps to fill this gap. To highlight\nPowerGridworld’s key features, we include two case studies\nand demonstrate learning MARL policies using both OpenAI’s\nmulti-agent deep deterministic policy gradient (MADDPG) and\nRLLib’s proximal policy optimization (PPO) algorithms. In"
+    },
+    {
+      "name": "emNavi/AirGym",
+      "url": "https://github.com/emNavi/AirGym",
+      "summary": "A high-performance drone deep reinforcement learning platform built upon IsaacGym.",
+      "stars": 187,
+      "language": "Python",
+      "topics": [
+        "drl-pytorch",
+        "quadrotor-simulation",
+        "robot-learning",
+        "sim-to-real"
+      ],
+      "readme_excerpt": "A High-Performance Quadrotor Deep Reinforcement Learning Platform\nBuilt on NVIDIA IsaacGym\nChanges Reminder\nv0.5.1 released on 2025.09.27: Fix bugs: planning task resets at start when loading trained model planning cnn rate.pth .\nv0.5.0 released on 2025.07.21: Update VAE model.\nv0.4.0 released on 2025.04.21: Update reward functions for planning . Upload pretrained model for task planning .\nv0.3.0 released on 2025.04.16: Bugs fixed on environments registry, and tests had done on every tasks.\nv0.2.0 released on 2025.04.05 : This version has bugs! Re-inplement the asset manager part to make it clear and efficient. Split the algorithm outside the /airgym.\nv0.1.0dev released : first release.\nTable of Contents\n1. AirGym\n2. Features\n3. Environments\nHovering\nTracking\nBalloon (Target Reaching)\nAvoid (Dynamic Obstacle)\nPlanning\nCustomized Env\n4. Installation\nRequirements\nOne-shot Install\nTest the Installation\n5. Usage\nDirectory Structure Description\nTraining from Scratch\nPlaying and Testing\nCustomize a New Task\n6. TODO\n7. FAQ\n8. License\n9. Acknowledgements\n10. Citation\nAirGym\nAirGym is an open souce Python quadrotor simulator based on IsaacGym, a part of AirGym series Sim-to-Real workding fl"
+    },
+    {
+      "name": "PacktPublishing/Mastering-Reinforcement-Learning-with-Python",
+      "url": "https://github.com/PacktPublishing/Mastering-Reinforcement-Learning-with-Python",
+      "summary": "Mastering Reinforcement Learning with Python, published by Packt",
+      "stars": 185,
+      "language": "Jupyter Notebook",
+      "topics": [],
+      "readme_excerpt": "Join Our Newsletters 📬\nDataPro\nThe future of AI is unfolding. Don’t fall behind.\nStay ahead with DataPro , the free weekly newsletter for data scientists, AI/ML researchers, and data engineers.\nFrom trending tools like PyTorch , scikit-learn , XGBoost , and BentoML to hands-on insights on database optimization and real-world ML workflows , you’ll get what matters, fast.\nStay sharp with DataPro. Join 115K+ data professionals who never miss a beat.\nBIPro\nBusiness runs on data. Make sure yours tells the right story.\nBIPro is your free weekly newsletter for BI professionals, analysts, and data leaders.\nGet practical tips on dashboarding , data visualization , and analytics strategy with tools like Power BI , Tableau , Looker , SQL , and dbt .\nGet smarter with BIPro. Trusted by 35K+ BI professionals , see what you’re missing.\nMastering Reinforcement Learning with Python\nThis is the code repository for Mastering Reinforcement Learning with Python, published by Packt.\nBuild next-generation, self-learning models using reinforcement learning techniques and best practices\nWhat is this book about?\nReinforcement learning (RL) is a field of artificial intelligence (AI) used for creating self-le"
+    },
+    {
+      "name": "matlab-deep-learning/reinforcement_learning_financial_trading",
+      "url": "https://github.com/matlab-deep-learning/reinforcement_learning_financial_trading",
+      "summary": "MATLAB example on how to use Reinforcement Learning for developing a financial trading model",
+      "stars": 185,
+      "language": "MATLAB",
+      "topics": [
+        "algorithmic-trading",
+        "deep-learning",
+        "example",
+        "matlab",
+        "matlab-deep-learning",
+        "reinforcement-learning"
+      ],
+      "readme_excerpt": "Reinforcement Learning For Financial Trading :chart with upwards trend:\nHow to use Reinforcement learning for financial trading using Simulated Stock Data using MATLAB . This project is split into two sections:\n1. Single Agent Learning\n2. Multiagent Learning\nSingle Agent Learning Setup\nTo run:\n1. Open RL trading demo.prj\n2. Open workflow.mlx (MATLAB Live Script preferred ) or workflow.m (MATLAB script viewable in GitHub )\n3. Run workflow.mlx\nEnvironment and Reward can be found in:\nmyStepFunction.m\nRequires\nMATLAB version >= R2019b\nDeep Learning Toolbox\nReinforcement Learning Toolbox\nFinancial Toolbox\nOverview\nThe goal of the Reinforcement Learning agent is simple. Learn how to trade the financial markets without ever losing money.\nNote, this is different from learn how to trade the market and make the most money possible.\nReinforcement Learning for Financial Trading\nLets apply some of the terminology and concepts of teaching a reinforcement learning agent to trade.\nThe agent in this case study is the computer.\nIt will observe financial market indicators (states).\nThe financial market is the environment.\nThe actions it can take are buy, hold sell.\nIt needs to learn which action to t"
+    },
+    {
+      "name": "AMAP-ML/GPG",
+      "url": "https://github.com/AMAP-ML/GPG",
+      "summary": "[ICLR26]GPG: A Simple and Strong Reinforcement Learning Baseline for Model Reasoning",
+      "stars": 183,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "<a href=\" GPG: A Simple and Strong Reinforcement Learning Baseline for Model Reasoning\nXiangxiang Chu ,\nHailang Huang ,\nXiao Zhang ,\nFei Wei ,\nYong Wang\nAMAP, Alibaba Group\n🎉 Congratulations\nGPG has been accepted to ICLR 2026 and is supported by the famous VERL RL framework:\nReinforcement Learning (RL) can directly enhance the reasoning capabilities of large language models without extensive reliance on Supervised Fine-Tuning (SFT). In this work, we revisit the traditional Policy Gradient (PG) mechanism and propose a minimalist RL approach termed Group Policy Gradient (GPG). Unlike conventional methods, GPG directly optimize the original RL objective, thus obviating the need for surrogate loss functions. By eliminating the critic and reference models, avoiding KL divergence constraints, and addressing the advantage and gradient estimation bias, our approach significantly simplifies the training process compared to Group Relative Policy Optimization (GRPO). Our approach achieves superior performance without relying on auxiliary techniques or adjustments. As illustrated in the figure below, extensive experiments demonstrate that our method not only reduces computational costs but als"
+    },
+    {
+      "name": "Skywalker-yqz/CodingDINO",
+      "url": "https://github.com/Skywalker-yqz/CodingDINO",
+      "summary": "We introduce CodingDINO, a unified agentic reinforcement learning (RL) framework for learning internal visual representations through code-based reconstruction. Inspired by DINO, our approach uses observation-to-render consistency as a general learning principle across 2D and 3D images and videos.",
+      "stars": 183,
+      "language": "Python",
+      "topics": [
+        "agentic-rl",
+        "code-generation",
+        "computer-vision",
+        "grpo",
+        "image-to-code",
+        "reinforcement-learning",
+        "representation-learning",
+        "video-to-code",
+        "vision-language-model",
+        "vision-to-code",
+        "vllm"
+      ],
+      "readme_excerpt": "English 简体中文\nLearning to Represent What We See as Code with Agentic Reinforcement Learning\nDemo Video · Deployment · Quick Start · Training · Evaluation · Citation\n📰 News\n2026-12-01 · The CodingDINO code is now available.\n2026-11-30 · The model weights are available on Hugging Face.\n2026-11-30 · The CodingDINO paper is available on arXiv (PDF).\n2026-11-27 · The project page is live.\n🧭 Contents\nHighlights · Code as a Visual Representation · Demo Video · Results\nDownload · Deployment Options · Environment Setup · Connect to vLLM\nHarness · Quick Start · Batch Inference · Tasks & Outputs\nTraining · Evaluation · Documentation · Citation · License\n✨ Highlights\nWe propose CodingDINO, a framework that jointly trains a vision-to-code model with a unified harness and agentic RL across 2D and 3D, images and videos. This self-training, driven by the consistency between what we see and what the code draws, carries DINO’s label-free principle from features to programs.\nWe study code as a visual representation for LLMs and isolate what interactive training puts into the model. As with a frozen DINO feature, we read the representation out in one pass, and we show that training in the loop improves"
+    },
+    {
+      "name": "austin-starks/Deep-RL-Stocks",
+      "url": "https://github.com/austin-starks/Deep-RL-Stocks",
+      "summary": "Reinforcement Learning for Stock Market Prediction",
+      "stars": 182,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "artificial-intelligence",
+        "machine-le",
+        "reinforcement-learning",
+        "stock-market",
+        "stock-market-prediction"
+      ],
+      "readme_excerpt": "Deep Reinfocement Learning for Stocks\nFull Paper Here:\nThis repository intends to leverage the power of Deep Reinforcement Learning for the Stock Market. The algorithm is based on Xiong et al Practical Deep Learning Approach for Stock Trading. However, instead of using the traditional DDPG algorithm, we use Twin-Delayed DDPG. Additionally, we constructed our system to be able to trade multiple stocks at once, instead of the \"one stock at a time\" approach that they adapted in their paper\nCheck out my recent work at NexusTrade.io.\nInstructions\nSimply clone the repository\nAnd run:\nAnd the algorithm will proceed to run with the stocks listed in stock names (in main.py).\nCurrently, this system supports every stock in the S&P 500 and the Nasdaq. If you want to train/test this algorithm with stock(s) that are not in these indices, you can download the data using the \"collect data.ipynb\" file and run it on the stock(s) that you desire\nResults\nWe trained and tested the agent across many configurations of states, reward functions and network architectures. Each chart below plots the agent's portfolio value (blue) against a buy-and-hold portfolio of the same stocks (orange) over the test peri"
+    },
+    {
+      "name": "mjuchli/ctc-executioner",
+      "url": "https://github.com/mjuchli/ctc-executioner",
+      "summary": "Master Thesis: Limit order placement with Reinforcement Learning ",
+      "stars": 179,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "dqn",
+        "execution-strategy",
+        "limit-order-book",
+        "market-maker",
+        "match-engine",
+        "openai-gym",
+        "openai-gym-agents",
+        "openai-gym-environment",
+        "order-placement",
+        "q-learning",
+        "reinforcement-learning"
+      ],
+      "readme_excerpt": "Order placement with Reinforcement Learning\nCTC-Executioner is a tool that provides an on-demand execution/placement strategy for limit orders on crypto currency markets using Reinforcement Learning techniques. The underlying framework provides functionalities which allow to analyse order book data and derive features thereof. Those findings can then be used in order to dynamically update the decision making process of the execution strategy.\nThe methods being used are based on a research project (master thesis) currently proceeding at TU Delft.\nThe desktop app training an agent on a synthetic oscillating market, where the best action depends on the phase\nof the price cycle and a working agent beats every fixed strategy (verdict below). The app is built to make it\nobvious whether an agent really beats simple strategies, on synthetic and on real order book data alike.\nTry it in a few minutes (details under Installation and Desktop app):\n1. Set up the environment as described under Installation, then start the app: python -m ctc app .\n2. In Run , open 3 Training , set the data to Synthetic market with the Oscillating preset and the episodes\nto 10,000. Everything else can stay as it i"
+    },
+    {
+      "name": "rlberry-py/rlberry",
+      "url": "https://github.com/rlberry-py/rlberry",
+      "summary": "An easy-to-use reinforcement learning library for research and education.",
+      "stars": 179,
+      "language": "Python",
+      "topics": [
+        "multi-armed-bandits",
+        "reinforcement-learning",
+        "reinforcement-learning-algorithms",
+        "reinforcement-learning-environments"
+      ],
+      "readme_excerpt": "A Reinforcement Learning Library for Research and Education\n<a href=\"\n<a href=\"\nWhat is rlberry ?\nWriting reinforcement learning algorithms is fun! But after the fun, we have lots of boring things to implement :\nrun our agents in parallel, average and plot results, optimize hyperparameters, compare to baselines, create tricky\nenvironments etc etc!\nrlberry is a Python library that makes your life easier by doing all these things with a few lines of code, so\nthat you can spend most of your time developing agents.\nrlberry also provides implementations of several RL agents, benchmark environments and many other useful tools.\nWe provide you a number of tools to help you achieve reproducibility , statistically comparisons of RL agents, and nice visualization .\nInstallation\nInstall the latest (minimal) version for a stable release.\nThe documentation includes more installation instructions.\nGetting started\nIn our dev documentation, you will find quick starts to the library and a user guide with a few tutorials on using rlberry, and some examples. See also the stable documentation for the documentation corresponding to the last release.\nChangelog\nSee the changelog for a history of the chang"
+    },
+    {
+      "name": "CMU-SAFARI/Pythia",
+      "url": "https://github.com/CMU-SAFARI/Pythia",
+      "summary": "A customizable hardware prefetching framework using online reinforcement learning as described in the MICRO 2021 paper by Bera et al. (https://arxiv.org/pdf/2109.12021.pdf).",
+      "stars": 179,
+      "language": "C++",
+      "topics": [
+        "branch-predictor",
+        "cache-replacement",
+        "champsim-simulator",
+        "champsim-tracer",
+        "computer-architecture",
+        "machine-learning",
+        "microarchitecture",
+        "prefetcher",
+        "reinforcement-learning"
+      ],
+      "readme_excerpt": "<a href=\"\nA Customizable Hardware Prefetching Framework Using Online Reinforcement Learning\n<a href=\"\n<a href=\"\nTable of Contents\nWhat is Pythia?\nAbout the Framework\nPrerequisites\nInstallation\nPreparing Traces\nMore Traces\nExperimental Workflow\nLaunching Experiments\nRolling up Statistics\nHDL Implementation\nCode Walkthrough\nCitation\nLicense\nContact\nAcknowledgements\nWhat is Pythia?\nPythia is a hardware-realizable, light-weight data prefetcher that uses reinforcement learning to generate accurate, timely, and system-aware prefetch requests.\nPythia formulates hardware prefetching as a reinforcement learning task. For every demand request, Pythia observes multiple different types of program context information to take a prefetch decision. For every prefetch decision, Pythia receives a numerical reward that evaluates prefetch quality under the current memory bandwidth utilization. Pythia uses this reward to reinforce the correlation between program context information and prefetch decision to generate highly accurate, timely, and system-aware prefetch requests in the future.\nPythia is presetend at MICRO 2021.\nRahul Bera, Konstantinos Kanellopoulos, Anant V. Nori, Taha Shahroodi, Sreenivas"
+    }
+  ]
+}

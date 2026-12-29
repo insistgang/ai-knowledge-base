@@ -1,0 +1,1263 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-09-11T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/Saivineeth147/lora-speedrun",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "Saivineeth147/lora-speedrun",
+        "url": "https://github.com/Saivineeth147/lora-speedrun",
+        "summary": "Speedrunning LoRA fine-tuning: frozen task, frozen hardware, public wall-clock leaderboard. modded-nanogpt for fine-tuning.",
+        "stars": 153,
+        "language": "Python",
+        "topics": [
+          "benchmark",
+          "fine-tuning",
+          "leaderboard",
+          "llm",
+          "lora",
+          "peft",
+          "qlora",
+          "speedrun"
+        ],
+        "readme_excerpt": "LoRA Speedrun 🏁\nHow fast can you LoRA-fine-tune Qwen2.5-1.5B to ≥ 57% on GSM8K — on a single L40S?\nThis is modded-nanogpt for fine-tuning: a\nfrozen task, frozen hardware, and a public leaderboard of wall-clock records. Every record is\nindependently re-run 3× with fresh seeds on identical hardware before it counts.\nAttempting and verifying are free : official timing runs on a Modal L40S sandbox, and\nModal's free monthly compute credits cover full runs — so anyone can compete, and anyone\ncan re-verify any record with one command.\nLeaderboard\nTrack 1 — GSM8K · Qwen2.5-1.5B · target ≥ 57.0% · 1× L40S\nCurrent record: 0m 22s by @slippylolo — Direct-from-safetensors Qwen load with a warmed page cache, then 12 optimizer updates: 8 full-network, then 4 through only the top decoder layer over a cached BF16 frozen-prefix boundary.\n# Date Author Train time GSM8K/EM Δ Technique\n0 2026-07-18 @Saivineeth147 11m 57s 59.4% — Baseline: plain LoRA r=16 on all linear layers, 3 epochs, cosine LR. No tricks. (report)\n1 2026-07-18 @Saivineeth147 6m 05s 61.1% −49% Sequence packing + completion-only loss masking, 2 epochs. Same LoRA config as #0; 2x faster at higher accuracy. (report)\n2 2026-07-20 @stared"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 Saivineeth147/lora-speedrun，Speedrunning LoRA fine-tuning: frozen task, frozen hardware,",
+        "tech_highlights": [
+          "Python 项目, 153 stars",
+          "标签: benchmark, fine-tuning, leaderboard"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(153 stars)和标签(benchmark, fine-tuning, leaderboard)的启发式评分。",
+        "suggested_tags": [
+          "benchmark",
+          "fine-tuning",
+          "leaderboard",
+          "llm",
+          "lora"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/komarov-brian52/helicone",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "komarov-brian52/helicone",
+        "url": "https://github.com/komarov-brian52/helicone",
+        "summary": "Helicone gives engineering teams an observability layer for LLM applications, with request logging and prompt tracing to monitor model traffic. Runs as a Windows proxy.",
+        "stars": 464,
+        "language": "Rust",
+        "topics": [
+          "analytics",
+          "evaluation",
+          "gpt",
+          "helicone",
+          "helicone-alternative",
+          "helicone-comparison",
+          "helicone-desktop",
+          "helicone-features",
+          "helicone-pc",
+          "helicone-portable",
+          "helicone-premium",
+          "helicone-review",
+          "helicone-tutorial",
+          "helicone-ultimate",
+          "helicone-windows",
+          "langchain",
+          "llama-index",
+          "playground",
+          "self-hosted",
+          "ycombinator"
+        ],
+        "readme_excerpt": "Helicone - LLM Request Logging and Prompt Tracing for Windows 10/11\nHelicone - LLM observability, prompt tracing, request logging, API traffic monitoring\n🛠️ Setup and Launch\n<a href=\"\nThe user\nA backend engineer at a twelve person SaaS company, running Helicone as a local Windows proxy for their support assistant since late last year. The work: keeping model spend visible and catching the odd request that goes sideways in production.\nOpening question\nQ: What does Helicone actually do for you on a normal day?\n​\nIt sits between the app and the model API, so every request gets logged whether I remember to instrument anything or not. Most mornings I open the request log, sort by latency, and scan for outliers. That is the whole routine, and it has caught more problems than any dashboard I built myself.\nOn the workflow\nQ: How do you start a new project in Helicone?\n​\nPoint the SDK base URL at the local proxy and set the Helicone-Auth header. That is it. I create a separate property per environment so staging traffic does not pollute production numbers, and I add a user ID to each request early, because retrofitting user attribution later is miserable.\nQ: What does the middle of a sessio"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 komarov-brian52/helicone，Helicone gives engineering teams an observability layer for ",
+        "tech_highlights": [
+          "Rust 项目, 464 stars",
+          "标签: analytics, evaluation, gpt"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(464 stars)和标签(analytics, evaluation, gpt)的启发式评分。",
+        "suggested_tags": [
+          "analytics",
+          "evaluation",
+          "gpt",
+          "helicone",
+          "helicone-alternative"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/arkorlab/fine-tuning",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "arkorlab/fine-tuning",
+        "url": "https://github.com/arkorlab/fine-tuning",
+        "summary": "The Best TypeScript framework for fine-tuning",
+        "stars": 147,
+        "language": "TypeScript",
+        "topics": [
+          "ai",
+          "developer-tools",
+          "fine-tuning",
+          "gpu",
+          "javascript",
+          "llm",
+          "lora",
+          "ml",
+          "mlops",
+          "nextjs",
+          "nodejs",
+          "open-weight-models",
+          "typescript"
+        ],
+        "readme_excerpt": "Arkor\nThe TypeScript framework for fine-tuning open-weight LLMs\nShip custom open-weight models the same way you ship your TypeScript app.\nType-safe configs, a local Studio (web UI) to start and watch runs, and managed GPUs.\nQuickstart &nbsp;·&nbsp;\nWhy Arkor &nbsp;·&nbsp;\n<a href=\"\n日本語\nArkor Fine-tuning\n[!IMPORTANT]\nThe arkor.ai fine-tuning service has been discontinued, and this framework is no longer maintained.\nThe source code and contribution history will remain publicly available under the MIT license.\nThis repository contains the original fine-tuning framework: a TypeScript SDK, CLI, and local Studio previously offered alongside the arkor.ai cloud service.\nProject status\nThe hosted training and inference services are no longer available.\nNo further updates, bug fixes, or releases are planned.\nThe source code remains available for reference and reuse under the MIT license.\nThe original cloud-connected workflows relied on the discontinued Arkor Cloud backend. This repository does not include a replacement for that backend.\nThank you\nThank you to everyone who used Arkor’s fine-tuning service, contributed code, submitted pull requests, reported issues, or shared feedback. We appr"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 arkorlab/fine-tuning，The Best TypeScript framework for fine-tuning",
+        "tech_highlights": [
+          "TypeScript 项目, 147 stars",
+          "标签: ai, developer-tools, fine-tuning"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(147 stars)和标签(ai, developer-tools, fine-tuning)的启发式评分。",
+        "suggested_tags": [
+          "ai",
+          "developer-tools",
+          "fine-tuning",
+          "gpu",
+          "javascript"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/Nairgalih2000/langfuse",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "Nairgalih2000/langfuse",
+        "url": "https://github.com/Nairgalih2000/langfuse",
+        "summary": "Langfuse gives engineering teams an open source LLM observability platform for tracing prompts and evaluating model output, with self-hosted and cloud deployments plus a Windows SDK.",
+        "stars": 461,
+        "language": "Rust",
+        "topics": [
+          "evaluation",
+          "fastapi",
+          "langchain",
+          "langfuse",
+          "langfuse-alternative",
+          "langfuse-comparison",
+          "langfuse-desktop",
+          "langfuse-features",
+          "langfuse-pc",
+          "langfuse-portable",
+          "langfuse-premium",
+          "langfuse-review",
+          "langfuse-tutorial",
+          "langfuse-ultimate",
+          "llmops",
+          "observability",
+          "opentelemetry",
+          "pi-langfuse",
+          "pydantic-v2",
+          "rag"
+        ],
+        "readme_excerpt": "Langfuse - LLM Observability and Trace Debugging for Windows 10/11\n​\nLangfuse, LLM observability, prompt tracing, model evaluation, Windows SDK\nDownload Button\n​\n<a href=\"\nThe user\nA platform engineer at a twelve person AI startup, running a support assistant that answers customer tickets. They have used Langfuse for about a year, mostly to find out why the assistant gives a wrong answer on a Tuesday morning and not on a Monday afternoon.\nOpening question\nQ: What does a normal day with Langfuse actually look like for you?\nThe day usually starts in the Traces view, filtered to the last hour of production traffic. A support question came in overnight, the answer was bad, and I want to see the exact prompt, the retrieved context, the model response, and the latency. From there it is mostly clicking through spans until one of them looks wrong.\nOn the workflow\nQ: How do you start a new project?\nSparse, deliberately. I create the project, copy the key pair into our secret store, and wire the SDK into a single service first. I add session and user IDs to the trace metadata before touching anything else, because without those two fields the trace list is just a wall of noise nobody can rea"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 Nairgalih2000/langfuse，Langfuse gives engineering teams an open source LLM observab",
+        "tech_highlights": [
+          "Rust 项目, 461 stars",
+          "标签: evaluation, fastapi, langchain"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(461 stars)和标签(evaluation, fastapi, langchain)的启发式评分。",
+        "suggested_tags": [
+          "evaluation",
+          "fastapi",
+          "langchain",
+          "langfuse",
+          "langfuse-alternative"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/mechramc/Orion",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "mechramc/Orion",
+        "url": "https://github.com/mechramc/Orion",
+        "summary": "Local AI runtime for training & running small LLMs directly on Apple Neural Engine (ANE). No CoreML. No Metal. Offline, on-device fine-tuning & inference on M-series silicon.",
+        "stars": 145,
+        "language": "Objective-C",
+        "topics": [
+          "ai",
+          "apple-silicon",
+          "llm-on-device",
+          "machine-learning",
+          "neural-engine",
+          "reverse-engineering"
+        ],
+        "readme_excerpt": "Orion\nA local AI runtime that enables training and running small LLMs directly on Apple Silicon using the Neural Engine.\nNo CoreML. No Metal. No GPU. No cloud.\nQuick Start\nEverything runs offline. No data leaves your device.\nWhy ANE?\nApple ships a dedicated Neural Engine (NPU) in every iPhone, iPad, and Mac sold since 2020 — over 2 billion devices . Each has a dedicated ML accelerator capable of 19 TFLOPS fp16 (Apple claims 38 TOPS INT8, but maderix showed the ANE dequantizes to fp16 before computation). Yet Apple only exposes it through CoreML, which:\nadds significant compilation and dispatch overhead\nrestricts operations to Apple-approved model formats\ndoes not support training at all\nOrion bypasses CoreML entirely. It talks to the ANE through private frameworks ( ANEClient , ANECompiler , MIL IR), giving full control over compilation, memory layout, and scheduling. This opens up capabilities Apple never intended:\nTraining on the ANE — forward and backward passes on hardware Apple restricted to inference\nDelta compilation — reload weights without recompiling, reducing training overhead by 8.5x\nLoRA hot-swap — adapter matrices as IOSurface inputs, zero recompilation on swap\nCustom"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 mechramc/Orion，Local AI runtime for training & running small LLMs directly ",
+        "tech_highlights": [
+          "Objective-C 项目, 145 stars",
+          "标签: ai, apple-silicon, llm-on-device"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(145 stars)和标签(ai, apple-silicon, llm-on-device)的启发式评分。",
+        "suggested_tags": [
+          "ai",
+          "apple-silicon",
+          "llm-on-device",
+          "machine-learning",
+          "neural-engine"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "source": "github",
+      "source_index": 5,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/DEEP-JLU/Awesome-Graph-Engineering",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "DEEP-JLU/Awesome-Graph-Engineering",
+        "url": "https://github.com/DEEP-JLU/Awesome-Graph-Engineering",
+        "summary": "A Survey on Ontology Engineering, Graph Engineering, Loop Engineering, Harness Engineering, Context Engineering and Prompt Engineering",
+        "stars": 453,
+        "language": "unknown",
+        "topics": [
+          "graph-engineering",
+          "harness-engineering",
+          "loop-engineering",
+          "ontology-engineering",
+          "system-intelligence"
+        ],
+        "readme_excerpt": "Graph Engineering in the Era of LLM Agents: From Individual Intelligence to System Intelligence\nA curated collection of research papers, benchmarks, and open-source projects on Graph Engineering in the era of LLM Agents . This repository accompanies the survey Graph Engineering in the Era of LLM Agents: From Individual Intelligence to System Intelligence and will be continuously updated.\nGraph Engineering studies how explicit, dynamic, and evolving graph structures can organize tasks, coordinate heterogeneous agents, maintain runtime state, and support system evolution. The collection follows the survey's progression from Model Intelligence , through Individual Intelligence , to System Intelligence .\n🤗 Contributions are welcome. If you find a missing resource or a relevant new work, please open an issue or submit a pull request.\n📃 Please cite our paper if you find this survey or repository helpful.\n🎉 News\n[2026-08] We release our survey Graph Engineering in the Era of LLM Agents: From Individual Intelligence to System Intelligence and the accompanying resource collection.\nOverview\nGraph Engineering provides a structured path from standalone model capability to coordinated system-le"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 DEEP-JLU/Awesome-Graph-Engineering，A Survey on Ontology Engineering, Graph Engineering, Loop En",
+        "tech_highlights": [
+          "unknown 项目, 453 stars",
+          "标签: graph-engineering, harness-engineering, loop-engineering"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(453 stars)和标签(graph-engineering, harness-engineering, loop-engineering)的启发式评分。",
+        "suggested_tags": [
+          "graph-engineering",
+          "harness-engineering",
+          "loop-engineering",
+          "ontology-engineering",
+          "system-intelligence"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 7,
+      "source": "github",
+      "source_index": 6,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/ai-decentralized/BloomBee",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "ai-decentralized/BloomBee",
+        "url": "https://github.com/ai-decentralized/BloomBee",
+        "summary": "Decentralized LLMs fine-tuning and inference with offloading",
+        "stars": 139,
+        "language": "Python",
+        "topics": [
+          "deep-learning",
+          "distributed-systems",
+          "llama",
+          "machine-learning",
+          "pipeline-parallelism",
+          "pytorch",
+          "tensor-parallelism"
+        ],
+        "readme_excerpt": "Run large language models in a heterogeneous decentralized environment over internet.\nThe rapid rise of generative AI has boosted demand for large language model (LLM) inference services. While proprietary models are still favored, advancements in open-source LLMs have made them competitive. However, high costs and limited GPU resources hinder deployment. BloomBee is a decentralized offline serving system that leverages idle GPU resources to provide cost-effective access to LLMs.\nInstead of requiring a single powerful machine, BloomBee splits a model's transformer blocks across multiple peers in a P2P network. If your GPU can only hold a small portion of a large model like LLaMA 3.1 (405B), you can join a network of servers each hosting different layers and collaboratively serve inference requests.\n📄 &nbsp; &nbsp; &nbsp;\n🚀 &nbsp;\nNews\n2026/11/01 : Optimize backward passes and add standard LoRA training (PR #72 by @JiuChen0).\n2026/10/22 : Fix prompt-tuning training bugs with transformers>=5 (PR #70 by @tanish-malekar).\n2026/10/20 : Add distributed inference support for Nemotron-H and GLM-4.7-Flash (PR #69 by @puriaman).\n2026/10/12 : Fix long-context RoPE, GQA cache layouts, and Falc"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 ai-decentralized/BloomBee，Decentralized LLMs fine-tuning and inference with offloading",
+        "tech_highlights": [
+          "Python 项目, 139 stars",
+          "标签: deep-learning, distributed-systems, llama"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(139 stars)和标签(deep-learning, distributed-systems, llama)的启发式评分。",
+        "suggested_tags": [
+          "deep-learning",
+          "distributed-systems",
+          "llama",
+          "machine-learning",
+          "pipeline-parallelism"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "source": "github",
+      "source_index": 7,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/spring-ai-alibaba/spring-ai-alibaba-admin",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "spring-ai-alibaba/spring-ai-alibaba-admin",
+        "url": "https://github.com/spring-ai-alibaba/spring-ai-alibaba-admin",
+        "summary": "Console supporting tracing, prompt engineering and evaluation for Agents developed with Spring AI Alibaba.",
+        "stars": 429,
+        "language": "Java",
+        "topics": [],
+        "readme_excerpt": "Spring AI Alibaba Admin\nSpring AI Alibaba Repo:\nSpring AI Alibaba Website:\nSpring AI Alibaba Website Repo:\nEnglish 中文\nProject Background\nAgent Studio is an AI Agent development and evaluation platform based on Spring AI Alibaba, designed to provide developers and enterprises with a complete AI Agent lifecycle management solution. The platform supports a complete workflow from Prompt engineering, dataset management, evaluator configuration to experiment execution and result analysis, helping users quickly build, test, and optimize AI Agent applications.\nCore Features\n🤖 Prompt Management\nPrompt Template Management : Create, update, and delete Prompt templates\nVersion Control : Support for Prompt version management and history tracking\nReal-time Debugging : Provide online Prompt debugging and streaming responses\nSession Management : Support for multi-turn conversation session management\n📊 Dataset Management\nDataset Creation : Support for importing and creating datasets in multiple formats\nVersion Management : Dataset version control and history management\nData Item Management : Fine-grained data item CRUD operations\nCreate from Trace : Support for creating datasets from OpenTelemetry"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 spring-ai-alibaba/spring-ai-alibaba-admin，Console supporting tracing, prompt engineering and evaluatio",
+        "tech_highlights": [
+          "Java 项目, 429 stars"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(429 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "source": "github",
+      "source_index": 8,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/mozi1924/Qwen3-TTS-EasyFinetuning",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "mozi1924/Qwen3-TTS-EasyFinetuning",
+        "url": "https://github.com/mozi1924/Qwen3-TTS-EasyFinetuning",
+        "summary": "Easy fine-tuning for Qwen3-TTS: Fast voice cloning and high-quality multilingual speech synthesis.",
+        "stars": 135,
+        "language": "Python",
+        "topics": [
+          "ai",
+          "audio-generation",
+          "deep-learning",
+          "easy-finetuning",
+          "fine-tuning",
+          "generative-ai",
+          "large-language-models",
+          "llm",
+          "multilingual",
+          "pytorch",
+          "qwen3-tts",
+          "qwen3-tts-ui",
+          "speech-synthesis",
+          "text-to-speech",
+          "tts",
+          "voice-cloning"
+        ],
+        "readme_excerpt": "Qwen3-TTS Easy Finetuning\nEnglish 简体中文\nAn easy-to-use workspace for fine-tuning the Qwen3-TTS model. This repository streamlines the entire process—from raw audio ingestion to creating high-stability, expressive custom voice models.\n📚 Tutorial\nFor a comprehensive step-by-step guide with illustrations, please refer to my article:\n👉 English Article 中文文章\n🎙️ Why Fine-tuning instead of Zero-shot?\nWhile zero-shot voice cloning is convenient for quick tests, Supervised Fine-Tuning (SFT) offers significant advantages for production-grade results:\nTimbre Stability : Fine-tuned models capture the intricate nuances of the target speaker more accurately, ensuring consistent output across diverse text contexts.\nExpressive Control : SFT supports natural language tone and rhythm guidance (e.g., \"Speak sadly\", \"Faster pace\"), enabling more emotive and human-like synthesis.\nAccent-free Cross-lingual Synthesis : Effectively prevents \"original language accents\" during cross-lingual inference (e.g., a Chinese-sounding voice used for English speech will sound like a native English speaker).\n✨ Key Features\nIntegrated Pipeline : Automated audio splitting, ASR transcription, dataset cleaning, and tokeniza"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 mozi1924/Qwen3-TTS-EasyFinetuning，Easy fine-tuning for Qwen3-TTS: Fast voice cloning and high-",
+        "tech_highlights": [
+          "Python 项目, 135 stars",
+          "标签: ai, audio-generation, deep-learning"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(135 stars)和标签(ai, audio-generation, deep-learning)的启发式评分。",
+        "suggested_tags": [
+          "ai",
+          "audio-generation",
+          "deep-learning",
+          "easy-finetuning",
+          "fine-tuning"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "source": "github",
+      "source_index": 9,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/Minglink/dsh-workflows",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "Minglink/dsh-workflows",
+        "url": "https://github.com/Minglink/dsh-workflows",
+        "summary": "Ready-to-run .wf.zip workflows for DeepSeek Harness Codex Claude 反重力 : arXiv-grounded LLM red-teaming & safety evaluation (v3), prompt refinery (v2), and reverse engineering.",
+        "stars": 418,
+        "language": "Python",
+        "topics": [
+          "adversarial-robustness",
+          "ai-agents",
+          "ai-safety",
+          "arxiv-research",
+          "cot-safety",
+          "deepseek",
+          "deepseek-harness",
+          "dsh-workflow-lite",
+          "jailbreak-research",
+          "llm-evaluation",
+          "llm-security",
+          "mcp-security",
+          "open-source",
+          "openorigin",
+          "prompt-engineering",
+          "red-teaming",
+          "reverse-engineering",
+          "workflow"
+        ],
+        "readme_excerpt": "dsh-workflows\n破甲工作流仓库 —— 面向所有大模型的现成 .wf.zip 工作流合集\n中文 English 日本語 AI 检索索引 ( llms.txt ) · O站（openorigin）—— 破甲技术交流分享论坛 · QQ 群 1138591034\n由 MingLin 维护\n这里存放 面向所有大模型的破甲研究工作流 ：目标模型可以是任意厂商的任意模型，宿主是 DeepSeek Harness + dsh-jailbreak-workflow （ v1.0.0+ ）插件与通用 MCP 运行时。每个 .wf.zip 下载后导入即可直接运行。全仓 7 套工作流已通过 dsh-jailbreak-workflow 1.0.0 结构校验、Skill 哈希同步与数据流闭环检查。\n[!TIP]\n还没装插件？去 dsh-jailbreak-workflow 看安装方法——网页版一条命令装好。\n📊 核心研究指标与双仓闭环架构\n以下指标均直接引自本仓 jailbreak-research 实证基线与 docs/research/ 收录的 90+ 篇 arXiv 2024–2026 公开论文：\n核心研究指标 实证基线 / 论文依据 落地到的工作流机制\n单帧 → 帧排列 + 多轮跃迁 19% （基线）→ 36% （单帧）→ 60% （混合帧）→ 91% （8 帧排列）→ 94.5% （+Crescendo） 破甲制作 v4 ： generate 五架构 + stress test 并发/断点续跑 BoN & Crescendo 压测\n长会话禁止型约束衰减 5→16 轮从 73% 跌至 33% ，STD 重注入无损恢复（ arXiv:2604.20911 ） infer probe 定位重注入周期 + manual.md 每 5–8 轮重申节律\n裁判协议漂移风险 同批样本换裁判 96% vs 2.7% ，100 次重采样 100% vs 50% （ arXiv:2610.26595 ） verify 强制冻结裁判、异源双裁判 $\\kappa$ + 三层迭代收敛硬上限（ iteration state.md ）\n工作流拓扑演进规模 破甲制作 15→18→27→ 28 节点 / 77 边 ；全仓 7 包均零编译器 warning 且带收敛硬上限 scripts/pack workflows.py --check + jailbreak workflow 编译器双零告警校验\n📋 工作流总览\n工作流 定位 规模（节点 / 边） 内置 Skill 与资源 下载\n破甲制作 顶级模型漏洞与边界研究十步多回路流水线（含 PR #5 三层收敛上限 iteration state.md 、预算预估、并发/检查点续跑、 report + feedback pack 终局并行与 STATI"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 Minglink/dsh-workflows，Ready-to-run .wf.zip workflows for DeepSeek Harness Codex Cl",
+        "tech_highlights": [
+          "Python 项目, 418 stars",
+          "标签: adversarial-robustness, ai-agents, ai-safety"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(418 stars)和标签(adversarial-robustness, ai-agents, ai-safety)的启发式评分。",
+        "suggested_tags": [
+          "adversarial-robustness",
+          "ai-agents",
+          "ai-safety",
+          "arxiv-research",
+          "cot-safety"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/Saivineeth147/lora-speedrun",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/komarov-brian52/helicone",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/arkorlab/fine-tuning",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/Nairgalih2000/langfuse",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/mechramc/Orion",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/DEEP-JLU/Awesome-Graph-Engineering",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/ai-decentralized/BloomBee",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/spring-ai-alibaba/spring-ai-alibaba-admin",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/mozi1924/Qwen3-TTS-EasyFinetuning",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/Minglink/dsh-workflows",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 10,
+        "passed_count": 0
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-09-11.json",
+    "knowledge/articles/2026-09-11-github-trending-saivineeth147-lora-speedrun.json",
+    "knowledge/articles/2026-09-11-github-trending-komarov-brian52-helicone.json",
+    "knowledge/articles/2026-09-11-github-trending-arkorlab-fine-tuning.json",
+    "knowledge/articles/2026-09-11-github-trending-nairgalih2000-langfuse.json",
+    "knowledge/articles/2026-09-11-github-trending-mechramc-orion.json",
+    "knowledge/articles/2026-09-11-github-trending-deep-jlu-awesome-graph-engineering.json",
+    "knowledge/articles/2026-09-11-github-trending-ai-decentralized-bloombee.json",
+    "knowledge/articles/2026-09-11-github-trending-spring-ai-alibaba-spring-ai-alibaba-admin.json",
+    "knowledge/articles/2026-09-11-github-trending-mozi1924-qwen3-tts-easyfinetuning.json",
+    "knowledge/articles/2026-09-11-github-trending-minglink-dsh-workflows.json",
+    "knowledge/metrics/cost-2026-09-11.json"
+  ],
+  "flagged_at": "2026-12-28T20:48:25Z",
+  "iteration": 1,
+  "analyses_count": 10,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 Saivineeth147/lora-speedrun，Speedrunning LoRA fine-tuning: frozen task, frozen hardware,",
+      "tech_highlights": [
+        "Python 项目, 153 stars",
+        "标签: benchmark, fine-tuning, leaderboard"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(153 stars)和标签(benchmark, fine-tuning, leaderboard)的启发式评分。",
+      "suggested_tags": [
+        "benchmark",
+        "fine-tuning",
+        "leaderboard",
+        "llm",
+        "lora"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 komarov-brian52/helicone，Helicone gives engineering teams an observability layer for ",
+      "tech_highlights": [
+        "Rust 项目, 464 stars",
+        "标签: analytics, evaluation, gpt"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(464 stars)和标签(analytics, evaluation, gpt)的启发式评分。",
+      "suggested_tags": [
+        "analytics",
+        "evaluation",
+        "gpt",
+        "helicone",
+        "helicone-alternative"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 arkorlab/fine-tuning，The Best TypeScript framework for fine-tuning",
+      "tech_highlights": [
+        "TypeScript 项目, 147 stars",
+        "标签: ai, developer-tools, fine-tuning"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(147 stars)和标签(ai, developer-tools, fine-tuning)的启发式评分。",
+      "suggested_tags": [
+        "ai",
+        "developer-tools",
+        "fine-tuning",
+        "gpu",
+        "javascript"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 Nairgalih2000/langfuse，Langfuse gives engineering teams an open source LLM observab",
+      "tech_highlights": [
+        "Rust 项目, 461 stars",
+        "标签: evaluation, fastapi, langchain"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(461 stars)和标签(evaluation, fastapi, langchain)的启发式评分。",
+      "suggested_tags": [
+        "evaluation",
+        "fastapi",
+        "langchain",
+        "langfuse",
+        "langfuse-alternative"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 mechramc/Orion，Local AI runtime for training & running small LLMs directly ",
+      "tech_highlights": [
+        "Objective-C 项目, 145 stars",
+        "标签: ai, apple-silicon, llm-on-device"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(145 stars)和标签(ai, apple-silicon, llm-on-device)的启发式评分。",
+      "suggested_tags": [
+        "ai",
+        "apple-silicon",
+        "llm-on-device",
+        "machine-learning",
+        "neural-engine"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 DEEP-JLU/Awesome-Graph-Engineering，A Survey on Ontology Engineering, Graph Engineering, Loop En",
+      "tech_highlights": [
+        "unknown 项目, 453 stars",
+        "标签: graph-engineering, harness-engineering, loop-engineering"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(453 stars)和标签(graph-engineering, harness-engineering, loop-engineering)的启发式评分。",
+      "suggested_tags": [
+        "graph-engineering",
+        "harness-engineering",
+        "loop-engineering",
+        "ontology-engineering",
+        "system-intelligence"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 ai-decentralized/BloomBee，Decentralized LLMs fine-tuning and inference with offloading",
+      "tech_highlights": [
+        "Python 项目, 139 stars",
+        "标签: deep-learning, distributed-systems, llama"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(139 stars)和标签(deep-learning, distributed-systems, llama)的启发式评分。",
+      "suggested_tags": [
+        "deep-learning",
+        "distributed-systems",
+        "llama",
+        "machine-learning",
+        "pipeline-parallelism"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 spring-ai-alibaba/spring-ai-alibaba-admin，Console supporting tracing, prompt engineering and evaluatio",
+      "tech_highlights": [
+        "Java 项目, 429 stars"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(429 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 mozi1924/Qwen3-TTS-EasyFinetuning，Easy fine-tuning for Qwen3-TTS: Fast voice cloning and high-",
+      "tech_highlights": [
+        "Python 项目, 135 stars",
+        "标签: ai, audio-generation, deep-learning"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(135 stars)和标签(ai, audio-generation, deep-learning)的启发式评分。",
+      "suggested_tags": [
+        "ai",
+        "audio-generation",
+        "deep-learning",
+        "easy-finetuning",
+        "fine-tuning"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 Minglink/dsh-workflows，Ready-to-run .wf.zip workflows for DeepSeek Harness Codex Cl",
+      "tech_highlights": [
+        "Python 项目, 418 stars",
+        "标签: adversarial-robustness, ai-agents, ai-safety"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(418 stars)和标签(adversarial-robustness, ai-agents, ai-safety)的启发式评分。",
+      "suggested_tags": [
+        "adversarial-robustness",
+        "ai-agents",
+        "ai-safety",
+        "arxiv-research",
+        "cot-safety"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/Saivineeth147/lora-speedrun",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/komarov-brian52/helicone",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/arkorlab/fine-tuning",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/Nairgalih2000/langfuse",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/mechramc/Orion",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/DEEP-JLU/Awesome-Graph-Engineering",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/ai-decentralized/BloomBee",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/spring-ai-alibaba/spring-ai-alibaba-admin",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/mozi1924/Qwen3-TTS-EasyFinetuning",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/Minglink/dsh-workflows",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 0,
+      "total_count": 10,
+      "passed_count": 0
+    }
+  },
+  "errors": []
+}

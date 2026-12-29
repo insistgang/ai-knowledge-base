@@ -1,0 +1,32 @@
+{
+  "id": "github-20260914-hieu-rmx18-llm-control-yaskawa-gp4",
+  "title": "Hieu-RMX18/LLM-Control-Yaskawa-GP4: 本科毕业论文项目：基于 ROS 2 Humble、MoveIt 2 与 MotoROS2，用微调 LLM 将自然语言指令",
+  "source": "github-trending",
+  "source_url": "https://github.com/Hieu-RMX18/LLM-Control-Yaskawa-GP4",
+  "collected_at": "2026-09-14T00:00:00Z",
+  "summary": "本科毕业论文项目：基于 ROS 2 Humble、MoveIt 2 与 MotoROS2，用微调 LLM 将自然语言指令转为 Yaskawa GP4 工业机械臂的安全运动规划与执行。",
+  "analysis": {
+    "tech_highlights": [
+      "LLM 意图网关：将自然语言请求转换为严格 JSON Schema 约束的结构化命令",
+      "Fail-Closed 安全引擎：规划前校验工作空间边界、禁入区与机械约束",
+      "三阶段安全防护：预规划关节限位校验、基于 Yoshikawa 可操作度指数的规划质量门控、下发边界检查",
+      "端到端 ROS 2 + MoveIt 2 + MotoROS2 集成，面向 YRC1000micro 控制器"
+    ],
+    "relevance_score": 6,
+    "reason": "展示了 LLM 驱动工业机器人控制的完整工程链路与分层安全设计，对具身智能/机器人方向有参考价值；但为个人本科论文项目，README 自述仍需 review 和 fix，成熟度与可复现性不确定，短期直接复用价值有限。",
+    "risks": []
+  },
+  "tags": [
+    "llm",
+    "robotics",
+    "ros2",
+    "moveit2",
+    "industrial-robot",
+    "safety"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

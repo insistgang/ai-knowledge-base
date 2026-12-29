@@ -1,0 +1,33 @@
+{
+  "id": "github-20261025-josephleblanc-ploke",
+  "title": "josephleblanc/ploke: Ploke 是面向 Rust 代码的终端 TUI 工具，将代码库解析为向量-图数据库，通过 RAG 支持语义搜索、编辑与",
+  "source": "github-trending",
+  "source_url": "https://github.com/josephleblanc/ploke",
+  "collected_at": "2026-10-25T00:00:00Z",
+  "summary": "Ploke 是面向 Rust 代码的终端 TUI 工具，将代码库解析为向量-图数据库，通过 RAG 支持语义搜索、编辑与 cargo test 输出过滤，供 LLM 协作使用。",
+  "analysis": {
+    "tech_highlights": [
+      "原生解析 Rust 代码库并构建向量-图数据库",
+      "RAG 管道支持语义搜索与代码编辑",
+      "内置 cargo test 工具，解析并过滤测试输出供 LLM 使用",
+      "Vim 风格模式绑定与交互式配置浮层（模型/嵌入选择）",
+      "支持 OpenRouter 全量模型选择"
+    ],
+    "relevance_score": 6,
+    "reason": "针对 Rust 的 RAG 编码助手思路有价值，但项目处于早期 Alpha，仅覆盖单一语言，生态与稳定性尚未验证，短期实用价值有限。",
+    "risks": []
+  },
+  "tags": [
+    "rust",
+    "rag",
+    "llm",
+    "tui",
+    "code-assistant",
+    "vector-database"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

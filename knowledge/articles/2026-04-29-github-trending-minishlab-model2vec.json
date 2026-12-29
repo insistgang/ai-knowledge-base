@@ -1,0 +1,31 @@
+{
+  "id": "github-20260429-minishlab-model2vec",
+  "title": "MinishLab/model2vec: Model2Vec 提供静态嵌入库，通过逐 token 查表替代 Transformer 推理，宣称 CPU 上最高快 ",
+  "source": "github-trending",
+  "source_url": "https://github.com/MinishLab/model2vec",
+  "collected_at": "2026-04-29T00:00:00Z",
+  "summary": "Model2Vec 提供静态嵌入库，通过逐 token 查表替代 Transformer 推理，宣称 CPU 上最高快 3 万倍，并支持稀疏检索与分类器。",
+  "analysis": {
+    "tech_highlights": [
+      "逐 token 向量查表，无需运行 Transformer，显著降低推理开销",
+      "提供预训练稠密模型，可用于检索、分类、聚类与 RAG",
+      "稀疏模型可存入倒排索引，宣称在多数检索基准上优于 BM25",
+      "支持从稠密静态模型构建稀疏模型，并可微调分类器"
+    ],
+    "relevance_score": 8,
+    "reason": "对需要低延迟、低资源嵌入与检索的开发者有直接帮助，静态模型思路实用；但性能与效果声明来自项目自述，需自行验证。",
+    "risks": []
+  },
+  "tags": [
+    "embeddings",
+    "static-embeddings",
+    "sparse-retrieval",
+    "nlp",
+    "python"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

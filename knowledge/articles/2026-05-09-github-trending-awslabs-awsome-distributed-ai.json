@@ -1,0 +1,33 @@
+{
+  "id": "github-20260509-awslabs-awsome-distributed-ai",
+  "title": "awslabs/awsome-distributed-ai: AWS 官方分布式 AI 训练与推理参考架构及示例集合，覆盖 HyperPod、ParallelCluster、PCS、",
+  "source": "github-trending",
+  "source_url": "https://github.com/awslabs/awsome-distributed-ai",
+  "collected_at": "2026-05-09T00:00:00Z",
+  "summary": "AWS 官方分布式 AI 训练与推理参考架构及示例集合，覆盖 HyperPod、ParallelCluster、PCS、EKS 等平台，含 PyTorch、Megatron-LM、vLLM 等框架实践。",
+  "analysis": {
+    "tech_highlights": [
+      "覆盖 SageMaker HyperPod、ParallelCluster、AWS PCS、EKS 多平台部署路径",
+      "包含 PyTorch DDP/FSDP、Megatron-LM、NeMo 等训练框架与并行优化示例",
+      "提供 vLLM、SGLang、NVIDIA Dynamo 等推理引擎的参考架构",
+      "配套 Workshop 与博客，提供集群运维与 LLM 训练实操指导"
+    ],
+    "relevance_score": 7,
+    "reason": "面向 AWS 上大规模分布式训练与推理的官方参考架构和可运行示例，对使用 AWS 基础设施的开发者与研究者有直接参考价值；但内容强绑定 AWS 生态，通用性受限。",
+    "risks": []
+  },
+  "tags": [
+    "aws",
+    "distributed-training",
+    "distributed-inference",
+    "kubernetes",
+    "llm",
+    "gpu"
+  ],
+  "audience": [
+    "developer",
+    "researcher",
+    "mlops-engineer"
+  ],
+  "status": "reviewed"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "github-20261104-redai-studio-relax",
+  "title": "redai-studio/Relax: 小红书 AI Infra 开源的异步全模态 RL 后训练框架，基于 Ray Serve、Megatron-LM 与 SG",
+  "source": "github-trending",
+  "source_url": "https://github.com/redai-studio/Relax",
+  "collected_at": "2026-11-04T00:00:00Z",
+  "summary": "小红书 AI Infra 开源的异步全模态 RL 后训练框架，基于 Ray Serve、Megatron-LM 与 SGLang，通过 TransferQueue 解耦训练与推理。",
+  "analysis": {
+    "tech_highlights": [
+      "基于 Ray Serve 的六层服务化架构，各角色独立部署，支持弹性调度与故障恢复",
+      "TransferQueue 实现训练与推理完全解耦，Rollout/Actor/Reference 等异步运行于独立 GPU 集群",
+      "统一支持文本、图像、视频、音频的全模态 RL 后训练，声称可端到端训练 Qwen3-Omni",
+      "以 Megatron-LM 为训练后端、SGLang 为推理引擎，面向大规模分布式 RL"
+    ],
+    "relevance_score": 7,
+    "reason": "面向多模态大模型 RL 后训练的工程化框架，异步解耦与服务化设计对分布式训练开发者有直接参考价值；但项目较新，实际性能与稳定性尚需社区验证。",
+    "risks": []
+  },
+  "tags": [
+    "reinforcement-learning",
+    "multimodal",
+    "distributed-training",
+    "ray-serve",
+    "post-training",
+    "grpo"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "github-20260930-mnemon-dev-mnemon",
+  "title": "mnemon-dev/mnemon: Mnemon 是面向 AI Agent 的持久记忆基础设施，用 Go 编写为单一二进制，提供跨会话知识图谱记忆、本地会话",
+  "source": "github-trending",
+  "source_url": "https://github.com/mnemon-dev/mnemon",
+  "collected_at": "2026-09-30T00:00:00Z",
+  "summary": "Mnemon 是面向 AI Agent 的持久记忆基础设施，用 Go 编写为单一二进制，提供跨会话知识图谱记忆、本地会话全文检索与版本化记录管理，由宿主 LLM 充当监督层。",
+  "analysis": {
+    "tech_highlights": [
+      "以宿主 LLM 作为监督层，二进制只做确定性计算（存储、图索引、搜索），无需内置模型或额外 API Key",
+      "单一 Go 二进制，包含 Memory、Index、Horizon 三个可独立运行的工具",
+      "跨会话记忆图谱，支持在本地浏览器中浏览记忆图",
+      "Index 支持全文检索与只读 SQL，并可对照原文核验结果",
+      "Horizon 提供带引用的版本化记录（事件、事实、线程、视图）及 CLI/HTTP API",
+      "宣称兼容 Claude Code、DeepSeek Harness、OpenClaw 等 Agent 运行时"
+    ],
+    "relevance_score": 7,
+    "reason": "针对 Agent 长期记忆这一实际痛点，架构思路清晰（宿主 LLM 监督 + 确定性存储/检索），单二进制部署门槛低，对构建 Agent 的开发者有直接帮助；但项目较新、生态与成熟度尚待验证，且兼容性声明来自 README 未独立核实。",
+    "risks": []
+  },
+  "tags": [
+    "agent-memory",
+    "knowledge-graph",
+    "llm-agent",
+    "golang",
+    "cli",
+    "persistent-memory"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

@@ -95,6 +95,85 @@
         "deep-learning",
         "graph-neural-networks"
       ]
+    },
+    {
+      "name": "bnusss/GGN",
+      "url": "https://github.com/bnusss/GGN",
+      "summary": "Gumbel Graph Network (GGN) : A General Deep Learning Framework for Network Reconstruction",
+      "stars": 71,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "A general deep learning framework for network reconstruction and dynamics learning\nThis repository will contain the official PyTorch implementation of:\nA general deep learning framework for network reconstruction and dynamics learning\nZhang Zhang, Yi Zhao, Jing Liu, Shuo Wang,Ruyi Tao, Ruyue Xin and Jiang Zhang \\ ( \\ : Corresponding author)\nDownload PDF\nAbstract:\nMany complex processes can be viewed as dynamical systems on networks. However, in real cases, only the performances of the system are known, the network structure and the dynamical rules are not observed. Therefore, recovering latent network structure and dynamics from observed time series data are important tasks because it may help us to open the black box, and even to build up the model of a complex system automatically. Although this problem hosts a wealth of potential applications in biology, earth science, and epidemics etc., conventional methods have limitations. In this work, we introduce a new framework, Gumbel Graph Network (GGN), which is a model-free, data-driven deep learning framework to accomplish the reconstruction of both network connections and the dynamics on it. Our model consists of two jointly traine"
+    },
+    {
+      "name": "YuvrajSingh-mist/smolcluster",
+      "url": "https://github.com/YuvrajSingh-mist/smolcluster",
+      "summary": "Educational distributed training and inference library for heterogeneous local hardware: Mac minis, Raspberry Pis and GPUs over plain Python sockets. FSDP, GRPO, parameter-server, expert and data parallelism.",
+      "stars": 98,
+      "language": "Python",
+      "topics": [
+        "apple-silicon",
+        "data-parallelism",
+        "distributed-computing",
+        "distributed-inference",
+        "distributed-training",
+        "edge-computing",
+        "educational",
+        "expert-parallelism",
+        "fsdp",
+        "grpo",
+        "heterogeneous-computing",
+        "llm-training",
+        "local-ai",
+        "mac-mini",
+        "model-parallelism",
+        "parameter-server",
+        "pytorch",
+        "raspberry-pi",
+        "socket-programming",
+        "zero"
+      ],
+      "readme_excerpt": "Smolcluster\nA distributed deep learning library for training neural networks across heterogeneous hardware using PyTorch and socket-based communication\nWebsite: smolcluster.com\ngrove TUI — zero setup, runs immediately\nThe fastest way to see smolcluster's training algorithms in action. grove is a terminal dashboard that allows you to discover and connect to both mac-based and Linux-based nodes seamlessly (NO SSH REQUIRED!), giving you a live unified view across every node in your cluster — no config files, no IPs, no extra services.\nWorkers auto-discover the coordinator via AirDrop/mDNS on Mac or TCP/mDNS on Jetson and Linux. Every training algorithm (FSDP, ClassicDP, EDP, SyncPS, EP, GRPO) reports into it automatically — no code changes needed.\nFor full setup instructions see the quickstart guide. For grove internals and transport options see the grove README.\nFeatures\nDistributed Training Algorithms : Fully Sharded Data Parallel (ZeRO-optimized), Classic Data Parallelism (All-Reduce), Elastic Distributed Parallelism, Synchronous Parameter Server (SyncPS), Expert Parallelism (EP), and Model Parallelism\nHeterogeneous Hardware : Mac minis, Raspberry Pis, MacBooks, and Windows machine"
+    },
+    {
+      "name": "PFund-Software-Ltd/pfund",
+      "url": "https://github.com/PFund-Software-Ltd/pfund",
+      "summary": "Algo-Trading Framework for Polars. Machine/Deep Learning Ready. Backtest → Train → Trade → Monitor.",
+      "stars": 70,
+      "language": "Python",
+      "topics": [
+        "algo-trading",
+        "backtesting",
+        "crypto",
+        "deep-learning",
+        "event-driven",
+        "machine-learning",
+        "stocks",
+        "vectorized-backtesting"
+      ],
+      "readme_excerpt": "pfund : The Algo-Trading Framework for Polars\nWebsite · Documentation\n[pfeed]:\n[pytrade]:\n[Hyperliquid]:\n[Interactive Brokers]:\n[polars]:\n[pytorch]:\n[sklearn]:\n[duckdb]:\n[marimo]:\n[numba]:\n[ray]:\n[vectorbt]:\n[uv]:\n⚠️ Important Notice: pfund is NOT a cryptocurrency project, has never issued any coin or token, and has no plans to do so. It is not affiliated with PFund ( pfund.tech ), Pump.Fund ( PFUND ), or any similarly named token, meme coin, launchpad, or blockchain project.\nProblem\nMachine learning ( AI ) and data engineering ( Big Data ) fields are advancing every year, but everyday traders are not able to enjoy the benefits of these improvements, leading to a widening gap between retail traders and professional traders.\nSolution\npfund bridges the gap between algo-trading, machine learning, and data engineering ― bringing modern tools like [polars], [pytorch], and [duckdb] directly into your trading workflow so you can focus on strategy research while the framework handles the rest.\npfund (/piː fʌnd/) is a dataframe-centric algo-trading framework built around [polars] with a DAG-based component architecture ― features, models, and strategies . It covers the full trading lifecycl"
+    },
+    {
+      "name": "meta-pytorch/dist_moe",
+      "url": "https://github.com/meta-pytorch/dist_moe",
+      "summary": "Dist-MoE implements Speed-of-Light distributed Mixture-of-Experts forward and backward kernels. They are highly optimized and fused comm-compute kernels for training and inference on SM100+ GPUs",
+      "stars": 85,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Dist-MoE\nDist-MoE provides speed-of-light distributed Mixture-of-Experts kernels for\nNVIDIA SM100 and newer GPUs. Its fused communication-compute pipelines combine\ntoken dispatch, grouped expert GEMMs, and token combine for high-throughput\ntraining and inference.\nThe dist moe package consumes caller-provided top-k expert IDs and scores,\nand owns the communication buffers, activation planning, scratch memory, and\ngraph-stable PyTorch operations needed to execute routed experts.\nContents\nSupported modes\nInstall\nRun the BF16 quickstart\nUnderstand the execution model\nChoose a precision and pipeline\nPlan memory\nManage context lifetime\nUse graph and checkpoint features\nUse advanced features\nPublic API\nRead the detailed guides\nAcknowledgements\nSupported modes\nPrecision Pipeline Training Inference\nBF16 Standard Yes Yes\nMXFP8 E4M3 Staged or Mega Yes Yes\nNVFP4 Staged or Mega No Yes\nAll supported modes work with non-strict make fx , CUDA graphs, and optional\nVMM host-backed scratch. Training modes include forward and backward.\nThe package also supports prepared MXFP8 and NVFP4 weights, device-selected\nactivation slots, plain and clamped SwiGLU, BF16 and MXFP8 E4M3 SiTU-GLU,\nfused post-expert"
+    },
+    {
+      "name": "ANTsX/ANTsRNet",
+      "url": "https://github.com/ANTsX/ANTsRNet",
+      "summary": "Medical image analysis framework merging ANTsR and deep learning",
+      "stars": 69,
+      "language": "R",
+      "topics": [
+        "convolutional-neural-networks",
+        "deep-learning",
+        "r"
+      ],
+      "readme_excerpt": "ANTsRNet\nA collection of deep learning architectures and applications ported to the R language and tools for basic medical image processing. Based on keras and tensorflow with cross-compatibility with our python analog ANTsPyNet.\nA large collection of common deep learning architectures for medical imaging that can be initialized\nVarious pre-trained deep learning models to perform key medical imaging tasks\nUtility functions to improve training and evaluating of deep learning models on medical images\nOverview\nInstallation\nPrerequisites\nYou will need R (>=3.2) and C/C++ development tools including CMake (>= 3.16.3).\nInstallation steps\nFirst, install keras in R\nThen from the command line:\nArchitectures\nImage voxelwise segmentation/regression\nU-Net (2-D, 3-D)\nU-Net + ResNet (2-D, 3-D)\nDense U-Net (2-D, 3-D)\nImage classification/regression\nAlexNet (2-D, 3-D)\nVGG (2-D, 3-D)\nResNet (2-D, 3-D)\nResNeXt (2-D, 3-D)\nWideResNet (2-D, 3-D)\nDenseNet (2-D, 3-D)\nObject detection\nImage super-resolution\nSuper-resolution convolutional neural network (SRCNN) (2-D, 3-D)\nExpanded super-resolution (ESRCNN) (2-D, 3-D)\nDenoising auto encoder super-resolution (DSRCNN) (2-D, 3-D)\nDeep denoise super-resolution"
     }
   ]
 }

@@ -1,0 +1,34 @@
+{
+  "id": "github-20261106-nowledge-co-hawdb",
+  "title": "nowledge-co/hawdb: HawDB 是 Rust 编写的 AI 原生嵌入式数据库，融合图、关系、词法与向量检索，为智能体提供有界上下文与写时复制",
+  "source": "github-trending",
+  "source_url": "https://github.com/nowledge-co/hawdb",
+  "collected_at": "2026-11-06T00:00:00Z",
+  "summary": "HawDB 是 Rust 编写的 AI 原生嵌入式数据库，融合图、关系、词法与向量检索，为智能体提供有界上下文与写时复制分支。",
+  "analysis": {
+    "tech_highlights": [
+      "图结构、关系行、词法搜索与向量搜索共享同一引擎，单次检索流水线完成候选、过滤、图遍历、重排与快照回填",
+      "面向智能体工作负载：参数化 Cypher/SQL 查询，显式行数与负载预算，超预算直接失败而非静默截断",
+      "读事务固定于单一已发布快照，保证多步计划看到一致状态",
+      "写时复制分支仅消耗元数据与空 WAL，智能体可在独立分支上试错而不影响主库或其他智能体",
+      "崩溃安全的单进程嵌入式设计，Apache-2.0 许可"
+    ],
+    "relevance_score": 7,
+    "reason": "针对智能体记忆与上下文层这一新兴需求，将图/向量/关系检索与分支隔离整合进嵌入式数据库，设计思路清晰且对构建 agent 应用的开发者有直接帮助；但项目较新，生态成熟度与生产验证情况尚不明确，故未给更高分。",
+    "risks": []
+  },
+  "tags": [
+    "rust",
+    "embedded-database",
+    "graph-database",
+    "vector-search",
+    "ai-agents",
+    "memory-database",
+    "cypher"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

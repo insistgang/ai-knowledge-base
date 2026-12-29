@@ -1,0 +1,34 @@
+{
+  "id": "github-20261006-bibinprathap-veritasgraph",
+  "title": "bibinprathap/VeritasGraph: VeritasGraph 是 Python 开源知识图谱与 GraphRAG 框架，支持本体感知检索、多跳推理、可验证引",
+  "source": "github-trending",
+  "source_url": "https://github.com/bibinprathap/VeritasGraph",
+  "collected_at": "2026-10-06T00:00:00Z",
+  "summary": "VeritasGraph 是 Python 开源知识图谱与 GraphRAG 框架，支持本体感知检索、多跳推理、可验证引用与受治理回答，可本地或云端运行。",
+  "analysis": {
+    "tech_highlights": [
+      "本体与业务术语治理：实体类型、谓词和术语经 proposed→certified→deprecated 流转，认证词表引导抽取",
+      "本体编译器：规范化类型与谓词、发现重复实体、建议新术语、校验 domain/range 规则并标记孤立项，仅在映射明确时改图",
+      "受治理回答模式：仅当认证术语覆盖问题时作答，并在引用与检索来源不匹配时拒绝回答",
+      "回答回执：通过 answer id 检查已记录响应的模式与 grounding 信息",
+      "支持 RDF、linked-data、图数据库与 MCP 相关集成，可本地或云端部署"
+    ],
+    "relevance_score": 7,
+    "reason": "项目聚焦 GraphRAG 的可验证归因与本体治理，对构建企业级、可审计的检索增强系统有直接参考价值；但 README 摘录未提供基准数据或成熟度证据，实际效果与生态成熟度需进一步核实。",
+    "risks": []
+  },
+  "tags": [
+    "graph-rag",
+    "knowledge-graph",
+    "ontology",
+    "verifiable-attribution",
+    "llm",
+    "mcp",
+    "python"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

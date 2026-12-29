@@ -1,0 +1,31 @@
+{
+  "id": "github-20261017-microsoft-promptkit",
+  "title": "microsoft/PromptKit: 微软开源的提示词工程组件库，将 persona、协议、输出格式与任务模板组合成可版本控制的提示词，覆盖缺陷排查、代码审查",
+  "source": "github-trending",
+  "source_url": "https://github.com/microsoft/PromptKit",
+  "collected_at": "2026-10-17T00:00:00Z",
+  "summary": "微软开源的提示词工程组件库，将 persona、协议、输出格式与任务模板组合成可版本控制的提示词，覆盖缺陷排查、代码审查、安全审计等工程任务，宣称兼容任意 LLM。",
+  "analysis": {
+    "tech_highlights": [
+      "组件化提示词：persona、协议、格式、模板可自由拼接复用",
+      "提示词纳入版本控制，支持系统性迭代与漂移检测",
+      "提供 bootstrap、对抗式审计、漂移检测三类交互工作流",
+      "README 声称含 157 个组件（15 persona、48 协议、21 格式、5 分类法、64 模板）"
+    ],
+    "relevance_score": 6,
+    "reason": "将提示词作为工程化资产管理，对使用 LLM 的团队有参考价值；但本质是提示词模板库而非技术突破，实际效果依赖具体模型与任务，且 README 中的组件数量与效果宣称未经独立验证。",
+    "risks": []
+  },
+  "tags": [
+    "prompt-engineering",
+    "llm",
+    "developer-tools",
+    "agentic-ai",
+    "code-review"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

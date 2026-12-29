@@ -1,0 +1,391 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-05-09T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": 6.3,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/VinF/deer",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 5,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "摘要未提及 README 中明确的 Python 3.6 与 Keras>=2.6 依赖，技术栈时效性信息缺失"
+        },
+        {
+          "field": "technical_depth",
+          "note": "仅列出算法名称，未给出实现细节或性能证据"
+        }
+      ],
+      "overall_comment": "摘要准确概括了 DeeR 的定位与内置算法，但证据仅来自 README，缺少维护状态与文档完整度信息；技术栈较旧，与 LLM/Agent 关联弱。",
+      "raw": {
+        "name": "VinF/deer",
+        "url": "https://github.com/VinF/deer",
+        "summary": "DEEp Reinforcement learning framework",
+        "stars": 489,
+        "language": "Python",
+        "topics": [
+          "deep-reinforcement-learning",
+          "policy-gradient",
+          "q-learning"
+        ],
+        "readme_excerpt": ".. - - mode: rst - -\nPython27 Python36 PyPi License\n.. Python27:\n.. Python36:\n.. PyPi image::\n.. PyPi:\n.. License:\nDeeR\n====\nDeeR is a python library for Deep Reinforcement. It is build with modularity in mind so that it can easily be adapted to any need. It provides many possibilities out of the box such as Double Q-learning, prioritized Experience Replay, Deep deterministic policy gradient (DDPG), Combined Reinforcement via Abstract Representations (CRAR). Many different environment examples are also provided (some of them using OpenAI gym).\nDependencies\n============\nThis framework is tested to work under Python 3.6.\nThe required dependencies are NumPy >= 1.10, joblib >= 0.9. You also need Keras>=2.6.\nFor running the examples, Matplotlib >= 1.1.1 is required.\nFor running the atari games environment, you need to install ALE >= 0.4.\nFull Documentation\n==================\nThe documentation is available at :"
+      },
+      "analysis": {
+        "summary": "DeeR 是一个模块化的 Python 深度强化学习库，内置 Double Q-learning、优先经验回放、DDPG、CRAR 等算法，并提供 OpenAI Gym 等环境示例。",
+        "tech_highlights": [
+          "模块化设计，便于按需扩展和适配",
+          "内置 Double Q-learning、优先经验回放、DDPG、CRAR 等算法",
+          "提供多种环境示例，部分基于 OpenAI Gym",
+          "依赖较轻：NumPy、joblib、Keras"
+        ],
+        "relevance_score": 5,
+        "reason": "项目定位清晰，算法覆盖较全，但 README 显示其测试环境为 Python 3.6、Keras>=2.6，技术栈较旧；仓库活跃度、维护状态和文档完整度无法从给定信息核实，短期直接使用价值有限，适合作为学习或参考实现。",
+        "suggested_tags": [
+          "reinforcement-learning",
+          "deep-learning",
+          "python",
+          "keras",
+          "openai-gym"
+        ],
+        "audience": [
+          "developer",
+          "researcher",
+          "student"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 6.3,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/VinF/deer",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 5,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要未提及 README 中明确的 Python 3.6 与 Keras>=2.6 依赖，技术栈时效性信息缺失"
+            },
+            {
+              "field": "technical_depth",
+              "note": "仅列出算法名称，未给出实现细节或性能证据"
+            }
+          ],
+          "overall_comment": "摘要准确概括了 DeeR 的定位与内置算法，但证据仅来自 README，缺少维护状态与文档完整度信息；技术栈较旧，与 LLM/Agent 关联弱。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 7.45,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/kubeflow/mpi-operator",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要未提及 MPIJob CRD 与 kustomize/kubectl 安装方式，可补充以增强可操作性"
+            }
+          ],
+          "overall_comment": "摘要准确描述 MPI Operator 的用途与实现语言，技术细节有 README 支持；与分布式训练编排相关，但非 LLM/Agent 核心。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 7.5,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/luohongk/SuperVINS",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要未提及 2.0 版的内存泄漏修复与 TUM 轨迹输出等更新，可酌情补充"
+            }
+          ],
+          "overall_comment": "摘要准确反映 SuperVINS 基于 VINS-Fusion 集成 SuperPoint/LightGlue 的核心改动，技术细节充分；属增量式改进，与 AI/LLM 关联偏弱。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 7.25,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/awslabs/awsome-distributed-ai",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要未提及 Workshop 与博客等配套学习资源，可补充以体现实用性"
+            }
+          ],
+          "overall_comment": "摘要准确概括 AWS 分布式 AI 参考架构覆盖的平台与框架，技术细节有 README 支持；内容强绑定 AWS 生态，通用性受限。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.25,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/grobidOrg/delft",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要未提及可复现与基准测试这一主要设计目标，可补充"
+            }
+          ],
+          "overall_comment": "摘要准确描述 DeLFT 的框架定位与富文本处理特色，技术细节有 README 支持；技术栈较旧，新颖性有限。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 5,
+        "total_count": 5,
+        "passed_count": 4
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-05-09.json",
+    "knowledge/articles/2026-05-09-github-trending-kubeflow-mpi-operator.json",
+    "knowledge/articles/2026-05-09-github-trending-luohongk-supervins.json",
+    "knowledge/articles/2026-05-09-github-trending-awslabs-awsome-distributed-ai.json",
+    "knowledge/articles/2026-05-09-github-trending-grobidorg-delft.json",
+    "knowledge/metrics/cost-2026-05-09.json"
+  ],
+  "flagged_at": "2026-12-28T17:01:30Z",
+  "iteration": 1,
+  "analyses_count": 1,
+  "analyses": [
+    {
+      "summary": "DeeR 是一个模块化的 Python 深度强化学习库，内置 Double Q-learning、优先经验回放、DDPG、CRAR 等算法，并提供 OpenAI Gym 等环境示例。",
+      "tech_highlights": [
+        "模块化设计，便于按需扩展和适配",
+        "内置 Double Q-learning、优先经验回放、DDPG、CRAR 等算法",
+        "提供多种环境示例，部分基于 OpenAI Gym",
+        "依赖较轻：NumPy、joblib、Keras"
+      ],
+      "relevance_score": 5,
+      "reason": "项目定位清晰，算法覆盖较全，但 README 显示其测试环境为 Python 3.6、Keras>=2.6，技术栈较旧；仓库活跃度、维护状态和文档完整度无法从给定信息核实，短期直接使用价值有限，适合作为学习或参考实现。",
+      "suggested_tags": [
+        "reinforcement-learning",
+        "deep-learning",
+        "python",
+        "keras",
+        "openai-gym"
+      ],
+      "audience": [
+        "developer",
+        "researcher",
+        "student"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 6.3,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/VinF/deer",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 5,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要未提及 README 中明确的 Python 3.6 与 Keras>=2.6 依赖，技术栈时效性信息缺失"
+          },
+          {
+            "field": "technical_depth",
+            "note": "仅列出算法名称，未给出实现细节或性能证据"
+          }
+        ],
+        "overall_comment": "摘要准确概括了 DeeR 的定位与内置算法，但证据仅来自 README，缺少维护状态与文档完整度信息；技术栈较旧，与 LLM/Agent 关联弱。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 7.45,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/kubeflow/mpi-operator",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要未提及 MPIJob CRD 与 kustomize/kubectl 安装方式，可补充以增强可操作性"
+          }
+        ],
+        "overall_comment": "摘要准确描述 MPI Operator 的用途与实现语言，技术细节有 README 支持；与分布式训练编排相关，但非 LLM/Agent 核心。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 7.5,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/luohongk/SuperVINS",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要未提及 2.0 版的内存泄漏修复与 TUM 轨迹输出等更新，可酌情补充"
+          }
+        ],
+        "overall_comment": "摘要准确反映 SuperVINS 基于 VINS-Fusion 集成 SuperPoint/LightGlue 的核心改动，技术细节充分；属增量式改进，与 AI/LLM 关联偏弱。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 7.25,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/awslabs/awsome-distributed-ai",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要未提及 Workshop 与博客等配套学习资源，可补充以体现实用性"
+          }
+        ],
+        "overall_comment": "摘要准确概括 AWS 分布式 AI 参考架构覆盖的平台与框架，技术细节有 README 支持；内容强绑定 AWS 生态，通用性受限。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.25,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/grobidOrg/delft",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要未提及可复现与基准测试这一主要设计目标，可补充"
+          }
+        ],
+        "overall_comment": "摘要准确描述 DeLFT 的框架定位与富文本处理特色，技术细节有 README 支持；技术栈较旧，新颖性有限。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 5,
+      "total_count": 5,
+      "passed_count": 4
+    }
+  },
+  "errors": []
+}

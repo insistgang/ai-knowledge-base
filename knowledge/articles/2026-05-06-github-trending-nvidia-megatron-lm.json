@@ -1,0 +1,34 @@
+{
+  "id": "github-20260506-nvidia-megatron-lm",
+  "title": "NVIDIA/Megatron-LM: NVIDIA 开源的大规模 Transformer 分布式训练框架，含 Megatron Core 可组合库与 Mega",
+  "source": "github-trending",
+  "source_url": "https://github.com/NVIDIA/Megatron-LM",
+  "collected_at": "2026-05-06T00:00:00Z",
+  "summary": "NVIDIA 开源的大规模 Transformer 分布式训练框架，含 Megatron Core 可组合库与 Megatron-LM 参考实现，支持 TP/PP/DP/EP/CP 并行与 FP8/FP4 混合精度。",
+  "analysis": {
+    "tech_highlights": [
+      "提供 TP、PP、DP、EP、CP 多种并行策略，面向 GPU 优化",
+      "支持 FP16/BF16/FP8/FP4 混合精度训练",
+      "Megatron Core 可组合库便于构建自定义训练框架",
+      "Megatron Bridge 支持 Hugging Face 与 Megatron 检查点双向转换",
+      "覆盖 MoE、多模态、强化学习等生成式 AI 训练场景"
+    ],
+    "relevance_score": 9,
+    "reason": "工业界大规模 LLM 预训练与后训练的事实标准框架之一，并行策略与低精度支持直接服务于前沿模型训练，对开发者和研究者价值极高。",
+    "risks": []
+  },
+  "tags": [
+    "distributed-training",
+    "large-language-models",
+    "model-parallelism",
+    "mixture-of-experts",
+    "mixed-precision",
+    "pytorch"
+  ],
+  "audience": [
+    "developer",
+    "researcher",
+    "ml-engineer"
+  ],
+  "status": "reviewed"
+}

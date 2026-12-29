@@ -1,0 +1,941 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-09-21T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": 3.45,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/vunokfertoas/gemini-prompts",
+      "scores": {
+        "summary_quality": 5,
+        "technical_depth": 2,
+        "relevance": 4,
+        "originality": 2,
+        "formatting": 4
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "摘要复述了仓库自述，但“技能库格式”“本地运行”等均无证据支撑。"
+        },
+        {
+          "field": "technical_depth",
+          "note": "无任何具体技术细节、样例提示词或代码结构，无法评估实际内容。"
+        },
+        {
+          "field": "originality",
+          "note": "仅宣称模板与技能库格式，无独特方法或证据支持。"
+        },
+        {
+          "field": "formatting",
+          "note": "标签堆砌（Gemini提示词重复出现），受众与使用方式说明模糊。"
+        }
+      ],
+      "overall_comment": "宣传性描述为主，缺少可核实的提示词样例、代码结构或实现细节，SEO 堆砌与 Telegram 引流降低可信度。",
+      "raw": {
+        "name": "vunokfertoas/gemini-prompts",
+        "url": "https://github.com/vunokfertoas/gemini-prompts",
+        "summary": "Gemini提示词：Prompt and skill pack for Gemini video and code generation。 相关：Gemini提示词, Gemini prompts, Gemini 提示词。",
+        "stars": 202,
+        "language": "Python",
+        "topics": [
+          "ai",
+          "cli",
+          "gemini-prompts",
+          "open-source",
+          "python"
+        ],
+        "readme_excerpt": "Gemini提示词\nPrompt and skill pack for Gemini video and code generation\n🔥 Gemini提示词 — self-tested · always-latest releases + free beta\n它是什么\nPrompt and skill pack for Gemini video and code generation — Gemini提示词 工具。Video/code prompt templates；Works with Gemini + Claude + GPT；Skill library format。\nVideo/code prompt templates\nWorks with Gemini + Claude + GPT\nSkill library format\nCopy-ready prompts\n快速开始\n常见问题\nGemini提示词 是什么？ — Prompt and skill pack for Gemini video and code generation\n本地运行吗？ — 是，全部本地。\n有免费内测吗？ — 有，在 Telegram 群。\n许可\nMIT"
+      },
+      "analysis": {
+        "summary": "一个面向 Gemini 视频与代码生成的提示词/技能包仓库，宣称提供可复制的提示词模板与技能库格式，支持 Gemini、Claude、GPT，MIT 许可。",
+        "tech_highlights": [
+          "提供视频与代码生成提示词模板",
+          "宣称兼容 Gemini、Claude、GPT 多模型",
+          "采用技能库（skill library）格式组织提示词",
+          "宣称本地运行、MIT 开源许可"
+        ],
+        "relevance_score": 3,
+        "reason": "README 内容极简，仅有宣传性描述与 FAQ，未提供可核实的代码结构、提示词样例或实现细节；仓库名与描述带有明显的 SEO 堆砌特征，且引导至 Telegram 群获取“免费内测”，可信度与实用性存疑，短期价值有限。",
+        "suggested_tags": [
+          "prompt-engineering",
+          "gemini",
+          "llm",
+          "code-generation",
+          "video-generation"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": 6.4,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/AbdelStark/awesome-jepa",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 5,
+        "relevance": 6,
+        "originality": 5,
+        "formatting": 8
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "仅给出 JEPA 概念性定义与目录结构，缺少对具体论文/模型的细节说明。"
+        },
+        {
+          "field": "relevance",
+          "note": "聚焦自监督世界模型，与 LLM/Agent 应用关联间接。"
+        },
+        {
+          "field": "formatting",
+          "note": "topics 为空，标签需补充；语言字段为 CSS 与内容类型不符。"
+        }
+      ],
+      "overall_comment": "结构清晰的 JEPA 资源精选列表，分类导航价值高；但本身不含实现或新方法，与 LLM/Agent 直接相关性中等。",
+      "raw": {
+        "name": "AbdelStark/awesome-jepa",
+        "url": "https://github.com/AbdelStark/awesome-jepa",
+        "summary": "Curated resources for JEPA (Joint Embedding Predictive Architecture) world models and self-supervised learning",
+        "stars": 388,
+        "language": "CSS",
+        "topics": [],
+        "readme_excerpt": "Awesome JEPA\nA curated list of papers, models, code, datasets, and learning resources for Joint Embedding Predictive Architectures (JEPA), the self-supervised approach to world models proposed by Yann LeCun.\nJEPA learns by predicting representations rather than reconstructing pixels or tokens. This page collects the canonical work from Meta FAIR alongside the wider research that has grown around it. Every link was checked and every attribution verified against primary sources in June 2026.\nContents\nWhat is JEPA?\nFoundations\nCore Architectures\nTheory, Analysis, and Recipes\nVariants by Domain\nAudio and Speech\n3D and Point Clouds\nGraphs and Molecules\nTime Series and Tabular Data\nMedical Imaging and Biosignals\nEarth Observation and Remote Sensing\nLanguage and Recommendation\nGenerative Modeling\nWorld Models, Robotics, and Planning\nModels and Weights\nCode and Frameworks\nDatasets\nBenchmarks\nTalks and Lectures\nCourses\nArticles and Explainers\nContributing\nLicense\nWhat is JEPA?\nA Joint Embedding Predictive Architecture predicts the representation of a target signal from the representation of a context signal, entirely in an abstract latent space. Where generative models reconstruct every pix"
+      },
+      "analysis": {
+        "summary": "JEPA（联合嵌入预测架构）资源精选列表，汇集论文、模型、代码、数据集与学习资料，覆盖音频、3D、图、时序、医疗、遥感、机器人世界模型等领域。",
+        "tech_highlights": [
+          "系统整理 JEPA 自监督世界模型的核心论文与架构",
+          "按领域分类的变体、模型权重、代码框架与数据集索引",
+          "包含基准、课程、讲座与解释性文章等学习资源"
+        ],
+        "relevance_score": 6,
+        "reason": "作为精选资源列表，对研究 JEPA 与世界模型方向有导航价值，但本身不含代码实现或新方法，短期直接开发帮助有限。",
+        "suggested_tags": [
+          "awesome-list",
+          "jepa",
+          "self-supervised-learning",
+          "world-models",
+          "deep-learning"
+        ],
+        "audience": [
+          "researcher",
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "source": "github",
+      "source_index": 9,
+      "alignment_valid": true,
+      "weighted_total": 6.45,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/AIGNE-io/aigne-doc-smith",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 6,
+        "relevance": 7,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "未提及用户意图分析（目标读者、使用场景、文档重点推断）这一特色"
+        },
+        {
+          "field": "technical_depth",
+          "note": "README 摘录缺少实现架构、模型调用方式与效果验证细节"
+        }
+      ],
+      "overall_comment": "摘要基本准确，覆盖文档生成、多语言与发布；技术细节较浅，未展示独特技术突破或成熟度指标。",
+      "raw": {
+        "name": "AIGNE-io/aigne-doc-smith",
+        "url": "https://github.com/AIGNE-io/aigne-doc-smith",
+        "summary": "AIGNE DocSmith is a powerful, AI-driven documentation generation tool built on the AIGNE Framework. It automates the creation of detailed, structured, and multi-language documentation directly from your source code.",
+        "stars": 165,
+        "language": "JavaScript",
+        "topics": [
+          "agent",
+          "ai-document-generator",
+          "aigne",
+          "documentation",
+          "gemini",
+          "openai"
+        ],
+        "readme_excerpt": "DocSmith\nAI-powered documentation generation tool built on the Aigne Framework.\n中文文档\nFeatures\nDocSmith is a complete documentation generation system that provides:\n📚 Generate comprehensive documentation from code repositories, text files, and media resources\n🏗️ Build organized documentation structures and documentation sites\n📝 Intelligently analyze workspace content and generate structured documentation\n🔄 Convert code/project content into readable documentation\n🌍 Multi-language support and documentation localization\n🖼️ Automatic generation and updating of documentation images\n📤 One-click publishing to multiple platforms\nSupports generating:\nTechnical documentation\nUser guides\nAPI references\nTutorials and examples\nProduct documentation\nUser Intent Analysis\nDocSmith automatically analyzes workspace content to infer:\nTarget audience - Primary readers of the documentation (developers, operators, end users, etc.)\nUse cases - Context in which users consult the documentation (first contact, development integration, troubleshooting, etc.)\nDocumentation focus - Documentation type (user guide, API reference, quick start, architecture overview, etc.)\nInference results are presented to users f"
+      },
+      "analysis": {
+        "summary": "基于 AIGNE 框架的 AI 文档生成工具，可从代码仓库、文本和媒体资源自动生成结构化、多语言文档并支持一键发布。",
+        "tech_highlights": [
+          "基于 AIGNE Agent 框架，自动分析工作区内容并推断目标读者、使用场景与文档重点",
+          "支持从代码、文本和媒体资源生成技术文档、API 参考、教程等多类型文档",
+          "提供多语言支持、文档图片自动生成与更新，以及多平台一键发布"
+        ],
+        "relevance_score": 6,
+        "reason": "项目定位清晰，覆盖文档生成、结构组织、多语言与发布等完整流程，对需要自动化文档的团队有参考价值；但当前信息未展示独特技术突破或可验证的成熟度指标，短期直接帮助有限。",
+        "suggested_tags": [
+          "ai-documentation",
+          "agent",
+          "code-analysis",
+          "multi-language",
+          "javascript"
+        ],
+        "audience": [
+          "developer",
+          "technical-writer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.25,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/lybic/agent",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 9,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要基本准确，但“多智能体运行时基础设施”在摘录中仅一句概括，缺少支撑细节。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "仅列出跨平台、多 LLM 提供商等特性，未提供架构、接口或实现细节；OS-World 成绩无验证信息。"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 为空，标签需补充；README 摘录含占位文本与截断链接。"
+            }
+          ],
+          "overall_comment": "定位清晰，Computer Use Agent 方向相关性强；但 README 摘录信息有限，OS-World 排名等声明缺少可核实细节，技术深度受限。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 3.45,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/vunokfertoas/gemini-prompts",
+          "scores": {
+            "summary_quality": 5,
+            "technical_depth": 2,
+            "relevance": 4,
+            "originality": 2,
+            "formatting": 4
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要复述了仓库自述，但“技能库格式”“本地运行”等均无证据支撑。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "无任何具体技术细节、样例提示词或代码结构，无法评估实际内容。"
+            },
+            {
+              "field": "originality",
+              "note": "仅宣称模板与技能库格式，无独特方法或证据支持。"
+            },
+            {
+              "field": "formatting",
+              "note": "标签堆砌（Gemini提示词重复出现），受众与使用方式说明模糊。"
+            }
+          ],
+          "overall_comment": "宣传性描述为主，缺少可核实的提示词样例、代码结构或实现细节，SEO 堆砌与 Telegram 引流降低可信度。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 6.4,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/AbdelStark/awesome-jepa",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 5,
+            "relevance": 6,
+            "originality": 5,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "仅给出 JEPA 概念性定义与目录结构，缺少对具体论文/模型的细节说明。"
+            },
+            {
+              "field": "relevance",
+              "note": "聚焦自监督世界模型，与 LLM/Agent 应用关联间接。"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 为空，标签需补充；语言字段为 CSS 与内容类型不符。"
+            }
+          ],
+          "overall_comment": "结构清晰的 JEPA 资源精选列表，分类导航价值高；但本身不含实现或新方法，与 LLM/Agent 直接相关性中等。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 7.4,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/elie222/rakazo",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 9,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "功能列表较全，但无架构说明、部署要求或性能数据。"
+            },
+            {
+              "field": "summary",
+              "note": "摘要准确，但“独立记忆、例程、应用和沙箱电脑”为功能罗列，未体现实现方式。"
+            },
+            {
+              "field": "originality",
+              "note": "与多个同类产品对标，差异化主要靠功能组合，证据不足以判断独特性。"
+            }
+          ],
+          "overall_comment": "自托管 AI 助手定位明确，沙箱电脑、多代理协作、调度与 MCP 集成等能力实用；但缺少架构细节与成熟度/性能证据。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.3,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/alexshpunt/pi-agent-computer-use",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "有 UI 树、截图、真实输入与闭环校验等细节，但缺少接口设计、依赖与限制说明。"
+            },
+            {
+              "field": "relevance",
+              "note": "面向 Pi 编码代理的 Windows 桌面操作，适用范围较窄。"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 较全，但 README 摘录截断，缺少安装与使用说明。"
+            }
+          ],
+          "overall_comment": "UI 树与截图结合、操作后闭环校验的方案具体，长时任务演示有说服力；但聚焦 Windows 与 Pi 生态，通用性有限。"
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": 7.55,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/adammpkins/llama-terminal-completion",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及纯 Go 单二进制、无 CGO 等关键实现特点，可补充"
+            },
+            {
+              "field": "tags",
+              "note": "topics 含 python 但项目为 Go，标签需以证据为准"
+            }
+          ],
+          "overall_comment": "摘要准确覆盖核心功能，技术细节有 README 支持（纯 Go、Agent/MCP、RAG、会话），但属工具类应用，创新性有限；MCP/RAG 成熟度未验证。"
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": 7.4,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/LucaOne/LucaOne",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 7,
+            "originality": 8,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及 Hugging Face 接口与序列级/token 级微调能力"
+            },
+            {
+              "field": "technical_depth",
+              "note": "README 摘录未给出模型规模、训练数据或评测指标，深度受限"
+            }
+          ],
+          "overall_comment": "摘要准确，统一核酸与蛋白质的生物基础模型有特色，含代码、权重与 HF 接口；领域专门，通用开发者价值有限。"
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": 7.5,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/bentoml/OpenLLM",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 5,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及支持自定义模型仓库与多推理后端"
+            },
+            {
+              "field": "technical_depth",
+              "note": "未说明具体推理后端名称与性能数据"
+            }
+          ],
+          "overall_comment": "摘要准确，OpenAI 兼容 API、内置聊天 UI、Docker/K8s 部署均有证据支持；属工程封装类工具，创新性一般。"
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": 7.7,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/auto-use/Auto-Use",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及 AppleScript/TCC 权限处理与沙箱 Bash 等安全设计"
+            },
+            {
+              "field": "technical_depth",
+              "note": "无性能或任务成功率数据，成熟度无法判断"
+            }
+          ],
+          "overall_comment": "摘要准确，混合 Accessibility 树与视觉、多代理层级、沙箱子代理等技术细节有 README 支持；缺少基准评测与生产验证证据。"
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": 6.45,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/AIGNE-io/aigne-doc-smith",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及用户意图分析（目标读者、使用场景、文档重点推断）这一特色"
+            },
+            {
+              "field": "technical_depth",
+              "note": "README 摘录缺少实现架构、模型调用方式与效果验证细节"
+            }
+          ],
+          "overall_comment": "摘要基本准确，覆盖文档生成、多语言与发布；技术细节较浅，未展示独特技术突破或成熟度指标。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 10,
+        "total_count": 10,
+        "passed_count": 7
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-09-21.json",
+    "knowledge/articles/2026-09-21-github-trending-lybic-agent.json",
+    "knowledge/articles/2026-09-21-github-trending-elie222-rakazo.json",
+    "knowledge/articles/2026-09-21-github-trending-alexshpunt-pi-agent-computer-use.json",
+    "knowledge/articles/2026-09-21-github-trending-adammpkins-llama-terminal-completion.json",
+    "knowledge/articles/2026-09-21-github-trending-lucaone-lucaone.json",
+    "knowledge/articles/2026-09-21-github-trending-bentoml-openllm.json",
+    "knowledge/articles/2026-09-21-github-trending-auto-use-auto-use.json",
+    "knowledge/metrics/cost-2026-09-21.json"
+  ],
+  "flagged_at": "2026-12-29T01:04:09Z",
+  "iteration": 1,
+  "analyses_count": 3,
+  "analyses": [
+    {
+      "summary": "一个面向 Gemini 视频与代码生成的提示词/技能包仓库，宣称提供可复制的提示词模板与技能库格式，支持 Gemini、Claude、GPT，MIT 许可。",
+      "tech_highlights": [
+        "提供视频与代码生成提示词模板",
+        "宣称兼容 Gemini、Claude、GPT 多模型",
+        "采用技能库（skill library）格式组织提示词",
+        "宣称本地运行、MIT 开源许可"
+      ],
+      "relevance_score": 3,
+      "reason": "README 内容极简，仅有宣传性描述与 FAQ，未提供可核实的代码结构、提示词样例或实现细节；仓库名与描述带有明显的 SEO 堆砌特征，且引导至 Telegram 群获取“免费内测”，可信度与实用性存疑，短期价值有限。",
+      "suggested_tags": [
+        "prompt-engineering",
+        "gemini",
+        "llm",
+        "code-generation",
+        "video-generation"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "JEPA（联合嵌入预测架构）资源精选列表，汇集论文、模型、代码、数据集与学习资料，覆盖音频、3D、图、时序、医疗、遥感、机器人世界模型等领域。",
+      "tech_highlights": [
+        "系统整理 JEPA 自监督世界模型的核心论文与架构",
+        "按领域分类的变体、模型权重、代码框架与数据集索引",
+        "包含基准、课程、讲座与解释性文章等学习资源"
+      ],
+      "relevance_score": 6,
+      "reason": "作为精选资源列表，对研究 JEPA 与世界模型方向有导航价值，但本身不含代码实现或新方法，短期直接开发帮助有限。",
+      "suggested_tags": [
+        "awesome-list",
+        "jepa",
+        "self-supervised-learning",
+        "world-models",
+        "deep-learning"
+      ],
+      "audience": [
+        "researcher",
+        "developer"
+      ]
+    },
+    {
+      "summary": "基于 AIGNE 框架的 AI 文档生成工具，可从代码仓库、文本和媒体资源自动生成结构化、多语言文档并支持一键发布。",
+      "tech_highlights": [
+        "基于 AIGNE Agent 框架，自动分析工作区内容并推断目标读者、使用场景与文档重点",
+        "支持从代码、文本和媒体资源生成技术文档、API 参考、教程等多类型文档",
+        "提供多语言支持、文档图片自动生成与更新，以及多平台一键发布"
+      ],
+      "relevance_score": 6,
+      "reason": "项目定位清晰，覆盖文档生成、结构组织、多语言与发布等完整流程，对需要自动化文档的团队有参考价值；但当前信息未展示独特技术突破或可验证的成熟度指标，短期直接帮助有限。",
+      "suggested_tags": [
+        "ai-documentation",
+        "agent",
+        "code-analysis",
+        "multi-language",
+        "javascript"
+      ],
+      "audience": [
+        "developer",
+        "technical-writer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.25,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/lybic/agent",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 9,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要基本准确，但“多智能体运行时基础设施”在摘录中仅一句概括，缺少支撑细节。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "仅列出跨平台、多 LLM 提供商等特性，未提供架构、接口或实现细节；OS-World 成绩无验证信息。"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 为空，标签需补充；README 摘录含占位文本与截断链接。"
+          }
+        ],
+        "overall_comment": "定位清晰，Computer Use Agent 方向相关性强；但 README 摘录信息有限，OS-World 排名等声明缺少可核实细节，技术深度受限。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 3.45,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/vunokfertoas/gemini-prompts",
+        "scores": {
+          "summary_quality": 5,
+          "technical_depth": 2,
+          "relevance": 4,
+          "originality": 2,
+          "formatting": 4
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要复述了仓库自述，但“技能库格式”“本地运行”等均无证据支撑。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "无任何具体技术细节、样例提示词或代码结构，无法评估实际内容。"
+          },
+          {
+            "field": "originality",
+            "note": "仅宣称模板与技能库格式，无独特方法或证据支持。"
+          },
+          {
+            "field": "formatting",
+            "note": "标签堆砌（Gemini提示词重复出现），受众与使用方式说明模糊。"
+          }
+        ],
+        "overall_comment": "宣传性描述为主，缺少可核实的提示词样例、代码结构或实现细节，SEO 堆砌与 Telegram 引流降低可信度。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 6.4,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/AbdelStark/awesome-jepa",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 5,
+          "relevance": 6,
+          "originality": 5,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "仅给出 JEPA 概念性定义与目录结构，缺少对具体论文/模型的细节说明。"
+          },
+          {
+            "field": "relevance",
+            "note": "聚焦自监督世界模型，与 LLM/Agent 应用关联间接。"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 为空，标签需补充；语言字段为 CSS 与内容类型不符。"
+          }
+        ],
+        "overall_comment": "结构清晰的 JEPA 资源精选列表，分类导航价值高；但本身不含实现或新方法，与 LLM/Agent 直接相关性中等。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 7.4,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/elie222/rakazo",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 9,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "功能列表较全，但无架构说明、部署要求或性能数据。"
+          },
+          {
+            "field": "summary",
+            "note": "摘要准确，但“独立记忆、例程、应用和沙箱电脑”为功能罗列，未体现实现方式。"
+          },
+          {
+            "field": "originality",
+            "note": "与多个同类产品对标，差异化主要靠功能组合，证据不足以判断独特性。"
+          }
+        ],
+        "overall_comment": "自托管 AI 助手定位明确，沙箱电脑、多代理协作、调度与 MCP 集成等能力实用；但缺少架构细节与成熟度/性能证据。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.3,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/alexshpunt/pi-agent-computer-use",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "有 UI 树、截图、真实输入与闭环校验等细节，但缺少接口设计、依赖与限制说明。"
+          },
+          {
+            "field": "relevance",
+            "note": "面向 Pi 编码代理的 Windows 桌面操作，适用范围较窄。"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 较全，但 README 摘录截断，缺少安装与使用说明。"
+          }
+        ],
+        "overall_comment": "UI 树与截图结合、操作后闭环校验的方案具体，长时任务演示有说服力；但聚焦 Windows 与 Pi 生态，通用性有限。"
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": 7.55,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/adammpkins/llama-terminal-completion",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及纯 Go 单二进制、无 CGO 等关键实现特点，可补充"
+          },
+          {
+            "field": "tags",
+            "note": "topics 含 python 但项目为 Go，标签需以证据为准"
+          }
+        ],
+        "overall_comment": "摘要准确覆盖核心功能，技术细节有 README 支持（纯 Go、Agent/MCP、RAG、会话），但属工具类应用，创新性有限；MCP/RAG 成熟度未验证。"
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": 7.4,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/LucaOne/LucaOne",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 7,
+          "originality": 8,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及 Hugging Face 接口与序列级/token 级微调能力"
+          },
+          {
+            "field": "technical_depth",
+            "note": "README 摘录未给出模型规模、训练数据或评测指标，深度受限"
+          }
+        ],
+        "overall_comment": "摘要准确，统一核酸与蛋白质的生物基础模型有特色，含代码、权重与 HF 接口；领域专门，通用开发者价值有限。"
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": 7.5,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/bentoml/OpenLLM",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 5,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及支持自定义模型仓库与多推理后端"
+          },
+          {
+            "field": "technical_depth",
+            "note": "未说明具体推理后端名称与性能数据"
+          }
+        ],
+        "overall_comment": "摘要准确，OpenAI 兼容 API、内置聊天 UI、Docker/K8s 部署均有证据支持；属工程封装类工具，创新性一般。"
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": 7.7,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/auto-use/Auto-Use",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及 AppleScript/TCC 权限处理与沙箱 Bash 等安全设计"
+          },
+          {
+            "field": "technical_depth",
+            "note": "无性能或任务成功率数据，成熟度无法判断"
+          }
+        ],
+        "overall_comment": "摘要准确，混合 Accessibility 树与视觉、多代理层级、沙箱子代理等技术细节有 README 支持；缺少基准评测与生产验证证据。"
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": 6.45,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/AIGNE-io/aigne-doc-smith",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及用户意图分析（目标读者、使用场景、文档重点推断）这一特色"
+          },
+          {
+            "field": "technical_depth",
+            "note": "README 摘录缺少实现架构、模型调用方式与效果验证细节"
+          }
+        ],
+        "overall_comment": "摘要基本准确，覆盖文档生成、多语言与发布；技术细节较浅，未展示独特技术突破或成熟度指标。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 10,
+      "total_count": 10,
+      "passed_count": 7
+    }
+  },
+  "errors": []
+}

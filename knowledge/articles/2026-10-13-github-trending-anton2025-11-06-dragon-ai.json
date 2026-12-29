@@ -1,0 +1,34 @@
+{
+  "id": "github-20261013-anton2025-11-06-dragon-ai",
+  "title": "Anton2025-11-06/DRAGON-AI: DRAGON-AI 是 Python 开源企业级 AI 中台，整合模型网关、RAG 知识库、工作流编排、沙箱智能体与企业",
+  "source": "github-trending",
+  "source_url": "https://github.com/Anton2025-11-06/DRAGON-AI",
+  "collected_at": "2026-10-13T00:00:00Z",
+  "summary": "DRAGON-AI 是 Python 开源企业级 AI 中台，整合模型网关、RAG 知识库、工作流编排、沙箱智能体与企业权限治理，并提供本地/云端双模桌面端。",
+  "analysis": {
+    "tech_highlights": [
+      "FastAPI 后端与 Docker/K8s 部署，覆盖模型网关、RAG、工作流和智能体等多类服务",
+      "BM25、向量、重排与知识图谱四路混合检索，并内置 RAGAS 检索评测指标",
+      "可视化工作流画布，支持人工审批节点与子工作流嵌套",
+      "MCP 连接器支持多种认证形态，知识库可发布为 REST 或 MCP 服务",
+      "统一 ACL 权限引擎，覆盖多类资源共享治理"
+    ],
+    "relevance_score": 7,
+    "reason": "项目覆盖企业 AI 应用开发中模型接入、RAG、工作流、智能体与权限治理等关键环节，对开发者有直接参考价值；但功能范围广，成熟度、性能与生产可用性仍需实际验证。",
+    "risks": []
+  },
+  "tags": [
+    "ai-agent",
+    "rag",
+    "workflow",
+    "fastapi",
+    "mcp",
+    "enterprise-ai"
+  ],
+  "audience": [
+    "developer",
+    "architect",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

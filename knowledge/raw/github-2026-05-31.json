@@ -94,6 +94,110 @@
         "python",
         "statistical-properties"
       ]
+    },
+    {
+      "name": "zhenglz/dockingML",
+      "url": "https://github.com/zhenglz/dockingML",
+      "summary": "A package for MD, Docking and Machine learning drug discovery pipeline",
+      "stars": 52,
+      "language": "Python",
+      "topics": [
+        "data-cleaning",
+        "docking",
+        "feature-extraction",
+        "machine-learning-classification",
+        "molecular-dynamics",
+        "trajectory-analysis"
+      ],
+      "readme_excerpt": "dockingML v2.0 — Modern Docking, MD & ML Rescoring Pipeline\ndockingML is a Python toolkit that integrates molecular docking ,\nmolecular dynamics simulation and machine-learning rescoring\ninto a reproducible workflow for structure-based drug discovery /\nvirtual screening.\nv2.0 highlights (2025): modern docking engines (Vina 1.2+, GNINA,\nSmina/Vinardo, QVina-W, Vina-CUDA, AutoDock-GPU), updated GROMACS 2022+\nbest-practice simulation parameters with AMBER ff19SB/OPC and\nCHARMM36m/TIP3P-CHARMM presets, vectorised interaction fingerprints\n(OnionNet multi-shell contacts, hydrogen-bond / π-π / salt-bridge /\nhalogen-bond PLIFs), classical ML rescoring (XGBoost, LightGBM, RF) with\nconsensus, and optional deep-learning (3D-CNN, GNN) rescoring backends.\nOpenFF Toolkit + ParmEd replace the legacy tlap + acpype workflow for\ntopology generation (legacy path still preserved).\n🖥️ GROMACS Graphical User Interface (GROMACS-GUI)\nA Python & PyQt6 Graphical User Interface (GUI) tool for GROMACS molecular dynamics simulation setup, execution, parameter editing, and visualization.\nQuick Start\nLaunch the GUI on Windows or Linux:\nWindows:\nLinux / macOS:\nFeatures\n1. Ligand Simulator: Complete protein-ligand"
+    },
+    {
+      "name": "pinecone-io/examples",
+      "url": "https://github.com/pinecone-io/examples",
+      "summary": "Jupyter Notebooks to help you get hands-on with Pinecone vector databases",
+      "stars": 3048,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "ai",
+        "jupyter-notebook",
+        "llm",
+        "pinecone",
+        "python",
+        "rag",
+        "semantic-search",
+        "vector-database",
+        "vector-search"
+      ],
+      "readme_excerpt": "Pinecone Examples\nThis repository is a collection of sample applications and Jupyter Notebooks that you can run, download, study and modify in order to get hands-on with\nPinecone vector databases and common AI patterns, tools and algorithms.\nTwo kinds of examples\nThis repo contains:\n1. Production ready examples in ./docs that receive regular review and support from the Pinecone engineering team\n2. Examples optimized for learning and exploration of AI techniques in ./learn and patterns for building different kinds of applications, created and maintained by the Pinecone Developer Advocacy team.\nWe appreciate your feedback and contributions. Please see CONTRIBUTING.md for information on how to contribute to this repo.\nGetting started\nPlease see our Getting started guide in our learn section for detailed instructions and a walkthrough of setting up and running a Jupyter Notebook in Google Colab for experimentation.\nWe love feedback!\nAs you work through these examples, if you encounter any problems or things that are confusing or don't work quite right, please open a new issue :octocat:.\nGetting support and further reading\nVisit our:\nDocumentation\nSupport forums\nContributing\nSee CONTRIB"
+    },
+    {
+      "name": "ARahim3/mlx-tune",
+      "url": "https://github.com/ARahim3/mlx-tune",
+      "summary": "Fine-tune LLMs on your Mac with Apple Silicon. SFT, DPO, GRPO, Vision, TTS, STT, Embedding, and OCR fine-tuning — natively on MLX. Unsloth-compatible API.",
+      "stars": 1506,
+      "language": "Python",
+      "topics": [
+        "apple-silicon",
+        "deep-learning",
+        "huggingface",
+        "large-language-models",
+        "llm",
+        "llm-finetuning",
+        "local-llm",
+        "lora",
+        "machine-learning",
+        "macos",
+        "mlx",
+        "on-device-ai",
+        "peft",
+        "speech-recognition",
+        "speech-to-text",
+        "text-to-speech",
+        "transformers",
+        "unsloth",
+        "vision-language-model",
+        "whisper"
+      ],
+      "readme_excerpt": "Fine-tune LLMs, Vision, Audio, and OCR models on your Mac\nSFT, DPO, GRPO, Vision, TTS, STT, Embedding, and OCR fine-tuning — natively on MLX. Unsloth-compatible API.\n<a href=\" ·\nQuick Start ·\nTraining Methods ·\nExamples ·\nStatus\n[!NOTE]\nName Change : This project was originally called unsloth-mlx . Since it's not an official Unsloth project and to avoid any confusion, it has been renamed to mlx-tune . The vision remains the same — bringing the Unsloth experience to Mac users via MLX. If you were using unsloth-mlx , simply switch to pip install mlx-tune and update your imports from unsloth mlx to mlx tune .\n[!NOTE]\nWhy I Built This (A Personal Note)\nI rely on Unsloth for my daily fine-tuning on cloud GPUs—it's the gold standard for me. But recently, I started working on a MacBook M4 and hit a friction point: I wanted to prototype locally on my Mac, then scale up to the cloud without rewriting my entire training script.\nSince Unsloth relies on Triton (which Macs don't have, yet), I couldn't use it locally. I built mlx-tune to solve this specific \"Context Switch\" problem. It wraps Apple's native MLX framework in an Unsloth-compatible API.\nThe goal isn't to replace Unsloth or claim sup"
+    },
+    {
+      "name": "promptslab/Promptify",
+      "url": "https://github.com/promptslab/Promptify",
+      "summary": "Prompt Engineering | Prompt Versioning | Use GPT or other prompt based models to get structured output. Join our discord for Prompt-Engineering, LLMs and other latest research",
+      "stars": 4646,
+      "language": "Python",
+      "topics": [
+        "chatgpt",
+        "chatgpt-api",
+        "chatgpt-python",
+        "gpt-3",
+        "gpt-3-prompts",
+        "gpt-4",
+        "gpt-4-api",
+        "gpt3-library",
+        "large-language-models",
+        "machine-learning",
+        "nlp",
+        "openai",
+        "prompt-engineering",
+        "prompt-toolkit",
+        "prompt-tuning",
+        "prompt-versioning",
+        "prompting",
+        "prompts",
+        "promptversioning",
+        "transformers"
+      ],
+      "readme_excerpt": "Promptify\nTask-based NLP engine with Pydantic structured outputs, built-in evaluation, and LiteLLM as the universal LLM backend. Think \"scikit-learn for LLM-powered NLP\".\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\nInstallation\nWith pip\nRequires Python 3.9+.\nor\nFor evaluation metrics support:\nQuick Tour\n3-Line NER\nOutput:\nClassification\nQuestion Answering\nCustom Task with Any Pydantic Schema\nAny Provider - Just Change the Model String\nBatch Processing\nAsync Support\nBuilt-in Evaluation\nFeatures\n2-3 lines of code for any NLP task -no training data required\nPydantic structured outputs -type-safe results, not raw strings\nAny LLM provider via LiteLLM -OpenAI, Anthropic, Google, Ollama, Azure, and 100+ more\nBuilt-in tasks -NER, Classification (binary/multiclass/multilabel), QA, Summarization, Relation Extraction, SQL Generation, and more\nCustom tasks -bring your own Pydantic schema for any structured output\nFew-shot examples -easily add examples to improve accuracy\nDomain specialization -pass domain=\"medical\" or any domain for context-aware prompts\nBatch processing -async concurrency under the hood for processing multiple texts\nAsync support -native await support with acall()\nEvaluation fram"
+    },
+    {
+      "name": "VexDB-THU/VexDB-Lite",
+      "url": "https://github.com/VexDB-THU/VexDB-Lite",
+      "summary": "A cross-platform vector database, which can be integrated into existing databases as a plugin.",
+      "stars": 2240,
+      "language": "C++",
+      "topics": [],
+      "readme_excerpt": "VexDB\nEnglish 中文\nVexDB-Lite extends PostgreSQL, DuckDB, and SQLite with a shared graph index, SIMD distance dispatch, and PQ/RaBitQ quantization kernels. The SQLite edition also includes VexFS, so one database can hold regular tables, vector indexes, and database-managed files.\nSee vexdb duckdb/README.md for the DuckDB extension docs.\nThis root README is a project-level overview and build guide.\n1. Components\n1.1 PostgreSQL: vexdb lite\nCurrent functionality:\nfloatvector(N) type\nDistance functions and operators:\nl2 distance ( )\ncosine distance ( )\ninner product (use for negative inner product / MIPS)\nScalar helpers: vector dims() , vector norm() , l2 normalize() , vexdb index info()\nCREATE INDEX ... USING vexdb graph\nIndex options: m , ef construction , parallel workers , quantizer ( pq / rabitq ), pq m , and memory mode\nPQ and RaBitQ code storage; memory mode='compact' requires quantizer activation rather than silently storing raw index vectors\nOptimizer rewrite into an ANN Index Scan\nShared-memory vector buffer cache and parallel index build\nRuntime settings: vexdb.ef search , vexdb.vec architecture\n1.2 DuckDB: vexdb lite\nCurrent functionality:\nGRAPH INDEX on FLOAT[N] vector colum"
     }
   ]
 }

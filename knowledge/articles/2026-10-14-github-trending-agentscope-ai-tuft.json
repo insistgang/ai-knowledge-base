@@ -1,0 +1,33 @@
+{
+  "id": "github-20261014-agentscope-ai-tuft",
+  "title": "agentscope-ai/TuFT: TuFT 是面向 LLM 的多租户微调平台，通过统一 API 让多用户共享基础设施进行 SFT/RL 微调，兼容 Tin",
+  "source": "github-trending",
+  "source_url": "https://github.com/agentscope-ai/TuFT",
+  "collected_at": "2026-10-14T00:00:00Z",
+  "summary": "TuFT 是面向 LLM 的多租户微调平台，通过统一 API 让多用户共享基础设施进行 SFT/RL 微调，兼容 Tinker SDK，并支持部署到 Modal、Lambda Cloud 等无 GPU 云环境。",
+  "analysis": {
+    "tech_highlights": [
+      "多租户共享基础设施的统一微调 API",
+      "兼容 Tinker SDK 及客户端",
+      "支持 SFT 与 RL 微调",
+      "可部署到 Modal/Lambda Cloud/HF Jobs 等按需云服务，无需本地 GPU",
+      "提供一键安装脚本与预构建 Docker 镜像"
+    ],
+    "relevance_score": 7,
+    "reason": "对需要多用户共享 GPU 资源进行 LLM 微调的团队有直接帮助，且兼容 Tinker 生态、支持无 GPU 云端部署；但项目较新，成熟度与社区规模尚不确定。",
+    "risks": []
+  },
+  "tags": [
+    "llm-finetuning",
+    "multi-tenant",
+    "reinforcement-learning",
+    "sft",
+    "tinker",
+    "python"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

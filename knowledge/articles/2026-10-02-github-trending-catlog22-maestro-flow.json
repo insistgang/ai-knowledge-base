@@ -1,0 +1,32 @@
+{
+  "id": "github-20261002-catlog22-maestro-flow",
+  "title": "catlog22/maestro-flow: Maestro-Flow 是 TypeScript 编写的意图驱动多智能体工作流编排框架，支持 Claude Code、",
+  "source": "github-trending",
+  "source_url": "https://github.com/catlog22/maestro-flow",
+  "collected_at": "2026-10-02T00:00:00Z",
+  "summary": "Maestro-Flow 是 TypeScript 编写的意图驱动多智能体工作流编排框架，支持 Claude Code、Codex、Gemini 等后端，含自适应决策引擎、知识图谱与可视化面板。",
+  "analysis": {
+    "tech_highlights": [
+      "意图驱动编排：将自然语言意图分类到 40+ 命令链，无需手写 YAML 管线",
+      "跨后端调度：同一工作流可混用 Claude、Codex、Gemini、Qwen 等 Agent，支持 Delegate/Team/Wave/Swarm 四种编排模式",
+      "知识自增强：执行中发现的模式与决策持久化为 Spec/Knowhow，并通过 Hook 注入后续 Agent 提示词",
+      "长周期自校正：Odyssey 系列命令支持数小时级自主循环，按检查点动态调整策略"
+    ],
+    "relevance_score": 7,
+    "reason": "面向多智能体 AI 开发的工作流编排，跨后端调度与知识自增强设计对 Agent 工程实践有直接参考价值；但项目较新、依赖特定宿主 CLI（Claude Code/Grok Build 等），生态与稳定性尚待验证。",
+    "risks": []
+  },
+  "tags": [
+    "ai-agents",
+    "workflow-orchestration",
+    "multi-agent",
+    "claude-code",
+    "knowledge-graph",
+    "typescript"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

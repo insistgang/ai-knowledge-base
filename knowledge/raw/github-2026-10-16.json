@@ -1,0 +1,204 @@
+{
+  "source": "github",
+  "collected_at": "2026-10-16T00:00:00Z",
+  "items": [
+    {
+      "name": "oramasearch/oramacore",
+      "url": "https://github.com/oramasearch/oramacore",
+      "summary": "OramaCore is the complete runtime you need for your projects, answer engines, copilots, and search. It includes a fully-fledged full-text search engine, vector database, LLM interface, and many more utilities.",
+      "stars": 267,
+      "language": "Rust",
+      "topics": [
+        "fulltext-search",
+        "inference",
+        "llms",
+        "vector-database",
+        "vector-search"
+      ],
+      "readme_excerpt": "OramaCore is the AI runtime you need for your projects, answer engines,\ncopilots, and search.\nIt includes a fully-fledged full-text search engine, vector database, LLM\ninterface with action planning and reasoning, a JavaScript runtime to write and\nrun your own custom agents on your data, and many more utilities.\nGetting Started\nThe absolute easier way to get started is by following the\ndocker-compose.yml file that you can find in this\nrepository.\nYou can either clone the entire repo or setup oramasearch/oramacore:latest as\nimage in your docker-compose.yml file under the oramacore service.\nThen compile your\nconfiguration file and\nrun it:\nThis will create the following architecture, allowing you to perform\nhigh-performance RAG with little to zero configuration.\nAn NVIDIA GPU is highly recommended for running the application. For production\nusage, we recommend using minimum one NVIDIA A100. Optimal configuration would\ninclude four NVIDIA H100.\nDocument storage\nDocument storage normalizes each batch before reserving Zebo space: IDs are\nsorted in release builds and duplicate IDs keep the last write in that batch.\nThis applies to global read commits, collection read commits, and collecti"
+    },
+    {
+      "name": "z-lab/sparselora",
+      "url": "https://github.com/z-lab/sparselora",
+      "summary": "[ICML 2025] SparseLoRA: Accelerating LLM Fine-Tuning with Contextual Sparsity",
+      "stars": 78,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "SparseLoRA\nAccelerating LLM Fine-Tuning with Contextual Sparsity\nDrop-in acceleration for LoRA fine-tuning. SparseLoRA predicts and skips redundant neurons at each training step using lightweight SVD predictors, reducing compute by up to 2.2x and wall-clock time by 1.6x with no loss in accuracy.\nInstallation\nQuick Start\nAdd three lines to any LoRA training script:\nFull example:\nPre-built Models\nModel Path\nLlama 2 7B z-lab/Llama-2-7b-hf-SparseLoRA\nLlama 2 13B z-lab/Llama-2-13b-hf-SparseLoRA\nLlama 3 8B z-lab/Meta-Llama-3-8B-Instruct-SparseLoRA\nEach directory contains config.json (per-layer sparsity for each mode) and model.safetensors (SVD predictor weights). Two modes are available: o1 (conservative) and o2 (aggressive).\nReproducing Experiments\nCitation"
+    },
+    {
+      "name": "InterwebAlchemy/obsidian-ai-research-assistant",
+      "url": "https://github.com/InterwebAlchemy/obsidian-ai-research-assistant",
+      "summary": "Prompt Engineering Research Tool for AI APIs",
+      "stars": 132,
+      "language": "TypeScript",
+      "topics": [
+        "ai-research",
+        "gpt-3",
+        "obsidian-md",
+        "obsidian-plugin",
+        "openai",
+        "openai-api",
+        "prompt-engineering"
+      ],
+      "readme_excerpt": "Obsidian AI Research Assistant\nBuild better Prompts and AI integrations with this advanced research tool for Prompt Engineering with the ChatGPT API.\nNote : This plugin is still in development and is not considered fully stable yet. This is Beta\nsoftware and may contain bugs and unexpected behaviors. Please report\nIssues you find and feel\nencouraged to contribute to the project.\nTable of Contents :\nObsidian AI Research Assistant\nSummary\nFeatures\nRoadmap\nProbably Not on the Roadmap\nInstallation\nOther Installation Methods\nBRAT Installation\nManual Installation\nCurrently Supported Models\nUpcoming Model Support\nNaming Conventions\nMemories\nMemory States\nSummary\nThis plugin integrates tools for Prompt Engineering and researching AI tools and language models\nlike OpenAI's ChatGPT into Obsidian.\nIt allows you to manually or automatically save your conversations with AI models, and then use\nObsidian's powerful search and tagging features to organize and analyze them.\nThe embedded Memory Manager allows you to edit which messages are included in the conversation's context, and you can even switch models mid-conversation to compare the output of various models to the same inputs.\nIt allows you"
+    },
+    {
+      "name": "NodeDB-Lab/nodedb",
+      "url": "https://github.com/NodeDB-Lab/nodedb",
+      "summary": "The memory & storage database engine for AI agents. Multi-model, edge-to-cloud, PostgreSQL-compatible. Supports graph, vector, array, timeseries.",
+      "stars": 266,
+      "language": "Rust",
+      "topics": [
+        "agent-memory",
+        "ai-agents",
+        "columnar",
+        "crdt",
+        "database",
+        "distributed",
+        "edge",
+        "embedded",
+        "graph",
+        "kv-store",
+        "local",
+        "local-first",
+        "multi-model",
+        "nosql",
+        "offline-first",
+        "rag",
+        "sql",
+        "timeseries",
+        "vector"
+      ],
+      "readme_excerpt": "The memory and storage engine for AI agents — from the edge to the cloud.\nDurable, queryable, access-guarded memory for AI agents that runs where the agent runs —\nembedded on device, offline-capable, and syncing to a distributed server when connected.\nSemantic, relational, episodic, and time-series memory in one engine, one process, with no\nnetwork hops between them.\n<a href=\"\n·\n<a href=\"\n·\nBenchmarks\n·\n<a href=\"\n·\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\nAI agents need memory: what they were told, how facts relate, what happened when, and what matters right now. The usual answer stitches a cloud vector store to a graph database to a document store — or dumps everything into a markdown file and hopes. NodeDB puts all of it in one engine that runs where the agent runs: the same engine embeds on a laptop, phone, or browser (NodeDB-Lite) and scales to a distributed cluster (NodeDB Origin), with CRDT sync between them.\nIt already powers ma8e , an in-development memory-and-knowledge layer for coding agents built entirely on embedded NodeDB — deterministic capture, hybrid retrieval, and access guards in one process with no network hop.\nWhy NodeDB\nMemory that runs where"
+    },
+    {
+      "name": "laxmimerit/Fine-Tuning-LLM-with-HuggingFace",
+      "url": "https://github.com/laxmimerit/Fine-Tuning-LLM-with-HuggingFace",
+      "summary": "Fine tune LLM with HuggingFace ",
+      "stars": 73,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "huggingface",
+        "huggingface-transformers",
+        "llama",
+        "llm",
+        "llm-fine-tuning",
+        "llm-finetuning",
+        "qwen3-tts"
+      ],
+      "readme_excerpt": "﻿# Announcement-on-ML\nML Resources\nML Course Description\nFine Tuning LLM with HuggingFace Transformers for NLP Learn how to fine tune LLM with custom dataset. You will learn basics of transformers then fine tune LLM\nData Visualization in Python Masterclass™: Beginners to Pro Learn to build Machine Learning and Deep Learning models using Python and its libraries like Scikit-Learn, Keras, and TensorFlow.\nPython for Machine Learning: A Step-by-Step Guide Learn to build Machine Learning and Deep Learning models using Python and its libraries like Scikit-Learn, Keras, and TensorFlow.\nDeep Learning for Beginners with Python Neural Networks, TensorFlow, ANN, CNN, RNN, LSTM, Transfer Learning and Much More.\nPython for Linear Regression in Machine Learning Learn to build Linear Regression models using Python and its libraries like Scikit-Learn.\nIntroduction to Spacy 3 for Natural Language Processing Learn to build Natural Language Processing models using Python and its libraries like Spacy.\nAdvanced Machine Learning and Deep Learning Projects Learn to build Advanced Machine Learning and Deep Learning models using Python and transformer models like BERT, GPT-2, and XLNet.\nNatural Language Pr"
+    },
+    {
+      "name": "WecoAI/weco-cli",
+      "url": "https://github.com/WecoAI/weco-cli",
+      "summary": "Production-Grade Autoresearch. Ideal for agent harness engineering, prompt engineering, ML model development, GPU kernels, and other optimizable code.",
+      "stars": 132,
+      "language": "Python",
+      "topics": [
+        "agent-harness",
+        "ai-agents",
+        "autoresearch",
+        "cli",
+        "gpu-kernels",
+        "llm",
+        "machine-learning",
+        "optimization",
+        "prompt-optimization",
+        "python"
+      ],
+      "readme_excerpt": "Weco: Production-Grade Autoresearch\npip install weco\nDocs &nbsp;•&nbsp; Examples &nbsp;•&nbsp; Dashboard\nWeco systematically optimizes your code, guided directly by your evaluation metrics.\nExample applications include:\nAgent & Harness Engineering : Improve the harness around your LLM agents, from prompts and tools to agentic scaffolding, optimizing for accuracy , win rate , or cost .\nPrompt Engineering : Refine prompts for LLMs (e.g., for math problems) or compress them while holding accuracy, optimizing for win rate , relevance , or format adherence .\nModel Development : Tune feature transformations, architectures or the whole training pipeline, optimizing for validation accuracy , AUC , or Sharpe Ratio .\nGeneral Performance Optimization : Speed up any code with a measurable objective, including GPU kernels in CUDA or Triton, optimizing for latency , throughput , or memory bandwidth .\nOverview\nThe weco CLI leverages a tree search approach guided by LLMs to iteratively explore and refine your code. It automatically applies changes, runs your evaluation script, parses the results, and proposes further improvements based on the specified goal.\nSkills (Claude Code & Cursor)\nWeco ship"
+    },
+    {
+      "name": "nitaiaharoni1/vector-storage",
+      "url": "https://github.com/nitaiaharoni1/vector-storage",
+      "summary": "Vector Storage is a vector database that enables semantic similarity searches on text documents in the browser's local storage. It uses OpenAI embeddings to convert documents into vectors and allows searching for similar documents based on cosine similarity.",
+      "stars": 251,
+      "language": "TypeScript",
+      "topics": [
+        "cosine-similarity",
+        "embedding-vectors",
+        "javascript",
+        "local-storage",
+        "localstorage",
+        "lru-cache",
+        "npm",
+        "open-source",
+        "openai",
+        "semantic-search",
+        "semantic-similarity",
+        "typescript",
+        "vector-database",
+        "vector-db",
+        "vector-search",
+        "vector-similarity",
+        "vector-similarity-database",
+        "vector-similarity-search"
+      ],
+      "readme_excerpt": "Vector Storage\nVector Storage is a lightweight and efficient vector database that stores document vectors in the browser's IndexedDB. This package allows you to perform semantic similarity searches on text documents using vector embeddings. Semantic search refers to the ability to understand the meaning and context of text documents and queries, enabling more accurate and relevant search results. Vector Storage leverages OpenAI embeddings to convert text documents into vectors and provides an interface for searching similar documents based on cosine similarity.\nFeatures\nStore and manage document vectors in IndexedDB\nPerform similarity searches on text documents\nFilter search results based on metadata or text content\nAutomatically manage storage size and remove least recently used documents when space limit is reached\nCosine Similarity Algorithm\nCosine similarity is a measure of similarity between two non-zero vectors in an inner product space. It is defined as\nthe cosine of the angle between the two vectors. The cosine similarity value ranges from -1 to 1, where 1 indicates\ncomplete similarity, 0 indicates no similarity, and -1 indicates complete dissimilarity.\nIn this package, cos"
+    },
+    {
+      "name": "aws-samples/amazon-sagemaker-llm-fine-tuning-remote-decorator",
+      "url": "https://github.com/aws-samples/amazon-sagemaker-llm-fine-tuning-remote-decorator",
+      "summary": "",
+      "stars": 72,
+      "language": "Jupyter Notebook",
+      "topics": [],
+      "readme_excerpt": "Interactive fine-tuning of Foundation Models with Amazon SageMaker Training using @remote decorator\nIn these example we will go through the steps required for interactively fine-tuning foundation models on Amazon SageMaker AI by using @remote decorator for executing Training jobs.\nYou can run this repository from Amazon SageMaker Studio or from your local IDE.\nFor additional information, take a look at the AWS Blog Fine-tune Falcon 7B and other LLMs on Amazon SageMaker with @remote decorator\n⚠️ Important: The scope of these notebook examples is to showcase interactive experience with SageMaker AI capabilities and @remote decorator, for Small/Large Language Models fine-tuning by using different distribution techniques, such as FSDP, and DDP. After your interactive experimentation and testing, the recommended path to prod is through SageMaker ModelTrainer.\nTable of Contents\nPrerequisites\nNotebooks\nTroubleshoot\nPrerequistes\nThe notebooks are currently using the latest PyTorch Training Container available for the region us-east-1 . If you are running the notebooks in a different region, make sure to update the ImageUri in the file config.yaml.\nMake sure the Python version in your local"
+    },
+    {
+      "name": "AgustiPuigserver/opus-prompt-architect",
+      "url": "https://github.com/AgustiPuigserver/opus-prompt-architect",
+      "summary": "Best Prompt Engineering Tools for 2026 AI Workflow Optimization",
+      "stars": 131,
+      "language": "HTML",
+      "topics": [
+        "ai-productivity",
+        "ai-prompts",
+        "ai-tools",
+        "anthropic",
+        "chain-of-thought",
+        "claude",
+        "claude-ai",
+        "claude-opus",
+        "claude-opus-4-8",
+        "few-shot-prompting",
+        "generative-ai",
+        "llm",
+        "meta-prompt",
+        "meta-prompting",
+        "prompt-design",
+        "prompt-engineering",
+        "prompt-framework",
+        "prompt-optimization",
+        "system-prompts",
+        "xml-prompt"
+      ],
+      "readme_excerpt": "🧬 MythosCraft — The Prompt Weaver's Loom\nWelcome to MythosCraft , an experimental prompt architecting environment designed not merely to optimize LLM inputs, but to transform how you sculpt language for artificial intelligence. Inspired by the trigger-driven refinement of Claude Opus 4.8 Prompt Optimizer , MythosCraft reimagines the prompt creation workflow as a living loom — where each thread of instruction, each tone-setting keyword, and each contextual anchor is woven into a coherent, high-performance tapestry.\nThink of this as moving beyond optimization into alchemical composition : turning raw intention into polished, repeatable interaction patterns that yield extraordinary AI output.\n🧩 The Core Philosophy\n\"A prompt is not a command — it is a contract between human intent and machine imagination.\"\nMost prompt tools focus on trimming words or adding constraints. MythosCraft focuses on resonance — the hidden harmonic between linguistic structure and model attention. This repository contains the engine, templates, and modular framework to build prompts that sing rather than merely function.\n🌐 Overview\nMythosCraft is not a simple prompt editor. It is a full-spectrum prompt develop"
+    },
+    {
+      "name": "weaviate/weaviate-python-client",
+      "url": "https://github.com/weaviate/weaviate-python-client",
+      "summary": "Official Python client for Weaviate, the open-source vector database. Sync and async clients over REST and gRPC, plus a Pyodide build for the browser. Manage collections and run vector, keyword and hybrid search.",
+      "stars": 233,
+      "language": "Python",
+      "topics": [
+        "asyncio",
+        "generative-search",
+        "grpc",
+        "hybrid-search",
+        "image-search",
+        "neural-search",
+        "pyodide",
+        "python",
+        "python3",
+        "search-engine",
+        "semantic-search",
+        "vector-database",
+        "vector-serach",
+        "weaviate"
+      ],
+      "readme_excerpt": "Weaviate Python client\nThe official Python client for Weaviate, the open-source vector database.\nPackages\nPackage Use it for Runtime\nweaviate-client Apps, scripts and data ingestion. Has a sync client and an async client. Talks to Weaviate over REST and gRPC. CPython\nweaviate-client-web Running the async client in a browser page, a marimo notebook or a Web Worker. Talks to Weaviate over REST and gRPC-Web. Install it through the grpc-web extra. Pyodide (WebAssembly)\nInstall\nFor Weaviate Agents such as the Query Agent, install the agents extra instead: pip install -U \"weaviate-client[agents]\" . It adds the companion package weaviate-agents .\nweaviate-client needs Python 3.11 or later.\nQuickstart\nThis example needs a local Weaviate with no vectorizer module. See Run Weaviate with Docker. The example brings its own vectors and searches with near vector .\nTo connect to Weaviate Cloud, replace the connect to local() call. Set WEAVIATE URL and WEAVIATE API KEY in your environment first.\nAsync\nThe client also has an async API. The use async with helpers create an async client, and async with connects it and closes it. This example queries the collection from the quickstart.\nSee the async c"
+    }
+  ]
+}

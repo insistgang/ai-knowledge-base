@@ -1,0 +1,203 @@
+{
+  "source": "github",
+  "collected_at": "2026-10-26T00:00:00Z",
+  "items": [
+    {
+      "name": "fleixweb/superleads",
+      "url": "https://github.com/fleixweb/superleads",
+      "summary": "外贸客户开发 AI 技能包：批量找客户、单一客户背调、出海市场分析。支持 Claude Code / Codex /   ChatGPT，输出带公开来源与待核实标注，不猜邮箱、不编客户。Foreign-trade lead generation, B2B buyer research & export market analysis skills for AI   agents.",
+      "stars": 88,
+      "language": "Python",
+      "topics": [
+        "b2b-marketing",
+        "b2b-sales",
+        "codex-plugin",
+        "codex-skill",
+        "company-research",
+        "customer-discovery",
+        "customer-research",
+        "distributor-research",
+        "export",
+        "export-market-research",
+        "export-sales",
+        "foreign-trade",
+        "international-trade",
+        "lead-generation-ai",
+        "lead-generation-automation",
+        "lead-generation-tool",
+        "market-research-automation",
+        "trade-intelligence"
+      ],
+      "readme_excerpt": "Superleads：外贸客户开发、客户背调与出口市场分析\n中文（GitHub 首页） English\n面向外贸工厂、贸易公司、外贸 SOHO 和出口销售团队的智能助手：开发海外客户、研究进口商与经销商、背调指定公司，并分析产品出口市场。\nSuperleads 是一套基于公开证据的外贸业务研究工具，帮助外贸团队开发海外客户、研究进口商和经销商、背调公司与品牌，并分析产品出口市场。它支持 Claude、Codex、ChatGPT 和 Hermes，要求明确区分已核实信息、候选线索、待确认事项、来源受限和本轮未执行内容。\n适合谁\n传统外贸工厂、出口贸易公司、外贸 SOHO、品牌出海团队和企业销售团队。\n正在开发进口商、经销商、批发商、零售连锁、品牌客户、项目客户或代工客户的人。\n想在报价、开发或参加展会前，先看清客户、产品、国家、准入、税费和物流边界的人。\n你可以用 Superleads 做什么\n批量开发海外客户\n按产品、目标国家、渠道和客户类型寻找进口商、经销商、批发商、零售商、品牌商、项目客户和代工客户，输出候选客户池、公开业务信号、官网、来源、公开联系入口和待核查项。\n背调一个公司或品牌\n核对公司、品牌、官网、实际业务、产品匹配、公开联系人和联系方式；识别同名公司、错配官网、关联方、竞争对手和风险项。\n分析产品出口市场\n围绕一个产品和目标国家/地区，整理公开市场资料、Google Trends 长期搜索兴趣、价格参考、准入合规、认证/测试/注册/标签、原产地证明、进口税费、出口国要求、物流路线和近期外部因素。\n补全已有资料\n读取已有客户表、官网、产品手册、目录、展会名录或公开材料，保留原始信息后再去重、补充和复核。\n为什么结果更可靠\n每条重要信息尽量保留公开来源、联系人归属和判断依据。\n搜索摘要只能作为发现线索，不直接升级为事实结论。\n候选客户不等于已确认买家，公开联系人也不等于采购负责人。\n资料不足时明确标记候选、待核实、来源受限或未执行，而不是把猜测包装成销售结论。\n正式客户开发、客户背调和产品出海市场分析需要当前智能助手同时具备联网搜索与打开可记录来源的能力。若当前环境缺少其中任一能力，Superleads 会明确要求切换环境，不会把“搜索计划”或空报告当作正式交付。\n产品出海市场分析会把默认出口申报国、原产国/制造来源、实际起运地/起运港分开记录；目标国是否要求原产地证明、认证、测试、注册、标签或包装文件，会按公开权威来源判断，不会根据“手头已有证书”反推法规要求。\n输出示例\n下面是交付结构示例，不代表真实客户判断：\n公司 类型 公开业务信号 联系入口 状态\n示例进口商 进口商 公开目录显示相关品类经营 官网联系页 候选，待核验\nSuperleads 输出的是带来源和待确认项的研究结果，不是保证成交的买家名单或采购意向名单。\n开始使用\n你不需要懂技"
+    },
+    {
+      "name": "mrXena/mrX",
+      "url": "https://github.com/mrXena/mrX",
+      "summary": "mrX is a modular C framework and toolchain for embedded systems, abstracting hardware and vendor SDK differences through unified port contracts and device models. It provides kernel primitives, standalone libc, peripheral drivers, VFS, and system-level components for bare-metal and RTOS firmware development.",
+      "stars": 168,
+      "language": "C",
+      "topics": [
+        "driver",
+        "dts",
+        "mcu",
+        "stm32",
+        "trace",
+        "wch"
+      ],
+      "readme_excerpt": "mrX\n简体中文 English\nmrX 是面向嵌入式系统的模块化 C 基础框架与工具链，通过统一的端口契约与设备模型屏蔽底层硬件及 SDK 差异，为裸机与 RTOS 工程提供内核原语、独立 C 库、标准外设驱动和虚拟文件系统。\n架构概览\n核心特性\n按需裁剪与低侵入接入 ：所有功能通过 Kconfig（ MR USE / MR CFG ）控制开关与资源预算；应用工程保留原有目录、SDK 与构建方式，仅需加入头文件路径和框架 .c 文件，并在入口调用 mr user init() 。\n统一对象模型与注册段机制 ：基于 mr object t 提供引用计数、类继承以及静态/动态双生命周期；Initcall、驱动与单元测试用例均通过链接器段（ sections.toml ）自动收集注册。\n硬件描述与驱动解耦 ：内置类 DTS 语法的硬件树编译器（HTC），将板级 .hts / .htsi 编译为 C 宏头文件 mr hardgen.h ，驱动按节点路径、 compatible 、 label 与 alias 实例化。\n统一设备驱动框架与外设抽象 ：提供标准化的设备接口与生命周期管理，覆盖 GPIO、UART、I2C、SPI、ADC、DAC、DMA、TMR、PWM、WDT、FLASH、ETH、CAN、RAM 等 14 类标准外设模型，支持平台 Backend 解耦移植、GPIO 模拟总线及各类外扩芯片驱动的无缝接入。\n轻量级虚拟文件系统 ：提供统一的文件与目录接口、RootFS 和内存文件系统 RamFS。\n完整测试与文档体系 ：内置 gtest 风格轻量单元测试框架与覆盖全子系统的测试用例，配套结构化中文文档（快速上手、API 速查与外设 porting.md 移植契约）。\n目录结构\n已支持平台\n平台适配由独立 Git 仓库发布，使用前通过 python scripts package install 安装到 platform/ ：\n平台 包名 说明 文档\nSTM32（通用） st,stm32 基于 HAL/Cube 工程，编译期自动探测不同系列外设寄存器与缓存差异 STM32 平台适配\nWCH CH32 wch,ch32 基于 EVT SDK，覆盖 CH32V00x / VM00X / V10x / V20x / V205 / V30x / V4x7 WCH CH32 平台适配\nXilinx Zynq-7000 xilinx,zynq7000 面向 CPU0 的 classic Vitis Standalone BSP，支持 GIC 与片上外设 Zynq-7000 平台适配\nWindows（宿主） win 用于主机端仿真开发与单元测试运行 Windows 平台适配\n可选组件\ndrivers/ 提供通用外设接口。以 GPIO 为例，片上 GPIO 由平台包实现，外"
+    },
+    {
+      "name": "algorithmicsuperintelligence/openevolve",
+      "url": "https://github.com/algorithmicsuperintelligence/openevolve",
+      "summary": "Open-source implementation of AlphaEvolve: an evolutionary coding agent that uses LLMs to discover and optimize algorithms for any problem you can score",
+      "stars": 8145,
+      "language": "Python",
+      "topics": [
+        "algorithm-discovery",
+        "alpha-evolve",
+        "alphaevolve",
+        "automl",
+        "code-optimization",
+        "coding-agent",
+        "deepmind",
+        "evolutionary-algorithms",
+        "evolutionary-computation",
+        "genetic-algorithm",
+        "genetic-programming",
+        "large-language-models",
+        "llm",
+        "llm-ensemble",
+        "map-elites",
+        "openevolve",
+        "optimization",
+        "program-synthesis",
+        "quality-diversity",
+        "scientific-discovery"
+      ],
+      "readme_excerpt": "OpenEvolve\nThe most advanced open-source evolutionary coding agent\nTurn your LLMs into autonomous code optimizers that discover breakthrough algorithms\nQuick Start • Used In Research • Examples • Docs • Discussions\nOpenEvolve is an open-source implementation of Google DeepMind's AlphaEvolve. It uses LLMs to mutate programs and evolves them with MAP-Elites and island populations, so you can point it at any problem you can score. It has become a standard tool and baseline for LLM-driven algorithm discovery: cited in hundreds of research papers , with 8,000+ GitHub stars, 1,250+ forks, 110+ contributors and 90,000+ monthly PyPI downloads.\nUsed In Research\nProducing new results\nPaper How OpenEvolve is used\nNew Bounds for Zarankiewicz Numbers via Reinforced LLM Evolutionary Search New bounds in extremal combinatorics, obtained with OpenEvolve\nLet the Barbarians In: How AI Can Accelerate Systems Performance Research Ten systems performance case studies, using OpenEvolve among other tools\nAlgorithmic Algorithm Development with LLMs Contraction order optimization for tensor networks\nEven with AI, Bijection Discovery is Still Hard Combinatorial bijection discovery\nSecurity research\nPaper Ho"
+    },
+    {
+      "name": "UncertaintyArchitectureGroup/The-Subprime-Code-Crisis",
+      "url": "https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis",
+      "summary": "Independent research synthesis on AI-assisted software delivery risk: how local code-generation gains can shift cost into review, QA, security, architecture, and maintenance without proper engineering governance.",
+      "stars": 87,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "The Subprime Code Crisis\nAn independent research synthesis on AI-assisted software delivery risk\nPrimary author: Vitalii Oborskyi · Project: Uncertainty Architecture Group\nFor technical leaders responsible for a team's delivery: use this report to decide what AI-assisted work to accept, where to invest, and what the team must still be able to understand and support. Engineers can start with the individual practice guide; organization-wide decisions require accountable engineering, product and operating owners together with budget and policy owners.\nThe research thesis\nAI coding tools have increased our ability to produce software changes faster than teams have adapted the rest of the work needed to make those changes useful. Improving code generation alone is therefore not a sufficient delivery strategy. This is the report's research thesis, with separately tested parts—not a claim that every team is overloaded or every AI adoption is harmful.\nWhat makes this worth investigating\nIn the September 2026 NBER working paper, the pooled synchronous-agent estimates for weeks 21–30 are 153.2% more commits and 19.8% more repository releases . Releases increased; the smaller gain is not a me"
+    },
+    {
+      "name": "chs20/RobustVLM",
+      "url": "https://github.com/chs20/RobustVLM",
+      "summary": "[ICML 2024] Unsupervised Adversarial Fine-Tuning of Vision Embeddings for Robust Large Vision-Language Models",
+      "stars": 165,
+      "language": "Python",
+      "topics": [
+        "adversarial-attacks",
+        "adversarial-defense",
+        "ai",
+        "clip",
+        "ml",
+        "vision-language-model"
+      ],
+      "readme_excerpt": "RobustVLM\n[[Paper]]( [[HuggingFace]]( [[BibTeX]](#citation)\nThis repository contains code for the paper \"Robust CLIP: Unsupervised Adversarial Fine-Tuning of Vision Embeddings for Robust Large Vision-Language Models\" ( Oral@ICML 2024 ).\nWe fine-tune CLIP in an unsupervised manner to improve its robustness to visual adversarial attacks.\nWe show that replacing the vision encoder of large vision-language models with our fine-tuned CLIP models yields state-of-the-art\nadversarial robustness on a variety of vision-language tasks, without requiring any training of the large VLMs themselves.\nMoreover, we improve the robustness of CLIP to adversarial attacks in zero-shot classification settings, while maintaining\nhigher clean accuracy than previous adversarial fine-tuning methods.\nNews\nIn a new related project, we propose an attack that causes LVLMs to behave normally at first but later triggers targeted harmful responses, even after several conversation turns.\nIn a new follow-up project, we use an approach similar to FARE in order to obtain robust CLIP text encoders. Moreover, we provide FARE models for ViT-H/14 and ViT-g/14 CLIP.\nCheck out our follow-up project, where we show that adversa"
+    },
+    {
+      "name": "n8n-io/nod",
+      "url": "https://github.com/n8n-io/nod",
+      "summary": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+      "stars": 8131,
+      "language": "TypeScript",
+      "topics": [
+        "agents",
+        "ai-agent",
+        "ai-assistant",
+        "anthropic",
+        "automation",
+        "browser-automation",
+        "computer-use",
+        "electron",
+        "llm",
+        "local-first",
+        "mcp",
+        "n8n",
+        "openai",
+        "personal-agent",
+        "personal-assistant",
+        "privacy",
+        "self-hosted",
+        "telegram-bot",
+        "typescript",
+        "whatsapp-bot"
+      ],
+      "readme_excerpt": "It chases invoices, preps your calls and cancels trials, on real websites.\nIt runs on your machine with the model you choose, and asks before it acts for you.\nmacOS 14+ (Apple silicon or · Free and open source · ChatGPT Plus or Pro, or an AI key\nOn your machine · The hard ones · Memory · Your rules · Measured · Under the hood · Next · Answers · Get Nod · Build with us\nIt gets on with the work across Gmail, Calendar, Slack, Notion, and the web, and asks before it speaks for you.\nEvery morning, Nod reads your threads, your calendar, and the client's latest news, then writes a one-page brief for each call.\nIt drafts the reply you owe from your own pricing sheet, and sends it only after you say yes.\nIt checks a page on your schedule and tells you only when something changes.\nJobs that eat an afternoon of tabs, logins, and forms. Nod has its own computer and browser, so it finishes them.\nSay once that Anna, not Bob, handles invoices. It remembers.\nEvery note, visible. See, edit, or forget each one, with the message it came from.\nDrafts that sound like you. Learns your style from sent emails, with no names or numbers.\nTell it once. Say something changed, and it uses the new fact from the"
+    },
+    {
+      "name": "anis-marrouchi/shadxn",
+      "url": "https://github.com/anis-marrouchi/shadxn",
+      "summary": " Experimenting with AI our way into the unknown — monorepo: agentx (agentic code generation engine) + shadxn (component registry & transforms)",
+      "stars": 86,
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "ai",
+        "claude",
+        "cli",
+        "code-generation",
+        "mcp",
+        "monorepo",
+        "shadcn",
+        "skills"
+      ],
+      "readme_excerpt": "shadxn\nA monorepo with two packages. We're experimenting with AI — building our way into the unknown, hoping we'll learn how to master its use along the way.\nPackages\nagentx\nGeneral-purpose agentic code generation engine. CLI and library.\nTakes a natural language task, gathers project context (tech stack, schemas, skills, library docs), sends it to Claude, and writes the output files. Supports multi-step generation, auto-healing, a runtime server, MCP server mode, REPL, git integration, and agent-to-agent communication.\nshadxn\nComponent registry and code transform system. Originally forked from shadcn-ui.\nManages component registries (shadcn, aceternity, custom), handles AST transforms for imports/CSS/JSX/RSC, and resolves project config. Depends on agentx for shared utilities.\nSetup\nDevelopment\nRun locally after building:\nStructure\nAcknowledgment\nThe shadxn package builds on the original Shadcn UI CLI by Shadcn. MIT licensed.\nLicense\nMIT"
+    },
+    {
+      "name": "jkrukowski/swift-embeddings",
+      "url": "https://github.com/jkrukowski/swift-embeddings",
+      "summary": "Run embedding models locally in Swift using MLTensor.",
+      "stars": 155,
+      "language": "Swift",
+      "topics": [
+        "coreml",
+        "embeddings",
+        "mltensor",
+        "swift"
+      ],
+      "readme_excerpt": "swift-embeddings\nRun embedding models locally in Swift using MLTensor .\nInspired by mlx-embeddings.\nSupported Models Architectures\nBERT (Bidirectional Encoder Representations from Transformers)\nSome of the supported models on Hugging Face :\nsentence-transformers/all-MiniLM-L6-v2\nsentence-transformers/msmarco-bert-base-dot-v5\nsentence-transformers/LaBSE\nthenlper/gte-base\ngoogle-bert/bert-base-uncased\nNOTE: google-bert/bert-base-uncased is supported but weightKeyTransform must be provided in the LoadConfig :\nModernBERT\nSome of the supported models on Hugging Face :\nanswerdotai/ModernBERT-base\nnomic-ai/modernbert-embed-base\nNOTE: answerdotai/ModernBERT-base is supported but weights must be prefixed with model.\nNomicBERT (Nomic Embed)\nSome of the supported models on Hugging Face :\nnomic-ai/nomic-embed-text-v1.5\nRoBERTa (Robustly Optimized BERT Approach)\nSome of the supported models on Hugging Face :\nFacebookAI/roberta-base\nNOTE: Weights in FacebookAI/roberta-base must be prefixed with roberta. , this has to be provided in the LoadConfig :\nXLM-RoBERTa (Cross-lingual Language Model - Robustly Optimized BERT Approach)\nSome of the supported models on Hugging Face :\nFacebookAI/xlm-roberta-b"
+    },
+    {
+      "name": "NVIDIA-NeMo/Guardrails",
+      "url": "https://github.com/NVIDIA-NeMo/Guardrails",
+      "summary": "NeMo Guardrails is an open-source library for applying programmable safety and security controls to LLM and agentic applications.",
+      "stars": 7894,
+      "language": "Python",
+      "topics": [
+        "agents",
+        "generative-ai",
+        "guardrails",
+        "llm-safety",
+        "llm-security",
+        "llms",
+        "nvidia",
+        "python",
+        "safety"
+      ],
+      "readme_excerpt": "NVIDIA NeMo Guardrails Library\nDocumentation · Quickstart · Use cases · Integrations · Guardrail catalog · Examples · Community · Security · Releases · Changelog\nNeMo Guardrails is an open-source library for applying programmable safety and security controls to LLM and agentic applications. Agents run commands, call APIs, query your data, and read the web. Conversational applications apply input and output checks; retrieval-augmented generation (RAG) systems filter retrieved content and check answers against evidence.\nYou use the NeMo Guardrails library to define policies for model interactions and tool use, combining low-latency local rules with model-backed checks for jailbreaks, prompt injection, and unsafe tool calls. Your application or agent harness runs these checks and uses their results to decide whether to continue.\nRequires Python 3.11–3.13. Refer to the installation guide for optional packages and setup.\n[!NOTE]\nVersion 0.25.0 deprecates LLMRails , with removal planned no earlier than 0.27.0. Use Guardrails for new integrations and follow the migration guide.\nWhat You Can Build\nAI agents and coding assistants: Check proposed tool calls and returned results with tool rai"
+    },
+    {
+      "name": "guinacio/claude-image-gen",
+      "url": "https://github.com/guinacio/claude-image-gen",
+      "summary": "AI-powered image generation using Google Gemini or OpenAI (gpt-image-2), integrated with Claude Code via Skills or Claude.ai via MCP (Model Context Protocol).",
+      "stars": 84,
+      "language": "JavaScript",
+      "topics": [
+        "claude",
+        "claude-code",
+        "claude-extensions",
+        "claude-plugins",
+        "claude-skills",
+        "mcp-server"
+      ],
+      "readme_excerpt": "AI Image Generation - Claude Skill + MCP\nAI-powered image generation using Google Gemini or OpenAI (gpt-image-2.6-sunburst), integrated with Claude Code.\nFeatures\nGenerate images from text prompts using Google Gemini or OpenAI (gpt-image-2.6-sunburst by default)\nDual-provider support : model name routes the request automatically (gpt-image → OpenAI, everything else → Gemini; dall-e shut down on 2026-05-12)\nProactive Claude skill suggests images for websites, presentations, and more\nOpt-in specialized workflows for narrower production pipelines, without adding them to every installation\nTwo execution modes : CLI script (skill-only) or MCP server (protocol-based)\nConfigurable aspect ratios (1:1, 16:9, 9:16, etc.)\nMultiple model support (quality vs speed) across both providers\nOptional reference images to guide generation (up to 5, PNG/JPEG/WebP) on both providers\nInpainting with a PNG mask, plus background and outputFormat control (including animated GIF and SVG), on OpenAI models\nImages saved to disk within the configured output directory, with file paths returned\nMCP server speaks the MCP 2026-07-28 spec, with backward compatibility for older MCP clients\nPrerequisites\nGoogle Gemini"
+    }
+  ]
+}

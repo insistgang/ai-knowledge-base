@@ -112,6 +112,87 @@
         "response",
         "rpa"
       ]
+    },
+    {
+      "name": "mrpulor-gh/nuphus-mcp",
+      "url": "https://github.com/mrpulor-gh/nuphus-mcp",
+      "summary": "Desktop automation MCP server — computer use for any AI agent: control screen, windows, mouse/keyboard, and Chrome via Model Context Protocol (stdio). Not a DSH plugin — DSH users install dsh-nuphus-mcp.",
+      "stars": 338,
+      "language": "Rust",
+      "topics": [
+        "ai-agent",
+        "browser-automation",
+        "chrome-automation",
+        "computer-use",
+        "computer-vision",
+        "desktop-automation",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "ocr",
+        "rust"
+      ],
+      "readme_excerpt": "nuphus-mcp\nDesktop automation MCP server — computer use for any AI agent. See the screen, control windows/mouse/keyboard, and drive Chrome over the Model Context Protocol (stdio). Desktop & browser automation need no API key; OCR runs locally; vision plugs into your own vision LLM (OpenAI-compatible or Anthropic native, BYOK).\nnuphus-mcp is a lightweight, cross-platform desktop automation MCP server\nthat exposes desktop + browser automation as standard MCP tools. It speaks\nJSON-RPC 2.0 over stdio — no daemon, no network service, one binary. Claude\nDesktop, Cursor, VS Code, Copilot, or any MCP client can connect and\nimmediately control the screen, windows, keyboard/mouse, and Chrome —\ncomputer use for any AI agent — desktop & browser automation need no API\nkey; local OCR is built in; vision works with your own vision LLM\n(OpenAI-compatible, BYOK).\n🇨🇳 Mainland China mirror : this repo is mirrored on\nGitee for fast in-China access\n(Chinese docs served by default there). 中文文档\nPart of the Nuphus ecosystem : Nuphus — a local-first AI agent with real desktop execution and dual-device (phone-as-second-screen) sync. nuphus-mcp exposes the same desktop + browser automation to any MCP client."
+    },
+    {
+      "name": "LingyiChen-AI/comfyui-workflow-skill",
+      "url": "https://github.com/LingyiChen-AI/comfyui-workflow-skill",
+      "summary": "Natural language → ComfyUI workflow JSON. 34 built-in templates, 360+ node definitions, auto model download. Supports txt2img,       img2img, txt2vid, img2vid, audio, 3D generation across SD1.5/SDXL/SD3/FLUX/Wan2.2/HunyuanVideo/LTXV/Mochi/Cosmos + LLM integration.    Works as a skill for Claude Code, Cursor, and other AI coding agents.  ",
+      "stars": 469,
+      "language": "unknown",
+      "topics": [],
+      "readme_excerpt": "ComfyUI Workflow Skill\n用自然语言生成可直接导入 ComfyUI 的工作流 JSON 文件。\n无需 API 费用，无需后端。描述你想要的 → 生成有效的工作流 JSON → 导入 ComfyUI 运行。\n效果展示\n安装 Skill\nAI 生成工作流 → 导入 ComfyUI → 运行出图\n生成的图片 & 视频\n多个 Workflow 合并更新\n动作迁移\n原视频：\n迁移后（显存限制，按低分辨率跑的）：\n这是什么？\n一个 Claude Code skill，通过对话生成 ComfyUI 工作流 JSON。不用在 ComfyUI 节点编辑器里手动连线，直接用自然语言描述需求即可。\n功能特性\n34 个内置模板 — 覆盖所有主流模型和任务类型\n360+ 节点定义 — 从 ComfyUI 源码提取，确保字段类型和范围准确\n自动模型下载 — 工作流包含原生 models 字段，导入时 ComfyUI 自动检测缺失模型并弹窗下载\nLLM 集成 — 支持 comfyui LLM party 节点 (OpenAI / Claude / Gemini / Ollama / DeepSeek)\n按需加载节点参考 — 节点注册表拆分为 42 个分类文件，避免一次性加载 4000 行\n安装\n前置条件\nClaude Code 已安装\nGit 已安装\n方法一：Git Clone + 符号链接（推荐，自动同步更新）\n方法二：直接 Clone 到 skills 目录\n方法三：手动复制\n验证安装\n卸载\n使用方法\n基本用法\n安装后，在 Claude Code 中直接用自然语言描述需求：\n使用 slash 命令\n生成的文件如何使用\n1. 工作流 JSON 文件会保存到当前目录\n2. 在 ComfyUI 中点击 Load 或直接将 JSON 文件拖入界面\n3. 如果缺少模型，ComfyUI 会自动弹窗提示下载\n4. 点击 Queue 运行\n示例工作流\nflux-txt2img-wan22-img2vid.json — FLUX 文生图 → Wan2.2 图生视频 全流程工作流\nwan22-motion-transfer.json — Wan2.2 动作迁移 工作流（参考视频动作 → 生成新视频）\n可选：安装 LLM 集成\n如果需要在工作流中使用 LLM 节点（剧本生成、角色解析、提示词增强等），需要在 ComfyUI 中安装 comfyui LLM party：\n支持的 LLM 提供商：OpenAI、Claude、Gemini、DeepSeek、Ollama 及任何 OpenAI 兼容 API。\n支持的模板 (34)\n文生图 / 图生图\n模板 文件 说明\nSD 1.5 文生图 sd15-txt2img.json 基础 SD 1.5\nSD 1.5 图生图 sd15-img2img."
+    },
+    {
+      "name": "epam/ai-dial-core",
+      "url": "https://github.com/epam/ai-dial-core",
+      "summary": "The main component of AI DIAL, which provides unified API to different chat completion and embedding models, assistants, and applications",
+      "stars": 663,
+      "language": "Java",
+      "topics": [
+        "ai-dial",
+        "llm"
+      ],
+      "readme_excerpt": "DIAL Core\n<a href=\"\n<a href=\"\nOverview\nOpenAPI Specification\nBuild\nRun\nHelm Deployment\nConfiguration\nStatic settings\nStorage requirements\nDynamic settings\nClaude Code commands\nLicense\nOverview\n[!NOTE]\nHTTP Proxy provides unified API to different chat completion and embedding models and applications.\nWritten in Java 25 and built on top of Eclipse Vert.x.\nRead more about the DIAL Core\nOpenAPI Specification\nDIAL Core exposes an OpenAPI specification describing all available REST endpoints, request and response models, and common error responses.\nThe specification is generated automatically from the source code using the openapi-generator module. Do not edit the generated OpenAPI files manually, as any changes will be overwritten during the next generation.\nThe latest OpenAPI 3.0 specification is available in docs/open api core.yaml:\nPreview endpoints\nEndpoints that are still under development are marked with the vendor extension:\nThese endpoints are considered experimental and may change or be removed in future releases without backward compatibility guarantees.\nBuild 🏗\nDIAL Core has a dependency on GitHub packages of JClouds.\nGithub doesn't provide anonymous access to packages.\nThat"
+    },
+    {
+      "name": "openobserve/openobserve",
+      "url": "https://github.com/openobserve/openobserve",
+      "summary": "Open source observability platform for logs, metrics, traces, RUM (web, android, ios), Session replay, pipelines, SLO and LLM observability. A sophisticated, simple and highly performant alternative to Datadog, Splunk, and Elasticsearch with 140x lower storage costs and single binary deployment.",
+      "stars": 23530,
+      "language": "TypeScript",
+      "topics": [
+        "analytics",
+        "apm",
+        "datadog",
+        "elasticsearch",
+        "grafana",
+        "jaeger",
+        "kibana",
+        "log-analytics",
+        "log-management",
+        "log-search",
+        "logs",
+        "metrics",
+        "monitoring",
+        "observability",
+        "openobserve",
+        "opentelemetry",
+        "prometheus",
+        "rust-lang",
+        "splunk",
+        "traces"
+      ],
+      "readme_excerpt": "Open source Datadog alternative for logs, metrics, traces, and frontend monitoring. Modern observability platform: 10x easier, 140x lower storage cost, high performance, petabyte scale.\n<a href=\" ·\n<a href=\" ·\n<a href=\" ·\n<a href=\"\nOpenObserve (O2) is a cloud-native observability platform for logs, metrics, traces, analytics, Real User Monitoring (RUM), and AI/LLM observability. It's a cost-effective alternative to Datadog, Splunk, and Elasticsearch for teams that need full observability without the complexity or cost — with Parquet columnar storage and an S3-native design that cuts storage costs by up to 140x .\nTable of Contents\nWhy OpenObserve?\nQuick Start\nProduct Tour\nArchitecture\nComparisons\nProduction Ready\nSecurity & Compliance\nEnterprise Edition\nCommunity & Support\nContributing\nFAQ\nLicense\nSBOM\nWhy OpenObserve?\nA single platform for all of your observability signals. Here's why teams choose OpenObserve:\nBenefit Description\n140x lower storage cost Parquet columnar storage + S3-native architecture dramatically reduce costs vs Elasticsearch\nSingle binary deployment Up and running in under 2 minutes — no complex cluster setup required\nOpenTelemetry native Built on the OpenTeleme"
+    },
+    {
+      "name": "shhivv/arc-cua",
+      "url": "https://github.com/shhivv/arc-cua",
+      "summary": "Superfast action layer for computer-use agents, on MacOS.",
+      "stars": 331,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "arc-cua\nThis repository ships two separate tools in one package:\narc-driver arc-cua\nWhat it is A macOS driver for computer-use agents: your agent reads an app's window and acts on it, in the background A decision-model action loop: hand off a bounded subtask, a fast decision model clicks through it\nWho decides each action Your agent (Claude Code, Codex, any MCP client, or your own code) A decision model (JEV, or your own provider)\nNeeds a model or API key No Yes\nUse it via arc-cua mcp , or arc cua.Driver in Python execute payload , DesktopExecutor , or arc-cua run\nDocs docs/driver.md this README, from here down\nIf you came for the driver, you need nothing below this section. arc-driver does\nnot use decision models, JEV or TypeSafe; it is a standalone driver.\narc-driver: the macOS driver\narc-driver reads an app's window, runs its menu commands and acts on its controls in\nthe background, so the user's pointer, front app and windows stay as they are. It\nchecks each action against the app as it is when the action runs, waits for the app\nto finish reacting, and works in minimized windows and hidden apps.\nSetup for Codex and other clients, the MCP tools, and measurements:\ndocs/driver.md"
     }
   ]
 }

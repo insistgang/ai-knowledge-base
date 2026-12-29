@@ -1,0 +1,117 @@
+{
+  "source": "github",
+  "collected_at": "2026-10-30T00:00:00Z",
+  "items": [
+    {
+      "name": "ISEEKYAN/mbridge",
+      "url": "https://github.com/ISEEKYAN/mbridge",
+      "summary": "Bridge Megatron-Core to Hugging Face/Reinforcement Learning",
+      "stars": 236,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Important\nThis project is being deprecated and no new models will be supported. Please contribute your suggestions/ideas to github.com/nvidia-nemo/megatron-bridge. Thank you.\nMBridge: Bridge Megatron-Core to Hugging Face/Reinforcement Learning\nMBridge provides a seamless bridge between Hugging Face models and Megatron-Core's optimized implementation for efficient distributed training and inference. It also offers necessary tools and processes for integrating Reinforcement Learning (RL) with Megatron.\nMBridge is a prototype project, the idea has been adopted as Megatron-Bridge. For more advanced features such as training loop, mixed precision(FP8, BF16, FP4 etc.), PEFT, please refer to Megatron-Bridge.\n中文文档\n202508 Update\nSupport loading FP8 HF weights directly when training DeepSeekV3 models with bfloat16, without saving extra Megatron-Core format weights (MTP included, based on the dequantization kernel provided by DeepSeek) see example/4\nOverview\nMBridge allows you to convert popular Hugging Face models to Megatron-Core format, enabling you to leverage advanced parallelism strategies for large-scale training and inference. The library supports various model architectures and simpl"
+    },
+    {
+      "name": "tajwarfahim/maxrl",
+      "url": "https://github.com/tajwarfahim/maxrl",
+      "summary": "Official Implementation of \"Maximum Likelihood Reinforcement Learning (MaxRL)\"",
+      "stars": 233,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Maximum Likelihood Reinforcement Learning\n⭐ ICML 2026 Oral Presentation\n🏆 Best Paper Award at ICLR 2026 SPOT Workshop\nThis is the official PyTorch implementation of our paper \" Maximum Likelihood Reinforcement Learning \" by Fahim Tajwar , Guanning Zeng , Yueer Zhou, Yuda Song, Daman Arora, Yiding Jiang, Jeff Schneider, Ruslan Salakhutdinov, Haiwen Feng, and Andrea Zanette.\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\nFor any questions related to the codebase, please reach out to Fahim Tajwar or Guanning Zeng.\nInstallation\nIn order for the installations to go smoothly, make sure you are operating from a GPU machine, typically one compatible with flash attention. It is ideal if you use the same GPU machines that you would use to run your experiments.\nOur installation mirrors that of setting up verl. In particular, follow the steps below to ensure exact match with our environment setting.\nFirst, create a fresh conda environment\nNext, install pytorch and associated dependencies. In particular, we use the following version:\nNow we should install flash-attention. To do this smoothly, we will build it from source, but feel free to use any other method of choice as long as it works.\nRun the fol"
+    },
+    {
+      "name": "airbus/scikit-decide",
+      "url": "https://github.com/airbus/scikit-decide",
+      "summary": "AI framework for Reinforcement Learning, Automated Planning and Scheduling",
+      "stars": 232,
+      "language": "Python",
+      "topics": [
+        "artificial-intelligence",
+        "decision-making",
+        "planning-algorithms",
+        "reinforcement-learning",
+        "scheduling-algorithms"
+      ],
+      "readme_excerpt": "( )/ / ( )/ / / / ( ) / /\n/ // // // // // // / / // \\ / // // // \\\n( )/ / / // ,< / // / / // / / // // / / // / / // /\n/ / \\ // // / / / \\ / \\ , / \\ / \\ // / \\ , / \\ /\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\nScikit-decide for Python\nScikit-decide is an AI framework for Reinforcement Learning, Automated Planning and Scheduling.\nThis framework was initiated at Airbus AI Research and notably received contributions through the ANITI and TUPLES projects, and also from ANU.\nMain features\nProblem solving: describe your decision-making problem once and auto-match compatible solvers.\\\nFor instance planning/scheduling problems can be solved by RL solvers using GNNs.\nGrowing catalog: enjoy a growing list of domains & solvers catalog, supported by the community.\nOpen & Extensible: scikit-decide is open source and is able to wrap existing state-of-the-art domains/solvers.\nDomains available:\nGym(nasium) environments for reinforcement learning (RL)\nPDDL (Planning Domain Definition Language) via unified-planning and plado libraries\nencoding in gym(nasium) spaces compatible with RL\ngraph representations for RL (inspired by Lifted Learning Graph) :new:\nRDDL (Relational Dynamic Influence Diagram La"
+    },
+    {
+      "name": "pettingllms-ai/PettingLLMs",
+      "url": "https://github.com/pettingllms-ai/PettingLLMs",
+      "summary": "[ICLR'26] Stronger-MAS: A RL Framework for multi LLM agent system; [arxiv] MetaAgent-X:  End-to-End Reinforcement Learning Automatic Multi-Agent Systems",
+      "stars": 232,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "PETTINGLLMS\n🚀 RL framework for training collaborative and self-organizing LLM agents.\n•\n•\n•\n•\nPettingLLMs is an open-source framework for on-policy reinforcement learning with multi-agent large language models. It currently powers two lines of work:\n🆕 Metaagent-X — Breaking the Ceiling of Automatic Multi-Agent Systems via End-to-End Reinforcement Learning. &nbsp;📄 arXiv:2605.14212 — an end-to-end framework that trains agentic models which can both self-design and self-execute their own MAS, jointly optimizing the meta-designer and the executor.\nStronger-MAS — On-Policy Reinforcement Learning for Collaborative LLMs. &nbsp;📄 arXiv:2510.11062 — Agent- and Turn-wise Group Relative Policy Optimization (AT-GRPO) for training collaborative LLM agents in a fixed multi-agent system (MAS), with fine-grained per-agent / per-turn credit assignment and role-specialized policies.\n1. 🆕 Metaagent-X — End-to-End Trainable Automatic MAS\n📄 Paper (arXiv:2605.14212)\n🪄 Model\n🏆Project Page\nA. Comparison of three automatic MAS paradigms. &nbsp; B. Overview of the Metaagent-X training framework.\nMulti-agent systems have shown clear advantages over single-agent approaches across medical decision-making, sci"
+    },
+    {
+      "name": "hugocen/freqtrade-gym",
+      "url": "https://github.com/hugocen/freqtrade-gym",
+      "summary": "A customized gym environment for developing and comparing reinforcement learning algorithms in crypto trading.",
+      "stars": 229,
+      "language": "Python",
+      "topics": [
+        "algorithmic-trading",
+        "baseline",
+        "crypto",
+        "cryptocurrency",
+        "freqtrade",
+        "gym",
+        "machine-learning",
+        "reinforcement-learning",
+        "trading",
+        "trading-bot"
+      ],
+      "readme_excerpt": "freqtrade-gym\nThis project is base on freqtrade\nThe project is in very early stage, so there are a lot of inconvenient part that you have to set up manually. I am working on the improvements.\nInstallation\n1. freqtrade\nFollow the freqtrade documentation to install freqtrade\nInitialize the user directory\n2. Pandas\n3. OpenAI Gym\n4. Copy freqtrade-gym files\nBaseline files\nIndicatorforRL.py -> [freqtrade home]/user data/strategies/IndicatorforRL.py\nconfig rl.json -> [freqtrade home]/config rl.json\nfreqtradegym.py -> [freqtrade home]/freqtradegym.py\ndeep rl.py -> [freqtrade home]/deep rl.py\nRLib\nCopy first the baseline files.\nLoadRLModel.py -> [freqtrade home]/user data/strategies/LoadRLModel.py\nrllib example.py -> [freqtrade home]/rllib example.py\nExample Usage (baseline)\nThe usage example is deep rl.py and the config for freqtrade and freqtrade-gym is config rl.json and uses IndicatorforRL.py as feature extraction.\nThis demo is using openai baseline library to train reinforcement learning agents.\nBaseline can install by\nDownload historical data\n(Remember to download a little bit more data than the timerange in config file just in case.)\nTo match the example config rl.json\nMove the Indi"
+    },
+    {
+      "name": "libo-huang/Awesome-Causal-Reinforcement-Learning",
+      "url": "https://github.com/libo-huang/Awesome-Causal-Reinforcement-Learning",
+      "summary": "[TNNLS-2025, arXiv-2023.2.10] Official repository of \"A Survey on Causal Reinforcement Learning\"",
+      "stars": 226,
+      "language": "unknown",
+      "topics": [
+        "casual-inference",
+        "casual-reinforcement",
+        "reinforcement-learning"
+      ],
+      "readme_excerpt": "Awesome Causal Reinforcement Learning\n:pushpin: Contents\n:information desk person: Abstract\n:memo: Citation\n:closed book: Surveys\n:bookmark tabs: Papers\n&emsp;2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 Pre-2017\n:clap: Contributions\n:information desk person: Abstract\nCausal Reinforcement Learning (CRL) is a suite of algorithms that embeds causal knowledge into RL for more efficient and effective model learning, policy evaluation, or policy optimization.\nThe CRL framework below illustrates how causality information inspires current RL algorithms. It captures the algorithmic connections between planning and causality-inspired learning procedures:\nCRL Framework Legend:\n- a) Input training data for causal representation/abstraction learning\n- b) Input representations, abstractions, or real-world training data for the causal model\n- c) Plan over a learned or given causal model\n- d) Use policy/value network info to improve planning\n- e) Use planning results as training targets for policy/value\n- f) Input causal representations, abstractions, or real-world data for policy/value updates\n- g) Output action to the real world from planning\n- h) Output action to the real world from polic"
+    },
+    {
+      "name": "AQ-MedAI/MrlX",
+      "url": "https://github.com/AQ-MedAI/MrlX",
+      "summary": "MrlX: A Multi-Agent Reinforcement Learning Framework",
+      "stars": 226,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "MrlX\nMulti-Agent Reinforcement Learning Framework\nIn MrlX, Agent A and Agent B operate as independent agents, communicating via a message queue that enables cross-agent API calls, abstracts internal logic into external requests, and supports multi-turn interactions, inference result sharing, and collaborative decision-making.\nAt runtime, Agent A initiates multi-turn dialogue generation, while Agent B also engages in multi-turn responses. The coordination module evaluates both agents’ dialogues, calculates bilateral rewards, and drives iteration through the message queue. Each agent maintains a complete train–infer loop: the Data Buffer manages training samples, the SGLang Router schedules inference tasks, and Megatron executes model training, forming a “Generate → Train → Sync” flywheel mechanism.\nTraining data flows from the Data Buffer into Megatron, where updated weights are synchronized back to the inference service. This enables efficient knowledge transfer and continuous co-evolution between agents, transcending single-task limitations and allowing multi-agent systems to improve decision-making capabilities in dynamic environments.\nTable of Contents\nArchitecture-Overview\nUse-"
+    },
+    {
+      "name": "haozhang04/LeggedSkillDeploy",
+      "url": "https://github.com/haozhang04/LeggedSkillDeploy",
+      "summary": "A deployment framework for reinforcement learning-based motion control of legged robots, covering bipedal, quadrupedal, wheeled-bipedal, and wheeled-quadrupedal robots.",
+      "stars": 224,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "LeggedSkillDeploy\n🌎 English 🇨🇳 中文\nLeggedSkillDeploy 一个基于状态机的 Python 多策略部署框架。\n<a href=\"\n<a href=\"\n支持机器人\n四足机器人 ：Go1、Go2\n双轮足机器人 ：Duow\n四轮足机器人 ：Go2W、M20\n人形机器人 ：G1（29 DoF）\n具体策略及功能说明见 Policy 说明。\n1. 创建虚拟环境\n使用以下命令创建并激活 conda 虚拟环境：\n2. 快速开始\n2.1 克隆 LeggedSkillDeploy\n通过 Git 克隆仓库：\n2.2 安装依赖\n进入项目目录并安装依赖。此过程可能需要一些时间：\n2.3 运行仿真\n2.3.1 MuJoCo\n2.3.2 MuJoCo GLFW\n2.3.3 Gazebo\n需要先编译 ROS 2 工作空间：\n然后：\n3. Policy 说明\n机器人\nPolicy\n说明\nGo1 / Go2\nhimloco\nHimLoco 算法\nnp3o\nNP3O 算法\nmoe\nMoE 算法\ngo1\n包含 loco、handstand、leggedstand、hop、bound\nrecoveryloco\n恢复行走\ngo2 loco\nGo2 行走\ngo2 back filp\n后空翻\ngo2 silde filp\n侧空翻\ngo2 jump\n跳跃\nDuow\nduow\n包含 loco\nGo2W\ngo2w himloco\n包含 loco、handstand、leggedstand\nM20\nM20\n包含 loco、highplatform、DreamWaQ\nM20 lab\nMoE 算法\nG1（29 DoF）\ng1 amp\n奔跑\ng1 loco\n稳定行走\ndance 102\n舞蹈\ngangnam style\n江南 Style 舞蹈\ndance1 subject2\n查尔斯顿舞蹈\n4. 操作指南\n4.1 键盘控制\n按键 说明\nW / S 前进 / 后退，调整 X 方向速度\nA / D 左移 / 右移，调整 Y 方向速度\nQ / E 左转 / 右转，调整偏航角速度\n2 切换到 站立\n3 切换到 趴下\n4 切换到 RL 控制\n空格 速度清零\nBackspace 重置仿真\n↑ / ↓ 切换 RL 策略\n4.2 Xbox 手柄控制\n按键/摇杆 说明\n左摇杆 控制前后移动和左右平移\n右摇杆 控制转向\nX 切换到站立\nB 切换到趴下\nA RL 控制策略 1\nY RL 控制策略 2\nLB RL 控制策略 3\nRB RL 控制策略 4\nDU RL 控制策略 5\nDR RL 控制策略 6\nDD RL 控制策略 7\nDL RL 控制策略 8\n4.3 手机 Web 控制\n启动程序后，终端会输出手机控制页面地址，手机与电脑连接到同一网络后，在浏览器中打开该地址即可控制。\n5. 实机操作说明"
+    },
+    {
+      "name": "zfkarl/RSIPO",
+      "url": "https://github.com/zfkarl/RSIPO",
+      "summary": "Official repository for the paper “RSIPO: Recursive Self-Improving Policy Optimization for Agentic Reinforcement Learning via Skill-Policy Co-Evolution”",
+      "stars": 222,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "RSIPO: Recursive Self-Improving Policy Optimization for Agentic Reinforcement Learning via Skill-Policy Co-Evolution\nRSIPO is a self-evolving agentic RL framework in which agentic skills and the policy co-evolve during training. It\nbuilds on the hybrid of RLVR and on-policy self-distillation (OPSD) in SEED,\nwhere the policy summarizes its own trajectories into skills and a skill-enhanced copy of the policy acts as the\nteacher.\n📰 News\n[2026.10] We released the six Stage-1 SFT initialization checkpoints and their exact training/validation data,\npolicy trajectories and GLM-5.2 annotations [🤗 SFT Data].\n[2026.10] Our paper is available on arXiv [📄 arXiv].\n[2026.10] We released the code and the RSIPO checkpoints of Qwen2.5-7B-Instruct, Qwen3-1.7B and\nQwen2.5-3B-Instruct on ALFWorld and search-based QA [🤗 Models].\n🏗️ Overview\nFigure 1. Overview of the RSIPO framework. Replay gains measured by the execution check reward\non-policy skill generation and calibrate the student's trust in the skill-enhanced teacher.\nRSIPO adds an execution check : for every training task, the policy rewrites a skill from one of its rollouts, the\nskill-enhanced teacher replays the task from the same initial stat"
+    },
+    {
+      "name": "VTool-R1/VTool-R1",
+      "url": "https://github.com/VTool-R1/VTool-R1",
+      "summary": "[ICLR 2026] \"VTool-R1: VLMs Learn to Think with Images via Reinforcement Learning on Multimodal Tool Use\"",
+      "stars": 220,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "VTool-R1\nThis repo contains codes for the paper \"VTool-R1: VLMs Learn to Think with Images via Reinforcement Learning on Multimodal Tool Use\" accepted at ICLR 2026.\nNews\n[2026/3/18] New training and eval code available.\n[2026/1/26] VTool-R1 is accepted to ICLR 2026! See you in Brazil 🇧🇷. [ New! ]\n[2025/6/18] Updated ArXiv with better results!\n[2025/5/25] ArXiv preprint available.\nNew Version\nAs part of our camera ready version of VTool-R1 for ICLR:\nA new version of VTool-R1 implemented via Agent Loop on the latest version of verl is available here\nIntroduction\nWe introduce VTool-R1, one of the first frameworks that trains VLMs to generate multimodal chains of thought by interleaving text and intermediate visual reasoning steps. VTool-R1 integrates Python-based visual editing tools into the RFT process, enabling VLMs to learn when and how to generate visual reasoning steps that benefit final reasoning. Trained with outcome-based rewards tied to task accuracy, our approach elicits strategic visual tool use for reasoning without relying on process-based supervision. Experiments on structured visual question answering over charts and tables show that VTool-R1 enhances reasoning perform"
+    }
+  ]
+}

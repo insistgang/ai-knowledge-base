@@ -1,0 +1,33 @@
+{
+  "id": "github-20260915-multimindlab-multimind-sdk",
+  "title": "multimindlab/multimind-sdk: MultiMind SDK 是 Python 多模型 AI Agent 框架，主打统一异步接口、PII 脱敏与 GDPR",
+  "source": "github-trending",
+  "source_url": "https://github.com/multimindlab/multimind-sdk",
+  "collected_at": "2026-09-15T00:00:00Z",
+  "summary": "MultiMind SDK 是 Python 多模型 AI Agent 框架，主打统一异步接口、PII 脱敏与 GDPR/HIPAA 合规治理，可包装 LangChain 等现有栈。",
+  "analysis": {
+    "tech_highlights": [
+      "单一异步接口接入 OpenAI、Anthropic、Gemini、Ollama 等 300+ 模型并支持流式输出",
+      "内置 PII 检测/脱敏/审计与 GDPR、HIPAA 策略建模，合规作为一等模块",
+      "可通过 multimind serve 暴露 OpenAI 兼容端点，为现有应用加脱敏、预算与审计",
+      "成本预算、幻觉检测与审计轨迹以一行包装器形式接入任意模型",
+      "不强制迁移，可包装 LangChain、LlamaIndex、CrewAI 等已有框架"
+    ],
+    "relevance_score": 6,
+    "reason": "合规治理与多模型统一接口对生产落地有实用价值，但项目较新、社区验证与成熟度未知，且同类能力可由现有生态组合实现，短期直接帮助有限。",
+    "risks": []
+  },
+  "tags": [
+    "llm",
+    "ai-agents",
+    "compliance",
+    "pii",
+    "multi-model",
+    "python-sdk"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

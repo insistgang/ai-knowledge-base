@@ -1,0 +1,594 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-07-26T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/rlaope/estudy",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "rlaope/estudy",
+        "url": "https://github.com/rlaope/estudy",
+        "summary": "AI and engineering reinforcement learning for human",
+        "stars": 1550,
+        "language": "Rust",
+        "topics": [
+          "backend",
+          "computer-science",
+          "database",
+          "devops",
+          "domain-driven-design",
+          "java",
+          "kotlin",
+          "network",
+          "springboot",
+          "study",
+          "study-note"
+        ],
+        "readme_excerpt": "estudy.\nEssentials\n소프트웨어 엔지니어로서 성장하기\n왜 선배들은 Hello World를 찍으라할까?\nYAGNI, 리팩터링, 소프트웨어 의사결정에 관한 이야기\n애자일 소프트웨어 개발\n일을 잘한다와 개발을 잘한다의 정의\n나만의 역량 강화, 지속 가능한 성장 방법\n카르페디엠(Carpe Diem)\nAI 시대에서 살아남는 방법\nDone is Better Than Perfect\nServer\nKISS, YAGNI, DRY\n인증(Authentication), 인가(Authorization)\nBack-End 효율적인 API 명세서 설계방법\nJava Back-End 웹 기술 역사\nClean Architecture\nOAuth 2.0 개념과 권한 부여 방식 알아보기\n2023 제 3회 당근마켓 SRE 밋업 후기\nIntelliJ 테스트 커버리지 확인하기\nSOLID 원칙과 각 원칙의 장단점\nKotlin, JPA가 서로 지향하는 방향의 차이\nNetty\nJava IO, NIO\nJava NIO - Selector\n비동기식 이벤트 기반 네트워킹\n네티의 핵심 컴포넌트\nNetty Thread Model\nNetty Message Flow\nEventLoop, Thread Model, Tuning(ioRatio, epoll)\nByteBuf, Memory Management\nNetty가 완료된 작업을 식별하는 메커니즘\nNetty Async Flow Control(Future, Promise, Listener)\nEventLoopGroup\nNioEventLoop vs EpollEventLoop\nNetty Native Memroy Tuning, BackPressure\nReactive Programming\n우아한 테크 세미나 - 우아한 스프링 배치\nCache - Eviction, Expiration, Passivation\nProtocol Buffers\nRedis 분산락 + WebFlux 프로젝트\nKafka\nZookeeper\nPUB/SUB Architecture\nKafka 리밸런싱\nKafka Consumer Offset 수동 commit\nKafka ISR(In Sync Replica)\nProducer 주요 Options\nKafka Disk I/O (Sequenctial I/O, Page Cache, Zero Copy)\nKafka Replication 작동 원리\nKakfa Partition\nState Machine Model\nKafka Partitio"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 rlaope/estudy，AI and engineering reinforcement learning for human",
+        "tech_highlights": [
+          "Rust 项目, 1550 stars",
+          "标签: backend, computer-science, database"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(1550 stars)和标签(backend, computer-science, database)的启发式评分。",
+        "suggested_tags": [
+          "backend",
+          "computer-science",
+          "database",
+          "devops",
+          "domain-driven-design"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/awslabs/dgl-ke",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "awslabs/dgl-ke",
+        "url": "https://github.com/awslabs/dgl-ke",
+        "summary": "High performance, easy-to-use, and scalable package for learning large-scale knowledge graph embeddings.",
+        "stars": 1339,
+        "language": "Python",
+        "topics": [
+          "dgl",
+          "graph-learning",
+          "knowledge-graph",
+          "knowledge-graphs-embeddings",
+          "machine-learning"
+        ],
+        "readme_excerpt": "Documentation\nKnowledge graphs (KGs) are data structures that store information about different entities (nodes) and their relations (edges). A common approach of using KGs in various machine learning tasks is to compute knowledge graph embeddings. DGL-KE is a high performance, easy-to-use, and scalable package for learning large-scale knowledge graph embeddings. The package is implemented on the top of Deep Graph Library (DGL) and developers can run DGL-KE on CPU machine, GPU machine, as well as clusters with a set of popular models, including TransE, TransR, RESCAL, DistMult, ComplEx, and RotatE.\nFigure : DGL-KE Overall Architecture\nCurrently DGL-KE support three tasks:\nTraining, trains KG embeddings using dglke train (single machine) or dglke dist train (distributed environment).\nEvaluation, reads the pre-trained embeddings and evaluates the embeddings with a link prediction task on the test set using dglke eval .\nInference, reads the pre-trained embeddings and do the\nentities/relations linkage predicting inference tasks using dglke predict or do the embedding similarity inference tasks using dglke emb sim .\nNote\nIf you just want to train a KGE model using TransE, DistMult, Rota"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 awslabs/dgl-ke，High performance, easy-to-use, and scalable package for lear",
+        "tech_highlights": [
+          "Python 项目, 1339 stars",
+          "标签: dgl, graph-learning, knowledge-graph"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(1339 stars)和标签(dgl, graph-learning, knowledge-graph)的启发式评分。",
+        "suggested_tags": [
+          "dgl",
+          "graph-learning",
+          "knowledge-graph",
+          "knowledge-graphs-embeddings",
+          "machine-learning"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/fan-ziqi/rl_sar",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "fan-ziqi/rl_sar",
+        "url": "https://github.com/fan-ziqi/rl_sar",
+        "summary": "Simulation verification and physical deployment of robot reinforcement learning algorithms, suitable for quadruped robots, wheeled robots, and humanoid robots. \"sar\" represents \"simulation and real\"",
+        "stars": 1528,
+        "language": "C++",
+        "topics": [],
+        "readme_excerpt": "rl sar\n中文文档\nThis repository provides a framework for simulation verification and physical deployment of robot reinforcement learning algorithms, suitable for quadruped robots, wheeled robots, and humanoid robots. \"sar\" stands for \"simulation and real\"\nSupports both IsaacGym and IsaacSim\nSupports both ROS-Noetic and ROS2-Foxy/Humble\nSupports both libtorch and onnxruntime\nSupports both Linux and macOS (Only support Mujoco simulation)\nSupports both Gazebo and Mujoco (Partial support)\nSupports both Locomotion and Dance\nSupport List:\nRobot Name (rname:=) Pre-Trained Policy Gazebo Mujoco Real\nUnitree-A1 (a1) legged gym (IsaacGym) ✅ ❌ ✅\nUnitree-Go2 (go2) himloco (IsaacGym) robot lab (IsaacSim) ✅ ✅ ✅ ✅\nUnitree-Go2W (go2w) robot lab (IsaacSim) ✅ ✅ ✅\nUnitree-B2 (b2) robot lab (IsaacSim) ✅ ✅ ⚪\nUnitree-B2W (b2w) robot lab (IsaacSim) ✅ ✅ ⚪\nUnitree-G1 (g1) robomimic/locomotion (IsaacGym) robomimic/charleston (IsaacGym) whole body tracking/dance 102 (IsaacSim) whole body tracking/gangnam style (IsaacSim) ✅ ✅ ✅\nFFTAI-GR1T1 (gr1t1) (Only available on Ubuntu20.04) legged gym (IsaacGym) ✅ ❌ ⚪\nFFTAI-GR1T2 (gr1t2) (Only available on Ubuntu20.04) legged gym (IsaacGym) ✅ ❌ ⚪\nzhinao-L4W4 (l4w4) legged gym"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 fan-ziqi/rl_sar，Simulation verification and physical deployment of robot rei",
+        "tech_highlights": [
+          "C++ 项目, 1528 stars"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(1528 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/stair-lab/kg-gen",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "stair-lab/kg-gen",
+        "url": "https://github.com/stair-lab/kg-gen",
+        "summary": "[NeurIPS '25] Knowledge Graph Generation from Any Text",
+        "stars": 1306,
+        "language": "Python",
+        "topics": [
+          "benchmark",
+          "knowledge-graph",
+          "llm"
+        ],
+        "readme_excerpt": "kg-gen: Knowledge Graph Generation from Any Text\n📄 Paper 🐍 Package 🤖 MCP 🔬 Experiments 👩🏻‍💻 Dataset 🐦 X Updates\nWelcome! kg-gen helps you extract knowledge graphs from any plain text using AI. It can process both small and large text inputs, and it can also handle messages in a conversation format.\nWhy generate knowledge graphs? kg-gen is great if you want to:\nCreate a graph to assist with RAG (Retrieval-Augmented Generation)\nCreate graph synthetic data for model training and testing\nStructure any text into a graph\nAnalyze the relationships between concepts in your source text\nWe support API-based and local model providers via LiteLLM, including OpenAI, Ollama, Anthropic, Gemini, Deepseek, and others. We also use DSPy for structured output generation.\nTry it out by running the scripts in tests/ .\nInstructions to run our KG benchmark MINE are in MINE/ .\nRead the paper: KGGen: Extracting Knowledge Graphs from Plain Text with Language Models\nPowered by a model of your choice\nPass in a model string to use a model of your choice. Model calls are routed via LiteLLM, and usually LiteLLM goes by the format of {model provider}/{model name} . See specifically how to format it at\nExamples of"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 stair-lab/kg-gen，[NeurIPS '25] Knowledge Graph Generation from Any Text",
+        "tech_highlights": [
+          "Python 项目, 1306 stars",
+          "标签: benchmark, knowledge-graph, llm"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(1306 stars)和标签(benchmark, knowledge-graph, llm)的启发式评分。",
+        "suggested_tags": [
+          "benchmark",
+          "knowledge-graph",
+          "llm"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/unitreerobotics/unitree_rl_lab",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "unitreerobotics/unitree_rl_lab",
+        "url": "https://github.com/unitreerobotics/unitree_rl_lab",
+        "summary": "This is a repository for reinforcement learning implementation for Unitree robots, based on IsaacLab.",
+        "stars": 1509,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "Unitree RL Lab\nOverview\nThis project provides a set of reinforcement learning environments for Unitree robots, built on top of IsaacLab.\nCurrently supports Unitree Go2 , H1 and G1-29dof robots.\nIsaac Lab Mujoco Physical\nInstallation\nInstall Isaac Lab by following the installation guide.\nInstall the Unitree RL IsaacLab standalone environments.\nClone or copy this repository separately from the Isaac Lab installation (i.e. outside the IsaacLab directory):\nUse a python interpreter that has Isaac Lab installed, install the library in editable mode using:\nDownload unitree robot description files\nMethod 1: Using USD Files\nDownload unitree usd files from unitree model, keeping folder structure\nConfig UNITREE MODEL DIR in source/unitree rl lab/unitree rl lab/assets/robots/unitree.py .\nMethod 2: Using URDF Files [Recommended] Only for Isaacsim >= 5.0\nDownload unitree robot urdf files from unitree ros\nConfig UNITREE ROS DIR in source/unitree rl lab/unitree rl lab/assets/robots/unitree.py .\n[Optional]: change robot cfg.spawn if you want to use urdf files\nVerify that the environments are correctly installed by:\nListing the available tasks:\nRunning a task:\nInference with a trained agent:\nDeploy"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 unitreerobotics/unitree_rl_lab，This is a repository for reinforcement learning implementati",
+        "tech_highlights": [
+          "Python 项目, 1509 stars"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(1509 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/rlaope/estudy",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/awslabs/dgl-ke",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/fan-ziqi/rl_sar",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/stair-lab/kg-gen",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/unitreerobotics/unitree_rl_lab",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 5,
+        "passed_count": 0
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-07-26.json",
+    "knowledge/articles/2026-07-26-github-trending-rlaope-estudy.json",
+    "knowledge/articles/2026-07-26-github-trending-awslabs-dgl-ke.json",
+    "knowledge/articles/2026-07-26-github-trending-fan-ziqi-rl-sar.json",
+    "knowledge/articles/2026-07-26-github-trending-stair-lab-kg-gen.json",
+    "knowledge/articles/2026-07-26-github-trending-unitreerobotics-unitree-rl-lab.json",
+    "knowledge/metrics/cost-2026-07-26.json"
+  ],
+  "flagged_at": "2026-12-28T17:05:15Z",
+  "iteration": 1,
+  "analyses_count": 5,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 rlaope/estudy，AI and engineering reinforcement learning for human",
+      "tech_highlights": [
+        "Rust 项目, 1550 stars",
+        "标签: backend, computer-science, database"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(1550 stars)和标签(backend, computer-science, database)的启发式评分。",
+      "suggested_tags": [
+        "backend",
+        "computer-science",
+        "database",
+        "devops",
+        "domain-driven-design"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 awslabs/dgl-ke，High performance, easy-to-use, and scalable package for lear",
+      "tech_highlights": [
+        "Python 项目, 1339 stars",
+        "标签: dgl, graph-learning, knowledge-graph"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(1339 stars)和标签(dgl, graph-learning, knowledge-graph)的启发式评分。",
+      "suggested_tags": [
+        "dgl",
+        "graph-learning",
+        "knowledge-graph",
+        "knowledge-graphs-embeddings",
+        "machine-learning"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 fan-ziqi/rl_sar，Simulation verification and physical deployment of robot rei",
+      "tech_highlights": [
+        "C++ 项目, 1528 stars"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(1528 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 stair-lab/kg-gen，[NeurIPS '25] Knowledge Graph Generation from Any Text",
+      "tech_highlights": [
+        "Python 项目, 1306 stars",
+        "标签: benchmark, knowledge-graph, llm"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(1306 stars)和标签(benchmark, knowledge-graph, llm)的启发式评分。",
+      "suggested_tags": [
+        "benchmark",
+        "knowledge-graph",
+        "llm"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 unitreerobotics/unitree_rl_lab，This is a repository for reinforcement learning implementati",
+      "tech_highlights": [
+        "Python 项目, 1509 stars"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(1509 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/rlaope/estudy",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/awslabs/dgl-ke",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/fan-ziqi/rl_sar",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/stair-lab/kg-gen",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/unitreerobotics/unitree_rl_lab",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 0,
+      "total_count": 5,
+      "passed_count": 0
+    }
+  },
+  "errors": []
+}

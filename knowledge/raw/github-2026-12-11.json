@@ -106,6 +106,72 @@
         "uv",
         "voice-recognition"
       ]
+    },
+    {
+      "name": "sony/nnabla-rl",
+      "url": "https://github.com/sony/nnabla-rl",
+      "summary": "Deep reinforcement learning library built on top of Neural Network Libraries",
+      "stars": 131,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "This project has reached end of life on [April 3, 2025].\nNo further development or security support is provided.\nDeep Reinforcement Learning Library built on top of Neural Network Libraries\nnnablaRL is a deep reinforcement learning library built on top of Neural Network Libraries\nthat is intended to be used for research, development and production.\nInstallation\nInstalling nnablaRL is easy!\nnnablaRL only supports Python version >= 3.8 and nnabla version >= 1.17.\nEnabling GPU accelaration (Optional)\nnnablaRL algorithms run on CPU by default. To run the algorithm on GPU, first install nnabla-ext-cuda as follows.\n(Replace [cuda-version] depending on the CUDA version installed on your machine.)\nAfter installing nnabla-ext-cuda, set the gpu id to run the algorithm on through algorithm's configuration.\nFeatures\nFriendly API\nnnablaRL has friendly Python APIs which enables to start training with only 3 lines of python code.\n(NOTE: Below code will run on CPU. See the above instruction to run on GPU.)\nTo get more details about nnablaRL, see documentation and examples.\nMany builtin algorithms\nMost of famous/SOTA deep reinforcement learning algorithms, such as DQN, SAC, BCQ, GAIL, etc., are imp"
+    },
+    {
+      "name": "Tencent-Hunyuan/SAGE-GRPO",
+      "url": "https://github.com/Tencent-Hunyuan/SAGE-GRPO",
+      "summary": "Official Implementation of SAGE-GRPO:Manifold-Aware Exploration for Reinforcement Learning in Video Generation",
+      "stars": 131,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Manifold-Aware Exploration for Reinforcement Learning in Video Generation\nMingzhe Zheng &ast;1,2 ,\nWeijie Kong &ast;2 ,\nYue Wu &Dagger;2 ,\nDengyang Jiang 1 ,\nYue Ma 1 ,\nXuanhua He 1 ,\nBin Lin 2 ,\nKaixiong Gong 2 ,\nZhao Zhong 2 ,\nLiefeng Bo 2 ,\nQifeng Chen &dagger;1 ,\nHarry Yang &dagger;1\n1 HKUST &nbsp; 2 Tencent Hunyuan\n&ast; Equal contribution &nbsp; &dagger; Corresponding Authors &nbsp; &Dagger; Project Leader\nWork done during internship at Tencent Hunyuan\nSAGE-GRPO is an open-source post-training framework for aligning video generation models via GRPO, built on top of HunyuanVideo-1.5. It features a precise manifold-aware SDE for exploration, dual trust-region KL regularization, gradient norm equalization, and scalable multi-node multi-GPU training with sequence parallelism and FSDP.\nFigure 1. Illustration of SAGE-GRPO. (Left) (a.1) At higher noise regions, Euler-style discretization introduces extra energy (discretization error) beyond the true integral. (a.2) Our precise SDE removes unnecessary noise energy in high-noise regions, enabling more precise exploration and a better-learned data manifold. (Right) (b) Our method with improved exploration yields more stable and better-"
+    },
+    {
+      "name": "EzgiKorkmaz/adversarial-reinforcement-learning",
+      "url": "https://github.com/EzgiKorkmaz/adversarial-reinforcement-learning",
+      "summary": "Reading list for adversarial perspective and robustness in deep reinforcement learning.",
+      "stars": 130,
+      "language": "unknown",
+      "topics": [
+        "adversarial-reinforcement-learning",
+        "ai-alignment",
+        "ai-safety",
+        "ai-security",
+        "artificial-intelligence-alignment",
+        "artificial-intelligence-security",
+        "deep-reinforcement-learning",
+        "large-language-model-safety",
+        "llm-safety",
+        "llm-security",
+        "machine-learning-security",
+        "ml-security",
+        "reinforcement-learning-safety",
+        "reinforcement-learning-security",
+        "responsible-ai",
+        "robust-deep-reinforcement-learning",
+        "robust-machine-learning",
+        "robust-reinforcement-learning",
+        "safe-reinforcement-learning",
+        "secure-ai"
+      ],
+      "readme_excerpt": "Adversarial Reinforcement Learning\nA curated reading list for the adversarial perspective in deep reinforcement learning. The list covers topics ranging from adversarial attacks on deep reinforcement learning policies to adversarial training techniques and interpretability in deep reinforcement learning robustness to adversarial state detection algortihms for robust decision making.\nDelving Into Adversarial Attacks on Deep Policies. ICLR Workshop 2017. [[Link]](\nAdversarial Attacks on Neural Network Policies. ICLR Workshop 2017. [[Link]](\nRobust Adversarial Reinforcement Learning. ICML 2017. [[Link]](\nAdversarial Policies: Attacking Deep Reinforcement Learning. ICLR 2020. [[Link]](\nStealthy and Efficient Adversarial Attacks Against Deep Reinforcement Learning. AAAI 2020. [[Link]](\nNesterov Momentum Adversarial Perturbations in the Deep Reinforcement Learning Domain. ICML Workshop 2020. [[Link]](\nInvestigating Vulnerabilities of Deep Neural Policies. UAI 2021. [[Link]](\nDeep Reinforcement Learning Policies Learn Shared Adversarial Features Across MDPs. AAAI 2022. [[Link]](\nAdversarial Robust Deep Reinforcement Learning Requires Redefining Robustness. AAAI 2023. [[Link]](\nDetecting A"
+    },
+    {
+      "name": "Mikyx-1/Reinforcement-Learning",
+      "url": "https://github.com/Mikyx-1/Reinforcement-Learning",
+      "summary": "Reinforcement Learning Playground - A place to tryout and test new algorithms",
+      "stars": 130,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Reinforcement Learning Zoo\nClean, well-documented implementations of core RL algorithms, built to demonstrate scientific rigour: reproducible experiments, structured evaluation, and clear learning curves.\nContents\nReinforcement Learning Zoo\nContents\nDemos\nAlgorithms\nRepo structure\nQuick start\nDesign principles\nDemos\nDQN · CartPole-v1 · greedy eval, return 500/500\nSAC · Hopper-v5 (MuJoCo, 3D) · greedy eval, return ≈3565, full 1000-step episode\nSAC · Humanoid-v5 (MuJoCo, 3D, 17 DOF) · greedy eval, return ≈5512 ± 25 over 20 episodes, full 1000-step episode every time\nPPO · FlappyBird-v0 (flappy-bird-gymnasium) · greedy eval, return 22.6, clears multiple pipes\nGNN-PPO (custom) · NetworkRoutingEnv · greedy eval · learned routing competitive with shortest-path, purely from reward signal\nDQN (Double + Dueling, CNN) · ALE/Boxing-v5 · greedy eval, return 100/100 (knockout in 223/1780 steps)\nGIFs are generated straight from a saved checkpoint with scripts/record video.py --format gif (no manual editing) — MuJoCo scenes need --width / --height and --gif colors to keep the file size sane (a raw-resolution, full-palette GIF hit 15MB; downscaled + palette-quantized it's 1.5MB). See that script's"
+    },
+    {
+      "name": "LegoX/Lego-RL",
+      "url": "https://github.com/LegoX/Lego-RL",
+      "summary": "Lego-RL: Harness-Native Reinforcement Learning for Coding Agents",
+      "stars": 129,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Lego-RL\nOnline reinforcement learning for coding agents in their native harnesses and real repositories.\n&nbsp;·&nbsp;\n&nbsp;·&nbsp;\n&nbsp;·&nbsp;\n&nbsp;·&nbsp;\nLicense\nLego-RL is an open-source framework for training coding agents with online reinforcement learning on\nreal software-engineering tasks. It connects Claude Code , OpenHands , and OpenCode to\nverl while keeping each agent's native control flow.\nEach run follows the same loop: an agent works on a repository task in a fresh\nHarbor sandbox, the task's verifier supplies the reward, and verl\nupdates the policy from the captured trajectory.\nDeepSeek Harness setup and training configuration are documented in the DSH adapter guide.\nNews\n[2026/10/08] Codex training dashboard. The dedicated\nCodex dashboard shows the\ncx-6n8g-dlcoenjt6d5urdcu experiment, with training curves and per-trial analysis.\nWorkspace sign-in is required.\n[2026/09/17] Public training dashboards. We are opening the live dashboards of six real\nLego-RL runs, all on Qwen3.5-35B-A3B: GSPO on OpenSWE with each harness natively —\nOpenHands SDK,\nOpenCode and\nClaude Code; SAO (critic-based) on\nOpenSWE and on a\nmultilingual task set validated on SWE-bench\nMultilingual"
     }
   ]
 }

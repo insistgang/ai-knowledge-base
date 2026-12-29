@@ -1,0 +1,33 @@
+{
+  "id": "github-20261012-kucherenko-jscpd",
+  "title": "kucherenko/jscpd: jscpd 是支持 220+ 语言的代码重复检测工具，采用 Rust 引擎，提供 SARIF/HTML 报告、GitHu",
+  "source": "github-trending",
+  "source_url": "https://github.com/kucherenko/jscpd",
+  "collected_at": "2026-10-12T00:00:00Z",
+  "summary": "jscpd 是支持 220+ 语言的代码重复检测工具，采用 Rust 引擎，提供 SARIF/HTML 报告、GitHub Action 与 MCP 服务，并扩展死代码、复杂度与健康度分析。",
+  "analysis": {
+    "tech_highlights": [
+      "按语言规则分词，使用滚动 Rabin-Karp 哈希检测重复 token 序列",
+      "支持 Type-2/Type-3 重复，并实验性使用代码嵌入模型检测 Type-4 语义重复",
+      "提供死代码、复杂度热点、git 历史趋势与整体健康评分",
+      "输出 SARIF/HTML/badge，集成 GitHub Action，并提供面向 AI 代理的 MCP 服务"
+    ],
+    "relevance_score": 8,
+    "reason": "对代码质量与静态分析有直接帮助，语言覆盖广、报告与 CI 集成完善，并引入 MCP 适配 AI 代理；Type-4 检测仍属实验性，实际效果需验证。",
+    "risks": []
+  },
+  "tags": [
+    "code-duplication",
+    "static-analysis",
+    "rust",
+    "cli",
+    "sarif",
+    "mcp",
+    "github-action"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

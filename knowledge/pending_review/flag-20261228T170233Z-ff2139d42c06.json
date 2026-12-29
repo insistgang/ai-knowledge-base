@@ -1,0 +1,627 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-05-25T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/kyegomez/swarms",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "kyegomez/swarms",
+        "url": "https://github.com/kyegomez/swarms",
+        "summary": "The Enterprise-Grade Multi-Agent Orchestration Framework. Website: https://swarms.ai",
+        "stars": 7493,
+        "language": "Python",
+        "topics": [
+          "agentic-ai",
+          "agentic-workflow",
+          "agents",
+          "ai",
+          "artificial-intelligence",
+          "chatgpt",
+          "claude-code",
+          "gpt4all",
+          "huggingface",
+          "langchain",
+          "langchain-python",
+          "machine-learning",
+          "multi-agent-systems",
+          "prompt-engineering",
+          "prompt-toolkit",
+          "prompting",
+          "swarms",
+          "tree-of-thoughts"
+        ],
+        "readme_excerpt": "Swarms 👾\n<a href=\"\nOverview\nSwarms, The Enterprise-Grade Production-Ready Multi-Agent Orchestration Framework\nBuild, deploy, and scale high-performance multi-agent systems with Swarms Python, a fast, flexible, and optimized agent framework. Featuring production-ready harnesses for sequential, concurrent, and hierarchical architectures, seamless framework compatibility, and integrations with MCP, x402, and skills.\nInstall\nFrom source\nFaster model calls and graphs with swarms[fast]\nswarms[fast] adds two optional speedups:\nRouteHub for faster model calls through a drop-in LLM gateway. No code changes needed. To switch back to litellm, set SWARMS LLM BACKEND=litellm .\nrustworkx, a graph library written in Rust, for faster GraphWorkflow graphs. Turn it on with GraphWorkflow(backend=\"rustworkx\") .\nUsing Docker\nThe official image, swarmscorp/swarms on Docker Hub, has swarms and its CLI installed on Python 3.13, for linux/amd64 and linux/arm64 .\nTo build the image yourself, run docker build -t swarms . from the repository root.\nEnvironment Configuration\nLearn more about the environment configuration here\nYour First Agent\nAn Agent is the fundamental building block of a swarm: an autonomous"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 kyegomez/swarms，The Enterprise-Grade Multi-Agent Orchestration Framework. We",
+        "tech_highlights": [
+          "Python 项目, 7493 stars",
+          "标签: agentic-ai, agentic-workflow, agents"
+        ],
+        "relevance_score": 7,
+        "reason": "基于热度(7493 stars)和标签(agentic-ai, agentic-workflow, agents)的启发式评分。",
+        "suggested_tags": [
+          "agentic-ai",
+          "agentic-workflow",
+          "agents",
+          "ai",
+          "artificial-intelligence"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/StartupHakk/OpenMonoAgent.ai",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "StartupHakk/OpenMonoAgent.ai",
+        "url": "https://github.com/StartupHakk/OpenMonoAgent.ai",
+        "summary": "(BETA) AI shouldn't have a meter. Unlimited tokens. Forever. Your machine. Your agent. Use it from anywhere. Terminal-native coding agent powered by local LLMs — 100% open source, free forever, and installed with a single command. Proudly built on C#/.NET, because AI tooling should be infrastructure, not a subscription.",
+        "stars": 1964,
+        "language": "C#",
+        "topics": [],
+        "readme_excerpt": "Open-source coding agent. Local-first. Zero cost. Zero cloud.\nBuilt to democratize AI. Powered by .NET.\nQuickstart · Free OMA Course · What's shipping · How it compares · What's inside · Agent Host · Hardware · Models · Docs · Roadmap · Contributing\n<a href=\"\nOpenMono is a coding agent that runs entirely on your hardware . No subscriptions, no data leaving your network, no per-token billing. It pairs a .NET 10 CLI with its own llama.cpp inference server, giving you a full agentic loop with 21 built-in tools , Docker sandboxing, and deep code intelligence. NVIDIA GPU, AMD APU (Ryzen 9 7940HS / Radeon 780M iGPU, unified memory), CPU, or Apple Silicon (Metal). It auto-configures itself . You own the model, the compute, and the data.\nFree Course — Get Started with OMA\n<a href=\"\nQuickstart\nOne command. Auto-detects an NVIDIA GPU, the AMD Ryzen 9 7940HS iGPU (Radeon 780M), CPU, or Apple Silicon. Installs model, runtime, and Docker containers.\nThen from any project:\n→ Full command reference . Daily commands, setup flags, GPU/iGPU options ·\nWhat's shipping\nGet them: openmono setup search · OPENMONO VISION ENABLED=1 · · ·\nHow it compares\nMost coding agents are cloud products wearing an open"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 StartupHakk/OpenMonoAgent.ai，(BETA) AI shouldn't have a meter. Unlimited tokens. Forever.",
+        "tech_highlights": [
+          "C# 项目, 1964 stars"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(1964 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/apify/apify-mcp-server",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "apify/apify-mcp-server",
+        "url": "https://github.com/apify/apify-mcp-server",
+        "summary": "The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of ready-made scrapers, crawlers, and automation tools available on the Apify Store.",
+        "stars": 22916,
+        "language": "TypeScript",
+        "topics": [
+          "agents",
+          "ai",
+          "mcp",
+          "mcp-server"
+        ],
+        "readme_excerpt": "<a href=\"\nApify MCP server\nConnect your agent to the largest marketplace of tools for AI.\nThe official Apify Model Context Protocol (MCP) server gives AI agents web scraping, data extraction, and browser automation through thousands of ready-made Actors from Apify Store, at\nApify is the marketplace of ready-to-run tools for AI agents. One connection to the Apify MCP server gives your agent thousands of tools to choose from, for jobs like web fetch, SERP monitoring, lead generation and enrichment, and pulling data from e-commerce sites and social media. The server loads only what each task needs.\nYour agent searches Apify Store, checks an Actor's input and pricing, runs it, and reads the structured results, so you don't install a separate MCP server for every site. Connect to the hosted server with OAuth, or run it locally over stdio with the @apify/actors-mcp-server npm package.\nContents\nQuickstart\nSet up your client\nRemote (hosted) or local MCP server\nHow an agent uses Apify Actors\nTools, resources, and prompts\nChoose which tools load\nUI mode configuration\nExample prompts\nPricing and limits\nTelemetry\nTroubleshooting and limitations\nFAQ\nDevelopment\nContributing\nPrivacy and license"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 apify/apify-mcp-server，The Apify MCP server enables your AI agents to extract data ",
+        "tech_highlights": [
+          "TypeScript 项目, 22916 stars",
+          "标签: agents, ai, mcp"
+        ],
+        "relevance_score": 7,
+        "reason": "基于热度(22916 stars)和标签(agents, ai, mcp)的启发式评分。",
+        "suggested_tags": [
+          "agents",
+          "ai",
+          "mcp",
+          "mcp-server"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/mongodb-developer/GenAI-Showcase",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "mongodb-developer/GenAI-Showcase",
+        "url": "https://github.com/mongodb-developer/GenAI-Showcase",
+        "summary": "MongoDB's Generative AI Showcase: an exhaustive collection of examples and sample applications covering Retrieval-Augmented Generation (RAG), AI agents, and industry-specific use cases.",
+        "stars": 4267,
+        "language": "Jupyter Notebook",
+        "topics": [
+          "agents",
+          "artificial-intelligence",
+          "atlas",
+          "generative-ai",
+          "jupyter-notebook",
+          "llms",
+          "mongodb",
+          "python",
+          "rag"
+        ],
+        "readme_excerpt": "MongoDB's GenAI Showcase\nWelcome to MongoDB's Generative AI Showcase Repository!\nWhether you are just starting out on your Generative AI journey, or looking to build advanced GenAI applications, we've got you covered. This repository has an exhaustive list of examples and sample applications that cover Retrieval-Augmented Generation (RAG), AI Agents, and industry-specific use cases.\nDiscover how MongoDB integrates into RAG pipelines and AI Agents, serving as a vector database, operational database, and memory provider.\nContents\nThis repo mainly contains:\nFolder Description\nnotebooks Jupyter notebooks examples for RAG, agentic applications, evaluations etc.\napps Javascript and Python apps and demos\nworkshops Self-paced hands-on workshops\npartners Contributions from our AI partners\nGetting Started\nYou will need to connect to a MongoDB cluster to run any of the apps or examples in this repo. Follow these steps to get set up:\nUse a free Atlas account (recommended if you plan to keep your work)\n1. Register for a free MongoDB Atlas account\n2. Create a new database cluster\n3. Obtain the connection string for your database cluster\nOr try it now (no account required) with an Ephemeral Atlas"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 mongodb-developer/GenAI-Showcase，MongoDB's Generative AI Showcase: an exhaustive collection o",
+        "tech_highlights": [
+          "Jupyter Notebook 项目, 4267 stars",
+          "标签: agents, artificial-intelligence, atlas"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(4267 stars)和标签(agents, artificial-intelligence, atlas)的启发式评分。",
+        "suggested_tags": [
+          "agents",
+          "artificial-intelligence",
+          "atlas",
+          "generative-ai",
+          "jupyter-notebook"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/future-agi/omega",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "future-agi/omega",
+        "url": "https://github.com/future-agi/omega",
+        "summary": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+        "stars": 7167,
+        "language": "TypeScript",
+        "topics": [
+          "agent-framework",
+          "ai-agents",
+          "autonomous-agents",
+          "mcp",
+          "multi-agent",
+          "open-source",
+          "python",
+          "typescript"
+        ],
+        "readme_excerpt": "Docs · Install · Quickstart · Code Examples · Sealed internal evaluations · Reproduce · Comparisons · Architecture · Why Always Omega · Cookbook\nMany agent frameworks are built around a single request and response: you prompt, the agent answers, and the process ends. Work that spans hours or days, survives a crash, remembers across sessions, or involves a team of specialists needs more than that. Omega is built for that kind of work; Why Omega compares it with other frameworks, including where they lead.\nOmega is the next-generation open-source TypeScript framework for long-running, proactive, ever-running agent teams built to achieve goals and self-improve. Give an agent — or an entire autonomous organization — a goal, connect your tools and memory, and let them plan, act proactively on schedules and live events, persist across crashes, collaborate as a team, self-improve on verified outcomes, and drive real outcomes continuously.\nPython: agents, tools and teams are defined in TypeScript (Node.js 22.18+). From Python, call a served Omega agent with the zero-dependency omega-client ( pip install omega-client , against omega serve ), or run an existing Python framework agent, such a"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 future-agi/omega，Next-generation open-source framework for long-running, self",
+        "tech_highlights": [
+          "TypeScript 项目, 7167 stars",
+          "标签: agent-framework, ai-agents, autonomous-agents"
+        ],
+        "relevance_score": 7,
+        "reason": "基于热度(7167 stars)和标签(agent-framework, ai-agents, autonomous-agents)的启发式评分。",
+        "suggested_tags": [
+          "agent-framework",
+          "ai-agents",
+          "autonomous-agents",
+          "mcp",
+          "multi-agent"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/kyegomez/swarms",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/StartupHakk/OpenMonoAgent.ai",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/apify/apify-mcp-server",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/mongodb-developer/GenAI-Showcase",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/future-agi/omega",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 5,
+        "passed_count": 0
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-05-25.json",
+    "knowledge/articles/2026-05-25-github-trending-kyegomez-swarms.json",
+    "knowledge/articles/2026-05-25-github-trending-startuphakk-openmonoagent-ai.json",
+    "knowledge/articles/2026-05-25-github-trending-apify-apify-mcp-server.json",
+    "knowledge/articles/2026-05-25-github-trending-mongodb-developer-genai-showcase.json",
+    "knowledge/articles/2026-05-25-github-trending-future-agi-omega.json",
+    "knowledge/metrics/cost-2026-05-25.json"
+  ],
+  "flagged_at": "2026-12-28T17:02:33Z",
+  "iteration": 1,
+  "analyses_count": 5,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 kyegomez/swarms，The Enterprise-Grade Multi-Agent Orchestration Framework. We",
+      "tech_highlights": [
+        "Python 项目, 7493 stars",
+        "标签: agentic-ai, agentic-workflow, agents"
+      ],
+      "relevance_score": 7,
+      "reason": "基于热度(7493 stars)和标签(agentic-ai, agentic-workflow, agents)的启发式评分。",
+      "suggested_tags": [
+        "agentic-ai",
+        "agentic-workflow",
+        "agents",
+        "ai",
+        "artificial-intelligence"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 StartupHakk/OpenMonoAgent.ai，(BETA) AI shouldn't have a meter. Unlimited tokens. Forever.",
+      "tech_highlights": [
+        "C# 项目, 1964 stars"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(1964 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 apify/apify-mcp-server，The Apify MCP server enables your AI agents to extract data ",
+      "tech_highlights": [
+        "TypeScript 项目, 22916 stars",
+        "标签: agents, ai, mcp"
+      ],
+      "relevance_score": 7,
+      "reason": "基于热度(22916 stars)和标签(agents, ai, mcp)的启发式评分。",
+      "suggested_tags": [
+        "agents",
+        "ai",
+        "mcp",
+        "mcp-server"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 mongodb-developer/GenAI-Showcase，MongoDB's Generative AI Showcase: an exhaustive collection o",
+      "tech_highlights": [
+        "Jupyter Notebook 项目, 4267 stars",
+        "标签: agents, artificial-intelligence, atlas"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(4267 stars)和标签(agents, artificial-intelligence, atlas)的启发式评分。",
+      "suggested_tags": [
+        "agents",
+        "artificial-intelligence",
+        "atlas",
+        "generative-ai",
+        "jupyter-notebook"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 future-agi/omega，Next-generation open-source framework for long-running, self",
+      "tech_highlights": [
+        "TypeScript 项目, 7167 stars",
+        "标签: agent-framework, ai-agents, autonomous-agents"
+      ],
+      "relevance_score": 7,
+      "reason": "基于热度(7167 stars)和标签(agent-framework, ai-agents, autonomous-agents)的启发式评分。",
+      "suggested_tags": [
+        "agent-framework",
+        "ai-agents",
+        "autonomous-agents",
+        "mcp",
+        "multi-agent"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/kyegomez/swarms",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/StartupHakk/OpenMonoAgent.ai",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/apify/apify-mcp-server",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/mongodb-developer/GenAI-Showcase",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/future-agi/omega",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 0,
+      "total_count": 5,
+      "passed_count": 0
+    }
+  },
+  "errors": []
+}

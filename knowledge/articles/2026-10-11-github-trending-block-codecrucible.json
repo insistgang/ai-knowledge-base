@@ -1,0 +1,36 @@
+{
+  "id": "github-20261011-block-codecrucible",
+  "title": "block/codecrucible: Go 编写的 CLI 安全扫描工具，用 LLM 分析 Git 仓库代码漏洞，经审计阶段验证并输出 SARIF v2.1.",
+  "source": "github-trending",
+  "source_url": "https://github.com/block/codecrucible",
+  "collected_at": "2026-10-11T00:00:00Z",
+  "summary": "Go 编写的 CLI 安全扫描工具，用 LLM 分析 Git 仓库代码漏洞，经审计阶段验证并输出 SARIF v2.1.0 报告。",
+  "analysis": {
+    "tech_highlights": [
+      "单二进制、无 Node/Python 运行时，distroless 镜像小于 50MB",
+      "分析、审计等阶段可分别配置模型、供应商、密钥与参数",
+      "按 token 预算分块并生成跨文件清单，支持大仓库扫描",
+      "结构化输出约束：GPT/Gemini 用 JSON Schema，Claude 用工具调用",
+      "输出标准 SARIF v2.1.0，可接入 GitHub Code Scanning",
+      "429/5xx 指数退避重试，Anthropic 使用 SSE 流式响应"
+    ],
+    "relevance_score": 7,
+    "reason": "面向真实仓库的 LLM 代码安全扫描，工程化程度较高（分块、审计验证、SARIF 输出、多模型配置），对安全工程与 DevSecOps 有直接帮助；但 LLM 漏洞检测的准确率与成本效益尚需实际验证，且项目较新、生态影响有限。",
+    "risks": []
+  },
+  "tags": [
+    "security",
+    "llm",
+    "static-analysis",
+    "sarif",
+    "golang",
+    "cli",
+    "devsecops"
+  ],
+  "audience": [
+    "developer",
+    "security-engineer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "github-20261014-dashscope-dashscope-sdk-python",
+  "title": "dashscope/dashscope-sdk-python: 阿里云百炼（DashScope）官方 Python SDK，覆盖文本、多模态、音视频、Agent 与微调 API；2.0",
+  "source": "github-trending",
+  "source_url": "https://github.com/dashscope/dashscope-sdk-python",
+  "collected_at": "2026-10-14T00:00:00Z",
+  "summary": "阿里云百炼（DashScope）官方 Python SDK，覆盖文本、多模态、音视频、Agent 与微调 API；2.0 引入类 OpenAI 风格的资源式客户端与类型化响应。",
+  "analysis": {
+    "tech_highlights": [
+      "2.0 采用资源式客户端 dashscope.Client()，共享连接池，能力以类型化资源挂载（client.chat、client.images、client.audio 等）",
+      "响应为类型化对象而非原始 dict，失败默认抛出异常",
+      "1.x 公共接口通过 dashscope.legacy 1x 门面保留，便于平滑迁移",
+      "覆盖文本生成、多模态理解、embedding、rerank、图像/视频生成、语音合成与识别、微调、Agentic RL 等能力"
+    ],
+    "relevance_score": 7,
+    "reason": "官方 SDK 且 2.0 重构为类 OpenAI 的资源式客户端，对使用阿里云百炼/Qwen 的开发者有直接帮助；但属于特定云厂商客户端，通用性有限，且 README 摘录未展示性能或架构层面的突破。",
+    "risks": []
+  },
+  "tags": [
+    "python",
+    "sdk",
+    "llm",
+    "qwen",
+    "alibaba-cloud",
+    "multimodal",
+    "agent"
+  ],
+  "audience": [
+    "developer"
+  ],
+  "status": "reviewed"
+}

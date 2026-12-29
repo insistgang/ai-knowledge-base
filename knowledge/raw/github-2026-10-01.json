@@ -1,0 +1,193 @@
+{
+  "source": "github",
+  "collected_at": "2026-10-01T00:00:00Z",
+  "items": [
+    {
+      "name": "yongliang-wu/DFT",
+      "url": "https://github.com/yongliang-wu/DFT",
+      "summary": "[ICLR 2026] On the Generalization of SFT: A Reinforcement Learning Perspective with Reward Rectification.",
+      "stars": 873,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "On the Generalization of SFT : A Reinforcement Learning Perspective with Reward Rectification\nYongliang Wu &emsp;\nYizhou Zhou &emsp;\nZhou Ziheng &emsp;\nYingzhe Peng &emsp;\nXinyu Ye &emsp;\nXinting Hu &emsp;\nWenbo Zhu &emsp;\nLu Qi &emsp;\nMing-Hsuan Yang &emsp;\nXu Yang &emsp;\n🌟 Thanks for the Feedback of Community\nWe are grateful for the many thoughtful comments and feedback from the community regarding DFT, ranging from discussions of related ideas to reports of its application in different scenarios. We have heard of both successes and failures when applying DFT, for instance in literary or financial tasks.\nHere, we would like to clarify that we do not claim DFT can replace SFT in all cases, as noted in our limitations section:\n“While our experiments demonstrate substantial gains from DFT on mathematical reasoning benchmarks, this evaluation is confined to math-focused and code-focused (will be released in next version) datasets and models up to 7 billion parameters.”\nNonetheless, these less successful cases, as well as community discussions on platforms such as Zhihu or Xiao Hong Shu about the intuitive principles behind DFT, together with our own experimental experience, have prom"
+    },
+    {
+      "name": "swarmclawai/swarmvault",
+      "url": "https://github.com/swarmclawai/swarmvault",
+      "summary": "The local-first LLM Wiki: open-source knowledge graph builder, RAG knowledge base, and agent memory store. Built on Andrej Karpathy's pattern. An Obsidian alternative for personal knowledge management, AI second brain, and durable Claude Code / Codex / OpenClaw memory.",
+      "stars": 751,
+      "language": "TypeScript",
+      "topics": [
+        "agent-memory",
+        "ai-agents",
+        "claude-code",
+        "claude-code-memory",
+        "codex",
+        "karpathy",
+        "knowledge-graph",
+        "llm",
+        "llm-wiki",
+        "local-first",
+        "mcp",
+        "mcp-server",
+        "obsidian",
+        "obsidian-alternative",
+        "openclaw",
+        "opencode",
+        "personal-knowledge-management",
+        "pkm",
+        "rag",
+        "wiki"
+      ],
+      "readme_excerpt": "SwarmVault\nLanguages: English 简体中文 日本語\nThe local-first LLM Wiki, knowledge graph builder, and RAG knowledge base for AI agents. SwarmVault turns docs, code, transcripts, notes, and URLs into a durable markdown wiki plus a local graph you can inspect, query, and hand to agents. Start with one command, then learn the deeper graph, review, context-pack, and automation workflows when you need them.\nDocumentation on the website is currently English-first. If wording drifts between translations, README.md is the canonical source.\nTry It in 30 Seconds\nquickstart initializes a vault in the current directory, ingests a local file, directory, or public GitHub repo, compiles the wiki and graph, writes share artifacts, and opens the local graph viewer. It is the beginner-friendly alias for swarmvault scan .\nNo repo handy?\nAfter your first compile, the most useful next commands are:\nNot sure what state the vault is in? swarmvault next is read-only and tells you whether to initialize, ingest, compile, query, review, or refresh.\nNo API keys are required for the first run. The built-in heuristic provider runs locally and offline.\nWhat you get on disk:\nraw/ - immutable copies of ingested material\nw"
+    },
+    {
+      "name": "databrickslabs/ontobricks",
+      "url": "https://github.com/databrickslabs/ontobricks",
+      "summary": "Build, adjust and evolve your contexts — the Context Forge for Databricks data — using open standards to build dynamic knowledge graphs and expose ontology design and reasoning to AI agents through MCP tools.",
+      "stars": 693,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "context-graph",
+        "graph",
+        "graph-pattern-detection",
+        "graph-rag",
+        "knowledge-graph",
+        "ontology",
+        "owl",
+        "r2rml",
+        "rdfs",
+        "reasoning",
+        "shacl",
+        "simulation",
+        "sparql",
+        "swrl",
+        "triple-store"
+      ],
+      "readme_excerpt": "OntoBricks 0.9.5\nTurn your Databricks tables into a living knowledge graph — in four clicks.\n<a href=\"\n·\n·\n<a href=\"\n·\nDocumentation\nWhat's new in 0.9.5\nCohort Builder can't OOM-kill the app : live previews share one single-flight graph cache, run behind a concurrency gate ( ONTOBRICKS COHORT PREVIEW CONCURRENCY ) and fail closed when the graph size is unknown. The designer now makes one counters call per edit instead of three (#323).\nLakebase Autoscaling fixes : synced tables go through the Postgres API (Provisioned is unchanged), a bare branch name such as production resolves against the project, and a Build fails fast with the exact lakebase-perms.sh command when the app role cannot use the graph schema.\nGraph Chat works for non-ASCII display names : loopback headers are sent as the bytes they arrived with, so accounts with Korean or other non-ASCII names no longer hit 'ascii' codec can't encode .\nNo access-denied window after a deploy : the app service principals get their own permissions back before the apps start.\nExplorer keeps what you searched for : when the expand cap is hit, seeds and their direct neighbours win over level-2 neighbours (#314), and Find now defaults to Co"
+    },
+    {
+      "name": "adoresever/graph-memory",
+      "url": "https://github.com/adoresever/graph-memory",
+      "summary": "Deepseek Harness、Openclaw知识图谱记忆插件。2026年4月受邀发布在清华大学讨论会。Knowledge Graph + Memory；Knowledge Graph Context Engine for OpenClaw — extracts structured triples from conversations, compresses context 75%, enables cross-session experience reuse",
+      "stars": 685,
+      "language": "TypeScript",
+      "topics": [
+        "claude-code",
+        "codex",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "dsh-plugins",
+        "knowledge-graph",
+        "memory",
+        "openclaw",
+        "openclaw-plugin",
+        "opencode"
+      ],
+      "readme_excerpt": "Graph Memory\nBound the context. Keep the memory.\nA native DeepSeek Harness memory plugin that keeps recent conversation turns, archives older history, and recalls exact source-backed knowledge when it matters.\n中文 ·\n<a href=\" ·\n20-turn benchmark ·\nUpgrade guide\nThe problem it solves\nGraph Memory owns the model-visible historical surface without deleting DSH's event log. By default it keeps the newest five completed user turns, removes completed reasoning/tool traces from future requests, and recalls relevant older or cross-session source Q/A automatically.\nThe 1.6 turn-memory navigation upgrade\nBefore Now\nExtract TASK / SKILL / EVENT directly from messages Create one self-contained turn summary, then derive SPO from that same sentence\nGraph nodes could become the factual payload Summary, SPO, and communities only navigate; original question and final answer remain the evidence\nOld memories from the active session could be filtered wholesale Exclude only sources still visible in the fresh window; archived same-session and cross-session recall share one path\nCommunity expansion could pull a whole neighborhood Local LPA narrows candidates, query-time PPR ranks them, and only matched Q/"
+    },
+    {
+      "name": "xoai/sage-wiki",
+      "url": "https://github.com/xoai/sage-wiki",
+      "summary": "sage-wiki is a graph memory and knowledge base that AI agents and humans build and query together. Drop in documents; an LLM compiler turns them into an interlinked wiki with a knowledge graph. One Go binary scales it from a personal vault to a team hub to a company knowledge graph.",
+      "stars": 672,
+      "language": "Go",
+      "topics": [],
+      "readme_excerpt": "English 中文 日本語 한국어 Tiếng Việt Français Русский\nsage-wiki\nsage-wiki is a graph memory and knowledge base that AI agents and humans build and query together. Drop in documents; an LLM compiler turns them into an interlinked wiki with a knowledge graph — agents query it through MCP, humans browse it as plain markdown. Enable the opt-in graph passes and it becomes an evidenced graph: typed entities, provenance-bearing relations, resolved aliases, and per-fact citations on answers. One Go binary scales it from a personal vault to a team hub to a company knowledge graph.\n→ Get started: Install · Quickstart\nGrown from Andrej Karpathy's idea of an LLM-compiled personal knowledge base, built with the Sage Framework. Some lessons learned along the way here.\nGraph memory with citations. Ask relational questions through wiki graph query — answers are grounded only in serialized graph edges; with the evidenced graph enabled, each citation carries its source document and confidence.\nBuilt for agents and humans. 19 MCP tools plus generated skill files teach agents when to search, capture, and compile; humans get Obsidian-native markdown, a TUI, and a web UI over the same data.\nTrust and provenanc"
+    },
+    {
+      "name": "AtomGraph/LinkedDataHub",
+      "url": "https://github.com/AtomGraph/LinkedDataHub",
+      "summary": "The low-code Knowledge Graph application platform. Apache license.",
+      "stars": 647,
+      "language": "Java",
+      "topics": [
+        "data-driven",
+        "data-management",
+        "declarative",
+        "framework",
+        "knowledge-graph",
+        "linked-data",
+        "linked-open-data",
+        "low-code",
+        "ontology-driven-development",
+        "openid-connect",
+        "owl",
+        "platform",
+        "rdf",
+        "semantic-web",
+        "sparql",
+        "triplestore",
+        "webid",
+        "xslt"
+      ],
+      "readme_excerpt": "The low-code Knowledge Graph application platform\nLinkedDataHub (LDH) is open source software you can use to manage data, create visualizations and build apps on RDF Knowledge Graphs.\nVersion 6 redraws the interface on a design system that ships with the platform: the app shell, content blocks, action bar, property lists, tables, modals and forms all render one class vocabulary, and ldh.css is the single app layer a dataspace stylesheet overrides. Bootstrap 2 is gone with the bs2: template modes — the CHANGELOG has what that means for an application stylesheet written against it.\nWe started the project with the intention to use it for Linked Data publishing, but gradually realized that we've built a multi-purpose data-driven platform.\nWe are building LinkedDataHub primarily for:\nresearchers who need an RDF-native FAIR data environment that can consume and collect Linked Data and SPARQL documents and follows the FAIR principles\ndevelopers who are looking for a declarative full stack framework for Knowledge Graph application development, with out-of-the-box UI and API\nWhat makes LinkedDataHub unique is its completely data-driven architecture : applications and documents are defined a"
+    },
+    {
+      "name": "comunica/comunica",
+      "url": "https://github.com/comunica/comunica",
+      "summary": "📬 A high-performance querying framework for decentralized knowledge graphs",
+      "stars": 636,
+      "language": "TypeScript",
+      "topics": [
+        "decentralization",
+        "federation",
+        "graphql",
+        "hacktoberfest",
+        "heterogeneity",
+        "javascript",
+        "mcp",
+        "query-engine",
+        "rdf",
+        "sparql",
+        "triple-pattern-fragments"
+      ],
+      "readme_excerpt": "<a href=\"\nA high-performance knowledge graph querying framework for JavaScript\nFlexible SPARQL and GraphQL over decentralized RDF on the Web.\nLearn more about Comunica on our website.\nComunica is an open-source project that is used by many other projects,\nand is being maintained by a group of volunteers.\nIf you would like to support this project, you may consider:\nContributing directly by writing code or documentation; or\nContributing indirectly by funding this project via Open Collective.\nSupported by\nComunica is a community-driven project, sustained by the Comunica Association.\nIf you are using Comunica, becoming a sponsor or member is a way to make Comunica sustainable in the long-term.\nOur top sponsors are shown below!\nQuery with Comunica\nRead one of our guides to get started with querying:\nQuerying from the command line\nUpdating from the command line\nQuerying local files from the command line\nQuerying in a JavaScript app\nUpdating in a JavaScript app\nQuerying in a JavaScript browser app\nSetting up a SPARQL endpoint\nQuerying from a Docker container\nSetting up a Web client\nQuery using the latest development version\nOr jump right into one of the available query engines:\nComunica S"
+    },
+    {
+      "name": "neo4j-labs/agent-memory",
+      "url": "https://github.com/neo4j-labs/agent-memory",
+      "summary": "A graph-native memory system for AI agents and context graphs. Store conversations, build knowledge graphs, and let your agents learn from their own reasoning — all backed by Neo4j.",
+      "stars": 632,
+      "language": "Python",
+      "topics": [
+        "agent-memory",
+        "context-graph",
+        "context-graphs",
+        "graph-based-reasoning",
+        "knowledge-graph",
+        "neo4j"
+      ],
+      "readme_excerpt": "Neo4j Agent Memory\nThis is an experimental Neo4j Labs project and not part of Neo4j's supported product lineup. See the Neo4j Labs disclaimer.\nA graph-native memory system for AI agents. Store conversations, build knowledge graphs, and record and retrieve application-supplied reasoning -- all backed by Neo4j.\nNeo4j Labs project\nThis project is part of Neo4j Labs and is actively maintained, but not officially supported. There are no SLAs or guarantees around backwards compatibility and deprecation. For questions and support, please use the Neo4j Community Forum.\nThe Python and TypeScript packages in this repository are versioned and released independently; the status badge above reflects this package's own maturity, not the other SDK's.\nWhat it does\nShort-Term Memory Long-Term Memory Reasoning Memory\nConversations & messages Entities, preferences, facts Reasoning traces & tool usage\nPer-session history Knowledge graph (POLE+O model) Retrieve recorded decisions\nVector + text search Entity resolution & dedup Similar task retrieval\nPlus: multi-stage entity extraction (spaCy / GLiNER2.5 / LLM) with typed relations decoded in the same pass, background enrichment (Wikipedia / Diffbot), ge"
+    },
+    {
+      "name": "ScottDuncanAI/PID-to-Knowledge-Graph",
+      "url": "https://github.com/ScottDuncanAI/PID-to-Knowledge-Graph",
+      "summary": "P&ID to Knowledge Graph: a Claude skill that turns P&ID PDFs (digital or scanned) into a process knowledge graph of flow, instruments and control loops.",
+      "stars": 625,
+      "language": "Python",
+      "topics": [
+        "chemical-engineering",
+        "claude-skills",
+        "isa-5-1",
+        "knowledge-graph",
+        "pid",
+        "process-engineering"
+      ],
+      "readme_excerpt": "P&ID to Knowledge Graph\nBy Scott Duncan. Reach me on LinkedIn or at scottduncanai.com.\nTurn P&ID drawings into a process knowledge graph that an LLM can reason over.\npid-to-kg is a Claude skill that reads piping and instrumentation diagrams (P&IDs) and PFDs from PDF and builds a knowledge graph of the process. The PDFs can be digital (exported from CAD) or scanned. The graph captures:\nProcess flow: what is upstream and downstream of every tank, pump, valve and pipe segment.\nMeasurement: which instrument measures which variable, and exactly where it sits in the flow.\nControl: control loops from sensor through controller to final element, including I/P relays, cascades, interlocks and VFD drives.\nThe output is meant to be one layer of a chemical-manufacturing context layer . An LLM application can query it to answer questions such as \"what feeds this clarifier?\", \"which transmitters sit downstream of P-101?\" or \"what does FIC-0502 manipulate?\" from the drawings themselves.\nQuick start\nNo programming is needed. You need Claude Code (the desktop app or the terminal version) and Python 3.10 or newer. Python 3.12 is the best choice: on 3.13 and later the skill still works, but without th"
+    },
+    {
+      "name": "codejunkie99/graph-engineering",
+      "url": "https://github.com/codejunkie99/graph-engineering",
+      "summary": "Graph engineering for AI agents: the 9-stage knowledge-graph pipeline (translated from SEU's graduate course) + task-graph orchestration patterns, as a Claude skill with teaching mode and paste-ready workflows",
+      "stars": 593,
+      "language": "unknown",
+      "topics": [],
+      "readme_excerpt": "Graph Engineering\nThe discipline of designing the structures AI agents work through — not the prompts.\nIt has two halves:\n1. Knowledge graphs — what agents remember . Nodes are entities and facts, edges are\nrelationships with time and provenance. Ontology → extraction → fusion → serving.\n2. Task graphs — how agents work . Nodes are jobs, edges are execution dependencies.\nParallel fan-out, separate verifiers, the stop rule, the human gate.\nPrompt engineers steered the model's words. Loop engineers steered its iterations.\nGraph engineers steer its topology .\nThis repo turns Southeast University's graduate Knowledge Graph course\n(npubird/KnowledgeGraphCourse, 4.4K★,\ntaught in Chinese since 2019) — plus the modern agent-orchestration research behind\ntask graphs — into things you can actually use today.\nWhat's inside\nPath What it is\ngraph-engineering/ The skill. Hand it to your agent (Claude Code / any skill-compatible harness) — it learns the full 9-stage knowledge-graph pipeline, the task-graph patterns, and a teaching mode that explains every stage with diagrams drawn from your domain.\ngraph-engineering/references/ The distilled course: curriculum map (translated, with links to the o"
+    }
+  ]
+}

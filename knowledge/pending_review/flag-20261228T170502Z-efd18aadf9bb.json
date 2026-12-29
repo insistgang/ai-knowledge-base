@@ -1,0 +1,646 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-07-20T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/flodl-labs/flodl",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "flodl-labs/flodl",
+        "url": "https://github.com/flodl-labs/flodl",
+        "summary": "rust recursive deep learning framework",
+        "stars": 64,
+        "language": "Rust",
+        "topics": [
+          "deep-learning",
+          "graph",
+          "machine-learning",
+          "rust"
+        ],
+        "readme_excerpt": "floDl\nA Rust-native deep learning framework built on libtorch.\nSame GPU kernels as PyTorch. No Python. No GIL. No GC. Just Rust.\nPyTorch Users &bull;\n<a href=\" &bull;\nGetting Started &bull;\nGraph Builder &bull;\nGraph Tree &bull;\nTraining &bull;\nMulti-GPU &bull;\nHuggingFace &bull;\nParity &bull;\nBenchmarks &bull;\n<a href=\" &bull;\n&bull;\nWhat's new in 0.10.0 - Graph loops read like loops : a condition\nis a closure returning a bool , while runs while it is true, a body\ncan leave its loop with return it.stop(h) , and a loop's depth is set\nby tag between steps. A body can be a closure over its modules\n( loop with ), and with a mask condition each sample of a batch\nstops on its own pass. Adam picks its GPU kernel by tensor size, the\noptimizers train correctly inside a captured CUDA graph, and chunk ,\nsplit , unbind and expand return views as PyTorch's do. Read\nUPGRADE.md\nbefore bumping; the\nCHANGELOG\nhas the rest.\nIf You Know PyTorch, You Know floDl\nPyTorch floDl\nSame concepts, same names, same GPU kernels underneath. The ? operator\nreplaces silent failures with compile-time error handling. Drop replaces the\ngarbage collector. The full migration guide covers\nevery op, module, and pattern."
+      },
+      "analysis": {
+        "summary": "GitHub 项目 flodl-labs/flodl，rust recursive deep learning framework",
+        "tech_highlights": [
+          "Rust 项目, 64 stars",
+          "标签: deep-learning, graph, machine-learning"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(64 stars)和标签(deep-learning, graph, machine-learning)的启发式评分。",
+        "suggested_tags": [
+          "deep-learning",
+          "graph",
+          "machine-learning",
+          "rust"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/runzhliu/aik8s",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "runzhliu/aik8s",
+        "url": "https://github.com/runzhliu/aik8s",
+        "summary": "AI/LLM on Kubernetes 基础设施知识库：涵盖 GPU、大数据、调度、分布式训练、LLM 推理、RAG、Agent 与生产运维。| AI/LLM on Kubernetes Infrastructure Knowledge Base: Covering GPUs, big data, scheduling, distributed training, LLM inference, RAG, agents, and production operations.",
+        "stars": 74,
+        "language": "Python",
+        "topics": [
+          "agent",
+          "ai",
+          "aibrix",
+          "cephfs",
+          "claude-code",
+          "codexcli",
+          "containerd",
+          "cuda",
+          "docker",
+          "harness",
+          "hermes-agent",
+          "kubernetes",
+          "llm",
+          "openclaw",
+          "sglang",
+          "skills",
+          "spark",
+          "vllm",
+          "vm"
+        ],
+        "readme_excerpt": "AI/LLM on Kubernetes 基础设施知识库\n简体中文 English\nHi 你好👋, 这里是 runzhliu 的工作笔记，我是一名在 AI/LLM/大数据/Kubernetes 领域工作了十年的工程师，同时我也是一个记录狂人🤔，特别爱记笔记，这个站点是我基于这几年在 AI/LLM Infras 的工作经历总结的一些笔记，同时也经过一些大模型的润色发布的，希望和大家一起交流和学习，一起在大模型时代做一点🤏小事，无论是内容本身还是工作，欢迎大家找我交流😄👏!(runzhliu@163.com)\n面向平台工程师、SRE、训练、模型服务与 Agent 平台团队的工程文档。\n内容围绕 Kubernetes、GPU/LLM 基础设施和 Agent 工程展开：既有架构与源码分析，也有部署、性能测试、故障排查和迁移记录。模型实测尽量保留版本、硬件、请求条件、原始结果与监控截图；社区方案、线上指标观察和本地实验分别说明依据与适用范围。\n线上站点：简体中文 · English\n从哪里开始\n你关注的方向 内容与阅读入口\nKubernetes 稳定性与规模化 多集群稳定性、万节点优化、调度器优化、API Server 负载均衡\nGPU 平台与资源调度 GPU 节点软件栈、设备管理与 DRA、队列与多租户、Koordinator 混部\nLLM 推理与模型测试 推理平台总览、引擎选型、KV Cache、实战与排障目录\n训练、存储与恢复 分布式训练与 Checkpoint 恢复、SFT 入门、模型制品与分发\nAgent 的执行、记忆与评估 Harness、Memory、评估方法、长任务中断续跑\n沙箱与企业 Agent 平台 沙箱选型、Firecracker 与 CubeSandbox、OpenSandbox 实战、OpenClaw Enterprise 实战\n网络与可观测性 Contiv 到 Kube-OVN 迁移、OpenTelemetry 入门、Kubernetes 组件与 Grafana 实战、大规模监控与时序数据库\n完整目录见技术地图，建设方案可从生产参考架构和集群组件清单开始。\n实战与技术分析\n文章 主要内容\nDeepInfer 深度解析 源码架构、性能口径、硬件限制与生产接入边界\nAgent RL：veRL 与 Miles 工具调用、交互轨迹、奖励设计与训练框架\nOpenSandbox Kubernetes 实战 官方 Console、任务执行、自动回收及 CubeSandbox 对比\nContiv 到 Kube-OVN 单节点迁移 保留物理 VLAN，验证 IPAM、双向通信与监控\nDeepSeek 1017 Day0 八卡 H20 的 vLLM 部署、性能测试与百万 Token 实测\nDeepSeek：PRO 5000 与 H20 线上观察 根据生产指标讨"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 runzhliu/aik8s，AI/LLM on Kubernetes 基础设施知识库：涵盖 GPU、大数据、调度、分布式训练、LLM 推理、RAG、",
+        "tech_highlights": [
+          "Python 项目, 74 stars",
+          "标签: agent, ai, aibrix"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(74 stars)和标签(agent, ai, aibrix)的启发式评分。",
+        "suggested_tags": [
+          "agent",
+          "ai",
+          "aibrix",
+          "cephfs",
+          "claude-code"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/intelligentnode/IntelliJava",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "intelligentnode/IntelliJava",
+        "url": "https://github.com/intelligentnode/IntelliJava",
+        "summary": "Integrate with the latest language models, image generation, speech, and deep learning frameworks like ChatGPT,  DALL·E, and Cohere using few java lines.",
+        "stars": 64,
+        "language": "Java",
+        "topics": [
+          "chatbot",
+          "chatgpt",
+          "cohere",
+          "dalle2",
+          "gpt-4",
+          "gpt3",
+          "gpt4",
+          "image-generation",
+          "java",
+          "openai",
+          "speech-synthesis",
+          "text-generation",
+          "text-to-speech"
+        ],
+        "readme_excerpt": "Legacy project: IntelliJava is unmaintained.\n<a href=\"\nIntelligent Java\nIntelligent java (IntelliJava) is the ultimate tool to integrate with the latest language models and deep learning frameworks using java. The library provides an intuitive functions for sending input to models like ChatGPT and DALL·E, and receiving generated text, speech or images. With just a few lines of code, you can easily access the power of cutting-edge AI models to enhance your projects.\nThe supported models:\nOpenAI : Access ChatGPT, GPT3 to generate text and DALL·E to generate images. OpenAI is preferred for quality results without tuning.\nCohere.ai : Generate text; Cohere allows you to custom your language model to suit your specific needs.\nGoogle AI : Generate audio from text; Access DeepMind’s speech models.\nHow to use\n1. Add the maven dependency or import the core jar file (check the Integration section).\n2. Add Gson dependency if using the jar file; otherwise, it's handled by maven or Gradle.\n3. Call the RemoteLanguageModel for the language models, RemoteImageModel for image generation, RemoteSpeechModel for text to speech models, and Chatbot for ChatGPT.\nIntegration\nThe package released to Maven C"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 intelligentnode/IntelliJava，Integrate with the latest language models, image generation,",
+        "tech_highlights": [
+          "Java 项目, 64 stars",
+          "标签: chatbot, chatgpt, cohere"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(64 stars)和标签(chatbot, chatgpt, cohere)的启发式评分。",
+        "suggested_tags": [
+          "chatbot",
+          "chatgpt",
+          "cohere",
+          "dalle2",
+          "gpt-4"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/aws-samples/aws-do-eks",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "aws-samples/aws-do-eks",
+        "url": "https://github.com/aws-samples/aws-do-eks",
+        "summary": "Create, List, Update, Delete Amazon EKS clusters. Deploy and manage software on EKS. Run distributed model training and inference examples.",
+        "stars": 70,
+        "language": "Shell",
+        "topics": [
+          "deployment",
+          "distributed-training",
+          "do-framework",
+          "docker",
+          "eks",
+          "eksctl",
+          "inference",
+          "observability",
+          "terraform"
+        ],
+        "readme_excerpt": "AWS do EKS (aws-do-eks) Create and Manage your Amazon EKS clusters using the do-framework\nFig. 1 - EKS cluster sample\nOverview\nAs described in the Amazon EKS User Guide, creating an EKS cluster can be done using eksctl, the AWS console, or the aws cli. Terraform can also be used to create and manage your EKS infrastructure. Regardless of your choice, each of these tools has its specifics and requires learning.\nThe do-framework strives to simplify DevOps and MLOps tasks by automating complex operations into intuitive action scripts. For example, instead of running an eksctl command with several command line arguments to create an EKS cluster, aws-do-eks provides an eks-create.sh script which wraps any of the supported tools including eksctl or terraform and provides a simplified and intuitive user experience. The only prerequisite needed to build and run this project is Docker. The main use case of this project is to specify a desired cluster configuration, then create or manage the EKS cluster by executing the corresponding script. This process is described in further detail below.\nConfigure\nConfiguration items are located in three configuration files at the project, container, and"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 aws-samples/aws-do-eks，Create, List, Update, Delete Amazon EKS clusters. Deploy and",
+        "tech_highlights": [
+          "Shell 项目, 70 stars",
+          "标签: deployment, distributed-training, do-framework"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(70 stars)和标签(deployment, distributed-training, do-framework)的启发式评分。",
+        "suggested_tags": [
+          "deployment",
+          "distributed-training",
+          "do-framework",
+          "docker",
+          "eks"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/licheng-xu-echo/RXNGraphormer",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "licheng-xu-echo/RXNGraphormer",
+        "url": "https://github.com/licheng-xu-echo/RXNGraphormer",
+        "summary": "Official implementation of \"A unified pre-trained deep learning framework for cross-task reaction performance prediction and synthesis planning\"",
+        "stars": 63,
+        "language": "Jupyter Notebook",
+        "topics": [
+          "deep-learning",
+          "graph-neural-networks",
+          "reaction-prediction",
+          "transformer"
+        ],
+        "readme_excerpt": "RXNGraphormer\nPyTorch 2 version (pytorch2 branch) is recommended, which continues to be actively developed.\nOfficial implementation of \"A unified pre-trained deep learning framework for cross-task reaction performance prediction and synthesis planning\" . Here, we provide a wiki document, which was auto-generated by DeepWiki based on latest commit. The correpsonding paper is available at Nature Machine Intelligence . Preprint is available at ResearchSquare .\nNote: The reusability report of RXNGraphormer is online 👉 The code is available at\n📌 Key Features\nUnified Architecture : Integrates graph neural networks with Transformer to capture both intra and inter-molecular information.\nPre-trained Model : A pre-trained model that learns chemical bond transformation patterns from 13 million reactions.\nCross-task Reaction Prediction : Simultaneous handling of:\nYield, regioselectivity and enantioselectivity estimation (regression)\nForward- and retro-synthesis planning (sequence generation)\nPerformance : RXNGraphormer achieves state-of-the-art performance across eight benchmark datasets for reactivity/selectivity prediction and forward-/retro-synthesis planning, as well as three external real"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 licheng-xu-echo/RXNGraphormer，Official implementation of \"A unified pre-trained deep learn",
+        "tech_highlights": [
+          "Jupyter Notebook 项目, 63 stars",
+          "标签: deep-learning, graph-neural-networks, reaction-prediction"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(63 stars)和标签(deep-learning, graph-neural-networks, reaction-prediction)的启发式评分。",
+        "suggested_tags": [
+          "deep-learning",
+          "graph-neural-networks",
+          "reaction-prediction",
+          "transformer"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/flodl-labs/flodl",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/runzhliu/aik8s",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/intelligentnode/IntelliJava",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/aws-samples/aws-do-eks",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/licheng-xu-echo/RXNGraphormer",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 5,
+        "passed_count": 0
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-07-20.json",
+    "knowledge/articles/2026-07-20-github-trending-flodl-labs-flodl.json",
+    "knowledge/articles/2026-07-20-github-trending-runzhliu-aik8s.json",
+    "knowledge/articles/2026-07-20-github-trending-intelligentnode-intellijava.json",
+    "knowledge/articles/2026-07-20-github-trending-aws-samples-aws-do-eks.json",
+    "knowledge/articles/2026-07-20-github-trending-licheng-xu-echo-rxngraphormer.json",
+    "knowledge/metrics/cost-2026-07-20.json"
+  ],
+  "flagged_at": "2026-12-28T17:05:02Z",
+  "iteration": 1,
+  "analyses_count": 5,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 flodl-labs/flodl，rust recursive deep learning framework",
+      "tech_highlights": [
+        "Rust 项目, 64 stars",
+        "标签: deep-learning, graph, machine-learning"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(64 stars)和标签(deep-learning, graph, machine-learning)的启发式评分。",
+      "suggested_tags": [
+        "deep-learning",
+        "graph",
+        "machine-learning",
+        "rust"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 runzhliu/aik8s，AI/LLM on Kubernetes 基础设施知识库：涵盖 GPU、大数据、调度、分布式训练、LLM 推理、RAG、",
+      "tech_highlights": [
+        "Python 项目, 74 stars",
+        "标签: agent, ai, aibrix"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(74 stars)和标签(agent, ai, aibrix)的启发式评分。",
+      "suggested_tags": [
+        "agent",
+        "ai",
+        "aibrix",
+        "cephfs",
+        "claude-code"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 intelligentnode/IntelliJava，Integrate with the latest language models, image generation,",
+      "tech_highlights": [
+        "Java 项目, 64 stars",
+        "标签: chatbot, chatgpt, cohere"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(64 stars)和标签(chatbot, chatgpt, cohere)的启发式评分。",
+      "suggested_tags": [
+        "chatbot",
+        "chatgpt",
+        "cohere",
+        "dalle2",
+        "gpt-4"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 aws-samples/aws-do-eks，Create, List, Update, Delete Amazon EKS clusters. Deploy and",
+      "tech_highlights": [
+        "Shell 项目, 70 stars",
+        "标签: deployment, distributed-training, do-framework"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(70 stars)和标签(deployment, distributed-training, do-framework)的启发式评分。",
+      "suggested_tags": [
+        "deployment",
+        "distributed-training",
+        "do-framework",
+        "docker",
+        "eks"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 licheng-xu-echo/RXNGraphormer，Official implementation of \"A unified pre-trained deep learn",
+      "tech_highlights": [
+        "Jupyter Notebook 项目, 63 stars",
+        "标签: deep-learning, graph-neural-networks, reaction-prediction"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(63 stars)和标签(deep-learning, graph-neural-networks, reaction-prediction)的启发式评分。",
+      "suggested_tags": [
+        "deep-learning",
+        "graph-neural-networks",
+        "reaction-prediction",
+        "transformer"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/flodl-labs/flodl",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/runzhliu/aik8s",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/intelligentnode/IntelliJava",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/aws-samples/aws-do-eks",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/licheng-xu-echo/RXNGraphormer",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 0,
+      "total_count": 5,
+      "passed_count": 0
+    }
+  },
+  "errors": []
+}

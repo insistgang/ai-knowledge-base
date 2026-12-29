@@ -1,0 +1,32 @@
+{
+  "id": "github-20260917-skydivelight-skydivelight",
+  "title": "skydivelight/SkydiveLight: 开源计算机使用智能体框架，支持实时全双工音视频、持续推理与流式动作执行，面向桌面自动化。",
+  "source": "github-trending",
+  "source_url": "https://github.com/skydivelight/SkydiveLight",
+  "collected_at": "2026-09-17T00:00:00Z",
+  "summary": "开源计算机使用智能体框架，支持实时全双工音视频、持续推理与流式动作执行，面向桌面自动化。",
+  "analysis": {
+    "tech_highlights": [
+      "推理过程中持续接收新帧与语音转写，实现连续观察",
+      "流式动作执行与批处理，支持动作在工具调用结束前启动",
+      "异步记忆压缩与 KV 缓存前缀、视觉特征复用",
+      "基于 WebRTC 的低延迟音视频全双工交互"
+    ],
+    "relevance_score": 7,
+    "reason": "项目聚焦实时全双工 GUI 智能体，流式动作、异步记忆压缩和缓存复用等设计对开发桌面自动化智能体有直接参考价值；但 README 仅提供片段，性能数据与完整实现细节无法核实，且生态成熟度未知。",
+    "risks": []
+  },
+  "tags": [
+    "computer-use",
+    "gui-agent",
+    "real-time",
+    "full-duplex",
+    "multimodal",
+    "desktop-automation"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

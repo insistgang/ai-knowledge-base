@@ -1,0 +1,611 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-05-28T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/Automunge/AutoMunge",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "Automunge/AutoMunge",
+        "url": "https://github.com/Automunge/AutoMunge",
+        "summary": "Tabular feature encoding pipelines for machine learning with options for string parsing, missing data infill, and stochastic perturbations.",
+        "stars": 164,
+        "language": "Jupyter Notebook",
+        "topics": [
+          "data-science",
+          "machine-learning"
+        ],
+        "readme_excerpt": "Automunge\nTable of Contents\nIntroduction\nInstall, Initialize, and Basics\nautomunge(.)\nautomunge(.) returned sets\nautomunge(.) passed parameters\npostmunge(.)\npostmunge(.) returned sets\npostmunge(.) passed parameters\nDefault Transformations\nLibrary of Transformations\nCustom Transformation Functions\nCustom ML Infill Functions\nFinal Model Training\nConclusion\nIntroduction\nAutomunge is an open source python library that has formalized and automated the data preparations for tabular learning in between the workflow boundaries of received “tidy data” (one column per feature and one row per sample) and returned dataframes suitable for the direct application of machine learning. Under automation numeric features are normalized, categoric features are binarized, and missing data is imputed. Data transformations are fit to properties of a training set for a consistent basis on any partitioned “validation data” or additional “test data”. When preparing training data, a compact python dictionary is returned recording the steps and parameters of transformation, which then may serve as a key for preparing additional data on a consistent basis.\nIn other words, put simply:\n- automunge(.) prepares ta"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 Automunge/AutoMunge，Tabular feature encoding pipelines for machine learning with",
+        "tech_highlights": [
+          "Jupyter Notebook 项目, 164 stars",
+          "标签: data-science, machine-learning"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(164 stars)和标签(data-science, machine-learning)的启发式评分。",
+        "suggested_tags": [
+          "data-science",
+          "machine-learning"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/unum-cloud/USearch",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "unum-cloud/USearch",
+        "url": "https://github.com/unum-cloud/USearch",
+        "summary": "One proximity graph for vector search, sparse products & attention across RAM, VRAM & NVMe, over dense vectors, sequences, shapes & geospatial sets in 14 languages 🔍",
+        "stars": 4437,
+        "language": "C++",
+        "topics": [
+          "approximate-nearest-neighbor-search",
+          "clustering",
+          "database",
+          "faiss",
+          "full-text-search",
+          "fuzzy-search",
+          "image-search",
+          "kann",
+          "nearest-neighbor-search",
+          "recommender-system",
+          "search",
+          "search-engine",
+          "semantic-search",
+          "simd",
+          "similarity-search",
+          "text-search",
+          "vector-search",
+          "webassembly"
+        ],
+        "readme_excerpt": "USearch\nOne Proximity Graph for Search &amp; Sparse Products\nacross RAM, VRAM &amp; NVMe\n&nbsp;&nbsp;&nbsp;\n&nbsp;&nbsp;&nbsp;\n&nbsp;&nbsp;&nbsp;\n&nbsp;&nbsp;&nbsp;\nDense Vectors • Sequences • Shapes • Geospatial Sets\n<a href=\" •\n<a href=\" •\n<a href=\" •\n<a href=\" •\n<a href=\" •\n<a href=\" •\n<a href=\" •\n•\n<a href=\" •\n<a href=\" •\n<a href=\" •\n<a href=\"\n<a href=\" •\n<a href=\"\nLinux • macOS • Windows • FreeBSD • iOS • Android • WASI\nx86 • Arm • RISC-V • POWER • WebAssembly • CUDA • ROCm • Metal\nUSearch is an open-source proximity-graph index for nearest-neighbor search over dense vectors, sequences, shapes & geospatial sets.\nThe same graph doubles as a sparse operand, folding sparse matrix products, MaxSim scoring & softmax attention into its traversal.\nOne checkpoint opens in RAM, VRAM or on NVMe without being rewritten.\nIts core is a set of header-only C++23 templates, whose in-RAM basic tier needs only the standard library, a commitment to lightweight systems.\n[ClickHouse][clickhouse-code], [DuckDB][duckdb-docs], ScyllaDB and [YugabyteDB][yugabyte-code] embed it for vector search, along with other databases and AI products.\n✔ 1 Vector Index, 3 Goals: search, sparse algebra & attention o"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 unum-cloud/USearch，One proximity graph for vector search, sparse products & att",
+        "tech_highlights": [
+          "C++ 项目, 4437 stars",
+          "标签: approximate-nearest-neighbor-search, clustering, database"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(4437 stars)和标签(approximate-nearest-neighbor-search, clustering, database)的启发式评分。",
+        "suggested_tags": [
+          "approximate-nearest-neighbor-search",
+          "clustering",
+          "database",
+          "faiss",
+          "full-text-search"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/ConardLi/easy-dataset",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "ConardLi/easy-dataset",
+        "url": "https://github.com/ConardLi/easy-dataset",
+        "summary": "A powerful tool for creating datasets for LLM fine-tuning 、RAG and Eval",
+        "stars": 15198,
+        "language": "JavaScript",
+        "topics": [
+          "dataset",
+          "fine-tuning",
+          "javascript",
+          "llm",
+          "rag"
+        ],
+        "readme_excerpt": "A powerful tool for creating fine-tuning datasets for Large Language Models\n简体中文 English Türkçe\nFeatures • Quick Start • Documentation • Contributing • License\nIf you like this project, please give it a Star⭐️, or buy the author a coffee => Donate ❤️!\nOverview\nEasy Dataset is an application specifically designed for building large language model (LLM) datasets. It features an intuitive interface, along with built-in powerful document parsing tools, intelligent segmentation algorithms, data cleaning and augmentation capabilities. The application can convert domain-specific documents in various formats into high-quality structured datasets, which are applicable to scenarios such as model fine-tuning, retrieval-augmented generation (RAG), and model performance evaluation.\nNews\n🎉🎉 Easy Dataset Version 1.7.0 launches brand-new evaluation capabilities! You can effortlessly convert domain-specific documents into evaluation datasets (test sets) and automatically run multi-dimensional evaluation tasks. Additionally, it comes with a human blind test system, enabling you to easily meet needs such as vertical domain model evaluation, post-fine-tuning model performance assessment, and RAG recal"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 ConardLi/easy-dataset，A powerful tool for creating datasets for LLM fine-tuning 、R",
+        "tech_highlights": [
+          "JavaScript 项目, 15198 stars",
+          "标签: dataset, fine-tuning, javascript"
+        ],
+        "relevance_score": 7,
+        "reason": "基于热度(15198 stars)和标签(dataset, fine-tuning, javascript)的启发式评分。",
+        "suggested_tags": [
+          "dataset",
+          "fine-tuning",
+          "javascript",
+          "llm",
+          "rag"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/gsd-build/get-shit-done",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "gsd-build/get-shit-done",
+        "url": "https://github.com/gsd-build/get-shit-done",
+        "summary": "A light-weight and powerful meta-prompting, context engineering and spec-driven development system for Claude Code by TÂCHES.",
+        "stars": 63988,
+        "language": "JavaScript",
+        "topics": [
+          "claude-code",
+          "context-engineering",
+          "meta-prompting",
+          "spec-driven-development"
+        ],
+        "readme_excerpt": "GSD Has Moved\nThis repository is no longer the active home for GSD development.\nThe project now continues as GSD Core in the Open GSD repository:\nUse the new repository for current source code, issues, releases, and contribution\nwork."
+      },
+      "analysis": {
+        "summary": "GitHub 项目 gsd-build/get-shit-done，A light-weight and powerful meta-prompting, context engineer",
+        "tech_highlights": [
+          "JavaScript 项目, 63988 stars",
+          "标签: claude-code, context-engineering, meta-prompting"
+        ],
+        "relevance_score": 7,
+        "reason": "基于热度(63988 stars)和标签(claude-code, context-engineering, meta-prompting)的启发式评分。",
+        "suggested_tags": [
+          "claude-code",
+          "context-engineering",
+          "meta-prompting",
+          "spec-driven-development"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/zhouyflab/R-Predictor",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "zhouyflab/R-Predictor",
+        "url": "https://github.com/zhouyflab/R-Predictor",
+        "summary": "The pipeline of annotating plant disease resistance genes based on deep protein language and machine learning models",
+        "stars": 108,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "R-Predictor\nTable of Contents\nIntroduction\nInstallation\nManual installation\nInstallation details\nR-Predictor usage\nInputs\nOutputs\nCitations\nAcknowledgements\nIntroduction\nThis pipeline is designed to automatically annotate 15 distinct domain topologies of disease resistance genes across the entire plant genome.\nR-Predictor, designed for the de novo annotation of various R genes integrate four modules for data pre-processing and the identification of different types of proteins. Each module incorporates customized filtering scripts and the best-performing methods identified through benchmarking.\nInstallation\nManual installation\nManually installing R-Predictor can be cumbersome, but fortunately, these tools it depends on are easy to work with.\nPfam36.0 and PfamA\nSignalP 6.0\nTMHMM-2.0\nESM-1v and model\nESM-LRR and model\nProSite\nPaircoil2\nInstallation details\nIf the above tools cannot be installed via conda or downloaded from the official website, please go to the tools folder.\nR-Predictor usage\nIf you have correctly installed the required dependencies and modified the corresponding paths, R-Predictor will work smoothly.\nInput\nR-Predictor supports single or multiple protein sequences, wh"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 zhouyflab/R-Predictor，The pipeline of annotating plant disease resistance genes ba",
+        "tech_highlights": [
+          "Python 项目, 108 stars"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(108 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/Automunge/AutoMunge",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/unum-cloud/USearch",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/ConardLi/easy-dataset",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/gsd-build/get-shit-done",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/zhouyflab/R-Predictor",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 5,
+        "passed_count": 0
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-05-28.json",
+    "knowledge/articles/2026-05-28-github-trending-automunge-automunge.json",
+    "knowledge/articles/2026-05-28-github-trending-unum-cloud-usearch.json",
+    "knowledge/articles/2026-05-28-github-trending-conardli-easy-dataset.json",
+    "knowledge/articles/2026-05-28-github-trending-gsd-build-get-shit-done.json",
+    "knowledge/articles/2026-05-28-github-trending-zhouyflab-r-predictor.json",
+    "knowledge/metrics/cost-2026-05-28.json"
+  ],
+  "flagged_at": "2026-12-28T17:02:59Z",
+  "iteration": 1,
+  "analyses_count": 5,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 Automunge/AutoMunge，Tabular feature encoding pipelines for machine learning with",
+      "tech_highlights": [
+        "Jupyter Notebook 项目, 164 stars",
+        "标签: data-science, machine-learning"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(164 stars)和标签(data-science, machine-learning)的启发式评分。",
+      "suggested_tags": [
+        "data-science",
+        "machine-learning"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 unum-cloud/USearch，One proximity graph for vector search, sparse products & att",
+      "tech_highlights": [
+        "C++ 项目, 4437 stars",
+        "标签: approximate-nearest-neighbor-search, clustering, database"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(4437 stars)和标签(approximate-nearest-neighbor-search, clustering, database)的启发式评分。",
+      "suggested_tags": [
+        "approximate-nearest-neighbor-search",
+        "clustering",
+        "database",
+        "faiss",
+        "full-text-search"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 ConardLi/easy-dataset，A powerful tool for creating datasets for LLM fine-tuning 、R",
+      "tech_highlights": [
+        "JavaScript 项目, 15198 stars",
+        "标签: dataset, fine-tuning, javascript"
+      ],
+      "relevance_score": 7,
+      "reason": "基于热度(15198 stars)和标签(dataset, fine-tuning, javascript)的启发式评分。",
+      "suggested_tags": [
+        "dataset",
+        "fine-tuning",
+        "javascript",
+        "llm",
+        "rag"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 gsd-build/get-shit-done，A light-weight and powerful meta-prompting, context engineer",
+      "tech_highlights": [
+        "JavaScript 项目, 63988 stars",
+        "标签: claude-code, context-engineering, meta-prompting"
+      ],
+      "relevance_score": 7,
+      "reason": "基于热度(63988 stars)和标签(claude-code, context-engineering, meta-prompting)的启发式评分。",
+      "suggested_tags": [
+        "claude-code",
+        "context-engineering",
+        "meta-prompting",
+        "spec-driven-development"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 zhouyflab/R-Predictor，The pipeline of annotating plant disease resistance genes ba",
+      "tech_highlights": [
+        "Python 项目, 108 stars"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(108 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/Automunge/AutoMunge",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/unum-cloud/USearch",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/ConardLi/easy-dataset",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/gsd-build/get-shit-done",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/zhouyflab/R-Predictor",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 0,
+      "total_count": 5,
+      "passed_count": 0
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,31 @@
+{
+  "id": "github-20261016-z-lab-sparselora",
+  "title": "z-lab/sparselora: SparseLoRA 是 ICML 2025 论文的开源实现，通过轻量 SVD 预测器在 LoRA 微调中跳过冗余神经元",
+  "source": "github-trending",
+  "source_url": "https://github.com/z-lab/sparselora",
+  "collected_at": "2026-10-16T00:00:00Z",
+  "summary": "SparseLoRA 是 ICML 2025 论文的开源实现，通过轻量 SVD 预测器在 LoRA 微调中跳过冗余神经元，宣称计算量最高降 2.2 倍、实际耗时降 1.6 倍且精度不降。",
+  "analysis": {
+    "tech_highlights": [
+      "基于上下文稀疏性的 LoRA 微调加速，宣称计算量最高降 2.2 倍、实际耗时降 1.6 倍且精度无损",
+      "用轻量 SVD 预测器在每步训练中预测并跳过冗余神经元",
+      "接入方式简单，README 称只需在现有 LoRA 训练脚本中加三行代码",
+      "提供 Llama 2 7B/13B、Llama 3 8B 的预构建稀疏配置与预测器权重，含 o1/o2 两档稀疏模式"
+    ],
+    "relevance_score": 7,
+    "reason": "面向 LLM 微调的实际加速方案，接入成本低且提供预构建模型，对工程实践有直接帮助；但加速效果与精度结论来自项目自述，尚需独立复现验证，且仅覆盖 LoRA 微调场景。",
+    "risks": []
+  },
+  "tags": [
+    "lora",
+    "llm-finetuning",
+    "sparsity",
+    "efficiency",
+    "pytorch"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

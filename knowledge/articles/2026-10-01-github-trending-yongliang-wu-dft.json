@@ -1,0 +1,30 @@
+{
+  "id": "github-20261001-yongliang-wu-dft",
+  "title": "yongliang-wu/DFT: ICLR 2026 论文代码：从强化学习视角分析 SFT 泛化性，提出奖励修正方法 DFT，在数学推理基准上取得提升。",
+  "source": "github-trending",
+  "source_url": "https://github.com/yongliang-wu/DFT",
+  "collected_at": "2026-10-01T00:00:00Z",
+  "summary": "ICLR 2026 论文代码：从强化学习视角分析 SFT 泛化性，提出奖励修正方法 DFT，在数学推理基准上取得提升。",
+  "analysis": {
+    "tech_highlights": [
+      "将 SFT 泛化问题重新表述为强化学习视角，并提出奖励修正（Reward Rectification）思路",
+      "在数学推理基准上报告了显著收益，但作者明确限定实验范围为数学/代码类数据与 7B 以下模型",
+      "作者公开说明社区反馈中存在失败案例（如文学、金融任务），并声明 DFT 不能普遍替代 SFT"
+    ],
+    "relevance_score": 7,
+    "reason": "对 LLM 后训练与 SFT 泛化研究有直接参考价值，且作者对适用边界有明确说明；但当前证据仅覆盖数学/代码类任务与 7B 以下模型，通用性尚未验证。",
+    "risks": []
+  },
+  "tags": [
+    "llm",
+    "sft",
+    "reinforcement-learning",
+    "fine-tuning",
+    "generalization"
+  ],
+  "audience": [
+    "researcher",
+    "developer"
+  ],
+  "status": "reviewed"
+}

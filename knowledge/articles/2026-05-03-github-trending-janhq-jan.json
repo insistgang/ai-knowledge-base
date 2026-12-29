@@ -1,0 +1,33 @@
+{
+  "id": "github-20260503-janhq-jan",
+  "title": "janhq/jan: Jan 是开源的 ChatGPT 替代品，基于 Tauri 与 Rust 构建，支持本地离线运行 LLM，并提供云端模型",
+  "source": "github-trending",
+  "source_url": "https://github.com/janhq/jan",
+  "collected_at": "2026-05-03T00:00:00Z",
+  "summary": "Jan 是开源的 ChatGPT 替代品，基于 Tauri 与 Rust 构建，支持本地离线运行 LLM，并提供云端模型接入、自定义助手和 OpenAI 兼容 API。",
+  "analysis": {
+    "tech_highlights": [
+      "基于 Tauri 的跨平台桌面应用，支持 Windows、macOS 和 Linux",
+      "支持从 HuggingFace 下载并本地运行 Llama、Gemma、Qwen 等模型",
+      "提供 localhost:1337 的 OpenAI 兼容本地 API 服务",
+      "集成 MCP 以支持智能体能力，并支持接入 OpenAI、Anthropic 等云端模型"
+    ],
+    "relevance_score": 8,
+    "reason": "项目提供可直接使用的本地 LLM 桌面客户端，并具备 OpenAI 兼容 API 与 MCP 集成，对开发者和注重隐私的用户有直接帮助；但属于应用层产品，技术格局影响有限。",
+    "risks": []
+  },
+  "tags": [
+    "llm",
+    "local-ai",
+    "tauri",
+    "rust",
+    "openai-api",
+    "mcp"
+  ],
+  "audience": [
+    "developer",
+    "researcher",
+    "end-user"
+  ],
+  "status": "reviewed"
+}

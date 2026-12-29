@@ -1,0 +1,30 @@
+{
+  "id": "github-20261027-devill-refakts",
+  "title": "devill/refakts: RefakTS 是面向 AI 编码代理的 TypeScript 命令行重构工具，通过精确的重命名、提取函数等操作替代整文",
+  "source": "github-trending",
+  "source_url": "https://github.com/devill/refakts",
+  "collected_at": "2026-10-27T00:00:00Z",
+  "summary": "RefakTS 是面向 AI 编码代理的 TypeScript 命令行重构工具，通过精确的重命名、提取函数等操作替代整文件重写，减少 token 消耗与出错。",
+  "analysis": {
+    "tech_highlights": [
+      "以 CLI 提供外科手术式重构操作，避免 AI 代理重新生成整个文件",
+      "跨文件精确修改引用，降低上下文占用与 token 浪费",
+      "专为 AI 编码代理设计，强调可靠变换与代码质量保持"
+    ],
+    "relevance_score": 7,
+    "reason": "针对 AI 编码代理的痛点提供直接可用的重构 CLI，对提升代理编辑精度和节省 token 有实际帮助；但项目较新、生态与成熟度尚待验证，且仅覆盖 TypeScript。",
+    "risks": []
+  },
+  "tags": [
+    "typescript",
+    "refactoring",
+    "ai-coding-agent",
+    "cli",
+    "code-transformation"
+  ],
+  "audience": [
+    "developer",
+    "ai-tooling-engineer"
+  ],
+  "status": "reviewed"
+}

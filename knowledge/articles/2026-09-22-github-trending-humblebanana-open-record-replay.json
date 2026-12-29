@@ -1,0 +1,30 @@
+{
+  "id": "github-20260922-humblebanana-open-record-replay",
+  "title": "humblebanana/open-record-replay: 面向 Computer Use Agent 的开源 macOS 录制回放工具，用 Swift 编写，将鼠标、键盘和 UI",
+  "source": "github-trending",
+  "source_url": "https://github.com/humblebanana/open-record-replay",
+  "collected_at": "2026-09-22T00:00:00Z",
+  "summary": "面向 Computer Use Agent 的开源 macOS 录制回放工具，用 Swift 编写，将鼠标、键盘和 UI 事件采集为结构化轨迹，供智能体学习并复用桌面工作流。",
+  "analysis": {
+    "tech_highlights": [
+      "本地优先的 macOS 桌面操作录制，输出 session.json 与 events.jsonl 等结构化证据",
+      "支持录制质量校验，并将证据打包供智能体技能创建流程使用",
+      "覆盖文件选择器、菜单、弹窗、拖拽及跨应用等难以用提示词描述的工作流"
+    ],
+    "relevance_score": 7,
+    "reason": "为桌面智能体提供可复用的演示数据采集链路，对开发 Computer Use Agent 有直接帮助；但项目较新、仅限 macOS，且 README 未展示回放与技能生成的完整实现细节，实际成熟度需进一步核实。",
+    "risks": []
+  },
+  "tags": [
+    "macos",
+    "computer-use-agent",
+    "workflow-recording",
+    "swift",
+    "automation"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

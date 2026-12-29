@@ -1,0 +1,32 @@
+{
+  "id": "github-20261012-auth0-auth0-mcp-server",
+  "title": "auth0/auth0-mcp-server: Auth0 官方自托管 MCP 服务器，让 Claude、Cursor 等 AI 工具通过自然语言调用 Auth0 管理",
+  "source": "github-trending",
+  "source_url": "https://github.com/auth0/auth0-mcp-server",
+  "collected_at": "2026-10-12T00:00:00Z",
+  "summary": "Auth0 官方自托管 MCP 服务器，让 Claude、Cursor 等 AI 工具通过自然语言调用 Auth0 管理 API，创建应用、部署 Actions、查询日志。",
+  "analysis": {
+    "tech_highlights": [
+      "基于 Anthropic MCP 协议，标准化 LLM 与 Auth0 管理 API 的交互",
+      "本地运行并支持交互式租户认证，避免客户端直接持有 Management API token",
+      "覆盖应用/API 创建、Actions 部署、Forms 编辑、日志调试等管理操作",
+      "TypeScript 实现，面向本地开发与 Private Cloud 场景"
+    ],
+    "relevance_score": 7,
+    "reason": "官方出品、直接打通 AI 工具与 Auth0 管理面，对使用 Auth0 的开发者有实际提效价值；但项目处于 beta 阶段，明确不建议用于生产租户，且功能受限于 Auth0 生态，故未达更高分。",
+    "risks": []
+  },
+  "tags": [
+    "mcp",
+    "auth0",
+    "ai-agent",
+    "typescript",
+    "identity-management",
+    "developer-tools"
+  ],
+  "audience": [
+    "developer",
+    "devops"
+  ],
+  "status": "reviewed"
+}

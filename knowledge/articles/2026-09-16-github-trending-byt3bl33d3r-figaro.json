@@ -1,0 +1,32 @@
+{
+  "id": "github-20260916-byt3bl33d3r-figaro",
+  "title": "byt3bl33d3r/figaro: Figaro 用 Python 编排 Claude 计算机使用代理集群，跨容器、VM 与物理设备执行桌面自动化，支持实时",
+  "source": "github-trending",
+  "source_url": "https://github.com/byt3bl33d3r/figaro",
+  "collected_at": "2026-09-16T00:00:00Z",
+  "summary": "Figaro 用 Python 编排 Claude 计算机使用代理集群，跨容器、VM 与物理设备执行桌面自动化，支持实时桌面流、任务委派与人工介入网关。",
+  "analysis": {
+    "tech_highlights": [
+      "基于 Apache Guacamole 实现协议无关的远程桌面流式访问（VNC/RDP/SSH 等）",
+      "以 NATS + JetStream 作为服务间通信与持久化任务事件总线",
+      "Supervisor 代理负责任务优化与委派，支持长时任务与自愈/自学习",
+      "通过 Telegram 等外部渠道进行对话式管理与人工介入"
+    ],
+    "relevance_score": 7,
+    "reason": "面向 AI 代理编排与桌面自动化的完整架构，NATS 事件总线、Guacamole 流式桌面与 supervisor 委派设计对构建多代理系统有直接参考价值；但项目较新、生态依赖 Claude 专有服务，通用性受限。",
+    "risks": []
+  },
+  "tags": [
+    "ai-agents",
+    "computer-use",
+    "orchestration",
+    "desktop-automation",
+    "nats",
+    "guacamole"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

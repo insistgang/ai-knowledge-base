@@ -1,0 +1,647 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-06-29T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/langchain-ai/langgraphjs",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "langchain-ai/langgraphjs",
+        "url": "https://github.com/langchain-ai/langgraphjs",
+        "summary": "Framework to build resilient language agents as graphs.",
+        "stars": 3485,
+        "language": "TypeScript",
+        "topics": [
+          "agents",
+          "ai",
+          "artificial-intelligence",
+          "generative-ai",
+          "llm",
+          "node",
+          "typescript"
+        ],
+        "readme_excerpt": "<a href=\"\n<source media=\"(prefers-color-scheme: dark)\" srcset=\"\n<source media=\"(prefers-color-scheme: light)\" srcset=\"\nLow-level orchestration framework for building stateful agents.\nLangGraph — used by Replit, Uber, LinkedIn, GitLab and more — is a low-level orchestration framework for building controllable agents. While langchain provides integrations and composable components to streamline LLM application development, the LangGraph library enables agent orchestration — offering customizable architectures, long-term memory, and human-in-the-loop to reliably handle complex tasks.\n[!TIP]\nIf you're looking to quickly build agents, check out Deep Agents — a higher-level package built on LangGraph for agents that can plan, use subagents, and leverage file systems for complex tasks.\nFor an equivalent Python library, check out LangGraph and the Python docs.\nWhy use LangGraph?\nLangGraph provides low-level supporting infrastructure for any long-running, stateful workflow or agent:\nDurable execution — Build agents that persist through failures and can run for extended periods, automatically resuming from exactly where they left off.\nHuman-in-the-loop — Seamlessly incorporate human oversigh"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 langchain-ai/langgraphjs，Framework to build resilient language agents as graphs.",
+        "tech_highlights": [
+          "TypeScript 项目, 3485 stars",
+          "标签: agents, ai, artificial-intelligence"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(3485 stars)和标签(agents, ai, artificial-intelligence)的启发式评分。",
+        "suggested_tags": [
+          "agents",
+          "ai",
+          "artificial-intelligence",
+          "generative-ai",
+          "llm"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/uclanlp/OpenVLHarness",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "uclanlp/OpenVLHarness",
+        "url": "https://github.com/uclanlp/OpenVLHarness",
+        "summary": "Official Code for OpenVLHarness: Real-World Visual Agentic Tool‑Use with Multimodal Memory (ICLR 2027)",
+        "stars": 748,
+        "language": "Python",
+        "topics": [
+          "agent-harness",
+          "agent-skills",
+          "agentic-ai",
+          "ai-agents",
+          "coding-agent",
+          "deep-research",
+          "efficiency",
+          "grounded-reasoning",
+          "harness-engineering",
+          "harness-optimization",
+          "llm",
+          "llm-agents",
+          "mllm",
+          "multimodal",
+          "multimodal-search",
+          "multimodal-tools",
+          "perception",
+          "rsi",
+          "spatial-reasoning",
+          "tool-use"
+        ],
+        "readme_excerpt": "OpenVLHarness\nReal World Visual Agentic Tool&#8209;Use with Multimodal Memory\n<a href=\"\n📰 News\n2026-12-24: We integrated Claude through Anthropic's Messages API: Claude Fable 5 to 5.2, Mythos 5 to 5.2, Opus 5 to 5.6, Sonnet 5 to 5.6 and Haiku 5.5.\n2026-12-19: We integrated new models: GPT-6.3 Astra; Gemini 4 Carbon, Neon and Hydrogen, Gemini Helium, and Gemini Flash; MiniMax M4; and Qwen4-Max.\n2026-12-17: OpenVLHarness has been accepted to ICLR 2027. See you in San Francisco!\n2026-12-06: We integrated new models and tool backends: GPT-6.2 Astra, GPT-6.2 Sol and GPT-6.1 Terra; Qwen4-35B-A3B; Qwen3.5 (0.8B to 397B-A17B) and Qwen3.8-27B, with official FP8 builds; Kimi K3.1 Pro; and VGGT-Omega as an optional backend for depth estimation and camera trajectory.\n2026-11-24: ToolSmith, an automatic tool-generation framework for multimodal search agents built upon OpenVLHarness, is released. Welcome to try it out!\n2026-11-13: We will give a talk on OpenVLHarness on Friday, November 13, 2026, 6–7 PM PST. Register here.\n2026-11-02: Featured on Papers with Code Trending Research, with leaderboard badges: &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;\n2026-10-24: Listed on Hugging Face Trending Papers and"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 uclanlp/OpenVLHarness，Official Code for OpenVLHarness: Real-World Visual Agentic T",
+        "tech_highlights": [
+          "Python 项目, 748 stars",
+          "标签: agent-harness, agent-skills, agentic-ai"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(748 stars)和标签(agent-harness, agent-skills, agentic-ai)的启发式评分。",
+        "suggested_tags": [
+          "agent-harness",
+          "agent-skills",
+          "agentic-ai",
+          "ai-agents",
+          "coding-agent"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/GLips/Figma-Context-MCP",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "GLips/Figma-Context-MCP",
+        "url": "https://github.com/GLips/Figma-Context-MCP",
+        "summary": "MCP server to provide Figma layout information to AI coding agents like Cursor",
+        "stars": 16507,
+        "language": "TypeScript",
+        "topics": [
+          "ai",
+          "cursor",
+          "figma",
+          "mcp",
+          "typescript"
+        ],
+        "readme_excerpt": "Framelink MCP for Figma\nGive your coding agent access to your Figma data. Implement designs in any framework in one-shot.\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\nGive Cursor and other AI-powered coding tools access to your Figma files with this Model Context Protocol server.\nWhen Cursor has access to Figma design data, it's way better at one-shotting designs accurately than alternative approaches like pasting screenshots.\nDemo\nWatch a demo of building a UI in Cursor with Figma design data\nHow it works\n1. Open your IDE's chat (e.g. agent mode in Cursor).\n2. Paste a link to a Figma file, frame, or group.\n3. Ask Cursor to do something with the Figma file—e.g. implement the design.\n4. Cursor will fetch the relevant metadata from Figma and use it to write your code.\nThis MCP server is specifically designed for use with Cursor. Before responding with context from the Figma API, it simplifies and translates the response so only the most relevant layout and styling information is provided to the model.\nReducing the amount of context provided to the model helps make the AI more accurate and the responses more relevant.\nGetting Started\nMany code editors and other AI clients use a configurati"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 GLips/Figma-Context-MCP，MCP server to provide Figma layout information to AI coding ",
+        "tech_highlights": [
+          "TypeScript 项目, 16507 stars",
+          "标签: ai, cursor, figma"
+        ],
+        "relevance_score": 7,
+        "reason": "基于热度(16507 stars)和标签(ai, cursor, figma)的启发式评分。",
+        "suggested_tags": [
+          "ai",
+          "cursor",
+          "figma",
+          "mcp",
+          "typescript"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/dluc/kernel-memory",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "dluc/kernel-memory",
+        "url": "https://github.com/dluc/kernel-memory",
+        "summary": "Research project. A Memory solution for users, teams, and applications.",
+        "stars": 2234,
+        "language": "C#",
+        "topics": [
+          "indexing",
+          "llm",
+          "memory",
+          "rag",
+          "semantic-search"
+        ],
+        "readme_excerpt": "[!CAUTION]\nThis is an archived research project. The code serves as a learning resource, not production software. Use it with caution, and at your own risk. No support is provided.\nKernel Memory\n=============\nThis repository presents best practices and a reference implementation for Memory in specific AI\nand LLMs application scenarios. Please note that the code provided serves as a demonstration\nand is not an officially supported Microsoft offering.\nKernel Memory (KM) is a multi-modal AI Service specialized\nin the efficient indexing of datasets through custom continuous data hybrid pipelines, with support\nfor Retrieval Augmented Generation\n(RAG), synthetic memory, prompt engineering, and custom semantic memory processing.\nKM is available as a Web Service , as a Docker container ,\na Plugin for ChatGPT/Copilot/Semantic\nKernel, and as a .NET library for embedded applications.\nUtilizing advanced embeddings and LLMs, the system enables Natural Language querying for obtaining\nanswers from the indexed data, complete with citations and links to the original sources.\nKernel Memory is designed for seamless integration as a Plugin with Semantic Kernel,\nMicrosoft Copilot and ChatGPT.\nKernel Me"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 dluc/kernel-memory，Research project. A Memory solution for users, teams, and ap",
+        "tech_highlights": [
+          "C# 项目, 2234 stars",
+          "标签: indexing, llm, memory"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(2234 stars)和标签(indexing, llm, memory)的启发式评分。",
+        "suggested_tags": [
+          "indexing",
+          "llm",
+          "memory",
+          "rag",
+          "semantic-search"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/i-am-bee/beeai-framework",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "i-am-bee/beeai-framework",
+        "url": "https://github.com/i-am-bee/beeai-framework",
+        "summary": "Build production-ready AI agents in both Python and Typescript.",
+        "stars": 3472,
+        "language": "Python",
+        "topics": [
+          "agents",
+          "ai",
+          "ai-agent",
+          "beeai",
+          "framework",
+          "llm",
+          "multiagent",
+          "python",
+          "typescript"
+        ],
+        "readme_excerpt": "BeeAI Framework\nBuild production-ready multi-agent systems in <a href=\" or <a href=\"\nLatest updates\nDate Language Update Description\n2025/08/25 Python 🚀 ACP is now part of A2A under the Linux Foundation! 👉 Learn more\n2025/06/03 Python Release experimental Requirement Agent.\n2025/05/15 Python New protocol integrations: ACP and MCP.\n2025/02/19 Python Launched Python library alpha. See getting started guide.\n2025/02/07 TypeScript Introduced Backend module to simplify working with AI services (chat, embedding).\n2025/01/28 TypeScript Added support for DeepSeek R1, check out the Competitive Analysis Workflow example.\n2025/01/09 TypeScript Introduced Workflows, a way of building multi-agent systems. Added support for Model Context Protocol.\n2024/12/09 TypeScript Added support for LLaMa 3.3. See multi-agent workflow example using watsonx or explore other available providers.\n2024/11/21 TypeScript Added an experimental Streamlit agent.\nFor a full changelog, see our releases page.\nWhat is BeeAI Framework?\nBeeAI Framework is a comprehensive toolkit for building intelligent, autonomous agents and multi-agent systems. It provides everything you need to create agents that can reason, take action"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 i-am-bee/beeai-framework，Build production-ready AI agents in both Python and Typescri",
+        "tech_highlights": [
+          "Python 项目, 3472 stars",
+          "标签: agents, ai, ai-agent"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(3472 stars)和标签(agents, ai, ai-agent)的启发式评分。",
+        "suggested_tags": [
+          "agents",
+          "ai",
+          "ai-agent",
+          "beeai",
+          "framework"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/langchain-ai/langgraphjs",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/uclanlp/OpenVLHarness",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/GLips/Figma-Context-MCP",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/dluc/kernel-memory",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/i-am-bee/beeai-framework",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 5,
+        "passed_count": 0
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-06-29.json",
+    "knowledge/articles/2026-06-29-github-trending-langchain-ai-langgraphjs.json",
+    "knowledge/articles/2026-06-29-github-trending-uclanlp-openvlharness.json",
+    "knowledge/articles/2026-06-29-github-trending-glips-figma-context-mcp.json",
+    "knowledge/articles/2026-06-29-github-trending-dluc-kernel-memory.json",
+    "knowledge/articles/2026-06-29-github-trending-i-am-bee-beeai-framework.json",
+    "knowledge/metrics/cost-2026-06-29.json"
+  ],
+  "flagged_at": "2026-12-28T17:04:14Z",
+  "iteration": 1,
+  "analyses_count": 5,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 langchain-ai/langgraphjs，Framework to build resilient language agents as graphs.",
+      "tech_highlights": [
+        "TypeScript 项目, 3485 stars",
+        "标签: agents, ai, artificial-intelligence"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(3485 stars)和标签(agents, ai, artificial-intelligence)的启发式评分。",
+      "suggested_tags": [
+        "agents",
+        "ai",
+        "artificial-intelligence",
+        "generative-ai",
+        "llm"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 uclanlp/OpenVLHarness，Official Code for OpenVLHarness: Real-World Visual Agentic T",
+      "tech_highlights": [
+        "Python 项目, 748 stars",
+        "标签: agent-harness, agent-skills, agentic-ai"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(748 stars)和标签(agent-harness, agent-skills, agentic-ai)的启发式评分。",
+      "suggested_tags": [
+        "agent-harness",
+        "agent-skills",
+        "agentic-ai",
+        "ai-agents",
+        "coding-agent"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 GLips/Figma-Context-MCP，MCP server to provide Figma layout information to AI coding ",
+      "tech_highlights": [
+        "TypeScript 项目, 16507 stars",
+        "标签: ai, cursor, figma"
+      ],
+      "relevance_score": 7,
+      "reason": "基于热度(16507 stars)和标签(ai, cursor, figma)的启发式评分。",
+      "suggested_tags": [
+        "ai",
+        "cursor",
+        "figma",
+        "mcp",
+        "typescript"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 dluc/kernel-memory，Research project. A Memory solution for users, teams, and ap",
+      "tech_highlights": [
+        "C# 项目, 2234 stars",
+        "标签: indexing, llm, memory"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(2234 stars)和标签(indexing, llm, memory)的启发式评分。",
+      "suggested_tags": [
+        "indexing",
+        "llm",
+        "memory",
+        "rag",
+        "semantic-search"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 i-am-bee/beeai-framework，Build production-ready AI agents in both Python and Typescri",
+      "tech_highlights": [
+        "Python 项目, 3472 stars",
+        "标签: agents, ai, ai-agent"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(3472 stars)和标签(agents, ai, ai-agent)的启发式评分。",
+      "suggested_tags": [
+        "agents",
+        "ai",
+        "ai-agent",
+        "beeai",
+        "framework"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/langchain-ai/langgraphjs",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/uclanlp/OpenVLHarness",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/GLips/Figma-Context-MCP",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/dluc/kernel-memory",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/i-am-bee/beeai-framework",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 0,
+      "total_count": 5,
+      "passed_count": 0
+    }
+  },
+  "errors": []
+}

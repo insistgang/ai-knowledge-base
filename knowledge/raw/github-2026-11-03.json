@@ -1,0 +1,130 @@
+{
+  "source": "github",
+  "collected_at": "2026-11-03T00:00:00Z",
+  "items": [
+    {
+      "name": "ai-twinkle/rlhf-book-zh-tw",
+      "url": "https://github.com/ai-twinkle/rlhf-book-zh-tw",
+      "summary": "《Reinforcement Learning from Human Feedback》繁體中文全譯本＋每章互動實驗 | Unofficial zh-TW community translation of the RLHF Book with interactive labs",
+      "stars": 179,
+      "language": "HTML",
+      "topics": [],
+      "readme_excerpt": "RLHF 中文版 — 從人類回饋中強化學習（互動版）\n非官方社群翻譯（Unofficial Community Translation）\n本專案為 Nathan Lambert《Reinforcement Learning from Human Feedback》（2026-07-01 版）的繁體中文（zh-TW）全譯本，由台灣 Twinkle AI Community 翻譯維護，已獲原作者知悉（rlhf-book#472）。依 CC BY-NC-SA 4.0 授權，僅供學習研究、不得作商業用途。支持原作者請購買實體書。\n📖 線上閱讀：\n除了全書翻譯，每一章都配備一個 互動實驗 ，讓讀者能動手操作該章的核心概念——從 Bradley-Terry 偏好機率、PPO 裁剪目標、GRPO 群組優勢，到 DPO 損失曲面與前向／反向 KL 的收斂行為。\n互動實驗一覽\n章節 實驗\n第 1 章 導論 RLHF 三步驟互動管線\n第 2 章 RLHF 簡史 RLHF 發展互動時間軸\n第 3 章 訓練總覽 溫控器 RL 模擬器\n第 4 章 指令微調 聊天模板建構器（ChatML／Zephyr／Tülu＋損失遮罩）\n第 5 章 獎勵模型 Bradley-Terry 獎勵模型探索器\n第 6 章 強化學習 PPO 裁剪目標／GRPO 群組優勢遊樂場\n第 7 章 推理與推論時擴展 pass@k vs 多數決模擬\n第 8 章 直接對齊演算法 DPO 損失探索器\n第 9 章 拒絕採樣 拒絕採樣與 Best-of-N 模擬器\n第 10 章 偏好的本質 偏好聚合悖論（Condorcet 循環）\n第 11 章 偏好資料 當一次偏好標註員（偏誤陷阱體驗）\n第 12 章 合成資料與蒸餾 知識蒸餾軟標籤實驗室\n第 13 章 工具使用 工具呼叫流程模擬器\n第 14 章 過度最佳化 獎勵過度最佳化模擬（Goodhart 定律）\n第 15 章 正則化 KL 散度探索器（前向 vs 反向）\n第 16 章 評估 評估雜訊模擬器\n第 17 章 模型性格 Persona 向量調音台\n附錄 A／B／C 詞彙抽認卡／話多平衡體驗器／評測變異查核器\n目錄結構\n本地使用\n修改 content/ .md 或新增 webapp/assets/widgets/ .js 後重新執行 python3 build.py 。\n翻譯慣例\n專有名詞第一次出現採「中文（English）」，常用縮寫（RLHF、PPO、DPO、SFT…）保留英文\n數學式以 LaTeX 轉錄，公式編號沿用原書（ \\tag{n} ）\n文獻引用標記 [N] 對應 content/bibliography.md （保留原文）\n程式碼區塊保留原文，註解翻譯\n發現翻譯問題歡迎開 issue 或 PR。\nAbout (English)\nThis is an unoffici"
+    },
+    {
+      "name": "Sim2Reason/Sim2Reason",
+      "url": "https://github.com/Sim2Reason/Sim2Reason",
+      "summary": "Sim2Reason: Solving Physics Olympiad via Reinforcement Learning on Physics Simulators.  We present a method for turning physics simulators into scalable generators of question–answer pairs for improving LLM physical reasoning.",
+      "stars": 179,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Solving Physics Olympiad via Reinforcement Learning on Physics Simulators\nMihir Prabhudesai \\ ,† , Aryan Satpathy \\ ,† , Yangmin Li † , Zheyang Qin † , Nikash Bhardwaj, Amir Zadeh λ , Chuan Li λ , Katerina Fragkiadaki, Deepak Pathak\nCarnegie Mellon University &nbsp;·&nbsp; λ Lambda\n\\ Project co-leads & Equal contribution &nbsp;·&nbsp; † Core contributors\n<video src=\"\n\" autoplay loop muted playsinline width=\"100%\">\nWe present SIM2REASON : a method for turning physics simulators into scalable generators of question–answer pairs to improve LLM reasoning, removing the need of human annotation in the data-generation pipeline. The core idea is to structure the randomization with a domain-specific language (DSL) and use it to procedurally generate reasoning problems, as illustrated in the examples above. LLMs finetuned on this synthetic data get zero-shot improvement on real world benchmarks such as International Physics Olympiad.\nAbstract\nWe have witnessed remarkable advances in LLM reasoning capabilities with the advent of DeepSeek-R1. However, much of this progress has been fueled by the abundance of internet question–answer (QA) pairs—a major bottleneck going forward, since such data"
+    },
+    {
+      "name": "hastylmao/Hasty-CR",
+      "url": "https://github.com/hastylmao/Hasty-CR",
+      "summary": "Deterministic Clash Royale simulator and a reinforcement-learning agent for 2.6 Hog Cycle. Integer-exact physics from client data, 1,600+ tests.",
+      "stars": 174,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "HastyCR\nResearch into learning a Clash Royale-style real-time card game from replays and self-play, entirely offline.\nApproach · Imitation · Reinforcement · Evaluation · Findings · Layout · Limits\n[!IMPORTANT]\nHastyCR is an offline research project. Agents are trained and evaluated in a headless simulation of the game rules; the only environment used for testing has been Null's Royale , a private server. This repository contains no tools for connecting to official servers, no game binaries, assets or extracted engine files, and no trained weights.\nApproach\nA match is a sequence of decisions: every few ticks the agent either waits or plays one of four cards on an 18x32 tile grid. The policy is a transformer that reads the board as a set of tokens (units, towers, hand, elixir, recent plays) and outputs three heads: wait/play, which card, and which tile.\nTraining has two stages, both inside a headless simulation of the game rules, so every training row matches a real game state rather than a guess.\n1. Imitation learning\nThe starting policy copies what people do. Public battle replays give the decks and the sequence of plays but not the full board, so each replay is re-driven through t"
+    },
+    {
+      "name": "HanlardResearch/Hetero-RL",
+      "url": "https://github.com/HanlardResearch/Hetero-RL",
+      "summary": "Group Expectation Policy Optimization for Heterogeneous Reinforcement Learning",
+      "stars": 173,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Hetero RL: Heterogeneous Reinforcement Learning\n<a href=\"\n<img\nalt=\"Paper on arXiv\"\n/>\nHeteroRL supports a growing family of advanced RL algorithms for LLM training:\nBNPO ｜\nDr. GRPO ｜\nGEPO ｜\nGMPO ｜\nGRPO ｜\nGSPO ｜\nVL Norm ｜\nCISPO ｜\nTOPR ｜\nIMPALA\nHeteroRL is a novel heterogeneous reinforcement learning framework designed for stable and scalable training of large language models (LLMs) in geographically distributed, resource-heterogeneous environments . Traditional RL methods tightly couple rollout generation and policy updates, making them fragile under real-world network latency and hardware diversity. HeteroRL decouples these phases, enabling independent operation of sampler and learner nodes connected over the Internet.\nAt its core, HeteroRL introduces Group Expectation Policy Optimization (GEPO) , an algorithm that replaces fragile token- or sequence-level importance weights with robust group-level expectation weights . This innovation exponentially reduces the variance of importance sampling under high policy divergence (caused by latency), ensuring stable training even with delays up to 1800 seconds. Experiments show GEPO achieves state-of-the-art performance and dramatically im"
+    },
+    {
+      "name": "verl-project/verl-vla",
+      "url": "https://github.com/verl-project/verl-vla",
+      "summary": "A unified VLA post-training framework for human-in-the-loop data collection, fine-tuning, and reinforcement learning.",
+      "stars": 171,
+      "language": "Python",
+      "topics": [
+        "post-training",
+        "rl",
+        "robotics",
+        "vla"
+      ],
+      "readme_excerpt": "verl-vla\nA unified cloud-edge post-training framework for vision-language-action\npolicies, built on top of verl.\nLarge VLA models increasingly place inference and fine-tuning on cloud GPU\nclusters, while simulators, physical robots, and human operators may run on\ndifferent machines. verl-vla connects these distributed resources into one\npost-training system, providing a continuous path from human-in-the-loop data\ncollection through supervised fine-tuning, policy evaluation, and\nreinforcement learning.\nInstead of rebuilding the execution stack for every model, environment, or\ntraining algorithm, developers compose reusable workflows on top of a shared\ndistributed runtime and environment loop. Maintained recipes provide\nreproducible starting points that can be adapted to new policies, simulators,\nand robot platforms.\nDocumentation ·\nQuick Start ·\nFramework Overview ·\nChangelog\nOne system for the complete post-training loop\nA workflow defines the end-to-end procedure and moves data and checkpoints\nbetween stages. A trainer advances the selected optimization algorithm.\nTrainCluster coordinates the distributed workers that execute model training,\nrollout, environment interaction, evalua"
+    },
+    {
+      "name": "TaroYamada08/machine-learning-for-trading",
+      "url": "https://github.com/TaroYamada08/machine-learning-for-trading",
+      "summary": "This book aims to show how ML can add value to algorithmic trading strategies in a practical yet comprehensive way. It covers a broad range of ML techniques from linear regression to deep reinforcement learning and demonstrates how to build, backtest, and evaluate a trading strategy driven by model predictions.",
+      "stars": 171,
+      "language": "Jupyter Notebook",
+      "topics": [],
+      "readme_excerpt": "ML for Trading - 2 nd Edition\nThis book aims to show how ML can add value to algorithmic trading strategies in a practical yet comprehensive way. It covers a broad range of ML techniques from linear regression to deep reinforcement learning and demonstrates how to build, backtest, and evaluate a trading strategy driven by model predictions.\nIn four parts with 23 chapters plus an appendix , it covers on over 800 pages :\nimportant aspects of data sourcing, financial feature engineering , and portfolio management,\nthe design and evaluation of long-short strategies based on supervised and unsupervised ML algorithms ,\nhow to extract tradeable signals from financial text data like SEC filings, earnings call transcripts or financial news,\nusing deep learning models like CNN and RNN with market and alternative data, how to generate synthetic data with generative adversarial networks, and training a trading agent using deep reinforcement learning\n<a href=\"\nThis repo contains over 150 notebooks that put the concepts, algorithms, and use cases discussed in the book into action. They provide numerous examples that show:\nhow to work with and extract signals from market, fundamental and alternat"
+    },
+    {
+      "name": "molinx-ai/Neso",
+      "url": "https://github.com/molinx-ai/Neso",
+      "summary": "Offical Repository of “Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning”",
+      "stars": 171,
+      "language": "Python",
+      "topics": [
+        "embodied-agent",
+        "embodied-ai",
+        "physical-ai",
+        "robut-use-agent",
+        "vlm-as-policy"
+      ],
+      "readme_excerpt": "Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning\nMolinX Team\n&nbsp; &nbsp;\n&nbsp; &nbsp;\n<video\nsrc=\"\nwidth=\"800\"\ncontrols>\nIntroduction\nNeso is a family of 4B and 27B robot-use agents for closed-loop manipulation. From task instructions, RGB observations, and robot state, the models directly issue end-effector commands and use feedback to guide their next move.\nEfficient RL without expert demonstrations. Neso-27B learns robot control in simulation with approximately 1,000 H100-equivalent GPU-hours of post-training, reaching 70.6% on LIBERO-Spatial.\nZero-shot transfer. Training on a single-arm Franka transfers to a dual-arm ARX X5 in RoboDojo and physical OpenArm tasks without further training.\nCompact policy from reused experience. Distilling 18K successful rollouts and continuing with RL yields Neso-4B, reaching 71.6% on LIBERO-Spatial with lower inference token usage.\nNeso-RL\nNeso-27B learns through three RL stages; its successful rollouts then train Neso-4B through distillation and continued RL.\nProgress supervision. Verifiable physical progress provides learning signals from partially completed tasks.\nTree-structured curriculum. Grasping and placem"
+    },
+    {
+      "name": "0bserver07/Study-Reinforcement-Learning",
+      "url": "https://github.com/0bserver07/Study-Reinforcement-Learning",
+      "summary": "RL study guide — foundations through RLHF, DPO, GRPO, RLVR, agentic RL, and offline RL. Hand-written CS294 notes, 34 lecture drafts, 9 tested exercises, citations that resolve.",
+      "stars": 169,
+      "language": "Python",
+      "topics": [
+        "agentic-rl",
+        "constitutional-ai",
+        "deep-learning",
+        "deepseek-r1",
+        "dpo",
+        "grpo",
+        "lecture-notes",
+        "llm-alignment",
+        "machine-learning",
+        "policy-gradient",
+        "ppo",
+        "q-learning",
+        "reinforcement-learning",
+        "rlhf",
+        "rlvr",
+        "study-notes",
+        "sutton-barto"
+      ],
+      "readme_excerpt": "Study Reinforcement Learning\nNotes, lectures, and exercises for learning reinforcement learning and how it's used to train language models, from MDPs and policy gradients through RLHF, DPO, and GRPO.\nAs a website: rl.yad.codes has the lectures, exercises, and notes from this repo, plus a Q-learning agent you can watch learn in your browser. The site's code is in rl-study-site.\n<a href=\"\nThis is a personal study repo, not a library. It mixes notes a person wrote (some going back to a 2017 Berkeley course) with a newer lecture series that hasn't been reviewed yet. Every doc under notes/ and reference/ says at the top whether it's hand-written , reviewed , or unreviewed . See AGENTS.md for how the repo is organized and how to work in it, with a coding agent or solo.\nWhat's here\nTrusted, hand-written:\nnotes/cs294-2017/ : personal student notes from CS 294 Deep RL (Berkeley, Spring 2017; Levine, Schulman, Finn). 246 lines of real-time notes from the field being built. Idiosyncratic, opinionated, with the cannon-trajectory aside. Kept as written.\nnotes/sutton-barto-digest/ : short distillation of the four elements of an RL system, from Sutton & Barto.\nTalks, books, courses : the curated"
+    },
+    {
+      "name": "OpenMOSS/DiRL",
+      "url": "https://github.com/OpenMOSS/DiRL",
+      "summary": "A post-training framework for diffusion language models with supervised fine-tuning and reinforcement learning",
+      "stars": 168,
+      "language": "Python",
+      "topics": [
+        "diffusion-language-models",
+        "post-training",
+        "reinforcement-learning",
+        "supervised-fine-tuning"
+      ],
+      "readme_excerpt": "An Efficient Post-Training Framework for Diffusion Language Models\nYing Zhu 1,2,3 , Jiaxin Wan 2 , Xiaoran Liu 1,2,3 , Siyang He 1,2,3 , Qiqi Wang 1,2,3 ,\nXu Guo 1,2 , Tianyi Liang 2,3 , Zengfeng Huang 1,2 , Ziwei He 2,3,† , Xipeng Qiu 1,2,†\n1 Fudan University &nbsp;&nbsp; 2 Shanghai Innovation Institute &nbsp;&nbsp; 3 OpenMoss Team\n† Corresponding authors\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n🌟 TL;DR\nWe introduce DiRL , an open-source training framework for Diffusion Language Models (DLLMs) with SFT and RL stages. Using this framework, we train DiRL-8B-Instruct , achieving state-of-the-art results at the 8B scale on mathematical reasoning benchmarks, even outperforming 32B models on most tasks.\n🌱 HighLights\n🎯 Novel RL Algorithm: We propose DiPO (Discrete Diffusion Policy Optimization) , an RL algorithm that optimizes at the generation step level for DLLMs. It achieves unbiased implementation with complete consistency between optimization objectives and training process, and integrates dynamic sampling from DAPO during rollout to filter out low-quality data.\n🚀 Efficient Training & Inference: We support Accelerate framework for distributed training and Flex-Attention for training"
+    },
+    {
+      "name": "TeamHG-Memex/deep-deep",
+      "url": "https://github.com/TeamHG-Memex/deep-deep",
+      "summary": "Adaptive crawler which uses Reinforcement Learning methods",
+      "stars": 166,
+      "language": "Jupyter Notebook",
+      "topics": [],
+      "readme_excerpt": "Deep-Deep: Adaptive Crawler\n===========================\n.. image::\n:target:\n:alt: Build Status\n.. image::\n:target:\n:alt: Code Coverage\nDeep-Deep is a Scrapy-based crawler which uses Reinforcement Learning methods\nto learn which links to follow.\nIt is called Deep-Deep, but it doesn't use Deep Learning, and it is not only\nfor Deep web. Weird.\nRunning\nIn order to run the spider, you need some seed urls and a relevancy function\nthat will provide reward value for each crawled page. There are some scripts\nin ./scripts with common use-cases:\ncrawl-forms.py learns to find password recovery forms (they are classified\nwith Formasaurus). This is a good benchmark task, because the spider must learn\nto plan several steps ahead (they are often best reachable via login links).\ncrawl-keywords.py starts a crawl where relevance function is determined\nby a keywords file (keywords starting with \"-\" are considered negative).\ncrawl-relevant.py start a crawl where reward is given by a\nclassifier that returns a score with .predict proba method.\nThere is also an extraction spider\ndeepdeep.spiders.extraction.ExtractionSpider that learns to extract unique\nitems from a single domain given an item extractor.\nF"
+    }
+  ]
+}

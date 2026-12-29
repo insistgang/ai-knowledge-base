@@ -1,0 +1,31 @@
+{
+  "id": "github-20261015-nextweb4-tips-prompt-manager",
+  "title": "NextWeb4/tips-prompt-manager: Windows 离线提示词管理器，基于 Tkinter 与 SQLite 本地存储，支持分类、搜索高亮、剪贴板复制、密码",
+  "source": "github-trending",
+  "source_url": "https://github.com/NextWeb4/tips-prompt-manager",
+  "collected_at": "2026-10-15T00:00:00Z",
+  "summary": "Windows 离线提示词管理器，基于 Tkinter 与 SQLite 本地存储，支持分类、搜索高亮、剪贴板复制、密码保护与中英切换，仅用 Python 标准库。",
+  "analysis": {
+    "tech_highlights": [
+      "纯标准库实现，无第三方运行时依赖，Tkinter + SQLite 本地存储",
+      "本地密码保护，同一 Windows 启动会话内免重复验证",
+      "支持提示词分类过滤、标题/正文搜索与匹配高亮",
+      "PyInstaller 打包为 Windows 桌面应用，无需浏览器或网络"
+    ],
+    "relevance_score": 5,
+    "reason": "定位清晰、实现简洁的本地优先桌面小工具，对提示词管理有实用价值，但功能范围有限、仅面向 Windows，技术深度与影响力一般。",
+    "risks": []
+  },
+  "tags": [
+    "prompt-engineering",
+    "desktop-app",
+    "local-first",
+    "sqlite",
+    "tkinter",
+    "python"
+  ],
+  "audience": [
+    "developer"
+  ],
+  "status": "reviewed"
+}

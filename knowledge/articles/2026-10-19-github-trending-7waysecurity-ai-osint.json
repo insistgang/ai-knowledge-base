@@ -1,0 +1,35 @@
+{
+  "id": "github-20261019-7waysecurity-ai-osint",
+  "title": "7WaySecurity/ai_osint: AI OSINT 资源合集，汇集 Google/Shodan/GitHub/Censys dork、Sigma 规则与工",
+  "source": "github-trending",
+  "source_url": "https://github.com/7WaySecurity/ai_osint",
+  "collected_at": "2026-10-19T00:00:00Z",
+  "summary": "AI OSINT 资源合集，汇集 Google/Shodan/GitHub/Censys dork、Sigma 规则与工具，用于发现暴露的 LLM 端点、泄露 API 密钥、向量库与 MCP 服务。",
+  "analysis": {
+    "tech_highlights": [
+      "覆盖 Ollama、vLLM、LM Studio 等暴露 LLM 端点的检索查询",
+      "针对 Qdrant、Weaviate、ChromaDB、Milvus 等向量数据库的暴露面发现",
+      "包含 MCP 供应链攻击与 AI Agent 网关（OpenClaw、MCP 服务器）相关资源",
+      "提供 Sigma 检测规则与威胁情报，兼顾红队侦察与防御检测"
+    ],
+    "relevance_score": 7,
+    "reason": "作为 AI/ML 安全侦察的查询与工具索引，对红队、渗透测试和 bug bounty 有直接参考价值；但本质是资源清单而非可执行框架，实际效果依赖使用者自行验证与维护。",
+    "risks": []
+  },
+  "tags": [
+    "ai-security",
+    "osint",
+    "llm-security",
+    "red-team",
+    "mcp-security",
+    "shodan",
+    "google-dorks"
+  ],
+  "audience": [
+    "security-researcher",
+    "pentester",
+    "bug-bounty-hunter",
+    "developer"
+  ],
+  "status": "reviewed"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "github-20260913-regiayoung-slideformer",
+  "title": "RegiaYoung/SlideFormer: SlideFormer 是面向单 GPU 全参数微调的 PyTorch 异构运行时，通过层滑动执行、GPU/CPU/NV",
+  "source": "github-trending",
+  "source_url": "https://github.com/RegiaYoung/SlideFormer",
+  "collected_at": "2026-09-13T00:00:00Z",
+  "summary": "SlideFormer 是面向单 GPU 全参数微调的 PyTorch 异构运行时，通过层滑动执行、GPU/CPU/NVMe 分层内存管理与异步传输流水线提升吞吐。",
+  "analysis": {
+    "tech_highlights": [
+      "层滑动执行：GPU 仅保留紧凑的活跃层窗口，持久训练状态驻留 CPU 内存",
+      "跨 GPU 显存、CPU RAM 与可选 NVMe 存储的异构内存管理与异步传输/计算流水线",
+      "README 声称相比 offloading 基线吞吐提升 1.40×–6.27×，峰值 GPU 显存最多降低 50%、CPU 内存最多降低 40%",
+      "README 声称支持最大 8× 的 batch size，并可在单张消费级 GPU 上对 100B+ 模型做全参数微调",
+      "提供多 GPU 扩展目录（multi gpu/），并关联 SlideDP 多 GPU 微调研究"
+    ],
+    "relevance_score": 7,
+    "reason": "针对单卡全参数微调显存瓶颈的实用系统方案，异构内存与流水线设计对工程落地有直接参考价值；但性能数字均为项目自述、未经独立验证，且代码成熟度与社区规模未知。",
+    "risks": []
+  },
+  "tags": [
+    "llm-fine-tuning",
+    "cpu-offload",
+    "heterogeneous-computing",
+    "pytorch",
+    "memory-optimization",
+    "nvme"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

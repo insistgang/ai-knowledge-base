@@ -1,0 +1,630 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-07-21T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/DeepRank/deeprank2",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "DeepRank/deeprank2",
+        "url": "https://github.com/DeepRank/deeprank2",
+        "summary": "An open-source deep learning framework for data mining of protein-protein interfaces or single-residue variants. ",
+        "stars": 61,
+        "language": "Python",
+        "topics": [
+          "convolutional-neural-networks",
+          "deep-learning",
+          "graph-neural-networks",
+          "protein-protein-interfaces",
+          "pytorch",
+          "single-residue-variants",
+          "structural-biology"
+        ],
+        "readme_excerpt": "DeepRank2\nBadges\npackage\nOverview\nDeepRank2 is an open-source deep learning (DL) framework for data mining of protein-protein interfaces (PPIs) or single-residue variants (SRVs). This package is an improved and unified version of three previously developed packages: DeepRank, DeepRank-GNN, and DeepRank-Mut.\nAs input, DeepRank2 takes PDB-formatted atomic structures, and map them to graphs, where nodes can represent either residues or atoms, as chosen by the user, and edges represent the interactions between them. DeepRank2 has the option to choose between two types of queries as input for the featurization phase:\nPPIs, for mining interaction patterns within protein-protein complexes, implemented by the ProteinProteinInterfaceQuery class;\nSRVs, for mining mutation phenotypes within protein structures, implemented by the SingleResidueVariantQuery class.\nThe physico-chemical and geometrical features are then computed and assigned to each node and edge. The user can choose which features to generate from several pre-existing options defined in the package, or define custom features modules, as explained in the documentation. The graphs can then be mapped to 3D-grids as well. The generat"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 DeepRank/deeprank2，An open-source deep learning framework for data mining of pr",
+        "tech_highlights": [
+          "Python 项目, 61 stars",
+          "标签: convolutional-neural-networks, deep-learning, graph-neural-networks"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(61 stars)和标签(convolutional-neural-networks, deep-learning, graph-neural-networks)的启发式评分。",
+        "suggested_tags": [
+          "convolutional-neural-networks",
+          "deep-learning",
+          "graph-neural-networks",
+          "protein-protein-interfaces",
+          "pytorch"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/NoteDance/Note",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "NoteDance/Note",
+        "url": "https://github.com/NoteDance/Note",
+        "summary": "Machine learning library, Distributed training, Deep learning, Reinforcement learning, Models, TensorFlow, PyTorch",
+        "stars": 70,
+        "language": "Python",
+        "topics": [
+          "artificial-intelligence",
+          "deep-learning",
+          "deep-reinforcement-learning",
+          "deeplearning",
+          "deepreinforcementlearning",
+          "distributed-training",
+          "dl",
+          "drl",
+          "machine-learning",
+          "machine-learning-library",
+          "machinelearning",
+          "ml",
+          "neural-network",
+          "neuralnetwork",
+          "parallel-training",
+          "pytorch",
+          "reinforcement-learning",
+          "reinforcementlearning",
+          "rl",
+          "tensorflow"
+        ],
+        "readme_excerpt": "Introduction:\nNote is an efficient and flexible machine learning library that allows developers to easily build and train neural networks. It supports deep learning and reinforcement learning, enabling developers to easily perform distributed training.\nInstallation:\nTo use Note, you need to download it from and then unzip it to the site-packages folder of your Python environment.\ndependent packages :\ntensorflow>=2.16.1\npytorch>=2.3.1\ngym<=0.25.2\nmatplotlib>=3.8.4\neinops>=0.8.0\npython requirement :\npython>=3.10\nDeep learning:\nNote.nn.layer package contains many layer modules, you can use them to build neural networks. Note’s layer modules are implemented based on TensorFlow, which means they are compatible with TensorFlow’s API. The layer modules allow you to build neural networks in the style of PyTorch or Keras. You can use the layer modules to build neural networks trained with TensorFlow.\nDocumentation :\nNote.models.tf package contains neural networks implemented with Note’s layer module that can be trained with TensorFlow. You can also consider these models as examples using the Note. The documentation shows how to train, test, find best lr, find best optimizer, save, and resto"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 NoteDance/Note，Machine learning library, Distributed training, Deep learnin",
+        "tech_highlights": [
+          "Python 项目, 70 stars",
+          "标签: artificial-intelligence, deep-learning, deep-reinforcement-learning"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(70 stars)和标签(artificial-intelligence, deep-learning, deep-reinforcement-learning)的启发式评分。",
+        "suggested_tags": [
+          "artificial-intelligence",
+          "deep-learning",
+          "deep-reinforcement-learning",
+          "deeplearning",
+          "deepreinforcementlearning"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/mlr-org/mlr3torch",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "mlr-org/mlr3torch",
+        "url": "https://github.com/mlr-org/mlr3torch",
+        "summary": "Deep learning framework for the mlr3 ecosystem based on torch",
+        "stars": 57,
+        "language": "R",
+        "topics": [
+          "data-science",
+          "deep-learning",
+          "machine-learning",
+          "mlr3",
+          "r",
+          "r-package",
+          "torch"
+        ],
+        "readme_excerpt": "mlr3torch\nPackage website: release \\\ndev\nDeep Learning with torch and mlr3.\n[![Lifecycle:\n[![CRAN\nstatus](\nInstallation\nAfterwards, you also need to run the command below:\nMore information about installing torch can be found\nhere.\nWhat is mlr3torch?\nmlr3torch is a deep learning framework for the\nmlr3 ecosystem built on top of\ntorch . It makes it easy to build, train\nand evaluate deep learning models in a few lines of code, without\nneeding to worry about low-level details. Off-the-shelf learners are\nreadily available, but custom architectures can be defined by connecting\nPipeOpTorch operators in an mlr3pipelines::Graph .\nUsing predefined learners such as a simple multi-layer perceptron (MLP)\nworks just like any other mlr3 Learner .\nBelow, we train this learner on the sonar example task:\nNext, we construct the same architecture using PipeOpTorch objects.\nThe first pipeop – a PipeOpTorchIngress – defines the entry point of\nthe network. All subsequent pipeops define the neural network layers.\nTo turn this into a learner, we configure the loss, optimizer, callbacks\nas well as the training arguments, and convert the resulting Graph via\nas learner torch() .\nTo work with generic tensors, t"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 mlr-org/mlr3torch，Deep learning framework for the mlr3 ecosystem based on torc",
+        "tech_highlights": [
+          "R 项目, 57 stars",
+          "标签: data-science, deep-learning, machine-learning"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(57 stars)和标签(data-science, deep-learning, machine-learning)的启发式评分。",
+        "suggested_tags": [
+          "data-science",
+          "deep-learning",
+          "machine-learning",
+          "mlr3",
+          "r"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/Azure/taugrid",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "Azure/taugrid",
+        "url": "https://github.com/Azure/taugrid",
+        "summary": "Cloud-native AI infrastructure for teams to run, schedule, and monitor AI workloads on GPU-enabled Kubernetes clusters, from data preparation to distributed training, fine-tuning, and inference.",
+        "stars": 63,
+        "language": "Go",
+        "topics": [],
+        "readme_excerpt": "Cloud-native AI infrastructure for GPU workloads on Kubernetes\nTauGrid runs GPU workloads on Kubernetes, including data preparation, distributed training, fine-tuning, and inference.\nIt combines the tau CLI , workload queueing and admission with Kueue , Ray cluster orchestration with KubeRay , node-level GPU health monitoring , and cluster and workload observability . Platform teams install this stack instead of assembling each component separately. Researchers use the CLI to submit and manage workloads without configuring Kubernetes directly.\nFeatures\nCapability Description\ntau CLI Submit, monitor, and manage AI workloads from your terminal or CI pipeline\nWorkload Queueing Fair-share scheduling, quota management, and priority-based admission via Kueue\nRay Orchestration Managed Ray clusters for distributed training and inference via KubeRay\nGPU Health Monitoring Node-level diagnostics, automated drain on hardware faults, and fleet health visibility\nObservability Integrated metrics, logs, and dashboards for clusters, GPUs, and workloads\nArchitecture\nTauGrid is built on open Kubernetes-native components:\nGetting Started\nPrerequisites\nA Kubernetes cluster (1.30+) with GPU nodes\nkubect"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 Azure/taugrid，Cloud-native AI infrastructure for teams to run, schedule, a",
+        "tech_highlights": [
+          "Go 项目, 63 stars"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(63 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/DLS5-Omics/CellNavi",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "DLS5-Omics/CellNavi",
+        "url": "https://github.com/DLS5-Omics/CellNavi",
+        "summary": "CellNavi is a deep learning framework designed to predict genes driving cellular transitions.",
+        "stars": 57,
+        "language": "Python",
+        "topics": [
+          "bioinformatics",
+          "computational-biology",
+          "deep-learning",
+          "driver-gene-prediction",
+          "single-cell",
+          "single-cell-rna-seq"
+        ],
+        "readme_excerpt": "CellNavi\nCellNavi is a deep learning framework designed to predict genes driving cellular transitions. It is trained on large-scale, high-dimensional single-cell transcriptomic data, along with prior causal gene graphs that reveal the underlying structure of cell states. By projecting cellular data onto this biologically meaningful space with reduced dimensionality and enhanced biological relevance, CellNavi provides a universal framework that generalizes across diverse cellular contexts, with diverse applications including:\nidentifying CRISPR target\npredicting mastergit regulator\ndiscovering disease driver\nelucidating drug MoA\nInstallation\nCellNavi requires NVIDIA GPUs for training and inference, and it has been tested successfully on common models such as V100 and A100. The environment for CellNavi requires Python version 3.12 or higher and CUDA version 12.1 or higher.\n1. Create a new conda environment (Highly recommend!)\n2. Clone the repo\n3. Install the python package 'cellnavi'\nTutorials\nUsing subsets of the training and testing datasets in the T cell differentiation setting as a toy dataset example, we provide all the data needed to run the tutorials. The specific descriptions"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 DLS5-Omics/CellNavi，CellNavi is a deep learning framework designed to predict ge",
+        "tech_highlights": [
+          "Python 项目, 57 stars",
+          "标签: bioinformatics, computational-biology, deep-learning"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(57 stars)和标签(bioinformatics, computational-biology, deep-learning)的启发式评分。",
+        "suggested_tags": [
+          "bioinformatics",
+          "computational-biology",
+          "deep-learning",
+          "driver-gene-prediction",
+          "single-cell"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/DeepRank/deeprank2",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/NoteDance/Note",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/mlr-org/mlr3torch",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/Azure/taugrid",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/DLS5-Omics/CellNavi",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 5,
+        "passed_count": 0
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-07-21.json",
+    "knowledge/articles/2026-07-21-github-trending-deeprank-deeprank2.json",
+    "knowledge/articles/2026-07-21-github-trending-notedance-note.json",
+    "knowledge/articles/2026-07-21-github-trending-mlr-org-mlr3torch.json",
+    "knowledge/articles/2026-07-21-github-trending-azure-taugrid.json",
+    "knowledge/articles/2026-07-21-github-trending-dls5-omics-cellnavi.json",
+    "knowledge/metrics/cost-2026-07-21.json"
+  ],
+  "flagged_at": "2026-12-28T17:05:05Z",
+  "iteration": 1,
+  "analyses_count": 5,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 DeepRank/deeprank2，An open-source deep learning framework for data mining of pr",
+      "tech_highlights": [
+        "Python 项目, 61 stars",
+        "标签: convolutional-neural-networks, deep-learning, graph-neural-networks"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(61 stars)和标签(convolutional-neural-networks, deep-learning, graph-neural-networks)的启发式评分。",
+      "suggested_tags": [
+        "convolutional-neural-networks",
+        "deep-learning",
+        "graph-neural-networks",
+        "protein-protein-interfaces",
+        "pytorch"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 NoteDance/Note，Machine learning library, Distributed training, Deep learnin",
+      "tech_highlights": [
+        "Python 项目, 70 stars",
+        "标签: artificial-intelligence, deep-learning, deep-reinforcement-learning"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(70 stars)和标签(artificial-intelligence, deep-learning, deep-reinforcement-learning)的启发式评分。",
+      "suggested_tags": [
+        "artificial-intelligence",
+        "deep-learning",
+        "deep-reinforcement-learning",
+        "deeplearning",
+        "deepreinforcementlearning"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 mlr-org/mlr3torch，Deep learning framework for the mlr3 ecosystem based on torc",
+      "tech_highlights": [
+        "R 项目, 57 stars",
+        "标签: data-science, deep-learning, machine-learning"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(57 stars)和标签(data-science, deep-learning, machine-learning)的启发式评分。",
+      "suggested_tags": [
+        "data-science",
+        "deep-learning",
+        "machine-learning",
+        "mlr3",
+        "r"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 Azure/taugrid，Cloud-native AI infrastructure for teams to run, schedule, a",
+      "tech_highlights": [
+        "Go 项目, 63 stars"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(63 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 DLS5-Omics/CellNavi，CellNavi is a deep learning framework designed to predict ge",
+      "tech_highlights": [
+        "Python 项目, 57 stars",
+        "标签: bioinformatics, computational-biology, deep-learning"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(57 stars)和标签(bioinformatics, computational-biology, deep-learning)的启发式评分。",
+      "suggested_tags": [
+        "bioinformatics",
+        "computational-biology",
+        "deep-learning",
+        "driver-gene-prediction",
+        "single-cell"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/DeepRank/deeprank2",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/NoteDance/Note",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/mlr-org/mlr3torch",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/Azure/taugrid",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/DLS5-Omics/CellNavi",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 0,
+      "total_count": 5,
+      "passed_count": 0
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,31 @@
+{
+  "id": "github-20261007-alaeddinemessadi-opencode-mcp",
+  "title": "AlaeddineMessadi/opencode-mcp: TypeScript 编写的 MCP 服务器，将 Claude、Cursor 等 MCP 客户端接入 OpenCode ",
+  "source": "github-trending",
+  "source_url": "https://github.com/AlaeddineMessadi/opencode-mcp",
+  "collected_at": "2026-10-07T00:00:00Z",
+  "summary": "TypeScript 编写的 MCP 服务器，将 Claude、Cursor 等 MCP 客户端接入 OpenCode 2.x 无头 API，提供 70 个工具、10 个资源和 5 个提示词，用于委派编码任务。",
+  "analysis": {
+    "tech_highlights": [
+      "通过 MCP 协议桥接 OpenCode 无头 API，支持 Claude Desktop、Claude Code、Cursor、Windsurf 等客户端",
+      "提供 70 个工具、10 个资源、5 个提示词，覆盖提问、实现功能、后台任务监控、权限响应和代码审查",
+      "支持 npx 快速启动，需 Node.js 22+ 和 OpenCode 2.x，并强制 HTTP Basic 认证"
+    ],
+    "relevance_score": 7,
+    "reason": "对使用 MCP 客户端并希望将编码任务委派给 OpenCode 的开发者有直接帮助，工具覆盖较全；但依赖特定 OpenCode 2.x 版本，适用面相对有限。",
+    "risks": []
+  },
+  "tags": [
+    "mcp",
+    "mcp-server",
+    "opencode",
+    "ai-coding",
+    "typescript",
+    "claude",
+    "cursor"
+  ],
+  "audience": [
+    "developer"
+  ],
+  "status": "reviewed"
+}

@@ -50,6 +50,62 @@
         "architecture",
         "language-model"
       ]
+    },
+    {
+      "name": "dllm-reasoning/d1",
+      "url": "https://github.com/dllm-reasoning/d1",
+      "summary": "Official Implementation for the paper \"d1: Scaling Reasoning in Diffusion Large Language Models via Reinforcement Learning\"",
+      "stars": 463,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "d1: Scaling Reasoning in Diffusion Large Language Models via Reinforcement Learning\nA two-stage approach combining masked SFT with diffu -GRPO—a novel policy gradient method based on GRPO that features efficient log probability estimation designed for masked dLLMs—to scale reasoning capabilities in pre-trained diffusion Large Language Models\n🔄Updates:\n05-04-2025: We released the diffu-GRPO and eval code.\n04-11-2025: We released our paper and project page. Additionally, the SFT code was open-sourced.\nEnvironment Setup\nTo setup the environment, run;\nSFT\nWe open-source our code to perform completion-only masked SFT for dLLMs. We implement the algorithm proposed in LLaDA, and also provide it below for completeness.\nThe framework follows a similar interface to 🤗 Transformers. dLLMTrainer subclasses Trainer and overrides the loss computation to implement the diffusion loss. dLLMDataCollator extends DefaultDataCollator by incorporating a forward noising process applied to each training batch. Additionally, we provide a custom torch dataset, dLLMSFTDataset , tailored for completion-only SFT of dLLMs.\nTo preprocess and tokenize your dataset, you will need to modify preprocess dataset . Pres"
+    },
+    {
+      "name": "weijiawu/Awesome-RL-for-Multimodal-Foundation-Models",
+      "url": "https://github.com/weijiawu/Awesome-RL-for-Multimodal-Foundation-Models",
+      "summary": "📖 This is a repository for organizing papers, codes and other resources related to Visual Reinforcement Learning.",
+      "stars": 458,
+      "language": "unknown",
+      "topics": [],
+      "readme_excerpt": "Awesome-RL-for-Multimodal-Foundation-Models\nThis repository accompanies our survey paper:\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n🔔 News\n[2026-01-28] To better define the scope of the claim, we have renamed the title to \"Reinforcement Learning for Multimodal Foundation Models: A Survey\".\n[2025-08-13] We have released \"Reinforcement Learning for Large Model: A Survey\", the first comprehensive survey dedicated to the emerging paradigm of \"RL for Large Model\".\n[2025-08-13] We reorganized the repository and aligned the classifications in the survey.\n[2025-06-08] We created this repository to maintain a paper list on Awesome-Visual-Reinforcement-Learning. Everyone is welcome to push and update related work!\n:thinking: What is Reinforcement Learning of Multimodal Foundation Models?\nReinforcement Learning for Multimodal Foundation Models enables agents to learn decision-making policies directly from visual observations (e.g., images or videos), rather than structured state inputs.\nIt lies at the intersection of reinforcement learning and computer vision, with applications in robotics, embodied AI, games, and interactive environments.\n📌 Project Description\nAwesome-Visual-Reinforcement-Lear"
+    },
+    {
+      "name": "zfw1226/gym-unrealcv",
+      "url": "https://github.com/zfw1226/gym-unrealcv",
+      "summary": "Unreal environments for reinforcement learning",
+      "stars": 456,
+      "language": "Python",
+      "topics": [
+        "gym",
+        "reinforcement-learning",
+        "unreal-engine",
+        "unrealcv",
+        "visual-reinforcement-learning"
+      ],
+      "readme_excerpt": "Gym-UnrealCV: Realistic virtual worlds for visual reinforcement learning\n===\n🚀 Attention: We highly recommend taking a look at UnrealZoo , which offers a comprehensive collection of environments and new features for Embodied AI research.\nIntroduction\nThis project integrates Unreal Engine with OpenAI Gym for visual reinforcement learning based on UnrealCV.\nIn this project, you can run (Multi-Agent) Reinforcement Learning algorithms in various realistic UE4 environments easily without any knowledge of Unreal Engine and UnrealCV.\nA number of environments have been released for robotic vision tasks, including Active object tracking , Searching for objects , and Robot arm control .\nTracking in UrbanCity with distractors\nTracking in Garden\nTracking in SnowForest\nTracking in Garage with distractors\nSearching in RealisticRoom\nRobot Arm Control\nThe framework of this project is shown below:\nUnrealCV is the basic bridge between Unreal Engine and OpenAI Gym .\nOpenAI Gym is a toolkit for developing an RL algorithm, compatible with most numerical computation libraries, such as TensorFlow or PyTorch.\nInstallation\nDependencies\nUnrealCV\nGym\nCV2\nMatplotlib\nNumpy\nDocker(Optional)\nNvidia-Docker(Option"
+    },
+    {
+      "name": "ypwang61/One-Shot-RLVR",
+      "url": "https://github.com/ypwang61/One-Shot-RLVR",
+      "summary": "[NeurIPS 2025] Reinforcement Learning for Reasoning in Large Language Models with One Training Example",
+      "stars": 456,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Reinforcement Learning for Reasoning in Large Language Models with One Training Example\nYiping Wang, Qing Yang, Zhiyuan Zeng, Liliang Ren, Lucas Liu, Baolin Peng, Hao Cheng, Xuehai He, Kuan Wang, Jianfeng Gao, Weizhu Chen, Shuohang Wang , Simon Shaolei Du , Yelong Shen\nUpdates\n18/09/2025: 🎉🎉 One-Shot-RLVR is accepted by NeurIPS 2025!\n18/06/2025: We update the evaluation results on DeepSeek-R1-Distill-Qwen-1.5B (see details below) on different context length (8k, 32k) and show consistent improvement from few-shot RLVR. Note: A summary replying the confusion regarding the evaluation of our DeepSeek-R1-Distill-Qwen-1.5B is available here . Also see our results with 32k length below.\n17/05/2025: We release our checkpoints and dataset in huggingface.\n30/04/2025: 🎉 We release our paper, code, and wandb records. See the summarization of our work at X(twitter).\nSetup\nImportant Note : The environment setup here may be outdated. If you encounter issues that are difficult to resolve, you may want to check the updated installation of verl. In general, if you can run RLVR with the full dataset normally, then you should be able to run one-shot RLVR by simply replacing the dataset with ours. For"
+    },
+    {
+      "name": "jiangxinke/Harness-RL",
+      "url": "https://github.com/jiangxinke/Harness-RL",
+      "summary": "Agentic RAG R1 Framework via Reinforcement Learning",
+      "stars": 453,
+      "language": "Python",
+      "topics": [
+        "agentic",
+        "grpo",
+        "harness",
+        "rl"
+      ],
+      "readme_excerpt": "Harness-RL\nBlack-Box Reinforcement Learning with Action-Args Decoupling for Central-Agent Multi-Agent Harnesses\nOfficial implementation of Harness-RL , accepted at PCC 2026.\nHarness-RL trains language-model agents inside a central-agent multi-agent\nharness without flattening the execution into a single token sequence. It\nconstructs black-box trajectories from interface calls and session prefix trees,\nthen applies Conflict-Aware Policy Optimization (CAPO) to route gradients\nfrom action tokens and argument tokens to their corresponding parameter\nsubspaces.\nThe implementation supports central-only training and joint multi-agent\ntraining. StackPlanner provides the production agent harness, while slime\nprovides distributed rollout, SGLang serving, Megatron training, checkpointing,\nand weight synchronization.\nRepository layout\nThe generic training entry forwards native arguments\nto the existing slime trainers through train harness.py . Harnesses use the same\noptional generation and reward hooks; selecting StackPlanner is explicit.\nRollout queue correctness and the distinction between batch prefetch, continuous\nin-flight episodes, and token-prefix partial rollout are documented in\nPartial"
     }
   ]
 }

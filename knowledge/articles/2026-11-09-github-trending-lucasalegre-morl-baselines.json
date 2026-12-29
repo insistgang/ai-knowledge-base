@@ -1,0 +1,31 @@
+{
+  "id": "github-20261109-lucasalegre-morl-baselines",
+  "title": "LucasAlegre/morl-baselines: 基于 PyTorch 的多目标强化学习算法库，遵循 MO-Gymnasium API，提供 SER/ESR 准则下的单策",
+  "source": "github-trending",
+  "source_url": "https://github.com/LucasAlegre/morl-baselines",
+  "collected_at": "2026-11-09T00:00:00Z",
+  "summary": "基于 PyTorch 的多目标强化学习算法库，遵循 MO-Gymnasium API，提供 SER/ESR 准则下的单策略与多策略算法实现及测试。",
+  "analysis": {
+    "tech_highlights": [
+      "覆盖 SER 与 ESR 准则下的单策略和多策略 MORL 算法",
+      "严格遵循 MO-Gymnasium API，环境以 numpy 数组返回奖励",
+      "提供 Pareto 剪枝、经验缓冲区等工具函数",
+      "自动测试、pre-commit 代码检查与 Weights & Biases 性能报告"
+    ],
+    "relevance_score": 7,
+    "reason": "面向多目标强化学习研究与开发，提供可复现的算法实现、统一接口和基准测试，对相关方向有直接帮助；但属于细分领域，影响范围有限。",
+    "risks": []
+  },
+  "tags": [
+    "multi-objective-rl",
+    "reinforcement-learning",
+    "pytorch",
+    "mo-gymnasium",
+    "rl-algorithms"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "draft"
+}

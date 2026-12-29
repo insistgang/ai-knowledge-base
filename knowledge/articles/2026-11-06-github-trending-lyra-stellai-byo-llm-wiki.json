@@ -1,0 +1,35 @@
+{
+  "id": "github-20261106-lyra-stellai-byo-llm-wiki",
+  "title": "Lyra-stellAI/BYO-LLM-WIKI: 本地优先的 LLM 原生个人知识库：Flask 应用集成上下文 RAG、分层知识图谱、跨会话记忆与带人工审核的技能生成。",
+  "source": "github-trending",
+  "source_url": "https://github.com/Lyra-stellAI/BYO-LLM-WIKI",
+  "collected_at": "2026-11-06T00:00:00Z",
+  "summary": "本地优先的 LLM 原生个人知识库：Flask 应用集成上下文 RAG、分层知识图谱、跨会话记忆与带人工审核的技能生成。",
+  "analysis": {
+    "tech_highlights": [
+      "上下文检索 RAG：双层 HNSW 索引（章节摘要+分块），支持 LLM 重排与 MMR 多文档召回，答案带引用",
+      "Agentic 知识图谱：deepagents 代理抽取实体与类型化关系、去重规范化、嵌套主题并生成综合页面",
+      "跨会话记忆：回答前召回、回答后写回观察/反馈/纠正，可覆盖过时笔记",
+      "本地优先架构：JSON/SQLite 存储于 data/，云端可选；单一 Flask 应用同时提供 Web UI、JSON API 与 CLI",
+      "基于选定上下文自动生成技能，由 Claude 子代理 + CodeAct 流水线驱动并受人工审核门控"
+    ],
+    "relevance_score": 7,
+    "reason": "对构建个人/团队 LLM 知识库与 RAG 系统有直接参考价值，架构完整且本地优先、可自托管；但属应用型项目，创新点多为已有技术（HNSW、上下文检索、deepagents）的组合，且技能生成等高级特性依赖 Claude 与人工审核，通用性与成熟度尚待验证。",
+    "risks": []
+  },
+  "tags": [
+    "rag",
+    "knowledge-graph",
+    "llm-agents",
+    "local-first",
+    "memory",
+    "python",
+    "flask",
+    "mcp"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

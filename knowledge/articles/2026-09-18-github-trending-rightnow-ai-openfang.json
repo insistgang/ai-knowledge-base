@@ -1,0 +1,30 @@
+{
+  "id": "github-20260918-rightnow-ai-openfang",
+  "title": "RightNow-AI/openfang: OpenFang 是用 Rust 从零构建的开源 Agent 操作系统，单二进制部署，支持自主定时运行的智能体。",
+  "source": "github-trending",
+  "source_url": "https://github.com/RightNow-AI/openfang",
+  "collected_at": "2026-09-18T00:00:00Z",
+  "summary": "OpenFang 是用 Rust 从零构建的开源 Agent 操作系统，单二进制部署，支持自主定时运行的智能体。",
+  "analysis": {
+    "tech_highlights": [
+      "Rust 实现，约 137K 行代码、14 个 crate、1767+ 测试，编译为单个 32MB 二进制",
+      "定位为 Agent OS 而非聊天框架，支持按计划 24/7 自主运行、知识图谱构建与监控",
+      "涉及 MCP 与多智能体相关主题，宣称零 clippy 警告"
+    ],
+    "relevance_score": 7,
+    "reason": "Rust 单二进制 Agent OS 的工程规模与自主运行设计对开发者有直接参考价值，但项目仍处 pre-1.0、存在破坏性变更，且 README 中的性能与成熟度声明无法独立核实。",
+    "risks": []
+  },
+  "tags": [
+    "rust",
+    "ai-agents",
+    "agent-os",
+    "mcp",
+    "llm"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

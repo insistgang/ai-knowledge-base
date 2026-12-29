@@ -1,0 +1,32 @@
+{
+  "id": "github-20261008-stackql-stackql",
+  "title": "stackql/stackql: StackQL 是 Go 编写的统一 SQL 框架，用于查询、配置和操作云、SaaS、API 及 MCP 资源，面向人类",
+  "source": "github-trending",
+  "source_url": "https://github.com/stackql/stackql",
+  "collected_at": "2026-10-08T00:00:00Z",
+  "summary": "StackQL 是 Go 编写的统一 SQL 框架，用于查询、配置和操作云、SaaS、API 及 MCP 资源，面向人类与 AI 代理。",
+  "analysis": {
+    "tech_highlights": [
+      "以 SQL 作为云资源与 API 的统一查询和操作接口",
+      "支持 Model Context Protocol (MCP)，可作为 AI 代理工具接入",
+      "覆盖云配置、资产管理与基础设施即代码等场景",
+      "提供 Docker、Jupyter 及 GitHub Actions 等集成方式（据 README 链接）"
+    ],
+    "relevance_score": 7,
+    "reason": "项目将 SQL 与 MCP 结合，为云资源管理和 AI 代理工具调用提供统一接口，对开发者和运维有直接帮助；但实际成熟度与生态采用情况需进一步核实。",
+    "risks": []
+  },
+  "tags": [
+    "sql",
+    "cloud-automation",
+    "mcp",
+    "ai-agents",
+    "go"
+  ],
+  "audience": [
+    "developer",
+    "devops",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

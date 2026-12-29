@@ -1,0 +1,34 @@
+{
+  "id": "github-20260510-keith2018-tinytorch",
+  "title": "keith2018/TinyTorch: TinyTorch 是用纯 C++17 从零实现的轻量深度学习训练框架，提供 PyTorch 风格 API，支持 CPU",
+  "source": "github-trending",
+  "source_url": "https://github.com/keith2018/TinyTorch",
+  "collected_at": "2026-05-10T00:00:00Z",
+  "summary": "TinyTorch 是用纯 C++17 从零实现的轻量深度学习训练框架，提供 PyTorch 风格 API，支持 CPU/CUDA、混合精度、NCCL 分布式训练及 LLaMA/Qwen/Mistral 推理。",
+  "analysis": {
+    "tech_highlights": [
+      "纯 C++17 实现，不依赖外部深度学习库，采用动态计算图实现自动微分",
+      "提供 PyTorch 风格 API（Tensor、nn.Module、Optimizer、DataLoader）",
+      "支持 CPU（BLAS 加速）与 CUDA GPU，并支持 FP16/FP32/BF16 混合精度",
+      "通过 NCCL 支持多机多卡分布式训练与推理",
+      "内置 TinyGPT，支持 LLaMA/Qwen/Mistral 模型推理"
+    ],
+    "relevance_score": 7,
+    "reason": "项目覆盖自动微分、混合精度、分布式训练和 LLM 推理等核心能力，对学习深度学习框架内部实现和 C++ 工程实践有直接帮助；但作为个人从零实现的项目，成熟度、性能与生态支持尚不确定，因此未给更高分。",
+    "risks": []
+  },
+  "tags": [
+    "deep-learning",
+    "cpp",
+    "autograd",
+    "cuda",
+    "distributed-training",
+    "llm-inference"
+  ],
+  "audience": [
+    "developer",
+    "researcher",
+    "student"
+  ],
+  "status": "draft"
+}

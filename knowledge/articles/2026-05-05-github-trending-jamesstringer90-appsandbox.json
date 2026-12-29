@@ -1,0 +1,32 @@
+{
+  "id": "github-20260505-jamesstringer90-appsandbox",
+  "title": "jamesstringer90/appsandbox: App Sandbox 为 AI 代理提供本地 GPU 加速虚拟机，可在 Windows 11 Home 和 Apple",
+  "source": "github-trending",
+  "source_url": "https://github.com/jamesstringer90/appsandbox",
+  "collected_at": "2026-05-05T00:00:00Z",
+  "summary": "App Sandbox 为 AI 代理提供本地 GPU 加速虚拟机，可在 Windows 11 Home 和 Apple Silicon Mac 上运行，支持 DirectX 12、Vulkan 和 DLSS，并通过 MCP 连接 Codex 与 Claude Code。",
+  "analysis": {
+    "tech_highlights": [
+      "在 Windows 11 Home 上通过 Virtual Machine Platform 运行 GPU 加速虚拟机，无需 Pro 升级或独立 GPU 直通",
+      "支持 DirectX 12、Vulkan 与 DLSS，可在兼容 NVIDIA RTX 硬件上运行游戏",
+      "通过 MCP 将 Codex CLI 或 Claude Code 连接到虚拟机，实现后台计算机使用而不占用鼠标键盘",
+      "支持 Windows、Ubuntu 和 macOS 虚拟机并行运行，Mac 上最多支持两个 macOS 虚拟机"
+    ],
+    "relevance_score": 7,
+    "reason": "项目直接服务于 AI 代理的本地沙箱与计算机使用场景，GPU 虚拟化和 MCP 集成对开发与测试有实际帮助；但项目较新，成熟度与社区验证情况尚不明确。",
+    "risks": []
+  },
+  "tags": [
+    "ai-agents",
+    "virtualization",
+    "gpu-virtualization",
+    "mcp",
+    "sandbox",
+    "computer-use"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

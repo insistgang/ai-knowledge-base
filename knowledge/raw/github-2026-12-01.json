@@ -1,0 +1,209 @@
+{
+  "source": "github",
+  "collected_at": "2026-12-01T00:00:00Z",
+  "items": [
+    {
+      "name": "badlogic/pi-roam-computer-use",
+      "url": "https://github.com/badlogic/pi-roam-computer-use",
+      "summary": "Computer use and remote desktop for Pi Roam: agents work in the apps of a Mac or Windows PC in the background, people see and control its screen from a browser or a phone",
+      "stars": 103,
+      "language": "TypeScript",
+      "topics": [
+        "computer-use",
+        "macos",
+        "pi-roam-plugin",
+        "remote-desktop",
+        "windows"
+      ],
+      "readme_excerpt": "Computer use\nFilmed on Windows 11 at real speed. The words are scripted; the letters in Notepad and the presses in Calculator are made by this plugin's driver.\nAn experiment: it works for its author, may break with any update of macOS or Windows, and lives on GitHub only. The Windows\nhalf is younger than the Mac's and was tried on one virtual PC.\nTwo things for a Mac or a Windows PC that is one of your Pi's machines (more on Windows):\nAgents work with its apps in the background. They read a window, press its buttons, type into its fields and take\npictures of it. The pointer stays where it is, nothing comes to the front, and you go on working in your own app.\nRemote desktop: you see and control its screen from your Pi , in a browser on a desktop or a phone, as sharp video.\nBefore you install it\nBoth follow the rules of Pi's terminals. Whoever has a shell on a computer already has this power there, so there is no\nright of its own to give:\nEveryone who may use a computer in a session can see and control its whole screen there. Whoever may only read the\nsession sees it while one of them has it open.\nEvery agent has the tools from the start , on the computers it may work on. They are a"
+    },
+    {
+      "name": "viniciusf-dev/nebulla",
+      "url": "https://github.com/viniciusf-dev/nebulla",
+      "summary": "A lightweight, high-performance text embedding model implemented in Rust.",
+      "stars": 78,
+      "language": "Rust",
+      "topics": [],
+      "readme_excerpt": "[![][version]](\n[![][license]](\n[![][stars]](\n[![][commit]](\nA lightweight, high-performance text embedding model implemented in Rust.\nNebulla is designed to efficiently convert text into numerical vector representations (embeddings) with a simple, modular architecture. Built in Rust for speed and safety, it provides a clean API to integrate into your own projects or use as a standalone command-line utility.\nTable of Contents\nOverview\nFeatures\nHow It Works\nTraining Process\nEmbedding Computation\nSimilarity Comparisons\nVector Operations\nArchitecture and Code Structure\nPreprocessing\nVocabulary Management\nEmbedding Computation\nModel Core and Configuration\nProjection Layer\nFacade Pattern\nInstallation\nUsage\nLibrary Usage\nCommand-Line Interface (CLI)\nDataset\nAdvanced Features\nNearest Neighbors Search\nVector Analogies\nRecall Evaluation\nBM-25 Weighting\nEmbedding Operations\nPerformance Benchmarking\nEvaluation\nExamples\nContributing\nLicense\nAcknowledgments\nOverview\nNebulla is built to efficiently transform raw text into numerical embeddings. The process includes:\n1. Preprocessing – Normalizing and tokenizing input text.\n2. Vocabulary Mapping – Converting tokens into numerical indices.\n3. Embed"
+    },
+    {
+      "name": "inclusionAI/Agent-Venus",
+      "url": "https://github.com/inclusionAI/Agent-Venus",
+      "summary": "Agent-Venus is a family of efficient, intrinsically safe multimodal MoE agents supporting tool use, skill following, terminal coding, file operations, browser use, agentic search, and computer use.",
+      "stars": 103,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "agentic-search",
+        "base-model",
+        "browser-use",
+        "computer-use",
+        "deep-research",
+        "file-operations",
+        "general-agent",
+        "skill-agent",
+        "terminal-coding",
+        "tool-use"
+      ],
+      "readme_excerpt": "Agent-Venus\nAdvancing the Capability–Safety Frontier in Efficient Agentic Intelligence\nVenus Team, Ant Group\nEnglish · 简体中文\n🤗 Hugging Face <a href=\" · <a href=\"\n·\n·\n📊 Full Results ·\n🧪 Codebook ·\nApache 2.0\nModels ·\nQuick Start ·\nCUA Skill ·\nInference ·\nSafety ·\nTraining ·\nEvaluation ·\nReproduction ·\nCitation\n📣 News\n2026-12-28 · Watch the voice control demo with LLaDA3.0-Live and Agent-Venus-35BA3B.\n2026-12-25 · The CUA Skill now includes desktop tool checks and a macOS click demo.\n🌟 Meet Agent-Venus\nAgent-Venus is a family of multimodal mixture-of-experts (MoE) agents for working with tools, files, browsers and desktop applications. We train the models to complete tasks efficiently while respecting the scope of a user's request.\nAgent-Venus-125BA6B ranks first outright on 17 of 20 capability benchmarks and shares first place with Agent-Venus-35BA3B on Skill-Use (76.3%). The 35B model outperforms Qwen4-35B-A3B on 19 benchmarks and ties it on WebArena-Verified.\nAcross 10 behavioral safety benchmarks, 125BA6B scored 85.6 and 35BA3B scored 81.6 . Both exceeded the highest baseline score of 80.5.\nThe figure shows eight capability benchmarks. Behavioral safety is the unweighted mean of t"
+    },
+    {
+      "name": "lakutata/lakutata",
+      "url": "https://github.com/lakutata/lakutata",
+      "summary": "An IoC application framework for Node.js and TypeScript: one programming model for web services, CLI tools, desktop (Electron, NW.js), mobile (React Native) and embedded applications.",
+      "stars": 78,
+      "language": "TypeScript",
+      "topics": [
+        "bun",
+        "cli",
+        "decorators",
+        "dependency-injection",
+        "desktop-app",
+        "electron",
+        "express",
+        "fastify",
+        "framework",
+        "grpc",
+        "harmonyos",
+        "ioc",
+        "mcp",
+        "microservices",
+        "nats",
+        "nodejs",
+        "nwjs",
+        "react-native",
+        "typeorm",
+        "typescript"
+      ],
+      "readme_excerpt": "Lakutata\nAn IoC application framework for Node.js and TypeScript\nWebsite · Getting started ·\nExamples · API reference · 中文\nLakutata provides web services, command-line tools, embedded devices, and desktop (Electron, NW.js) and mobile (React\nNative for Android, iOS and HarmonyOS) applications with one programming model. An application is a tree of objects\n(components, providers, controllers) that a container creates; DTOs validate object options and action input; and\ntransports expose the controllers over HTTP (Express, Fastify), the command line (Commander), service calls (HTTP,\nSocket.IO, JSON-RPC 2.0, gRPC, NATS, Electron IPC, NW.js, React Native), MCP, D-Bus, schedules and message queues. One\ncontroller method can serve several of them at the same time.\nQuick start\nLakutata requires Node.js 18.10 or later ( >=18.10.0 ). The lakutata create templates provide a web service, a\ncommand-line tool, an HTTP API with a React, Vue, Next.js or Nuxt interface, an Electron or NW.js desktop application,\nor a React Native mobile application for Android, iOS and HarmonyOS. An application written manually looks like this:\nPackages\nlakutata is the framework: it re-exports most of the packages be"
+    },
+    {
+      "name": "xlyu0106/CUA-Master",
+      "url": "https://github.com/xlyu0106/CUA-Master",
+      "summary": "CUA-Master: Scaling Computer-use Agents through Open-World Recursive Improvements",
+      "stars": 103,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "CUAMaster\nOfficial codebase for CUAMaster: Scaling Computer-Use Agents through Open-World Recursive Improvement .\nInstallation\nOverview\n1. Corpus harvesting — cuamaster.seeding.harvesting retrieves instructional videos with taxonomy-driven compositional queries ( configs/seeding/taxonomy.yaml , 8 domains / 36 subdomains / 650+ apps), then deduplicates and filters them.\n2. Suitability scoring — cuamaster.seeding.scoring transcribes audio and scores CUA suitability with an annotator model ( prompts/video suitability scoring.txt ).\n3. Seed task mining & dual-path reconstruction — cuamaster.seeding.reconstruction segments tasks and reconstructs trajectories by intersecting semantic triggers (transcript clauses) with visual triggers (frame-change detection) into a boundary lattice, then rechecks, annotates, and verifies them.\n4. Primitive extraction & task synthesis — cuamaster.propagation abstracts seed tasks into reusable ability primitives and composes them into verifiable tasks under explicit complexity control (K primitives, N applications).\n5. Resilient trajectory collection — cuamaster.collection rolls out tasks in sandboxed environments with feedback-guided snapshot-rollback ret"
+    },
+    {
+      "name": "alexshtf/torchcurves",
+      "url": "https://github.com/alexshtf/torchcurves",
+      "summary": "Parametric differentiable curves with PyTorch for continuous embeddings, shape-restricted models, or KANs",
+      "stars": 76,
+      "language": "Python",
+      "topics": [
+        "b-spline",
+        "b-splines",
+        "bspline",
+        "curve-fitting",
+        "deep-learning",
+        "embeddings",
+        "interpolation",
+        "kan",
+        "kolmogorov-arnold-networks",
+        "legendre-polynomials",
+        "machine-learning",
+        "parametric-curves",
+        "python",
+        "pytorch",
+        "spline"
+      ],
+      "readme_excerpt": "<source media=\"(prefers-color-scheme: dark)\" srcset=\"\n<source media=\"(prefers-color-scheme: light)\" srcset=\"\nA PyTorch library for vectorized and differentiable parametric curves with learnable coefficients. Give each numerical feature its own curve, and a single call of the form Y = curves(X) turns every scalar in the batch into a point on its feature’s curve.\nThe essence of torchcurves\n<source media=\"(prefers-color-scheme: dark)\" srcset=\"\n<source media=\"(prefers-color-scheme: light)\" srcset=\"\nWe support curves parametrized by the B-Spline and Legendre bases, with various modifications to support unbounded domains.\nLearn\nA simple \"hello world\" example: evaluate three two-dimensional B-spline curves at four points:\nIf the coefficients come from another network instead of living inside the module,\nuse tc.BSplineBasis and pass the coefficients explicitly at forward time.\nFor more information:\nDocumentation site.\nExample notebooks for you to try out.\nFeatures\nDifferentiable : Custom autograd function ensures gradients flow properly through the curve evaluation.\nVectorized : Vectorized operations for efficient batch and multi-curve evaluation.\nEfficient numerics : Clenshaw recursion fo"
+    },
+    {
+      "name": "IlyasKhallouki/hypruse",
+      "url": "https://github.com/IlyasKhallouki/hypruse",
+      "summary": "Computer use for Hyprland - MCP server giving AI agents native hands on your Wayland desktop. No ydotool, no root, no portals.",
+      "stars": 100,
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "computer-use",
+        "hyprland",
+        "hypruse",
+        "linux",
+        "mcp",
+        "mcp-server",
+        "omarchy",
+        "wayland"
+      ],
+      "readme_excerpt": "hypruse\nYour AI agent works in apps on its own Hyprland workspaces while you keep working on yours. hypruse is an MCP server, a set of shell verbs and an agent skill that give an agent the desktop you already have: the window tree, screenshots, clicks on controls by name, a mouse and a keyboard. It runs on stock Hyprland and on Omarchy, with no compositor plugin, no root, no portals, no ydotool daemon and no X11.\nQuick start\nThen ask your agent: \"Use hypruse to list the windows on each of my workspaces.\" It answers from Hyprland's own window tree, without a screenshot. When you want it to work out of your sight, ask it to launch an app on its own workspace and do the job there: that is Background mode.\nOn Omarchy, everything hypruse needs is already installed; On Omarchy covers the one browser flag to set and a safe default for Omarchy's no-prompt agent launcher. If doctor reports a failure, Troubleshooting has the fix for each line. Before you hand an agent your seat, read the Security model.\nDen builds its desktop control on hypruse, and hyprvibe and the NUR package it for NixOS.\nWhy\nComputer use exists on macOS and Windows, and the vendors' Linux apps still ship without it: Clau"
+    },
+    {
+      "name": "krokozyab/Agent-Fusion",
+      "url": "https://github.com/krokozyab/Agent-Fusion",
+      "summary": " Agent Fusion is a local RAG semantic search engine that gives AI agents instant access to your code, documentation (Markdown, Word, PDF). Query    your codebase from code agents without hallucinations. Runs 100% locally, includes a lightweight embedding model, and optional multi-agent task    orchestration. Deploy with a single JAR",
+      "stars": 75,
+      "language": "Kotlin",
+      "topics": [
+        "agent",
+        "ai",
+        "aws-q",
+        "claude",
+        "claude-code",
+        "codex",
+        "collaboration",
+        "consensus-algorithm",
+        "gemini",
+        "integration",
+        "mcp",
+        "mcp-server",
+        "multiagent",
+        "orchestrator",
+        "rag",
+        "rag-pipeline",
+        "semantic",
+        "semantic-search",
+        "semantic-search-ai",
+        "semantic-search-engine"
+      ],
+      "readme_excerpt": "Agent Fusion MCP tool gives multiple AI coding assistants instant access to your files—code, documents, PDFs, and more—through intelligent indexing. Self-contained deployment: runs as a single JAR with no external APIs, Docker, or cloud dependencies—just Java and a TOML config\nIt has two independent components (each can be used alone or together):\nMCP Context Engine: RAG for Code & Documents – Local semantic search and graph traversal for AI agents. Indexes code, Word docs, PDFs, and Markdown into chunks with embeddings. Query via query context using three parallel providers: semantic (sentence-transformers), symbol (identifier matching), full-text (keyword search). Returns ranked results with hierarchical relationships encoded as chunk IDs (parent, children, siblings, prev/next). Agents can search semantically, then traverse the knowledge graph to gather surrounding context—useful for understanding class structures, call chains, or document organization. File watcher monitors configured directories and automatically re-indexes changes, so your search index stays current as you code—no manual refresh needed. Two-file deployment (JAR + TOML config), no external dependencies, runs en"
+    },
+    {
+      "name": "Dylan-Nihilo/iris",
+      "url": "https://github.com/Dylan-Nihilo/iris",
+      "summary": "Screen recordings that zoom on what matters, for people and for AI agents. A macOS CLI with automatic zoom, smooth pointer, captions; works with Playwright, CDP and computer use.",
+      "stars": 98,
+      "language": "Swift",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "cli",
+        "computer-use",
+        "macos",
+        "playwright",
+        "screen-recording",
+        "screencapturekit",
+        "swift"
+      ],
+      "readme_excerpt": "Iris\nScreen recordings that zoom on what matters, for people and for AI agents.\nA small macOS command-line recorder. It renders the kind of video you would otherwise edit by\nhand: backdrop, smooth pointer, automatic zoom, captions. It works when nobody touches the mouse.\nEnglish · 简体中文\nOne Playwright run, recorded once, behind other windows. Left: the recording with nothing\nadded. Right: what iris renders from it. Nobody touched the mouse.\nPages from Wikipedia (\"Screencast\", \"Iris (anatomy)\"), CC BY-SA 4.0; eye photograph by\nRapidreflex, CC BY-SA 4.0.\nWhy\nPolished screen recorders decide where to zoom from the mouse clicks the system saw. An agent\nthat drives an interface through Playwright, CDP or accessibility actions never touches the\nmouse, so those tools have nothing to zoom on, and the video is a flat, distant picture of a\nwindow in which things happen by themselves.\nIris takes the other route. The agent says where it is about to act:\niris mark --kind click --x 640 --y 412 --caption \"Open the settings\"\nand the camera, the pointer, the click ring and the caption follow from that. When the real\npointer is used, by a person or by computer use, iris sees it and needs no declarati"
+    },
+    {
+      "name": "vitalops/opendesk",
+      "url": "https://github.com/vitalops/opendesk",
+      "summary": "Control 1 or more machines using computer use tools that integrates with your agents",
+      "stars": 97,
+      "language": "Python",
+      "topics": [
+        "agents",
+        "agi",
+        "automation",
+        "claude-code",
+        "computer-use",
+        "cursor",
+        "desktop-automation",
+        "desktop-control",
+        "hacktoberfest",
+        "linux",
+        "mac",
+        "mcp",
+        "rpa",
+        "windows"
+      ],
+      "readme_excerpt": "OpenDesk\nOpenDesk by VitalOps — open-source computer-use MCP server that lets AI agents see and control macOS, Windows and Linux desktops, locally or across paired machines.\nScreenshots, accessibility-based UI actions, mouse and keyboard, OCR, workflow recording, scheduling, screen memory , and remote machine control, all from natural language.\nmacOS · Linux · Windows\nNot affiliated with the openDesk office suite.\nSingle Machine Demo Screenshot, click, type, navigate — all from natural language.\nControl Multiple Machines Drive remote desktops over encrypted WebSocket — same tools, same agent.\nUI Testing Test a full web app — navigate, create, verify — with zero selectors.\n🧠 New: Screen memory\nYour agent remembers what was on your screen, and nothing leaves your machine.\n1 · It captures\nWhenever you switch apps or windows, OpenDesk reads the window's text (accessibility tree, or local OCR) and keeps it with an encrypted thumbnail.\n2 · You ask\n\"What error did I see in the terminal on Tuesday?\"\n\"Find the invoice number I had open last week.\"\n3 · Any agent recalls it\nClaude Code, Claude Desktop, Cursor, VS Code or any MCP client calls the memory tool and answers from your history.\n🔒 Lo"
+    }
+  ]
+}

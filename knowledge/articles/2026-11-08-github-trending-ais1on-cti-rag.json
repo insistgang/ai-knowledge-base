@@ -1,0 +1,33 @@
+{
+  "id": "github-20261108-ais1on-cti-rag",
+  "title": "Ais1on/CTI-RAG: ThreatRAG 是面向网络威胁情报的 RAG 后端，整合知识图谱、混合检索、多模型路由、会话管理与异步任务，支持可追",
+  "source": "github-trending",
+  "source_url": "https://github.com/Ais1on/CTI-RAG",
+  "collected_at": "2026-11-08T00:00:00Z",
+  "summary": "ThreatRAG 是面向网络威胁情报的 RAG 后端，整合知识图谱、混合检索、多模型路由、会话管理与异步任务，支持可追溯的多跳威胁分析。",
+  "analysis": {
+    "tech_highlights": [
+      "知识图谱与向量检索结合的混合检索，支持多跳关系型威胁情报问答",
+      "多模型路由与回退链、熔断降级，并返回路由元数据",
+      "Neo4j、Milvus、MySQL、Redis、RabbitMQ 组成的完整可部署后端架构",
+      "API 与 worker 镜像分离，支持异步任务与独立扩缩容"
+    ],
+    "relevance_score": 7,
+    "reason": "项目将 RAG、知识图谱与多模型路由工程化整合，对安全分析和 RAG 系统开发有直接参考价值；但 README 未提供效果评测或基准数据，实际分析质量与成熟度尚不确定。",
+    "risks": []
+  },
+  "tags": [
+    "rag",
+    "cyber-threat-intelligence",
+    "knowledge-graph",
+    "neo4j",
+    "fastapi",
+    "llm"
+  ],
+  "audience": [
+    "developer",
+    "security-analyst",
+    "researcher"
+  ],
+  "status": "draft"
+}

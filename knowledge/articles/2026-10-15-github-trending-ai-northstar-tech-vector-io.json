@@ -1,0 +1,30 @@
+{
+  "id": "github-20261015-ai-northstar-tech-vector-io",
+  "title": "AI-Northstar-Tech/vector-io: 为向量数据库提供统一数据格式与导入导出工具，支持 Pinecone、Qdrant、Milvus、Chroma 等，便于备",
+  "source": "github-trending",
+  "source_url": "https://github.com/AI-Northstar-Tech/vector-io",
+  "collected_at": "2026-10-15T00:00:00Z",
+  "summary": "为向量数据库提供统一数据格式与导入导出工具，支持 Pinecone、Qdrant、Milvus、Chroma 等，便于备份、迁移和重嵌入。",
+  "analysis": {
+    "tech_highlights": [
+      "定义通用向量数据集格式 VDF（含 META.json 规范）",
+      "覆盖 Pinecone、Qdrant、Milvus、Chroma、LanceDB 等多家向量库的导入导出",
+      "支持跨库迁移、备份与使用任意模型重新嵌入"
+    ],
+    "relevance_score": 7,
+    "reason": "解决向量库数据锁定与迁移痛点，对 RAG 和向量检索开发者有直接实用价值；但项目较新，部分主流库（pgvector、Weaviate、Elasticsearch 等）尚未支持，生态成熟度待观察。",
+    "risks": []
+  },
+  "tags": [
+    "vector-database",
+    "rag",
+    "data-migration",
+    "embeddings",
+    "python"
+  ],
+  "audience": [
+    "developer",
+    "data-engineer"
+  ],
+  "status": "reviewed"
+}

@@ -1,0 +1,838 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-10-23T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": 6.55,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/devmount/GermanWordEmbeddings",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 7,
+        "relevance": 5,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "relevance",
+          "note": "项目基于 2015 年的 word2vec 技术，与当前 LLM/Agent 场景的直接相关性较弱。"
+        },
+        {
+          "field": "summary",
+          "note": "摘要提到 TensorFlow，但 README 摘录仅明确 Gensim word2vec，TensorFlow 用途证据不足。"
+        }
+      ],
+      "overall_comment": "摘要准确概括德语词向量工具链的语料获取、预处理、训练和评估流程；技术栈较旧，与 LLM/Agent 的直接相关性有限。",
+      "raw": {
+        "name": "devmount/GermanWordEmbeddings",
+        "url": "https://github.com/devmount/GermanWordEmbeddings",
+        "summary": "Toolkit to obtain and preprocess German text corpora, train models and evaluate them with generated testsets. Built with Gensim and Tensorflow. ",
+        "stars": 244,
+        "language": "Jupyter Notebook",
+        "topics": [
+          "deep-learning",
+          "deep-neural-networks",
+          "gensim",
+          "german-language",
+          "llm-tool",
+          "model",
+          "natural-language-processing",
+          "neural-network",
+          "nlp",
+          "training",
+          "word-embeddings",
+          "word2vec"
+        ],
+        "readme_excerpt": "GermanWordEmbeddings\nThere has been a lot of research about the training of word embeddings on English corpora. This toolkit applies gensim's word2vec on German corpora to train and evaluate German word embeddings. An overview about the project, evaluation results and download links can be found on the project's website or directly in this repository.\n[!NOTE]\nThis project is old (2015) and trained word embeddings on German text long before LLMs were called AI. I still actively maintain this repo, the models from the past still load and can be used.\n1. Get started\n2. Obtaining corpora\n3. Preprocessing\n4. Training models\n5. Vocabulary\n6. Evaluation\n7. Visualization\n8. Download\nGet started\nMake sure you have Python 3.12 or 3.13 installed, as well as the required libraries and NLTK data, preferably in a virtual environment:\nNow you can download word2vec german.sh and execute it in your shell to automatically download this toolkit and the corresponding corpus files and do the model training and evaluation. The script expects the libraries and NLTK data from above to be installed and trains a model with 300 dimensions, a window size of 5, 10 negative samples and a minimum word count of 5"
+      },
+      "analysis": {
+        "summary": "德语词向量工具包：获取并预处理德语语料，用 Gensim word2vec 训练模型，并生成测试集进行评估与可视化。",
+        "tech_highlights": [
+          "基于 Gensim word2vec 的德语语料训练与评估流程",
+          "提供语料获取、预处理、训练、词表、评估、可视化等完整步骤",
+          "提供 shell 脚本自动下载语料并完成训练与评估",
+          "项目始于 2015 年，作者称仍在维护且旧模型可加载使用"
+        ],
+        "relevance_score": 6,
+        "reason": "项目提供可复用的德语词向量训练与评估工具链，对德语 NLP 开发有参考价值；但技术栈较旧（word2vec 时代），且 README 未给出具体评估结果，短期直接价值有限。",
+        "suggested_tags": [
+          "word-embeddings",
+          "german-nlp",
+          "gensim",
+          "word2vec",
+          "corpus-toolkit"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "source": "github",
+      "source_index": 9,
+      "alignment_valid": true,
+      "weighted_total": 5.85,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/RicardoGEsteves/omniscient",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 5,
+        "relevance": 6,
+        "originality": 4,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "证据未提及 Clerk、Stripe、Prisma、shadcn-ui、Zustand 等，分析中的技术栈细节缺乏来源支持"
+        },
+        {
+          "field": "originality",
+          "note": "多个现成 API 的集成封装，缺乏原创架构或算法"
+        },
+        {
+          "field": "summary_quality",
+          "note": "摘要中 Clerk、Stripe、Prisma 等未在证据中出现，存在超出证据的推断"
+        }
+      ],
+      "overall_comment": "摘要基本准确，但证据仅展示 Next.js/OpenAI/Replicate 等集成，Clerk、Stripe、Prisma 等分析细节未在摘录中出现；本质为 API 封装，原创性低。",
+      "raw": {
+        "name": "RicardoGEsteves/omniscient",
+        "url": "https://github.com/RicardoGEsteves/omniscient",
+        "summary": "Cutting-edge Full-stack AI Platform delivered as a SaaS (Software as a Service). Built on a robust technology stack, integrated with powerful APIs such as OpenAI and Replicate, offers a seamless experience for code generation, conversation simulation, image creation, music composition, and video generation.",
+        "stars": 121,
+        "language": "TypeScript",
+        "topics": [
+          "axios",
+          "clerk",
+          "crispr",
+          "nextjs",
+          "openai",
+          "postgresql",
+          "prisma",
+          "react",
+          "react-hook-form",
+          "react-hot-toast",
+          "react-markdown",
+          "replicate",
+          "shadcn-ui",
+          "stripe",
+          "supabase",
+          "tailwindcss",
+          "typescript",
+          "zod",
+          "zustand"
+        ],
+        "readme_excerpt": "Omniscient AI Platform\n(UPDATE) - with the latest dependencies updates, you will have to do some small config changes.\nWelcome to Omniscient, an advanced AI Platform offered as a SaaS (Software as a Service). Empower your projects with cutting-edge artificial intelligence capabilities across various domains. Built on a robust technology stack, Omniscient seamlessly integrates with Next.js 14, React, Typescript, and powerful APIs such as OpenAI and Replicate. This platform is designed to provide a comprehensive solution for code generation, conversation simulation, image creation, music composition, and video generation.\nKey Features\nFree and Pro Plans : Choose between free and pro plans tailored to meet your specific needs.\nUser Settings : Manage your experience with ease. Take control of account details, services, and monitor resource usage effortlessly.\nMultifaceted AI Models :\nCode Generation : Automate code creation with advanced models.\nConversation Simulation : Engage in realistic conversation simulations for diverse applications.\nImage Creation : Generate stunning visuals with AI-powered image generation.\nMusic Composition : Unlock creativity with AI-generated musical compos"
+      },
+      "analysis": {
+        "summary": "基于 Next.js 14 与 TypeScript 的全栈 AI SaaS 平台，集成 OpenAI、Replicate、Clerk、Stripe、Prisma 等，提供代码生成、对话、图像、音乐与视频生成功能。",
+        "tech_highlights": [
+          "Next.js 14 + TypeScript 全栈架构，集成 OpenAI 与 Replicate 多模态 AI 能力",
+          "完整 SaaS 基础设施：Clerk 鉴权、Stripe 订阅计费、Prisma/PostgreSQL 数据层",
+          "shadcn-ui + TailwindCSS + Zustand + React Hook Form + Zod 的现代前端工程组合"
+        ],
+        "relevance_score": 6,
+        "reason": "技术栈主流且完整，适合作为 AI SaaS 全栈参考模板；但本质是多个现成 API 的集成封装，缺乏原创算法或架构创新，且 README 提示依赖更新需手动配置，长期维护性存疑。",
+        "suggested_tags": [
+          "nextjs",
+          "typescript",
+          "saas",
+          "openai",
+          "fullstack",
+          "ai-platform"
+        ],
+        "audience": [
+          "developer",
+          "indie-hacker"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.3,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/Beledarian/Beledarians_LM_Studio_Toolbox",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要提到代码执行和联网，但 README 摘录未提供这两项的具体细节，证据支持不足。"
+            },
+            {
+              "field": "formatting",
+              "note": "建议补充 ai-agent、plugin 等标签，以明确插件形态。"
+            }
+          ],
+          "overall_comment": "摘要准确概括了 LM Studio 插件为本地 LLM 提供文件系统、代码执行和联网工具的能力；技术细节主要来自 README 摘录，代码执行和联网部分未展开。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 7.5,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/nlpai-lab/KURE",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 7,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要提到 MTEB-ko 榜单，但未说明榜单结果或模型效果，证据仅支持榜单存在。"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 为空，建议补充 retrieval、embeddings、rag 等标签。"
+            }
+          ],
+          "overall_comment": "摘要准确覆盖韩英检索嵌入模型家族及模型类型；模型参数、基座和类型信息具体，但缺少基准分数等效果数据。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 7.45,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/TykTechnologies/tyk",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要称支持 Kubernetes 部署，但 README 摘录未直接提及，证据支持不足。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "限流、鉴权、分析等能力仅被列举，缺少配置或实现层面的细节。"
+            }
+          ],
+          "overall_comment": "摘要准确描述 Tyk 作为 API 与 AI 网关的协议支持和内置能力；MCP 与 AI 网关相关性明确，但具体实现细节在摘录中有限。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 7.5,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/mintdotgg/mint-threejs-skills",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 7,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要提到 Codex 和 Cursor，但 README 摘录主要描述 Claude 插件，对 Codex 和 Cursor 的支持证据不足。"
+            },
+            {
+              "field": "formatting",
+              "note": "建议补充 claude-code、vite 等标签，以更准确反映受众和工具链。"
+            }
+          ],
+          "overall_comment": "摘要准确说明面向编码代理的 Three.js 技能包、免费 CC0 资产和 Mint MCP 接入；资产数量、技能组成和付费模式均有证据支持。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 6.55,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/devmount/GermanWordEmbeddings",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 5,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "relevance",
+              "note": "项目基于 2015 年的 word2vec 技术，与当前 LLM/Agent 场景的直接相关性较弱。"
+            },
+            {
+              "field": "summary",
+              "note": "摘要提到 TensorFlow，但 README 摘录仅明确 Gensim word2vec，TensorFlow 用途证据不足。"
+            }
+          ],
+          "overall_comment": "摘要准确概括德语词向量工具链的语料获取、预处理、训练和评估流程；技术栈较旧，与 LLM/Agent 的直接相关性有限。"
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": 7.0,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/mengxi-ream/read-frog",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据未提及 WXT 框架及具体 LLM 提供商（OpenAI、DeepSeek），分析中的这些细节缺乏来源支持"
+            },
+            {
+              "field": "originality",
+              "note": "属于沉浸式翻译替代品，功能组合有特色但创新性一般"
+            }
+          ],
+          "overall_comment": "摘要准确概括了浏览器扩展的翻译与 FSRS 闪卡功能，定位清晰；但证据仅含 README 片段，LLM 集成细节与 WXT 框架等分析中的技术点未在证据中直接出现，技术深度有限。"
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": 7.45,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/makefinks/manim-generator",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据未列出具体模型厂商清单（OpenAI、Anthropic、Gemini、DeepSeek），仅提及 LiteLLM 路由"
+            },
+            {
+              "field": "formatting",
+              "note": "证据未提供 topics 之外的标签与受众信息，受众判断为推断"
+            }
+          ],
+          "overall_comment": "摘要准确反映 Code Writer/Code Reviewer 反馈循环与 LiteLLM 多模型路由；Manim Bench 排行榜是亮点，但项目成熟度与效果数据证据不足。"
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": 7.15,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/mcowger/plexus",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "originality",
+              "note": "与 LiteLLM 等现有网关方案高度重叠，差异化有限"
+            },
+            {
+              "field": "technical_depth",
+              "note": "证据未提供性能、稳定性或部署规模数据"
+            }
+          ],
+          "overall_comment": "摘要准确描述自托管网关的协议转换、路由与配额能力；技术细节有 README 支持，但与 LiteLLM 等同类方案差异不大，且缺少性能数据。"
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": 8.05,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/maximhq/bifrost",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "200µs 开销与 5k RPS 为项目自述，无独立验证数据"
+            },
+            {
+              "field": "originality",
+              "note": "网关类产品竞争激烈，MCP Code Mode 与 Agent 网关定位提供一定差异化"
+            }
+          ],
+          "overall_comment": "摘要准确涵盖 23+ 提供商、OpenAI 兼容 API、故障转移与 MCP 网关；性能数字为项目自述，分析已正确标注需验证，整体证据支撑较好。"
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": 5.85,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/RicardoGEsteves/omniscient",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 5,
+            "relevance": 6,
+            "originality": 4,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据未提及 Clerk、Stripe、Prisma、shadcn-ui、Zustand 等，分析中的技术栈细节缺乏来源支持"
+            },
+            {
+              "field": "originality",
+              "note": "多个现成 API 的集成封装，缺乏原创架构或算法"
+            },
+            {
+              "field": "summary_quality",
+              "note": "摘要中 Clerk、Stripe、Prisma 等未在证据中出现，存在超出证据的推断"
+            }
+          ],
+          "overall_comment": "摘要基本准确，但证据仅展示 Next.js/OpenAI/Replicate 等集成，Clerk、Stripe、Prisma 等分析细节未在摘录中出现；本质为 API 封装，原创性低。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 10,
+        "total_count": 10,
+        "passed_count": 8
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-10-23.json",
+    "knowledge/articles/2026-10-23-github-trending-beledarian-beledarians-lm-studio-toolbox.json",
+    "knowledge/articles/2026-10-23-github-trending-nlpai-lab-kure.json",
+    "knowledge/articles/2026-10-23-github-trending-tyktechnologies-tyk.json",
+    "knowledge/articles/2026-10-23-github-trending-mintdotgg-mint-threejs-skills.json",
+    "knowledge/articles/2026-10-23-github-trending-mengxi-ream-read-frog.json",
+    "knowledge/articles/2026-10-23-github-trending-makefinks-manim-generator.json",
+    "knowledge/articles/2026-10-23-github-trending-mcowger-plexus.json",
+    "knowledge/articles/2026-10-23-github-trending-maximhq-bifrost.json",
+    "knowledge/metrics/cost-2026-10-23.json"
+  ],
+  "flagged_at": "2026-12-29T01:14:40Z",
+  "iteration": 1,
+  "analyses_count": 2,
+  "analyses": [
+    {
+      "summary": "德语词向量工具包：获取并预处理德语语料，用 Gensim word2vec 训练模型，并生成测试集进行评估与可视化。",
+      "tech_highlights": [
+        "基于 Gensim word2vec 的德语语料训练与评估流程",
+        "提供语料获取、预处理、训练、词表、评估、可视化等完整步骤",
+        "提供 shell 脚本自动下载语料并完成训练与评估",
+        "项目始于 2015 年，作者称仍在维护且旧模型可加载使用"
+      ],
+      "relevance_score": 6,
+      "reason": "项目提供可复用的德语词向量训练与评估工具链，对德语 NLP 开发有参考价值；但技术栈较旧（word2vec 时代），且 README 未给出具体评估结果，短期直接价值有限。",
+      "suggested_tags": [
+        "word-embeddings",
+        "german-nlp",
+        "gensim",
+        "word2vec",
+        "corpus-toolkit"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "基于 Next.js 14 与 TypeScript 的全栈 AI SaaS 平台，集成 OpenAI、Replicate、Clerk、Stripe、Prisma 等，提供代码生成、对话、图像、音乐与视频生成功能。",
+      "tech_highlights": [
+        "Next.js 14 + TypeScript 全栈架构，集成 OpenAI 与 Replicate 多模态 AI 能力",
+        "完整 SaaS 基础设施：Clerk 鉴权、Stripe 订阅计费、Prisma/PostgreSQL 数据层",
+        "shadcn-ui + TailwindCSS + Zustand + React Hook Form + Zod 的现代前端工程组合"
+      ],
+      "relevance_score": 6,
+      "reason": "技术栈主流且完整，适合作为 AI SaaS 全栈参考模板；但本质是多个现成 API 的集成封装，缺乏原创算法或架构创新，且 README 提示依赖更新需手动配置，长期维护性存疑。",
+      "suggested_tags": [
+        "nextjs",
+        "typescript",
+        "saas",
+        "openai",
+        "fullstack",
+        "ai-platform"
+      ],
+      "audience": [
+        "developer",
+        "indie-hacker"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.3,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/Beledarian/Beledarians_LM_Studio_Toolbox",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要提到代码执行和联网，但 README 摘录未提供这两项的具体细节，证据支持不足。"
+          },
+          {
+            "field": "formatting",
+            "note": "建议补充 ai-agent、plugin 等标签，以明确插件形态。"
+          }
+        ],
+        "overall_comment": "摘要准确概括了 LM Studio 插件为本地 LLM 提供文件系统、代码执行和联网工具的能力；技术细节主要来自 README 摘录，代码执行和联网部分未展开。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 7.5,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/nlpai-lab/KURE",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 7,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要提到 MTEB-ko 榜单，但未说明榜单结果或模型效果，证据仅支持榜单存在。"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 为空，建议补充 retrieval、embeddings、rag 等标签。"
+          }
+        ],
+        "overall_comment": "摘要准确覆盖韩英检索嵌入模型家族及模型类型；模型参数、基座和类型信息具体，但缺少基准分数等效果数据。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 7.45,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/TykTechnologies/tyk",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要称支持 Kubernetes 部署，但 README 摘录未直接提及，证据支持不足。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "限流、鉴权、分析等能力仅被列举，缺少配置或实现层面的细节。"
+          }
+        ],
+        "overall_comment": "摘要准确描述 Tyk 作为 API 与 AI 网关的协议支持和内置能力；MCP 与 AI 网关相关性明确，但具体实现细节在摘录中有限。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 7.5,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/mintdotgg/mint-threejs-skills",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 7,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要提到 Codex 和 Cursor，但 README 摘录主要描述 Claude 插件，对 Codex 和 Cursor 的支持证据不足。"
+          },
+          {
+            "field": "formatting",
+            "note": "建议补充 claude-code、vite 等标签，以更准确反映受众和工具链。"
+          }
+        ],
+        "overall_comment": "摘要准确说明面向编码代理的 Three.js 技能包、免费 CC0 资产和 Mint MCP 接入；资产数量、技能组成和付费模式均有证据支持。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 6.55,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/devmount/GermanWordEmbeddings",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 5,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "relevance",
+            "note": "项目基于 2015 年的 word2vec 技术，与当前 LLM/Agent 场景的直接相关性较弱。"
+          },
+          {
+            "field": "summary",
+            "note": "摘要提到 TensorFlow，但 README 摘录仅明确 Gensim word2vec，TensorFlow 用途证据不足。"
+          }
+        ],
+        "overall_comment": "摘要准确概括德语词向量工具链的语料获取、预处理、训练和评估流程；技术栈较旧，与 LLM/Agent 的直接相关性有限。"
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": 7.0,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/mengxi-ream/read-frog",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据未提及 WXT 框架及具体 LLM 提供商（OpenAI、DeepSeek），分析中的这些细节缺乏来源支持"
+          },
+          {
+            "field": "originality",
+            "note": "属于沉浸式翻译替代品，功能组合有特色但创新性一般"
+          }
+        ],
+        "overall_comment": "摘要准确概括了浏览器扩展的翻译与 FSRS 闪卡功能，定位清晰；但证据仅含 README 片段，LLM 集成细节与 WXT 框架等分析中的技术点未在证据中直接出现，技术深度有限。"
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": 7.45,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/makefinks/manim-generator",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据未列出具体模型厂商清单（OpenAI、Anthropic、Gemini、DeepSeek），仅提及 LiteLLM 路由"
+          },
+          {
+            "field": "formatting",
+            "note": "证据未提供 topics 之外的标签与受众信息，受众判断为推断"
+          }
+        ],
+        "overall_comment": "摘要准确反映 Code Writer/Code Reviewer 反馈循环与 LiteLLM 多模型路由；Manim Bench 排行榜是亮点，但项目成熟度与效果数据证据不足。"
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": 7.15,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/mcowger/plexus",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "originality",
+            "note": "与 LiteLLM 等现有网关方案高度重叠，差异化有限"
+          },
+          {
+            "field": "technical_depth",
+            "note": "证据未提供性能、稳定性或部署规模数据"
+          }
+        ],
+        "overall_comment": "摘要准确描述自托管网关的协议转换、路由与配额能力；技术细节有 README 支持，但与 LiteLLM 等同类方案差异不大，且缺少性能数据。"
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": 8.05,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/maximhq/bifrost",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "200µs 开销与 5k RPS 为项目自述，无独立验证数据"
+          },
+          {
+            "field": "originality",
+            "note": "网关类产品竞争激烈，MCP Code Mode 与 Agent 网关定位提供一定差异化"
+          }
+        ],
+        "overall_comment": "摘要准确涵盖 23+ 提供商、OpenAI 兼容 API、故障转移与 MCP 网关；性能数字为项目自述，分析已正确标注需验证，整体证据支撑较好。"
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": 5.85,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/RicardoGEsteves/omniscient",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 5,
+          "relevance": 6,
+          "originality": 4,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据未提及 Clerk、Stripe、Prisma、shadcn-ui、Zustand 等，分析中的技术栈细节缺乏来源支持"
+          },
+          {
+            "field": "originality",
+            "note": "多个现成 API 的集成封装，缺乏原创架构或算法"
+          },
+          {
+            "field": "summary_quality",
+            "note": "摘要中 Clerk、Stripe、Prisma 等未在证据中出现，存在超出证据的推断"
+          }
+        ],
+        "overall_comment": "摘要基本准确，但证据仅展示 Next.js/OpenAI/Replicate 等集成，Clerk、Stripe、Prisma 等分析细节未在摘录中出现；本质为 API 封装，原创性低。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 10,
+      "total_count": 10,
+      "passed_count": 8
+    }
+  },
+  "errors": []
+}

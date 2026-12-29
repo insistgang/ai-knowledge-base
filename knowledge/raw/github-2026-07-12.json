@@ -112,6 +112,105 @@
         "response",
         "rpa"
       ]
+    },
+    {
+      "name": "gojue/moling",
+      "url": "https://github.com/gojue/moling",
+      "summary": "MoLing is a computer-use and browser-use based MCP server. It is a locally deployed, dependency-free office AI assistant.",
+      "stars": 342,
+      "language": "Go",
+      "topics": [
+        "agent",
+        "ai",
+        "ai-agent",
+        "ai-assistant",
+        "llm",
+        "mcp"
+      ],
+      "readme_excerpt": "MoLing MCP Server\nEnglish 中文 日本語\nIntroduction\nMoLing is a computer-use and browser-use MCP Server that implements system interaction through operating system APIs, enabling file system operations such as reading, writing, merging, statistics, and aggregation, as well as the ability to execute system commands. It is a dependency-free local office automation assistant.\nAdvantages\n[!IMPORTANT]\nRequiring no installation of any dependencies, MoLing can be run directly and is compatible with multiple operating systems, including Windows, Linux, and macOS.\nThis eliminates the hassle of dealing with environment conflicts involving Node.js, Python, Docker and other development environments.\nFeatures\n[!CAUTION]\nCommand-line operations are dangerous and should be used with caution.\nFile System Operations : Reading, writing, merging, statistics, and aggregation\nCommand-line Terminal : Execute system commands directly\nBrowser Control : Powered by github.com/chromedp/chromedp\nChrome browser is required.\nIn Windows, the full path to Chrome needs to be configured in the system environment variables.\nFuture Plans :\nPersonal PC data organization\nDocument writing assistance\nSchedule planning\nLife ass"
+    },
+    {
+      "name": "dense-analysis/neural",
+      "url": "https://github.com/dense-analysis/neural",
+      "summary": "AI Vim/Neovim code generation plugin (OpenAI, ChatGPT, and more)",
+      "stars": 505,
+      "language": "Vim Script",
+      "topics": [
+        "ai",
+        "chatgpt",
+        "code-generation",
+        "gpt-3",
+        "linux",
+        "llm",
+        "lua",
+        "lua-plugin",
+        "machine-learning",
+        "macos",
+        "neovim",
+        "openai",
+        "python",
+        "vim",
+        "windows"
+      ],
+      "readme_excerpt": "⚡ Neural\nA Neovim/Vim coding agent plugin. Neural integrates various machine learning\ntools so you can let AI write code for you in Neovim/Vim, among other helpful\nthings. Use OpenAI's APIs made famous with ChatGPT, in Vim, or other local\nmodels.\n🌟 Features\nGenerate text easily :Neural write a story\nSupport for multiple machine learning models\nFocused on privacy and avoiding leaking data to third parties\nEasily ask AI to explain code or paragraphs :NeuralExplain\nCompatible with Vim 8.0+ & Neovim 0.8+\nSupported on Linux, Mac OSX, and Windows\nOnly dependency is Python 3.10+ (required for security and libraries)\nExperience lightning-fast code generation and completion with asynchronous\nstreaming.\nEdit any kind of text document. It can be used to generate Python docstrings,\nfix comments spelling/grammar mistakes, generate ideas and much more.\n🔌 Plugin Integrations\nIf the following plugins are installed, Neural will detect them and start using\nthem for a better experience.\nnui.nvim - for Neovim UI support\nsignificant.nvim - for Neovim animated signs\nALE - For correcting problems with\ngenerated code\n🪄 Installation\nAdd Neural to your runtime path in the usual ways.\nIf you have trouble rea"
+    },
+    {
+      "name": "facebookresearch/eb_jepa",
+      "url": "https://github.com/facebookresearch/eb_jepa",
+      "summary": "An open source library designed to provide community examples of Joint Embedding Predictive Architectures (JEPAs). It contains code and examples for learning representations from images, video, and action-conditioned video, as well as planning using JEPA-based models.",
+      "stars": 843,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "⚡ EB-JEPA\nEnergy-Based Joint-Embedding Predictive Architectures\n,\nRandall Balestriero,\nMegi Dervishi,\nDavid Fan,\nQuentin Garrido,\nTushar Nagarajan,\nKoustuv Sinha,\nWancong Zhang,\nMike Rabbat,\nYann LeCun,\nAmir Bar\nAn open source library and tutorial for learning representations for\nprediction and planning using joint embedding predictive architectures.\nEach example is (almost) self-contained and training takes up to a few hours on a single GPU card.\n📚 Examples\nImage JEPA\nSelf-supervised representations from unlabeled images on CIFAR-10, evaluated on classification.\nVideo JEPA\nPredict next image representation in a sequence.\nAC Video JEPA\nJEPA for world modeling + planning in Two Rooms environment.\nPlanning Episode Task Definition\nSuccessful planning episode From init to goal state\n🚀 Installation\nWe use uv for package management.\nIf you need conda-specific packages, you can use Conda + uv\nAdd these to your /.bashrc for persistent configuration.\n🏋️ Training\nQuick Start\nOur default configs are tuned for H100 GPUs. With older GPUs (e.g., A100, V100), you may need to reduce batch size to fit in memory.\n📂 Folder Structure\nAll experiments use a unified folder structure:\n{exp name} encodes k"
+    },
+    {
+      "name": "1Panel-dev/MaxKB",
+      "url": "https://github.com/1Panel-dev/MaxKB",
+      "summary": "🔥 MaxKB is an open-source platform for building enterprise-grade agents.  强大易用的开源企业级智能体平台。",
+      "stars": 23771,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "agentic-ai",
+        "chatbot",
+        "knowledgebase",
+        "langchain",
+        "llm",
+        "maxkb",
+        "mcp-server",
+        "ollama",
+        "pgvector",
+        "rag"
+      ],
+      "readme_excerpt": "Open-source platform for building enterprise-grade agents\n强大易用的企业级智能体平台\n[ 中文(简体) ] [ English ]\nMaxKB = Max Knowledge Brain, it is an open-source platform for building enterprise-grade agents. MaxKB integrates Retrieval-Augmented Generation (RAG) pipelines, supports robust workflows, and provides advanced MCP tool-use capabilities. MaxKB is widely applied in scenarios such as intelligent customer service, corporate internal knowledge bases, academic research, and education.\nMultimodal knowledge foundation — answers grounded in your business\nPowered by RAG (Retrieval-Augmented Generation), MaxKB turns enterprise documents, images, and tables into queryable private knowledge assets, automating parsing, chunking, and vectorization. It effectively curbs LLM hallucinations while ensuring complex-layout documents are accurately understood, keeping every answer aligned with real business needs.\nFlexible orchestration — from intelligent Q&A to business automation\nCentered on Workflow nodes and Agent orchestration, MaxKB converts repetitive manual steps into executable AI workflows. With a rich set of built-in tools and nodes, agents go beyond merely \"answering\" — they \"get things done.\"\nOpe"
+    },
+    {
+      "name": "testdriverai/testdriverai",
+      "url": "https://github.com/testdriverai/testdriverai",
+      "summary": "Computer-Use SDK for E2E QA Testing",
+      "stars": 338,
+      "language": "JavaScript",
+      "topics": [
+        "agent",
+        "agent-skills",
+        "agentic-coding",
+        "ai",
+        "ai-agent",
+        "ai-testing",
+        "ai-tools",
+        "claude",
+        "claude-code",
+        "claude-plugin",
+        "claude-skills",
+        "codex",
+        "cypress",
+        "playwright",
+        "selenium",
+        "testing-framework",
+        "testing-library",
+        "testing-tool"
+      ],
+      "readme_excerpt": "<a href=\"\nTestDriver SDK: AI Compatibility Testing\nTestDriver tests your agents, MCP servers, and plugins inside the real AI applications your customers use. The SDK is a JS plugin for Vitest that spawns ephemeral devices and uses vision-based LLMs to build deterministic, reliable tests.\n🚀 Quick Start • 📖 Documentation • 💻 Examples • 📖 Pricing • 💬 Discord • 🌐 Website\nWhy TestDriver?\nDon't ship bugs because flows are too hard to test. TestDriver helps engineering teams easily test, debug, and monitor E2E flows that are hard or impossible to cover with other tools like:\nThird-Party Web Apps • Desktop Apps • VS Code Extensions • Chrome Extensions • AI Chatbots • OAuth Flows • PDF Content • Spelling & Grammar • File System & Uploads • OS Accessibility • Visual Content • • •\nExample\nSee Full Example • Browse All Examples\n🚀 Quick Start\nStep 1: Create a TestDriver Account\nNo credit card required!\nStep 2: Initialize Your Project\nThis will:\nCreate a project folder\nInstall dependencies (Vitest + TestDriver)\nSet up your API key\nConfigure MCP for your AI assistant (VS Code, Cursor, Claude Desktop, etc.)\nGenerate an example test\nStep 3: Run Your First Test\nWatch as TestDriver:\n1. Spawns a cloud"
     }
   ]
 }

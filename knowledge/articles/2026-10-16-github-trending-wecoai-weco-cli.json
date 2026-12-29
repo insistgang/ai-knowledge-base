@@ -1,0 +1,31 @@
+{
+  "id": "github-20261016-wecoai-weco-cli",
+  "title": "WecoAI/weco-cli: Weco CLI 是基于 LLM 引导树搜索的自动代码优化工具，可依据评估指标迭代改进提示词、Agent 框架、ML 模",
+  "source": "github-trending",
+  "source_url": "https://github.com/WecoAI/weco-cli",
+  "collected_at": "2026-10-16T00:00:00Z",
+  "summary": "Weco CLI 是基于 LLM 引导树搜索的自动代码优化工具，可依据评估指标迭代改进提示词、Agent 框架、ML 模型与 GPU 内核。",
+  "analysis": {
+    "tech_highlights": [
+      "LLM 引导的树搜索自动探索并改进代码",
+      "自动应用改动、运行评估脚本并解析结果形成闭环",
+      "覆盖提示词、Agent harness、模型训练与 CUDA/Triton 内核优化",
+      "提供 pip 安装的 CLI 与 Dashboard，并支持 Claude Code/Cursor 技能集成"
+    ],
+    "relevance_score": 7,
+    "reason": "对提示词工程、Agent 框架与性能优化有直接实用价值，闭环评估驱动迭代思路清晰；但项目较新，实际效果与生产级成熟度需自行验证。",
+    "risks": []
+  },
+  "tags": [
+    "autoresearch",
+    "prompt-optimization",
+    "llm-agents",
+    "cli",
+    "code-optimization"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

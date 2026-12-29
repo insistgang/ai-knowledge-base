@@ -1,0 +1,32 @@
+{
+  "id": "github-20261019-3dcf-labs-doc2dataset",
+  "title": "3DCF-Labs/doc2dataset: Rust 实现的文档处理与数据集生成工具，将 PDF/Markdown 等转为规范化 JSONL 索引，提取数字哈希并导",
+  "source": "github-trending",
+  "source_url": "https://github.com/3DCF-Labs/doc2dataset",
+  "collected_at": "2026-10-19T00:00:00Z",
+  "summary": "Rust 实现的文档处理与数据集生成工具，将 PDF/Markdown 等转为规范化 JSONL 索引，提取数字哈希并导出 RAG/微调数据集。",
+  "analysis": {
+    "tech_highlights": [
+      "确定性宏单元文档层标准，输出 documents/pages/cells 三个 JSONL 文件",
+      "NumGuard 数字完整性校验，为数字单元生成哈希",
+      "支持 HuggingFace、LLaMA-Factory、Axolotl、OpenAI 等多框架数据集导出",
+      "Rust 核心 + CLI + HTTP 服务/UI + Python/Node 绑定的一体化工作区"
+    ],
+    "relevance_score": 7,
+    "reason": "面向 RAG 与微调的数据管线，文档规范化与数字完整性校验有实用价值，多框架导出降低集成成本；但项目较新、生态影响力有限，实际效果需结合评测数据验证。",
+    "risks": []
+  },
+  "tags": [
+    "rust",
+    "rag",
+    "document-processing",
+    "dataset-generation",
+    "llm",
+    "fine-tuning"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

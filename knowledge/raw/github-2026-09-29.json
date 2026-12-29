@@ -80,6 +80,67 @@
         "neural-network",
         "yolo"
       ]
+    },
+    {
+      "name": "hustvl/RAD",
+      "url": "https://github.com/hustvl/RAD",
+      "summary": "[NeurIPS 2025 & TPAMI ] RAD: Training an End-to-End Driving Policy via Large-Scale 3DGS-based Reinforcement Learning",
+      "stars": 280,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "RAD & RAD-2: Reinforcement Learning for Autonomous Driving\nRAD-2: Scaling Reinforcement Learning in a Generator-Discriminator Framework\nHao Gao 1 ,\nShaoyu Chen 2,† ,\nYifan Zhu 2 ,\nYuehao Song 1 ,\nWenyu Liu 1 ,\nQian Zhang 2 ,\nXinggang Wang 1,📧\n1 Huazhong University of Science and Technology, &nbsp; 2 Horizon Robotics\n† Project lead &nbsp; 📧 Corresponding author\nRAD: Training an End-to-End Driving Policy via Large-Scale 3DGS-based Reinforcement Learning\nHao Gao 1 ,\nShaoyu Chen 1,2,† ,\nBo Jiang 1 ,\nBencheng Liao 1 ,\nYiang Shi 1 ,\nXiaoyang Guo 2 ,\nYuechuan Pu 2 ,\nHaoran Yin 2 , Xiangyu Li 2 , Xinbang Zhang 2 , Ying Zhang 2 ,\nWenyu Liu 1 ,\nQian Zhang 2 ,\nXinggang Wang 1,📧\n1 Huazhong University of Science and Technology, &nbsp; 2 Horizon Robotics\n† Project lead &nbsp; 📧 Corresponding author\n📰 News\n[2026.12.01] We have released our new paper DriveEL: Learning to Drive from Experience on arXiv. More details are available on our project homepage.\n[2026.10.31] RAD-2 has been accepted by TPAMI! 🎉🎉🎉\n[2026.04.17] We have released the RAD-2 paper on arXiv. More details are available on our project homepage.\n[2025.11.04] Good news! 🎉 The ReconDreamer-RL team has now open-sourced their reconstruct"
+    },
+    {
+      "name": "jjshoots/PyFlyt",
+      "url": "https://github.com/jjshoots/PyFlyt",
+      "summary": "UAV Flight Simulator for Reinforcement Learning Research",
+      "stars": 271,
+      "language": "Python",
+      "topics": [
+        "drones",
+        "pybullet",
+        "reinforcement-learning",
+        "reinforcement-learning-environments",
+        "uav",
+        "unmanned-aerial-vehicle"
+      ],
+      "readme_excerpt": "PyFlyt - UAV Flight Simulator for Reinforcement Learning\nComes with Gymnasium and PettingZoo environments built in!\nView the documentation here!\nThis is a library for testing reinforcement learning algorithms on UAVs.\nThis repo is still under development.\nWe are also actively looking for users and developers, if this sounds like you, don't hesitate to get in touch!\nInstallation\nPyFlyt requires Python 3.11 or newer.\nnumpy and wheel must be installed prior to pyflyt such that pybullet is built with numpy support.\nUsage\nUsage is similar to any other Gymnasium and PettingZoo environment:\nGymnasium\nView the official documentation for gymnasium environments here.\nPettingZoo\nView the official documentation for pettingzoo environments here.\nCitation\nIf you use our work in your research and would like to cite it, please use the following bibtex entry:\nGallery"
+    },
+    {
+      "name": "TimeBreaker/MARL-resources-collection",
+      "url": "https://github.com/TimeBreaker/MARL-resources-collection",
+      "summary": "A Collection of Multi-Agent Reinforcement Learning (MARL) Resources",
+      "stars": 270,
+      "language": "unknown",
+      "topics": [
+        "marl",
+        "multi-agent-learning",
+        "multiagent-learning",
+        "multiagent-reinforcement-learning"
+      ],
+      "readme_excerpt": "MARL Resources Collection\nThis is a collection of Multi-Agent Reinforcement Learning (MARL) Resources. The purpose of this repository is to give beginners a better understanding of MARL and accelerate the learning process. Note that some of the resources are written in Chinese and only important papers that have a lot of citations were listed.\nI will continually update this repository and I welcome suggestions. (missing important papers, missing important resources, invalid links, etc.) This is only a first draft so far and I'll add more resources in the next few months.\nUpdate (2026): Added recent open-source environments/benchmarks (JaxMARL, SMACv2, Melting Pot 2.0, Gigastep, POGEMA, ...), a new MARL Libraries / Frameworks section, a new LLM-based Multi-Agent Systems section, and a Recent Surveys (2022–2026) list.\nThis repository is not for commercial purposes.\nMy email: chenhao915@mails.ucas.ac.cn\nOverview\nCourses\nImportant Conferences\nReviews\nBooks\nOpen Source Environments\nMARL Libraries / Frameworks\nLLM-based Multi-Agent Systems\nResearch Groups\nCompanies\nPaper List\nTalks\nUseful Resources\nTODO\nCourses\nRLChina\nUCL Multi-agent AI\nSJTU Multi-Agent Reinforcement Learning Tutorial\nS"
+    },
+    {
+      "name": "zihaosheng/VLM-RL",
+      "url": "https://github.com/zihaosheng/VLM-RL",
+      "summary": "VLM-RL: A Unified Vision Language Models and Reinforcement Learning Framework for Safe Autonomous Driving",
+      "stars": 270,
+      "language": "Python",
+      "topics": [
+        "carla",
+        "reinforcement-learning",
+        "vision-language-model"
+      ],
+      "readme_excerpt": "VLM-RL: A Unified Vision Language Models and Reinforcement Learning Framework for Safe Autonomous Driving\nVLM-RL: A Unified Vision Language Models and Reinforcement Learning Framework for Safe Autonomous Driving\nZilin Huang 1,\\ ,\nZihao Sheng 1,\\ ,\nYansong Qu 2,† ,\nJunwei You 1 ,\nSikai Chen 1,✉\n1 University of Wisconsin-Madison, 2 Purdue University\n\\ Equally Contributing First Authors,\n✉ Corresponding Author\n📢 News\n2025.09 : 🔥🔥 The model weights are now available on 🤗 Hugging Face. Feel free to try them out!\n2025.08 : 🔥🔥 VLM-RL has been accepted to Transportation Research Part C: Emerging Technologies !\n💡 Highlights\n🔥 To the best of our knowledge, VLM-RL is the first work in the autonomous driving field to unify VLMs with RL for\nend-to-end driving policy learning in the CARLA simulator.\n🏁 VLM-RL outperforms state-of-the-art baselines, achieving a 10.5% reduction in collision rate, a 104.6% increase in\nroute completion rate, and robust generalization to unseen driving scenarios.\nRoute 1 Route 2 Route 3 Route 4 Route 5\nRoute 6 Route 7 Route 8 Route 9 Route 10\n📋 Table of Contents\n1. Highlights\n2. Getting Started\n3. Training\n4. Evaluation\n5. Contributors\n6. Citation\n7. Other Resources\n🛠"
+    },
+    {
+      "name": "martin-marek/score-centering",
+      "url": "https://github.com/martin-marek/score-centering",
+      "summary": "📄Score Centering Stabilizes Off-policy Reinforcement Learning",
+      "stars": 269,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Score Centering\nOfficial repository for the paper Score Centering Stabilizes Off-policy Reinforcement Learning\nScore centering stabilizes RL under training-inference mismatch (TIM) by canceling drift . Score Centering can be used alone or applied on top of importance sampling.\nUsing Score Centering\nScore centering has now been implemented in most major RL frameworks:\nverl\nTRL ( AsyncGRPOTrainer default)\nslime\nMiles\nprime-rl (upcoming default)\nMolt\nSkyRL\nVime\nTinker\nThis repository's primary function is to provide a reference implementation and to enable the reproducibility of the experiments from the paper.\nLoss function\nWe store the sampler's top-k logprobs (k=128) and model the tail with the trainer's distribution, rescaled to match the sampler's tail mass.\nThe implementations below return a loss per token. train logp has shape [..., V] ; samp logp and topk ids have shape [..., k] . Sampled token IDs and logprobs have shape [...] ; advantages broadcast to that shape. Use float32 logprobs, without renormalizing the top-k head, and retain the sampled token's logprob even when it falls outside the head.\nOmit weight fn for vanilla score centering, or pass tis weight / mis weight to c"
     }
   ]
 }

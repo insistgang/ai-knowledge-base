@@ -1,0 +1,641 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-08-06T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/kreeben/resin",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "kreeben/resin",
+        "url": "https://github.com/kreeben/resin",
+        "summary": "Language model search engine built on a vector database and an anything key/value store.",
+        "stars": 578,
+        "language": "C#",
+        "topics": [
+          "information-retrieval",
+          "language-model",
+          "machine-learning",
+          "nlu",
+          "nlu-engine",
+          "resin",
+          "search",
+          "search-algorithms",
+          "search-engine",
+          "vector-space",
+          "vector-space-model"
+        ],
+        "readme_excerpt": "Resin\nIntroduction\nThis is a reboot of the old Resin search engine/machine learning project.\nResin is a vector space search engine, a vector database and an anything key/value store. It powers efficient string processing, vector operations, and custom storage primitives designed for speed and simplicity. It can produce large language models out of strings and large anything models out of byte arrays.\nHighlights\nFast key/value storage with page/column readers and writers\nPractical text analysis utilities for strings, bags of words/chars, and vectors\nCommandline tools for building and validating lexicons and comparing strings\nClean, dependency light design that is easy to extend\nKey/Value Column Semantics\nColumnWriter\nTryPut(TKey key, ReadOnlySpan value)\nInserts the key/value only if the key does not exist in the column-wide snapshot (previous pages included).\nReturns false when the key already exists; otherwise writes to the current page.\nTriggers page serialization when the page becomes full.\nPutOrAppend(TKey key, ReadOnlySpan value)\nIf the key exists anywhere in the column, no new key is stored. Instead, values are linked using a fixed-size node ( LinkedAddressNode ) written to th"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 kreeben/resin，Language model search engine built on a vector database and ",
+        "tech_highlights": [
+          "C# 项目, 578 stars",
+          "标签: information-retrieval, language-model, machine-learning"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(578 stars)和标签(information-retrieval, language-model, machine-learning)的启发式评分。",
+        "suggested_tags": [
+          "information-retrieval",
+          "language-model",
+          "machine-learning",
+          "nlu",
+          "nlu-engine"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/Fazmin/AILearningGuide",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "Fazmin/AILearningGuide",
+        "url": "https://github.com/Fazmin/AILearningGuide",
+        "summary": "Interactive desktop app with 62 labs covering ML fundamentals, transformers, RAG, agents, fine-tuning and quantization and more.",
+        "stars": 335,
+        "language": "TypeScript",
+        "topics": [
+          "ai",
+          "ai-education",
+          "deep-learning",
+          "educational",
+          "educational-resources",
+          "educational-tool",
+          "generative-ai",
+          "interactive-learning",
+          "learning",
+          "llm",
+          "machine-learning",
+          "offline-first",
+          "onnx",
+          "transformers"
+        ],
+        "readme_excerpt": "Discover AI: A Learning Guide\nA desktop app that teaches you how modern AI works by letting you play with it.\nThere are 62 small hands-on labs. In each one you move a slider, click a word, or train a tiny model, and you watch what changes. Next to every lab there is a short lesson that explains what you just saw. You can read it in short, simple sentences, in plain everyday words, or in the more technical version.\nTry it in your browser . There's nothing to install.\nWatch the tour as a video for a sharper version.\nAbout\nI wanted to create a single place for anyone to learn AI. One that runs on your own computer, keeps track of what you've learned, lets you challenge yourself when you're ready, and makes hard ideas easier to understand through visuals and hands-on play.\nWhat's inside\nThe 62 labs are split into seven groups. You can go in order or jump to whatever you're curious about.\nGroup What you'll learn\nStart with the groundwork (1 to 8) What AI is, three math labs (vectors and matrices, slopes and gradients, probability and surprise), data and features, classic machine learning, the training loop, and how we know a model works\nBuild the foundations (9 to 17) Tokens and embeddi"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 Fazmin/AILearningGuide，Interactive desktop app with 62 labs covering ML fundamental",
+        "tech_highlights": [
+          "TypeScript 项目, 335 stars",
+          "标签: ai, ai-education, deep-learning"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(335 stars)和标签(ai, ai-education, deep-learning)的启发式评分。",
+        "suggested_tags": [
+          "ai",
+          "ai-education",
+          "deep-learning",
+          "educational",
+          "educational-resources"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/masonmosen/muse-video-prompt-skill",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "masonmosen/muse-video-prompt-skill",
+        "url": "https://github.com/masonmosen/muse-video-prompt-skill",
+        "summary": "Prompt engineering workflow for Muse Video 2 (30s single-take): six-part templates → generation → stitching → frame verification. Muse Video 2 内置视频提示词实战",
+        "stars": 1185,
+        "language": "Python",
+        "topics": [
+          "agent-skills",
+          "ai-video",
+          "character-consistency",
+          "claude",
+          "claude-skills",
+          "muse",
+          "muse-video",
+          "muse-video-2",
+          "prompt-engineering",
+          "prompts",
+          "short-video",
+          "video-generation"
+        ],
+        "readme_excerpt": "Muse Video Prompt Skill\nEnglish 简体中文\nA battle-tested workflow skill for Muse's built-in video generation (Muse Video): from prompt to final cut.\nMuse Video 2: up to 30s in a single generation — if you state the duration. This skill teaches the prompt structure that makes the full 30 seconds land.\nWhat's new in v2.0.0\nMuse Video 2 raised the single-generation cap from 10s to 30s. The catch: state the target duration in the prompt, or the model defaults to 10s and compresses your beats.\nPrompt template updated: beats timed across the full stated duration.\nStitching workflow now applies only to pieces longer than 30s.\nAdded ffprobe duration verification — a 20s prompt is not proof of a 20s output.\nAvailability notes updated: a 403 means region/account availability; model overloaded is transient upstream load. They need different responses.\nHonesty line unchanged: built-in video does not promise face lock.\nDemo\nCase notes from the library (see references/cases/ ):\n20s single generation (2026-12-25, measured) — with the duration stated in the prompt, one generation held a full 20.000s timeline; without a stated duration, the model defaults to 10s.\nHangzhou National Day trip, 30.04s, 9:1"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 masonmosen/muse-video-prompt-skill，Prompt engineering workflow for Muse Video 2 (30s single-tak",
+        "tech_highlights": [
+          "Python 项目, 1185 stars",
+          "标签: agent-skills, ai-video, character-consistency"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(1185 stars)和标签(agent-skills, ai-video, character-consistency)的启发式评分。",
+        "suggested_tags": [
+          "agent-skills",
+          "ai-video",
+          "character-consistency",
+          "claude",
+          "claude-skills"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/redis-developer/ArXivChatGuru",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "redis-developer/ArXivChatGuru",
+        "url": "https://github.com/redis-developer/ArXivChatGuru",
+        "summary": "Use ArXiv ChatGuru to talk to research papers. This app uses LangChain, OpenAI, Streamlit, and Redis as a vector database/semantic cache.",
+        "stars": 562,
+        "language": "Python",
+        "topics": [
+          "ai",
+          "arxiv",
+          "langchain",
+          "machine-learning",
+          "openai",
+          "python",
+          "question-answering",
+          "rag",
+          "redis",
+          "retrieval",
+          "retrieval-augmented-generation",
+          "streamlit",
+          "vector-database",
+          "vector-search"
+        ],
+        "readme_excerpt": "<a href=\"\nArXiv ChatGuru\nArXiv ChatGuru is a Streamlit app that turns a topic from arXiv into a topic-scoped Redis vector index. It fetches papers, chunks them, stores embeddings in Redis, and lets you ask grounded questions against the papers you loaded.\nThis app is a learning project for academic RAG. It is intentionally simple and is meant to show how Redis fits into a paper Q&A workflow, not to act as a production-ready research assistant.\nWhat Redis does in this app\nStores topic-specific paper chunks and embeddings\nPowers vector search for retrieval\nLets you inspect the active index from the built-in stats page\nHow it works\n1. Enter a topic and choose how many papers to load.\n2. The app pulls papers from arXiv and splits them into chunks.\n3. OpenAI generates embeddings for those chunks.\n4. Redis stores the chunks and embeddings in a topic-scoped index.\n5. LangChain retrieves the closest chunks for each user question and sends that context to the chat model.\nPrerequisites\nPython 3.13 for local development\nDocker Desktop if you want the Docker-first flow\nAn OpenAI API key\nEnvironment setup\nCreate a .env file from the template:\nThen set at least:\nThe default template uses:\nOPENAI"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 redis-developer/ArXivChatGuru，Use ArXiv ChatGuru to talk to research papers. This app uses",
+        "tech_highlights": [
+          "Python 项目, 562 stars",
+          "标签: ai, arxiv, langchain"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(562 stars)和标签(ai, arxiv, langchain)的启发式评分。",
+        "suggested_tags": [
+          "ai",
+          "arxiv",
+          "langchain",
+          "machine-learning",
+          "openai"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/WillowHe/EvoOpt_oppangu_optimization_model",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "WillowHe/EvoOpt_oppangu_optimization_model",
+        "url": "https://github.com/WillowHe/EvoOpt_oppangu_optimization_model",
+        "summary": "A set of solutions is provided, leveraging Openpangu - 7B as the base model for fine - tuning and application of large language models (LLMs) in operations research optimization tasks. ",
+        "stars": 314,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "EvoOpt-LLM\nOverview\nEvoOpt-LLM provides a comprehensive suite of solutions for fine-tuning and applying Large Language Models (LLMs) to operations research (OR) optimization tasks, using Openpangu-7B as the base model. By integrating modules for model fine-tuning, end-to-end automated modeling, generation of new constraints, and variable pruning, it aims to enhance the specialized capabilities of LLMs in the field of operations research.\nDetailed information and technical specifications for Openpangu-7B can be found at:\nCore Features\nModel Fine-tuning: Utilizes efficient fine-tuning techniques such as LoRA to perform specialized training on the Openpangu-7B base model using domain-specific operations research datasets, primarily achieving the following three functions:\nEnd-to-End Automated Modeling: Automatically generates mathematical models (e.g., linear programming models) for optimization problems from natural language descriptions using the fine-tuned model.\nEnd-to-End Generation of New Constraints: Automatically generates new constraints for existing linear programming models to extend problem scenarios.\nVariable Pruning: Identifies and safely fixes decision variables with ze"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 WillowHe/EvoOpt_oppangu_optimization_model，A set of solutions is provided, leveraging Openpangu - 7B as",
+        "tech_highlights": [
+          "Python 项目, 314 stars"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(314 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/kreeben/resin",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/Fazmin/AILearningGuide",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/masonmosen/muse-video-prompt-skill",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/redis-developer/ArXivChatGuru",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/WillowHe/EvoOpt_oppangu_optimization_model",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 5,
+        "passed_count": 0
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-08-06.json",
+    "knowledge/articles/2026-08-06-github-trending-kreeben-resin.json",
+    "knowledge/articles/2026-08-06-github-trending-fazmin-ailearningguide.json",
+    "knowledge/articles/2026-08-06-github-trending-masonmosen-muse-video-prompt-skill.json",
+    "knowledge/articles/2026-08-06-github-trending-redis-developer-arxivchatguru.json",
+    "knowledge/articles/2026-08-06-github-trending-willowhe-evoopt-oppangu-optimization-model.json",
+    "knowledge/metrics/cost-2026-08-06.json"
+  ],
+  "flagged_at": "2026-12-28T17:05:37Z",
+  "iteration": 1,
+  "analyses_count": 5,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 kreeben/resin，Language model search engine built on a vector database and ",
+      "tech_highlights": [
+        "C# 项目, 578 stars",
+        "标签: information-retrieval, language-model, machine-learning"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(578 stars)和标签(information-retrieval, language-model, machine-learning)的启发式评分。",
+      "suggested_tags": [
+        "information-retrieval",
+        "language-model",
+        "machine-learning",
+        "nlu",
+        "nlu-engine"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 Fazmin/AILearningGuide，Interactive desktop app with 62 labs covering ML fundamental",
+      "tech_highlights": [
+        "TypeScript 项目, 335 stars",
+        "标签: ai, ai-education, deep-learning"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(335 stars)和标签(ai, ai-education, deep-learning)的启发式评分。",
+      "suggested_tags": [
+        "ai",
+        "ai-education",
+        "deep-learning",
+        "educational",
+        "educational-resources"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 masonmosen/muse-video-prompt-skill，Prompt engineering workflow for Muse Video 2 (30s single-tak",
+      "tech_highlights": [
+        "Python 项目, 1185 stars",
+        "标签: agent-skills, ai-video, character-consistency"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(1185 stars)和标签(agent-skills, ai-video, character-consistency)的启发式评分。",
+      "suggested_tags": [
+        "agent-skills",
+        "ai-video",
+        "character-consistency",
+        "claude",
+        "claude-skills"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 redis-developer/ArXivChatGuru，Use ArXiv ChatGuru to talk to research papers. This app uses",
+      "tech_highlights": [
+        "Python 项目, 562 stars",
+        "标签: ai, arxiv, langchain"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(562 stars)和标签(ai, arxiv, langchain)的启发式评分。",
+      "suggested_tags": [
+        "ai",
+        "arxiv",
+        "langchain",
+        "machine-learning",
+        "openai"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 WillowHe/EvoOpt_oppangu_optimization_model，A set of solutions is provided, leveraging Openpangu - 7B as",
+      "tech_highlights": [
+        "Python 项目, 314 stars"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(314 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/kreeben/resin",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/Fazmin/AILearningGuide",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/masonmosen/muse-video-prompt-skill",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/redis-developer/ArXivChatGuru",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/WillowHe/EvoOpt_oppangu_optimization_model",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 0,
+      "total_count": 5,
+      "passed_count": 0
+    }
+  },
+  "errors": []
+}

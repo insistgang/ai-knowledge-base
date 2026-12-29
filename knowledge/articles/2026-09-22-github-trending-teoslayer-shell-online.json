@@ -1,0 +1,31 @@
+{
+  "id": "github-20260922-teoslayer-shell-online",
+  "title": "TeoSlayer/shell.online: shell.online 是 TypeScript 开源工具，可将本机终端或 AI 编程代理会话通过浏览器远程访问，支持",
+  "source": "github-trending",
+  "source_url": "https://github.com/TeoSlayer/shell.online",
+  "collected_at": "2026-09-22T00:00:00Z",
+  "summary": "shell.online 是 TypeScript 开源工具，可将本机终端或 AI 编程代理会话通过浏览器远程访问，支持手机、平板、多设备共享与协作，基于 Cloudflare Workers，无需账号。",
+  "analysis": {
+    "tech_highlights": [
+      "将本机终端或 AI 代理会话映射到浏览器，支持跨设备访问",
+      "提供链接、密码和二维码快速接入，支持邀请协作者",
+      "基于 Cloudflare Workers 与 xterm，支持自托管",
+      "兼容 Claude Code、Codex、OpenCode 等代理及任意终端命令"
+    ],
+    "relevance_score": 7,
+    "reason": "对需要远程查看或共享终端、AI 编程代理会话的开发者有直接帮助，架构轻量且开源；但仅启动新进程、不附加已有进程，且依赖主机保持在线，适用场景相对特定。",
+    "risks": []
+  },
+  "tags": [
+    "terminal",
+    "remote-access",
+    "cloudflare-workers",
+    "mcp",
+    "collaboration",
+    "self-hosted"
+  ],
+  "audience": [
+    "developer"
+  ],
+  "status": "reviewed"
+}

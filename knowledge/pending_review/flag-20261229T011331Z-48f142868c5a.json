@@ -1,0 +1,902 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-10-22T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": 6.1,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/Hedlen/Awesome-Multimodal-Intelligence",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 5,
+        "relevance": 6,
+        "originality": 4,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "未说明更新频率与收录规模，摘要可更具体。"
+        },
+        {
+          "field": "analysis",
+          "note": "“持续更新”仅由 News 条目支持，可注明依据；tech_highlights 多为条目罗列，非技术深度。"
+        }
+      ],
+      "overall_comment": "资源合集类项目，摘要与索引结构描述准确，但本身无技术实现细节，原创性有限。",
+      "raw": {
+        "name": "Hedlen/Awesome-Multimodal-Intelligence",
+        "url": "https://github.com/Hedlen/Awesome-Multimodal-Intelligence",
+        "summary": "专注于 VLM、VLA、世界模型及通用具身智能等方向，收录前沿论文、开源代码与数据集，追踪从感知到决策的下一代智能体技术。  A curated collection for multimodal intelligence research, covering VLMs, VLAs, World Models, and embodied AI — tracking next-generation agent technologies from perception to decision-making, with a focus on papers, code, and datasets.",
+        "stars": 138,
+        "language": "unknown",
+        "topics": [],
+        "readme_excerpt": "Awesome Multimodal Intelligence\n专注于 VLM、VLA、世界模型及通用具身智能等方向，收录前沿论文、开源代码与数据集，追踪从感知到决策的下一代智能体技术。\nA curated collection for multimodal intelligence research, covering VLMs, VLAs, World Models, and embodied AI — tracking next-generation agent technologies from perception to decision-making, with a focus on papers, code, and datasets.\n如果本仓库对你有帮助，欢迎 Star ⭐ 或分享 ⬆️，感谢支持！\nIf you find this repository helpful, please consider Stars ⭐ or Sharing ⬆️. Thanks.\n📌 News\n2026.4 : 全面更新 VLM（新增 SigLIP/SigLIP2、Qwen2.5-VL、Qwen3-VL、InternVL3、Molmo、Emu3 等），新增世界模型与具身 AI 专题，补全训练数据集与评估 Benchmark。\n2026.4 : Major update — added SigLIP/SigLIP2, Qwen2.5-VL, Qwen3-VL, InternVL3, Molmo, Emu3 to VLMs; launched World Models and Embodied AI collections with full datasets and benchmarks.\n📂 Collection Index\nTopic Description Link\n🖼️ Vision Language Models (VLMs) 视觉语言模型：感知、理解与多模态推理 / Perception, understanding, and multimodal reasoning 📄 View\n🤖 Vision Language Action Models (VLAs) 视觉语言动作模型：从感知到物理决策 / From perception to physical decision-making 📄 View\n🌍 World Models 世界模型：环境建模与预测性规划 / Environment modeling and predictive planning 📄 View\n🧠 Embodied AI 通用具身智能：感知、规划与执行的统一 / Unified perception, planning, and execution 📄 View\n🗺️ Res"
+      },
+      "analysis": {
+        "summary": "多模态智能研究资源合集，收录 VLM、VLA、世界模型与具身智能方向的论文、代码和数据集，并持续更新。",
+        "tech_highlights": [
+          "覆盖 VLM、VLA、世界模型、具身智能四大方向，形成从感知到决策的索引",
+          "收录 SigLIP/SigLIP2、Qwen2.5-VL、Qwen3-VL、InternVL3、Molmo、Emu3 等模型条目",
+          "补充训练数据集与评估 Benchmark 专题"
+        ],
+        "relevance_score": 6,
+        "reason": "作为论文与资源索引，对多模态和具身智能研究者有参考价值，但本身不含代码或方法创新，短期直接帮助有限。",
+        "suggested_tags": [
+          "awesome-list",
+          "multimodal",
+          "vlm",
+          "embodied-ai",
+          "world-models"
+        ],
+        "audience": [
+          "researcher",
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": 6.8,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/holaboss-ai/holaOS",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 6,
+        "relevance": 8,
+        "originality": 6,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "“基于 TypeScript/Electron”中 Electron 未在 evidence 中出现，仅语言为 TypeScript，应删除 Electron 推断。"
+        },
+        {
+          "field": "analysis",
+          "note": "tech_highlights 中“基于 Electron 的桌面工作区”同样缺乏证据支持。"
+        }
+      ],
+      "overall_comment": "摘要覆盖本地优先、MCP、多模型等核心卖点，但部分技术栈描述超出证据范围。",
+      "raw": {
+        "name": "holaboss-ai/holaOS",
+        "url": "https://github.com/holaboss-ai/holaOS",
+        "summary": "Open-source agentic workspace enterprises can make their own. Connect the systems you already run — 100+ integrations, MCP, chat tools, apps, browser, local files — with shared memory. Any agent (Claude Code, Codex), any model, or BYOK. Set up in clicks, not months. Local-first: your data never leaves your machines.",
+        "stars": 11261,
+        "language": "TypeScript",
+        "topics": [
+          "agent",
+          "agent-harness",
+          "agent-os",
+          "agentic",
+          "ai",
+          "ai-agent",
+          "ai-agents",
+          "artificial-intelligence",
+          "claude-code",
+          "codex",
+          "electron",
+          "holaboss",
+          "holaos",
+          "llm",
+          "mcp",
+          "memory",
+          "model-context-protocol",
+          "runtime",
+          "typescript",
+          "workspace"
+        ],
+        "readme_excerpt": "The Agentic Workspace Where Your Apps and Your Agent Sit Side by Side\nEvery company works differently. HolaOS is the workspace you shape to fit — connect the systems and chat tools you already run, add the skills and apps your team needs, run any model or agent. Set up in clicks, not months. Local-first, so none of it leaves your machines.\n<a href=\" ·\n<a href=\" ·\n·\nQuick Start\n⭐ If holaOS is useful, a star helps more builders find it.\n✨ Why HolaOS is different\nMost agent products hand you a finished product and hope it fits your work. HolaOS hands you the parts. Apps, chat tools, skills, integrations, models, agents, memory — you assemble the workspace around how your work actually runs, and change it whenever the work changes. Because everything runs locally, customizing it never means handing your work to someone else's cloud.\n🪟 HolaApps — apps and agent, side by side\nInstall apps from the in-workspace marketplace and they open as real, interactive surfaces right beside your agent. Watch it work inside the app, step in whenever you want, and the result lands in place — not a wall of chat text, but the actual app, driven by the agent, next to the agent.\nReal surfaces, not chat — e"
+      },
+      "analysis": {
+        "summary": "HolaOS 是开源的本地优先智能体工作区，基于 TypeScript/Electron，支持 100+ 集成、MCP、共享记忆，可接入 Claude Code、Codex 或任意模型。",
+        "tech_highlights": [
+          "本地优先架构，数据不离开本机，支持 BYOK 与任意模型/智能体接入",
+          "通过 MCP 与 100+ 集成连接现有系统，并提供共享记忆",
+          "HolaApps 应用市场，应用与智能体并排交互，而非纯聊天界面",
+          "基于 Electron 的桌面工作区，支持浏览器、本地文件与聊天工具"
+        ],
+        "relevance_score": 7,
+        "reason": "面向企业智能体工作区的完整开源方案，集成 MCP、多模型与本地优先设计，对开发者和团队落地智能体有直接参考价值；但项目较新，成熟度与生态尚待验证。",
+        "suggested_tags": [
+          "agent",
+          "mcp",
+          "local-first",
+          "electron",
+          "typescript",
+          "workspace"
+        ],
+        "audience": [
+          "developer",
+          "enterprise-team",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 7,
+      "source": "github",
+      "source_index": 6,
+      "alignment_valid": true,
+      "weighted_total": 6.65,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/umple/umple",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 7,
+        "relevance": 4,
+        "originality": 7,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "relevance",
+          "note": "证据未涉及 AI/LLM/Agent 能力，与审核主题相关性低"
+        },
+        {
+          "field": "technical_depth",
+          "note": "未说明双向嵌入的具体语法或生成流程细节"
+        }
+      ],
+      "overall_comment": "摘要准确描述模型导向编程与多语言代码生成，技术细节有论文与发布记录支撑，但与 AI/LLM/Agent 主题关联较弱，属传统模型驱动开发工具。",
+      "raw": {
+        "name": "umple/umple",
+        "url": "https://github.com/umple/umple",
+        "summary": "Umple: Model-Oriented Programming - embed models in code and vice versa and generate complete systems. Save yourself lots of coding. Do it collaboratively online in UmpleOnline, in an IDE or on the command line.",
+        "stars": 278,
+        "language": "Java",
+        "topics": [
+          "class-diagram",
+          "code-generation",
+          "editor",
+          "low-code",
+          "modeling",
+          "state-machine",
+          "uml",
+          "umple"
+        ],
+        "readme_excerpt": "Umple Modelling Language\nBuild Status\nOS Linux Jenkins Windows Appveyor\nStatus\nDescription\nThis is the main project for various Umple subprojects and components.\nUmple is a model-oriented programming technology, allowing developers to embed modelling concepts (e.g. UML associations, state machines), patterns, generation templates, and other abstractions in traditional code, and vice versa. It generates high quality code for Java, C++ and PhP (Python in beta), as well as diagrams, metrics and many other artifacts. It can be embeded in the above languages as well as embed them.\nThe project homepage is located at\nThere are a large number of scientific papers about Umple listed at:\nCite the overall project as: Timothy C. Lethbridge, Andrew Forward, Omar Badreddin, Dusan Brestovansky, Miguel Garzon, Hamoud Aljamaan, Sultan Eid, Ahmed Husseini Orabi, Mahmoud Husseini Orabi, Vahdat Abdelzad, Opeyemi Adesina, Aliaa Alghamdi, Abdulaziz Algablan, Amid Zakariapour,\n\"Umple: Model-Driven Development for Open Source and Education\", Science of Computer Programming , 2021,\nCite latest software release as: University of Ottawa, Umple,\nReleases are created 1-4 times a year, but UmpleOnline always ha"
+      },
+      "analysis": {
+        "summary": "Umple 是模型导向编程语言，可在 Java/C++/PHP 代码中嵌入 UML 关联、状态机等建模概念，并反向生成代码、图表与度量。",
+        "tech_highlights": [
+          "模型与代码双向嵌入：在传统代码中嵌入 UML 关联、状态机等抽象，也可从模型生成代码",
+          "多目标代码生成：支持 Java、C++、PHP，Python 处于 beta 阶段",
+          "除代码外还可生成图表、度量等多种制品",
+          "提供 UmpleOnline 在线协作建模、IDE 插件与命令行多种使用方式",
+          "有学术论文与持续发布记录（每年 1-4 次发布）"
+        ],
+        "relevance_score": 6,
+        "reason": "模型驱动开发与低代码方向有参考价值，支持多语言代码生成和在线建模，但属于较专门的建模语言生态，对主流开发流程的直接帮助有限，短期价值中等。",
+        "suggested_tags": [
+          "uml",
+          "model-driven-development",
+          "code-generation",
+          "low-code",
+          "state-machine",
+          "java"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.65,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/Battam1111/omniseek",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要未提及“登录站点默认关闭、使用用户自己的登录态”这一关键隐私设定，建议补充。"
+            },
+            {
+              "field": "analysis",
+              "note": "tech_highlights 中“小红书”未在 evidence 中出现，属无证据推断，应删除。"
+            }
+          ],
+          "overall_comment": "摘要准确概括了 MCP 插件定位与覆盖来源，技术细节有 README 支撑；但覆盖质量与稳定性缺乏证据，需说明。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 6.1,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/Hedlen/Awesome-Multimodal-Intelligence",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 5,
+            "relevance": 6,
+            "originality": 4,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未说明更新频率与收录规模，摘要可更具体。"
+            },
+            {
+              "field": "analysis",
+              "note": "“持续更新”仅由 News 条目支持，可注明依据；tech_highlights 多为条目罗列，非技术深度。"
+            }
+          ],
+          "overall_comment": "资源合集类项目，摘要与索引结构描述准确，但本身无技术实现细节，原创性有限。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 8.05,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/fkiene/llmtrim",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "“输入降 31%、输出降 74%”应标注为项目自述的 112 个 A/B 案例结果，避免被误读为独立验证。"
+            },
+            {
+              "field": "analysis",
+              "note": "“本地 MITM 代理”中的 MITM 表述在 evidence 中未出现，建议改为“本地代理”。"
+            }
+          ],
+          "overall_comment": "摘要准确反映代理压缩机制与收益数据，技术细节充分；收益数据为项目自述，需保留验证提示。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 6.8,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/holaboss-ai/holaOS",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "“基于 TypeScript/Electron”中 Electron 未在 evidence 中出现，仅语言为 TypeScript，应删除 Electron 推断。"
+            },
+            {
+              "field": "analysis",
+              "note": "tech_highlights 中“基于 Electron 的桌面工作区”同样缺乏证据支持。"
+            }
+          ],
+          "overall_comment": "摘要覆盖本地优先、MCP、多模型等核心卖点，但部分技术栈描述超出证据范围。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.85,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/xa11y/xa11y",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "analysis",
+              "note": "tech_highlights 中“Windows UIA”为合理推断但 evidence 未明示，建议标注为推断或删除。"
+            },
+            {
+              "field": "summary",
+              "note": "可补充 macOS 权限要求（Accessibility、屏幕录制）这一使用门槛。"
+            }
+          ],
+          "overall_comment": "摘要准确，技术细节（三平台无障碍 API、多语言绑定、pytest 插件）有 README 支撑，面向 computer-use agent 相关性明确。"
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": 7.1,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/civai-technologies/cursor-agent",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 9,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "README 仅列举功能，未提供函数调用机制、权限系统实现或模型切换方式的具体技术细节"
+            },
+            {
+              "field": "originality",
+              "note": "多模型编码代理与权限控制属常见组合，证据未体现独特设计"
+            }
+          ],
+          "overall_comment": "摘要准确概括了多模型编码代理的核心功能，但证据仅停留在功能列表层面，缺少架构、测试与成熟度细节，同类项目较多，差异化有限。"
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": 6.65,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/umple/umple",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 4,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "relevance",
+              "note": "证据未涉及 AI/LLM/Agent 能力，与审核主题相关性低"
+            },
+            {
+              "field": "technical_depth",
+              "note": "未说明双向嵌入的具体语法或生成流程细节"
+            }
+          ],
+          "overall_comment": "摘要准确描述模型导向编程与多语言代码生成，技术细节有论文与发布记录支撑，但与 AI/LLM/Agent 主题关联较弱，属传统模型驱动开发工具。"
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": 7.3,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/huggingface/chat-ui",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 5,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "originality",
+              "note": "开源 LLM 聊天前端较多，证据未体现独特技术突破"
+            }
+          ],
+          "overall_comment": "摘要准确，技术细节（SvelteKit、OpenAI 兼容协议、数据库与 Docker 部署）有 README 支撑，作为生产级聊天前端实用性强，但定位为界面层，创新性一般。"
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": 7.65,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/jeffrey-zang/opus",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "未说明 LLM 决策循环、错误处理或后台运行的具体实现机制"
+            },
+            {
+              "field": "formatting",
+              "note": "证据未提供明确的受众或标签信息，受众判断依据不足"
+            }
+          ],
+          "overall_comment": "摘要准确概括 macOS 后台 computer-use 代理，工具编排与上下文来源描述具体，对 Agent 开发有参考价值；但仅限 macOS、依赖 OpenAI API，效果与成熟度未证实。"
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": 7.45,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/hassancs91/claude-image-generation",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "未说明 Agent Skills 的调用协议、结果校验方式或扩散模型集成的具体细节"
+            },
+            {
+              "field": "originality",
+              "note": "三级方案有分层设计特色，但证据显示主要为教程配套代码，创新影响范围有限"
+            }
+          ],
+          "overall_comment": "摘要准确呈现三级图像生成方案与故事书流水线，Agent Skills 编排思路有特色；但整体偏教程示例，缺少效果验证与工程成熟度证据。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 10,
+        "total_count": 10,
+        "passed_count": 7
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-10-22.json",
+    "knowledge/articles/2026-10-22-github-trending-battam1111-omniseek.json",
+    "knowledge/articles/2026-10-22-github-trending-fkiene-llmtrim.json",
+    "knowledge/articles/2026-10-22-github-trending-xa11y-xa11y.json",
+    "knowledge/articles/2026-10-22-github-trending-civai-technologies-cursor-agent.json",
+    "knowledge/articles/2026-10-22-github-trending-huggingface-chat-ui.json",
+    "knowledge/articles/2026-10-22-github-trending-jeffrey-zang-opus.json",
+    "knowledge/articles/2026-10-22-github-trending-hassancs91-claude-image-generation.json",
+    "knowledge/metrics/cost-2026-10-22.json"
+  ],
+  "flagged_at": "2026-12-29T01:13:31Z",
+  "iteration": 1,
+  "analyses_count": 3,
+  "analyses": [
+    {
+      "summary": "多模态智能研究资源合集，收录 VLM、VLA、世界模型与具身智能方向的论文、代码和数据集，并持续更新。",
+      "tech_highlights": [
+        "覆盖 VLM、VLA、世界模型、具身智能四大方向，形成从感知到决策的索引",
+        "收录 SigLIP/SigLIP2、Qwen2.5-VL、Qwen3-VL、InternVL3、Molmo、Emu3 等模型条目",
+        "补充训练数据集与评估 Benchmark 专题"
+      ],
+      "relevance_score": 6,
+      "reason": "作为论文与资源索引，对多模态和具身智能研究者有参考价值，但本身不含代码或方法创新，短期直接帮助有限。",
+      "suggested_tags": [
+        "awesome-list",
+        "multimodal",
+        "vlm",
+        "embodied-ai",
+        "world-models"
+      ],
+      "audience": [
+        "researcher",
+        "developer"
+      ]
+    },
+    {
+      "summary": "HolaOS 是开源的本地优先智能体工作区，基于 TypeScript/Electron，支持 100+ 集成、MCP、共享记忆，可接入 Claude Code、Codex 或任意模型。",
+      "tech_highlights": [
+        "本地优先架构，数据不离开本机，支持 BYOK 与任意模型/智能体接入",
+        "通过 MCP 与 100+ 集成连接现有系统，并提供共享记忆",
+        "HolaApps 应用市场，应用与智能体并排交互，而非纯聊天界面",
+        "基于 Electron 的桌面工作区，支持浏览器、本地文件与聊天工具"
+      ],
+      "relevance_score": 7,
+      "reason": "面向企业智能体工作区的完整开源方案，集成 MCP、多模型与本地优先设计，对开发者和团队落地智能体有直接参考价值；但项目较新，成熟度与生态尚待验证。",
+      "suggested_tags": [
+        "agent",
+        "mcp",
+        "local-first",
+        "electron",
+        "typescript",
+        "workspace"
+      ],
+      "audience": [
+        "developer",
+        "enterprise-team",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "Umple 是模型导向编程语言，可在 Java/C++/PHP 代码中嵌入 UML 关联、状态机等建模概念，并反向生成代码、图表与度量。",
+      "tech_highlights": [
+        "模型与代码双向嵌入：在传统代码中嵌入 UML 关联、状态机等抽象，也可从模型生成代码",
+        "多目标代码生成：支持 Java、C++、PHP，Python 处于 beta 阶段",
+        "除代码外还可生成图表、度量等多种制品",
+        "提供 UmpleOnline 在线协作建模、IDE 插件与命令行多种使用方式",
+        "有学术论文与持续发布记录（每年 1-4 次发布）"
+      ],
+      "relevance_score": 6,
+      "reason": "模型驱动开发与低代码方向有参考价值，支持多语言代码生成和在线建模，但属于较专门的建模语言生态，对主流开发流程的直接帮助有限，短期价值中等。",
+      "suggested_tags": [
+        "uml",
+        "model-driven-development",
+        "code-generation",
+        "low-code",
+        "state-machine",
+        "java"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.65,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/Battam1111/omniseek",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要未提及“登录站点默认关闭、使用用户自己的登录态”这一关键隐私设定，建议补充。"
+          },
+          {
+            "field": "analysis",
+            "note": "tech_highlights 中“小红书”未在 evidence 中出现，属无证据推断，应删除。"
+          }
+        ],
+        "overall_comment": "摘要准确概括了 MCP 插件定位与覆盖来源，技术细节有 README 支撑；但覆盖质量与稳定性缺乏证据，需说明。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 6.1,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/Hedlen/Awesome-Multimodal-Intelligence",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 5,
+          "relevance": 6,
+          "originality": 4,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未说明更新频率与收录规模，摘要可更具体。"
+          },
+          {
+            "field": "analysis",
+            "note": "“持续更新”仅由 News 条目支持，可注明依据；tech_highlights 多为条目罗列，非技术深度。"
+          }
+        ],
+        "overall_comment": "资源合集类项目，摘要与索引结构描述准确，但本身无技术实现细节，原创性有限。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 8.05,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/fkiene/llmtrim",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "“输入降 31%、输出降 74%”应标注为项目自述的 112 个 A/B 案例结果，避免被误读为独立验证。"
+          },
+          {
+            "field": "analysis",
+            "note": "“本地 MITM 代理”中的 MITM 表述在 evidence 中未出现，建议改为“本地代理”。"
+          }
+        ],
+        "overall_comment": "摘要准确反映代理压缩机制与收益数据，技术细节充分；收益数据为项目自述，需保留验证提示。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 6.8,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/holaboss-ai/holaOS",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "“基于 TypeScript/Electron”中 Electron 未在 evidence 中出现，仅语言为 TypeScript，应删除 Electron 推断。"
+          },
+          {
+            "field": "analysis",
+            "note": "tech_highlights 中“基于 Electron 的桌面工作区”同样缺乏证据支持。"
+          }
+        ],
+        "overall_comment": "摘要覆盖本地优先、MCP、多模型等核心卖点，但部分技术栈描述超出证据范围。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.85,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/xa11y/xa11y",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "analysis",
+            "note": "tech_highlights 中“Windows UIA”为合理推断但 evidence 未明示，建议标注为推断或删除。"
+          },
+          {
+            "field": "summary",
+            "note": "可补充 macOS 权限要求（Accessibility、屏幕录制）这一使用门槛。"
+          }
+        ],
+        "overall_comment": "摘要准确，技术细节（三平台无障碍 API、多语言绑定、pytest 插件）有 README 支撑，面向 computer-use agent 相关性明确。"
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": 7.1,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/civai-technologies/cursor-agent",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 9,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "README 仅列举功能，未提供函数调用机制、权限系统实现或模型切换方式的具体技术细节"
+          },
+          {
+            "field": "originality",
+            "note": "多模型编码代理与权限控制属常见组合，证据未体现独特设计"
+          }
+        ],
+        "overall_comment": "摘要准确概括了多模型编码代理的核心功能，但证据仅停留在功能列表层面，缺少架构、测试与成熟度细节，同类项目较多，差异化有限。"
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": 6.65,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/umple/umple",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 4,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "relevance",
+            "note": "证据未涉及 AI/LLM/Agent 能力，与审核主题相关性低"
+          },
+          {
+            "field": "technical_depth",
+            "note": "未说明双向嵌入的具体语法或生成流程细节"
+          }
+        ],
+        "overall_comment": "摘要准确描述模型导向编程与多语言代码生成，技术细节有论文与发布记录支撑，但与 AI/LLM/Agent 主题关联较弱，属传统模型驱动开发工具。"
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": 7.3,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/huggingface/chat-ui",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 5,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "originality",
+            "note": "开源 LLM 聊天前端较多，证据未体现独特技术突破"
+          }
+        ],
+        "overall_comment": "摘要准确，技术细节（SvelteKit、OpenAI 兼容协议、数据库与 Docker 部署）有 README 支撑，作为生产级聊天前端实用性强，但定位为界面层，创新性一般。"
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": 7.65,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/jeffrey-zang/opus",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "未说明 LLM 决策循环、错误处理或后台运行的具体实现机制"
+          },
+          {
+            "field": "formatting",
+            "note": "证据未提供明确的受众或标签信息，受众判断依据不足"
+          }
+        ],
+        "overall_comment": "摘要准确概括 macOS 后台 computer-use 代理，工具编排与上下文来源描述具体，对 Agent 开发有参考价值；但仅限 macOS、依赖 OpenAI API，效果与成熟度未证实。"
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": 7.45,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/hassancs91/claude-image-generation",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "未说明 Agent Skills 的调用协议、结果校验方式或扩散模型集成的具体细节"
+          },
+          {
+            "field": "originality",
+            "note": "三级方案有分层设计特色，但证据显示主要为教程配套代码，创新影响范围有限"
+          }
+        ],
+        "overall_comment": "摘要准确呈现三级图像生成方案与故事书流水线，Agent Skills 编排思路有特色；但整体偏教程示例，缺少效果验证与工程成熟度证据。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 10,
+      "total_count": 10,
+      "passed_count": 7
+    }
+  },
+  "errors": []
+}

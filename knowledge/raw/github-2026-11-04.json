@@ -1,0 +1,144 @@
+{
+  "source": "github",
+  "collected_at": "2026-11-04T00:00:00Z",
+  "items": [
+    {
+      "name": "redai-studio/Relax",
+      "url": "https://github.com/redai-studio/Relax",
+      "summary": "An Asynchronous Reinforcement Learning Engine for Omni-Modal Post-Training at Scale",
+      "stars": 744,
+      "language": "Python",
+      "topics": [
+        "agentic-rl",
+        "distributed-training",
+        "grpo",
+        "multi-agent",
+        "multimodal",
+        "post-training",
+        "ray-serve",
+        "reinforcement-learning",
+        "rlhf"
+      ],
+      "readme_excerpt": "Relax: An Asynchronous Reinforcement Learning Engine for Omni-Modal Post-Training at Scale\nTowards Async, Omni-Modal RL at Scale, Just Relax.\n<a href=\"\n<a href=\"\n<a href=\"\n📖 English 📖 中文\nRelax ( R einforcement E ngine L everaging A gentic X -modality) is a high-performance reinforcement learning post-training framework open-sourced by the Xiaohongshu AI Infra Team for multimodal large language models. Built on Ray Serve with a service-oriented architecture, Relax uses Megatron-LM as the training backend and SGLang as the inference engine. Through the TransferQueue data transfer system, it achieves complete decoupling of training and inference, supporting end-to-end multimodal RL training from text to images, videos, and audio.\n✨ Highlights\n🌐 Full Omni-Modal Training — One unified framework for text, vision, and audio RL — one of the few systems capable of end-to-end Omni model (Qwen3-Omni) post-training\n⚙️ Service-Oriented Six-Layer Architecture — Every role is an independent Ray Serve deployment, with native service-level elastic scheduling and fault recovery\n⚡ Fully Async via TransferQueue — Rollout, Actor, ActorFwd, Reference, and Advantages run on independent GPU clusters with"
+    },
+    {
+      "name": "AgriciDaniel/claude-canvas",
+      "url": "https://github.com/AgriciDaniel/claude-canvas",
+      "summary": "AI-orchestrated visual production for Obsidian Canvas. Create presentations, flowcharts, mood boards, knowledge graphs, and galleries with intelligent layout and AI-generated content.",
+      "stars": 308,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "claude-code",
+        "claude-code-skill",
+        "knowledge-management",
+        "obsidian",
+        "open-source",
+        "second-brain"
+      ],
+      "readme_excerpt": "claude-canvas\nAI-orchestrated visual production for Obsidian Canvas. Create presentations, flowcharts, mood boards, knowledge graphs, and galleries with intelligent layout and AI-generated content.\nClaude acts as Creative Director — describe what you want and get a fully populated, professionally laid-out canvas.\nWhat It Does\nCreate canvases from 12 built-in templates (presentation, flowchart, mind map, gallery, dashboard, storyboard, knowledge graph, mood board, timeline, comparison, kanban, project brief)\nPopulate with images, text, PDFs, wiki notes, web links, Mermaid diagrams, SVGs, GIFs\nLayout with 6 algorithms (dagre, grid, radial, force-directed, linear, auto-detect)\nPresent with Advanced Canvas plugin support (1200x675 slide groups with edge navigation)\nGenerate entire canvases from a single description using AI-generated images and content\nExport to PNG, SVG, or PDF\nInstall\nClaude Code CLI\nClone\nAdd to existing project\nCommands\nYou say Claude does\n/canvas List canvases with node counts and zones\n/canvas create my-board Create a new blank canvas\n/canvas create launch from presentation Create from template archetype\n/canvas add image photo.png Add image node with auto aspect"
+    },
+    {
+      "name": "Linesight-RL/linesight",
+      "url": "https://github.com/Linesight-RL/linesight",
+      "summary": "AI Plays Trackmania with Reinforcement Learning",
+      "stars": 743,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Linesight\nTrackmania AI\n[Linesight documentation][doc-link]\n[![Discord][doc-badge]][doc-link]\n[![Discord][discord-badge]][discord-link]\nLinesight\nLinesight is a reinforcement learning project seeking to push what can be done with AI in Trackmania as far as possible.\nTrackmania\nTrackmania is a racing game that sacrifices some of the realism of sim-racers for a wide variety of track types with all kinds of tricks like wall riding, stunt jumps and wallbangs. Furthermore, Trackmania was designed for equality of input devices which means that keyboard inputs are a viable way to play and therefore that discrete input algorithms like DQN can be applied. In other words, Trackmania is a deep game which can serve as a benchmark to work on any RL algorithm.\nTrackmania Interface\nOur work, combined with the efforts of donadigo and Kim of the Trackmania Interface team allow interfacing to Trackmania Nations Forever. Allowing you to programmatically send inputs, get car states, get screenshots, etc... This part of our codebase could be useful to other RL projects.\nResults\nTo our knowledge, Linesight is by far the most advanced AI in Trackmania. It was the first to demonstrate human-level driving"
+    },
+    {
+      "name": "HarimxChoi/google-surf-mcp",
+      "url": "https://github.com/HarimxChoi/google-surf-mcp",
+      "summary": "Turn Google Search, Papers, and Codebases into an Automatic Local Knowledge Graph for AI Agents.",
+      "stars": 306,
+      "language": "TypeScript",
+      "topics": [
+        "academic-research",
+        "auto-ontology",
+        "computer-use",
+        "fetch",
+        "google-search",
+        "graph-database",
+        "mcp",
+        "ontology",
+        "search-agent"
+      ],
+      "readme_excerpt": "google-surf-mcp\nEnglish Korean\nSponsored by <a href=\"\nInstall · Benchmarks · Architecture · Tools\nGoogle Surf MCP searches the web, papers, and codebases, then uses Auto Ontology to organize what you read into a local knowledge graph.\nStart without an API key or a separate database server, and build a personal knowledge base from connected sources and project records.\nBenchmarks\nWeb Search and File Analysis: GAIA Level 3\nGAIA tests whether AI agents can answer real-world questions using web search, file analysis, and multi-step reasoning. Level 3 is its hardest tier.\nGoogle Surf + DeepSeek V4.1 Flash ( deepseek-flash ) answered 22 of 26 questions (84.62%) on the public GAIA Level 3 validation set. The evaluation runner used Google Surf for retrieval and handled evidence checks and final submission.\nAgent Split Level 3\nGoogle Surf + DeepSeek V4.1 Flash Public validation 22/26 (84.62%)\nAlita · Claude Sonnet 4 + GPT-4o Public validation, pass@3 20/26 (76.92%)\nxpander.ai · Claude Opus 4.7 → GPT-5.5 Pro Public validation, pass@2 19/26 (73.08%)\nSearch results surfaced published solutions for two of Surf's correctly scored questions; both remain in the reported score.\nAuto Ontology compar"
+    },
+    {
+      "name": "rlresearch/dr-tulu",
+      "url": "https://github.com/rlresearch/dr-tulu",
+      "summary": "Official repository for DR Tulu: Reinforcement Learning with Evolving Rubrics for Deep Research",
+      "stars": 737,
+      "language": "Python",
+      "topics": [
+        "deepresearch",
+        "rl",
+        "rubrics",
+        "tool-use"
+      ],
+      "readme_excerpt": "DR Tulu: Reinforcement Learning with Evolving Rubrics for Deep Research\nPaper • Data & Models • Blogpost • Video • Interactive Demo\nDR Tulu-8B is the first open Deep Research (DR) model trained for long-form DR tasks. DR Tulu-8B matches OpenAI DR on long-form DR benchmarks.\nRelease Notes\nFeburary 9, 2026: 🔥 We released a free interactive demo for DR Tulu-8B! Try it out at dr-tulu.org!\nNovember 19, 2025: Initial code release.\nNovember 25, 2025: We released our interactive CLI demo code, along with additional documentation for evaluation, training, and our new RL checkpoints.\nOverview\nThis repository contains three main components:\nagent/ : Agent library ( dr-agent-lib ) with MCP-based tool backend, high-concurrency async request management, and flexible prompting interface for developing and training deep research agents. This directory also includes evaluation scripts for benchmarking DR agents.\nrl/ : RL training code based on Open-Instruct for training deep research agents with GRPO and evolving rubrics.\nsft/ : SFT training code based on LLaMA-Factory for supervised fine-tuning of deep research agents.\nFor detailed setup and usage instructions, see the README files in each subdire"
+    },
+    {
+      "name": "qiantongtech/qKnow",
+      "url": "https://github.com/qiantongtech/qKnow",
+      "summary": "qKnow is an open-source agent platform for enterprise knowledge intelligence and industry AI. It provides knowledge graphs, RAG, and bot building, encapsulating industry AI into standardized modules for rapid deployment. Supporting unified integration of documents and data, it helps enterprises quickly build knowledge hubs and AI solutions.",
+      "stars": 304,
+      "language": "Java",
+      "topics": [
+        "ai-agent",
+        "enterprise-ai",
+        "knowledge-graph",
+        "llmops",
+        "rag"
+      ],
+      "readme_excerpt": "📖简体中文 📖English\nOverview\nBuild reusable AI applications with your own knowledge and tools.\nqKnow is an open-source AI agent platform built around knowledge augmentation. It combines knowledge bases, knowledge graphs, and visual orchestration to help developers build, configure, and reuse AI applications powered by business knowledge and tools.\nOrganize manuals, policies, and business data into knowledge bases and knowledge graphs. Connect models, knowledge, and tools on a visual canvas to build Bots, then bind each team's knowledge resources to create ready-to-use applications.\n✨✨✨ Documentation ✨✨✨\n✨✨✨ Open-Source Edition Demo ✨✨✨ (username: qKnow password: qKnow123 )\n✨✨✨ Professional Edition Demo ✨✨✨ — Contact us for demo credentials.\nIf you find qKnow useful, give us a Star ⭐️ ! Your support keeps us building and improving. 🚀\nLicense: Apache License 2.0 with additional qKnow terms. See LICENSE and License and Commercial Services.\nKey Highlights\nKnowledge augmentation: Ground answers in documents and business relationships\nProduct manuals work well with passage-based retrieval, while questions such as \"Which modules does this product include, and who is responsible for each?\" bene"
+    },
+    {
+      "name": "FilippoAiraldi/mpc-reinforcement-learning",
+      "url": "https://github.com/FilippoAiraldi/mpc-reinforcement-learning",
+      "summary": "Reinforcement Learning with Model Predictive Control",
+      "stars": 719,
+      "language": "Python",
+      "topics": [
+        "casadi",
+        "model-predictive-control",
+        "optimization",
+        "reinforcement-learning"
+      ],
+      "readme_excerpt": "Reinforcement Learning with Model Predictive Control\nM odel P redictive C ontrol-based R einforcement L earning ( mpcrl ,\nfor short) is a library for training model-based Reinforcement Learning (RL) [[1]](#1)\nagents with Model Predictive Control (MPC) [[2]](#2) as function approximation.\nDocumentation\nDownload\nSource code\nReport issues\nIntroduction\nThis framework, also referred to as RL with/using MPC , was first proposed in [[3]](#3)\nand has so far been shown effective in various\napplications, with different learning algorithms and more sound theory, e.g., [4,\n5, 7, 8]. It merges two powerful control techinques into a single\ndata-driven one\nMPC, a well-known control methodology that exploits a prediction model to predict the\nfuture behaviour of the environment and compute the optimal action\nand RL, a Machine Learning paradigm that showed many successes in recent years (with\ngames such as chess, Go, etc.) and is highly adaptable to unknown and complex-to-model\nenvironments.\nThe figure below shows the main idea behind this learning-based control approach. The\nMPC controller, parametrized in its objective, predictive model and constraints (or a\nsubset of these), acts both as policy p"
+    },
+    {
+      "name": "ahyatt/ekg",
+      "url": "https://github.com/ahyatt/ekg",
+      "summary": "The emacs knowledge graph, app for notes and structured data.",
+      "stars": 299,
+      "language": "Emacs Lisp",
+      "topics": [],
+      "readme_excerpt": "TITLE: ekg\nQuick intro\n:PROPERTIES:\n:ORG-IMAGE-ACTUAL-WIDTH: 300\n:END:\nThe ekg module is a simple but opinionated note taking application, for emacs.\nIt is a substitute for such other emacs applications such as org-roam or denote.\nekg stands for /emacs knowledge graph/.\nAll of ekg's data is stored in a sqlite database. Notes are organized around\ntags, and you can view many notes by looking at one or more tags.\nCAPTION: An example of viewing a tag in ekg\n[[./screenshots/ekg-tag-view.jpg]]\nEditing a note from one of these buffers, or capturing a new note, lets you edit\nboth the note's text content and its metadata (mostly tags you add to it) in a\nseparate buffer.\nCAPTION: An example of editing a note\n[[./screenshots/ekg-edit.jpg]]\nekg has functionality to have notes created with templates that vary based on\nthe tags you are using. It also supports saving unfinished notes as drafts.\nNotes can be on file resources and web resources. You can use notes on file\nresources to have a stored annotation for files.\nekg supports import from org-roam, and import and export to logseq. It also\nsupports inline commands, which can be used for transclusion and any other\nfunctionality you may need.\nThe"
+    },
+    {
+      "name": "qiwihui/reinforcement-learning-an-introduction-chinese",
+      "url": "https://github.com/qiwihui/reinforcement-learning-an-introduction-chinese",
+      "summary": "《Reinforcement Learning: An Introduction》（第二版）中文翻译",
+      "stars": 711,
+      "language": "Python",
+      "topics": [
+        "reinforcement-learning",
+        "reinforcement-learning-algorithms",
+        "sphinx-doc"
+      ],
+      "readme_excerpt": "说明\n因为官方翻译版本已经出版，本项目进入不定期更新维护。\n请前往查看食用官方翻译版本：强化学习。\nreinforcement-learning-an-introduction-chinese\n本项目为《Reinforcement Learning: An Introduction》（第二版）中文翻译，旨在帮助喜欢\n强化学习（Reinforcement Learning）的各位能更好的学习交流。\n中文在线阅读地址：《强化学习导论》\n英文原版地址：Reinforcement Learning: An Introduction\n翻译进度：\n[ ] 第二版前言\n[ ] 第一版前言\n[x] 符号说明\n[x] 第1章（粗译，粗校）\n[x] 第2章（粗译）\n[x] 第3章（粗译）\n[x] 第4章（粗译）\n[x] 第5章（粗译）\n[x] 第6章（粗译）\n[x] 第7章（粗译）\n[x] 第8章（粗译）\n[x] 第9章（粗译）\n[x] 第10章（粗译）\n[x] 第11章（粗译）\n[ ] 第12章\n[ ] 第13章\n[ ] 第14章\n[x] 第15章\n[ ] 第16章\n[ ] 第17章"
+    },
+    {
+      "name": "a2328275243/mempalace-evolve",
+      "url": "https://github.com/a2328275243/mempalace-evolve",
+      "summary": "Self-evolving memory palace for AI agents — persistent memory with automatic learning, knowledge graph, and multi-agent support",
+      "stars": 299,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "<a href=\"\nMemPalace Evolve\nDownload for Windows x64 · 简体中文\nVersion 0.5.1 adds Chinese query intent and distinguishes reasons, proposed\nchanges and decisions. Both Windows editions include offline BGE, MiniLM and\nBM25. Full adds adaptive deep reranking of up to 12 candidates. Lite skips\nthe cross-encoder for a smaller download. The default is hybrid search.\nChinese document vectors are cached locally across restarts. You can clear\nthe cache in Settings without deleting notes.\nPaired retrieval evaluation · Local cache · Chinese encoder · BM25 · Reranker\nChoose Setup.exe for a per-user installation, or extract the full\nPortable.zip and open MemPalace.exe . Both include Python and the MiniLM\nmodel. Click 新建记忆 to write a note, choose a category, and select 保存记忆 .\nThe desktop interface is in Chinese. Drop documents into the library, explore\ngraph relationships, review evolution proposals and restore edits or deleted\nnotes. 备份与恢复 offers full ZIP snapshots and JSON note transfers.\nThe two packages share %LOCALAPPDATA%\\MemPalace Evolve\\Data with previous Windows versions.\nUninstalling preserves your notes.\nUse AI 客户端 to preview and confirm local MCP configuration. Desktop, MCP\nand REST now"
+    }
+  ]
+}

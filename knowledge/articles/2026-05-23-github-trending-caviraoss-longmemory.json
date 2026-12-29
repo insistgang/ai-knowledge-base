@@ -1,0 +1,33 @@
+{
+  "id": "github-20260523-caviraoss-longmemory",
+  "title": "CaviraOSS/LongMemory: LongMemory 是面向 LLM 应用与自主代理的本地优先持久记忆引擎，基于 SQLite 存储，提供时间性、可溯源",
+  "source": "github-trending",
+  "source_url": "https://github.com/CaviraOSS/LongMemory",
+  "collected_at": "2026-05-23T00:00:00Z",
+  "summary": "LongMemory 是面向 LLM 应用与自主代理的本地优先持久记忆引擎，基于 SQLite 存储，提供时间性、可溯源、可解释的记忆检索，并支持 npm、CLI、HTTP、MCP 与 VS Code 等多种接入方式。",
+  "analysis": {
+    "tech_highlights": [
+      "本地优先 SQLite 持久化，无需外部数据库或服务",
+      "强调不可变内容、来源溯源与时间性真值，超越普通 RAG/向量库",
+      "可解释的证据选择与 token 受限上下文构建",
+      "统一 TypeScript 引擎覆盖 npm、CLI、HTTP、MCP、仪表盘与 VS Code",
+      "支持项目记忆、Skills、Chat Memory、LLM-Wiki 与 CodeGraph 等治理能力"
+    ],
+    "relevance_score": 7,
+    "reason": "针对 LLM 代理长期记忆这一实际痛点，提供本地化、可溯源、可解释的完整工程方案，并覆盖 MCP 等主流集成方式，对开发者有直接帮助；但项目较新，成熟度与生态验证尚不确定。",
+    "risks": []
+  },
+  "tags": [
+    "llm-memory",
+    "ai-agents",
+    "rag",
+    "sqlite",
+    "mcp",
+    "typescript"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

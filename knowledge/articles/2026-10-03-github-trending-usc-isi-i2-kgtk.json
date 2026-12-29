@@ -1,0 +1,35 @@
+{
+  "id": "github-20261003-usc-isi-i2-kgtk",
+  "title": "usc-isi-i2/kgtk: KGTK 是 USC-ISI 开发的知识图谱工具包，以四列 TSV 表示超关系知识图谱，提供导入、转换、查询、图分析和嵌",
+  "source": "github-trending",
+  "source_url": "https://github.com/usc-isi-i2/kgtk",
+  "collected_at": "2026-10-03T00:00:00Z",
+  "summary": "KGTK 是 USC-ISI 开发的知识图谱工具包，以四列 TSV 表示超关系知识图谱，提供导入、转换、查询、图分析和嵌入计算等命令行工具，可组合成流水线。",
+  "analysis": {
+    "tech_highlights": [
+      "以四列 TSV（边ID、头、边标签、尾）统一表示超关系知识图谱，命令可组合成流水线",
+      "支持从 Wikidata、RDF 等来源导入，并提供清洗、合并、过滤、排序等转换命令",
+      "支持大规模图谱的交集、差集与连接操作",
+      "提供基于 Cypher 变体的磁盘查询语言，适合对本地存储的 KG 做即席查询",
+      "内置 PageRank、度、连通分量、最短路径等可扩展图分析命令",
+      "支持节点词法化及多种文本与图嵌入变体计算"
+    ],
+    "relevance_score": 7,
+    "reason": "面向知识图谱构建与分析的开源工具包，功能覆盖导入、转换、查询、图分析和嵌入，对 KG 相关开发与研究有直接帮助；但属于特定领域工具，非通用基础设施，且 README 摘录未提供性能基准或社区活跃度数据，故评为 7 分。",
+    "risks": []
+  },
+  "tags": [
+    "knowledge-graph",
+    "kgtk",
+    "rdf",
+    "wikidata",
+    "embeddings",
+    "graph-analytics",
+    "etl"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

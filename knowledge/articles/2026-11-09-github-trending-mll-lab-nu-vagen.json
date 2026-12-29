@@ -1,0 +1,31 @@
+{
+  "id": "github-20261109-mll-lab-nu-vagen",
+  "title": "mll-lab-nu/VAGEN: VAGEN 是面向多轮 VLM 智能体的强化学习框架，通过 LLM 评判器对世界模型推理（状态估计与转移建模）给予奖励，",
+  "source": "github-trending",
+  "source_url": "https://github.com/mll-lab-nu/VAGEN",
+  "collected_at": "2026-11-09T00:00:00Z",
+  "summary": "VAGEN 是面向多轮 VLM 智能体的强化学习框架，通过 LLM 评判器对世界模型推理（状态估计与转移建模）给予奖励，模块化分离环境、模型与评估。",
+  "analysis": {
+    "tech_highlights": [
+      "将多轮 VLM 任务建模为 POMDP，并显式监督世界模型推理",
+      "奖励设计独立于训练算法，harness、环境、模型、rollout 与评估分层解耦",
+      "覆盖 FrozenLake、Navigation、Sokoban、ManiSkill、SVG 等多类任务环境",
+      "基于 verl 0.9.0 重构，旧代码保留为 vagen-lite-verl-v0.6.1-final 标签"
+    ],
+    "relevance_score": 7,
+    "reason": "面向多轮 VLM 智能体 RL 训练，提供世界模型推理奖励与模块化框架，对具身智能与智能体研究有直接参考价值；但项目较新、生态与复现细节尚待验证，未达改变格局级别。",
+    "risks": []
+  },
+  "tags": [
+    "reinforcement-learning",
+    "vlm-agent",
+    "world-model",
+    "multi-turn",
+    "embodied-ai"
+  ],
+  "audience": [
+    "researcher",
+    "developer"
+  ],
+  "status": "draft"
+}

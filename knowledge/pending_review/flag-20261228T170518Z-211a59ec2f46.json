@@ -1,0 +1,625 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-07-31T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/ibm-foundation/AssetOpsBench",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "ibm-foundation/AssetOpsBench",
+        "url": "https://github.com/ibm-foundation/AssetOpsBench",
+        "summary": "AssetOpsBench - Industry 4.0: A unified benchmark and framework for building, orchestrating, and evaluating domain-specific AI agents for Industry 4.0 asset operations and maintenance, with 460+ scenarios, 5 specialist agents (IoT, FMSR, TSFM, Work Order,...), and multi-agent orchestration blueprints (MetaAgent, AgentHive) over MCP.",
+        "stars": 2657,
+        "language": "Python",
+        "topics": [
+          "ai-for-physical-assets",
+          "condition-based-maintenance",
+          "hvac-maintenance",
+          "iot",
+          "llm-agents",
+          "model-context-protocol",
+          "predictive-maintenance",
+          "time-series-forecasting"
+        ],
+        "readme_excerpt": "Evaluating AI agents on industrial operations and maintenance\nBuild. Evaluate. Advance industrial AI agents.\nPaper · Data · Documentation · Research and community\nSelected papers from the team’s research portfolio.\nOverview\nAssetOpsBench provides industrial tools and a Harbor-native runtime for evaluating AI agents on asset operations. It connects sensor data, failure knowledge, time-series analysis and maintenance workflows through the Model Context Protocol (MCP).\nRun agents with MCP tools, collect their trajectories and evaluate outcomes with task-specific verifiers.\nTask Coverage\nPublic distribution verified as of 2026-12-21 against the pinned release files. Counts use each release’s stated units; overlapping releases are reported separately.\nRunning the Benchmark\nUse Python 3.12, uv and Docker with Compose. Task packages, data and required images are supplied separately; follow the Harbor setup guide for service configuration.\nInstall\nCheck a reference solution\nWith a prepared task package and its resources, run its oracle solution to check the environment and verifier:\nEvaluate an agent and model\nConfigure the credentials required by your chosen agent and model provider. Repl"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 ibm-foundation/AssetOpsBench，AssetOpsBench - Industry 4.0: A unified benchmark and framew",
+        "tech_highlights": [
+          "Python 项目, 2657 stars",
+          "标签: ai-for-physical-assets, condition-based-maintenance, hvac-maintenance"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(2657 stars)和标签(ai-for-physical-assets, condition-based-maintenance, hvac-maintenance)的启发式评分。",
+        "suggested_tags": [
+          "ai-for-physical-assets",
+          "condition-based-maintenance",
+          "hvac-maintenance",
+          "iot",
+          "llm-agents"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/alphasecio/langchain-examples",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "alphasecio/langchain-examples",
+        "url": "https://github.com/alphasecio/langchain-examples",
+        "summary": "A Streamlit app with four LangChain tools: web research agent, summaries, news digest and chat with docs. Uses OpenAI, pgvector and your choice of search API.",
+        "stars": 553,
+        "language": "Python",
+        "topics": [
+          "ai-agents",
+          "example",
+          "firecrawl",
+          "langchain",
+          "llm",
+          "openai",
+          "pgvector",
+          "pinecone",
+          "postgres",
+          "python",
+          "rag",
+          "railway",
+          "railway-template",
+          "streamlit",
+          "summarization",
+          "tavily",
+          "web-search"
+        ],
+        "readme_excerpt": "langchain-examples\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\nA single Streamlit app with four practical LangChain tools, using OpenAI models, your choice of web search provider, and Postgres with pgvector (or Pinecone) for document storage.\nTool What it does\n🔎 Web Research An agent that searches the web, reads pages and answers with cited sources.\n📝 Summarize Summarizes pasted text, a web page or a PDF, as a short summary, a detailed one or bullet points.\n📰 News Digest Finds top stories on any topic, summarizes each, and writes a one-paragraph digest.\n📚 Chat with Docs Stores PDF, text and Markdown files in a vector store (Postgres with pgvector, or Pinecone) and answers questions with page-level citations.\nDeploy\nVector store Railway template\nPostgres with pgvector (default)\nPinecone\nThe pgvector template deploys the app and a Postgres database. The Pinecone template deploys only the app and creates a serverless index in your Pinecone project on first use. Add your OpenAI key and at least one search provider key, and you're ready. It also runs on any VPS with Docker, such as a DigitalOcean droplet.\nConfiguration\nVariable Required Description\nVECTOR STORE No pgvector (defaul"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 alphasecio/langchain-examples，A Streamlit app with four LangChain tools: web research agen",
+        "tech_highlights": [
+          "Python 项目, 553 stars",
+          "标签: ai-agents, example, firecrawl"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(553 stars)和标签(ai-agents, example, firecrawl)的启发式评分。",
+        "suggested_tags": [
+          "ai-agents",
+          "example",
+          "firecrawl",
+          "langchain",
+          "llm"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/modelcontextprotocol/typescript-sdk",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "modelcontextprotocol/typescript-sdk",
+        "url": "https://github.com/modelcontextprotocol/typescript-sdk",
+        "summary": "The official TypeScript SDK for Model Context Protocol servers and clients",
+        "stars": 14016,
+        "language": "TypeScript",
+        "topics": [
+          "mcp",
+          "mcp-client",
+          "mcp-server",
+          "typescript"
+        ],
+        "readme_excerpt": "MCP TypeScript SDK\n[!IMPORTANT]\nThis is the main branch: v2 of the SDK ( @modelcontextprotocol/server , @modelcontextprotocol/client ), the stable release line, implementing the 2026-07-28 MCP spec. Start with the v2 documentation; coming from v1, see the migration guide.\nv1.x ( @modelcontextprotocol/sdk ) lives on the v1.x branch and continues to receive bug fixes and security updates for at least six months after the v2 release (2026-07-27). Its documentation is at ts.sdk.modelcontextprotocol.io.\nFound a problem in v2? Open an issue.\n[!NOTE]\nContributors without write access can have one open pull request at a time. Draft pull requests don't count toward the limit. For a feature or a larger change, please open an issue first; see CONTRIBUTING.md.\nTable of Contents\nOverview\nPackages\nInstallation\nGetting Started\nDocumentation\nContributing\nLicense\nOverview\nThe Model Context Protocol (MCP) allows applications to provide context for LLMs in a standardized way, separating the concerns of providing context from the actual LLM interaction.\nThis repository contains the TypeScript SDK implementation of the MCP specification. It runs on Node.js , Bun , and Deno , and ships:\nMCP server libra"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 modelcontextprotocol/typescript-sdk，The official TypeScript SDK for Model Context Protocol serve",
+        "tech_highlights": [
+          "TypeScript 项目, 14016 stars",
+          "标签: mcp, mcp-client, mcp-server"
+        ],
+        "relevance_score": 7,
+        "reason": "基于热度(14016 stars)和标签(mcp, mcp-client, mcp-server)的启发式评分。",
+        "suggested_tags": [
+          "mcp",
+          "mcp-client",
+          "mcp-server",
+          "typescript"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/lizhe2004/Awesome-LLM-RAG-Application",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "lizhe2004/Awesome-LLM-RAG-Application",
+        "url": "https://github.com/lizhe2004/Awesome-LLM-RAG-Application",
+        "summary": "the resources about the application based on LLM with RAG pattern",
+        "stars": 1662,
+        "language": "unknown",
+        "topics": [],
+        "readme_excerpt": "Awesome LLM RAG Application\nAwesome LLM RAG Application is a curated list of application resources based on LLM with RAG pattern.\n(latest update: 2025-12-19)\n提示：更多关于agent智能体相关材料，可以访问\n综述\n论文\n其他资料\n介绍\n比较\n开源工具\nRAG框架\n预处理\n路由\n评测框架\nEmbedding\n爬虫\n安全护栏\nPrompting\nSQL增强\nLLM部署和serving\n可观测性\n其他\nAI搜索类项目\n应用参考\n企业级实践\n知识库建设\n论文\nRAG构建策略\n总览\n预处理\n查询问句分类和微调\n检索\n查询语句改写\n检索策略\nGraphRAG\n检索后处理\n重排序\nContextual（Prompt） Compression\n其他\n评估\n幻觉\n课程\n视频\n图书\n编码实践\n其他\n综述\n论文\n论文顺序由近及远\n2025.08.19 基于大模型的Deep Search智能体综述\n《A Survey of LLM-based Deep Search Agents: Paradigm, Optimization, Evaluation, and Challenges》\n详情\n2025.08.18 Deep Research: 自治型研究智能体综述\n《Deep Research: A Survey of Autonomous Research Agents》\n详情\n2025.08.13 Open Deep Research的优化和演进\n《Improving and Evaluating Open Deep Research Agents》\n详情\n2025.07.03 从网页搜索到智能体特性的深度研究功能：通过推理智能体优化搜索\n《From Web Search towards Agentic Deep Research: Incentivizing Search with Reasoning Agents》\n详情\n2025.06.22 Deep Research Agents 总结\n《Deep Research Agents: A Systematic Examination And Roadmap》\n详情\n2025.06.14 Deep Research 总结\n《A Comprehensive Survey of Deep Research: Systems, Methodologies, and Applications》\n详情\n2025.02.04 Agentic RAG 总结\n《Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG》"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 lizhe2004/Awesome-LLM-RAG-Application，the resources about the application based on LLM with RAG pa",
+        "tech_highlights": [
+          "unknown 项目, 1662 stars"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(1662 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/griptape-ai/griptape",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "griptape-ai/griptape",
+        "url": "https://github.com/griptape-ai/griptape",
+        "summary": "Modular Python framework for AI agents and workflows with chain-of-thought reasoning, tools, and memory. ",
+        "stars": 2600,
+        "language": "Python",
+        "topics": [
+          "ai",
+          "anthropic",
+          "claude",
+          "gpt",
+          "huggingface",
+          "llm",
+          "openai",
+          "python"
+        ],
+        "readme_excerpt": "Griptape is a Python framework designed to simplify the development of generative AI (genAI) applications.\nIt offers a set of straightforward, flexible abstractions for working with areas such as Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and much more.\nLooking for a no-code experience? Check out Griptape Nodes, a visual desktop application for building and running AI workflows.\n🛠️ Core Components\n🏗️ Structures\n🤖 Agents consist of a single Task, configured for Agent-specific behavior.\n🔄 Pipelines organize a sequence of Tasks so that the output from one Task may flow into the next.\n🌐 Workflows configure Tasks to operate in parallel.\n📝 Tasks\nTasks are the core building blocks within Structures, enabling interaction with Engines, Tools, and other Griptape components.\n🧠 Memory\n💬 Conversation Memory enables LLMs to retain and retrieve information across interactions.\n🗃️ Task Memory keeps large or sensitive Task outputs off the prompt that is sent to the LLM.\n📊 Meta Memory enables passing in additional metadata to the LLM, enhancing the context and relevance of the interaction.\n🚗 Drivers\nDrivers facilitate interactions with external resources and services in Grip"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 griptape-ai/griptape，Modular Python framework for AI agents and workflows with ch",
+        "tech_highlights": [
+          "Python 项目, 2600 stars",
+          "标签: ai, anthropic, claude"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(2600 stars)和标签(ai, anthropic, claude)的启发式评分。",
+        "suggested_tags": [
+          "ai",
+          "anthropic",
+          "claude",
+          "gpt",
+          "huggingface"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/ibm-foundation/AssetOpsBench",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/alphasecio/langchain-examples",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/modelcontextprotocol/typescript-sdk",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/lizhe2004/Awesome-LLM-RAG-Application",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/griptape-ai/griptape",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 5,
+        "passed_count": 0
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-07-31.json",
+    "knowledge/articles/2026-07-31-github-trending-ibm-foundation-assetopsbench.json",
+    "knowledge/articles/2026-07-31-github-trending-alphasecio-langchain-examples.json",
+    "knowledge/articles/2026-07-31-github-trending-modelcontextprotocol-typescript-sdk.json",
+    "knowledge/articles/2026-07-31-github-trending-lizhe2004-awesome-llm-rag-application.json",
+    "knowledge/articles/2026-07-31-github-trending-griptape-ai-griptape.json",
+    "knowledge/metrics/cost-2026-07-31.json"
+  ],
+  "flagged_at": "2026-12-28T17:05:18Z",
+  "iteration": 1,
+  "analyses_count": 5,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 ibm-foundation/AssetOpsBench，AssetOpsBench - Industry 4.0: A unified benchmark and framew",
+      "tech_highlights": [
+        "Python 项目, 2657 stars",
+        "标签: ai-for-physical-assets, condition-based-maintenance, hvac-maintenance"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(2657 stars)和标签(ai-for-physical-assets, condition-based-maintenance, hvac-maintenance)的启发式评分。",
+      "suggested_tags": [
+        "ai-for-physical-assets",
+        "condition-based-maintenance",
+        "hvac-maintenance",
+        "iot",
+        "llm-agents"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 alphasecio/langchain-examples，A Streamlit app with four LangChain tools: web research agen",
+      "tech_highlights": [
+        "Python 项目, 553 stars",
+        "标签: ai-agents, example, firecrawl"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(553 stars)和标签(ai-agents, example, firecrawl)的启发式评分。",
+      "suggested_tags": [
+        "ai-agents",
+        "example",
+        "firecrawl",
+        "langchain",
+        "llm"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 modelcontextprotocol/typescript-sdk，The official TypeScript SDK for Model Context Protocol serve",
+      "tech_highlights": [
+        "TypeScript 项目, 14016 stars",
+        "标签: mcp, mcp-client, mcp-server"
+      ],
+      "relevance_score": 7,
+      "reason": "基于热度(14016 stars)和标签(mcp, mcp-client, mcp-server)的启发式评分。",
+      "suggested_tags": [
+        "mcp",
+        "mcp-client",
+        "mcp-server",
+        "typescript"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 lizhe2004/Awesome-LLM-RAG-Application，the resources about the application based on LLM with RAG pa",
+      "tech_highlights": [
+        "unknown 项目, 1662 stars"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(1662 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 griptape-ai/griptape，Modular Python framework for AI agents and workflows with ch",
+      "tech_highlights": [
+        "Python 项目, 2600 stars",
+        "标签: ai, anthropic, claude"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(2600 stars)和标签(ai, anthropic, claude)的启发式评分。",
+      "suggested_tags": [
+        "ai",
+        "anthropic",
+        "claude",
+        "gpt",
+        "huggingface"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/ibm-foundation/AssetOpsBench",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/alphasecio/langchain-examples",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/modelcontextprotocol/typescript-sdk",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/lizhe2004/Awesome-LLM-RAG-Application",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/griptape-ai/griptape",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 0,
+      "total_count": 5,
+      "passed_count": 0
+    }
+  },
+  "errors": []
+}

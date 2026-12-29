@@ -1,0 +1,1092 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-09-13T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": 5.85,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/disler/fixing-smartass-opus-5",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 4,
+        "relevance": 6,
+        "originality": 5,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "evidence",
+          "note": "未提供提示词效果的可验证指标或对比数据，仅描述安装依赖与对比流程"
+        }
+      ],
+      "overall_comment": "摘要准确描述了单文件系统提示词与安装/对比流程；但技术深度有限，效果缺乏量化证据，通用性存疑。",
+      "raw": {
+        "name": "disler/fixing-smartass-opus-5",
+        "url": "https://github.com/disler/fixing-smartass-opus-5",
+        "summary": "Lean how ONE system prompt turns Opus 5 from a 'load-bearing' smartass into a precise CRACKED senior engineering partner.",
+        "stars": 381,
+        "language": "Just",
+        "topics": [],
+        "readme_excerpt": "Fixing Opus 5: System Prompt Engineering\nOne system prompt turns Opus 5 from a verbose smartass into a precise senior engineering partner.\nFor mid to senior engineers running frontier coding agents (Claude Code, Pi, or any harness with an appendable system prompt).\n📺 Watch this video to get the full breakdown of this codebase: Fixing Opus 5 on YouTube\nOpus 5 is one of the smartest models ever shipped and one of the most exhausting to work with. It buries answers under six headers, burns more output tokens than any model before it, and stamps Anthropic's co-author credit on commits you paid for. This repo fixes that with a single file, sr opus 5 system prompt.md , appended to every session. The model is not broken. The communication channel is, and the system prompt is where you fix it.\nInstall\nAgentic Install\nThe /install command lives at .claude/commands/install.md . It verifies just , claude , herdr , jq , and pi , auto-installs what it can, and confirms the compare loop is ready.\nManual Install\nPrereqs: just , claude . For the side-by-side comparison: herdr and jq . For the Pi mirror recipes: pi .\nThat is the entire setup. The system prompt is plain markdown passed via --append-"
+      },
+      "analysis": {
+        "summary": "该项目提供一份 Markdown 系统提示词，用于约束 Opus 5 编码代理的输出风格，减少冗长格式与多余 token，并附带安装脚本和对比流程。",
+        "tech_highlights": [
+          "单文件系统提示词，可通过 --append 追加到 Claude Code 等代理会话",
+          "提供 /install 命令自动检查并安装 just、claude、herdr、jq、pi 等依赖",
+          "包含与 Pi 镜像配方及并排对比流程，便于验证提示词效果"
+        ],
+        "relevance_score": 5,
+        "reason": "属于提示词工程实践，对使用前沿编码代理的工程师有参考价值，但缺乏可验证的量化效果与通用性，短期价值有限。",
+        "suggested_tags": [
+          "prompt-engineering",
+          "coding-agent",
+          "claude-code",
+          "llm"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": 6.55,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/aws-samples/prompt-engineering-with-anthropic-claude-v-3",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 7,
+        "originality": 4,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "evidence",
+          "note": "summary 字段为空，摘要依赖 README 推断；未提供具体 Claude 版本或可复用代码库说明"
+        }
+      ],
+      "overall_comment": "摘要准确概括了 Bedrock 版 Claude 提示工程教程的结构与覆盖范围；内容实用但属教学材料，原创性与技术深度有限。",
+      "raw": {
+        "name": "aws-samples/prompt-engineering-with-anthropic-claude-v-3",
+        "url": "https://github.com/aws-samples/prompt-engineering-with-anthropic-claude-v-3",
+        "summary": "",
+        "stars": 378,
+        "language": "Jupyter Notebook",
+        "topics": [],
+        "readme_excerpt": "Welcome to Anthropic's Prompt Engineering Interactive Tutorial - Bedrock Edition\nCourse introduction and goals\nThis course is intended to provide you with a comprehensive step-by-step understanding of how to engineer optimal prompts within Claude, using Bedrock.\nAfter completing this course, you will be able to :\nMaster the basic structure of a good prompt\nRecognize common failure modes and learn the '80/20' techniques to address them\nUnderstand Claude's strengths and weaknesses\nBuild strong prompts from scratch for common use cases\nUse advanced techniques that leverage Claude's tool use / function calling capabilities\nUse Claude's multimodal Vision capabilites\nCourse structure and content\nThis course is structured to allow you many chances to practice writing and troubleshooting prompts yourself. The course is broken up into 9 chapters with accompanying exercises , as well as an appendix of even more advanced methods. It is intended for you to work through the course in chapter order .\nEach lesson has an \"Example Playground\" area at the bottom where you are free to experiment with the examples in the lesson and see for yourself how changing prompts can change Claude's responses.\nN"
+      },
+      "analysis": {
+        "summary": "AWS 官方示例仓库，基于 Amazon Bedrock 的 Claude 提示工程交互式教程，含 9 章练习与附录，覆盖提示结构、失败模式、工具调用与多模态视觉。",
+        "tech_highlights": [
+          "以 Jupyter Notebook 形式提供可动手实验的交互式课程",
+          "覆盖 Claude 工具使用/函数调用与 Vision 多模态能力",
+          "基于 Amazon Bedrock 的 Claude 接入示例",
+          "包含 9 章练习与进阶附录，强调按章节顺序学习"
+        ],
+        "relevance_score": 6,
+        "reason": "内容实用且来自 AWS 官方示例，适合快速上手 Bedrock 上的 Claude 提示工程，但本质是教学材料而非工具或框架，对开发/研究的直接技术贡献有限，且未提供具体版本或可复用代码库。",
+        "suggested_tags": [
+          "prompt-engineering",
+          "anthropic-claude",
+          "amazon-bedrock",
+          "llm",
+          "tutorial",
+          "jupyter-notebook"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "source": "github",
+      "source_index": 5,
+      "alignment_valid": true,
+      "weighted_total": 6.65,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/langfuse/skills",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 5,
+        "relevance": 8,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "tech_highlights",
+          "note": "“结构轻量、便于按需引入”等表述缺乏证据支持，仅凭语言与描述无法确认"
+        },
+        {
+          "field": "summary",
+          "note": "“官方”身份未在 evidence 中明确标注，属推断"
+        }
+      ],
+      "overall_comment": "定位清晰，与 Langfuse 可观测性生态直接相关；但证据仅有仓库描述与 topics，缺少技能清单、实现方式等细节，技术深度有限。",
+      "raw": {
+        "name": "langfuse/skills",
+        "url": "https://github.com/langfuse/skills",
+        "summary": "Agent Skills for Langfuse, the open source LLM engineering platform for tracing, prompt management, and evaluation",
+        "stars": 372,
+        "language": "Python",
+        "topics": [
+          "evaluation",
+          "langfuse",
+          "skill",
+          "skills",
+          "tracing"
+        ]
+      },
+      "analysis": {
+        "summary": "Langfuse 官方 Agent Skills 集合，为 LLM 可观测性平台提供追踪、提示管理与评估相关的技能包。",
+        "tech_highlights": [
+          "面向 Agent Skills 生态的官方技能包，覆盖 tracing、prompt management、evaluation 场景",
+          "与开源 LLM 工程平台 Langfuse 直接集成，便于在智能体工作流中调用可观测性能力",
+          "以 Python 为主要语言，结构轻量，便于按需引入"
+        ],
+        "relevance_score": 6,
+        "reason": "项目定位清晰，对使用 Langfuse 构建 LLM 应用的开发者有直接辅助价值，但属于官方技能包/集成层，技术深度与影响范围有限，短期价值集中在特定生态用户。",
+        "suggested_tags": [
+          "llm-observability",
+          "agent-skills",
+          "langfuse",
+          "evaluation",
+          "prompt-management"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 7,
+      "source": "github",
+      "source_index": 6,
+      "alignment_valid": true,
+      "weighted_total": 5.95,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/Revive-dontwanttocode/TRAIL",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 4,
+        "relevance": 7,
+        "originality": 6,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "tech_highlights",
+          "note": "“预测+解释一体化任务”为标题推断，缺少方法层面证据"
+        },
+        {
+          "field": "summary",
+          "note": "未说明 TRAIL 具体指代与任务定义，信息量有限"
+        }
+      ],
+      "overall_comment": "论文配套代码，主题与 LLM 微调及可解释性相关；但证据仅含标题与语言，无数据、基准或方法细节，技术深度难以评估。",
+      "raw": {
+        "name": "Revive-dontwanttocode/TRAIL",
+        "url": "https://github.com/Revive-dontwanttocode/TRAIL",
+        "summary": "[WWW '26] Code for \"Following the TRAIL: Predicting and Explaining Tomorrow's Hits with a Fine-Tuned LLM\"",
+        "stars": 112,
+        "language": "Python",
+        "topics": []
+      },
+      "analysis": {
+        "summary": "WWW '26 论文配套代码：用微调 LLM 预测并解释未来热门内容（TRAIL），Python 实现。",
+        "tech_highlights": [
+          "将微调大语言模型用于热门内容预测与可解释性分析",
+          "面向 WWW '26 的学术研究代码，聚焦预测+解释一体化任务"
+        ],
+        "relevance_score": 6,
+        "reason": "属于学术论文配套代码，对 LLM 在趋势预测与可解释性方向的研究者有参考价值；但项目描述信息有限，未提供基准、数据或性能证据，通用开发价值短期有限。",
+        "suggested_tags": [
+          "llm",
+          "fine-tuning",
+          "trend-prediction",
+          "explainability",
+          "research-code"
+        ],
+        "audience": [
+          "researcher",
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "source": "github",
+      "source_index": 7,
+      "alignment_valid": true,
+      "weighted_total": 3.25,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/atilsamancioglu/PromptEngineeringCourse",
+      "scores": {
+        "summary_quality": 4,
+        "technical_depth": 2,
+        "relevance": 5,
+        "originality": 2,
+        "formatting": 3
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "内容基于仓库名推测，缺少 README 等可核实信息"
+        },
+        {
+          "field": "tech_highlights",
+          "note": "两条亮点均为元数据缺失说明，不构成技术细节"
+        },
+        {
+          "field": "audience",
+          "note": "在无内容证据情况下给出受众标签依据不足"
+        }
+      ],
+      "overall_comment": "仅有仓库名与星数，无描述、语言、topics，内容完全无法核实；分析已如实标注不确定性，但可评估价值极低。",
+      "raw": {
+        "name": "atilsamancioglu/PromptEngineeringCourse",
+        "url": "https://github.com/atilsamancioglu/PromptEngineeringCourse",
+        "summary": "",
+        "stars": 328,
+        "language": "unknown",
+        "topics": []
+      },
+      "analysis": {
+        "summary": "提示工程课程仓库，据名称与描述推测为教学材料集合，但缺少 README、语言与主题信息，具体内容无法核实。",
+        "tech_highlights": [
+          "定位为 Prompt Engineering 课程类资源（依据仓库名称推断）",
+          "仓库元数据缺失：无描述、无语言、无 topics，无法确认技术栈与内容形态"
+        ],
+        "relevance_score": 3,
+        "reason": "仅有仓库名称可推断为提示工程教学资源，缺少 README、代码语言、主题标签等可核实信息，无法判断其质量、深度或可复用性，短期参考价值有限。",
+        "suggested_tags": [
+          "prompt-engineering",
+          "course",
+          "llm",
+          "education"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "source": "github",
+      "source_index": 9,
+      "alignment_valid": true,
+      "weighted_total": 3.15,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/galeternunveil/chatgpt-api",
+      "scores": {
+        "summary_quality": 5,
+        "technical_depth": 2,
+        "relevance": 4,
+        "originality": 1,
+        "formatting": 3
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "“免费 API 配置”等说法无法核实，描述本身不完整"
+        },
+        {
+          "field": "tech_highlights",
+          "note": "两条亮点均为对可疑特征的描述，非技术细节"
+        },
+        {
+          "field": "audience",
+          "note": "面向 developer 的受众标注与低质量内容不匹配"
+        }
+      ],
+      "overall_comment": "描述含糊且含营销式关键词，主体为 HTML，无任何可验证的 API 实现或文档；疑似引流仓库，价值与可信度低。",
+      "raw": {
+        "name": "galeternunveil/chatgpt-api",
+        "url": "https://github.com/galeternunveil/chatgpt-api",
+        "summary": "ChatGPT Free API repository configuration folder for enterprise AI prompt engineering, pre-configured environment ready for 2026 local...",
+        "stars": 297,
+        "language": "HTML",
+        "topics": [
+          "automation",
+          "chatgpt-api",
+          "chatgpt-free-api",
+          "chatgpt-unofficial-api",
+          "desktop",
+          "developer-tools",
+          "free-chatgpt-4",
+          "free-gpt-api",
+          "freechatgpt",
+          "gpt-api-gift-free",
+          "gpt4-api",
+          "gpt4free-api",
+          "open-source",
+          "openai-api-compatible",
+          "python",
+          "scripts",
+          "software-engineering",
+          "system",
+          "utility",
+          "windows-app"
+        ]
+      },
+      "analysis": {
+        "summary": "一个以 HTML 为主、声称提供 ChatGPT 免费 API 配置与本地环境的仓库，描述含糊且含营销式关键词，实际内容与可用性无法核实。",
+        "tech_highlights": [
+          "描述提及预配置本地环境与提示工程配置目录，但仓库主体为 HTML，未见可验证的 API 实现",
+          "主题标签堆砌大量免费 GPT API 相关词，疑似 SEO 引流而非技术项目"
+        ],
+        "relevance_score": 2,
+        "reason": "描述空泛且含“free GPT-4 API”等夸大宣传，语言为 HTML 而非 Python，缺乏可核实的代码、文档或架构信息；此类仓库常见于引流或安全风险，对开发与研究价值极低。",
+        "suggested_tags": [
+          "chatgpt-api",
+          "unofficial-api",
+          "low-quality",
+          "seo-spam"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.95,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/RegiaYoung/SlideFormer",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "evidence",
+              "note": "吞吐提升 1.40×–6.27×、显存/内存降幅等均为项目自述，缺少独立复现或基准细节"
+            }
+          ],
+          "overall_comment": "摘要准确概括了 SlideFormer 的异构运行时定位与核心机制；技术细节来自 README 自述，性能数字未经独立验证，但方向明确、对单卡全参数微调有参考价值。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 5.85,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/disler/fixing-smartass-opus-5",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 4,
+            "relevance": 6,
+            "originality": 5,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "evidence",
+              "note": "未提供提示词效果的可验证指标或对比数据，仅描述安装依赖与对比流程"
+            }
+          ],
+          "overall_comment": "摘要准确描述了单文件系统提示词与安装/对比流程；但技术深度有限，效果缺乏量化证据，通用性存疑。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 7.1,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/whiteh4cker-tr/grammar-llm",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "evidence",
+              "note": "未说明 GRMR-V3-G4B 的微调来源、评测指标或性能数据"
+            }
+          ],
+          "overall_comment": "摘要准确覆盖本地优先架构与微调 LLM 纠错；词级 diff 与句子级重检等交互细节具体，但属特定场景工具，成熟度未知。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 6.55,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/aws-samples/prompt-engineering-with-anthropic-claude-v-3",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 4,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "evidence",
+              "note": "summary 字段为空，摘要依赖 README 推断；未提供具体 Claude 版本或可复用代码库说明"
+            }
+          ],
+          "overall_comment": "摘要准确概括了 Bedrock 版 Claude 提示工程教程的结构与覆盖范围；内容实用但属教学材料，原创性与技术深度有限。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.45,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/PentesterFlow/OffensiveSET",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "evidence",
+              "note": "45 场景、40 工具、120+ 模板等统计为项目自述，缺少数据质量或下游微调效果验证"
+            }
+          ],
+          "overall_comment": "摘要准确描述 MCP 服务器生成多轮渗透测试数据集；多轮对话、思维链与报告结构等细节具体，但统计数字与生成质量无法从摘要核实。"
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": 6.65,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/langfuse/skills",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 5,
+            "relevance": 8,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "tech_highlights",
+              "note": "“结构轻量、便于按需引入”等表述缺乏证据支持，仅凭语言与描述无法确认"
+            },
+            {
+              "field": "summary",
+              "note": "“官方”身份未在 evidence 中明确标注，属推断"
+            }
+          ],
+          "overall_comment": "定位清晰，与 Langfuse 可观测性生态直接相关；但证据仅有仓库描述与 topics，缺少技能清单、实现方式等细节，技术深度有限。"
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": 5.95,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/Revive-dontwanttocode/TRAIL",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 4,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "tech_highlights",
+              "note": "“预测+解释一体化任务”为标题推断，缺少方法层面证据"
+            },
+            {
+              "field": "summary",
+              "note": "未说明 TRAIL 具体指代与任务定义，信息量有限"
+            }
+          ],
+          "overall_comment": "论文配套代码，主题与 LLM 微调及可解释性相关；但证据仅含标题与语言，无数据、基准或方法细节，技术深度难以评估。"
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": 3.25,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/atilsamancioglu/PromptEngineeringCourse",
+          "scores": {
+            "summary_quality": 4,
+            "technical_depth": 2,
+            "relevance": 5,
+            "originality": 2,
+            "formatting": 3
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "内容基于仓库名推测，缺少 README 等可核实信息"
+            },
+            {
+              "field": "tech_highlights",
+              "note": "两条亮点均为元数据缺失说明，不构成技术细节"
+            },
+            {
+              "field": "audience",
+              "note": "在无内容证据情况下给出受众标签依据不足"
+            }
+          ],
+          "overall_comment": "仅有仓库名与星数，无描述、语言、topics，内容完全无法核实；分析已如实标注不确定性，但可评估价值极低。"
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": 7.95,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/stellaludai/Mem2Gen",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 8,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "tech_highlights",
+              "note": "“自蒸馏”在 evidence 中无对应依据，属推断"
+            },
+            {
+              "field": "summary",
+              "note": "“提出基于激活修补与知识电路的方法”略超出 evidence 表述，evidence 仅列 topics"
+            }
+          ],
+          "overall_comment": "主题明确且具研究价值，Knowing–Using Gap 与激活修补、知识电路等方向结合紧密；证据含会议与 topics，但实验规模与代码完整度未证实。"
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": 3.15,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/galeternunveil/chatgpt-api",
+          "scores": {
+            "summary_quality": 5,
+            "technical_depth": 2,
+            "relevance": 4,
+            "originality": 1,
+            "formatting": 3
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "“免费 API 配置”等说法无法核实，描述本身不完整"
+            },
+            {
+              "field": "tech_highlights",
+              "note": "两条亮点均为对可疑特征的描述，非技术细节"
+            },
+            {
+              "field": "audience",
+              "note": "面向 developer 的受众标注与低质量内容不匹配"
+            }
+          ],
+          "overall_comment": "描述含糊且含营销式关键词，主体为 HTML，无任何可验证的 API 实现或文档；疑似引流仓库，价值与可信度低。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 10,
+        "total_count": 10,
+        "passed_count": 4
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-09-13.json",
+    "knowledge/articles/2026-09-13-github-trending-regiayoung-slideformer.json",
+    "knowledge/articles/2026-09-13-github-trending-whiteh4cker-tr-grammar-llm.json",
+    "knowledge/articles/2026-09-13-github-trending-pentesterflow-offensiveset.json",
+    "knowledge/articles/2026-09-13-github-trending-stellaludai-mem2gen.json",
+    "knowledge/metrics/cost-2026-09-13.json"
+  ],
+  "flagged_at": "2026-12-28T22:26:25Z",
+  "iteration": 1,
+  "analyses_count": 6,
+  "analyses": [
+    {
+      "summary": "该项目提供一份 Markdown 系统提示词，用于约束 Opus 5 编码代理的输出风格，减少冗长格式与多余 token，并附带安装脚本和对比流程。",
+      "tech_highlights": [
+        "单文件系统提示词，可通过 --append 追加到 Claude Code 等代理会话",
+        "提供 /install 命令自动检查并安装 just、claude、herdr、jq、pi 等依赖",
+        "包含与 Pi 镜像配方及并排对比流程，便于验证提示词效果"
+      ],
+      "relevance_score": 5,
+      "reason": "属于提示词工程实践，对使用前沿编码代理的工程师有参考价值，但缺乏可验证的量化效果与通用性，短期价值有限。",
+      "suggested_tags": [
+        "prompt-engineering",
+        "coding-agent",
+        "claude-code",
+        "llm"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "AWS 官方示例仓库，基于 Amazon Bedrock 的 Claude 提示工程交互式教程，含 9 章练习与附录，覆盖提示结构、失败模式、工具调用与多模态视觉。",
+      "tech_highlights": [
+        "以 Jupyter Notebook 形式提供可动手实验的交互式课程",
+        "覆盖 Claude 工具使用/函数调用与 Vision 多模态能力",
+        "基于 Amazon Bedrock 的 Claude 接入示例",
+        "包含 9 章练习与进阶附录，强调按章节顺序学习"
+      ],
+      "relevance_score": 6,
+      "reason": "内容实用且来自 AWS 官方示例，适合快速上手 Bedrock 上的 Claude 提示工程，但本质是教学材料而非工具或框架，对开发/研究的直接技术贡献有限，且未提供具体版本或可复用代码库。",
+      "suggested_tags": [
+        "prompt-engineering",
+        "anthropic-claude",
+        "amazon-bedrock",
+        "llm",
+        "tutorial",
+        "jupyter-notebook"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "Langfuse 官方 Agent Skills 集合，为 LLM 可观测性平台提供追踪、提示管理与评估相关的技能包。",
+      "tech_highlights": [
+        "面向 Agent Skills 生态的官方技能包，覆盖 tracing、prompt management、evaluation 场景",
+        "与开源 LLM 工程平台 Langfuse 直接集成，便于在智能体工作流中调用可观测性能力",
+        "以 Python 为主要语言，结构轻量，便于按需引入"
+      ],
+      "relevance_score": 6,
+      "reason": "项目定位清晰，对使用 Langfuse 构建 LLM 应用的开发者有直接辅助价值，但属于官方技能包/集成层，技术深度与影响范围有限，短期价值集中在特定生态用户。",
+      "suggested_tags": [
+        "llm-observability",
+        "agent-skills",
+        "langfuse",
+        "evaluation",
+        "prompt-management"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "WWW '26 论文配套代码：用微调 LLM 预测并解释未来热门内容（TRAIL），Python 实现。",
+      "tech_highlights": [
+        "将微调大语言模型用于热门内容预测与可解释性分析",
+        "面向 WWW '26 的学术研究代码，聚焦预测+解释一体化任务"
+      ],
+      "relevance_score": 6,
+      "reason": "属于学术论文配套代码，对 LLM 在趋势预测与可解释性方向的研究者有参考价值；但项目描述信息有限，未提供基准、数据或性能证据，通用开发价值短期有限。",
+      "suggested_tags": [
+        "llm",
+        "fine-tuning",
+        "trend-prediction",
+        "explainability",
+        "research-code"
+      ],
+      "audience": [
+        "researcher",
+        "developer"
+      ]
+    },
+    {
+      "summary": "提示工程课程仓库，据名称与描述推测为教学材料集合，但缺少 README、语言与主题信息，具体内容无法核实。",
+      "tech_highlights": [
+        "定位为 Prompt Engineering 课程类资源（依据仓库名称推断）",
+        "仓库元数据缺失：无描述、无语言、无 topics，无法确认技术栈与内容形态"
+      ],
+      "relevance_score": 3,
+      "reason": "仅有仓库名称可推断为提示工程教学资源，缺少 README、代码语言、主题标签等可核实信息，无法判断其质量、深度或可复用性，短期参考价值有限。",
+      "suggested_tags": [
+        "prompt-engineering",
+        "course",
+        "llm",
+        "education"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "一个以 HTML 为主、声称提供 ChatGPT 免费 API 配置与本地环境的仓库，描述含糊且含营销式关键词，实际内容与可用性无法核实。",
+      "tech_highlights": [
+        "描述提及预配置本地环境与提示工程配置目录，但仓库主体为 HTML，未见可验证的 API 实现",
+        "主题标签堆砌大量免费 GPT API 相关词，疑似 SEO 引流而非技术项目"
+      ],
+      "relevance_score": 2,
+      "reason": "描述空泛且含“free GPT-4 API”等夸大宣传，语言为 HTML 而非 Python，缺乏可核实的代码、文档或架构信息；此类仓库常见于引流或安全风险，对开发与研究价值极低。",
+      "suggested_tags": [
+        "chatgpt-api",
+        "unofficial-api",
+        "low-quality",
+        "seo-spam"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.95,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/RegiaYoung/SlideFormer",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "evidence",
+            "note": "吞吐提升 1.40×–6.27×、显存/内存降幅等均为项目自述，缺少独立复现或基准细节"
+          }
+        ],
+        "overall_comment": "摘要准确概括了 SlideFormer 的异构运行时定位与核心机制；技术细节来自 README 自述，性能数字未经独立验证，但方向明确、对单卡全参数微调有参考价值。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 5.85,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/disler/fixing-smartass-opus-5",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 4,
+          "relevance": 6,
+          "originality": 5,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "evidence",
+            "note": "未提供提示词效果的可验证指标或对比数据，仅描述安装依赖与对比流程"
+          }
+        ],
+        "overall_comment": "摘要准确描述了单文件系统提示词与安装/对比流程；但技术深度有限，效果缺乏量化证据，通用性存疑。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 7.1,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/whiteh4cker-tr/grammar-llm",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "evidence",
+            "note": "未说明 GRMR-V3-G4B 的微调来源、评测指标或性能数据"
+          }
+        ],
+        "overall_comment": "摘要准确覆盖本地优先架构与微调 LLM 纠错；词级 diff 与句子级重检等交互细节具体，但属特定场景工具，成熟度未知。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 6.55,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/aws-samples/prompt-engineering-with-anthropic-claude-v-3",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 4,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "evidence",
+            "note": "summary 字段为空，摘要依赖 README 推断；未提供具体 Claude 版本或可复用代码库说明"
+          }
+        ],
+        "overall_comment": "摘要准确概括了 Bedrock 版 Claude 提示工程教程的结构与覆盖范围；内容实用但属教学材料，原创性与技术深度有限。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.45,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/PentesterFlow/OffensiveSET",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "evidence",
+            "note": "45 场景、40 工具、120+ 模板等统计为项目自述，缺少数据质量或下游微调效果验证"
+          }
+        ],
+        "overall_comment": "摘要准确描述 MCP 服务器生成多轮渗透测试数据集；多轮对话、思维链与报告结构等细节具体，但统计数字与生成质量无法从摘要核实。"
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": 6.65,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/langfuse/skills",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 5,
+          "relevance": 8,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "tech_highlights",
+            "note": "“结构轻量、便于按需引入”等表述缺乏证据支持，仅凭语言与描述无法确认"
+          },
+          {
+            "field": "summary",
+            "note": "“官方”身份未在 evidence 中明确标注，属推断"
+          }
+        ],
+        "overall_comment": "定位清晰，与 Langfuse 可观测性生态直接相关；但证据仅有仓库描述与 topics，缺少技能清单、实现方式等细节，技术深度有限。"
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": 5.95,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/Revive-dontwanttocode/TRAIL",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 4,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "tech_highlights",
+            "note": "“预测+解释一体化任务”为标题推断，缺少方法层面证据"
+          },
+          {
+            "field": "summary",
+            "note": "未说明 TRAIL 具体指代与任务定义，信息量有限"
+          }
+        ],
+        "overall_comment": "论文配套代码，主题与 LLM 微调及可解释性相关；但证据仅含标题与语言，无数据、基准或方法细节，技术深度难以评估。"
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": 3.25,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/atilsamancioglu/PromptEngineeringCourse",
+        "scores": {
+          "summary_quality": 4,
+          "technical_depth": 2,
+          "relevance": 5,
+          "originality": 2,
+          "formatting": 3
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "内容基于仓库名推测，缺少 README 等可核实信息"
+          },
+          {
+            "field": "tech_highlights",
+            "note": "两条亮点均为元数据缺失说明，不构成技术细节"
+          },
+          {
+            "field": "audience",
+            "note": "在无内容证据情况下给出受众标签依据不足"
+          }
+        ],
+        "overall_comment": "仅有仓库名与星数，无描述、语言、topics，内容完全无法核实；分析已如实标注不确定性，但可评估价值极低。"
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": 7.95,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/stellaludai/Mem2Gen",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 8,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "tech_highlights",
+            "note": "“自蒸馏”在 evidence 中无对应依据，属推断"
+          },
+          {
+            "field": "summary",
+            "note": "“提出基于激活修补与知识电路的方法”略超出 evidence 表述，evidence 仅列 topics"
+          }
+        ],
+        "overall_comment": "主题明确且具研究价值，Knowing–Using Gap 与激活修补、知识电路等方向结合紧密；证据含会议与 topics，但实验规模与代码完整度未证实。"
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": 3.15,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/galeternunveil/chatgpt-api",
+        "scores": {
+          "summary_quality": 5,
+          "technical_depth": 2,
+          "relevance": 4,
+          "originality": 1,
+          "formatting": 3
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "“免费 API 配置”等说法无法核实，描述本身不完整"
+          },
+          {
+            "field": "tech_highlights",
+            "note": "两条亮点均为对可疑特征的描述，非技术细节"
+          },
+          {
+            "field": "audience",
+            "note": "面向 developer 的受众标注与低质量内容不匹配"
+          }
+        ],
+        "overall_comment": "描述含糊且含营销式关键词，主体为 HTML，无任何可验证的 API 实现或文档；疑似引流仓库，价值与可信度低。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 10,
+      "total_count": 10,
+      "passed_count": 4
+    }
+  },
+  "errors": []
+}

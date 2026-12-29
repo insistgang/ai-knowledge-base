@@ -1,0 +1,35 @@
+{
+  "id": "github-20261017-wmaslonek-guardian-db",
+  "title": "wmaslonek/guardian-db: GuardianDB 是基于 Rust 与 Iroh 的本地优先去中心化数据库，支持 P2P 同步、CRDT、Postg",
+  "source": "github-trending",
+  "source_url": "https://github.com/wmaslonek/guardian-db",
+  "collected_at": "2026-10-17T00:00:00Z",
+  "summary": "GuardianDB 是基于 Rust 与 Iroh 的本地优先去中心化数据库，支持 P2P 同步、CRDT、PostgreSQL 兼容 SQL 及向量检索。",
+  "analysis": {
+    "tech_highlights": [
+      "基于 Iroh 的 P2P 自动同步与本地全量副本",
+      "支持键值、文档、追加事件日志三类存储，含 LWW CRDT 与因果 DAG",
+      "兼容 PostgreSQL 线协议，可接入 psql、TypeORM、node-postgres、DBeaver",
+      "提供 Supabase 兼容网关（REST、Auth、GraphQL、Storage、Realtime）",
+      "支持 pgvector 兼容的向量搜索与 RAG"
+    ],
+    "relevance_score": 7,
+    "reason": "项目将本地优先、P2P 同步、PostgreSQL 兼容 SQL 与向量检索整合在 Rust 生态中，对离线优先和边缘 AI 应用有直接参考价值；但成熟度、性能与生产可用性尚需独立验证。",
+    "risks": []
+  },
+  "tags": [
+    "rust",
+    "local-first",
+    "p2p",
+    "crdt",
+    "database",
+    "postgresql",
+    "vector-search",
+    "iroh"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "github-20261010-browsermcp-mcp",
+  "title": "BrowserMCP/mcp: Browser MCP 是让 AI 应用控制用户本机 Chrome 的 MCP 服务器，通过扩展与本地守护进程经 Pla",
+  "source": "github-trending",
+  "source_url": "https://github.com/BrowserMCP/mcp",
+  "collected_at": "2026-10-10T00:00:00Z",
+  "summary": "Browser MCP 是让 AI 应用控制用户本机 Chrome 的 MCP 服务器，通过扩展与本地守护进程经 Playwright 驱动标签页，数据留在本地。",
+  "analysis": {
+    "tech_highlights": [
+      "MCP 服务器 + 每用户守护进程架构，转发 AI 应用的浏览器工具调用",
+      "Chrome 扩展作为 chrome.debugger 中继，仅与 127.0.0.1 守护进程通信",
+      "首次配对需在弹窗点击 Allow 并核对六位码，降低未授权控制风险",
+      "扩展侧强制限制：默认禁止无痕标签、浏览器/扩展页面，Stop 后停止操作",
+      "复用用户已登录站点与个人配置，在独立标签页中操作"
+    ],
+    "relevance_score": 7,
+    "reason": "为 Claude Code、Cursor、VS Code 等 AI 应用提供本地浏览器自动化能力，架构与安全约束设计清晰，对开发者和 AI 工具链集成有直接帮助；但属于 MCP 生态中的具体工具，影响范围有限。",
+    "risks": []
+  },
+  "tags": [
+    "mcp",
+    "browser-automation",
+    "chrome-extension",
+    "playwright",
+    "typescript",
+    "ai-agent"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

@@ -72,6 +72,77 @@
       "language": "Python",
       "topics": [],
       "readme_excerpt": "hFT-Transformer\nThis repository contains the official PyTorch implementation of \"Automatic Piano Transcription with Hierarchical Frequency-Time Transformer\" presented in ISMIR2023 (arXiv 2307.04305).\nDevelopment Environment\nOS\nUbuntu 18.04\nmemory\n32GB\nGPU\ncorpus generation, evaluation\nNVIDIA GeForce RTX 2080 Ti\ntraining\nNVIDIA A100\nPython\n3.6.9\nRequired Python libraries\nrequirements.txt\nUsage\n1) corpus generation (MAESTRO-V3)\n2) training\n3) evaluation\nIf you want to avoid training models from scratch, you can download and put the model under the checkpoint/MAESTRO-V3 directory.\nmodel 016 003.pkl is the model for MAESTRO.\nIf you want to evaluate the trained model using the validation set, you can change the second argument as below.\nCitation\nKeisuke Toyama, Taketo Akama, Yukara Ikemiya, Yuhta Takida, Wei-Hsiang Liao, and Yuki Mitsufuji, \"Automatic Piano Transcription with Hierarchical Frequency-Time Transformer,\" in Proceedings of the 24th International Society for Music Information Retrieval Conference, 2023.\nLicense\nSource code: MIT License, see LICENSE-CODE\nCheckpoints / model weights: see LICENSE-CHECKPOINTS.md\nThe checkpoints were trained using the MAESTRO v3.0.0 dataset ( whic"
+    },
+    {
+      "name": "franklinz233/Astrolabe",
+      "url": "https://github.com/franklinz233/Astrolabe",
+      "summary": "Steering Forward-Process Reinforcement Learning for Distilled Autoregressive Video Models",
+      "stars": 157,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Astrolabe: Steering Forward-Process Reinforcement Learning for Distilled Autoregressive Video Models\nSongchun Zhang 1 ,\nZeyue Xue 2,3 ,\nSiming Fu 2 ,\nJie Huang 2 ,\nXianghao Kong 1 ,\nYue Ma 1 ,\nHaoyang Huang 2 ,\nNan Duan 2✉ ,\nAnyi Rao 1✉\n1 HKUST &nbsp;&nbsp; 2 JD Explore Academy &nbsp;&nbsp; 3 HKU &nbsp;&nbsp; ✉ Corresponding Authors\n🔭 Overview\nAstrolabe is an efficient online Reinforcement Learning (RL) framework designed to align distilled autoregressive (AR) streaming video models with human visual preferences. Without sacrificing real-time inference speed, Astrolabe consistently and robustly improves visual aesthetics and temporal consistency across various baseline models for both short and long video generation.\n🎬 Demo\nSample 1 Sample 2\nSample 3 Sample 4\n📢 News\n2026-03-23 — Code released!\n2026-03-18 — Paper released on arXiv!\n📑 Table of Contents\nSupported Methods & Rewards\nQuick Start\nInference\nExtension Guide\nCitation\nAcknowledgement\n📊 Supported Methods & Rewards\nSupported Base Models\nModel Config File\nLongLive configs/nft longlive.py\nSelf-Forcing configs/nft self forcing.py\nCausal Forcing configs/nft casual forcing.py\nKrea 14B configs/nft krea14b.py\nSupported Reward Models\nR"
+    },
+    {
+      "name": "Sphere-AI-Lab/orbit",
+      "url": "https://github.com/Sphere-AI-Lab/orbit",
+      "summary": "Stable and Efficient Reinforcement Learning for Trillion-Parameter LLMs",
+      "stars": 156,
+      "language": "Python",
+      "topics": [
+        "cuda",
+        "low-precision",
+        "peft",
+        "reinforcement-learning",
+        "transformers"
+      ],
+      "readme_excerpt": "A lightweight, ultra-scale RL post-training framework built around low-precision bases and BF16 adapters &mdash; so frontier-scale RL fits on a single node.\nWhy Orbit\nToday's leading LLMs cross the trillion-parameter mark, and the conventional RL post-training recipe demands high-precision, multi-node, full-parameter updates. Orbit takes a different route: hold the base at its deployment precision (INT4 / FP4 / FP8) and put gradients on a tiny BF16 OFT or LoRA adapter . The result &mdash; RL post-training of 1T-class models on a single 8&times;B200 node, with no precision gap between training and rollout.\nWe have used Orbit to run stable, end-to-end RL on Kimi-K2.6 ( 1T) , DeepSeek V4-Flash , DeepSeek V4-Pro ( 1.6T) , and the Qwen3 MoE family &mdash; all on a single-node setup.\nHighlights\nCapability What it means\n🪶 Adapter-first RL BF16 OFT/LoRA adapters on a frozen low-precision base. Same kernels and quantization scheme at train and serve time.\n🛰️ Single-node trillion-scale 1T-class models fit on a single 8&times;B200 node. No cross-node orchestration, no precision drift.\n⚡ Low-precision native First-class support for INT4, NVFP4, FP8, and BF16, with parity preflight gates betwee"
+    },
+    {
+      "name": "amathislab/Kinesis",
+      "url": "https://github.com/amathislab/Kinesis",
+      "summary": "[ICRA 2026] The official implementation of the paper \"Reinforcement Learning-Based Motion Imitation for Physiologically Plausible Musculoskeletal Motor Control\"",
+      "stars": 156,
+      "language": "Python",
+      "topics": [
+        "emg",
+        "motor-control",
+        "musculoskeletal-models",
+        "penalty",
+        "proprioception",
+        "reinforcement-learning"
+      ],
+      "readme_excerpt": "[ICRA 2026] KINESIS: Reinforcement Learning-Based Motion Imitation for Physiologically Plausible Musculoskeletal Motor Control\n🚀🚀 New update! 🚀🚀 Kinesis was accepted to ICRA 2026!\n🌟🌟 Kinesis 2.0 🌟🌟 Kinesis now supports musculoskeletal embodiments of up to 290 muscles , downstream tasks including football penalty kicks ⚽️, and fatigue!\n🚨🚨 Muscle Mimic 🚨🚨 Full-body model with arms, controlled by 416 muscles with JAX-based motion imitation learning framework from the lab! Check out\nOverview\nKINESIS is a model-free imitation-learning framework that facilitates the development of effective and scalable muscle-based control policies of locomotion. KINESIS is trained on 1.8 hours of locomotion data and achieves strong motion imitation performance on unseen trajectories. Through a negative mining approach, KINESIS learns robust locomotion priors that we leverage to deploy the policy on several downstream tasks, such as text-to-control, target point reaching, directional control, and football penalty kicks.\nImportantly, KINESIS generates muscle activity patterns that correlate well with human electromyography (EMG) data, making it a promising model for tackling challenging problems in human"
+    },
+    {
+      "name": "ChuaCheowHuan/gym-continuousDoubleAuction",
+      "url": "https://github.com/ChuaCheowHuan/gym-continuousDoubleAuction",
+      "summary": "A custom MARL (multi-agent reinforcement learning) environment where multiple agents trade against one another (self-play) in a zero-sum continuous double auction.",
+      "stars": 155,
+      "language": "Python",
+      "topics": [
+        "double-auction",
+        "financial-engineering",
+        "high-frequency-trading",
+        "jax",
+        "limit-order-book",
+        "market-microstructure",
+        "marl",
+        "multi-agent-reinforcement-learning",
+        "quantitative-finance",
+        "quantitative-trading",
+        "self-play",
+        "zero-sum"
+      ],
+      "readme_excerpt": "gym-continuousDoubleAuction\nA simulated stock exchange in which AI agents learn to trade against each other. It is a continuous double auction with a full order book. Agents place market, limit, modify and cancel orders, and by default every price and every profit comes from the agents themselves.\nIt is written in JAX, so one graphics card runs thousands of markets at once. Agents learn with PPO in a self-play league.\nResearch only. Never use this for real trading. See the disclaimer.\nWhat it offers\nA real matching engine. Price-time or pro-rata priority, orders matched one by one or in batches, and no trading with oneself.\nExact money. All amounts are whole units of 10^-8, so no money ever appears or vanishes.\nRisk controls. Cash checks, margin, liquidation and fees.\nA clear learning problem. Each agent sees 233 numbers, chooses a five-part action, and is paid the change in its wealth. Impossible actions are masked.\nA league. Networks train against random traders and frozen champions, and a new champion must first win head to head.\nOutside traders, if you want them. A hidden true value, informed and noise traders, market makers, or a recorded order book (31).\nSpeed. About 135,000"
+    },
+    {
+      "name": "TesfayZ/CCM_MADRL_MEC",
+      "url": "https://github.com/TesfayZ/CCM_MADRL_MEC",
+      "summary": "The source code for the paper titled Combinatorial Client-Master Multiagent Deep Reinforcement Learning for Task Offloading in Mobile Edge Computing",
+      "stars": 154,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Client-Master Multiagent Deep Reinforcement Learning for Task Offloading in Mobile Edge Computing\nGPU compatible implementation available in another repo for Gradient asymetry and activation saturation .\nThis repository contains the implementation code for the paper \"Client-Master Multiagent Deep Reinforcement Learning for Task Offloading in Mobile Edge Computing\" .\n📄 Paper : ACM Digital Library\n📄 Preprint : arXiv:2402.11653\nRepository Structure\nThe repository is organized into three main folders, each corresponding to the three figures presented in the paper:\nFolder Naming Convention\ns10lre4e3CCM MADRL MEC : 10 steps per episode, learning rates of 0.0001 and 0.001 for client and master agents respectively\ns100lre4e3CCM MADRL MEC : 100 steps per episode experiments\ns100lre4e3CCM MADRL MECLabmbda5 : 100 steps per episode with λ₁=1, λ₂=5 for better cost balance\nDirectory Contents\nEach experiment folder contains:\nCSV/ : Performance metrics stored for every episode\nResults available for both training and evaluation environments\nOnly evaluation environment results are discussed in the paper\nFigures/ : Output plots generated by plotting scripts\nplotAtTraining.py : Plots results from trai"
     }
   ]
 }

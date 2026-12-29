@@ -95,6 +95,70 @@
         "deep-learning",
         "graph-neural-networks"
       ]
+    },
+    {
+      "name": "wyuaq/FPN-OAMP-THz-Channel-Estimation",
+      "url": "https://github.com/wyuaq/FPN-OAMP-THz-Channel-Estimation",
+      "summary": "Pytorch codes for \"An Adaptive and Robust Deep Learning Framework for THz Ultra-Massive MIMO Channel Estimation\" in IEEE Journal of Selected Topics in Signal Processing (JSTSP), Jul. 2023. ",
+      "stars": 84,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "FPN-OAMP-THz-Channel-Estimation\nIntroduction\nThis repository contains the codes of the fixed point network-based orthogonal approximate message passing (FPN-OAMP) algorithm proposed in our journal paper \" An Adaptive and Robust Deep Learning Framework for THz Ultra-Massive MIMO Channel Estimation \", which was accepted by the IEEE Journal of Selected Topics in Signal Processing (JSTSP) , Special Issue on Advanced Signal Processing for Terahertz Communications in 6G and Beyond Networks, Jul. 2023.\nA preliminary conference paper \" Hybrid Far- and Near-Field Channel Estimation for THz Ultra-Massive MIMO via Fixed Point Networks \", was presented before at the 2022 IEEE Global Communications Conference (Globecom'22).\nThe notations used in the codes may be slightly different from those in the papers. I tried to clarify with detailed comments. Should you meet any confusion or need any further help, please feel free to contact me via email (my github name [at] connect.ust.hk).\nIf you find the codes useful for your research, please kindly cite our journal paper (bibtex file is provided at the bottom). Enjoy reproducible research!\nPrerequisites\nMatlab R2021b\nPython 3.8\nPytorch 1.9.1\nCUDA 11.6"
+    },
+    {
+      "name": "infinigence/FUSCO",
+      "url": "https://github.com/infinigence/FUSCO",
+      "summary": "High-performance distributed data shuffling (all-to-all) library for MoE training and inference",
+      "stars": 127,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "FUSCO\nHigh-performance distributed data shuffling (all-to-all) library for MoE training and inference\nQuick Start\nHardware Requirements\nFUSCO builds on NCCL, leveraging its network abstraction layer to support diverse cluster networks.\nNVIDIA GPUs with CUDA 11.8+ (e.g., A100, H100)\nHigh-speed interconnects (e.g., NVLink, PCIe, InfiniBand/RoCE, TCP/IP)\nSoftware Requirements\nPython 3.10+\nCUDA 11.8+\nUbuntu 20.04+ or compatible Linux distribution (GLIBC 2.27+)\nInstallation\nFUSCO consists of a Python package and a precompiled shared library libfusco.so .\nYou can install the package into your current Python environment (a small index generation kernel will also be compiled during installation):\nAlternatively, for a clean and isolated environment, you can install the package using uv :\nCurrent repository only contains the Python package and a small kernel for index generation, and does not include the shared library's source as we are still working on organizing it.\nYou can download the precompiled libfusco.so from the releases page:\nAfter downloading, place libfusco.so in the lib directory at the root of this repository.\nTest Example\nPerformance\nWe benchmark FUSCO on 64 H100 GPUs ( 480 G"
+    },
+    {
+      "name": "roiamiel1/Build-Deep-Learning-From-Scratch",
+      "url": "https://github.com/roiamiel1/Build-Deep-Learning-From-Scratch",
+      "summary": "A project-based curriculum that teaches PyTorch by rebuilding it from scratch. Start with scalar backpropagation, create a reverse-mode autodiff engine, expand it into tensors, then implement neural networks, optimizers, CNNs, attention, Transformers, ViTs, and a mini PyTorch framework. Every gradient is code you write and understand.",
+      "stars": 82,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Build Deep Learning From Scratch\nA project-based curriculum that teaches how PyTorch works internally by reimplementing it from the ground up. You start with scalar backpropagation, build a reverse-mode autodiff engine, grow it into an N-dimensional Tensor , then stack neural-network layers, optimizers, training loops, CNNs, attention, a full Transformer, a Vision Transformer, a small but real PyTorch-like framework, and finally capstone projects. The philosophy: you are the autodiff library. Nothing is imported that you haven't already built by hand, so every gradient and every chain-rule accumulation is code you wrote and understand.\nThe scalar autodiff engine in stages 01-05 is a from-scratch reimplementation of Andrej Karpathy's micrograd: Value(data) (stage 01) → computational graph (stage 02) → per-op backward closures (stage 03) → the backward() reverse pass (stage 04) → the remaining ops tanh / exp / relu (stage 05). The same engine micrograd packs into one file, built up one concept per stage. Everything afterward generalizes it to tensors.\nTool restriction\nThe only permitted packages are NumPy (forward array math only — never to compute a derivative for you), Matplotlib ("
+    },
+    {
+      "name": "hkproj/torchfeather",
+      "url": "https://github.com/hkproj/torchfeather",
+      "summary": "A distributed training framework based on torchtitan",
+      "stars": 119,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "TorchFeather\nTorchFeather is a distributed training framework derived from TorchTitan.\nSetup\nInstall the dependencies:\nDownload the tokenizer from DeepSeek-MoE 16B Base:\nThis stores it at assets/hf/deepseek-moe-16b-base , the path used by the default configurations.\nRun\nSet the cluster-specific paths and partition in trainer.slurm , then launch a training job:"
+    },
+    {
+      "name": "BreakingY/Media-Cognition-Pipeline",
+      "url": "https://github.com/BreakingY/Media-Cognition-Pipeline",
+      "summary": "A general-purpose real-time streaming media and deep learning inference acceleration framework, supporting H264, H265, AAC, MP4, FLV, RTSP, RTMP, and YOLO.",
+      "stars": 82,
+      "language": "C++",
+      "topics": [
+        "aac",
+        "ascend",
+        "bytetrack",
+        "cann",
+        "codec",
+        "dvpp",
+        "ffmpeg",
+        "flv",
+        "h264",
+        "h265",
+        "hardcodec",
+        "jetpack",
+        "jetson",
+        "mpp",
+        "nvidia",
+        "rtmp",
+        "rtsp",
+        "yolo26"
+      ],
+      "readme_excerpt": "Media-Cognition-Pipeline\n实时流媒体及深度学习推理加速通用处理框架，支持H264、H265、AAC、MP4、FLV、TS、RTSP、RTMP、SRT、YOLO。\n音视频解封装(MP4、FLV、TS、RTSP、RTMP、SRT(TODO))、重采样、编解码(H264、H265、AAC；英伟达NVIDIA、昇腾Ascend、瑞芯微Rockchip)、封装(MP4、FLV、TS、RTMP、SRT)，视觉感知(YOLO目标检测 + ByteTrack多目标跟踪；英伟达NVIDIA、昇腾Ascend、海光Hygon、瑞芯微Rockchip)pipeline, 采用模块化、节点化和接口化管理。\n解封装\nmp4\nMedia/FileReader\n使用ffmpeg实现\nflv/rtmp\nMedia/RtmpClient\nlibflv ( + librtmp (\nts/srt\nMedia/TsTransport\nlibmpeg2 (\nTS：默认支持；SRT：需要添加cmake选项， -DENABLE SRT=ON ，并且需要安装libsrt。\nlibsrt安装\ngit clone\ncd srt && ./configure\nmake && make install\nrtsp\nMedia/RtspReader\nsimple-rtsp-client (\n编解码(只能开启其中的一种)\n音频编解码使用纯软方案。\n视频编解码有以下实现：\nFFmpeg硬编解码(FFHardDecoder.cpp、H264FFHardEncoder.cpp)\ncmake -DFFMPEG NVIDIA=ON ..\n仅支持英伟达显卡，支持软硬编解码自动切换(优先使用硬编解码-不是所有nvidia显卡都支持编解码、不支持则自动切换到软编解码，ffmpeg需要在编译安装的时候添加Nvidia硬编解码功能)。 博客地址：\nFFmpeg纯软编解码(FFSoftDecoder.cpp、H264FFSoftEncoder.cpp)\ncmake -DFFMPEG SOFT=ON ..\n此时代码可以在任何Linux/Windows环境下运行,只需要安装ffmpeg即可\n昇腾DVPP V2版本编解码(DVPPDecoder.cpp、H264DVPPEncoder.cpp、DVPP utils)\ncmake -DDVPP MPI=ON .. (先执行 source /usr/local/Ascend/ascend-toolkit/set env.sh )\n默认使用第0号NPU(MediaWrapper.h-->device id )\n考虑是实时性，不支持解码B帧，如果要支持B帧，请修改 DVPPDecoder.cpp-->HardVideoDecoder::Init ，把 chn attr .video"
     }
   ]
 }

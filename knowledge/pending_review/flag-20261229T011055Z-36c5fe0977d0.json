@@ -1,0 +1,984 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-10-16T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": 6.25,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/InterwebAlchemy/obsidian-ai-research-assistant",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 5,
+        "relevance": 6,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "可补充“Beta 阶段、可能不稳定”的状态说明。"
+        },
+        {
+          "field": "technical_depth",
+          "note": "README 摘录未提供架构或实现细节，技术深度评分受限。"
+        }
+      ],
+      "overall_comment": "摘要准确描述了 Obsidian 插件的提示工程用途与记忆管理功能，但技术深度有限，证据中缺少实现细节与稳定性验证，且项目自述为 Beta。",
+      "raw": {
+        "name": "InterwebAlchemy/obsidian-ai-research-assistant",
+        "url": "https://github.com/InterwebAlchemy/obsidian-ai-research-assistant",
+        "summary": "Prompt Engineering Research Tool for AI APIs",
+        "stars": 132,
+        "language": "TypeScript",
+        "topics": [
+          "ai-research",
+          "gpt-3",
+          "obsidian-md",
+          "obsidian-plugin",
+          "openai",
+          "openai-api",
+          "prompt-engineering"
+        ],
+        "readme_excerpt": "Obsidian AI Research Assistant\nBuild better Prompts and AI integrations with this advanced research tool for Prompt Engineering with the ChatGPT API.\nNote : This plugin is still in development and is not considered fully stable yet. This is Beta\nsoftware and may contain bugs and unexpected behaviors. Please report\nIssues you find and feel\nencouraged to contribute to the project.\nTable of Contents :\nObsidian AI Research Assistant\nSummary\nFeatures\nRoadmap\nProbably Not on the Roadmap\nInstallation\nOther Installation Methods\nBRAT Installation\nManual Installation\nCurrently Supported Models\nUpcoming Model Support\nNaming Conventions\nMemories\nMemory States\nSummary\nThis plugin integrates tools for Prompt Engineering and researching AI tools and language models\nlike OpenAI's ChatGPT into Obsidian.\nIt allows you to manually or automatically save your conversations with AI models, and then use\nObsidian's powerful search and tagging features to organize and analyze them.\nThe embedded Memory Manager allows you to edit which messages are included in the conversation's context, and you can even switch models mid-conversation to compare the output of various models to the same inputs.\nIt allows you"
+      },
+      "analysis": {
+        "summary": "Obsidian 插件，用于提示工程研究：将 ChatGPT 等 AI 对话保存到笔记库，支持记忆管理与多模型对比。",
+        "tech_highlights": [
+          "将 AI 对话自动或手动保存为 Obsidian 笔记，便于搜索与标签化管理",
+          "内置 Memory Manager，可编辑纳入上下文的对话消息",
+          "支持对话中途切换模型，对比不同模型对相同输入的输出",
+          "TypeScript 编写的 Obsidian 插件，面向提示工程研究场景"
+        ],
+        "relevance_score": 6,
+        "reason": "对使用 Obsidian 进行提示工程和 AI 对话研究的开发者有直接帮助，但项目仍处于 Beta 阶段，功能范围较窄，且 README 未提供性能或稳定性验证数据，短期价值有限。",
+        "suggested_tags": [
+          "obsidian-plugin",
+          "prompt-engineering",
+          "openai-api",
+          "typescript",
+          "ai-research"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": 4.45,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/laxmimerit/Fine-Tuning-LLM-with-HuggingFace",
+      "scores": {
+        "summary_quality": 6,
+        "technical_depth": 3,
+        "relevance": 5,
+        "originality": 3,
+        "formatting": 5
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "摘要中“Jupyter Notebook 形式演示”在 README 摘录中无直接证据，仅由语言字段推断，建议弱化表述。"
+        },
+        {
+          "field": "technical_depth",
+          "note": "证据未包含任何微调实现细节或实验结果，技术深度评分低。"
+        },
+        {
+          "field": "formatting",
+          "note": "tags 为空，建议补充 tutorial、llm-fine-tuning 等标签。"
+        }
+      ],
+      "overall_comment": "摘要基本准确，但 README 摘录以课程推广为主，缺少可核实的微调流程、数据集或基准细节，技术深度与原创性证据不足。",
+      "raw": {
+        "name": "laxmimerit/Fine-Tuning-LLM-with-HuggingFace",
+        "url": "https://github.com/laxmimerit/Fine-Tuning-LLM-with-HuggingFace",
+        "summary": "Fine tune LLM with HuggingFace ",
+        "stars": 73,
+        "language": "Jupyter Notebook",
+        "topics": [
+          "huggingface",
+          "huggingface-transformers",
+          "llama",
+          "llm",
+          "llm-fine-tuning",
+          "llm-finetuning",
+          "qwen3-tts"
+        ],
+        "readme_excerpt": "﻿# Announcement-on-ML\nML Resources\nML Course Description\nFine Tuning LLM with HuggingFace Transformers for NLP Learn how to fine tune LLM with custom dataset. You will learn basics of transformers then fine tune LLM\nData Visualization in Python Masterclass™: Beginners to Pro Learn to build Machine Learning and Deep Learning models using Python and its libraries like Scikit-Learn, Keras, and TensorFlow.\nPython for Machine Learning: A Step-by-Step Guide Learn to build Machine Learning and Deep Learning models using Python and its libraries like Scikit-Learn, Keras, and TensorFlow.\nDeep Learning for Beginners with Python Neural Networks, TensorFlow, ANN, CNN, RNN, LSTM, Transfer Learning and Much More.\nPython for Linear Regression in Machine Learning Learn to build Linear Regression models using Python and its libraries like Scikit-Learn.\nIntroduction to Spacy 3 for Natural Language Processing Learn to build Natural Language Processing models using Python and its libraries like Spacy.\nAdvanced Machine Learning and Deep Learning Projects Learn to build Advanced Machine Learning and Deep Learning models using Python and transformer models like BERT, GPT-2, and XLNet.\nNatural Language Pr"
+      },
+      "analysis": {
+        "summary": "基于 HuggingFace Transformers 的 LLM 微调教学仓库，以 Jupyter Notebook 形式演示用自定义数据集微调模型，README 主要为课程推广内容。",
+        "tech_highlights": [
+          "使用 HuggingFace Transformers 进行 LLM 微调",
+          "以 Jupyter Notebook 提供可运行的微调示例",
+          "涉及 Llama、Qwen 等模型相关主题标签"
+        ],
+        "relevance_score": 5,
+        "reason": "属于入门教学类 Notebook 仓库，对学习 LLM 微调流程有一定参考价值，但 README 摘录以课程宣传为主，缺少可核实的工程细节、基准或创新点，短期直接价值有限。",
+        "suggested_tags": [
+          "llm-fine-tuning",
+          "huggingface-transformers",
+          "jupyter-notebook",
+          "tutorial"
+        ],
+        "audience": [
+          "developer",
+          "student"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "source": "github",
+      "source_index": 7,
+      "alignment_valid": true,
+      "weighted_total": 6.95,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/aws-samples/amazon-sagemaker-llm-fine-tuning-remote-decorator",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 7,
+        "relevance": 7,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "未提及 README 中“仅作交互演示、生产建议用 SageMaker ModelTrainer”的重要限定。"
+        },
+        {
+          "field": "formatting",
+          "note": "证据中 topics 为空，标签需依赖分析推断。"
+        }
+      ],
+      "overall_comment": "摘要准确反映 @remote 交互式微调与 FSDP/DDP 示例；定位为演示仓库，生产路径已明确指向 ModelTrainer。",
+      "raw": {
+        "name": "aws-samples/amazon-sagemaker-llm-fine-tuning-remote-decorator",
+        "url": "https://github.com/aws-samples/amazon-sagemaker-llm-fine-tuning-remote-decorator",
+        "summary": "",
+        "stars": 72,
+        "language": "Jupyter Notebook",
+        "topics": [],
+        "readme_excerpt": "Interactive fine-tuning of Foundation Models with Amazon SageMaker Training using @remote decorator\nIn these example we will go through the steps required for interactively fine-tuning foundation models on Amazon SageMaker AI by using @remote decorator for executing Training jobs.\nYou can run this repository from Amazon SageMaker Studio or from your local IDE.\nFor additional information, take a look at the AWS Blog Fine-tune Falcon 7B and other LLMs on Amazon SageMaker with @remote decorator\n⚠️ Important: The scope of these notebook examples is to showcase interactive experience with SageMaker AI capabilities and @remote decorator, for Small/Large Language Models fine-tuning by using different distribution techniques, such as FSDP, and DDP. After your interactive experimentation and testing, the recommended path to prod is through SageMaker ModelTrainer.\nTable of Contents\nPrerequisites\nNotebooks\nTroubleshoot\nPrerequistes\nThe notebooks are currently using the latest PyTorch Training Container available for the region us-east-1 . If you are running the notebooks in a different region, make sure to update the ImageUri in the file config.yaml.\nMake sure the Python version in your local"
+      },
+      "analysis": {
+        "summary": "AWS 官方示例仓库，演示用 SageMaker @remote 装饰器交互式微调基础模型，支持 FSDP/DDP 分布式训练，可在 Studio 或本地 IDE 运行。",
+        "tech_highlights": [
+          "使用 @remote 装饰器以交互方式提交 SageMaker 训练作业",
+          "示例覆盖 FSDP 与 DDP 等分布式微调技术",
+          "可在 SageMaker Studio 或本地 IDE 中运行",
+          "配套 AWS 博客讲解 Falcon 7B 等 LLM 微调流程"
+        ],
+        "relevance_score": 6,
+        "reason": "官方示例对使用 SageMaker 微调 LLM 的开发者有直接参考价值，但定位为交互式演示，README 明确建议生产环境改用 SageMaker ModelTrainer，且依赖特定区域镜像配置，通用性有限。",
+        "suggested_tags": [
+          "aws-sagemaker",
+          "llm-fine-tuning",
+          "distributed-training",
+          "fsdp",
+          "jupyter-notebook"
+        ],
+        "audience": [
+          "developer",
+          "ml-engineer"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "source": "github",
+      "source_index": 8,
+      "alignment_valid": true,
+      "weighted_total": 3.6,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/AgustiPuigserver/opus-prompt-architect",
+      "scores": {
+        "summary_quality": 5,
+        "technical_depth": 2,
+        "relevance": 4,
+        "originality": 3,
+        "formatting": 4
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "摘要称“HTML 实现”，但证据仅显示语言为 HTML，未说明具体实现内容。"
+        },
+        {
+          "field": "tech_highlights",
+          "note": "“XML 提示与元提示”在 README 摘录中无直接证据，属推断。"
+        },
+        {
+          "field": "summary",
+          "note": "仓库名 opus-prompt-architect 与 README 中 MythosCraft 命名不一致，摘要未说明。"
+        }
+      ],
+      "overall_comment": "README 以隐喻和营销化语言为主，缺少可验证实现、基准或使用文档；技术亮点多为推断，证据支持薄弱。",
+      "raw": {
+        "name": "AgustiPuigserver/opus-prompt-architect",
+        "url": "https://github.com/AgustiPuigserver/opus-prompt-architect",
+        "summary": "Best Prompt Engineering Tools for 2026 AI Workflow Optimization",
+        "stars": 131,
+        "language": "HTML",
+        "topics": [
+          "ai-productivity",
+          "ai-prompts",
+          "ai-tools",
+          "anthropic",
+          "chain-of-thought",
+          "claude",
+          "claude-ai",
+          "claude-opus",
+          "claude-opus-4-8",
+          "few-shot-prompting",
+          "generative-ai",
+          "llm",
+          "meta-prompt",
+          "meta-prompting",
+          "prompt-design",
+          "prompt-engineering",
+          "prompt-framework",
+          "prompt-optimization",
+          "system-prompts",
+          "xml-prompt"
+        ],
+        "readme_excerpt": "🧬 MythosCraft — The Prompt Weaver's Loom\nWelcome to MythosCraft , an experimental prompt architecting environment designed not merely to optimize LLM inputs, but to transform how you sculpt language for artificial intelligence. Inspired by the trigger-driven refinement of Claude Opus 4.8 Prompt Optimizer , MythosCraft reimagines the prompt creation workflow as a living loom — where each thread of instruction, each tone-setting keyword, and each contextual anchor is woven into a coherent, high-performance tapestry.\nThink of this as moving beyond optimization into alchemical composition : turning raw intention into polished, repeatable interaction patterns that yield extraordinary AI output.\n🧩 The Core Philosophy\n\"A prompt is not a command — it is a contract between human intent and machine imagination.\"\nMost prompt tools focus on trimming words or adding constraints. MythosCraft focuses on resonance — the hidden harmonic between linguistic structure and model attention. This repository contains the engine, templates, and modular framework to build prompts that sing rather than merely function.\n🌐 Overview\nMythosCraft is not a simple prompt editor. It is a full-spectrum prompt develop"
+      },
+      "analysis": {
+        "summary": "名为 MythosCraft 的实验性提示词工程框架，以 HTML 实现，提供模板与模块化结构，用于构建和优化 LLM 提示词。",
+        "tech_highlights": [
+          "模块化提示词模板与框架",
+          "面向 Claude/Opus 的提示词设计思路",
+          "强调 XML 提示与元提示（meta-prompting）"
+        ],
+        "relevance_score": 3,
+        "reason": "README 以营销化、隐喻性描述为主，缺少可验证的代码实现、基准测试或使用文档；语言为 HTML，未见明确工程价值，短期参考意义有限。",
+        "suggested_tags": [
+          "prompt-engineering",
+          "llm",
+          "claude",
+          "meta-prompting"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.65,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/oramasearch/oramacore",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "“低配置 RAG”表述与 README 建议 A100/H100 的硬件要求存在张力，建议改为“低配置部署流程”以免误导。"
+            },
+            {
+              "field": "formatting",
+              "note": "tags 为空，建议补充 rag、vector-database、llm、rust 等标签。"
+            }
+          ],
+          "overall_comment": "准确概括了 OramaCore 的定位与核心组件，技术细节有 README 支撑，与 RAG/Agent 场景高度相关；但 GPU 门槛与成熟度未在证据中验证。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 8.3,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/z-lab/sparselora",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 8,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "“精度不降”应标注为项目自述结论，避免当作已验证事实。"
+            },
+            {
+              "field": "formatting",
+              "note": "tags 为空，建议补充 lora、llm-finetuning、sparsity 等标签。"
+            }
+          ],
+          "overall_comment": "摘要准确复述了 SVD 预测器、稀疏跳过与加速倍数，技术细节具体且有预构建模型支撑，是较有特色的微调加速方案；加速与精度结论为项目自述，需独立复现。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 6.25,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/InterwebAlchemy/obsidian-ai-research-assistant",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 5,
+            "relevance": 6,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "可补充“Beta 阶段、可能不稳定”的状态说明。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "README 摘录未提供架构或实现细节，技术深度评分受限。"
+            }
+          ],
+          "overall_comment": "摘要准确描述了 Obsidian 插件的提示工程用途与记忆管理功能，但技术深度有限，证据中缺少实现细节与稳定性验证，且项目自述为 Beta。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 7.8,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/NodeDB-Lab/nodedb",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 8,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "“PostgreSQL 兼容”在 README 摘录中未出现，摘要未提及属合理，但可注明该声明来自仓库简介而非 README。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "README 提到 Benchmarks 链接但摘录无具体数据，无法评估性能声明。"
+            }
+          ],
+          "overall_comment": "准确概括了多模型引擎、边缘-云架构与 CRDT 同步，与 AI Agent 记忆层高度相关；但基准数据与生产成熟度在证据中未可核实。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 4.45,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/laxmimerit/Fine-Tuning-LLM-with-HuggingFace",
+          "scores": {
+            "summary_quality": 6,
+            "technical_depth": 3,
+            "relevance": 5,
+            "originality": 3,
+            "formatting": 5
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要中“Jupyter Notebook 形式演示”在 README 摘录中无直接证据，仅由语言字段推断，建议弱化表述。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "证据未包含任何微调实现细节或实验结果，技术深度评分低。"
+            },
+            {
+              "field": "formatting",
+              "note": "tags 为空，建议补充 tutorial、llm-fine-tuning 等标签。"
+            }
+          ],
+          "overall_comment": "摘要基本准确，但 README 摘录以课程推广为主，缺少可核实的微调流程、数据集或基准细节，技术深度与原创性证据不足。"
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": 8.3,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/WecoAI/weco-cli",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "“生产级”表述来自项目自述，证据未提供基准或成熟度验证。"
+            }
+          ],
+          "overall_comment": "摘要准确概括了 LLM 引导树搜索与评估闭环，技术细节有 README 支撑；但“生产级”成熟度缺乏证据，需自行验证。"
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": 7.3,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/nitaiaharoni1/vector-storage",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 7,
+            "relevance": 6,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要称“本地存储”，README 明确为 IndexedDB，建议统一表述以免歧义。"
+            }
+          ],
+          "overall_comment": "摘要与 README 一致，IndexedDB、余弦相似度、LRU 等细节有据；属浏览器端轻量工具，AI 相关性中等。"
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": 6.95,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/aws-samples/amazon-sagemaker-llm-fine-tuning-remote-decorator",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 7,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及 README 中“仅作交互演示、生产建议用 SageMaker ModelTrainer”的重要限定。"
+            },
+            {
+              "field": "formatting",
+              "note": "证据中 topics 为空，标签需依赖分析推断。"
+            }
+          ],
+          "overall_comment": "摘要准确反映 @remote 交互式微调与 FSDP/DDP 示例；定位为演示仓库，生产路径已明确指向 ModelTrainer。"
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": 3.6,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/AgustiPuigserver/opus-prompt-architect",
+          "scores": {
+            "summary_quality": 5,
+            "technical_depth": 2,
+            "relevance": 4,
+            "originality": 3,
+            "formatting": 4
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要称“HTML 实现”，但证据仅显示语言为 HTML，未说明具体实现内容。"
+            },
+            {
+              "field": "tech_highlights",
+              "note": "“XML 提示与元提示”在 README 摘录中无直接证据，属推断。"
+            },
+            {
+              "field": "summary",
+              "note": "仓库名 opus-prompt-architect 与 README 中 MythosCraft 命名不一致，摘要未说明。"
+            }
+          ],
+          "overall_comment": "README 以隐喻和营销化语言为主，缺少可验证实现、基准或使用文档；技术亮点多为推断，证据支持薄弱。"
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": 7.95,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/weaviate/weaviate-python-client",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及 Python 3.11+ 要求及 agents extra 安装方式，可补充。"
+            }
+          ],
+          "overall_comment": "摘要准确覆盖同步/异步、REST/gRPC、Pyodide 构建与检索类型；作为官方 SDK 技术格局影响有限但实用性强。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 10,
+        "total_count": 10,
+        "passed_count": 6
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-10-16.json",
+    "knowledge/articles/2026-10-16-github-trending-oramasearch-oramacore.json",
+    "knowledge/articles/2026-10-16-github-trending-z-lab-sparselora.json",
+    "knowledge/articles/2026-10-16-github-trending-nodedb-lab-nodedb.json",
+    "knowledge/articles/2026-10-16-github-trending-wecoai-weco-cli.json",
+    "knowledge/articles/2026-10-16-github-trending-nitaiaharoni1-vector-storage.json",
+    "knowledge/articles/2026-10-16-github-trending-weaviate-weaviate-python-client.json",
+    "knowledge/metrics/cost-2026-10-16.json"
+  ],
+  "flagged_at": "2026-12-29T01:10:55Z",
+  "iteration": 1,
+  "analyses_count": 4,
+  "analyses": [
+    {
+      "summary": "Obsidian 插件，用于提示工程研究：将 ChatGPT 等 AI 对话保存到笔记库，支持记忆管理与多模型对比。",
+      "tech_highlights": [
+        "将 AI 对话自动或手动保存为 Obsidian 笔记，便于搜索与标签化管理",
+        "内置 Memory Manager，可编辑纳入上下文的对话消息",
+        "支持对话中途切换模型，对比不同模型对相同输入的输出",
+        "TypeScript 编写的 Obsidian 插件，面向提示工程研究场景"
+      ],
+      "relevance_score": 6,
+      "reason": "对使用 Obsidian 进行提示工程和 AI 对话研究的开发者有直接帮助，但项目仍处于 Beta 阶段，功能范围较窄，且 README 未提供性能或稳定性验证数据，短期价值有限。",
+      "suggested_tags": [
+        "obsidian-plugin",
+        "prompt-engineering",
+        "openai-api",
+        "typescript",
+        "ai-research"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "基于 HuggingFace Transformers 的 LLM 微调教学仓库，以 Jupyter Notebook 形式演示用自定义数据集微调模型，README 主要为课程推广内容。",
+      "tech_highlights": [
+        "使用 HuggingFace Transformers 进行 LLM 微调",
+        "以 Jupyter Notebook 提供可运行的微调示例",
+        "涉及 Llama、Qwen 等模型相关主题标签"
+      ],
+      "relevance_score": 5,
+      "reason": "属于入门教学类 Notebook 仓库，对学习 LLM 微调流程有一定参考价值，但 README 摘录以课程宣传为主，缺少可核实的工程细节、基准或创新点，短期直接价值有限。",
+      "suggested_tags": [
+        "llm-fine-tuning",
+        "huggingface-transformers",
+        "jupyter-notebook",
+        "tutorial"
+      ],
+      "audience": [
+        "developer",
+        "student"
+      ]
+    },
+    {
+      "summary": "AWS 官方示例仓库，演示用 SageMaker @remote 装饰器交互式微调基础模型，支持 FSDP/DDP 分布式训练，可在 Studio 或本地 IDE 运行。",
+      "tech_highlights": [
+        "使用 @remote 装饰器以交互方式提交 SageMaker 训练作业",
+        "示例覆盖 FSDP 与 DDP 等分布式微调技术",
+        "可在 SageMaker Studio 或本地 IDE 中运行",
+        "配套 AWS 博客讲解 Falcon 7B 等 LLM 微调流程"
+      ],
+      "relevance_score": 6,
+      "reason": "官方示例对使用 SageMaker 微调 LLM 的开发者有直接参考价值，但定位为交互式演示，README 明确建议生产环境改用 SageMaker ModelTrainer，且依赖特定区域镜像配置，通用性有限。",
+      "suggested_tags": [
+        "aws-sagemaker",
+        "llm-fine-tuning",
+        "distributed-training",
+        "fsdp",
+        "jupyter-notebook"
+      ],
+      "audience": [
+        "developer",
+        "ml-engineer"
+      ]
+    },
+    {
+      "summary": "名为 MythosCraft 的实验性提示词工程框架，以 HTML 实现，提供模板与模块化结构，用于构建和优化 LLM 提示词。",
+      "tech_highlights": [
+        "模块化提示词模板与框架",
+        "面向 Claude/Opus 的提示词设计思路",
+        "强调 XML 提示与元提示（meta-prompting）"
+      ],
+      "relevance_score": 3,
+      "reason": "README 以营销化、隐喻性描述为主，缺少可验证的代码实现、基准测试或使用文档；语言为 HTML，未见明确工程价值，短期参考意义有限。",
+      "suggested_tags": [
+        "prompt-engineering",
+        "llm",
+        "claude",
+        "meta-prompting"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.65,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/oramasearch/oramacore",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "“低配置 RAG”表述与 README 建议 A100/H100 的硬件要求存在张力，建议改为“低配置部署流程”以免误导。"
+          },
+          {
+            "field": "formatting",
+            "note": "tags 为空，建议补充 rag、vector-database、llm、rust 等标签。"
+          }
+        ],
+        "overall_comment": "准确概括了 OramaCore 的定位与核心组件，技术细节有 README 支撑，与 RAG/Agent 场景高度相关；但 GPU 门槛与成熟度未在证据中验证。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 8.3,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/z-lab/sparselora",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 8,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "“精度不降”应标注为项目自述结论，避免当作已验证事实。"
+          },
+          {
+            "field": "formatting",
+            "note": "tags 为空，建议补充 lora、llm-finetuning、sparsity 等标签。"
+          }
+        ],
+        "overall_comment": "摘要准确复述了 SVD 预测器、稀疏跳过与加速倍数，技术细节具体且有预构建模型支撑，是较有特色的微调加速方案；加速与精度结论为项目自述，需独立复现。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 6.25,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/InterwebAlchemy/obsidian-ai-research-assistant",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 5,
+          "relevance": 6,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "可补充“Beta 阶段、可能不稳定”的状态说明。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "README 摘录未提供架构或实现细节，技术深度评分受限。"
+          }
+        ],
+        "overall_comment": "摘要准确描述了 Obsidian 插件的提示工程用途与记忆管理功能，但技术深度有限，证据中缺少实现细节与稳定性验证，且项目自述为 Beta。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 7.8,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/NodeDB-Lab/nodedb",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 8,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "“PostgreSQL 兼容”在 README 摘录中未出现，摘要未提及属合理，但可注明该声明来自仓库简介而非 README。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "README 提到 Benchmarks 链接但摘录无具体数据，无法评估性能声明。"
+          }
+        ],
+        "overall_comment": "准确概括了多模型引擎、边缘-云架构与 CRDT 同步，与 AI Agent 记忆层高度相关；但基准数据与生产成熟度在证据中未可核实。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 4.45,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/laxmimerit/Fine-Tuning-LLM-with-HuggingFace",
+        "scores": {
+          "summary_quality": 6,
+          "technical_depth": 3,
+          "relevance": 5,
+          "originality": 3,
+          "formatting": 5
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要中“Jupyter Notebook 形式演示”在 README 摘录中无直接证据，仅由语言字段推断，建议弱化表述。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "证据未包含任何微调实现细节或实验结果，技术深度评分低。"
+          },
+          {
+            "field": "formatting",
+            "note": "tags 为空，建议补充 tutorial、llm-fine-tuning 等标签。"
+          }
+        ],
+        "overall_comment": "摘要基本准确，但 README 摘录以课程推广为主，缺少可核实的微调流程、数据集或基准细节，技术深度与原创性证据不足。"
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": 8.3,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/WecoAI/weco-cli",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "“生产级”表述来自项目自述，证据未提供基准或成熟度验证。"
+          }
+        ],
+        "overall_comment": "摘要准确概括了 LLM 引导树搜索与评估闭环，技术细节有 README 支撑；但“生产级”成熟度缺乏证据，需自行验证。"
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": 7.3,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/nitaiaharoni1/vector-storage",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 7,
+          "relevance": 6,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要称“本地存储”，README 明确为 IndexedDB，建议统一表述以免歧义。"
+          }
+        ],
+        "overall_comment": "摘要与 README 一致，IndexedDB、余弦相似度、LRU 等细节有据；属浏览器端轻量工具，AI 相关性中等。"
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": 6.95,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/aws-samples/amazon-sagemaker-llm-fine-tuning-remote-decorator",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 7,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及 README 中“仅作交互演示、生产建议用 SageMaker ModelTrainer”的重要限定。"
+          },
+          {
+            "field": "formatting",
+            "note": "证据中 topics 为空，标签需依赖分析推断。"
+          }
+        ],
+        "overall_comment": "摘要准确反映 @remote 交互式微调与 FSDP/DDP 示例；定位为演示仓库，生产路径已明确指向 ModelTrainer。"
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": 3.6,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/AgustiPuigserver/opus-prompt-architect",
+        "scores": {
+          "summary_quality": 5,
+          "technical_depth": 2,
+          "relevance": 4,
+          "originality": 3,
+          "formatting": 4
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要称“HTML 实现”，但证据仅显示语言为 HTML，未说明具体实现内容。"
+          },
+          {
+            "field": "tech_highlights",
+            "note": "“XML 提示与元提示”在 README 摘录中无直接证据，属推断。"
+          },
+          {
+            "field": "summary",
+            "note": "仓库名 opus-prompt-architect 与 README 中 MythosCraft 命名不一致，摘要未说明。"
+          }
+        ],
+        "overall_comment": "README 以隐喻和营销化语言为主，缺少可验证实现、基准或使用文档；技术亮点多为推断，证据支持薄弱。"
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": 7.95,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/weaviate/weaviate-python-client",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及 Python 3.11+ 要求及 agents extra 安装方式，可补充。"
+          }
+        ],
+        "overall_comment": "摘要准确覆盖同步/异步、REST/gRPC、Pyodide 构建与检索类型；作为官方 SDK 技术格局影响有限但实用性强。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 10,
+      "total_count": 10,
+      "passed_count": 6
+    }
+  },
+  "errors": []
+}

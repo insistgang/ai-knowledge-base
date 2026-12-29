@@ -1,0 +1,34 @@
+{
+  "id": "github-20261210-vwxyzjn-cleanrl",
+  "title": "vwxyzjn/cleanrl: CleanRL 是深度强化学习库，以单文件形式实现 PPO、DQN、SAC 等算法，便于阅读、复现和扩展实验。",
+  "source": "github-trending",
+  "source_url": "https://github.com/vwxyzjn/cleanrl",
+  "collected_at": "2026-12-10T00:00:00Z",
+  "summary": "CleanRL 是深度强化学习库，以单文件形式实现 PPO、DQN、SAC 等算法，便于阅读、复现和扩展实验。",
+  "analysis": {
+    "tech_highlights": [
+      "每个算法变体为独立单文件实现，如 PPO Atari 约 340 行，便于阅读和参考",
+      "提供 7+ 算法、34+ 游戏的基准测试结果",
+      "支持 TensorBoard 日志、随机种子复现、游戏视频录制和 Weights & Biases 实验管理",
+      "支持 Docker 与 AWS 云端集成，可扩展运行大量实验",
+      "有 JMLR 论文和文档支持，并衍生出 CORL、LeanRL 等相关项目"
+    ],
+    "relevance_score": 8,
+    "reason": "单文件、可读性强的实现降低了强化学习算法学习与复现门槛，基准测试和实验管理功能对开发与研究有直接帮助；但属于已有算法的清晰实现，并非改变技术格局的突破。",
+    "risks": []
+  },
+  "tags": [
+    "reinforcement-learning",
+    "pytorch",
+    "ppo",
+    "dqn",
+    "single-file",
+    "reproducibility"
+  ],
+  "audience": [
+    "developer",
+    "researcher",
+    "student"
+  ],
+  "status": "reviewed"
+}

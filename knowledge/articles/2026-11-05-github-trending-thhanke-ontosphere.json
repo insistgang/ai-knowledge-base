@@ -1,0 +1,34 @@
+{
+  "id": "github-20261105-thhanke-ontosphere",
+  "title": "ThHanke/ontosphere: 浏览器端 RDF/OWL 知识图谱编辑器，支持加载 RDF、OWL 推理、SHACL 校验与修复建议，并通过 MCP 暴",
+  "source": "github-trending",
+  "source_url": "https://github.com/ThHanke/ontosphere",
+  "collected_at": "2026-11-05T00:00:00Z",
+  "summary": "浏览器端 RDF/OWL 知识图谱编辑器，支持加载 RDF、OWL 推理、SHACL 校验与修复建议，并通过 MCP 暴露 42 个工具供 AI 代理操作，完全客户端运行。",
+  "analysis": {
+    "tech_highlights": [
+      "纯客户端架构，无需后端或安装，数据留在浏览器内",
+      "集成 OWL 2 DL 推理器，并在推理后执行 SHACL 校验，可显示推理激活的约束",
+      "提供 42 个 MCP 工具，支持 AI 代理编辑图谱并获取结构化诊断",
+      "支持从文件、URL 或 SPARQL 端点加载 RDF，并具备多算法布局与聚类"
+    ],
+    "relevance_score": 7,
+    "reason": "对语义网、知识图谱与 AI 代理集成方向有直接实用价值，尤其推理后校验与 MCP 工具面设计有参考意义；但项目成熟度与生态影响尚不确定，未达改变格局级别。",
+    "risks": []
+  },
+  "tags": [
+    "knowledge-graph",
+    "semantic-web",
+    "rdf",
+    "owl",
+    "shacl",
+    "mcp",
+    "sparql",
+    "typescript"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

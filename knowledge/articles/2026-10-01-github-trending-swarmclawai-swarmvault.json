@@ -1,0 +1,32 @@
+{
+  "id": "github-20261001-swarmclawai-swarmvault",
+  "title": "swarmclawai/swarmvault: SwarmVault 是本地优先的 LLM Wiki 工具，将文档、代码、笔记等编译为 Markdown 知识库与本地知",
+  "source": "github-trending",
+  "source_url": "https://github.com/swarmclawai/swarmvault",
+  "collected_at": "2026-10-01T00:00:00Z",
+  "summary": "SwarmVault 是本地优先的 LLM Wiki 工具，将文档、代码、笔记等编译为 Markdown 知识库与本地知识图谱，支持 RAG 查询和 AI 代理持久记忆，内置离线启发式提供器，无需 API Key 即可首次运行。",
+  "analysis": {
+    "tech_highlights": [
+      "本地优先架构，数据以 Markdown 与本地图谱形式落盘，可检查与查询",
+      "内置离线启发式提供器，首次运行无需 API Key",
+      "支持 MCP 服务器，可对接 Claude Code、Codex 等代理作为持久记忆",
+      "一条命令完成初始化、摄取、编译、生成分享产物并打开图谱查看器"
+    ],
+    "relevance_score": 7,
+    "reason": "面向 AI 代理记忆与个人知识管理的实用工具，本地优先、MCP 集成和离线可用性对开发者有直接帮助；但项目较新，生态与成熟度尚待验证，未达改变格局级别。",
+    "risks": []
+  },
+  "tags": [
+    "local-first",
+    "knowledge-graph",
+    "rag",
+    "agent-memory",
+    "mcp",
+    "typescript"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

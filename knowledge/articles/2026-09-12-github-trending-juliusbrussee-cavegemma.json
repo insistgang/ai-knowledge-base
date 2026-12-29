@@ -1,0 +1,32 @@
+{
+  "id": "github-20260912-juliusbrussee-cavegemma",
+  "title": "JuliusBrussee/cavegemma: 用 LoRA/QLoRA 微调 Gemma 4 31B，使其原生以“穴居人”极简风格回答，输出 token 减少约 27",
+  "source": "github-trending",
+  "source_url": "https://github.com/JuliusBrussee/cavegemma",
+  "collected_at": "2026-09-12T00:00:00Z",
+  "summary": "用 LoRA/QLoRA 微调 Gemma 4 31B，使其原生以“穴居人”极简风格回答，输出 token 减少约 27%，代码块保持字节级一致。",
+  "analysis": {
+    "tech_highlights": [
+      "将风格迁移直接烘焙进模型权重，无需系统提示或技能文件",
+      "在 193 条留出样本上报告 27% 输出 token 缩减，语义相似度 0.91–0.98",
+      "代码围栏字节级复现率 96–100%，兼顾简洁与代码保真",
+      "公开承认训练过滤条件缺陷（接受最长 1.0× 源长度的改写）导致长调试场景收益有限"
+    ],
+    "relevance_score": 5,
+    "reason": "项目展示了用 LoRA 做输出压缩/风格迁移的可行路径，并给出较诚实的评测与失败分析，对微调实践有参考价值；但属于单一风格实验，通用性与长期影响有限，且 Gemma 4 31B 等细节无法从摘录独立核实。",
+    "risks": []
+  },
+  "tags": [
+    "lora",
+    "qlora",
+    "fine-tuning",
+    "gemma",
+    "style-transfer",
+    "token-efficiency"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

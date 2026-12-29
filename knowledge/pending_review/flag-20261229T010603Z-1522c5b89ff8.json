@@ -1,0 +1,425 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-10-04T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": 6.65,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/onblog/doctor",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 6,
+        "originality": 6,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "排序算法细节在摘录中被截断，仅知按症状解释程度排序，未见具体评分公式。"
+        },
+        {
+          "field": "relevance",
+          "note": "定位为科普自查工具，与 LLM/Agent 技术关联较弱。"
+        }
+      ],
+      "overall_comment": "摘要准确且包含数据规模与免责声明，知识图谱排序与无服务器部署有参考价值，但技术深度和 AI 相关性一般。",
+      "raw": {
+        "name": "onblog/doctor",
+        "url": "https://github.com/onblog/doctor",
+        "summary": "Educational symptom self-check on a medical knowledge graph: pick a body part and your symptoms, and it ranks candidate diseases by how much of your input they explain. Not a diagnosis. 医疗知识图谱驱动的症状自查：选身体部位、勾选症状，按「能解释你多少症状」给候选疾病排序，并筛掉不可能的科室；覆盖 7733 种疾病、4697 个症状。仅供科普参考，不能替代诊断。",
+        "stars": 356,
+        "language": "JavaScript",
+        "topics": [
+          "chinese",
+          "cloudflare-workers",
+          "d1",
+          "d3",
+          "disease",
+          "healthcare",
+          "knowledge-graph",
+          "medical",
+          "serverless",
+          "sqlite",
+          "symptom-check",
+          "symptom-checker",
+          "typescript"
+        ],
+        "readme_excerpt": "Doctor\n医疗知识图谱 — symptom self-check on a medical knowledge graph, one page, three steps, one Worker.\n🇺🇸 English &nbsp;·&nbsp; 🇨🇳 简体中文\nFill in sex and age, tap a body part, pick symptoms. Doctor walks a disease ↔ symptom graph,\nscreens out departments that cannot apply, and ranks candidate diseases by how much of your input\nthey explain. Educational self-check only — not a diagnostic device.\nTable of contents\nWhat it does How it decides\nScreens Quick start\nAPI Using the full dataset\nDeploy Project layout\nCost and limits License\nWhat it does\nOne page, three steps — profile → symptoms → result. No route changes, no full reloads.\nBody map as the primary picker — front and back figures, with hotspots for\nhead, chest, abdomen, waist, pelvis, limbs. Hovering the head expands 眼/鼻/口/牙/耳/眉 in place.\nSymptom panel floats beside the figure — hundreds of symptoms per region, with an A–Z pinyin\nfilter, so the page never jumps around.\nReasoning graph in a modal — open any result and see your symptoms on the left, the diseases\nthey point to on the right (the current one highlighted), and the edges that connect them.\nHow it decides\n1. Map each picked symptom onto the disease ↔ symptom graph.\n2. Reve"
+      },
+      "analysis": {
+        "summary": "基于医疗知识图谱的症状自查工具，按身体部位勾选症状后对候选疾病排序，覆盖7733种疾病与4697个症状，部署于Cloudflare Workers+D1，仅供科普参考。",
+        "tech_highlights": [
+          "疾病↔症状知识图谱推理，按输入症状被解释程度排序候选疾病",
+          "身体部位交互式选择器与拼音A–Z症状筛选，单页三步流程",
+          "模态框展示推理图，可视化症状与疾病之间的连接边",
+          "Cloudflare Workers + D1(SQLite) 无服务器架构，单Worker部署"
+        ],
+        "relevance_score": 6,
+        "reason": "知识图谱排序与无服务器部署方案有参考价值，但定位为科普自查工具，非诊断设备，对开发/研究的直接帮助有限。",
+        "suggested_tags": [
+          "knowledge-graph",
+          "symptom-checker",
+          "cloudflare-workers",
+          "d1",
+          "healthcare",
+          "serverless"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.05,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/vercel/vercel-plugin",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "README 摘录仅展示安装步骤、支持工具列表和命令名，未说明知识图谱构建方式、技能注入机制或代理实现细节。"
+            },
+            {
+              "field": "originality",
+              "note": "多工具兼容与 MCP 集成有一定特色，但证据未展示与同类插件相比的独特设计。"
+            }
+          ],
+          "overall_comment": "摘要准确概括了插件定位与多工具支持，但技术细节主要停留在安装与命令层面，知识图谱和代理的实现机制未在证据中体现。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 7.65,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/xr843/fojin",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 7,
+            "originality": 8,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要未提及反幻觉机制与跨语种对齐等关键特色，可更完整。"
+            },
+            {
+              "field": "relevance",
+              "note": "佛学数字人文领域垂直，对通用 AI 开发的直接迁移价值有限。"
+            }
+          ],
+          "overall_comment": "摘要准确，RAG 引用溯源与三语跨藏经对齐是证据支持的具体亮点，领域垂直但工程完整度高。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 7.85,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/Dongbumlee/ontosmith",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 8,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "Jev 判定模型的具体实现与确定性门控规则未在证据中展开，成熟度与生态信息缺失。"
+            }
+          ],
+          "overall_comment": "摘要准确捕捉了本体优先、提议与判定分离、证据溯源的核心流程，技术细节有 README 支持，特色较突出。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 7.15,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/CheMiguel23/MemoryMesh",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "originality",
+              "note": "README 自述基于 MCP servers 仓库的 Knowledge Graph Memory Server，属扩展而非全新方案。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "证据未说明存储后端、并发或检索实现细节。"
+            }
+          ],
+          "overall_comment": "摘要准确，schema 驱动自动生成工具的设计清晰；但明确基于已有 Knowledge Graph Memory Server 扩展，原创性有限。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 6.65,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/onblog/doctor",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 6,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "排序算法细节在摘录中被截断，仅知按症状解释程度排序，未见具体评分公式。"
+            },
+            {
+              "field": "relevance",
+              "note": "定位为科普自查工具，与 LLM/Agent 技术关联较弱。"
+            }
+          ],
+          "overall_comment": "摘要准确且包含数据规模与免责声明，知识图谱排序与无服务器部署有参考价值，但技术深度和 AI 相关性一般。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 5,
+        "total_count": 5,
+        "passed_count": 4
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-10-04.json",
+    "knowledge/articles/2026-10-04-github-trending-vercel-vercel-plugin.json",
+    "knowledge/articles/2026-10-04-github-trending-xr843-fojin.json",
+    "knowledge/articles/2026-10-04-github-trending-dongbumlee-ontosmith.json",
+    "knowledge/articles/2026-10-04-github-trending-chemiguel23-memorymesh.json",
+    "knowledge/metrics/cost-2026-10-04.json"
+  ],
+  "flagged_at": "2026-12-29T01:06:03Z",
+  "iteration": 1,
+  "analyses_count": 1,
+  "analyses": [
+    {
+      "summary": "基于医疗知识图谱的症状自查工具，按身体部位勾选症状后对候选疾病排序，覆盖7733种疾病与4697个症状，部署于Cloudflare Workers+D1，仅供科普参考。",
+      "tech_highlights": [
+        "疾病↔症状知识图谱推理，按输入症状被解释程度排序候选疾病",
+        "身体部位交互式选择器与拼音A–Z症状筛选，单页三步流程",
+        "模态框展示推理图，可视化症状与疾病之间的连接边",
+        "Cloudflare Workers + D1(SQLite) 无服务器架构，单Worker部署"
+      ],
+      "relevance_score": 6,
+      "reason": "知识图谱排序与无服务器部署方案有参考价值，但定位为科普自查工具，非诊断设备，对开发/研究的直接帮助有限。",
+      "suggested_tags": [
+        "knowledge-graph",
+        "symptom-checker",
+        "cloudflare-workers",
+        "d1",
+        "healthcare",
+        "serverless"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.05,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/vercel/vercel-plugin",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "README 摘录仅展示安装步骤、支持工具列表和命令名，未说明知识图谱构建方式、技能注入机制或代理实现细节。"
+          },
+          {
+            "field": "originality",
+            "note": "多工具兼容与 MCP 集成有一定特色，但证据未展示与同类插件相比的独特设计。"
+          }
+        ],
+        "overall_comment": "摘要准确概括了插件定位与多工具支持，但技术细节主要停留在安装与命令层面，知识图谱和代理的实现机制未在证据中体现。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 7.65,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/xr843/fojin",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 7,
+          "originality": 8,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要未提及反幻觉机制与跨语种对齐等关键特色，可更完整。"
+          },
+          {
+            "field": "relevance",
+            "note": "佛学数字人文领域垂直，对通用 AI 开发的直接迁移价值有限。"
+          }
+        ],
+        "overall_comment": "摘要准确，RAG 引用溯源与三语跨藏经对齐是证据支持的具体亮点，领域垂直但工程完整度高。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 7.85,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/Dongbumlee/ontosmith",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 8,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "Jev 判定模型的具体实现与确定性门控规则未在证据中展开，成熟度与生态信息缺失。"
+          }
+        ],
+        "overall_comment": "摘要准确捕捉了本体优先、提议与判定分离、证据溯源的核心流程，技术细节有 README 支持，特色较突出。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 7.15,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/CheMiguel23/MemoryMesh",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "originality",
+            "note": "README 自述基于 MCP servers 仓库的 Knowledge Graph Memory Server，属扩展而非全新方案。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "证据未说明存储后端、并发或检索实现细节。"
+          }
+        ],
+        "overall_comment": "摘要准确，schema 驱动自动生成工具的设计清晰；但明确基于已有 Knowledge Graph Memory Server 扩展，原创性有限。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 6.65,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/onblog/doctor",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 6,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "排序算法细节在摘录中被截断，仅知按症状解释程度排序，未见具体评分公式。"
+          },
+          {
+            "field": "relevance",
+            "note": "定位为科普自查工具，与 LLM/Agent 技术关联较弱。"
+          }
+        ],
+        "overall_comment": "摘要准确且包含数据规模与免责声明，知识图谱排序与无服务器部署有参考价值，但技术深度和 AI 相关性一般。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 5,
+      "total_count": 5,
+      "passed_count": 4
+    }
+  },
+  "errors": []
+}

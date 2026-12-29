@@ -1,0 +1,32 @@
+{
+  "id": "github-20261023-makefinks-manim-generator",
+  "title": "makefinks/manim-generator: 基于 LLM 智能体流程自动生成 Manim 动画视频，采用代码编写者与审查者反馈循环，并通过 LiteLLM 路由多模",
+  "source": "github-trending",
+  "source_url": "https://github.com/makefinks/manim-generator",
+  "collected_at": "2026-10-23T00:00:00Z",
+  "summary": "基于 LLM 智能体流程自动生成 Manim 动画视频，采用代码编写者与审查者反馈循环，并通过 LiteLLM 路由多模型，附带 Manim Bench 排行榜。",
+  "analysis": {
+    "tech_highlights": [
+      "Code Writer 与 Code Reviewer 双智能体反馈循环，结合执行日志迭代修复渲染失败",
+      "使用 LiteLLM 统一路由 OpenAI、Anthropic、Gemini、DeepSeek 等多厂商模型进行对比",
+      "支持可选视觉输入以提升画面一致性",
+      "提供 Manim Bench 公开排行榜，横向评测各模型完整视频生成能力"
+    ],
+    "relevance_score": 7,
+    "reason": "项目将智能体反馈循环与 Manim 渲染执行日志结合，对代码生成类智能体研究和多模型评测有直接参考价值；但属于实验性项目，成熟度与生态影响尚不明确。",
+    "risks": []
+  },
+  "tags": [
+    "llm-agents",
+    "manim",
+    "code-generation",
+    "multi-model",
+    "benchmark",
+    "python"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

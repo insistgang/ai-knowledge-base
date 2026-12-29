@@ -1,0 +1,32 @@
+{
+  "id": "github-20260520-qwenlm-qwen-agent",
+  "title": "QwenLM/Qwen-Agent: 基于 Qwen 的 Agent 框架，支持函数调用、MCP、代码解释器、RAG 与浏览器扩展，并提供浏览器助手等示例应用",
+  "source": "github-trending",
+  "source_url": "https://github.com/QwenLM/Qwen-Agent",
+  "collected_at": "2026-05-20T00:00:00Z",
+  "summary": "基于 Qwen 的 Agent 框架，支持函数调用、MCP、代码解释器、RAG 与浏览器扩展，并提供浏览器助手等示例应用，是 Qwen Chat 的后端。",
+  "analysis": {
+    "tech_highlights": [
+      "支持 Function Calling、MCP、Code Interpreter、RAG 等多种 Agent 能力",
+      "提供 Browser Assistant、Custom Assistant 等示例应用",
+      "作为 Qwen Chat 后端，具备实际生产验证",
+      "持续跟进 Qwen3/Qwen3-VL/Qwen3-Coder 等新模型与工具调用接口"
+    ],
+    "relevance_score": 8,
+    "reason": "面向 LLM Agent 开发的完整框架，功能覆盖工具调用、MCP、RAG 等主流方向，且有 Qwen Chat 生产级应用背书，对开发者构建 Agent 应用有直接帮助；但生态绑定 Qwen 模型，通用性受限。",
+    "risks": []
+  },
+  "tags": [
+    "llm-agent",
+    "qwen",
+    "function-calling",
+    "mcp",
+    "rag",
+    "python"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

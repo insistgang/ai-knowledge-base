@@ -1,0 +1,33 @@
+{
+  "id": "github-20261021-langchain-ai-open-swe",
+  "title": "langchain-ai/open-swe: LangChain 开源的异步编码 Agent（Robin），基于 Deep Agents 实现代码调查、修改、验证、提",
+  "source": "github-trending",
+  "source_url": "https://github.com/langchain-ai/open-swe",
+  "collected_at": "2026-10-21T00:00:00Z",
+  "summary": "LangChain 开源的异步编码 Agent（Robin），基于 Deep Agents 实现代码调查、修改、验证、提 PR 与自动评审，可自部署。",
+  "analysis": {
+    "tech_highlights": [
+      "基于 LangChain Deep Agents 构建的异步编码 Agent 工作流",
+      "支持子 Agent 并行处理调研与独立任务",
+      "自动 PR 评审并学习仓库特定的评审偏好",
+      "监控 CI 并响应反馈，形成闭环",
+      "开源且可部署在自有基础设施"
+    ],
+    "relevance_score": 7,
+    "reason": "项目由 LangChain 出品，覆盖编码 Agent 的完整闭环（调查-实现-验证-提 PR-评审），对构建 AI 编码 Agent 有直接参考价值；但 README 明确处于活跃开发中、不接受外部贡献、稳定性与兼容性无保证，且默认部署依赖 Managed Deep Agents，需自行 fork 适配运行时，因此未达 8-9 分。",
+    "risks": []
+  },
+  "tags": [
+    "ai-agent",
+    "coding-agent",
+    "langchain",
+    "llm",
+    "automation",
+    "code-review"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

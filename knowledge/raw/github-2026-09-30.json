@@ -1,0 +1,160 @@
+{
+  "source": "github",
+  "collected_at": "2026-09-30T00:00:00Z",
+  "items": [
+    {
+      "name": "WooooDyy/AgentGym-RL",
+      "url": "https://github.com/WooooDyy/AgentGym-RL",
+      "summary": "Code and implementations for the paper \"AgentGym-RL: Training LLM Agents for Long-Horizon Decision Making through Multi-Turn Reinforcement Learning\" by Zhiheng Xi et al.",
+      "stars": 902,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "llm",
+        "llm-based-agent",
+        "scaling"
+      ],
+      "readme_excerpt": "AgentGym-RL: Training LLM Agents for Long-Horizon Decision Making through Multi-Turn Reinforcement Learning\n📃 Paper • 🌐 Project Page • 🤗 AgentGym-RL-Data-ID\nAgentGym-RL is a new framework to train LLM agents for multi-turn interactive decision-making through RL. It encompasses a wide variety of real-world scenarios and supports mainstream RL algorithms. Extensive experiments show that our framework and method substatially enhances the open-sourced 7B-scale model to a level that match or surpass commercial models on 27 tasks across diverse environments.\n🔔 News\n🏆[2026-02-06] Our paper has been accepted to ICLR 2026 as an Oral presentation!\n🎉[2025-09-10] You can develop your custom environment to AgentGym and perform RL! The tutorial is here.\n🥳[2025-09-10] Our paper is released on arXiv: AgentGym-RL: Training LLM Agents for Long-Horizon Decision Making through Multi-Turn Reinforcement Learning\n🍺[2025-09-10] Our RL dataset and benchmark are available on Hugging Face: AgentGym-RL-Data-ID\n🌟 Overview\nDeveloping autonomous LLM agents capable of making a series of intelligent decisioiins to solve complex, real-world tasks is a fast-evolving frontier. Merely relying on human demonstration fo"
+    },
+    {
+      "name": "harshkedia177/axon",
+      "url": "https://github.com/harshkedia177/axon",
+      "summary": "Graph-powered code intelligence engine — indexes codebases into a knowledge graph, exposed via MCP tools for AI agents and a CLI for developers.",
+      "stars": 824,
+      "language": "Python",
+      "topics": [
+        "claude-code",
+        "code-analysis",
+        "code-intelligence",
+        "dead-code-detection",
+        "knowledge-graph",
+        "mcp",
+        "python",
+        "static-analysis",
+        "tree-sitter",
+        "typescript"
+      ],
+      "readme_excerpt": "Axon\nThe knowledge graph for your codebase — explore it visually, or let your AI agent query it.\nIndexes any codebase into a structural knowledge graph — every dependency, call chain, cluster, and execution flow. Explore it through an interactive web dashboard with force-directed graph visualization, or expose it through MCP tools so AI agents get full structural understanding in every tool call.\nThen explore your codebase visually:\nThree views, one command:\nExplorer — Interactive force-directed graph (Sigma.js + WebGL). Click any node to see its code, callers, callees, impact radius, and community. Community hull overlays show architectural clusters at a glance.\nAnalysis — Health score, coupling heatmap, dead code report, inheritance tree, branch diff — your codebase health in one dashboard.\nCypher Console — Write and run Cypher queries against the graph with syntax highlighting, presets, and history.\nPlus: command palette ( Cmd+K ), keyboard shortcuts, flow trace animations, graph minimap, and SSE-powered live reload when watch mode is active.\nThe Problem\nYour AI agent edits UserService.validate() . It doesn't know that 47 functions depend on that return type, 3 execution flows p"
+    },
+    {
+      "name": "Denghaoyuan123/Awesome-RL-VLA",
+      "url": "https://github.com/Denghaoyuan123/Awesome-RL-VLA",
+      "summary": "A Survey on Reinforcement Learning of Vision-Language-Action Models for Robotic Manipulation",
+      "stars": 897,
+      "language": "unknown",
+      "topics": [],
+      "readme_excerpt": "Awesome RL-VLA for Robotic Manipulation 🤖\n[Paper]\nA curated list of papers and resources on Reinforcement Learning of Vision-Language-Action (RL-VLA) models for Robotic Manipulation. This repository provides a comprehensive overview of training paradigms, methodologies, and state-of-the-art approaches in RL-VLA research.\n📢 Latest News\n🔥 [November 2025] Our comprehensive survey paper \"A Survey on Reinforcement Learning of Vision-Language-Action Models for Robotic Manipulation\" is now available on TechRxiv! Stay tuned for future updates.\n📖 Table of Contents\nAwesome RL-VLA for Robotic Manipulation 🤖\n📢 Latest News\n📖 Table of Contents\n🔍 Overview\n🚀 Training Paradigms\nOffline RL-VLA\nOnline RL-VLA\nTest-time RL-VLA\n📚 Paper Collection\nLegend\nOffline RL-VLA\nOnline RL-VLA\nOffline + Online RL-VLA\nTest-time RL-VLA\n🔗 Useful Resources\n🎯 RL-VLA Action Optimization\nBase VLA Models\nDatasets \\& Benchmarks\nFrameworks \\& Tools\n🤝 Contributing\nContribution Guidelines\n📄 Citation\n⭐ Star History\n🔍 Overview\nRL training is crucial for enabling VLAs to generalize out-of-distribution (OOD) from large-scale pre-trained data. Existing RL-VLA training paradigms can be categorized into three types based on how agent"
+    },
+    {
+      "name": "juanceresa/sift-kg",
+      "url": "https://github.com/juanceresa/sift-kg",
+      "summary": "Turn any collection of documents into a knowledge graph. Extract entities and relationships via LLM, deduplicate with your approval. Map domains, find hidden connections, spot patterns across documents — knowledge that persists and compounds, for you and your AI agents. All from the CLI.",
+      "stars": 814,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "sift-kg\nTurn any collection of documents into a knowledge graph.\nNo code, no database, no infrastructure — just a CLI and your documents. Drop in PDFs, papers, articles, or records — get a browsable knowledge graph that shows how everything connects, in minutes. sift-kg extracts entities and relationships via LLM, deduplicates with your approval, and generates an interactive viewer you can explore in your browser. Concept maps for anything, at your fingertips.\nThe same graph that powers your visualizations also works as an AI second brain . Everyone's spending months building knowledge bases in Notion and Obsidian. Who has time for that? sift-kg is the structured memory you build in 2 minutes instead of 2 years. Just point at your docs and your AI has a structured understanding of how everything connects.\nLive demos → graphs generated entirely by sift-kg\nHow It Works\nEvery entity and relation links back to the source document and passage. You control what gets merged. The graph is yours.\nFeatures\nZero-config start — point at a folder, get a knowledge graph. Or drop a sift.yaml in your project for persistent settings\nAny LLM provider — OpenAI, Anthropic, Mistral, Ollama (local/priva"
+    },
+    {
+      "name": "bold-lab-ai/JaxMARL",
+      "url": "https://github.com/bold-lab-ai/JaxMARL",
+      "summary": "Multi-Agent Reinforcement Learning with JAX",
+      "stars": 892,
+      "language": "Python",
+      "topics": [
+        "marl",
+        "multiagent-reinforcement-learning",
+        "reinforcement-learning"
+      ],
+      "readme_excerpt": "JaxMARL\n<a href=\"\n<a href=\"\n<a href= \"\n<a href= \"\n<a href= \"\n<a href= \"\nInstallation Quick Start Environments Algorithms Citation\nMulti-Agent Reinforcement Learning in JAX\nJaxMARL combines ease-of-use with GPU-enabled efficiency, and supports a wide range of commonly used MARL environments as well as popular baseline algorithms. Our aim is for one library that enables thorough evaluation of MARL methods across a wide range of tasks and against relevant baselines. We also introduce SMAX, a vectorised, simplified version of the popular StarCraft Multi-Agent Challenge, which removes the need to run the StarCraft II game engine.\nFor more details, take a look at our blog post or our Colab notebook, which walks through the basic usage.\nEnvironments 🌍\nEnvironment Reference README Summary\n🔴 MPE Paper Source Communication orientated tasks in a multi-agent particle world\n🍲 Overcooked Paper Source Fully-cooperative human-AI coordination tasks based on the video game of the same name\n🥘 OvercookedV2 Paper Source Partially observable and stochastic extention of Overcooked. Fully-cooperative.\n🦾 Multi-Agent Brax Paper Source Continuous multi-agent robotic control based on Brax, analogous to Multi-"
+    },
+    {
+      "name": "mnemon-dev/mnemon",
+      "url": "https://github.com/mnemon-dev/mnemon",
+      "summary": "LLM-supervised persistent memory for AI agents — graph-based recall, cross-session knowledge, single binary. Works with DeepSeek Harness, Claude Code, OpenClaw, and any agent runtime.",
+      "stars": 809,
+      "language": "Go",
+      "topics": [
+        "agent-framework",
+        "agent-memory",
+        "ai-agent",
+        "ai-tools",
+        "claude",
+        "claude-code",
+        "cli",
+        "context-window",
+        "dsh",
+        "dsh-plugin",
+        "knowledge-graph",
+        "llm-agent",
+        "llm-memory",
+        "llm-supervised",
+        "memory",
+        "openclaw",
+        "persistent-memory"
+      ],
+      "readme_excerpt": "Mnemon\nEnglish · 中文\nMemory infrastructure for AI agents\n<a href=\"\nMnemon helps agents remember decisions across sessions, find the conversation behind a decision and follow how it changed. Choose the tools you need. Each runs independently.\nTool Use it to\nMemory · mnemon Save, link and recall knowledge across sessions. Explore the memory graph in a local web browser.\nIndex · mnemon-index Search local sessions and documents with full-text search or read-only SQL. Verify a result against the original text.\nHorizon · mnemon-horizon Organize versioned records into events, facts, threads and Views with citations. Use the local CLI or HTTP API.\nUpgrading Memory from 0.2.17? Keep your existing mnemon.db . No migration is required. See 1.x compatibility and removed preview commands.\nClaude Max / Pro subscriber? Mnemon works entirely through your existing subscription — no separate API key required. Your LLM subscription is the intelligence layer. Two commands and you're done.\nWhy Mnemon?\nMost memory tools embed their own LLM inside the pipeline. Mnemon takes a different approach: your host LLM is the supervisor. The binary handles deterministic computation (storage, graph indexing, search,"
+    },
+    {
+      "name": "instadeepai/jumanji",
+      "url": "https://github.com/instadeepai/jumanji",
+      "summary": "🕹️ A diverse suite of scalable reinforcement learning environments in JAX",
+      "stars": 883,
+      "language": "Python",
+      "topics": [
+        "jax",
+        "python",
+        "reinforcement-learning",
+        "research"
+      ],
+      "readme_excerpt": "<a href=\"\nEnvironments\nInstallation\nQuickstart\nTraining\nCitation\nDocs\nJumanji @ ICLR 2024\nJumanji has been accepted at ICLR 2024, check out our research paper.\nWelcome to the Jungle! 🌴\nJumanji is a diverse suite of scalable reinforcement learning environments written in JAX. It now features 22 environments!\nJumanji is helping pioneer a new wave of hardware-accelerated research and development in the\nfield of RL. Jumanji's high-speed environments enable faster iteration and large-scale\nexperimentation while simultaneously reducing complexity. Originating in the research team at\nInstaDeep, Jumanji is now developed jointly with the open-source\ncommunity. To join us in these efforts, reach out, raise issues and read our\ncontribution guidelines or just\nstar 🌟 to stay up to date with the latest developments!\nGoals 🚀\n1. Provide a simple, well-tested API for JAX-based environments.\n2. Make research in RL more accessible.\n3. Facilitate the research on RL for problems in the industry and help close the gap between\nresearch and industrial applications.\n4. Provide environments whose difficulty can be scaled to be arbitrarily hard.\nOverview 🦜\n🥑 Environment API : core abstractions for JAX-based"
+    },
+    {
+      "name": "BrambleXu/knowledge-graph-learning",
+      "url": "https://github.com/BrambleXu/knowledge-graph-learning",
+      "summary": "A curated list of awesome knowledge graph tutorials, projects and communities.",
+      "stars": 786,
+      "language": "unknown",
+      "topics": [
+        "knowledge-graph",
+        "knowledge-graph-embeddings",
+        "relation-extraction"
+      ],
+      "readme_excerpt": "Knowledge Graph Learning Resources\nA curated collection of knowledge graph learning resources, including papers, tutorials, datasets, implementations, tools, and communities.\nResources are available in both English and Chinese. The language of each resource is indicated when it may not be clear from the title.\nLink status: All links were checked on August 26, 2026. Contributions that report broken links or improve the organization of the list are welcome.\nDate convention: The year shown for each resource is its latest meaningful update: recent repository or collection activity for maintained projects, and the publication or revision year for static papers, datasets, tutorials, and slides. Entries in each section are ordered from newest to oldest.\nContents\nPapers and Notes\nTutorials, Surveys, and Slides\nCourses and Lectures\nDatasets\nProjects and Implementations\nLibraries and Tools\nCommunities\nContributing\nPapers and Notes\nPaper notes are organized with GitHub issue labels. Most existing notes are written in Chinese, but contributions in any language are welcome.\nKnowledge graph tasks\n2023 Information Extraction and Open IE\n2023 Named Entity Recognition\n2023 Relation Extraction\n2020"
+    },
+    {
+      "name": "Farama-Foundation/Shimmy",
+      "url": "https://github.com/Farama-Foundation/Shimmy",
+      "summary": "PettingZoo and Gymnasium bindings for popular reinforcement learning environments outside of Farama",
+      "stars": 882,
+      "language": "Python",
+      "topics": [
+        "compatibility-layer",
+        "deepmind-control-suite",
+        "dm-control",
+        "farama-foundation",
+        "gymnasium",
+        "multi-agent-reinforcement-learning",
+        "openai-gym",
+        "openspiel",
+        "pettingzoo",
+        "python",
+        "reinforcement-learning"
+      ],
+      "readme_excerpt": "<a href=\"\nShimmy adapts external reinforcement learning environments to the Gymnasium and PettingZoo APIs.\nDocumentation · PyPI · DOI · Contributing · Issues · Farama Discord\nSupported APIs\nOpenAI Gym\nBindings to convert OpenAI Gym environments to Gymnasium.\nDeepMind Control\nBindings to convert DM Control environments to Gymnasium.\nDeepMind Control: Multi-Agent\nBindings to convert DM Control Soccer environments to PettingZoo.\nOpenSpiel\nBindings to convert OpenSpiel environments to PettingZoo.\nInstallation and Usage\nTo install Shimmy from PyPI:\nTo install required dependencies for environments, specify them as follows:\nChoices: gym-v21 , gym-v26 , dm-control , dm-control-multi-agent , openspiel\nCompatibility of optional dependencies\nSome extras have stricter Python requirements than Shimmy itself. If an extra is incompatible with your interpreter, install it in a separate virtual environment with a compatible Python release.\ngym-v21 needs setuptools==65.5.0 and pip<24.1 to install Gym 0.21.0. That setuptools release relies on pkgutil.ImpImporter .\nFor dm-control and dm-control-multi-agent , check wheel availability for labmaze . For openspiel , check open spiel .\nBasic usage\nThis is"
+    },
+    {
+      "name": "lyon-industries/graphrag-workbench",
+      "url": "https://github.com/lyon-industries/graphrag-workbench",
+      "summary": "Interactive 3D visualization of knowledge graphs generated by Microsoft GraphRAG. Explore entities, relationships, and communities with immersive visual analytics.",
+      "stars": 757,
+      "language": "TypeScript",
+      "topics": [
+        "graphrag",
+        "microsoft",
+        "nextjs",
+        "visualization"
+      ],
+      "readme_excerpt": "GraphRAG Workbench\nA local workbench for turning documents into an inspectable 3D knowledge graph.\nGraphRAG Workbench wraps Microsoft GraphRAG with local document preparation, indexing controls, a live terminal, project management, and the original Three.js graph. It is a dedicated open-source desktop-style web app: clone it, run it, and configure local or cloud models inside the Builder.\nVersion 2.0\nInspect entity evidence, community hierarchy, and strongest relationships without leaving the live graph.\nMicrosoft GraphRAG 3.1.0, pinned with uv\nper-build Local / Ollama and Cloud / OpenAI presets configured in the interface\nfull-screen 3D graph with search and community isolation\ncontextual Inspector for selected entities and their strongest connections\nlocal Projects sheet for naming, loading, renaming, deleting, files, statistics, builds, and terminal output\nnative GraphRAG output-directory import plus portable Workbench bundle import/export\ncancellable server-owned indexing with persisted workflow status; builds survive closing the Builder\nlive constellation population while a build runs: entities and relationships appear as extraction completes, communities as clustering complet"
+    }
+  ]
+}

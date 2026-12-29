@@ -1,0 +1,963 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-11-04T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": 6.5,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/AgriciDaniel/claude-canvas",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 6,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "relevance",
+          "note": "核心价值在可视化编排与知识管理，AI 仅作为内容生成与编排角色，与 LLM/Agent 研究关联有限。"
+        },
+        {
+          "field": "technical_depth",
+          "note": "未说明 AI 生成内容的具体模型调用方式与布局算法实现细节，证据仅停留在功能列举。"
+        }
+      ],
+      "overall_comment": "摘要与亮点基本忠实于 README，模板与布局算法描述具体；但属于 Obsidian/Claude Code 生态的辅助工具，AI/LLM 相关性偏弱。",
+      "raw": {
+        "name": "AgriciDaniel/claude-canvas",
+        "url": "https://github.com/AgriciDaniel/claude-canvas",
+        "summary": "AI-orchestrated visual production for Obsidian Canvas. Create presentations, flowcharts, mood boards, knowledge graphs, and galleries with intelligent layout and AI-generated content.",
+        "stars": 308,
+        "language": "Python",
+        "topics": [
+          "ai",
+          "claude-code",
+          "claude-code-skill",
+          "knowledge-management",
+          "obsidian",
+          "open-source",
+          "second-brain"
+        ],
+        "readme_excerpt": "claude-canvas\nAI-orchestrated visual production for Obsidian Canvas. Create presentations, flowcharts, mood boards, knowledge graphs, and galleries with intelligent layout and AI-generated content.\nClaude acts as Creative Director — describe what you want and get a fully populated, professionally laid-out canvas.\nWhat It Does\nCreate canvases from 12 built-in templates (presentation, flowchart, mind map, gallery, dashboard, storyboard, knowledge graph, mood board, timeline, comparison, kanban, project brief)\nPopulate with images, text, PDFs, wiki notes, web links, Mermaid diagrams, SVGs, GIFs\nLayout with 6 algorithms (dagre, grid, radial, force-directed, linear, auto-detect)\nPresent with Advanced Canvas plugin support (1200x675 slide groups with edge navigation)\nGenerate entire canvases from a single description using AI-generated images and content\nExport to PNG, SVG, or PDF\nInstall\nClaude Code CLI\nClone\nAdd to existing project\nCommands\nYou say Claude does\n/canvas List canvases with node counts and zones\n/canvas create my-board Create a new blank canvas\n/canvas create launch from presentation Create from template archetype\n/canvas add image photo.png Add image node with auto aspect"
+      },
+      "analysis": {
+        "summary": "面向 Obsidian Canvas 的 AI 编排可视化工具，通过 Claude Code 技能生成演示、流程图、知识图谱等画布，支持模板、布局算法与导出。",
+        "tech_highlights": [
+          "12 种内置画布模板，覆盖演示、流程图、思维导图、看板等场景",
+          "6 种自动布局算法（dagre、网格、径向、力导向、线性、自动检测）",
+          "支持图片、PDF、Wiki 笔记、网页链接、Mermaid、SVG 等节点类型",
+          "支持导出 PNG、SVG、PDF，并兼容 Advanced Canvas 插件演示模式"
+        ],
+        "relevance_score": 6,
+        "reason": "对 Obsidian 知识管理与 Claude Code 用户有实用价值，但属于特定生态的辅助工具，通用开发与研究影响有限。",
+        "suggested_tags": [
+          "obsidian",
+          "claude-code",
+          "ai-agent",
+          "knowledge-management",
+          "visualization"
+        ],
+        "audience": [
+          "developer",
+          "knowledge-worker"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": 6.85,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/Linesight-RL/linesight",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 7,
+        "originality": 6,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "仅提及 DQN 可应用，未给出实际使用的算法、网络结构或训练规模等证据。"
+        },
+        {
+          "field": "formatting",
+          "note": "topics 为空，标签需依赖建议补充。"
+        }
+      ],
+      "overall_comment": "摘要准确，游戏接口的可复用性说明到位，并恰当标注了 README 自述声明的未核实性；但技术细节偏少。",
+      "raw": {
+        "name": "Linesight-RL/linesight",
+        "url": "https://github.com/Linesight-RL/linesight",
+        "summary": "AI Plays Trackmania with Reinforcement Learning",
+        "stars": 743,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "Linesight\nTrackmania AI\n[Linesight documentation][doc-link]\n[![Discord][doc-badge]][doc-link]\n[![Discord][discord-badge]][discord-link]\nLinesight\nLinesight is a reinforcement learning project seeking to push what can be done with AI in Trackmania as far as possible.\nTrackmania\nTrackmania is a racing game that sacrifices some of the realism of sim-racers for a wide variety of track types with all kinds of tricks like wall riding, stunt jumps and wallbangs. Furthermore, Trackmania was designed for equality of input devices which means that keyboard inputs are a viable way to play and therefore that discrete input algorithms like DQN can be applied. In other words, Trackmania is a deep game which can serve as a benchmark to work on any RL algorithm.\nTrackmania Interface\nOur work, combined with the efforts of donadigo and Kim of the Trackmania Interface team allow interfacing to Trackmania Nations Forever. Allowing you to programmatically send inputs, get car states, get screenshots, etc... This part of our codebase could be useful to other RL projects.\nResults\nTo our knowledge, Linesight is by far the most advanced AI in Trackmania. It was the first to demonstrate human-level driving"
+      },
+      "analysis": {
+        "summary": "Linesight 是用强化学习让 AI 玩 Trackmania 的开源项目，提供与 Trackmania Nations Forever 交互的接口，可发送输入、读取车辆状态和截图。",
+        "tech_highlights": [
+          "提供 Trackmania Nations Forever 的程序化接口，支持发送输入、获取车辆状态与截图，可复用于其他 RL 项目",
+          "利用 Trackmania 对键盘输入的平等设计，使 DQN 等离散动作算法可直接应用",
+          "项目自述称其为首个展示人类水平驾驶的 Trackmania AI（该说法来自 README，未独立核实）"
+        ],
+        "relevance_score": 7,
+        "reason": "对强化学习与游戏 AI 开发者有直接参考价值，尤其是游戏接口部分可复用；但项目聚焦单一游戏，通用性有限，且 README 中的领先性声明无法独立核实。",
+        "suggested_tags": [
+          "reinforcement-learning",
+          "game-ai",
+          "trackmania",
+          "dqn",
+          "python"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "source": "github",
+      "source_index": 7,
+      "alignment_valid": true,
+      "weighted_total": 5.75,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/ahyatt/ekg",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 3,
+        "originality": 5,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "relevance",
+          "note": "属于个人知识管理工具，与 AI/LLM/Agent 相关性很低。"
+        },
+        {
+          "field": "formatting",
+          "note": "topics 为空，标签信息缺失。"
+        }
+      ],
+      "overall_comment": "摘要准确描述 ekg 的 SQLite 存储、标签组织与导入导出能力；但它是 Emacs 笔记应用，与 AI/LLM/Agent 几乎无关，受众局限于 Emacs 生态。",
+      "raw": {
+        "name": "ahyatt/ekg",
+        "url": "https://github.com/ahyatt/ekg",
+        "summary": "The emacs knowledge graph, app for notes and structured data.",
+        "stars": 299,
+        "language": "Emacs Lisp",
+        "topics": [],
+        "readme_excerpt": "TITLE: ekg\nQuick intro\n:PROPERTIES:\n:ORG-IMAGE-ACTUAL-WIDTH: 300\n:END:\nThe ekg module is a simple but opinionated note taking application, for emacs.\nIt is a substitute for such other emacs applications such as org-roam or denote.\nekg stands for /emacs knowledge graph/.\nAll of ekg's data is stored in a sqlite database. Notes are organized around\ntags, and you can view many notes by looking at one or more tags.\nCAPTION: An example of viewing a tag in ekg\n[[./screenshots/ekg-tag-view.jpg]]\nEditing a note from one of these buffers, or capturing a new note, lets you edit\nboth the note's text content and its metadata (mostly tags you add to it) in a\nseparate buffer.\nCAPTION: An example of editing a note\n[[./screenshots/ekg-edit.jpg]]\nekg has functionality to have notes created with templates that vary based on\nthe tags you are using. It also supports saving unfinished notes as drafts.\nNotes can be on file resources and web resources. You can use notes on file\nresources to have a stored annotation for files.\nekg supports import from org-roam, and import and export to logseq. It also\nsupports inline commands, which can be used for transclusion and any other\nfunctionality you may need.\nThe"
+      },
+      "analysis": {
+        "summary": "ekg 是 Emacs 知识图谱笔记应用，数据存于 SQLite，以标签组织笔记，支持模板、草稿、文件/网页资源注释及 org-roam 导入、logseq 导入导出。",
+        "tech_highlights": [
+          "全部数据存储于 SQLite 数据库，标签驱动的笔记组织与多标签视图",
+          "支持基于标签的模板、草稿保存、文件与网页资源注释",
+          "支持从 org-roam 导入、与 logseq 双向导入导出",
+          "支持内联命令，可用于 transclusion 等扩展功能"
+        ],
+        "relevance_score": 6,
+        "reason": "面向 Emacs 用户的个人知识管理工具，SQLite 存储与标签模型设计清晰，但受众局限于 Emacs 生态，对通用开发/研究价值有限。",
+        "suggested_tags": [
+          "emacs",
+          "knowledge-graph",
+          "note-taking",
+          "sqlite",
+          "org-mode"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "source": "github",
+      "source_index": 8,
+      "alignment_valid": true,
+      "weighted_total": 5.15,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/qiwihui/reinforcement-learning-an-introduction-chinese",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 4,
+        "relevance": 4,
+        "originality": 3,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "仅为教材翻译，无原创技术实现或工程细节。"
+        },
+        {
+          "field": "originality",
+          "note": "翻译项目原创性低，且官方译本已出版导致维护不活跃。"
+        }
+      ],
+      "overall_comment": "摘要准确反映翻译进度与维护状态；作为经典 RL 教材中文翻译对学习者有价值，但多为粗译、章节未完成且官方译本已出版，技术深度与原创性有限。",
+      "raw": {
+        "name": "qiwihui/reinforcement-learning-an-introduction-chinese",
+        "url": "https://github.com/qiwihui/reinforcement-learning-an-introduction-chinese",
+        "summary": "《Reinforcement Learning: An Introduction》（第二版）中文翻译",
+        "stars": 711,
+        "language": "Python",
+        "topics": [
+          "reinforcement-learning",
+          "reinforcement-learning-algorithms",
+          "sphinx-doc"
+        ],
+        "readme_excerpt": "说明\n因为官方翻译版本已经出版，本项目进入不定期更新维护。\n请前往查看食用官方翻译版本：强化学习。\nreinforcement-learning-an-introduction-chinese\n本项目为《Reinforcement Learning: An Introduction》（第二版）中文翻译，旨在帮助喜欢\n强化学习（Reinforcement Learning）的各位能更好的学习交流。\n中文在线阅读地址：《强化学习导论》\n英文原版地址：Reinforcement Learning: An Introduction\n翻译进度：\n[ ] 第二版前言\n[ ] 第一版前言\n[x] 符号说明\n[x] 第1章（粗译，粗校）\n[x] 第2章（粗译）\n[x] 第3章（粗译）\n[x] 第4章（粗译）\n[x] 第5章（粗译）\n[x] 第6章（粗译）\n[x] 第7章（粗译）\n[x] 第8章（粗译）\n[x] 第9章（粗译）\n[x] 第10章（粗译）\n[x] 第11章（粗译）\n[ ] 第12章\n[ ] 第13章\n[ ] 第14章\n[x] 第15章\n[ ] 第16章\n[ ] 第17章"
+      },
+      "analysis": {
+        "summary": "《强化学习导论》第二版的中文翻译项目，基于 Sphinx 构建在线阅读，多数章节为粗译，官方译本出版后已转为不定期维护。",
+        "tech_highlights": [
+          "Sphinx 文档构建，提供中文在线阅读",
+          "覆盖第1-11章及第15章的粗译内容",
+          "官方中文译本出版后转为不定期维护"
+        ],
+        "relevance_score": 5,
+        "reason": "作为经典强化学习教材的中文翻译，对中文学习者有参考价值；但翻译多为粗译、第12-14及16-17章未完成，且官方译本已出版，项目维护不活跃，短期技术价值有限。",
+        "suggested_tags": [
+          "reinforcement-learning",
+          "chinese-translation",
+          "sphinx-doc",
+          "education"
+        ],
+        "audience": [
+          "developer",
+          "researcher",
+          "student"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 8.3,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/redai-studio/Relax",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 8,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "formatting",
+              "note": "tags 为空，未采用建议标签；受众仅列 developer/researcher，可补充 infra 工程师。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "README 摘录在“independent GPU clusters with”处截断，异步调度与性能细节证据不完整。"
+            }
+          ],
+          "overall_comment": "摘要准确概括了项目定位与核心技术栈，技术亮点具体且由 README 支持；全模态异步 RL 后训练在开源生态中较有特色。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 6.5,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/AgriciDaniel/claude-canvas",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 6,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "relevance",
+              "note": "核心价值在可视化编排与知识管理，AI 仅作为内容生成与编排角色，与 LLM/Agent 研究关联有限。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "未说明 AI 生成内容的具体模型调用方式与布局算法实现细节，证据仅停留在功能列举。"
+            }
+          ],
+          "overall_comment": "摘要与亮点基本忠实于 README，模板与布局算法描述具体；但属于 Obsidian/Claude Code 生态的辅助工具，AI/LLM 相关性偏弱。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 6.85,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/Linesight-RL/linesight",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "仅提及 DQN 可应用，未给出实际使用的算法、网络结构或训练规模等证据。"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 为空，标签需依赖建议补充。"
+            }
+          ],
+          "overall_comment": "摘要准确，游戏接口的可复用性说明到位，并恰当标注了 README 自述声明的未核实性；但技术细节偏少。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 7.45,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/HarimxChoi/google-surf-mcp",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "Auto Ontology 的具体构建机制与本地知识图谱存储方式在摘录中未展开。"
+            },
+            {
+              "field": "formatting",
+              "note": "tags 为空，未采用建议标签。"
+            }
+          ],
+          "overall_comment": "摘要准确，Auto Ontology 与零配置启动是较有特色的点；基准成绩已注明自述与污染风险，处理得当。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 8.3,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/rlresearch/dr-tulu",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 8,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "“演化评分标准”的具体演化机制与评测基准名称未在摘录中给出。"
+            },
+            {
+              "field": "formatting",
+              "note": "tags 为空，未采用建议标签。"
+            }
+          ],
+          "overall_comment": "摘要准确覆盖 Agent/RL/SFT 三部分，演化评分标准与 GRPO 训练细节有 README 支持，对深度研究 Agent 方向价值高。"
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": 7.25,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/qiantongtech/qKnow",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 9,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "缺少具体实现细节、性能数据或部署案例，技术亮点多为功能罗列。"
+            },
+            {
+              "field": "formatting",
+              "note": "输入中 tags 为空，建议标签未写入，需补齐标签字段。"
+            }
+          ],
+          "overall_comment": "摘要准确概括了 qKnow 的定位与核心能力，与 AI Agent、RAG、知识图谱高度相关；但 README 摘录仅展示概念性描述，缺少架构、部署与效果证据，技术深度有限。"
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": 7.05,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/FilippoAiraldi/mpc-reinforcement-learning",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 6,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "relevance",
+              "note": "主题为控制理论与强化学习交叉，与 AI/LLM/Agent 主线关联有限。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "摘录未提供基准结果、算法细节或成熟度证据。"
+            }
+          ],
+          "overall_comment": "摘要准确说明 mpcrl 以 MPC 作为函数近似训练基于模型的 RL 智能体；技术方向具体且有文献支撑，但属于控制与 RL 交叉的细分领域，与 LLM/Agent 相关性较弱。"
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": 5.75,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/ahyatt/ekg",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 3,
+            "originality": 5,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "relevance",
+              "note": "属于个人知识管理工具，与 AI/LLM/Agent 相关性很低。"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 为空，标签信息缺失。"
+            }
+          ],
+          "overall_comment": "摘要准确描述 ekg 的 SQLite 存储、标签组织与导入导出能力；但它是 Emacs 笔记应用，与 AI/LLM/Agent 几乎无关，受众局限于 Emacs 生态。"
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": 5.15,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/qiwihui/reinforcement-learning-an-introduction-chinese",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 4,
+            "relevance": 4,
+            "originality": 3,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "仅为教材翻译，无原创技术实现或工程细节。"
+            },
+            {
+              "field": "originality",
+              "note": "翻译项目原创性低，且官方译本已出版导致维护不活跃。"
+            }
+          ],
+          "overall_comment": "摘要准确反映翻译进度与维护状态；作为经典 RL 教材中文翻译对学习者有价值，但多为粗译、章节未完成且官方译本已出版，技术深度与原创性有限。"
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": 7.15,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/a2328275243/mempalace-evolve",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "缺少检索效果评估数据与架构细节，成熟度证据不足。"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 为空，标签字段缺失。"
+            }
+          ],
+          "overall_comment": "摘要准确概括自演化记忆库的持久记忆、知识图谱与混合检索能力；BM25+向量+重排、MCP/REST 集成对智能体记忆层有参考价值，但以 Windows 桌面分发为主，跨平台与开源成熟度不明。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 10,
+        "total_count": 10,
+        "passed_count": 6
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-11-04.json",
+    "knowledge/articles/2026-11-04-github-trending-redai-studio-relax.json",
+    "knowledge/articles/2026-11-04-github-trending-harimxchoi-google-surf-mcp.json",
+    "knowledge/articles/2026-11-04-github-trending-rlresearch-dr-tulu.json",
+    "knowledge/articles/2026-11-04-github-trending-qiantongtech-qknow.json",
+    "knowledge/articles/2026-11-04-github-trending-filippoairaldi-mpc-reinforcement-learning.json",
+    "knowledge/articles/2026-11-04-github-trending-a2328275243-mempalace-evolve.json",
+    "knowledge/metrics/cost-2026-11-04.json"
+  ],
+  "flagged_at": "2026-12-29T01:15:59Z",
+  "iteration": 1,
+  "analyses_count": 4,
+  "analyses": [
+    {
+      "summary": "面向 Obsidian Canvas 的 AI 编排可视化工具，通过 Claude Code 技能生成演示、流程图、知识图谱等画布，支持模板、布局算法与导出。",
+      "tech_highlights": [
+        "12 种内置画布模板，覆盖演示、流程图、思维导图、看板等场景",
+        "6 种自动布局算法（dagre、网格、径向、力导向、线性、自动检测）",
+        "支持图片、PDF、Wiki 笔记、网页链接、Mermaid、SVG 等节点类型",
+        "支持导出 PNG、SVG、PDF，并兼容 Advanced Canvas 插件演示模式"
+      ],
+      "relevance_score": 6,
+      "reason": "对 Obsidian 知识管理与 Claude Code 用户有实用价值，但属于特定生态的辅助工具，通用开发与研究影响有限。",
+      "suggested_tags": [
+        "obsidian",
+        "claude-code",
+        "ai-agent",
+        "knowledge-management",
+        "visualization"
+      ],
+      "audience": [
+        "developer",
+        "knowledge-worker"
+      ]
+    },
+    {
+      "summary": "Linesight 是用强化学习让 AI 玩 Trackmania 的开源项目，提供与 Trackmania Nations Forever 交互的接口，可发送输入、读取车辆状态和截图。",
+      "tech_highlights": [
+        "提供 Trackmania Nations Forever 的程序化接口，支持发送输入、获取车辆状态与截图，可复用于其他 RL 项目",
+        "利用 Trackmania 对键盘输入的平等设计，使 DQN 等离散动作算法可直接应用",
+        "项目自述称其为首个展示人类水平驾驶的 Trackmania AI（该说法来自 README，未独立核实）"
+      ],
+      "relevance_score": 7,
+      "reason": "对强化学习与游戏 AI 开发者有直接参考价值，尤其是游戏接口部分可复用；但项目聚焦单一游戏，通用性有限，且 README 中的领先性声明无法独立核实。",
+      "suggested_tags": [
+        "reinforcement-learning",
+        "game-ai",
+        "trackmania",
+        "dqn",
+        "python"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "ekg 是 Emacs 知识图谱笔记应用，数据存于 SQLite，以标签组织笔记，支持模板、草稿、文件/网页资源注释及 org-roam 导入、logseq 导入导出。",
+      "tech_highlights": [
+        "全部数据存储于 SQLite 数据库，标签驱动的笔记组织与多标签视图",
+        "支持基于标签的模板、草稿保存、文件与网页资源注释",
+        "支持从 org-roam 导入、与 logseq 双向导入导出",
+        "支持内联命令，可用于 transclusion 等扩展功能"
+      ],
+      "relevance_score": 6,
+      "reason": "面向 Emacs 用户的个人知识管理工具，SQLite 存储与标签模型设计清晰，但受众局限于 Emacs 生态，对通用开发/研究价值有限。",
+      "suggested_tags": [
+        "emacs",
+        "knowledge-graph",
+        "note-taking",
+        "sqlite",
+        "org-mode"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "《强化学习导论》第二版的中文翻译项目，基于 Sphinx 构建在线阅读，多数章节为粗译，官方译本出版后已转为不定期维护。",
+      "tech_highlights": [
+        "Sphinx 文档构建，提供中文在线阅读",
+        "覆盖第1-11章及第15章的粗译内容",
+        "官方中文译本出版后转为不定期维护"
+      ],
+      "relevance_score": 5,
+      "reason": "作为经典强化学习教材的中文翻译，对中文学习者有参考价值；但翻译多为粗译、第12-14及16-17章未完成，且官方译本已出版，项目维护不活跃，短期技术价值有限。",
+      "suggested_tags": [
+        "reinforcement-learning",
+        "chinese-translation",
+        "sphinx-doc",
+        "education"
+      ],
+      "audience": [
+        "developer",
+        "researcher",
+        "student"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 8.3,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/redai-studio/Relax",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 8,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "formatting",
+            "note": "tags 为空，未采用建议标签；受众仅列 developer/researcher，可补充 infra 工程师。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "README 摘录在“independent GPU clusters with”处截断，异步调度与性能细节证据不完整。"
+          }
+        ],
+        "overall_comment": "摘要准确概括了项目定位与核心技术栈，技术亮点具体且由 README 支持；全模态异步 RL 后训练在开源生态中较有特色。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 6.5,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/AgriciDaniel/claude-canvas",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 6,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "relevance",
+            "note": "核心价值在可视化编排与知识管理，AI 仅作为内容生成与编排角色，与 LLM/Agent 研究关联有限。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "未说明 AI 生成内容的具体模型调用方式与布局算法实现细节，证据仅停留在功能列举。"
+          }
+        ],
+        "overall_comment": "摘要与亮点基本忠实于 README，模板与布局算法描述具体；但属于 Obsidian/Claude Code 生态的辅助工具，AI/LLM 相关性偏弱。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 6.85,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/Linesight-RL/linesight",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "仅提及 DQN 可应用，未给出实际使用的算法、网络结构或训练规模等证据。"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 为空，标签需依赖建议补充。"
+          }
+        ],
+        "overall_comment": "摘要准确，游戏接口的可复用性说明到位，并恰当标注了 README 自述声明的未核实性；但技术细节偏少。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 7.45,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/HarimxChoi/google-surf-mcp",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "Auto Ontology 的具体构建机制与本地知识图谱存储方式在摘录中未展开。"
+          },
+          {
+            "field": "formatting",
+            "note": "tags 为空，未采用建议标签。"
+          }
+        ],
+        "overall_comment": "摘要准确，Auto Ontology 与零配置启动是较有特色的点；基准成绩已注明自述与污染风险，处理得当。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 8.3,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/rlresearch/dr-tulu",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 8,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "“演化评分标准”的具体演化机制与评测基准名称未在摘录中给出。"
+          },
+          {
+            "field": "formatting",
+            "note": "tags 为空，未采用建议标签。"
+          }
+        ],
+        "overall_comment": "摘要准确覆盖 Agent/RL/SFT 三部分，演化评分标准与 GRPO 训练细节有 README 支持，对深度研究 Agent 方向价值高。"
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": 7.25,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/qiantongtech/qKnow",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 9,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "缺少具体实现细节、性能数据或部署案例，技术亮点多为功能罗列。"
+          },
+          {
+            "field": "formatting",
+            "note": "输入中 tags 为空，建议标签未写入，需补齐标签字段。"
+          }
+        ],
+        "overall_comment": "摘要准确概括了 qKnow 的定位与核心能力，与 AI Agent、RAG、知识图谱高度相关；但 README 摘录仅展示概念性描述，缺少架构、部署与效果证据，技术深度有限。"
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": 7.05,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/FilippoAiraldi/mpc-reinforcement-learning",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 6,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "relevance",
+            "note": "主题为控制理论与强化学习交叉，与 AI/LLM/Agent 主线关联有限。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "摘录未提供基准结果、算法细节或成熟度证据。"
+          }
+        ],
+        "overall_comment": "摘要准确说明 mpcrl 以 MPC 作为函数近似训练基于模型的 RL 智能体；技术方向具体且有文献支撑，但属于控制与 RL 交叉的细分领域，与 LLM/Agent 相关性较弱。"
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": 5.75,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/ahyatt/ekg",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 3,
+          "originality": 5,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "relevance",
+            "note": "属于个人知识管理工具，与 AI/LLM/Agent 相关性很低。"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 为空，标签信息缺失。"
+          }
+        ],
+        "overall_comment": "摘要准确描述 ekg 的 SQLite 存储、标签组织与导入导出能力；但它是 Emacs 笔记应用，与 AI/LLM/Agent 几乎无关，受众局限于 Emacs 生态。"
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": 5.15,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/qiwihui/reinforcement-learning-an-introduction-chinese",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 4,
+          "relevance": 4,
+          "originality": 3,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "仅为教材翻译，无原创技术实现或工程细节。"
+          },
+          {
+            "field": "originality",
+            "note": "翻译项目原创性低，且官方译本已出版导致维护不活跃。"
+          }
+        ],
+        "overall_comment": "摘要准确反映翻译进度与维护状态；作为经典 RL 教材中文翻译对学习者有价值，但多为粗译、章节未完成且官方译本已出版，技术深度与原创性有限。"
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": 7.15,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/a2328275243/mempalace-evolve",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "缺少检索效果评估数据与架构细节，成熟度证据不足。"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 为空，标签字段缺失。"
+          }
+        ],
+        "overall_comment": "摘要准确概括自演化记忆库的持久记忆、知识图谱与混合检索能力；BM25+向量+重排、MCP/REST 集成对智能体记忆层有参考价值，但以 Windows 桌面分发为主，跨平台与开源成熟度不明。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 10,
+      "total_count": 10,
+      "passed_count": 6
+    }
+  },
+  "errors": []
+}

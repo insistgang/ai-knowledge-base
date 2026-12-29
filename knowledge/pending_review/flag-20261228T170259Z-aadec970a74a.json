@@ -1,0 +1,636 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-05-27T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/kkyon/botflow",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "kkyon/botflow",
+        "url": "https://github.com/kkyon/botflow",
+        "summary": "Python Fast Dataflow programming  framework for Data pipeline work( Web Crawler,Machine Learning,Quantitative Trading.etc)",
+        "stars": 1194,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "=======\nBotflow\n=======\n0.2.0 alpha\nDataflow programming framework\nParalleled in coroutines and ThreadPool\nType- and content-based route function\nInteractive programming with Jupyter Notebook\nRequirements\nGraphviz .\nInstalling\nInstall and update using pip :\npip install -U botflow\nDocumentation\nWhat's dataflow programming?\n===============================\nAll functions are connected by pipes (queues) and communicate by data.\nWhen data come in, the function will be called and return the result.\nThink about the pipeline operation in unix: ls grep sed .\nBenefits:\n. Decouple data and functionality\n. Easy to reuse\nBotflow provides pipe and route. It makes dataflow programming and powerful data flow processes easier.\nBotflow is...\n=============\nSimple\nBotflow is easy to use and maintain, does not need configuration files , and knows about asyncio and how to parallelize computation.\nHere's one of the simple applications you can make:\nLoad the price of Bitcoin every 2 seconds. Advantage price aggregator sample can be found here .\n.. code-block:: python\nfrom botflow import\ndef main():\nPipe(\nTimer(delay=2), # send timer data to pipe every 2 seconds\n\" # send url to pipe when timer trigger\nHttpL"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 kkyon/botflow，Python Fast Dataflow programming  framework for Data pipelin",
+        "tech_highlights": [
+          "Python 项目, 1194 stars"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(1194 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/oracle-devrel/oracle-ai-developer-hub",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "oracle-devrel/oracle-ai-developer-hub",
+        "url": "https://github.com/oracle-devrel/oracle-ai-developer-hub",
+        "summary": "Reference apps, notebooks, and workshops for RAG, vector and hybrid search, AI agents, and agent memory on Oracle AI Database and OCI Generative AI, with LangChain and LangGraph examples.",
+        "stars": 4530,
+        "language": "Jupyter Notebook",
+        "topics": [
+          "agent-memory",
+          "agentmemory",
+          "agents",
+          "ai",
+          "ai-agents",
+          "ai-developer",
+          "artificial-intelligence",
+          "generative-ai",
+          "hybrid-search",
+          "langchain",
+          "langgraph",
+          "llm",
+          "oracle-database",
+          "oracleaidatabase",
+          "rag",
+          "vector-database",
+          "vector-search"
+        ],
+        "readme_excerpt": "Oracle AI Developer Hub\nReference applications, notebooks, and hands-on workshops for building RAG applications, AI agents, and agent memory systems on Oracle AI Database and OCI Generative AI.\nWhat is this repository?\nThe Oracle AI Developer Hub is a catalogue of runnable examples, not an SDK or a framework. Every entry is self-contained code you can read, run, and adapt: reference applications, Jupyter notebooks, guided workshops, and conference decks.\nThe examples show how to build retrieval-augmented generation (RAG), AI agents, and agent memory with Oracle AI Database (vector search, hybrid search, JSON Relational Duality, Select AI) and OCI Generative AI, together with frameworks such as LangChain, LangGraph, the OpenAI Agents SDK, and the Claude Agent SDK.\nIt is for developers and AI engineers who want working code to start from. If you are looking for a library rather than examples, see python-oracledb, langchain-oracledb, or Oracle AI Agent Memory.\nQuick start\nRun vector search, hybrid search, RAG, and agent memory on a local Oracle AI Database. There is no sign-up and no API key: an ONNX model inside the database creates the embeddings.\nThe shortest way needs only Docker."
+      },
+      "analysis": {
+        "summary": "GitHub 项目 oracle-devrel/oracle-ai-developer-hub，Reference apps, notebooks, and workshops for RAG, vector and",
+        "tech_highlights": [
+          "Jupyter Notebook 项目, 4530 stars",
+          "标签: agent-memory, agentmemory, agents"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(4530 stars)和标签(agent-memory, agentmemory, agents)的启发式评分。",
+        "suggested_tags": [
+          "agent-memory",
+          "agentmemory",
+          "agents",
+          "ai",
+          "ai-agents"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/meta-llama/llama-cookbook",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "meta-llama/llama-cookbook",
+        "url": "https://github.com/meta-llama/llama-cookbook",
+        "summary": "Welcome to the Llama Cookbook! This is your go to guide for Building with Llama: Getting started with Inference, Fine-Tuning, RAG. We also show you how to solve end to end problems using Llama model family and using them on various provider services  ",
+        "stars": 18610,
+        "language": "Jupyter Notebook",
+        "topics": [
+          "ai",
+          "finetuning",
+          "langchain",
+          "llama",
+          "llama2",
+          "llm",
+          "machine-learning",
+          "python",
+          "pytorch",
+          "vllm"
+        ],
+        "readme_excerpt": "Llama Cookbook\nOfficial Guide to building with Llama\nWelcome to the official repository for helping you get started with inference, fine-tuning and end-to-end use-cases of building with the Llama Model family.\nThis repository covers the most popular community approaches, use-cases and the latest recipes for Llama Text and Vision models.\nLatest Llama 4 recipes\nGet started with Llama API\nIntegrate Llama API with WhatsApp\n5M long context using Llama 4 Scout\nAnalyze research papers with Llama 4 Maverick\nCreate a character mind map from a book using Llama 4 Maverick\nRepository Structure:\n3P Integrations: Getting Started Recipes and End to End Use-Cases from various Llama providers\nEnd to End Use Cases: As the name suggests, spanning various domains and applications\nGetting Started: Reference for inferencing, fine-tuning and RAG examples\nsrc: Contains the src for the original llama-recipes library along with some FAQs for fine-tuning.\nNote: We recently did a refactor of the repo, archive-main is a snapshot branch from before the refactor\nFAQ:\nQ: What happened to llama-recipes?\nA: We recently renamed llama-recipes to llama-cookbook.\nQ: I have some questions for Fine-Tuning, is there a sec"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 meta-llama/llama-cookbook，Welcome to the Llama Cookbook! This is your go to guide for ",
+        "tech_highlights": [
+          "Jupyter Notebook 项目, 18610 stars",
+          "标签: ai, finetuning, langchain"
+        ],
+        "relevance_score": 7,
+        "reason": "基于热度(18610 stars)和标签(ai, finetuning, langchain)的启发式评分。",
+        "suggested_tags": [
+          "ai",
+          "finetuning",
+          "langchain",
+          "llama",
+          "llama2"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/dair-ai/Prompt-Engineering-Guide",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "dair-ai/Prompt-Engineering-Guide",
+        "url": "https://github.com/dair-ai/Prompt-Engineering-Guide",
+        "summary": "🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.",
+        "stars": 81059,
+        "language": "MDX",
+        "topics": [
+          "agent",
+          "agents",
+          "ai-agents",
+          "chatgpt",
+          "deep-learning",
+          "generative-ai",
+          "language-model",
+          "llms",
+          "openai",
+          "prompt-engineering",
+          "rag"
+        ],
+        "readme_excerpt": "Prompt Engineering Guide\nSponsored by&nbsp;&nbsp;&nbsp;&nbsp;\nPrompt engineering is a relatively new discipline for developing and optimizing prompts to efficiently use language models (LMs) for a wide variety of applications and research topics. Prompt engineering skills help to better understand the capabilities and limitations of large language models (LLMs). Researchers use prompt engineering to improve the capacity of LLMs on a wide range of common and complex tasks such as question answering and arithmetic reasoning. Developers use prompt engineering to design robust and effective prompting techniques that interface with LLMs and other tools.\nMotivated by the high interest in developing with LLMs, we have created this new prompt engineering guide that contains all the latest papers, learning guides, lectures, references, and tools related to prompt engineering for LLMs.\n🌐 Prompt Engineering Guide (Web Version)\n🎉 We are excited to launch our new prompt engineering, RAG, and AI Agents courses under the DAIR.AI Academy. Join Now!\nThe courses are meant to compliment this guide and provide a more hands-on approach to learning about prompt engineering, context engineering, and AI A"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 dair-ai/Prompt-Engineering-Guide，🐙 Guides, papers, lessons, notebooks and resources for promp",
+        "tech_highlights": [
+          "MDX 项目, 81059 stars",
+          "标签: agent, agents, ai-agents"
+        ],
+        "relevance_score": 7,
+        "reason": "基于热度(81059 stars)和标签(agent, agents, ai-agents)的启发式评分。",
+        "suggested_tags": [
+          "agent",
+          "agents",
+          "ai-agents",
+          "chatgpt",
+          "deep-learning"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/analysiscenter/batchflow",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "analysiscenter/batchflow",
+        "url": "https://github.com/analysiscenter/batchflow",
+        "summary": "BatchFlow helps you conveniently work with random or sequential batches of your data and define data processing and machine learning workflows even for datasets that do not fit into memory.",
+        "stars": 205,
+        "language": "Python",
+        "topics": [
+          "data-science",
+          "machine-learning",
+          "pipeline",
+          "pipeline-framework",
+          "python",
+          "python3",
+          "workflow",
+          "workflow-engine"
+        ],
+        "readme_excerpt": "BatchFlow\nBatchFlow helps you conveniently work with random or sequential batches of your data\nand define data processing and machine learning workflows even for datasets that do not fit into memory.\nFor more details see the documentation and tutorials.\nMain features:\nflexible batch generaton\ndeterministic and stochastic pipelines\ndatasets and pipelines joins and merges\ndata processing actions\nflexible model configuration\nwithin batch parallelism\nbatch prefetching\nready to use ML models and proven NN architectures\nconvenient layers and helper functions to build custom models\na powerful research engine with parallel model training and extended experiment logging.\nBasic usage\nThe trick here is that all the processing actions are lazy. They are not executed until their results are needed, e.g. when you request a preprocessed batch:\nor\nor\nTrain a neural network\nBatchFlow includes ready-to-use proven architectures like VGG, Inception, ResNet and many others.\nTo apply them to your data just choose a model, specify the inputs (like the number of classes or images shape)\nand call train model . Of course, you can also choose a loss function, an optimizer and many other parameters, if you wa"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 analysiscenter/batchflow，BatchFlow helps you conveniently work with random or sequent",
+        "tech_highlights": [
+          "Python 项目, 205 stars",
+          "标签: data-science, machine-learning, pipeline"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(205 stars)和标签(data-science, machine-learning, pipeline)的启发式评分。",
+        "suggested_tags": [
+          "data-science",
+          "machine-learning",
+          "pipeline",
+          "pipeline-framework",
+          "python"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/kkyon/botflow",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/oracle-devrel/oracle-ai-developer-hub",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/meta-llama/llama-cookbook",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/dair-ai/Prompt-Engineering-Guide",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/analysiscenter/batchflow",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 5,
+        "passed_count": 0
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-05-27.json",
+    "knowledge/articles/2026-05-27-github-trending-kkyon-botflow.json",
+    "knowledge/articles/2026-05-27-github-trending-oracle-devrel-oracle-ai-developer-hub.json",
+    "knowledge/articles/2026-05-27-github-trending-meta-llama-llama-cookbook.json",
+    "knowledge/articles/2026-05-27-github-trending-dair-ai-prompt-engineering-guide.json",
+    "knowledge/articles/2026-05-27-github-trending-analysiscenter-batchflow.json",
+    "knowledge/metrics/cost-2026-05-27.json"
+  ],
+  "flagged_at": "2026-12-28T17:02:59Z",
+  "iteration": 1,
+  "analyses_count": 5,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 kkyon/botflow，Python Fast Dataflow programming  framework for Data pipelin",
+      "tech_highlights": [
+        "Python 项目, 1194 stars"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(1194 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 oracle-devrel/oracle-ai-developer-hub，Reference apps, notebooks, and workshops for RAG, vector and",
+      "tech_highlights": [
+        "Jupyter Notebook 项目, 4530 stars",
+        "标签: agent-memory, agentmemory, agents"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(4530 stars)和标签(agent-memory, agentmemory, agents)的启发式评分。",
+      "suggested_tags": [
+        "agent-memory",
+        "agentmemory",
+        "agents",
+        "ai",
+        "ai-agents"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 meta-llama/llama-cookbook，Welcome to the Llama Cookbook! This is your go to guide for ",
+      "tech_highlights": [
+        "Jupyter Notebook 项目, 18610 stars",
+        "标签: ai, finetuning, langchain"
+      ],
+      "relevance_score": 7,
+      "reason": "基于热度(18610 stars)和标签(ai, finetuning, langchain)的启发式评分。",
+      "suggested_tags": [
+        "ai",
+        "finetuning",
+        "langchain",
+        "llama",
+        "llama2"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 dair-ai/Prompt-Engineering-Guide，🐙 Guides, papers, lessons, notebooks and resources for promp",
+      "tech_highlights": [
+        "MDX 项目, 81059 stars",
+        "标签: agent, agents, ai-agents"
+      ],
+      "relevance_score": 7,
+      "reason": "基于热度(81059 stars)和标签(agent, agents, ai-agents)的启发式评分。",
+      "suggested_tags": [
+        "agent",
+        "agents",
+        "ai-agents",
+        "chatgpt",
+        "deep-learning"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 analysiscenter/batchflow，BatchFlow helps you conveniently work with random or sequent",
+      "tech_highlights": [
+        "Python 项目, 205 stars",
+        "标签: data-science, machine-learning, pipeline"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(205 stars)和标签(data-science, machine-learning, pipeline)的启发式评分。",
+      "suggested_tags": [
+        "data-science",
+        "machine-learning",
+        "pipeline",
+        "pipeline-framework",
+        "python"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/kkyon/botflow",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/oracle-devrel/oracle-ai-developer-hub",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/meta-llama/llama-cookbook",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/dair-ai/Prompt-Engineering-Guide",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/analysiscenter/batchflow",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 0,
+      "total_count": 5,
+      "passed_count": 0
+    }
+  },
+  "errors": []
+}

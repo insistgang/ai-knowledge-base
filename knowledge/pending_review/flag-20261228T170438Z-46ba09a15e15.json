@@ -1,0 +1,629 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-07-11T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/alchaincyf/huashu-mac-use",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "alchaincyf/huashu-mac-use",
+        "url": "https://github.com/alchaincyf/huashu-mac-use",
+        "summary": "让任何 agent 操控 Mac 上没有 API 的原生 app，读后台、写不打扰、每步留取证 · Agent Skill for macOS computer use",
+        "stars": 357,
+        "language": "Swift",
+        "topics": [
+          "agent-skills",
+          "automation",
+          "claude-code",
+          "claude-code-skills",
+          "claude-skills",
+          "codex",
+          "computer-use",
+          "cursor",
+          "huashu-skills",
+          "macos",
+          "macos-automation",
+          "openclaw",
+          "skills"
+        ],
+        "readme_excerpt": "huashu-mac-use\n▲ 一个 coding agent 照着 4 张 AI 生成的照片，在 Blender 里建出来的十万吨级邮轮。建模、材质、灯光、渲染、运镜全程没有人碰鼠标，33 分钟。\n「读随便读，写不打扰，每一步都留证据。」\n让任何 agent 操控 Mac 上没有 API 的原生 app，并把每一步拍成可复现的取证。\n基于开放的 Agent Skills 协议，Claude Code、Codex、Kimi Code、Cursor、OpenClaw、WorkBuddy、豆包工作、千问办公、ZCode 等任何能读 SKILL.md 的 runtime 都能装。\nv1.1 起，同桌面的控件操作交给 Vercel Labs 开源的 agent-desktop 执行，本 skill 负责选通道、跨桌面、不打扰和取证。为什么这样分工 ↓\n看效果 · 安装 · 它怎么工作 · 和 agent-desktop 的关系 · 和官方 computer use 的关系 · 自主进化\n🌐 官方图文指南 & 安装速查 ：中文指南 → ｜ English Guide →\n看效果\n装上之后，你在 agent 里说的是这种话：\n三个已经跑通的案例：\n案例 走的通道 结果\nBlender · 巧克力甜甜圈 L0：Blender 自带的 bpy 命令行，GUI 窗口用 mac shot 后台取证 面团气孔与油炸腰线、只淋上半截的波浪淋面与垂滴、三百颗贴面糖针、碎屑、三点布光、浅景深；Metal GPU 两分钟出 1920×1440；再打 120 帧相机关键帧出上面那条运镜\nBlender · 邮轮照片复刻 同上 4 张 AI 生成的同一艘船多视角照片 → 参数化建模 → 同机位渲染；8 轮迭代，每轮 5～30 秒预览\n豆包工作 · 过程截图 L0：内嵌 Chromium 的 CDP 连做 8 张过程截图 + 挂技能 + 填链接 + 切执行环境， 一次焦点都没借\n邮轮案例：左边是 AI 生成的照片，右边是 agent 在 Blender 里建模并同机位渲出来的\n甜甜圈案例：面团气孔与油炸腰线、只淋上半截的波浪淋面与垂滴、三百颗贴面糖针，10 秒运镜\n甜甜圈场景在 Blender GUI 里的样子。这张图是 skill 自己在后台截的窗口，用户当时在另一个桌面打字，没有任何感觉\n安装\n前置条件\nmacOS（实测 macOS 26，14 以上大概率可用），Apple Silicon 或 Intel 都行\nXcode Command Line Tools（ xcode-select --install ），内核是一个 Swift 文件，首次用编译 20 秒\nNode.js（内嵌 Chromium 的 app 走 CDP 时用）\n给 你正在用的终端 app （Terminal / i"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 alchaincyf/huashu-mac-use，让任何 agent 操控 Mac 上没有 API 的原生 app，读后台、写不打扰、每步留取证 · Agent Skil",
+        "tech_highlights": [
+          "Swift 项目, 357 stars",
+          "标签: agent-skills, automation, claude-code"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(357 stars)和标签(agent-skills, automation, claude-code)的启发式评分。",
+        "suggested_tags": [
+          "agent-skills",
+          "automation",
+          "claude-code",
+          "claude-code-skills",
+          "claude-skills"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/AKCodez/higgsfield-claude-skills",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "AKCodez/higgsfield-claude-skills",
+        "url": "https://github.com/AKCodez/higgsfield-claude-skills",
+        "summary": "19 Claude Code skills for Higgsfield AI — automate image generation, Seedance 2.0 video creation, and full UGC ad pipelines with Playwright browser automation",
+        "stars": 551,
+        "language": "unknown",
+        "topics": [],
+        "readme_excerpt": "Claude Code + Higgsfield — The Complete UGC Pipeline\nAutomate AI image generation, Seedance 2.0 video creation, and full UGC ad pipelines with Playwright browser automation. 19 ready-to-use skills.\nQuick Install\nPaste this into Claude Code:\nThat's it. Claude handles the rest. When it finishes you'll have 19 slash commands ready to use.\nPrerequisites : Node.js and Claude Code ( npm i -g @anthropic-ai/claude-code ) must be installed first. You also need a free Higgsfield account.\nWhat You Get\n19 Slash Commands\nCategory Commands What They Do\nUGC Pipeline /ugc-hot-girl , /higgsfield-image-auto , /ugc-video-auto End-to-end UGC ad creation — character image → video\nVideo Automation /seedance-auto-generate Automates Seedance 2.0 video generation via Playwright\nCreative Styles /01-cinematic , /02-3d-cgi , /03-cartoon , /04-comic-to-video , /05-fight-scenes , /08-anime-action 6 artistic style prompt generators\nCommercial /06-motion-design-ad , /07-ecommerce-ad , /09-product-360 , /11-social-hook , /12-brand-story 5 marketing-focused prompt generators\nIndustry /10-music-video , /13-fashion-lookbook , /14-food-beverage , /15-real-estate 4 vertical-specific prompt generators\nThe UGC Pipeline\nT"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 AKCodez/higgsfield-claude-skills，19 Claude Code skills for Higgsfield AI — automate image gen",
+        "tech_highlights": [
+          "unknown 项目, 551 stars"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(551 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/curiosity-ai/catalyst",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "curiosity-ai/catalyst",
+        "url": "https://github.com/curiosity-ai/catalyst",
+        "summary": "🚀 Catalyst is a C# Natural Language Processing library built for speed. Inspired by spaCy's design, it brings pre-trained models, out-of-the box support for training word and document embeddings, and flexible entity recognition models.",
+        "stars": 864,
+        "language": "C#",
+        "topics": [
+          "ai",
+          "artificial-intelligence",
+          "csharp",
+          "embeddings",
+          "machine-learning",
+          "natural-language-processing",
+          "natural-language-understanding",
+          "nlp"
+        ],
+        "readme_excerpt": "﻿\ncatalyst is a C# Natural Language Processing library built for speed. Inspired by spaCy's design, it brings pre-trained models, out-of-the box support for training word and document embeddings, and flexible entity recognition models.\n⚡ Features\nFast, modern pure-C# NLP library, targeting .NET 9 and .NET 10\nCross-platform, runs anywhere .NET core is supported - Windows, Linux, macOS and even ARM\nNon-destructive tokenization, >99.9% RegEx-free, >1M tokens/s on a modern CPU\nWord segmentation for Chinese, Japanese, Thai, Lao, Khmer and Burmese, detected and applied automatically\nNamed Entity Recognition (gazeteer, rule-based & perceptron-based)\nPre-trained models based on Universal Dependencies project\nCustom models for learning Abbreviations & Senses\nOut-of-the-box support for training FastText and StarSpace embeddings (pre-trained models coming soon)\nPart-of-speech tagging\nLanguage detection using FastText or cld3\nEfficient binary serialization based on MessagePack\nPre-built models for language packages ✨\nLemmatization ✨ (using lookup tables ported from spaCy)\n⚠️ Breaking changes\nILemmatizer takes the token's value, not the token. Token is a struct, so a lemmatizer that asked for a"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 curiosity-ai/catalyst，🚀 Catalyst is a C# Natural Language Processing library built",
+        "tech_highlights": [
+          "C# 项目, 864 stars",
+          "标签: ai, artificial-intelligence, csharp"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(864 stars)和标签(ai, artificial-intelligence, csharp)的启发式评分。",
+        "suggested_tags": [
+          "ai",
+          "artificial-intelligence",
+          "csharp",
+          "embeddings",
+          "machine-learning"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/google/elephant-goldfish-model",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "google/elephant-goldfish-model",
+        "url": "https://github.com/google/elephant-goldfish-model",
+        "summary": "Open-source plugin for designing and reviewing software with agents",
+        "stars": 28539,
+        "language": "Python",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "antigravity",
+          "claude-code",
+          "claude-code-plugin",
+          "claude-skills",
+          "codex",
+          "codex-plugin",
+          "coding-agents",
+          "context-engineering",
+          "developer-tools",
+          "gemini",
+          "llm",
+          "multi-agent",
+          "prompt-engineering",
+          "spec-driven-development"
+        ],
+        "readme_excerpt": "Design with an elephant. Review with a goldfish.\nInstall &ensp;·&ensp;\nQuickstart &ensp;·&ensp;\nDocumentation &ensp;·&ensp;\n&ensp;·&ensp;\n<a href=\"\nDevelop ideas with context and review documents with fresh eyes. EGM is an open-source plugin for AI assistants.\nElephant holds your project context and drafts the specification. Goldfish reviewers examine the draft and referenced source material without the earlier conversation, helping expose unstated assumptions and blind spots. You make the architectural trade-offs and approve the specification before implementing.\nStart with /egm and describe your task. It selects or resumes a workflow from the conversation, relevant project context, and supplied documents. Guidance adapts to your stated preferences and familiarity with EGM; approval and review requirements stay the same.\nThe built-in draft and design-review workflow targets software specifications. For other documents, choose reviewers and standards with /egm-review-loop ( /egm:egm-review-loop in Antigravity and Claude Code). Bootstrap and drift reporting apply to software codebases.\nWhat a review caught\nAn EGM maintainer wrote a design for a dashboard feature that compares two we"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 google/elephant-goldfish-model，Open-source plugin for designing and reviewing software with",
+        "tech_highlights": [
+          "Python 项目, 28539 stars",
+          "标签: agent-skills, ai-agents, antigravity"
+        ],
+        "relevance_score": 7,
+        "reason": "基于热度(28539 stars)和标签(agent-skills, ai-agents, antigravity)的启发式评分。",
+        "suggested_tags": [
+          "agent-skills",
+          "ai-agents",
+          "antigravity",
+          "claude-code",
+          "claude-code-plugin"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/meituan/EvoCUA",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "meituan/EvoCUA",
+        "url": "https://github.com/meituan/EvoCUA",
+        "summary": "EvoCUA: Evolving Computer Use Agent",
+        "stars": 353,
+        "language": "Python",
+        "topics": [
+          "computer-use-agent",
+          "foundation-models",
+          "gui",
+          "vision-language-model"
+        ],
+        "readme_excerpt": "EvoCUA: Evolving Computer Use Agent\n🥇 #1 Open-Source Model on OSWorld A General-Purpose Multimodal Model Excelling at Computer Use\nEnglish 中文\n🥇 #1 Open-Source Model on OSWorld Leaderboard (Jan 2026)\n📢 Updates\n2026.03.31 : EvoCUA-32B achieves 56.48% on WindowsAgentArena (WAA), surpassing the base model Qwen3-VL-32B-Thinking (42.9%) by 13.6 points and UI-TARS-2 (50.6%) by 6 points — demonstrating strong zero-shot cross-OS generalization 🆕\n2026.03.31 : Independent safety study by Yoshua Bengio & Dawn Song's teams (arXiv:2602.08235) shows EvoCUA-32B has the lowest unintended-behavior rate (35.0%) among all tested CUAs — the safest agent! 🆕\n2026.01.23 : EvoCUA ranked #1 on Hugging Face Daily Papers 🏆\n2026.01.22 : Released EvoCUA Technical Report 📄\n2026.01.13 : Released EvoCUA-8B-20260105 — achieves 46.1% on OSWorld, competitive with 72B-level models using fewer parameters!\n2026.01.05 : Released EvoCUA-32B-20260105 with 56.7% on OSWorld, achieving #1 among open-source models 🥇\n🌟 Highlights\n🥇 #1 Open-Source Model on OSWorld : Achieves 56.7% task completion rate, #1 among all open-source models\n📈 Significant Improvements : +11.7% over OpenCUA-72B (45.0%→56.7%), +15.1% over Qwen3-VL thinkin"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 meituan/EvoCUA，EvoCUA: Evolving Computer Use Agent",
+        "tech_highlights": [
+          "Python 项目, 353 stars",
+          "标签: computer-use-agent, foundation-models, gui"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(353 stars)和标签(computer-use-agent, foundation-models, gui)的启发式评分。",
+        "suggested_tags": [
+          "computer-use-agent",
+          "foundation-models",
+          "gui",
+          "vision-language-model"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/alchaincyf/huashu-mac-use",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/AKCodez/higgsfield-claude-skills",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/curiosity-ai/catalyst",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/google/elephant-goldfish-model",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/meituan/EvoCUA",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 5,
+        "passed_count": 0
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-07-11.json",
+    "knowledge/articles/2026-07-11-github-trending-alchaincyf-huashu-mac-use.json",
+    "knowledge/articles/2026-07-11-github-trending-akcodez-higgsfield-claude-skills.json",
+    "knowledge/articles/2026-07-11-github-trending-curiosity-ai-catalyst.json",
+    "knowledge/articles/2026-07-11-github-trending-google-elephant-goldfish-model.json",
+    "knowledge/articles/2026-07-11-github-trending-meituan-evocua.json",
+    "knowledge/metrics/cost-2026-07-11.json"
+  ],
+  "flagged_at": "2026-12-28T17:04:38Z",
+  "iteration": 1,
+  "analyses_count": 5,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 alchaincyf/huashu-mac-use，让任何 agent 操控 Mac 上没有 API 的原生 app，读后台、写不打扰、每步留取证 · Agent Skil",
+      "tech_highlights": [
+        "Swift 项目, 357 stars",
+        "标签: agent-skills, automation, claude-code"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(357 stars)和标签(agent-skills, automation, claude-code)的启发式评分。",
+      "suggested_tags": [
+        "agent-skills",
+        "automation",
+        "claude-code",
+        "claude-code-skills",
+        "claude-skills"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 AKCodez/higgsfield-claude-skills，19 Claude Code skills for Higgsfield AI — automate image gen",
+      "tech_highlights": [
+        "unknown 项目, 551 stars"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(551 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 curiosity-ai/catalyst，🚀 Catalyst is a C# Natural Language Processing library built",
+      "tech_highlights": [
+        "C# 项目, 864 stars",
+        "标签: ai, artificial-intelligence, csharp"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(864 stars)和标签(ai, artificial-intelligence, csharp)的启发式评分。",
+      "suggested_tags": [
+        "ai",
+        "artificial-intelligence",
+        "csharp",
+        "embeddings",
+        "machine-learning"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 google/elephant-goldfish-model，Open-source plugin for designing and reviewing software with",
+      "tech_highlights": [
+        "Python 项目, 28539 stars",
+        "标签: agent-skills, ai-agents, antigravity"
+      ],
+      "relevance_score": 7,
+      "reason": "基于热度(28539 stars)和标签(agent-skills, ai-agents, antigravity)的启发式评分。",
+      "suggested_tags": [
+        "agent-skills",
+        "ai-agents",
+        "antigravity",
+        "claude-code",
+        "claude-code-plugin"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 meituan/EvoCUA，EvoCUA: Evolving Computer Use Agent",
+      "tech_highlights": [
+        "Python 项目, 353 stars",
+        "标签: computer-use-agent, foundation-models, gui"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(353 stars)和标签(computer-use-agent, foundation-models, gui)的启发式评分。",
+      "suggested_tags": [
+        "computer-use-agent",
+        "foundation-models",
+        "gui",
+        "vision-language-model"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/alchaincyf/huashu-mac-use",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/AKCodez/higgsfield-claude-skills",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/curiosity-ai/catalyst",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/google/elephant-goldfish-model",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/meituan/EvoCUA",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 0,
+      "total_count": 5,
+      "passed_count": 0
+    }
+  },
+  "errors": []
+}

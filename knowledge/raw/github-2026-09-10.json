@@ -1,0 +1,197 @@
+{
+  "source": "github",
+  "collected_at": "2026-09-10T00:00:00Z",
+  "items": [
+    {
+      "name": "lumpenspace/raft",
+      "url": "https://github.com/lumpenspace/raft",
+      "summary": "RAFT, or Retrieval-Augmented Fine-Tuning, is a method comprising of a fine-tuning and a RAG-based retrieval phase. It is particularly suited for the creation of agents that realistically emulate a specific human target.",
+      "stars": 178,
+      "language": "Python",
+      "topics": [
+        "embedding",
+        "fine",
+        "llm",
+        "rag"
+      ],
+      "readme_excerpt": "RAFT: Retrieval-Augmented Fine-Tuning\nNote from @lumpenspace:\nThis technique is something ive been working last summer/fall, originally planning to get a paper out of it. Then it seemed obvious so i didn't, and instead used\npieces of this repo for other projects and abandoned this repo.\nI discovered not without horror that some of the tech is still cutting edge, so i might as well share it.\nIn this old version, the main simulee was Gary Marcus; the idea was to make a model that could pass as him in a conversation and demonstrate how stochastic\nparrots are still plenty capable to mimic the deterministic ones, but there's a couple interesting tidbits that i've moved to more decent repos but, given my\npretty annoying habit of not sharing subpar code, you might as well start here.\nScroll to usage and functionality for cli options, what you can do (apart from what's described below) is automagically fetch, chunk, embed, story, and query a db starting from a substack url.\nNot guaranteeing anything works, but it's a good starting point for a lot of things and includes a couple of new ideas.\nOH GOSH\nok then, a friend asked so now it is more lenient with the version number and uses poetry f"
+    },
+    {
+      "name": "glazestarfishsever92/chatgpt-jailbreak",
+      "url": "https://github.com/glazestarfishsever92/chatgpt-jailbreak",
+      "summary": "ChatGPT Jailbreak repository configuration folder for advanced LLM prompt engineering in isolated development environment, optimized...",
+      "stars": 603,
+      "language": "HTML",
+      "topics": [
+        "ai-jailbreak-prompts",
+        "chatgpt-alternative",
+        "chatgpt-jailbreak",
+        "chatgpt-jailbreak-2026",
+        "chatgpt-jailbreak-guide",
+        "chatgpt-jailbreak-install",
+        "chatgpt-jailbreak-setup",
+        "chatgpt-prompts",
+        "developer-mode",
+        "developer-tools",
+        "free-gpt-api",
+        "gpt-5-pro",
+        "guide-chatgpt-jailbreak",
+        "install-chatgpt-jailbreak",
+        "jailbreak-prompts",
+        "llm-jailbreaks",
+        "open-source",
+        "python",
+        "setup-chatgpt-jailbreak",
+        "software-engineering"
+      ],
+      "readme_excerpt": "Chatgpt Jailbreak - Windows 10 & 11\nIntroduction\nChatgpt Jailbreak is a software tool designed specifically for Windows users looking to enhance their experience with ChatGPT. It addresses the limitations imposed by standard usage, allowing users to access advanced functionalities and prompts that may not be available in the default settings. This is particularly beneficial for developers, researchers, and AI enthusiasts who want to explore the full potential of AI-driven conversations.\nWith Chatgpt Jailbreak, users can expect a more flexible interaction with the ChatGPT model, enabling them to input custom prompts that can bypass certain restrictions typically enforced by the platform. This functionality opens up a wider range of applications, from creative writing to complex problem-solving, making it a valuable tool for anyone looking to maximize their use of AI technology.\nSystem Requirements\nRequirement Details\nOperating System Windows 10, Windows 11\nArchitecture x64\nFeatures\nCustom Prompts : Allows users to input tailored prompts that can generate responses beyond the default capabilities of ChatGPT.\nUser-Friendly Interface : The software features an intuitive interface that"
+    },
+    {
+      "name": "Ssbullock/pcb-layout-llm",
+      "url": "https://github.com/Ssbullock/pcb-layout-llm",
+      "summary": "Fine-tuned Qwen2.5-Coder-32B (SFT + GRPO) for KiCad PCB architectural layout planning, routing strategy, and 23-board frontier benchmark",
+      "stars": 176,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "AI KiCad PCB Architectural Planner ( Qwen2.5-Coder-32B + SFT/GRPO)\nAn open-weight 32B LoRA adapter ( Qwen/Qwen2.5-Coder-32B-Instruct fine-tuned with Stage-1 QLoRA SFT + Stage-2 Online GRPO on 245 curated open-source KiCad PCB designs ) that learns architectural PCB layout intuition before placement and routing begin.\nInstead of asking an LLM to hallucinate raw X/Y coordinates, the model takes a compact netlist and footprint geometry summary ( board context.md ) and outputs:\n1. groups.json : 1-IC-per-group functional partitioning ( core , power , interface ), anchor selection, and near adjacency springs.\n2. routing strategy.json : Ground/split-plane pours ( ground plane nets ), EMI keep away rules , power width tiers , laminar bus routing , placer channel reservation , and via and trace rules .\nThese plans drive deterministic placement and Rust A autorouting via drandyhaas/KiCadRoutingTools .\n23-Board Blind Benchmark (vs. Frontier Models)\nEvaluated blind across 23 unseen KiCad boards (21 held-out open-source validation boards + 2 custom hydroponics controllers: AI Hydro Controller and HydroPCB ) using the exact same KiCadRoutingTools placer, Rust A router, and kicad-cli pcb drc gate"
+    },
+    {
+      "name": "Rose22/openlumara",
+      "url": "https://github.com/Rose22/openlumara",
+      "summary": "handwritten harness for AI, not vibecoded, everything is a module/plugin, tailor made for use with local models, tiny system prompt (around 1k by default), support for exclusive llamacpp features, strong security, strict zero-trust-in-the-ai policy (the code hard limits the ai, no amount of prompt engineering will bypass it)",
+      "stars": 552,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "OpenLumara\nOpenLumara is a modular, token-efficient AI harness/UI written from scratch in Python. Unlike many other AI harnesses out there, this one is local-first , lightweight, modular, and very fast. It supports features exclusive to local AI, especially llamacpp, such as live display of prompt progress, streaming tools, model loading progress, and more.\nThe system prompt can be extremely small. As of the time of writing, it's under 1000 tokens. With regular use, it can grow, but in my testing, it averaged around 4k tokens after half a year of use. This makes it very well-suited for local use, but it also results in drastically reduced token use when used with public API's.\nIt pairs well with llamacpp and koboldcpp .\nIt's very lightweight for a python project. I spent a lot of time and effort minimizing the amount of dependencies, and RAM usage is around 100MB RAM average.\nCurrently supports: WebUI (for use in your browser) with support for extensions, CLI (terminal interface), Telegram, Discord, Matrix (with encryption support!). More coming.\nWe have a discord:\n[!TIP]\nOpenLumara is especially well-suited to life management: todos, notes, morning routines, habit tracking, and so"
+    },
+    {
+      "name": "Tzohar/PassLLM",
+      "url": "https://github.com/Tzohar/PassLLM",
+      "summary": "World's most accurate password guessing AI tool. A PyTorch implementation of PassLLM (USENIX 2025) that leverages PII and LoRA fine-tuning to outperform existing tools by over 45% on consumer hardware.",
+      "stars": 173,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "artificial-intelligence",
+        "deep-learning",
+        "generative-ai",
+        "hacking",
+        "hashcat",
+        "llm",
+        "lora",
+        "machine-learning",
+        "nlp",
+        "osint",
+        "password",
+        "password-recovery",
+        "pentesting",
+        "python",
+        "pytorch",
+        "redteam",
+        "security",
+        "transformers"
+      ],
+      "readme_excerpt": "PassLLM: AI-Based Targeted Password Guessing\nWhether you're testing this for a pentest/red team engagement, Active Directory auditing, DFIR, research, or just exploring local LLMs - I'd love your honest feedback on what works, what breaks, and what features would actually be useful to you.\nTake the feedback survey! (\nAbout The Project\nPassLLM is the world's most accurate targeted password guessing framework , outperforming other models by 15% to 45% in most scenarios. It uses Personally Identifiable Information (PII) - such as names, birthdays, phone numbers, emails and previous passwords - to predict the specific passwords a target is most likely to use.\nThe model fine-tunes 7B/4B parameter LLMs on millions of leaked PII records using LoRA, enabling a private, high-accuracy framework that runs entirely on consumer PCs.\nCapabilities\nState-of-the-Art Accuracy: Achieves +45% higher success rates than leading benchmarks (RankGuess, TarGuess) in most scenarios.\nPII Inference: With sufficient information, it successfully guesses 12.5% - 31.6% of typical users within just 100 guesses .\nEfficient Fine-Tuning: Custom training loop utilizing LoRA to lower VRAM usage without sacrificing mode"
+    },
+    {
+      "name": "YouMind-OpenLab/awesome-gemini-3-prompts",
+      "url": "https://github.com/YouMind-OpenLab/awesome-gemini-3-prompts",
+      "summary": "♊ 50+ selected Gemini prompts with images, multilingual support, and instant gallery preview. Open-source prompt engineering library",
+      "stars": 530,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "awesome-list",
+        "gemini-ai",
+        "prompts"
+      ],
+      "readme_excerpt": "🚀 Awesome Gemini 3 Prompts\n🎨 A curated collection of creative prompts for Google's Gemini 3\n💡 Note : If you're interested in Nano Banana Pro image prompts, feel free to check out our other repository with 500+ curated prompts:\n⚠️ Copyright Notice : All prompts are collected from the community for educational purposes. If you believe any content infringes on your rights, please open an issue and we will remove it promptly.\n🌐 View in Web Gallery\n👉 Browse on YouMind Gemini 3 Prompts Gallery\nWhy use our gallery?\nFeature GitHub README youmind.com Gallery\n🎨 Visual Layout Linear list Beautiful Masonry Grid\n🔍 Search Ctrl+F only Full-text search with filters\n🤖 AI One-Click Generation - AI one-click generation\n📱 Mobile Basic Fully responsive\n📖 Table of Contents\n🌐 View in Web Gallery\n🤔 What is Gemini 3?\n📊 Statistics\n🔥 Featured Prompts\n📋 All Prompts\n🤝 How to Contribute\n📄 License\n🙏 Acknowledgements\n⭐ Star History\n🤔 What is Gemini 3?\nGemini 3 is Google's latest multimodal AI model featuring:\n🎯 Massive Context Window - Up to 1 million tokens for comprehensive understanding\n🎨 Multimodal Intelligence - Understand and generate text, images, audio, video, and code\n⚡ Action-Oriented AI - Automate exec"
+    },
+    {
+      "name": "PavanMudigonda/zero-to-ai",
+      "url": "https://github.com/PavanMudigonda/zero-to-ai",
+      "summary": "Free AI/ML course with 950+ Jupyter notebooks — Python, deep learning, LLMs, RAG, agents, prompt engineering, fine-tuning, MLOps",
+      "stars": 167,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "ai-agents",
+        "artificial-intelligence",
+        "beginner-friendly",
+        "data-science",
+        "deep-learning",
+        "generative-ai",
+        "huggingface",
+        "jupyter-notebook",
+        "learning-resources",
+        "llm",
+        "machine-learning",
+        "mlops",
+        "natural-language-processing",
+        "neural-networks",
+        "prompt-engineering",
+        "python",
+        "rag",
+        "reinforcement-learning",
+        "transformers",
+        "tutorial"
+      ],
+      "readme_excerpt": "Zero to AI - Free AI/ML Course: Python, LLMs, RAG, Agents & Deep Learning\nZero to AI is a free, open-source AI course and machine learning curriculum for learning Python, data science, deep learning, large language models (LLMs), retrieval-augmented generation (RAG), AI agents, prompt engineering, fine-tuning, and MLOps through 950+ hands-on Jupyter notebooks.\nUse the live site for the guided learning experience at zero-to-ai.dev, and use this GitHub repo as the source curriculum, notebook library, and contribution hub.\nQuick links: Website • Course Setup • Glossary • GitHub Repo\nClick any badge above to start coding in seconds!\n📊 Course Overview\nFrom Zero to AI Mastery is still evolving. The core path is already usable, and feedback is welcome as later phases continue to grow.\nThis repository is best used as a guided curriculum, not as a directory to browse at random. Some phases are mature and portfolio-ready today, while a few later phases are still being filled in.\nWhat You'll Learn\nArea Topics Notebooks\nPython & Data Science NumPy, Pandas, Matplotlib, Scikit-learn 278+\nMathematics for ML Linear algebra, calculus, statistics, optimization 40+\nTokenization & Embeddings tiktoken,"
+    },
+    {
+      "name": "preset-io/promptimize",
+      "url": "https://github.com/preset-io/promptimize",
+      "summary": "Promptimize is a prompt engineering evaluation and testing toolkit.",
+      "stars": 497,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "💡 ¡promptimize! 💡\nPromptimize is a prompt engineering evaluation and testing toolkit.\nIt accelerates and provides structure around prompt engineering at scale\nwith confidence, bringing some of the ideas behind test-driven\ndevelopment (TDD) to engineering prompts.\nWith promptimize, you can:\nDefine your \"prompt cases\" (think \"test cases\" but specific to evaluating\nprompts) as code and associate them with evaluation functions\nGenerate prompt variations dynamically\nExecute and rank prompts test suites across different\nengines/models/temperature/settings and compare results, brining\nthe hyperparameter tuning mindset to prompt engineering\nGet reports on your prompts' performance as you iterate. Answer question\naround how different prompt suites are performing against one-another.\nWhich individual cases or categories of cases improved? regressed?\nMinimize API calls! only re-assess what changed as you change it\nPerform human if and where needed, introspected failed cases, overriding\nfalse negatives\nIn essence, promptimize provides a programmatic way to execute and fine-tune\nyour prompts and evaluation functions in Python, allowing you to iterate\nquickly and with confidence.\nHello world - t"
+    },
+    {
+      "name": "riyanshibohra/TuneKit",
+      "url": "https://github.com/riyanshibohra/TuneKit",
+      "summary": "Upload your data → Get a fine-tuned SLM. Free.",
+      "stars": 154,
+      "language": "Python",
+      "topics": [
+        "fine-tuning",
+        "llm",
+        "llms",
+        "machine-learning",
+        "open-source",
+        "slms",
+        "unsloth"
+      ],
+      "readme_excerpt": "TuneKit\nThe fine-tuning workflow you wish existed.\nTry it now · Report Bug · Request Feature\nP.S. TuneKit trending at #19 on Product Hunt (Day of Launch) with 88 followers & 50+ Upvotes - check it out!\nSee it in action\nThe Problem\nFine-tuning LLMs is powerful but painful. You need to:\nSet up CUDA, PyTorch, and a dozen dependencies\nRent expensive GPUs or wait hours on slow hardware\nWrite training scripts, manage hyperparameters, handle OOM errors\nFigure out how to export and deploy your model\nMost developers give up before they start.\nThe Solution\nTuneKit eliminates all of that. Upload your data, answer two questions, and get a ready-to-run Colab notebook. Click \"Run All\" and your fine-tuned model is ready in 15 minutes.\nNo local GPU. No dependencies. No cost (uses Google's free T4).\nHow It Works\nStep What You Do What TuneKit Does\n1 Upload JSONL file Validates format, analyzes patterns\n2 Answer 2 questions Recommends optimal model + hyperparameters\n3 Click \"Get Notebook\" Generates pre-configured Colab notebook\n4 Hit \"Run All\" in Colab Trains on free T4 GPU ( 15 min)\n5 Download your model Export as LoRA, GGUF, or merged weights\nWhy TuneKit?\nWithout TuneKit\nHours of environment setup"
+    },
+    {
+      "name": "Payne-ramon/prompthub-ai",
+      "url": "https://github.com/Payne-ramon/prompthub-ai",
+      "summary": "Prompthub AI; prompt management workspace for the Windows desktop; reusable prompt library, version history, tagged collections and export templates. AI product and engineering teams.",
+      "stars": 465,
+      "language": "Rust",
+      "topics": [
+        "antropic",
+        "cli-tool",
+        "llma",
+        "nlp",
+        "prompthub",
+        "prompthub-ai",
+        "prompthub-ai-desktop",
+        "prompthub-ai-pc",
+        "prompthub-ai-plugin",
+        "prompthub-ai-pro",
+        "prompthub-ai-review",
+        "prompthub-ai-tutorial",
+        "prompthub-ai-windows",
+        "prompthub-ai-windows-11",
+        "shadcn-ui",
+        "skills",
+        "sqlite3",
+        "stable-diffusion-webui-plugin",
+        "tailwindcss",
+        "tidb"
+      ],
+      "readme_excerpt": "Prompthub AI - Prompt Library and Version Control for Windows 10/11\n​\nprompt management workspace, reusable prompt library, version history, tagged collections, export templates\nInstall Wizard for Windows\n​\n<a href=\"\nThe user\n​\nA platform engineer at a mid sized SaaS company has used Prompthub AI for about a year, since it was a small internal tool. Working across three product teams, the engineer maintains shared prompt libraries, tracks revisions during model evaluations, and ships export packs for downstream applications.\nOpening question\nQ: What does Prompthub AI look like in a normal working day?\nThe library view is where the user lives. Collections are tagged by product line, so pulling up every prompt tied to the billing assistant takes seconds. The engineer keeps the workspace open beside a terminal and copies finalized prompts out of tagged collections instead of digging through chat logs and shared documents.\nOn the workflow\nQ: How do you start a new project or prompt effort in Prompthub AI?\nUsually with a duplicated collection. The engineer clones the closest existing set of prompts, renames the tags for the new project, and prunes what does not apply. Starting from a cl"
+    }
+  ]
+}

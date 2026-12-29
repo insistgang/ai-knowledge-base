@@ -1,0 +1,166 @@
+{
+  "source": "github",
+  "collected_at": "2026-11-21T00:00:00Z",
+  "items": [
+    {
+      "name": "lizzy-0323/oasisdb",
+      "url": "https://github.com/lizzy-0323/oasisdb",
+      "summary": "OasisDB: A minimal and lightweight vector database",
+      "stars": 100,
+      "language": "Go",
+      "topics": [
+        "golang",
+        "llm",
+        "machine-learning",
+        "rag",
+        "vector",
+        "vector-database",
+        "vector-search"
+      ],
+      "readme_excerpt": "OasisDB\nEnglish 简体中文\n🚀 What is OasisDB?\nOasisDB is a high-performance vector database designed for simplicity and ease of use. Unlike other complex and heavy vector databases, OasisDB provides efficient vector similarity search through both standalone deployment and RESTful API interfaces.\n🎯 Perfect for Beginners\nThis project was created to help developers learn vector search easily and effectively. You can explore detailed design ideas and key concepts in our Design Documentation.\n✨ Features\n🔍 Multiple Vector Index Types\nHNSW (Hierarchical Navigable Small World) - Fast approximate search\nIVFFLAT (Inverted File with Flat compression) - Balanced performance and accuracy\nIVFPQ (Inverted File with Product Quantization) - Reduced memory usage and faster distance computation\nFlat - Exact search with maximum accuracy\nAnd more index types for different use cases\n⚡ Ultra-Lightweight Architecture\nStandalone deployment as a single process\nZero internal network communication - no complex distributed setup\nMinimal resource footprint for easy deployment\n🤖 Embedding Service Integration\nBuilt-in embedding support for seamless vector generation\n📖 Learn more in our Embedding Documentation\n🛠️ Develo"
+    },
+    {
+      "name": "zxjcarrot/caliby",
+      "url": "https://github.com/zxjcarrot/caliby",
+      "summary": "High-Performance Embeddable Vector Database with Document Storage, Hybrid Search, and Filtering",
+      "stars": 96,
+      "language": "C++",
+      "topics": [],
+      "readme_excerpt": "English 中文\n⭐ If you find Caliby useful, please consider giving it a star!\nCaliby is an embeddable vector database designed for AI applications that need to scale beyond available memory without the complexity of distributed systems. Unlike client-server vector databases that require separate infrastructure, Caliby runs directly inside your application for embedded use cases with rich features including document storage, vector search, and filtered search.\n🎯 Why Caliby?\nThe Problem with Existing Solutions\nSolution Limitation\nHNSWLib / Faiss / Usearch Memory-only — crash or slow down when data exceeds RAM\nPinecone / Weaviate / Qdrant Requires separate server infrastructure, network latency, operational overhead\nChromaDB / LanceDB Limited indexing options, no true buffer pool for efficient larger-than-memory\nCaliby's Approach: Embeddable + Fast + Larger-Than-Memory\nCaliby combines the simplicity of an embedded library with the scalability of disk-based storage while maintaining memory-fast vector search when data fits in memory:\n🔌 Zero Infrastructure : pip install caliby — no Docker, no servers, no configuration\n📦 Ship with Your App : Bundle Caliby directly into desktop apps, edge dev"
+    },
+    {
+      "name": "TowayWorld/tostore",
+      "url": "https://github.com/TowayWorld/tostore",
+      "summary": "Data engine: AI vector, SQL/NoSQL database. Key-value/KV, sparse, BM25 full-text, hybrid/semantic search for RAG/LLM. Local storage, IndexedDB, WASM, TTL cache, offline encrypted.",
+      "stars": 95,
+      "language": "Dart",
+      "topics": [
+        "database",
+        "distributed",
+        "full-text-search",
+        "hybird-search",
+        "llm",
+        "nosql",
+        "rag",
+        "sql",
+        "storage",
+        "vector",
+        "vector-database"
+      ],
+      "readme_excerpt": "English\n简体中文\n日本語\n한국어\nEspañol\nPortuguês (Brasil)\nРусский\nDeutsch\nFrançais\nItaliano\nTürkçe\nQuick Navigation\nWhy ToStore Key Features Installation Guide KV Mode Table Mode Memory Mode\nSchema Definition Distributed Architecture Cascading Foreign Keys Mobile/Desktop Server/Agent Primary Key Algorithms\nAdvanced Queries (JOIN) Aggregation & Statistics Complex Logic (QueryCondition) Reactive Query (watch) Streaming Query\nAdvanced KV Bulk Operations Recovery Durability Hybrid Retrieval (Dense / Sparse / Full-Text) Table-level TTL Capacity Eviction Efficient Pagination Memory Probe & Sync Retrieval (peek) Query Cache Atomic Expressions Transactions\nAdministration Security Configuration App Size Optimization Error Handling Performance & Diagnostics Contributing AI assistants\nWhy Choose ToStore?\nToStore is a next-generation data engine for the AGI era, covering local, edge, and cloud scenarios with a unified architecture. It unifies relational structured data, key-value, dense vectors, neural sparse vectors, and unstructured text; with built-in BM25 full-text search, vector search, neural sparse retrieval, and multimodal hybrid search—fusing semantic association with precise factual retrieval."
+    },
+    {
+      "name": "sanonone/kektordb",
+      "url": "https://github.com/sanonone/kektordb",
+      "summary": "AI memory system combining vector search with temporal knowledge graph. Built-in cognitive engine for agents. Supports memory decay, contradiction detection, and MCP integration.",
+      "stars": 90,
+      "language": "Go",
+      "topics": [
+        "agent-memory",
+        "agent-memory-mcp",
+        "agent-memory-system",
+        "ai",
+        "ai-memory",
+        "ai-memory-system",
+        "database",
+        "embeddings-similarity",
+        "go",
+        "golang",
+        "hnsw",
+        "knowledge-graph",
+        "no-sql",
+        "open-source",
+        "rag",
+        "rag-pipeline",
+        "temporal-graphs",
+        "vector-database",
+        "vector-search"
+      ],
+      "readme_excerpt": "KektorDB\nThe cognitive memory layer for AI agents.\nDocumentation •\nContributing •\nGraphRAG Guide\nEnglish Italiano\nKektorDB is an AI memory system - not a database that stores data, but an engine that understands what it stores. It combines high-performance vector search (HNSW) with a temporal knowledge graph and a cognitive engine that continuously analyzes your data, detects contradictions, tracks importance, and lets irrelevant information fade naturally.\nIn 30 seconds - give your AI agent persistent memory:\nYour agent can now call save memory , recall memory , start session and 46 other tools. Memories persist across sessions, decay naturally when unused, and the cognitive engine detects contradictions and builds user profiles autonomously.\nThe 49 agent tools cover: memory CRUD ( save memory , recall memory , adaptive retrieve ), graph operations ( connect entities , find path , explore connections ), session management ( start session , end session ), cognitive features ( check subconscious , get user profile , ask meta question ), knowledge compilation ( request knowledge with artifact caching), plus indexing, config, and KV store tools. Run --tools=all for the full 57.\nWhat K"
+    },
+    {
+      "name": "weaviate/weaviate-io",
+      "url": "https://github.com/weaviate/weaviate-io",
+      "summary": "Website for the Weaviate vector database",
+      "stars": 89,
+      "language": "MDX",
+      "topics": [
+        "generative-search",
+        "hybrid-search",
+        "vector-database",
+        "vector-search",
+        "vector-search-engine",
+        "weaviate",
+        "website"
+      ],
+      "readme_excerpt": "[!IMPORTANT]\nThe documentation for this project has been moved to a new repository: weaviate/docs.\nYou can now find it live at\nHow to Build this Website\nWeaviate uses Docusaurus 2 to build our\ndocumentation. Docusaurus is a static website generator that runs under\nNode.js. We use a Node.js project management tool called\nyarn to install Docusaurus and to manage project\ndependencies.\nIf you do not have Node.js and yarn installed on your system, install them\nfirst.\nNode.js Installation\nUse the nvm package manager to install Node.js.\nThe nvm project page provides an installation script.\nAfter you install nvm , use nvm to install Node.js.\nBy default, nvm installs the most recent version of Node.js. Also install the version of Node.js that is specified in .github/workflows/pull requests.yaml . At the time of writing it is version 20.\nyarn Installation\nNode.js includes the npm package manager. Use npm\nto install yarn .\nGet the Code\nTo contribute to this web site, first fork this repository and create a local\ncopy to work on.\n1. Log into your GitHub account.\n2. Fork the upstream repository,\n3. Clone the repository to your local system.\nFor details on cloning a repository, including setting"
+    },
+    {
+      "name": "hicder/muopdb",
+      "url": "https://github.com/hicder/muopdb",
+      "summary": "MuopDB - A Vector Database",
+      "stars": 88,
+      "language": "Rust",
+      "topics": [],
+      "readme_excerpt": "MuopDB - A vector database for AI memories\nIntroduction\nMuopDB is a vector database for machine learning. Currently, it supports:\nHybrid search: Text search (with stemming support), vector search with filtering.\nIndex type: HNSW, IVF, SPANN, Multi-user SPANN. All on-disk.\nDifferent I/O model: mmap, async I/O (with optional io uring support on Linux).\nQuantization: product quantization\nWhy MuopDB?\nMuopDB supports multiple users by default. What that means is, each user will have its own vector index, within the same collection. The use-case for this is to build memory for LLMs.\nThink of it as:\nEach user will have its own memory\nEach user can still search a shared knowledge base.\nAll users' indices will be stored in a few files, reducing operational complexity.\nQuick Start\nBuild MuopDB. Refer to this instruction.\nPrepare necessary data and indices directories. On Mac, you might want to change these directories since root directory is read-only, i.e: /mnt/muopdb/ .\nStart MuopDB index server with the directories we just prepared using one of these methods:\nNow you have an up and running MuopDB index server .\nYou can send gRPC requests to this server (possibly with Postman).\nYou can use"
+    },
+    {
+      "name": "pinecone-io/semantic-search-example",
+      "url": "https://github.com/pinecone-io/semantic-search-example",
+      "summary": "A TypeScript demo app using the Pinecone vector database",
+      "stars": 87,
+      "language": "TypeScript",
+      "topics": [],
+      "readme_excerpt": "Semantic Search\nIn this walkthrough we will see how to use Pinecone for semantic search.\nSetup\nPrerequisites:\nNode.js version >=22.12.0 (required by Vite/Vitest)\nClone the repository and install the dependencies.\nConfiguration\nIn order to run this example, you have to supply the Pinecone credentials needed to interact with the Pinecone API. You can find these credentials in the Pinecone web console. This project uses dotenv to easily load values from the .env file into the environment when executing.\nCopy the template file:\nAnd fill in your API key and index name:\nPINECONE INDEX is the name of the index where this demo will store and query embeddings. You can change PINECONE INDEX to any name you like, but make sure the name not going to collide with any indexes you are already using.\nPINECONE CLOUD and PINECONE REGION define where the index should be deployed. Pinecone serverless supports multiple cloud/region combinations; see the Understanding indexes guide for the full, current list. The values above are provided as a working default.\nBuilding\nTo build the project please run the command:\nApplication structure\nThere are two main components to this application: the data loader (l"
+    },
+    {
+      "name": "KxSystems/pykx",
+      "url": "https://github.com/KxSystems/pykx",
+      "summary": "KDB-X Python is a Python-first interface to KDB-X, the worlds fastest time-series database and it's underlying vector programming language, q.",
+      "stars": 83,
+      "language": "Python",
+      "topics": [
+        "kdb",
+        "kdb-q",
+        "kdb-x",
+        "python",
+        "q",
+        "qpython"
+      ],
+      "readme_excerpt": "KDB-X Python\nIntroduction\nKDB-X Python is a Python first interface to the worlds fastest time-series database kdb+ and it's underlying vector programming language q. KDB-X Python takes a Python first approach to integrating q/kdb+ with Python following 10+ years of integrations between these two languages. Fundamentally it provides users with the ability to efficiently query and analyze huge amounts of in-memory and on-disk time-series data.\nThis interface exposes q as a domain-specific language (DSL) embedded within Python, taking the approach that q should principally be used for data processing and management of databases. This approach does not diminish the ability for users familiar with q or those wishing to learn more about it from making the most of advanced analytics and database management functionality but rather empowers those who want to make use of the power of kdb+/q who lack this expertise to get up and running fast.\nKDB-X Python supports three principal use cases:\nIt allows users to store, query, manipulate and use q objects within a Python process.\nIt allows users to query external q processes via an IPC interface.\nIt allows users to embed Python functionality wit"
+    },
+    {
+      "name": "vectorlitedb/vectorlitedb",
+      "url": "https://github.com/vectorlitedb/vectorlitedb",
+      "summary": "The SQLite for vector embeddings — A simple, embedded vector database that stores everything in a single file.",
+      "stars": 81,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "VectorLiteDB\nSQLite for Embeddings — A simple, embedded vector database that stores everything in a single file.\nNo server. No setup. Just vectors in a file.\nWhy?\nEvery vector database is either a cloud service (Pinecone), needs a server (Chroma), or doesn't persist (FAISS).\nSometimes you just want to store embeddings in a file and search them. Like SQLite does for relational data.\nStart small, swap later:\nBuild your entire AI app locally, then swap to a cloud service when you actually need scale.\nQuick Start\nYour vectors are saved in my vectors.db .\nWhat This Does\nStores vectors (embeddings) with metadata in a single file\nSearches for similar vectors using cosine/L2/dot distance\nPersists everything to disk automatically\nFilters results by metadata\nWorks offline - no internet required\nPersistence Model\nVectorLiteDB keeps the main database in my vectors.db and uses a sidecar write-ahead\nlog at my vectors.db.wal while writes are in flight.\ninsert() and delete() append a durable WAL record immediately\nopening a database replays any WAL records on top of the last snapshot\nclose() checkpoints the in-memory state back into the main DB file and clears the WAL\nlong-running write sessions c"
+    },
+    {
+      "name": "hash-anu/snkv",
+      "url": "https://github.com/hash-anu/snkv",
+      "summary": "SNKV — a lightweight key-value store focused on simplicity, security and performance file based database , written using sqlite's b-tree directly. Now supports vector HNSW , Join the discussion: https://discord.gg/CBNy7WRzq",
+      "stars": 81,
+      "language": "C",
+      "topics": [
+        "acid-transactions",
+        "argon2id",
+        "b-tree",
+        "b-trees",
+        "database",
+        "delete-rollback-jounal",
+        "kv-store",
+        "snkv",
+        "ttl",
+        "unum",
+        "vector-database",
+        "vector-search",
+        "wal-journal",
+        "xchacha20-poly1305"
+      ],
+      "readme_excerpt": "SNKV\nA simple, crash-safe embedded key-value store\nSNKV is a lightweight, ACID-compliant embedded key-value store written in C. It talks directly to SQLite's B-tree storage engine and skips the SQL layer: no parser, no query planner, no VM.\nUsing SNKV in a product? Paid support, device-specific builds and custom features are available. See Commercial Support.\nQuick Start\nSingle-header integration:\nAPI reference: hash-anu.github.io/snkv/api.html\nExamples: examples/ · hash-anu.github.io/snkv/examples.html\nFeatures\nACID transactions and WAL mode (concurrent readers, single writer)\nNative TTL : per-key expiry, lazy eviction, bulk kvstore purge expired() . No background thread.\nEncryption : per-value XChaCha20-Poly1305 with Argon2id key derivation, transparent to all APIs\nColumn families : logical namespaces within one database\nIterators : forward and reverse, prefix, and seek\nVector search : HNSW index via usearch ( make vector ), stored in the same .db file. See examples/vector.c.\nThread-safe : share one handle (one lock per handle; a transaction stays with the thread that began it), or give each thread its own handle for parallel reads in WAL\nSingle-header , Valgrind-clean\nCompatible"
+    }
+  ]
+}

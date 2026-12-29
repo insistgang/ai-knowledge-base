@@ -1,0 +1,667 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-06-27T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/simonlin1212/TradingAgents-astock",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "simonlin1212/TradingAgents-astock",
+        "url": "https://github.com/simonlin1212/TradingAgents-astock",
+        "summary": "A股多Agent投研框架 — 适配A股数据源(龙虎榜/游资/解禁等)，7位分析师基于A股规则的辩论决策，基于TradingAgents深度改造，适配大A。A-share multi-agent investment research framework — 7 AI analysts, bull/bear debate, risk assessment。",
+        "stars": 4284,
+        "language": "Python",
+        "topics": [
+          "a-share",
+          "ai-agent",
+          "china-stocks",
+          "claude",
+          "fintech",
+          "investment-research",
+          "langgraph",
+          "llm",
+          "multi-agent",
+          "python",
+          "quantitative-finance",
+          "trading-agents"
+        ],
+        "readme_excerpt": "简体中文 English\nTradingAgents-Astock\n基于\n全 Apache 2.0 开源 · pip install 即跑 · 零外部服务依赖\n⚠️ 本项目是 框架的工程实现与研究复现，面向研究与教学。\n不构成任何投资建议，也不提供任何投资服务。\n为什么做这个 Fork ·\n与上游对比 ·\n架构概览 ·\nAnalyst 角色 ·\n数据源 ·\n快速开始 ·\nWeb UI ·\n排错\n为什么做这个 Fork\n原版 TradingAgents 是一个出色的多 Agent 投研框架，但它针对美股设计：数据走 Yahoo Finance / Alpha Vantage，分析师不懂 A 股制度，辩论和决策完全面向美股市场。\n本 Fork 的目标 ：把 TradingAgents 的多 Agent 辩论架构真正落地到 A 股，不是简单翻译，而是从数据层、Agent 角色、交易规则三个维度做深度特化。\n核心改造\n维度 原版 本 Fork\n数据源 Yahoo Finance / Alpha Vantage mootdx + 东财 + 新浪 + 同花顺（全免费直连）\nAnalyst 角色 4 个（市场/情绪/新闻/基本面） 7 个 （+政策分析师/游资追踪/解禁监控）\n交易规则 美股（T+0、无涨跌停） A 股（T+1、涨跌停、最小手数、交易时段）\n输出语言 英文 中文报告（内部辩论保持英文以保证推理质量）\nAlpha 基准 SPY 沪深 300（CSI 300）\n与上游对比\n特性 原版 TradingAgents 本 Fork\n许可证 Apache 2.0 全 Apache 2.0\n部署依赖 pip install 开箱即用\nA 股数据 ❌ mootdx + 东财 + 新浪 + 同花顺（直连 HTTP）\nA 股特化角色 ❌ 政策/游资/解禁 3 个深度角色\nA 股交易约束 ❌ T+1/涨跌停/手数/ST 全覆盖\n架构概览\n双 LLM 设计 ：\nquick think llm ：所有 Analyst、Researcher、Trader、Risk Debater\ndeep think llm ：Research Manager 和 Portfolio Manager（需要综合全局信息做决策）\n7 个 Analyst 角色\n原版 4 角色（A 股适配）\n角色 职责 数据工具\n🏪 市场分析师 K 线形态、技术指标、量价分析 get stock data , get indicators\n💬 舆情分析师 社交媒体情绪、散户讨论热度 get news\n📰 新闻分析师 行业新闻、公告、宏观事件 get news , get global news\n📊 基本面分析师 财报三表、盈利能力、估值 get fundamentals , get balance sheet , get"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 simonlin1212/TradingAgents-astock，A股多Agent投研框架 — 适配A股数据源(龙虎榜/游资/解禁等)，7位分析师基于A股规则的辩论决策，基于Tradin",
+        "tech_highlights": [
+          "Python 项目, 4284 stars",
+          "标签: a-share, ai-agent, china-stocks"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(4284 stars)和标签(a-share, ai-agent, china-stocks)的启发式评分。",
+        "suggested_tags": [
+          "a-share",
+          "ai-agent",
+          "china-stocks",
+          "claude",
+          "fintech"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/Haozhe-Xing/agent_learning",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "Haozhe-Xing/agent_learning",
+        "url": "https://github.com/Haozhe-Xing/agent_learning",
+        "summary": "A systematic AI Agent development tutorial covering LLM agents, RAG, tool use, memory systems, multi-agent systems, LangChain, LangGraph, MCP, and agentic RL.｜从零开始学 AI Agent 开发 | 系统、全面、实战导向的 Agent 开发教程 | 每日自动追踪 arXiv 最新论文 | Learn AI Agent Development from Scratch",
+        "stars": 873,
+        "language": "HTML",
+        "topics": [
+          "agent-learning",
+          "agentic-workflow",
+          "ai-agent",
+          "ai-agent-tutorial",
+          "dspy",
+          "grpo",
+          "langchain",
+          "large-language-models",
+          "llm",
+          "mcp",
+          "memory-system",
+          "multi-agents",
+          "rag"
+        ],
+        "readme_excerpt": "Learn AI Agents from Scratch\nA visual, bilingual, and engineering-first textbook for building reliable LLM Agents.\nFrom Function Calling, memory, planning, RAG, and context engineering to Agentic RL, multi-agent systems, evaluation, security, and production deployment.\nTry the Function Calling demo · Step through a weather lookup and see how the result triggers an email reminder. Run an offline task\n中文说明 · Complete directory · Runnable reference agent · Contributing\nDecember 2026 picks Tool calling with two APIs · Approval and resume · How search agents improve · Multi-turn scoring\nEach chapter maintains its own reading list. Both editions link to the same papers. Some earlier entries in English use guided reading questions. Run python3 scripts/audit research.py to compare citations offline. Checking references does not reproduce the research.\nRun a task that survives a restart\nWith Git, Python 3 and a Bash shell, run this example from a fresh clone. It records a report locally in SQLite. Each command starts a new process. Python’s standard library handles the entire exercise, so you can run it offline after cloning without an API key.\nAt applied , the first run has saved the repor"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 Haozhe-Xing/agent_learning，A systematic AI Agent development tutorial covering LLM agen",
+        "tech_highlights": [
+          "HTML 项目, 873 stars",
+          "标签: agent-learning, agentic-workflow, ai-agent"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(873 stars)和标签(agent-learning, agentic-workflow, ai-agent)的启发式评分。",
+        "suggested_tags": [
+          "agent-learning",
+          "agentic-workflow",
+          "ai-agent",
+          "ai-agent-tutorial",
+          "dspy"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/0x4m4/hexstrike-ai",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "0x4m4/hexstrike-ai",
+        "url": "https://github.com/0x4m4/hexstrike-ai",
+        "summary": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+        "stars": 17100,
+        "language": "Python",
+        "topics": [
+          "0x4m4",
+          "ai",
+          "ai-agents",
+          "ai-cybersecurity",
+          "ai-hacking",
+          "ai-penetration-testing",
+          "ai-security-tool",
+          "artificial-intelligence",
+          "ctf-tools",
+          "generative-ai",
+          "hexstrike",
+          "kali-linux",
+          "kali-tools",
+          "llm",
+          "llm-integration",
+          "mcp",
+          "mcp-server",
+          "mcp-tools",
+          "pentesting",
+          "pentesting-tools"
+        ],
+        "readme_excerpt": "HexStrike AI MCP Agents v6.0\nAI-Powered MCP Cybersecurity Automation Platform\nAdvanced AI-powered penetration testing MCP framework with 150+ security tools and 12+ autonomous AI agents\nOwned & developed by OTT Cybersecurity LLC\n📋 What's New • 🏗️ Architecture • 🚀 Installation • 🛠️ Features • 🤖 AI Agents • 📡 API Reference\nFollow Our Social Accounts\n<a href=\"\n&nbsp;&nbsp;\n<a href=\"\nArchitecture Overview\nHexStrike AI MCP v6.0 features a multi-agent architecture with autonomous AI agents, intelligent decision-making, and vulnerability intelligence.\nHow It Works\n1. AI Agent Connection - Claude, GPT, or other MCP-compatible agents connect via FastMCP protocol\n2. Intelligent Analysis - Decision engine analyzes targets and selects optimal testing strategies\n3. Autonomous Execution - AI agents execute comprehensive security assessments\n4. Real-time Adaptation - System adapts based on results and discovered vulnerabilities\n5. Advanced Reporting - Visual output with vulnerability cards and risk analysis\nInstallation\nQuick Setup to Run the hexstrike MCPs Server\nInstallation and Setting Up Guide for various AI Clients:\nInstallation & Demo Video\nWatch the full installation and setup walkthrough"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 0x4m4/hexstrike-ai，HexStrike AI MCP Agents is an advanced MCP server that lets ",
+        "tech_highlights": [
+          "Python 项目, 17100 stars",
+          "标签: 0x4m4, ai, ai-agents"
+        ],
+        "relevance_score": 7,
+        "reason": "基于热度(17100 stars)和标签(0x4m4, ai, ai-agents)的启发式评分。",
+        "suggested_tags": [
+          "0x4m4",
+          "ai",
+          "ai-agents",
+          "ai-cybersecurity",
+          "ai-hacking"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/vearch/vearch",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "vearch/vearch",
+        "url": "https://github.com/vearch/vearch",
+        "summary": "Distributed vector search for AI-native applications",
+        "stars": 2333,
+        "language": "Python",
+        "topics": [
+          "ai-native",
+          "ai-native-database",
+          "cloud-native",
+          "document-retrieval",
+          "embeddings",
+          "hybrid-search",
+          "rag",
+          "retrieval-augmented-generation",
+          "vector-database",
+          "vector-search",
+          "vectors"
+        ],
+        "readme_excerpt": "<a href=\" <a href=\"\nOverview\nVearch is a cloud-native distributed vector database for efficient similarity search of embedding vectors in your AI applications.\nKey features\nHybrid search : Both vector search and scalar filtering.\nPerformance : Fast vector retrieval - search from millions of objects in milliseconds.\nScalability & Reliability : Replication and elastic scaling out.\nDocument\nRestful APIs\nTutorial 参考文档\nOpenAPIs\nAPI Documentation\nSDK\nSDK Description\nPython SDK Python client for Vearch\nGo SDK Go client for Vearch\nJava SDK Java client for Vearch\nRust SDK Rust client for Vearch\nUsage Cases\nUse Vearch as a Memory Backend\nVearch integrates with popular AI frameworks:\nFramework Integration\nLangchain Use Vearch as vector store in Langchain\nLlamaIndex Integrate with LlamaIndex for knowledge bases\nLangchaingo Go implementation of Langchain with Vearch support\nLangChain4j Java implementation with Vearch integration\nReal world Demos\nVisualSearch : Vearch can be leveraged to build a complete visual search system to index billions of images. The image retrieval plugin for object detection and feature extraction is also required.\nQuick start\nKubernetes Deployment\nDocker Compose Deploy"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 vearch/vearch，Distributed vector search for AI-native applications",
+        "tech_highlights": [
+          "Python 项目, 2333 stars",
+          "标签: ai-native, ai-native-database, cloud-native"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(2333 stars)和标签(ai-native, ai-native-database, cloud-native)的启发式评分。",
+        "suggested_tags": [
+          "ai-native",
+          "ai-native-database",
+          "cloud-native",
+          "document-retrieval",
+          "embeddings"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/magnitudedev/browser-agent",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "magnitudedev/browser-agent",
+        "url": "https://github.com/magnitudedev/browser-agent",
+        "summary": "Open-source, vision-first browser agent",
+        "stars": 4174,
+        "language": "TypeScript",
+        "topics": [
+          "ai",
+          "automation",
+          "browser",
+          "framework",
+          "javascipt",
+          "playwright",
+          "rpa",
+          "selenium",
+          "test",
+          "typescript"
+        ],
+        "readme_excerpt": "🚀 New: Magnitude is state-of-the-art, scoring 94% on WebVoyager!\nMagnitude uses vision AI to enable you to control your browser with natural language.\n🧭 Navigate - Sees and understands any interface to plan out actions\n🖱️ Interact - Executes precise actions using mouse and keyboard\n🔍 Extract - Intelligently extracts useful structured data\n✅ Verify - Built-in test runner with powerful visual assertions\nYou can use it to automate tasks on the web, integrate between apps without APIs, extract data, test your web apps, or as a building block for your own browser agents.\n↕️ Magnitude in action! ↕️\nGet started\nRunning your first browser automation\nThis will create a new project and walk you through the steps for setting up Magnitude. It will also create an example script that you can run right away!\nUsing the test runner\nTo install the test runner for use in an existing web app, please run:\nThis will create a basic tests directory tests/magnitude with:\nmagnitude.config.ts : Magnitude test configuration file\nexample.mag.ts : An example test file\nFor information on how to run tests and integrate into CI/CD see here.\n[!NOTE]\nMagnitude requires a large visually grounded model. We recommend C"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 magnitudedev/browser-agent，Open-source, vision-first browser agent",
+        "tech_highlights": [
+          "TypeScript 项目, 4174 stars",
+          "标签: ai, automation, browser"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(4174 stars)和标签(ai, automation, browser)的启发式评分。",
+        "suggested_tags": [
+          "ai",
+          "automation",
+          "browser",
+          "framework",
+          "javascipt"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/simonlin1212/TradingAgents-astock",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/Haozhe-Xing/agent_learning",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/0x4m4/hexstrike-ai",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/vearch/vearch",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/magnitudedev/browser-agent",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 5,
+        "passed_count": 0
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-06-27.json",
+    "knowledge/articles/2026-06-27-github-trending-simonlin1212-tradingagents-astock.json",
+    "knowledge/articles/2026-06-27-github-trending-haozhe-xing-agent-learning.json",
+    "knowledge/articles/2026-06-27-github-trending-0x4m4-hexstrike-ai.json",
+    "knowledge/articles/2026-06-27-github-trending-vearch-vearch.json",
+    "knowledge/articles/2026-06-27-github-trending-magnitudedev-browser-agent.json",
+    "knowledge/metrics/cost-2026-06-27.json"
+  ],
+  "flagged_at": "2026-12-28T17:04:10Z",
+  "iteration": 1,
+  "analyses_count": 5,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 simonlin1212/TradingAgents-astock，A股多Agent投研框架 — 适配A股数据源(龙虎榜/游资/解禁等)，7位分析师基于A股规则的辩论决策，基于Tradin",
+      "tech_highlights": [
+        "Python 项目, 4284 stars",
+        "标签: a-share, ai-agent, china-stocks"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(4284 stars)和标签(a-share, ai-agent, china-stocks)的启发式评分。",
+      "suggested_tags": [
+        "a-share",
+        "ai-agent",
+        "china-stocks",
+        "claude",
+        "fintech"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 Haozhe-Xing/agent_learning，A systematic AI Agent development tutorial covering LLM agen",
+      "tech_highlights": [
+        "HTML 项目, 873 stars",
+        "标签: agent-learning, agentic-workflow, ai-agent"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(873 stars)和标签(agent-learning, agentic-workflow, ai-agent)的启发式评分。",
+      "suggested_tags": [
+        "agent-learning",
+        "agentic-workflow",
+        "ai-agent",
+        "ai-agent-tutorial",
+        "dspy"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 0x4m4/hexstrike-ai，HexStrike AI MCP Agents is an advanced MCP server that lets ",
+      "tech_highlights": [
+        "Python 项目, 17100 stars",
+        "标签: 0x4m4, ai, ai-agents"
+      ],
+      "relevance_score": 7,
+      "reason": "基于热度(17100 stars)和标签(0x4m4, ai, ai-agents)的启发式评分。",
+      "suggested_tags": [
+        "0x4m4",
+        "ai",
+        "ai-agents",
+        "ai-cybersecurity",
+        "ai-hacking"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 vearch/vearch，Distributed vector search for AI-native applications",
+      "tech_highlights": [
+        "Python 项目, 2333 stars",
+        "标签: ai-native, ai-native-database, cloud-native"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(2333 stars)和标签(ai-native, ai-native-database, cloud-native)的启发式评分。",
+      "suggested_tags": [
+        "ai-native",
+        "ai-native-database",
+        "cloud-native",
+        "document-retrieval",
+        "embeddings"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 magnitudedev/browser-agent，Open-source, vision-first browser agent",
+      "tech_highlights": [
+        "TypeScript 项目, 4174 stars",
+        "标签: ai, automation, browser"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(4174 stars)和标签(ai, automation, browser)的启发式评分。",
+      "suggested_tags": [
+        "ai",
+        "automation",
+        "browser",
+        "framework",
+        "javascipt"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/simonlin1212/TradingAgents-astock",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/Haozhe-Xing/agent_learning",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/0x4m4/hexstrike-ai",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/vearch/vearch",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/magnitudedev/browser-agent",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 0,
+      "total_count": 5,
+      "passed_count": 0
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,32 @@
+{
+  "id": "github-20260512-qihoo360-tensornet",
+  "title": "Qihoo360/tensornet: TensorNet 是基于 TensorFlow 的分布式训练框架，面向广告推荐等大规模稀疏场景，通过分离 sparse",
+  "source": "github-trending",
+  "source_url": "https://github.com/Qihoo360/tensornet",
+  "collected_at": "2026-05-12T00:00:00Z",
+  "summary": "TensorNet 是基于 TensorFlow 的分布式训练框架，面向广告推荐等大规模稀疏场景，通过分离 sparse/dense 参数服务器、分布式哈希表分片和 batch 级 embedding 压缩，支持百亿级稀疏参数模型训练。",
+  "analysis": {
+    "tech_highlights": [
+      "sparse 与 dense 参数分别由独立参数服务器管理，每个 worker 内置 PS，无需单独管理 PS 节点",
+      "sparse 参数用分布式哈希表均匀分片，降低通信热点并减少开发者手工分片工作",
+      "dense 参数合并为分布式数组，pull/push 仅需一次网络请求，减少通信开销",
+      "将 embedding 矩阵压缩到 batch 内特征数量级别，显著降低高维稀疏场景的内存占用"
+    ],
+    "relevance_score": 7,
+    "reason": "针对大规模稀疏推荐模型训练的实际痛点给出系统级优化方案，对推荐系统与分布式训练开发者有直接参考价值；但项目基于较早期的 TensorFlow 架构，当前生态适配性和维护活跃度不确定，因此未给更高分。",
+    "risks": []
+  },
+  "tags": [
+    "tensorflow",
+    "distributed-training",
+    "recommendation-system",
+    "sparse-embedding",
+    "parameter-server",
+    "cpp"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "draft"
+}

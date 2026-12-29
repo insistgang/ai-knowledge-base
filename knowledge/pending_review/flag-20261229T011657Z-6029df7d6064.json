@@ -1,0 +1,886 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-11-05T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": 6.75,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/tkn-tub/ns3-gym",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 7,
+        "relevance": 6,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "relevance",
+          "note": "与 AI/LLM/Agent 主题关联有限，主要面向网络强化学习研究。"
+        },
+        {
+          "field": "technical_depth",
+          "note": "证据未提供算法或性能数据，技术深度仅限集成架构描述。"
+        }
+      ],
+      "overall_comment": "摘要准确描述 ns3-gym 的集成方式与通信机制；属网络仿真领域 RL 工具，与 LLM/Agent 关联较弱，技术细节限于安装与通信层。",
+      "raw": {
+        "name": "tkn-tub/ns3-gym",
+        "url": "https://github.com/tkn-tub/ns3-gym",
+        "summary": "ns3-gym - The Playground for Reinforcement Learning in Networking Research",
+        "stars": 700,
+        "language": "C++",
+        "topics": [
+          "gym-environment",
+          "ns3",
+          "openai-gym",
+          "reinforcement-learning",
+          "reinforcement-learning-environments"
+        ],
+        "readme_excerpt": "ns3-gym\n============\nOpenAI Gym is a toolkit for reinforcement learning (RL) widely used in research. The network simulator ns-3 is the de-facto standard for academic and industry studies in the areas of networking protocols and communication technologies. ns3-gym is a framework that integrates both OpenAI Gym and ns-3 in order to encourage usage of RL in networking research.\nInstallation\n============\nWe recommend using Linux (e.g. Ubuntu 22 or higher).\n1. Install all dependencies required by ns-3.\nCheck ns-3 requirements\n2. Install ZMQ, Protocol Buffers and pkg-config libs:\n3. Download and install ns3\n4. Clone ns3-gym repository into contrib directory and change the branch:\nCheck working with cmake\nIt is important to use the opengym as the name of the ns3-gym app directory.\n5. Configure and build ns-3 project:\nNote: Opengym Protocol Buffer messages (C++ and Python) are build during configure.\n6. Install ns3gym located in model/ns3gym (Python3 required)\nor\n7. (Optional) Install all libraries required by your agent (like tensorflow, keras, etc.).\n8. Run example:\n9. (Optional) Start ns-3 simulation script and Gym agent separately in two terminals (useful for debugging):\nExamples\n===="
+      },
+      "analysis": {
+        "summary": "ns3-gym 将 OpenAI Gym 与 ns-3 网络模拟器集成，为网络研究提供强化学习环境，支持 ZMQ 与 Protocol Buffers 通信。",
+        "tech_highlights": [
+          "集成 OpenAI Gym 与 ns-3，支持网络协议与通信技术的 RL 研究",
+          "通过 ZMQ 和 Protocol Buffers 实现模拟器与 Python 智能体通信",
+          "提供 Python3 的 ns3gym 包及示例，支持模拟器与智能体分终端运行调试"
+        ],
+        "relevance_score": 7,
+        "reason": "对网络领域强化学习研究有直接帮助，提供可复用的 Gym 环境与 ns-3 集成方案，但属于特定领域工具，影响范围有限。",
+        "suggested_tags": [
+          "ns3",
+          "openai-gym",
+          "reinforcement-learning",
+          "network-simulation",
+          "cpp"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "source": "github",
+      "source_index": 7,
+      "alignment_valid": true,
+      "weighted_total": 6.9,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/LastKnightCoder/tau",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 7,
+        "relevance": 6,
+        "originality": 6,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "AI 能力描述较笼统，未说明模型接入方式与工具调用细节"
+        },
+        {
+          "field": "relevance",
+          "note": "AI 仅为产品功能之一，核心仍是知识管理工具，AI 相关性偏弱"
+        }
+      ],
+      "overall_comment": "摘要覆盖 PKM 核心功能与本地优先特性，技术亮点有 README 支持；AI 部分描述较泛，与 LLM/Agent 的直接关联有限。",
+      "raw": {
+        "name": "LastKnightCoder/tau",
+        "url": "https://github.com/LastKnightCoder/tau",
+        "summary": "本地优先的个人知识工作台：所见即所得 Markdown、白板、数据库、知识地图与 AI | Local-first personal knowledge workspace with WYSIWYG Markdown, whiteboard, database, knowledge graph & AI",
+        "stars": 283,
+        "language": "TypeScript",
+        "topics": [
+          "ai",
+          "cross-platform",
+          "electron",
+          "knowledge-base",
+          "knowledge-graph",
+          "local-first",
+          "markdown",
+          "markdown-editor",
+          "mcp",
+          "note-taking",
+          "personal-knowledge-management",
+          "pkm",
+          "spaced-repetition",
+          "tauri",
+          "whiteboard",
+          "wysiwyg"
+        ],
+        "readme_excerpt": "<a href=\" href=\" href=\" href=\" href=\" href=\"\n为什么是 Tau\nTau 适合想把读到的、想到的东西攒成自己的知识，并且每天用它安排事情的人。读书划线、写卡片和文章、做闪卡复习、管待办和日程，内容之间可以互相引用。\n免费，不用注册 ：下载打开就能写，没有账号墙。\n数据在你手里 ：整份资料库保存在自己的电脑里，断网也能写作和复习，随时导出标准 Markdown。\n开箱即用，少折腾 ：写作、白板、数据库、闪卡、知识地图与 AI 原生一体，不必花大量时间拼凑插件。\n多端可用 ：支持 macOS（Apple 芯片 / Intel）、Windows、Android；电脑上已有的 Markdown 文件也能直接打开编辑，不必导入。\n核心体验\n所见即所得写作\n熟悉的 Markdown 语法，敲下去就是排好的样子，不分编辑和预览。斜杠菜单内置表格、代码块、公式、待办、图片、音视频等十几种块；写短的用卡片，写长的用文章，成体系的放进项目。\n无限白板\n思维导图、形状、箭头、画框随手摆，支持手绘笔触与多套配色，卡片和文章可以直接嵌进画布。排好画框顺序，一键进入演示，详情见白板。\n多视图数据库\n同一份数据，支持表格、看板、画廊、日历、时间轴、图表六种视图随时切换，筛选、排序、分组、公式与汇总各自保存；也支持「实时查询」把卡片、待办与日记自动汇总成表，详情见数据库与查询数据库。\n知识地图\n敲 [[ 就能连上写过的任何一条内容。卡片、文章和项目文档自动聚成主题，看得见谁连着谁，还能按时间回放整张知识地图如何一点点长出来。\n知识闭环：一个想法的一生\n一个想法从收进来到分享出去，不需要在五六个工具之间来回倒腾：\n阶段 做什么 对应能力与文档\n01 输入 在网页、PDF、电子书、视频字幕或微信读书里划线，自动记下出处 浏览器伴读 · PDF 标注 · 电子书 · 视频笔记 · 音频笔记\n02 消化 把多份资料放进同一个工作区，读不懂直接问 AI，生成大纲、导图与测验 Notebook\n03 输出 用自己的话沉淀为卡片、长文章或带目录结构的项目文档 卡片 · 文章 · 项目 · 创作模式\n04 复习 按遗忘规律用闪卡巩固记忆，借「漫步」把尘封的旧想法重新翻出来 闪卡卡组 · 漫步\n05 总览 在知识地图看清主题聚类、双向关联与 AI 洞见 知识地图 · 双向关联 · AI 洞见\n06 分享 单篇公开分享、勾选内容一键发布成静态博客，或邀请他人实时协作 公开分享 · 博客发布 · 实时协作\nAI：认识你写过的一切\n不是又一个孤立的聊天框。连接你自己的模型服务后（见接入模型与服务），AI 读得到你的卡片、文章与待办，能动手修改，也会提醒你哪里还没想清楚：\n小管家 ：说一句话，替你查资料、改笔记、排待办与日程，每一步工具调用都摆在眼前。\nAI 洞见 ：对照整"
+      },
+      "analysis": {
+        "summary": "Tau 是本地优先的个人知识工作台，集成所见即所得 Markdown、白板、多视图数据库、知识地图、闪卡复习与 AI，支持多端与标准 Markdown 导出。",
+        "tech_highlights": [
+          "本地优先架构，数据保存在本机，支持离线使用与标准 Markdown 导出",
+          "所见即所得 Markdown 编辑器，内置表格、代码块、公式、待办等块类型",
+          "多视图数据库，同一数据支持表格、看板、画廊、日历、时间轴、图表六种视图",
+          "知识地图与双向关联，支持 [[ 链接、主题聚类与时间回放",
+          "AI 可读取并修改卡片、文章与待办，支持工具调用与 MCP 相关主题",
+          "跨平台支持 macOS、Windows、Android，可打开已有 Markdown 文件"
+        ],
+        "relevance_score": 7,
+        "reason": "项目覆盖 PKM 核心场景，本地优先、多视图数据库、知识图谱与 AI 集成对开发者和知识管理用户有直接参考价值；但 README 摘录未提供性能、稳定性或开源协议等可核实细节，且同类产品较多，因此评为 7 分。",
+        "suggested_tags": [
+          "local-first",
+          "pkm",
+          "markdown-editor",
+          "knowledge-graph",
+          "ai",
+          "tauri",
+          "electron",
+          "mcp"
+        ],
+        "audience": [
+          "developer",
+          "researcher",
+          "knowledge-worker"
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "source": "github",
+      "source_index": 9,
+      "alignment_valid": true,
+      "weighted_total": 6.05,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/AstraZeneca/awesome-drug-discovery-knowledge-graphs",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 5,
+        "relevance": 5,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "证据未列出具体数据集或软件条目，技术细节有限"
+        },
+        {
+          "field": "relevance",
+          "note": "为知识图谱资源列表，未涉及 LLM/Agent 方法，相关性偏低"
+        }
+      ],
+      "overall_comment": "摘要准确说明这是资源清单及配套综述；证据仅含概述，缺少具体数据集条目与技术细节，且与 AI/LLM 关联有限。",
+      "raw": {
+        "name": "AstraZeneca/awesome-drug-discovery-knowledge-graphs",
+        "url": "https://github.com/AstraZeneca/awesome-drug-discovery-knowledge-graphs",
+        "summary": "A collection of research papers, datasets and software related to knowledge graphs for drug discovery. Accompanies the paper \"A review of biomedical datasets relating to drug discovery: a knowledge graph perspective\" (Briefings in Bioinformatics, 2022)",
+        "stars": 281,
+        "language": "unknown",
+        "topics": [
+          "awesome-list",
+          "drug-discovery",
+          "drug-discovery-knowledge-graph",
+          "knowledge-graph"
+        ],
+        "readme_excerpt": "Awesome Drug Discovery Knowledge Graphs\nA collection of datasets and associated research papers related to knowledge graphs suitable for use in drug discovery.\nOverview\nDrug discovery and development is a complex and costly process. Machine learning approaches are being investigated to help improve the effectiveness and speed of multiple stages of the drug discovery pipeline. Of these, those that use Knowledge Graphs (KG) have promise in many tasks, including drug repurposing, drug toxicity prediction and target gene-disease prioritisation. In a drug discovery KG, crucial elements including genes, diseases and drugs are represented as entities, whilst relationships between them indicate an interaction. However, to construct high-quality KGs, suitable data is required. In this review, we detail publicly available sources suitable for use in constructing drug discovery focused KGs. We aim to help guide machine learning and KG practitioners who are interested in applying new techniques to the drug discovery field, but who may be unfamiliar with the relevant data sources. The datasets are selected via strict criteria, categorised according to the primary type of information contained w"
+      },
+      "analysis": {
+        "summary": "AstraZeneca 维护的药物发现知识图谱资源清单，汇集相关数据集、论文与软件，配套发表于 Briefings in Bioinformatics (2022) 的综述。",
+        "tech_highlights": [
+          "按信息类型分类整理公开数据集，便于构建药物发现知识图谱",
+          "覆盖药物重定位、毒性预测、靶点-基因-疾病优先级等任务",
+          "配套同行评审综述论文，提供数据筛选标准与背景说明"
+        ],
+        "relevance_score": 6,
+        "reason": "属于精选资源列表而非代码库，对药物发现知识图谱方向的研究者和开发者有参考价值，但无直接可运行技术产出，短期工程价值有限。",
+        "suggested_tags": [
+          "knowledge-graph",
+          "drug-discovery",
+          "awesome-list",
+          "biomedical-data",
+          "datasets"
+        ],
+        "audience": [
+          "researcher",
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.75,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/facebookresearch/BenchMARL",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "“Meta 开源”在证据中未明确出现，仅仓库归属 facebookresearch，建议改为“Facebook Research 旗下”或删除归属表述。"
+            }
+          ],
+          "overall_comment": "摘要准确概括了 BenchMARL 的定位与核心组件，技术细节有 README 支撑；属于 MARL 领域专用基准工具，与通用 LLM/Agent 相关性中等。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 7.45,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/Glitch-Cat-Club/graph-memory-starter",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "“入门项目”为分析者推断，证据仅称 starter/demonstrate，可保留但宜标注为定位判断。"
+            },
+            {
+              "field": "formatting",
+              "note": "证据 topics 为空，建议标签属推断，需说明非来源元数据。"
+            }
+          ],
+          "overall_comment": "摘要与 README 一致，三表+递归查询、prompt hook、本地 bge 向量等细节具体；作为 AI 助手记忆 starter 有参考价值，但依赖 Claude Code 特定 hook，通用性受限。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 6.75,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/tkn-tub/ns3-gym",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 6,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "relevance",
+              "note": "与 AI/LLM/Agent 主题关联有限，主要面向网络强化学习研究。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "证据未提供算法或性能数据，技术深度仅限集成架构描述。"
+            }
+          ],
+          "overall_comment": "摘要准确描述 ns3-gym 的集成方式与通信机制；属网络仿真领域 RL 工具，与 LLM/Agent 关联较弱，技术细节限于安装与通信层。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 8.25,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/ThHanke/ontosphere",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 8,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "“完全客户端运行”与 README 一致，但“42 个工具”为 README 自述，未经独立验证。"
+            }
+          ],
+          "overall_comment": "摘要覆盖 RDF/OWL 推理、SHACL 校验、MCP 工具面与纯客户端架构，细节充分；推理后校验与 42 个 MCP 工具设计具特色，与 AI 代理集成相关性强。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.15,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/utilForever/RosettaStone",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 6,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "relevance",
+              "note": "游戏模拟器与 RL 训练，与 AI/LLM/Agent 主题关联较弱。"
+            },
+            {
+              "field": "summary",
+              "note": "“酒馆战棋”对应 README 的 Battlegrounds，属合理翻译，但证据未展开其建模细节。"
+            }
+          ],
+          "overall_comment": "摘要准确反映 C++23 模拟器、双语言接口与可选 LibTorch RL 训练；工程细节扎实，但领域狭窄，与 LLM/Agent 相关性有限。"
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": 7.95,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/UCSC-VLAA/MedReason",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "“高质量”与“SOTA”属项目自述，建议标注为据 README 声称"
+            },
+            {
+              "field": "formatting",
+              "note": "建议补充论文链接与数据/模型链接，便于受众定位"
+            }
+          ],
+          "overall_comment": "摘要准确概括了知识图谱驱动的医学推理数据集、规模与开源内容；技术细节有 README 支持，但 SOTA 声明为项目自述，未独立核实。"
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": 7.9,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/sail-sg/oat",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "可补充 Actor-Learner-Oracle 架构要点，使摘要更具辨识度"
+            },
+            {
+              "field": "formatting",
+              "note": "建议标注研究型框架定位与适用受众"
+            }
+          ],
+          "overall_comment": "准确描述 Oat 的在线对齐定位与分布式架构，算法覆盖与更新记录具体；生产成熟度未在证据中体现。"
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": 6.9,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/LastKnightCoder/tau",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 6,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "AI 能力描述较笼统，未说明模型接入方式与工具调用细节"
+            },
+            {
+              "field": "relevance",
+              "note": "AI 仅为产品功能之一，核心仍是知识管理工具，AI 相关性偏弱"
+            }
+          ],
+          "overall_comment": "摘要覆盖 PKM 核心功能与本地优先特性，技术亮点有 README 支持；AI 部分描述较泛，与 LLM/Agent 的直接关联有限。"
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": 7.9,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/citylearn-project/CityLearn",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 7,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "relevance",
+              "note": "主要面向能源系统强化学习，与 LLM/Agent 主题关联较弱"
+            }
+          ],
+          "overall_comment": "摘要准确完整，Gymnasium 环境、资产建模、基准与 KPI 均有证据支持；属垂直领域 RL 仿真环境，与 LLM/Agent 关联间接。"
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": 6.05,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/AstraZeneca/awesome-drug-discovery-knowledge-graphs",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 5,
+            "relevance": 5,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据未列出具体数据集或软件条目，技术细节有限"
+            },
+            {
+              "field": "relevance",
+              "note": "为知识图谱资源列表，未涉及 LLM/Agent 方法，相关性偏低"
+            }
+          ],
+          "overall_comment": "摘要准确说明这是资源清单及配套综述；证据仅含概述，缺少具体数据集条目与技术细节，且与 AI/LLM 关联有限。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 10,
+        "total_count": 10,
+        "passed_count": 7
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-11-05.json",
+    "knowledge/articles/2026-11-05-github-trending-facebookresearch-benchmarl.json",
+    "knowledge/articles/2026-11-05-github-trending-glitch-cat-club-graph-memory-starter.json",
+    "knowledge/articles/2026-11-05-github-trending-thhanke-ontosphere.json",
+    "knowledge/articles/2026-11-05-github-trending-utilforever-rosettastone.json",
+    "knowledge/articles/2026-11-05-github-trending-ucsc-vlaa-medreason.json",
+    "knowledge/articles/2026-11-05-github-trending-sail-sg-oat.json",
+    "knowledge/articles/2026-11-05-github-trending-citylearn-project-citylearn.json",
+    "knowledge/metrics/cost-2026-11-05.json"
+  ],
+  "flagged_at": "2026-12-29T01:16:57Z",
+  "iteration": 1,
+  "analyses_count": 3,
+  "analyses": [
+    {
+      "summary": "ns3-gym 将 OpenAI Gym 与 ns-3 网络模拟器集成，为网络研究提供强化学习环境，支持 ZMQ 与 Protocol Buffers 通信。",
+      "tech_highlights": [
+        "集成 OpenAI Gym 与 ns-3，支持网络协议与通信技术的 RL 研究",
+        "通过 ZMQ 和 Protocol Buffers 实现模拟器与 Python 智能体通信",
+        "提供 Python3 的 ns3gym 包及示例，支持模拟器与智能体分终端运行调试"
+      ],
+      "relevance_score": 7,
+      "reason": "对网络领域强化学习研究有直接帮助，提供可复用的 Gym 环境与 ns-3 集成方案，但属于特定领域工具，影响范围有限。",
+      "suggested_tags": [
+        "ns3",
+        "openai-gym",
+        "reinforcement-learning",
+        "network-simulation",
+        "cpp"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "Tau 是本地优先的个人知识工作台，集成所见即所得 Markdown、白板、多视图数据库、知识地图、闪卡复习与 AI，支持多端与标准 Markdown 导出。",
+      "tech_highlights": [
+        "本地优先架构，数据保存在本机，支持离线使用与标准 Markdown 导出",
+        "所见即所得 Markdown 编辑器，内置表格、代码块、公式、待办等块类型",
+        "多视图数据库，同一数据支持表格、看板、画廊、日历、时间轴、图表六种视图",
+        "知识地图与双向关联，支持 [[ 链接、主题聚类与时间回放",
+        "AI 可读取并修改卡片、文章与待办，支持工具调用与 MCP 相关主题",
+        "跨平台支持 macOS、Windows、Android，可打开已有 Markdown 文件"
+      ],
+      "relevance_score": 7,
+      "reason": "项目覆盖 PKM 核心场景，本地优先、多视图数据库、知识图谱与 AI 集成对开发者和知识管理用户有直接参考价值；但 README 摘录未提供性能、稳定性或开源协议等可核实细节，且同类产品较多，因此评为 7 分。",
+      "suggested_tags": [
+        "local-first",
+        "pkm",
+        "markdown-editor",
+        "knowledge-graph",
+        "ai",
+        "tauri",
+        "electron",
+        "mcp"
+      ],
+      "audience": [
+        "developer",
+        "researcher",
+        "knowledge-worker"
+      ]
+    },
+    {
+      "summary": "AstraZeneca 维护的药物发现知识图谱资源清单，汇集相关数据集、论文与软件，配套发表于 Briefings in Bioinformatics (2022) 的综述。",
+      "tech_highlights": [
+        "按信息类型分类整理公开数据集，便于构建药物发现知识图谱",
+        "覆盖药物重定位、毒性预测、靶点-基因-疾病优先级等任务",
+        "配套同行评审综述论文，提供数据筛选标准与背景说明"
+      ],
+      "relevance_score": 6,
+      "reason": "属于精选资源列表而非代码库，对药物发现知识图谱方向的研究者和开发者有参考价值，但无直接可运行技术产出，短期工程价值有限。",
+      "suggested_tags": [
+        "knowledge-graph",
+        "drug-discovery",
+        "awesome-list",
+        "biomedical-data",
+        "datasets"
+      ],
+      "audience": [
+        "researcher",
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.75,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/facebookresearch/BenchMARL",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "“Meta 开源”在证据中未明确出现，仅仓库归属 facebookresearch，建议改为“Facebook Research 旗下”或删除归属表述。"
+          }
+        ],
+        "overall_comment": "摘要准确概括了 BenchMARL 的定位与核心组件，技术细节有 README 支撑；属于 MARL 领域专用基准工具，与通用 LLM/Agent 相关性中等。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 7.45,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/Glitch-Cat-Club/graph-memory-starter",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "“入门项目”为分析者推断，证据仅称 starter/demonstrate，可保留但宜标注为定位判断。"
+          },
+          {
+            "field": "formatting",
+            "note": "证据 topics 为空，建议标签属推断，需说明非来源元数据。"
+          }
+        ],
+        "overall_comment": "摘要与 README 一致，三表+递归查询、prompt hook、本地 bge 向量等细节具体；作为 AI 助手记忆 starter 有参考价值，但依赖 Claude Code 特定 hook，通用性受限。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 6.75,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/tkn-tub/ns3-gym",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 6,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "relevance",
+            "note": "与 AI/LLM/Agent 主题关联有限，主要面向网络强化学习研究。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "证据未提供算法或性能数据，技术深度仅限集成架构描述。"
+          }
+        ],
+        "overall_comment": "摘要准确描述 ns3-gym 的集成方式与通信机制；属网络仿真领域 RL 工具，与 LLM/Agent 关联较弱，技术细节限于安装与通信层。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 8.25,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/ThHanke/ontosphere",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 8,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "“完全客户端运行”与 README 一致，但“42 个工具”为 README 自述，未经独立验证。"
+          }
+        ],
+        "overall_comment": "摘要覆盖 RDF/OWL 推理、SHACL 校验、MCP 工具面与纯客户端架构，细节充分；推理后校验与 42 个 MCP 工具设计具特色，与 AI 代理集成相关性强。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.15,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/utilForever/RosettaStone",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 6,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "relevance",
+            "note": "游戏模拟器与 RL 训练，与 AI/LLM/Agent 主题关联较弱。"
+          },
+          {
+            "field": "summary",
+            "note": "“酒馆战棋”对应 README 的 Battlegrounds，属合理翻译，但证据未展开其建模细节。"
+          }
+        ],
+        "overall_comment": "摘要准确反映 C++23 模拟器、双语言接口与可选 LibTorch RL 训练；工程细节扎实，但领域狭窄，与 LLM/Agent 相关性有限。"
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": 7.95,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/UCSC-VLAA/MedReason",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "“高质量”与“SOTA”属项目自述，建议标注为据 README 声称"
+          },
+          {
+            "field": "formatting",
+            "note": "建议补充论文链接与数据/模型链接，便于受众定位"
+          }
+        ],
+        "overall_comment": "摘要准确概括了知识图谱驱动的医学推理数据集、规模与开源内容；技术细节有 README 支持，但 SOTA 声明为项目自述，未独立核实。"
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": 7.9,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/sail-sg/oat",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "可补充 Actor-Learner-Oracle 架构要点，使摘要更具辨识度"
+          },
+          {
+            "field": "formatting",
+            "note": "建议标注研究型框架定位与适用受众"
+          }
+        ],
+        "overall_comment": "准确描述 Oat 的在线对齐定位与分布式架构，算法覆盖与更新记录具体；生产成熟度未在证据中体现。"
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": 6.9,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/LastKnightCoder/tau",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 6,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "AI 能力描述较笼统，未说明模型接入方式与工具调用细节"
+          },
+          {
+            "field": "relevance",
+            "note": "AI 仅为产品功能之一，核心仍是知识管理工具，AI 相关性偏弱"
+          }
+        ],
+        "overall_comment": "摘要覆盖 PKM 核心功能与本地优先特性，技术亮点有 README 支持；AI 部分描述较泛，与 LLM/Agent 的直接关联有限。"
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": 7.9,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/citylearn-project/CityLearn",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 7,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "relevance",
+            "note": "主要面向能源系统强化学习，与 LLM/Agent 主题关联较弱"
+          }
+        ],
+        "overall_comment": "摘要准确完整，Gymnasium 环境、资产建模、基准与 KPI 均有证据支持；属垂直领域 RL 仿真环境，与 LLM/Agent 关联间接。"
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": 6.05,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/AstraZeneca/awesome-drug-discovery-knowledge-graphs",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 5,
+          "relevance": 5,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据未列出具体数据集或软件条目，技术细节有限"
+          },
+          {
+            "field": "relevance",
+            "note": "为知识图谱资源列表，未涉及 LLM/Agent 方法，相关性偏低"
+          }
+        ],
+        "overall_comment": "摘要准确说明这是资源清单及配套综述；证据仅含概述，缺少具体数据集条目与技术细节，且与 AI/LLM 关联有限。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 10,
+      "total_count": 10,
+      "passed_count": 7
+    }
+  },
+  "errors": []
+}

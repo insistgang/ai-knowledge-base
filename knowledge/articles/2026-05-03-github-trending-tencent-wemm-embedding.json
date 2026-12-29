@@ -1,0 +1,31 @@
+{
+  "id": "github-20260503-tencent-wemm-embedding",
+  "title": "Tencent/WeMM-Embedding: 腾讯微信视觉团队开源的全模态嵌入模型家族，将文本、图像、文档、音频、视频映射到统一向量空间，覆盖 0.9B 至 35B-",
+  "source": "github-trending",
+  "source_url": "https://github.com/Tencent/WeMM-Embedding",
+  "collected_at": "2026-05-03T00:00:00Z",
+  "summary": "腾讯微信视觉团队开源的全模态嵌入模型家族，将文本、图像、文档、音频、视频映射到统一向量空间，覆盖 0.9B 至 35B-A3B 多种规模。",
+  "analysis": {
+    "tech_highlights": [
+      "全模态统一嵌入：支持文本、图像、视觉文档、音频、视频及音视频联合编码",
+      "基于 WeMM-Video 构建，原生编码视频及其音轨，支持跨模态交错输入",
+      "全系列支持 Matryoshka 嵌入，35B-A3B 为 MoE 架构，每 token 激活约 3B 参数",
+      "提供 0.9B/3B/5B/9B/35B-A3B 多档规模，便于按算力选型"
+    ],
+    "relevance_score": 8,
+    "reason": "面向多模态检索与理解的开源嵌入模型家族，规模覆盖广、支持音视频联合嵌入与 Matryoshka 截断，对多模态 RAG 与检索系统开发有直接帮助；但 README 摘录中基准数据与模型链接不完整，实际效果需自行验证。",
+    "risks": []
+  },
+  "tags": [
+    "multimodal-embedding",
+    "retrieval",
+    "video-audio",
+    "moe",
+    "matryoshka-embedding"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

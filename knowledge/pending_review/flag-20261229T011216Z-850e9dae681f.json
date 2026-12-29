@@ -1,0 +1,869 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-10-19T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": 4.25,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/raamonp/rl-gym-orchestrator",
+      "scores": {
+        "summary_quality": 6,
+        "technical_depth": 2,
+        "relevance": 6,
+        "originality": 2,
+        "formatting": 5
+      },
+      "issues": [
+        {
+          "field": "evidence",
+          "note": "README 摘录仅为比喻式宣传语，无架构、代码或实验结果可核实。"
+        },
+        {
+          "field": "summary",
+          "note": "项目名 rl-gym-orchestrator 与 README 中 ReasonForge 不一致，摘要未点明该疑点。"
+        }
+      ],
+      "overall_comment": "摘要如实指出 README 以营销比喻为主、缺乏可核实细节，判断审慎；但证据几乎无具体技术内容，仓库语言与项目描述不一致，参考价值有限。",
+      "raw": {
+        "name": "raamonp/rl-gym-orchestrator",
+        "url": "https://github.com/raamonp/rl-gym-orchestrator",
+        "summary": "Ultimate LLM Gym Trainer Guide 2026: Reinforcement Learning Fine-Tuning Framework",
+        "stars": 55,
+        "language": "HTML",
+        "topics": [
+          "ai",
+          "framework",
+          "gym",
+          "llm",
+          "trainer"
+        ],
+        "readme_excerpt": "🧠 ReasonForge — The Cognitive Gym for Language Models\nVersion 2.6.2 Release Year: 2026 MIT Licensed\n🌟 What Is ReasonForge?\nImagine a personal trainer who doesn't just count your reps but redesigns your entire muscle-fiber recruitment pattern. That's what ReasonForge does for large language models. Instead of merely pushing tokens through gradient updates, this framework creates adaptive reasoning circuits — environments where models practice complex problem-solving, receive structured feedback, and gradually reshape their internal decision-making pathways.\nThink of it as an Olympic training facility for neural networks. Your model doesn't just read textbooks; it enters simulated arenas, faces novel challenges, and learns to think under pressure .\n🏗️ Core Architecture — The Three-Phase Cognitive Loop\nPhase 1: Environment Synthesis (The Arena Builder)\nReasonForge constructs dynamic challenge ecosystems where each interaction is a unique puzzle. Unlike static datasets, these environments adapt to the model's current capability level — creating a progressive overload effect that pushes reasoning boundaries without causing collapse.\nPhase 2: Reward Shaping (The Coaching Layer)\nTradition"
+      },
+      "analysis": {
+        "summary": "名为 ReasonForge 的 LLM 强化学习微调框架，宣称通过自适应环境与奖励塑形训练推理能力；仓库语言为 HTML，README 多为营销式描述，缺乏可核实的技术细节。",
+        "tech_highlights": [
+          "宣称三阶段认知循环：环境合成、奖励塑形、推理训练",
+          "宣称环境可随模型能力自适应调整难度",
+          "MIT 许可，版本 2.6.2"
+        ],
+        "relevance_score": 3,
+        "reason": "README 摘录以比喻和宣传语为主，未提供可核实的架构、代码或实验结果；仓库语言为 HTML 且描述与项目名不一致，疑似营销或占位项目，短期参考价值有限。",
+        "suggested_tags": [
+          "llm",
+          "reinforcement-learning",
+          "fine-tuning",
+          "unverified"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "source": "github",
+      "source_index": 7,
+      "alignment_valid": true,
+      "weighted_total": 6.85,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/timothywarner-org/claude-architect",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 7,
+        "originality": 5,
+        "formatting": 8
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "证据以课程大纲和考试蓝图为主，缺少具体实现细节或生产模式代码说明。"
+        },
+        {
+          "field": "originality",
+          "note": "内容为认证培训材料，原创技术贡献有限。"
+        }
+      ],
+      "overall_comment": "覆盖 CCA-F 五大领域的培训与考试资料，结构清晰、受众明确；但偏考试准备，技术深度与原创性有限，且考试资格受限。",
+      "raw": {
+        "name": "timothywarner-org/claude-architect",
+        "url": "https://github.com/timothywarner-org/claude-architect",
+        "summary": "Study materials, code examples, and practice scenarios for Anthropic's Claude Certified Architect: Foundations (CCA-F) certification exam. Covers all five exam domains: agentic architecture, MCP integration, Claude Code workflows, prompt engineering, and context management.",
+        "stars": 106,
+        "language": "Jupyter Notebook",
+        "topics": [
+          "agent-sdk",
+          "agentic-ai",
+          "anthropic",
+          "certification",
+          "claude",
+          "claude-api",
+          "claude-code",
+          "exam-prep",
+          "mcp",
+          "model-context-protocol",
+          "prompt-engineering",
+          "study-guide"
+        ],
+        "readme_excerpt": "Claude Architect Foundations - O'Reilly Live Training\nContact: Website LinkedIn GitHub O'Reilly YouTube\nReference architectures, code examples, and practice scenarios for the Claude Architect role. This 4-hour O'Reilly Media live training is skills-first for Segments 1-3, then closes with a CCA-F certification capstone in Segment 4 (cert briefing + weighted practice questions). It teaches the production patterns that define a Claude Architect (agentic orchestration, tool design with MCP, Claude Code workflows, prompt engineering, context management) and gives you a runway to Anthropic's CCA-F exam.\nAnthropic's Claude Certified Architect: Foundations (CCA-F) exam is currently restricted to Anthropic partners. The five reference files in this repo map to the published 5-domain exam blueprint, and CERT-PROGRAM-BRIEFING.md walks through exam mechanics, prep stack, and a week-before punchlist.\nNew: EXAM-STUDY-PATH.md is the learner-facing bridge from this workshop's notebooks to CCA-F domains and scenario families. Read it after the course-at-a-glance table below if you are aiming at the exam.\nWhat is a Claude Architect?\nThe Claude Architect is an emerging job role focused on designing"
+      },
+      "analysis": {
+        "summary": "面向 Anthropic Claude 认证架构师（CCA-F）考试的学习资料与代码示例，覆盖智能体架构、MCP 集成、Claude Code 工作流、提示工程和上下文管理五大领域。",
+        "tech_highlights": [
+          "覆盖 CCA-F 考试全部五个领域的学习路径与参考架构",
+          "包含 MCP 集成、Claude Code 工作流和智能体编排的代码示例",
+          "提供 O'Reilly 直播培训材料与加权练习题",
+          "考试目前仅限 Anthropic 合作伙伴，资料以公开考试蓝图为基础"
+        ],
+        "relevance_score": 6,
+        "reason": "对准备 Claude 认证或学习 Claude 生产模式有直接帮助，但内容偏向培训与考试准备，非通用技术突破，且考试资格受限，短期实用价值有限。",
+        "suggested_tags": [
+          "claude",
+          "mcp",
+          "agentic-ai",
+          "certification",
+          "prompt-engineering"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "source": "github",
+      "source_index": 8,
+      "alignment_valid": true,
+      "weighted_total": 6.7,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/objectbox/objectbox-python",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 7,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "证据仅列出功能亮点，缺少向量索引实现、性能基准或架构细节。"
+        },
+        {
+          "field": "originality",
+          "note": "嵌入式向量数据库赛道已有多个同类项目，差异化有限。"
+        }
+      ],
+      "overall_comment": "嵌入式对象与向量数据库，面向端侧 AI 与离线优先场景，定位明确；但性能与 ACID 等说法来自项目自述，未独立验证，技术细节较少。",
+      "raw": {
+        "name": "objectbox/objectbox-python",
+        "url": "https://github.com/objectbox/objectbox-python",
+        "summary": "Superfast on-device object & vector database for Python",
+        "stars": 192,
+        "language": "Python",
+        "topics": [
+          "cross-platform",
+          "database",
+          "python"
+        ],
+        "readme_excerpt": "ObjectBox Python\n================\nObjectBox Python is a lightweight yet powerful on-device object and vector database.\nStore Python objects and vectors directly with an easy-to-use CRUD API while enjoying exceptional speed and efficiency.\nAnd because it's an embedded database, there's no setup required.\nIts advanced vector search empowers on-device AI applications including RAG, generative AI, and similarity searches.\nThe ObjectBox database delivers high-performance on commodity hardware - locally, on-device.\nOn top, as an offline-first solution, ObjectBox makes sure your app reliably works offline as well as online\n(via Sync).\nUpgrading from ObjectBox 4.x (or earlier) with pip? Uninstall objectbox first , then install the new version;\nan in-place pip install --upgrade objectbox breaks the installation. See Updating from 4.x.\nTable of Contents\nFeature Highlights\nCoding with AI agents\nCode Example (CRUD - Create, Read, Update, Delete)\nGetting Started\nHelp wanted\nFeedback\nLicense\nFeature Highlights\n🏁 On-device vector database - for AI apps that work any place.\\\n🏁 High performance - superfast response rates enabling real-time applications.\nFaster than any ORM.\\\n🪂 ACID compliant - Atom"
+      },
+      "analysis": {
+        "summary": "ObjectBox Python 是轻量级嵌入式对象与向量数据库，提供 CRUD API、向量检索和离线优先同步，面向端侧 AI 与实时应用。",
+        "tech_highlights": [
+          "嵌入式对象数据库，无需独立服务部署",
+          "内置向量搜索，支持 RAG、生成式 AI 和相似度检索",
+          "宣称 ACID 合规并支持离线优先与 Sync 同步",
+          "提供 Python CRUD API，强调高性能与跨平台"
+        ],
+        "relevance_score": 7,
+        "reason": "对需要在 Python 端侧实现本地存储和向量检索的开发者有直接帮助，但项目定位偏特定场景，且性能与 ACID 等说法来自项目自述，未独立验证。",
+        "suggested_tags": [
+          "python",
+          "embedded-database",
+          "vector-database",
+          "on-device-ai",
+          "offline-first"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 8.3,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/Sibyl-Labs/Sibyl-Memory",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及原生 Windows 不支持及激活/遥测等使用限制，摘要可更完整。"
+            }
+          ],
+          "overall_comment": "摘要准确概括了本地文件式记忆方案的核心特征，技术细节有 README 支撑，与 Agent 长期记忆高度相关；项目较新且存在联网激活与遥测，原创性中等。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 4.25,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/raamonp/rl-gym-orchestrator",
+          "scores": {
+            "summary_quality": 6,
+            "technical_depth": 2,
+            "relevance": 6,
+            "originality": 2,
+            "formatting": 5
+          },
+          "issues": [
+            {
+              "field": "evidence",
+              "note": "README 摘录仅为比喻式宣传语，无架构、代码或实验结果可核实。"
+            },
+            {
+              "field": "summary",
+              "note": "项目名 rl-gym-orchestrator 与 README 中 ReasonForge 不一致，摘要未点明该疑点。"
+            }
+          ],
+          "overall_comment": "摘要如实指出 README 以营销比喻为主、缺乏可核实细节，判断审慎；但证据几乎无具体技术内容，仓库语言与项目描述不一致，参考价值有限。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 7.65,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/cohen-liel/hivemind",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未说明项目成熟度与社区验证情况，摘要可补充证据边界。"
+            }
+          ],
+          "overall_comment": "摘要准确描述多智能体编排器定位，LangGraph DAG、并行角色、自愈重试等细节有 README 支撑，与 AI 编码 Agent 高度相关；实际产出质量无法从给定信息核实。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 7.2,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/7WaySecurity/ai_osint",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "evidence",
+              "note": "187,000+ Ollama 服务器等统计数字缺少来源说明，无法核实。"
+            },
+            {
+              "field": "summary",
+              "note": "未强调其为资源清单而非可执行框架，可能高估实用性。"
+            }
+          ],
+          "overall_comment": "摘要准确概括资源合集性质与覆盖范围，标签与受众清晰；但本质是查询与工具索引，技术深度受限于清单形式，统计数字未在摘录中给出出处。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.85,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/3DCF-Labs/doc2dataset",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及 Rust 核心与 Python/Node 绑定的一体化工作区形态，摘要略简。"
+            }
+          ],
+          "overall_comment": "摘要准确概括文档层与数据集生成管线，三 JSONL 结构、NumGuard 哈希、多框架导出等细节有 README 支撑；项目较新，效果需结合评测数据验证。"
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": 7.05,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/Mai-xiyu/Codex-Prompt",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据仅描述提示词原则与分层配合，未提供具体提示词内容或评测数据，技术细节有限。"
+            },
+            {
+              "field": "originality",
+              "note": "提示词工程实践较常见，特色主要来自安全/逆向工程视角与案例列表，创新性中等。"
+            }
+          ],
+          "overall_comment": "定位清晰，强调事实核验与安全研究视角，并列出真实项目案例；但核心是文本提示词，缺乏可量化评测，效果依赖模型与运行环境。"
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": 8.25,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/Astrmira/TriviumDB",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 9,
+            "relevance": 8,
+            "originality": 8,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要未提及当前为 0.9.6-beta.1 预发布版及迁移要求，成熟度信息缺失。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "“mission-critical、air-gapped 环境实战验证”等表述缺乏可核实证据，应谨慎对待。"
+            }
+          ],
+          "overall_comment": "三模融合嵌入式数据库，TQL 查询管线与内嵌图算法细节丰富，对 Agent 记忆与 RAG 有直接参考价值；但为 beta 预发布版，部分宣传表述缺乏可核实证据。"
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": 6.85,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/timothywarner-org/claude-architect",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 5,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据以课程大纲和考试蓝图为主，缺少具体实现细节或生产模式代码说明。"
+            },
+            {
+              "field": "originality",
+              "note": "内容为认证培训材料，原创技术贡献有限。"
+            }
+          ],
+          "overall_comment": "覆盖 CCA-F 五大领域的培训与考试资料，结构清晰、受众明确；但偏考试准备，技术深度与原创性有限，且考试资格受限。"
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": 6.7,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/objectbox/objectbox-python",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据仅列出功能亮点，缺少向量索引实现、性能基准或架构细节。"
+            },
+            {
+              "field": "originality",
+              "note": "嵌入式向量数据库赛道已有多个同类项目，差异化有限。"
+            }
+          ],
+          "overall_comment": "嵌入式对象与向量数据库，面向端侧 AI 与离线优先场景，定位明确；但性能与 ACID 等说法来自项目自述，未独立验证，技术细节较少。"
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": 7.45,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/8hjkkwikl8/ai-portfolio",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据列出功能与测试数量，但缺少具体实现方案与评测指标数值。"
+            },
+            {
+              "field": "originality",
+              "note": "项目主题常见，特色在于可复现与离线演示，创新性中等。"
+            }
+          ],
+          "overall_comment": "三个可离线运行的 AI 工程项目，覆盖 RAG、提示词评测与 NL2SQL 安全边界，强调可复现与测试；但定位为个人求职作品集，规模与创新性有限。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 10,
+        "total_count": 10,
+        "passed_count": 7
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-10-19.json",
+    "knowledge/articles/2026-10-19-github-trending-sibyl-labs-sibyl-memory.json",
+    "knowledge/articles/2026-10-19-github-trending-cohen-liel-hivemind.json",
+    "knowledge/articles/2026-10-19-github-trending-7waysecurity-ai-osint.json",
+    "knowledge/articles/2026-10-19-github-trending-3dcf-labs-doc2dataset.json",
+    "knowledge/articles/2026-10-19-github-trending-mai-xiyu-codex-prompt.json",
+    "knowledge/articles/2026-10-19-github-trending-astrmira-triviumdb.json",
+    "knowledge/articles/2026-10-19-github-trending-8hjkkwikl8-ai-portfolio.json",
+    "knowledge/metrics/cost-2026-10-19.json"
+  ],
+  "flagged_at": "2026-12-29T01:12:16Z",
+  "iteration": 1,
+  "analyses_count": 3,
+  "analyses": [
+    {
+      "summary": "名为 ReasonForge 的 LLM 强化学习微调框架，宣称通过自适应环境与奖励塑形训练推理能力；仓库语言为 HTML，README 多为营销式描述，缺乏可核实的技术细节。",
+      "tech_highlights": [
+        "宣称三阶段认知循环：环境合成、奖励塑形、推理训练",
+        "宣称环境可随模型能力自适应调整难度",
+        "MIT 许可，版本 2.6.2"
+      ],
+      "relevance_score": 3,
+      "reason": "README 摘录以比喻和宣传语为主，未提供可核实的架构、代码或实验结果；仓库语言为 HTML 且描述与项目名不一致，疑似营销或占位项目，短期参考价值有限。",
+      "suggested_tags": [
+        "llm",
+        "reinforcement-learning",
+        "fine-tuning",
+        "unverified"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "面向 Anthropic Claude 认证架构师（CCA-F）考试的学习资料与代码示例，覆盖智能体架构、MCP 集成、Claude Code 工作流、提示工程和上下文管理五大领域。",
+      "tech_highlights": [
+        "覆盖 CCA-F 考试全部五个领域的学习路径与参考架构",
+        "包含 MCP 集成、Claude Code 工作流和智能体编排的代码示例",
+        "提供 O'Reilly 直播培训材料与加权练习题",
+        "考试目前仅限 Anthropic 合作伙伴，资料以公开考试蓝图为基础"
+      ],
+      "relevance_score": 6,
+      "reason": "对准备 Claude 认证或学习 Claude 生产模式有直接帮助，但内容偏向培训与考试准备，非通用技术突破，且考试资格受限，短期实用价值有限。",
+      "suggested_tags": [
+        "claude",
+        "mcp",
+        "agentic-ai",
+        "certification",
+        "prompt-engineering"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "ObjectBox Python 是轻量级嵌入式对象与向量数据库，提供 CRUD API、向量检索和离线优先同步，面向端侧 AI 与实时应用。",
+      "tech_highlights": [
+        "嵌入式对象数据库，无需独立服务部署",
+        "内置向量搜索，支持 RAG、生成式 AI 和相似度检索",
+        "宣称 ACID 合规并支持离线优先与 Sync 同步",
+        "提供 Python CRUD API，强调高性能与跨平台"
+      ],
+      "relevance_score": 7,
+      "reason": "对需要在 Python 端侧实现本地存储和向量检索的开发者有直接帮助，但项目定位偏特定场景，且性能与 ACID 等说法来自项目自述，未独立验证。",
+      "suggested_tags": [
+        "python",
+        "embedded-database",
+        "vector-database",
+        "on-device-ai",
+        "offline-first"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 8.3,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/Sibyl-Labs/Sibyl-Memory",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及原生 Windows 不支持及激活/遥测等使用限制，摘要可更完整。"
+          }
+        ],
+        "overall_comment": "摘要准确概括了本地文件式记忆方案的核心特征，技术细节有 README 支撑，与 Agent 长期记忆高度相关；项目较新且存在联网激活与遥测，原创性中等。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 4.25,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/raamonp/rl-gym-orchestrator",
+        "scores": {
+          "summary_quality": 6,
+          "technical_depth": 2,
+          "relevance": 6,
+          "originality": 2,
+          "formatting": 5
+        },
+        "issues": [
+          {
+            "field": "evidence",
+            "note": "README 摘录仅为比喻式宣传语，无架构、代码或实验结果可核实。"
+          },
+          {
+            "field": "summary",
+            "note": "项目名 rl-gym-orchestrator 与 README 中 ReasonForge 不一致，摘要未点明该疑点。"
+          }
+        ],
+        "overall_comment": "摘要如实指出 README 以营销比喻为主、缺乏可核实细节，判断审慎；但证据几乎无具体技术内容，仓库语言与项目描述不一致，参考价值有限。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 7.65,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/cohen-liel/hivemind",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未说明项目成熟度与社区验证情况，摘要可补充证据边界。"
+          }
+        ],
+        "overall_comment": "摘要准确描述多智能体编排器定位，LangGraph DAG、并行角色、自愈重试等细节有 README 支撑，与 AI 编码 Agent 高度相关；实际产出质量无法从给定信息核实。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 7.2,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/7WaySecurity/ai_osint",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "evidence",
+            "note": "187,000+ Ollama 服务器等统计数字缺少来源说明，无法核实。"
+          },
+          {
+            "field": "summary",
+            "note": "未强调其为资源清单而非可执行框架，可能高估实用性。"
+          }
+        ],
+        "overall_comment": "摘要准确概括资源合集性质与覆盖范围，标签与受众清晰；但本质是查询与工具索引，技术深度受限于清单形式，统计数字未在摘录中给出出处。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.85,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/3DCF-Labs/doc2dataset",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及 Rust 核心与 Python/Node 绑定的一体化工作区形态，摘要略简。"
+          }
+        ],
+        "overall_comment": "摘要准确概括文档层与数据集生成管线，三 JSONL 结构、NumGuard 哈希、多框架导出等细节有 README 支撑；项目较新，效果需结合评测数据验证。"
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": 7.05,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/Mai-xiyu/Codex-Prompt",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据仅描述提示词原则与分层配合，未提供具体提示词内容或评测数据，技术细节有限。"
+          },
+          {
+            "field": "originality",
+            "note": "提示词工程实践较常见，特色主要来自安全/逆向工程视角与案例列表，创新性中等。"
+          }
+        ],
+        "overall_comment": "定位清晰，强调事实核验与安全研究视角，并列出真实项目案例；但核心是文本提示词，缺乏可量化评测，效果依赖模型与运行环境。"
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": 8.25,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/Astrmira/TriviumDB",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 9,
+          "relevance": 8,
+          "originality": 8,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要未提及当前为 0.9.6-beta.1 预发布版及迁移要求，成熟度信息缺失。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "“mission-critical、air-gapped 环境实战验证”等表述缺乏可核实证据，应谨慎对待。"
+          }
+        ],
+        "overall_comment": "三模融合嵌入式数据库，TQL 查询管线与内嵌图算法细节丰富，对 Agent 记忆与 RAG 有直接参考价值；但为 beta 预发布版，部分宣传表述缺乏可核实证据。"
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": 6.85,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/timothywarner-org/claude-architect",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 5,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据以课程大纲和考试蓝图为主，缺少具体实现细节或生产模式代码说明。"
+          },
+          {
+            "field": "originality",
+            "note": "内容为认证培训材料，原创技术贡献有限。"
+          }
+        ],
+        "overall_comment": "覆盖 CCA-F 五大领域的培训与考试资料，结构清晰、受众明确；但偏考试准备，技术深度与原创性有限，且考试资格受限。"
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": 6.7,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/objectbox/objectbox-python",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据仅列出功能亮点，缺少向量索引实现、性能基准或架构细节。"
+          },
+          {
+            "field": "originality",
+            "note": "嵌入式向量数据库赛道已有多个同类项目，差异化有限。"
+          }
+        ],
+        "overall_comment": "嵌入式对象与向量数据库，面向端侧 AI 与离线优先场景，定位明确；但性能与 ACID 等说法来自项目自述，未独立验证，技术细节较少。"
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": 7.45,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/8hjkkwikl8/ai-portfolio",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据列出功能与测试数量，但缺少具体实现方案与评测指标数值。"
+          },
+          {
+            "field": "originality",
+            "note": "项目主题常见，特色在于可复现与离线演示，创新性中等。"
+          }
+        ],
+        "overall_comment": "三个可离线运行的 AI 工程项目，覆盖 RAG、提示词评测与 NL2SQL 安全边界，强调可复现与测试；但定位为个人求职作品集，规模与创新性有限。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 10,
+      "total_count": 10,
+      "passed_count": 7
+    }
+  },
+  "errors": []
+}

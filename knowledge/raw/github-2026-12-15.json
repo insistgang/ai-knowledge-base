@@ -85,6 +85,86 @@
         "sub-agent"
       ],
       "readme_excerpt": "Dual-Brain\nEnglish 한국어 Release notes Ask a question\n목표와 평가 기준으로 시작하는 방법 · 한국어\nDual-Brain reviews designs, verifies implementations and runs experiments to improve a result. Right Brain looks for the cause of a problem across the system. Left Brain checks contracts, edge cases and measurements. The main agent implements the change and verifies the result.\nImprove a result with a goal and criteria\nGive the skill a goal and a way to judge the outcome. For example, use one of these requests in your project.\nThe agent measures a baseline, forms a hypothesis, implements a candidate and checks it against the same criteria. It uses failures to choose the next experiment and keeps the best verified result. A faster candidate with incorrect output loses. The improvement loop stops at a verified target, a limit, a blocker or when further experiments lack a credible payoff. You can specify a time or trial budget.\nFor GPT-6.3 Astra with Persistent , enable Persistent mode under Settings → General in the ChatGPT desktop app, select GPT-6.3 Astra and choose ∞ beside the reasoning slider. The skill uses the selected mode. Persistent can use significantly more tokens. See OpenAI's long-running work"
+    },
+    {
+      "name": "0324Lw/Deep-Reinforcement-Learning-Notes",
+      "url": "https://github.com/0324Lw/Deep-Reinforcement-Learning-Notes",
+      "summary": "这是我的深度强化学习的学习笔记与总结",
+      "stars": 114,
+      "language": "unknown",
+      "topics": [],
+      "readme_excerpt": "🚀 Deep-Reinforcement-Learning-Notes\n这是我的 深度强化学习（DRL） 学习笔记与总结。\n涵盖了从底层数学原理的严密推导，到主流深度强化学习算法的介绍。希望能为在强化学习苦海中挣扎的初学者们提供一份结构清晰的参考资料。\n📢 作者有话说 (Status & Updates)\n⚠️ 遗憾与新篇章：\n这份笔记原计划持续更新，但由于前段时间电脑意外格式化丢失了源数据，目前仓库内上传的 PDF 版本是紧急抢救回来的 不完整残卷 。因此，本笔记部分章节可能未完全收尾且存在错误，且 后续不再更新 ，还请各位读者海涵。\n💡 目前的探索方向：\n由于个人技术路线的演进，我现在已将精力全面转向 RL 模型硬件部署与边缘计算 领域，欢迎通过文末的邮箱与我交流探讨！\n📘 一、 强化学习的数学原理\n本部分笔记严格对齐并基于 西湖大学赵世钰老师 的精彩网课。赵老师的课程深入浅出、通俗易懂，十分推荐想彻底搞懂 RL 底层数学原理的同学同步学习。\n📺 课程链接 ：西湖大学赵世钰老师 - 强化学习的数学原理 (Bilibili)\n📝 章节大纲\nChapter 0 整体关系图\nChapter 1 强化学习的基本概念\n1.1 状态、动作、策略 1.2 奖励、回报、MDP\nChapter 2 贝尔曼方程\n2.1 回报的重要性 2.2 状态价值 2.3 贝尔曼方程推导 2.4 贝尔曼方程求解 2.5 动作价值\nChapter 3 贝尔曼最优公式\n3.1 策略改进 3.2 最优策略及公式推导 3.3 公式求解及最优性 3.4 最优策略性质\nChapter 4 值迭代与策略迭代\n4.1 值迭代算法 4.2 策略迭代算法 4.3 截断策略迭代算法\nChapter 5 蒙特卡洛方法 (Monte Carlo)\n5.1 蒙特卡洛引入 5.2 MC-basic 5.3 MC-basic用例 5.4 MC-exploring starts 5.5 MC-epsilon greedy及用例\nChapter 6 随机近似与随机梯度下降\n6.1 均值估计问题回顾 6.2 RM算法介绍 6.3 RM算法收敛性及应用 6.4 SGD算法介绍 6.5 SGD算法收敛性及应用 6.6 SGD算法有趣的性质 6.7 SGD算法对比\nChapter 7 时序差分方法 (Temporal Difference)\n7.1 时序差分引入 7.2 时序差分算法 7.3 时序差分算法收敛性 7.4 Sarsa 算法 7.5 Expected Sarsa 和 n-step Sarsa算法 7.6 Q-learning算法 7.7 Q-learning例子 7.8 TD算法的统一形式\nChapter 8 值函数近似\n8.1 曲线拟合 8.2 目标函数 8.3 优化算法 8.4 示例与分析 8.5 Sarsa和Q-"
+    },
+    {
+      "name": "ZJU-REAL/Agent-G2",
+      "url": "https://github.com/ZJU-REAL/Agent-G2",
+      "summary": "[EMNLP 2026 main] Agent-G2 : Gaussian Guidance for Agentic Reinforcement Learning",
+      "stars": 113,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Agent-G²\nG aussian G uidance for Agentic Reinforcement Learning\nZixuan Wang 1,2 , Yanrui Miao 1,3 , Zhengxi Lu 1 , Teng Pan 1,2 ,\nYiwen Qiu 1 , Hongxing Li 1 , Peng Qiu 2\nRuiqing Zhang 2 , Yongliang Shen 1&dagger;\n1 Zhejiang University &nbsp;&nbsp;&middot;&nbsp;&nbsp;\n2 Baidu Inc. &nbsp;&nbsp;&middot;&nbsp;&nbsp;\n3 Shandong University\nEqual contribution &nbsp;&nbsp;&middot;&nbsp;&nbsp;\n&dagger; Corresponding author\n🎉 News\n2026.08.23: We release our paper, code, and dataset.\n2026.08.21: Our paper has been accepted at EMNLP 2026 Main Conference 🎉🎉🎉!\n📝 Abstract\nHint-based reinforcement learning addresses reward sparsity in long-horizon agentic tasks by retaining a prefix of an expert trajectory before each rollout, letting the policy explore from a state closer to success. Its effectiveness hinges on the guidance depth: how much of the trajectory to keep. Existing methods treat this depth as a deterministic scalar. Scheduled approaches share one value across samples and ignore per-task heterogeneity, while per-sample probing estimates it separately at the cost of extra rollouts. We find that useful guidance occupies a band of depths whose informativeness profile is approximately Gauss"
+    },
+    {
+      "name": "sun254667/Awesome-Real2Sim2Real",
+      "url": "https://github.com/sun254667/Awesome-Real2Sim2Real",
+      "summary": "A curated collection of papers on Sim-to-Real, Real-to-Sim, and Real2Sim2Real transfer for robotics, reinforcement learning, and embodied AI.",
+      "stars": 112,
+      "language": "unknown",
+      "topics": [
+        "autonomous-driving",
+        "awesome",
+        "awesome-list",
+        "real-to-sim",
+        "real2sim",
+        "real2sim2real",
+        "sim-to-real",
+        "sim2real",
+        "vla",
+        "world-models"
+      ],
+      "readme_excerpt": "🎥 Awesome-Real2Sim2Real\nA curated collection of papers on Sim-to-Real , Real-to-Sim , and Real2Sim2Real transfer for robotics, reinforcement learning, and embodied AI.\nSim-to-real transfer addresses the critical challenge of deploying policies trained in simulation to real-world robots, while real-to-sim focuses on reconstructing high-fidelity simulation environments from real-world data. The emerging Real2Sim2Real paradigm closes the loop by using real-world data to build better simulators, which in turn enable more capable real-world policies. This repository tracks the rapid evolution of these interconnected fields from 2024 to 2026.\n✅ Inclusion Criteria\nPrioritize high-quality works from top conferences and journals such as CVPR / ICCV / ICLR / NeurIPS / ICML / IROS / ICRA / IEEE RA-L\nCover core directions: Reinforcement Learning-based Sim2Real, Zero-Shot Sim2Real, Domain Randomization & Adaptation, Foundation Model-enhanced Sim2Real, Real2Sim from Video, Real2Sim for Manipulation, Real2Sim2Real closed-loop systems, and Benchmarks & Simulators\n📑 Table of Contents\n1. 📚 Surveys & Overviews\n2. 🤖 Sim-to-Real Transfer\n2.1 Reinforcement Learning-based Sim2Real\n2.2 Zero-Shot Sim2Real"
+    },
+    {
+      "name": "aalmuzairee/squint",
+      "url": "https://github.com/aalmuzairee/squint",
+      "summary": " Squint: Fast Visual Reinforcement Learning for Sim-to-Real Robotics [PyTorch, SO-101 Robot Arm, ManiSkill3, Sim-to-Real] ",
+      "stars": 111,
+      "language": "Python",
+      "topics": [
+        "lerobot",
+        "maniskill",
+        "pytorch",
+        "reinforcement-learning",
+        "robotics",
+        "sim-to-real",
+        "so-101",
+        "so101",
+        "visual-reinforcement-learning"
+      ],
+      "readme_excerpt": "Squint\nFast Visual Reinforcement Learning for Sim-to-Real Robotics\nSquint is a visual Soft Actor Critic method, that through careful image preprocessing, architectural design choices, and hyperparameter selection, is able to leverage parallel environments and experience reuse effectively, achieving faster wall-clock training time than both prior visual off-policy and on-policy methods, and solving visual tasks in minutes .\nPytorch Implementation for [[Squint: Fast Visual Reinforcement Learning for Sim-to-Real Robotics]]( by\nAbdulaziz Almuzairee and Henrik I. Christensen (UC San Diego)\n[[Website]]( [[Paper]](\nIf you use this code in your research, kindly cite:\n📰 Updates\n2026-10-17 : Moved to mani-skill==3.0.1 and merged deployment and Place task fixes (#9, #10, #11).\n2026-10-16 : Tagged v1.0-paper to reproduce the paper's results.\n📋 Requirements\nGPU : NVIDIA RTX 3080 or better (At least 10GB GPU RAM)\nRobot : SO-101 robot arm and wrist camera (Our robot and wrist camera are from WowRobo)\n🛠️ Installation\nCreate Conda Environment\n🎮 Simulation Training\nBasic Training\nTrain an agent on the LiftCube task:\nTraining with Weights & Biases Logging\nWe use wandb (weights and biases) for logging"
+    },
+    {
+      "name": "druce/rl",
+      "url": "https://github.com/druce/rl",
+      "summary": "Deep Reinforcement Learning For Trading",
+      "stars": 110,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "algorithmic-trading",
+        "deep-learning",
+        "deep-q-network",
+        "jupyter-notebook",
+        "keras",
+        "keras-tensorflow",
+        "machine-learning",
+        "python",
+        "quantitative-finance",
+        "quantitative-trading",
+        "reinforcement-learning",
+        "rllib",
+        "trading"
+      ],
+      "readme_excerpt": "Notebooks and code for Alpha Architect post on reinforcement learning.\nTic-Tac-Toe.ipynb - Table-based reinforcement learning to play Tic-Tac-Toe, and analogous if pointless deep learning algo\nCart-Pole.ipynb - Building deep reinforcement learning algos from scratch with Keras for OpenAI environments like Cartpole and LunarLander.\nDQN\nPolicy Gradient (REINFORCE)\nREINFORCE with baseline\nRun CartPole.ipynb, Run LunarLander.ipynb - only run saved good models, don't train\nRay tune.ipynb - Similar but with state of the art RL from UC Berkeley Ray project\nTrading with RL.ipynb - Algos to trade fake market data, inspired by Gordon Ritter paper Machine Learning for Trading. This should run in Google Colab.\nTypical installation procedure:\nInstall Anaconda python data science distribution\nMake an environment like\nor if you have Nvidia GPU\nThis should install requirements like working Nvidia drivers\nUpgrade TensorFlow to latest version with\nInstall additional requirements as necessary - requirements.txt has python modules installed at time of testing.\nTensorFlow Docker install may also be a good way to start but has not been tested.\nRun notebooks using"
     }
   ]
 }

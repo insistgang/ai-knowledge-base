@@ -1,0 +1,648 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-06-25T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/NVIDIA/SkillEvaluator",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "NVIDIA/SkillEvaluator",
+        "url": "https://github.com/NVIDIA/SkillEvaluator",
+        "summary": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+        "stars": 5188,
+        "language": "Python",
+        "topics": [
+          "agent-evaluation",
+          "agent-plugins",
+          "agent-security",
+          "agent-skills",
+          "agentic-ai",
+          "ai-agents",
+          "benchmark",
+          "ci-templates",
+          "claude-code",
+          "codex",
+          "evaluation",
+          "github-actions",
+          "harbor-framework",
+          "harness",
+          "plugin",
+          "plugin-evaluation",
+          "security-scanner",
+          "skill-evaluation",
+          "skill-evaluator",
+          "skills"
+        ],
+        "readme_excerpt": "Evaluate and improve AI agent skills and plugins: quality, security, overlap, compatibility, and real impact across agents\n📺 Livestream: Ask the Experts: Evaluating Agent Skills\nSkillEvaluator checks AI agent skills and plugins, and measures a skill's effect\non task results: start with quality checks, then compare runs with and without a skill.\nThe CI template\nautomates skill quality and security checks before merge without maintaining evaluation code.\nAgent skills are folders of instructions and supporting files defined by the\nAgent Skills specification. SkillEvaluator is part of\nthe NVIDIA Verified Skills pipeline.\nSkill Validator Demo\nWatch on GitHub.\nGet started\nInstall the CLI in a Python 3.12–3.14 environment:\nOr use uv\nFor uv setup or direct GitHub source installation, see\nInstallation.\nThen check skills from your terminal, CI, or agent:\nRun checks backed by 500+ static rules and detection patterns , without an\nLLM key. Complete scanner setup\nfor full coverage:\nRun all three tiers\nAfter all-tier setup with NVIDIA Build,\nremove --tiers 1 to add deduplication and live agent evaluation to measure\nskill lift:\nCheck every skill change. Run in your GitHub repo to open a setup PR:"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 NVIDIA/SkillEvaluator，Multi-tier framework for evaluating AI agent skills and plug",
+        "tech_highlights": [
+          "Python 项目, 5188 stars",
+          "标签: agent-evaluation, agent-plugins, agent-security"
+        ],
+        "relevance_score": 7,
+        "reason": "基于热度(5188 stars)和标签(agent-evaluation, agent-plugins, agent-security)的启发式评分。",
+        "suggested_tags": [
+          "agent-evaluation",
+          "agent-plugins",
+          "agent-security",
+          "agent-skills",
+          "agentic-ai"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/docker/compose-for-agents",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "docker/compose-for-agents",
+        "url": "https://github.com/docker/compose-for-agents",
+        "summary": "Build and run AI agents using Docker Compose. A collection of ready-to-use examples for orchestrating open-source LLMs, tools, and agent runtimes.",
+        "stars": 1083,
+        "language": "TypeScript",
+        "topics": [
+          "agentic-workflows",
+          "ai-agents",
+          "docker",
+          "docker-compose",
+          "examples",
+          "large-language-models",
+          "llama-cpp",
+          "openai-gym",
+          "self-hosted"
+        ],
+        "readme_excerpt": "Compose for Agents Demos\nPrerequisites\n[Docker Desktop] 4.43.0+ or [Docker Engine] installed.\nA laptop or workstation with a GPU (e.g., a MacBook) for running open models locally. If you\ndon't have a GPU, you can alternatively use [Docker Offload] .\nIf you're using [Docker Engine] on Linux or [Docker Desktop] on Windows, ensure that the\n[Docker Model Runner requirements] are met (specifically that GPU\nsupport is enabled) and the necessary drivers are installed.\nIf you're using Docker Engine on Linux, ensure you have [Docker Compose] 2.38.1 or later installed.\nFor certificate trust updates and rebuilding existing images, see\nRefreshing example certificate trust.\nDemos\nEach of these demos is self-contained and can be run either locally or using a cloud context. They\nare all configured using two steps.\n1. change directory to the root of the demo project\n2. create a .mcp.env file from the mcp.env.example file (if it exists, otherwise the demo\ndoesn't need any secrets) and supply the required MCP tokens\n3. run docker compose up --build\nUsing OpenAI models\nThe demos support using OpenAI models instead of running models locally with Docker Model Runner. To use OpenAI:\n1. Create a secret.o"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 docker/compose-for-agents，Build and run AI agents using Docker Compose. A collection o",
+        "tech_highlights": [
+          "TypeScript 项目, 1083 stars",
+          "标签: agentic-workflows, ai-agents, docker"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(1083 stars)和标签(agentic-workflows, ai-agents, docker)的启发式评分。",
+        "suggested_tags": [
+          "agentic-workflows",
+          "ai-agents",
+          "docker",
+          "docker-compose",
+          "examples"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/ory/hydra",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "ory/hydra",
+        "url": "https://github.com/ory/hydra",
+        "summary": "Internet-scale OpenID Certified™ OpenID Connect and OAuth2.1 provider that integrates with your user management through headless APIs. Solve OIDC/OAuth2 user cases over night. Consume as a service on Ory Network or self-host. Trusted by OpenAI and many others for scale and security. Written in Go.",
+        "stars": 17741,
+        "language": "Go",
+        "topics": [
+          "authorization",
+          "cloud",
+          "docker",
+          "federation",
+          "hydra",
+          "identity",
+          "mcp",
+          "oauth",
+          "oauth-provider",
+          "oauth2",
+          "oauth2-provider",
+          "oauth2-server",
+          "oidc",
+          "openid",
+          "openid-connect",
+          "openid-connect-provider",
+          "openid-provider",
+          "security",
+          "server",
+          "sso"
+        ],
+        "readme_excerpt": "<a href=\" ·\n<a href=\" ·\n<a href=\" ·\n<a href=\" ·\n·\n<a href=\"\nOry Hydra is a hardened, OpenID Certified OAuth 2.0 Server and OpenID Connect\nProvider optimized for low-latency, high throughput, and low resource\nconsumption. It connects to your existing identity provider through a login and\nconsent app, giving you absolute control over the user interface and experience.\nWhat is Ory Hydra?\nWhy Ory Hydra\nOAuth2 and OpenID Connect: Open Standards\nOpenID Connect Certified\nDeployment options\nUse Ory Hydra on the Ory Network\nSelf-host Ory Hydra\nQuickstart\nWho is using Ory Hydra\nEcosystem\nOry Kratos: Identity and User Infrastructure and Management\nOry Hydra: OAuth2 & OpenID Connect Server\nOry Oathkeeper: Identity & Access Proxy\nOry Keto: Access Control Policies as a Server\nDocumentation\nDeveloping Ory Hydra\nSecurity\nDisclosing vulnerabilities\nTelemetry\nLibraries and third-party projects\nWhat is Ory Hydra?\nOry Hydra is a server implementation of the OAuth 2.0 authorization framework\nand the OpenID Connect Core 1.0. It follows\ncloud architecture best practices\nand focuses on:\nOAuth 2.0 and OpenID Connect flows\nToken issuance and validation\nClient management\nConsent and login flow orchestration"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 ory/hydra，Internet-scale OpenID Certified™ OpenID Connect and OAuth2.1",
+        "tech_highlights": [
+          "Go 项目, 17741 stars",
+          "标签: authorization, cloud, docker"
+        ],
+        "relevance_score": 7,
+        "reason": "基于热度(17741 stars)和标签(authorization, cloud, docker)的启发式评分。",
+        "suggested_tags": [
+          "authorization",
+          "cloud",
+          "docker",
+          "federation",
+          "hydra"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/cohere-ai/cohere-toolkit",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "cohere-ai/cohere-toolkit",
+        "url": "https://github.com/cohere-ai/cohere-toolkit",
+        "summary": "Cohere Toolkit is a collection of prebuilt components enabling users to quickly build and deploy RAG applications.",
+        "stars": 3165,
+        "language": "TypeScript",
+        "topics": [],
+        "readme_excerpt": "Cohere Toolkit\nToolkit is a deployable all-in-one RAG application that enables users to quickly build their LLM-based product.\nTry Toolkit\nAbout Toolkit\nToolkit Setup\nTroubleshooting\nHow to guides\nHow to set up command model providers\nHow to add tools\nHow to add auth to your tools\nHow to setup Google Drive\nHow to setup Gmail\nHow to setup Slack Tool\nHow to setup Github Tool\nHow to setup Sharepoint\nHow to setup Google Text-to-Speech\nHow to add authentication\nHow to deploy toolkit services\nHow to debug dockerized Toolkit API with VSCode/PyCharm\nHow to set up Github Actions for automated DB migrations\nHow to customize the theme\nHow to contribute\nTry Cohere's Command Showcase\nTry Now:\nThere are two main ways for quickly running Toolkit: local and cloud. See the specific instructions given below.\nLocal\nYou will need to have Docker, Docker-compose >= 2.22, and Poetry installed. Go here for a more detailed setup.\nNote: to include community tools when building locally, set the INSTALL COMMUNITY DEPS build arg in the docker-compose.yml to true .\nBoth options will serve the frontend at\nUsing make\nUse the provided Makefile to simplify and automate your development workflow with Cohere Toolkit,"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 cohere-ai/cohere-toolkit，Cohere Toolkit is a collection of prebuilt components enabli",
+        "tech_highlights": [
+          "TypeScript 项目, 3165 stars"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(3165 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/darrenhinde/OpenAgentsControl",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "darrenhinde/OpenAgentsControl",
+        "url": "https://github.com/darrenhinde/OpenAgentsControl",
+        "summary": "AI agent framework for plan-first development workflows with approval-based execution. Multi-language support (TypeScript, Python, Go, Rust) with automatic testing, code review, and validation built for OpenCode",
+        "stars": 5010,
+        "language": "TypeScript",
+        "topics": [
+          "ai-agents",
+          "ai-agents-framework",
+          "ai-t",
+          "automation",
+          "code-generation",
+          "code-validation",
+          "developer-tools",
+          "opencode",
+          "prompt-engineering"
+        ],
+        "readme_excerpt": "[!IMPORTANT]\nA full sweep of changes is coming soon. Expect a new system. This version of OAC targets OpenCode v1 ; the upcoming release will replace much of what is here.\nOpenAgents Control (OAC)\nControl your AI patterns. Get repeatable results.\nAI agents that learn YOUR coding patterns and generate matching code every time.\n🎯 Pattern Control - Define your patterns once, AI uses them forever\n✋ Approval Gates - Review and approve before execution\n🔁 Repeatable Results - Same patterns = Same quality code\n📝 Editable Agents - Full control over AI behavior\n👥 Team-Ready - Everyone uses the same patterns\nMulti-language: TypeScript • Python • Go • Rust • C# • Any language\nModel Agnostic: Claude • GPT • Gemini • MiniMax • Local models\n🚀 Quick Start • 💻 Show Me Code • 🗺️ Roadmap • 💬 Community\nBuilt on OpenCode - An open-source AI coding framework. OAC extends OpenCode with specialized agents, context management, and team workflows.\nThe Problem\nMost AI agents are like hiring a developer who doesn't know your codebase. They write generic code. You spend hours rewriting, refactoring, and fixing inconsistencies. Tokens burned. Time wasted. No actual work done.\nExample:\nThe Solution\nOpenAgentsCon"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 darrenhinde/OpenAgentsControl，AI agent framework for plan-first development workflows with",
+        "tech_highlights": [
+          "TypeScript 项目, 5010 stars",
+          "标签: ai-agents, ai-agents-framework, ai-t"
+        ],
+        "relevance_score": 7,
+        "reason": "基于热度(5010 stars)和标签(ai-agents, ai-agents-framework, ai-t)的启发式评分。",
+        "suggested_tags": [
+          "ai-agents",
+          "ai-agents-framework",
+          "ai-t",
+          "automation",
+          "code-generation"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/NVIDIA/SkillEvaluator",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/docker/compose-for-agents",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/ory/hydra",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/cohere-ai/cohere-toolkit",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/darrenhinde/OpenAgentsControl",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 5,
+        "passed_count": 0
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-06-25.json",
+    "knowledge/articles/2026-06-25-github-trending-nvidia-skillevaluator.json",
+    "knowledge/articles/2026-06-25-github-trending-docker-compose-for-agents.json",
+    "knowledge/articles/2026-06-25-github-trending-ory-hydra.json",
+    "knowledge/articles/2026-06-25-github-trending-cohere-ai-cohere-toolkit.json",
+    "knowledge/articles/2026-06-25-github-trending-darrenhinde-openagentscontrol.json",
+    "knowledge/metrics/cost-2026-06-25.json"
+  ],
+  "flagged_at": "2026-12-28T17:04:06Z",
+  "iteration": 1,
+  "analyses_count": 5,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 NVIDIA/SkillEvaluator，Multi-tier framework for evaluating AI agent skills and plug",
+      "tech_highlights": [
+        "Python 项目, 5188 stars",
+        "标签: agent-evaluation, agent-plugins, agent-security"
+      ],
+      "relevance_score": 7,
+      "reason": "基于热度(5188 stars)和标签(agent-evaluation, agent-plugins, agent-security)的启发式评分。",
+      "suggested_tags": [
+        "agent-evaluation",
+        "agent-plugins",
+        "agent-security",
+        "agent-skills",
+        "agentic-ai"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 docker/compose-for-agents，Build and run AI agents using Docker Compose. A collection o",
+      "tech_highlights": [
+        "TypeScript 项目, 1083 stars",
+        "标签: agentic-workflows, ai-agents, docker"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(1083 stars)和标签(agentic-workflows, ai-agents, docker)的启发式评分。",
+      "suggested_tags": [
+        "agentic-workflows",
+        "ai-agents",
+        "docker",
+        "docker-compose",
+        "examples"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 ory/hydra，Internet-scale OpenID Certified™ OpenID Connect and OAuth2.1",
+      "tech_highlights": [
+        "Go 项目, 17741 stars",
+        "标签: authorization, cloud, docker"
+      ],
+      "relevance_score": 7,
+      "reason": "基于热度(17741 stars)和标签(authorization, cloud, docker)的启发式评分。",
+      "suggested_tags": [
+        "authorization",
+        "cloud",
+        "docker",
+        "federation",
+        "hydra"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 cohere-ai/cohere-toolkit，Cohere Toolkit is a collection of prebuilt components enabli",
+      "tech_highlights": [
+        "TypeScript 项目, 3165 stars"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(3165 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 darrenhinde/OpenAgentsControl，AI agent framework for plan-first development workflows with",
+      "tech_highlights": [
+        "TypeScript 项目, 5010 stars",
+        "标签: ai-agents, ai-agents-framework, ai-t"
+      ],
+      "relevance_score": 7,
+      "reason": "基于热度(5010 stars)和标签(ai-agents, ai-agents-framework, ai-t)的启发式评分。",
+      "suggested_tags": [
+        "ai-agents",
+        "ai-agents-framework",
+        "ai-t",
+        "automation",
+        "code-generation"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/NVIDIA/SkillEvaluator",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/docker/compose-for-agents",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/ory/hydra",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/cohere-ai/cohere-toolkit",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/darrenhinde/OpenAgentsControl",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 0,
+      "total_count": 5,
+      "passed_count": 0
+    }
+  },
+  "errors": []
+}

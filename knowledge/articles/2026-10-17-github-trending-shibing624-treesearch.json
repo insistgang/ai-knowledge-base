@@ -1,0 +1,32 @@
+{
+  "id": "github-20261017-shibing624-treesearch",
+  "title": "shibing624/TreeSearch: TreeSearch 是基于 SQLite FTS5 的结构感知文档检索库，无需 embedding 和分块，支持 Ma",
+  "source": "github-trending",
+  "source_url": "https://github.com/shibing624/TreeSearch",
+  "collected_at": "2026-10-17T00:00:00Z",
+  "summary": "TreeSearch 是基于 SQLite FTS5 的结构感知文档检索库，无需 embedding 和分块，支持 Markdown、代码、HTML、JSON、PDF 等多种格式的毫秒级检索。",
+  "analysis": {
+    "tech_highlights": [
+      "基于 SQLite FTS5 的关键词匹配，无需向量 embedding 与文档切分",
+      "保留文档树结构，支持 Markdown、代码（Python AST + 正则）、HTML、XML、JSON、CSV、PDF、DOCX 等格式",
+      "提供 Python 库与 CLI，支持通配符、正则及原始 FTS5 表达式查询",
+      "声称可在数万文档和大型代码库上实现毫秒级延迟检索"
+    ],
+    "relevance_score": 7,
+    "reason": "为 RAG 与代码检索提供轻量、无 embedding 的结构感知替代方案，对开发者和研究者有直接参考价值；但性能与效果声明主要来自项目自述，尚需独立验证。",
+    "risks": []
+  },
+  "tags": [
+    "rag",
+    "retriever",
+    "tree-structure",
+    "sqlite-fts5",
+    "code-search",
+    "python"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

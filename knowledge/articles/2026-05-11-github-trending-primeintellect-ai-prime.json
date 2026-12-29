@@ -1,0 +1,32 @@
+{
+  "id": "github-20260511-primeintellect-ai-prime",
+  "title": "PrimeIntellect-ai/prime: Prime Intellect 官方 CLI 与 Python SDK，用于访问 GPU 算力、远程沙箱、RL 环境及托",
+  "source": "github-trending",
+  "source_url": "https://github.com/PrimeIntellect-ai/prime",
+  "collected_at": "2026-05-11T00:00:00Z",
+  "summary": "Prime Intellect 官方 CLI 与 Python SDK，用于访问 GPU 算力、远程沙箱、RL 环境及托管训练/评测基础设施。",
+  "analysis": {
+    "tech_highlights": [
+      "统一 CLI 与 SDK 覆盖托管训练、评测、GPU Pod 管理与沙箱",
+      "提供轻量级 prime-sandboxes SDK（约 50KB）用于云端运行 AI 生成代码",
+      "接入社区环境中心，可访问数百个经验证的 RL 环境",
+      "支持团队级资源管理与运行日志、指标、检查点查看"
+    ],
+    "relevance_score": 6,
+    "reason": "面向 Prime Intellect 商业平台的客户端工具，对使用该平台的 AI 训练与 RL 开发者有直接帮助，但依赖特定云服务，通用性与可迁移性有限，且 README 未展示核心算法或架构创新。",
+    "risks": []
+  },
+  "tags": [
+    "cli",
+    "sdk",
+    "gpu-compute",
+    "rl-environments",
+    "sandbox",
+    "distributed-training"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "draft"
+}

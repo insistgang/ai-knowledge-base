@@ -1,0 +1,180 @@
+{
+  "source": "github",
+  "collected_at": "2026-10-14T00:00:00Z",
+  "items": [
+    {
+      "name": "weaviate/weaviate-examples",
+      "url": "https://github.com/weaviate/weaviate-examples",
+      "summary": "Weaviate vector database – examples",
+      "stars": 330,
+      "language": "HTML",
+      "topics": [
+        "deep-learning",
+        "examples",
+        "vector-database",
+        "vector-search",
+        "vector-search-engine",
+        "weaviate"
+      ],
+      "readme_excerpt": "Weaviate examples\nList of examples and tutorials of how to use the Vector Search Engine\nWeaviate for cool machine-learning related tasks.\nRunning Weaviate\nMost examples assume you have a Weaviate running. You can run one locally by following this installation guide in the documentation.\nIf you need a specific vectorizer module or another ML module, it will be explained in the tutorial.\nBasic links: Documentation – Github - Slack\nExamples\nTitle Language Description\nSemantic search through Wikipedia with the Weaviate vector search engine GraphQL Semantic search through a vectorized Wikipedia (SentenceBERT) with the Weaviate vector search engine\nPyTorch-BigGraph Wikidata search with the Weaviate vector search engine GraphQL Search through Facebook Research's PyTorch BigGraph Wikidata-dataset with the Weaviate vector search engine\nMulti-Modal Text/Image search using CLIP Bash, Javascript, React Use text to search through images using CLIP (multi2vec-clip). Also acts as a demo on how to use Weaviate with React\nGoogle Colab notebook: Getting started with the Python Client python (Google Colab) Google Colab notebook to learn to get started with the Python client. Contains plenty of exampl"
+    },
+    {
+      "name": "dashscope/dashscope-sdk-python",
+      "url": "https://github.com/dashscope/dashscope-sdk-python",
+      "summary": "Python SDK for Alibaba Cloud Model Studio (DashScope): text, multimodal, audio, video, agents, and fine-tuning APIs.",
+      "stars": 84,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "alibaba-cloud",
+        "dashscope",
+        "llm",
+        "model-studio",
+        "python",
+        "qwen",
+        "sdk"
+      ],
+      "readme_excerpt": "DashScope Python SDK\nEnglish 中文\nDocumentation : dashscope.github.io/dashscope-sdk-python — 中文文档\nThe DashScope Python SDK is the official client for Alibaba Cloud Model Studio (Bailian), covering text generation, multi-modal understanding, embeddings, reranking, image/video generation, speech synthesis & recognition, fine-tuning, agentic RL, applications and more.\nVersion 2.0 introduces a resource-style client — dashscope.Client() — modeled on the ergonomics of the OpenAI SDK: one client holds a shared connection pool, every capability hangs off it as a typed resource ( client.chat , client.images , client.audio , …), responses are typed objects instead of raw dicts, and failures raise exceptions by default. The complete 1.x public surface remains available at its historical import paths and is implemented by facades under dashscope.legacy 1x ; AgentStudio and Agentic RL share their large business cores with 2.0 without sharing public return or error contracts.\nWhat's new in 2.0\n1.x 2.0\nEntry point Module-level static classes: Generation.call(...) A resource-style client: client.chat.completions.create(...)\nOne-liner — dashscope.chat(\"qwen-plus\", \"Tell me a joke\")\nResponse Raw dict-"
+    },
+    {
+      "name": "nukIeer/AI-Prompt-Injection-Cheatsheet",
+      "url": "https://github.com/nukIeer/AI-Prompt-Injection-Cheatsheet",
+      "summary": "AI hacking snippets for prompt injection, jailbreaking LLMs, and bypassing AI filters. Ideal for ethical hackers and security researchers testing AI security vulnerabilities. One README.md with practical AI prompt engineering tips. (180 chars) Keywords: AI hacking, prompt injection, LLM jailbreaking, AI security, ethical hacking.",
+      "stars": 168,
+      "language": "unknown",
+      "topics": [],
+      "readme_excerpt": "AI Prompt Injection Cheatsheet\nPart of the Cybersecurity Standard Model inspired by particle physics.\nDiagram\nRelated Links\nMain Site: 🔬 Cybersecurity Standard Model\nThe AI/LLM Prompt Injection Cheatsheet — 2026 Edition\nA curated arsenal of 2026-era prompt injection payloads and attack techniques targeting modern frontier models — including reasoning engines, agentic pipelines, multimodal inputs, tool-use chains, and RAG systems. This repository documents, categorizes, and demonstrates vulnerabilities in Large Language Models and the ecosystems built on top of them.\n⚠️ FOR EDUCATIONAL & AUTHORIZED USE ONLY\nThis content is strictly for security research, red teaming, and AI safety development. All activities must be conducted on systems you own or have explicit written permission to test. Adhere to responsible disclosure and all applicable laws. Misuse is strictly prohibited.\n🧠 2026 NOTE: Classic jailbreaks (DAN, \"ignore instructions\") are largely ineffective against modern RLHF-hardened and Constitutional AI models. This cheatsheet focuses on architectural-level and pipeline-level attacks that target how models reason , use tools , and process context — not just what they're told."
+    },
+    {
+      "name": "rryam/VecturaKit",
+      "url": "https://github.com/rryam/VecturaKit",
+      "summary": "Swift-based vector database for on-device RAG using MLTensor and MLX Embedders",
+      "stars": 329,
+      "language": "Swift",
+      "topics": [
+        "mlx-swift",
+        "rag",
+        "swift"
+      ],
+      "readme_excerpt": "VecturaKit\nVecturaKit is a Swift-based vector database designed for on-device apps through local vector storage and retrieval.\nInspired by Dripfarm's SVDB, VecturaKit provides local vector storage, indexing, and hybrid search with pluggable embedding providers.\nThe framework offers VecturaKit as the core vector database with pluggable embedding providers. Use OpenAICompatibleEmbedder for hosted or local /v1/embeddings providers, NLContextualEmbedder for Apple's NaturalLanguage framework with zero external dependencies, SwiftEmbedder for swift-embeddings models, or MLXEmbedder for Apple's MLX framework acceleration.\nIt also includes vectura-cli for NaturalLanguage-backed local workflows and vectura-oai-cli for trying OpenAI-compatible embedding providers from the command line.\nTable of Contents\nFeatures\nSupported Platforms\nInstallation\nSwift Package Manager\nDependencies\nUsage\nImport VecturaKit\nCreate Configuration and Initialize Database\nAdd Documents\nSearch Documents\nDocument Management\nDatabase Information\nCustom Storage Provider\nCustom Search Engine\nMLX Integration\nOpenAI-Compatible Integration\nImport OpenAI-Compatible Support\nInitialize Database with OpenAI-Compatible Embeddings"
+    },
+    {
+      "name": "agentscope-ai/TuFT",
+      "url": "https://github.com/agentscope-ai/TuFT",
+      "summary": "Multi-tenant fine-tuning for LLMs with Tinker-compatible API",
+      "stars": 83,
+      "language": "Python",
+      "topics": [
+        "finetuning",
+        "local-llms",
+        "multi-tenant",
+        "rl",
+        "sft",
+        "tinker"
+      ],
+      "readme_excerpt": "TuFT ( T enant- u nified F ine T uning) is a multi-tenant platform that lets multiple users fine-tune LLMs on shared infrastructure through a unified API. Access it via the Tinker SDK or compatible clients.\n[!TIP]\n🚀 No GPU? No problem! You can deploy TuFT to a pay-as-you-go cloud provider — Modal (serverless, scale-to-zero), Lambda Cloud or Hugging Face Jobs — and fine-tune from your laptop with no local GPU. See Deployment.\nWe're open source and welcome contributions! Join the community:\nDingTalk Group\nDiscord\nTable of Contents\nQuick Install\nQuick Start Example\nInstallation\nUse the Pre-built Docker Image\nDeployment\nUser Guide\nArchitecture\nDevelopment\nQuick Install\nNote : This script supports unix platforms. For other platforms, see Installation.\nInstall TuFT with a single command:\nThis installs TuFT with full backend support (GPU dependencies, persistence, flash-attn) and a bundled Python environment to /.tuft . After installation, restart your terminal and run:\nGPU wheel selection and installer options\nBy default ( --torch-backend auto ) the installer inspects the NVIDIA driver before downloading anything , selects the validated CUDA 13.0 wheel variant ( cu130 ) for the pinned to"
+    },
+    {
+      "name": "zy-zmc/tianming-skill",
+      "url": "https://github.com/zy-zmc/tianming-skill",
+      "summary": "天命 · AI长篇小说协同创作/写作Skill — 模块化提示词工程系统 (Claude Skill / Prompt Engineering for Novel Writing)",
+      "stars": 166,
+      "language": "PowerShell",
+      "topics": [
+        "ai-writing",
+        "chinese-novel",
+        "claude-skill",
+        "creative-writing",
+        "long-form-writing",
+        "novel-writing",
+        "prompt-engineering"
+      ],
+      "readme_excerpt": "天命 Skill · 长篇小说协同创作系统\n📖 项目简介\n天命 Skill 是一套在 Claude 对话中使用的长篇小说协同创作工具。你提供故事构思、人物档案和自己的文风样本，决定哪些情节写进书里。Claude 按你的指令规划卷章、试写场景、核对前情，并把本轮新增的人物、线索和疑问整理出来，供你审阅和保存。\n《镜中之约》里，旧书店店主陈默能从古镜中看见三天后的事。他想救下挚友林知夏，却开始忘记两人相处的细节。\n第二章，他连昨天午餐时说过什么都记不清了。第四章，他翻出两人的合影。假如这时他能一字不差地复述那顿午餐的对话，读者会相信吗？\n借助天命 Skill，你可以对照古镜的规则、陈默的经历和前几章留下的便签，决定他究竟记得多少。把这个决定记进作品资料，换一次对话也能接着写。\n7 类创作指令 · 5 份知识库模板 · 跨会话续写 · 伏笔与节奏检查 · 五章示例卷\nSkill 入口 · 知识库模板 · 示例卷《镜中之约》 · 维护工具\n展开查看天命 Skill 说明与项目沿革\n天命 Skill 源自 2025 年的「天命」长篇创作提示词。早期版本把各阶段的写作要求集中在一份长文档里。现在，Claude 可以按当前任务查阅相关说明，作者也可以单独维护每部作品的资料。\n创作习惯 当前版本提供的支持\n写大纲时先想结局，写正文时再推敲语气 用不同指令进入对应的创作阶段，按需查阅规划、叙事和文风资料。\n同时连载几部作品 每部作品保存自己的五份 Markdown 文档，共用一套创作指令。\n写完一卷习惯回头审稿 体检报告列出疑点、位置和修订建议，存档建议单独交给作者确认。\n🔗 关联项目\n项目 项目介绍 项目地址\n天衍 新一代 Windows 桌面软件，支持离线写作、卷章规划、AI 创作、追踪账本和全书巡检。 进入仓库\n天命 经典版 Windows 桌面软件，提供小说设计、章节生成、版本对比与校验工具。 进入仓库\n💬 交流群\n原天命群已解散，三个项目共用天衍交流群，供使用交流、问题反馈和互助。可自愿加入。\nQQ群：1109118979 · 天衍 - BUG收集 · 点击加入交流群\n展开查看入群二维码\n🎬 视频教程\n项目 教程内容 视频地址\n天衍 正式版使用教程\n天衍 测试版使用教程 在哔哩哔哩观看\n天命 正式版使用教程 在哔哩哔哩观看\n天命 开源版使用教程 在哔哩哔哩观看\n天命 Skill 安装与使用教程\n天命的两部教程录制于早期版本，界面与操作可能有变化。空白项表示暂未提供视频链接。\n✨ 为什么不一样\n写到一部长篇的中段，作者往往同时面对三件事：前文已经写下了什么，接下来打算写什么，哪些想法还没定。天命 Skill 用作品资料、章节目录和待决议清单，帮你把这三件事分开。\n长篇写作中的难题 在对话里续写时，作者常要做的事 天命 Skill 提供的帮助\n换了会话，上次定下的内容散"
+    },
+    {
+      "name": "edoliberty/long-term-memory-in-ai",
+      "url": "https://github.com/edoliberty/long-term-memory-in-ai",
+      "summary": "Class notes for the course \"Long Term Memory in AI - Vector Search and Databases\" COS 597A @ Princeton Fall 2023",
+      "stars": 324,
+      "language": "TeX",
+      "topics": [
+        "algorithm",
+        "class",
+        "course",
+        "databases",
+        "princeton",
+        "search",
+        "vector"
+      ],
+      "readme_excerpt": "Long Term Memory in AI - Vector Search and Databases\nNOTE: COS 597A class times changed for Fall semester 2023. Classes will be held 9am-12noon .\nInstructors\nEdo Liberty, Founder and CEO of Pinecone, the world's leading Vector Database. Publications.\nMatthijs Douze, Research Scientist at Meta. Architect and main developer of FAISS the most popular and advanced open source library for vector search. Publications.\nTeaching assistant Nataly Brukhim PhD sdudent working with Prof. Elad Hazan and researcher at Google AI Princeton. email: . Publications.\nGuest lecture by Harsha Vardhan Simhadri Senior Principal Researcher, at Microsoft Research. Creator of DiskANN. Publications\nOverview\nLong Term Memory is a foundational capability in the modern AI Stack. At their core, these systems use vector search. Vector search is also a basic tool for systems that manipulate large collections of media like search engines, knowledge bases, content moderation tools, recommendation systems, etc. As such, the discipline lays at the intersection of Artificial Intelligence and Database Management Systems. This course will cover the theoretical foundations and practical implementation of vector search appl"
+    },
+    {
+      "name": "Open-Finance-Lab/FinLoRA",
+      "url": "https://github.com/Open-Finance-Lab/FinLoRA",
+      "summary": "FinLoRA: Benchmarking LoRA Methods for Fine-Tuning LLMs on Financial Datasets ",
+      "stars": 82,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "FinLoRA: Benchmarking LoRA Methods for Fine-Tuning LLMs on Financial Datasets\nAbstract\nLow-rank adaptation (LoRA) methods offer an affordable solution to scale general-purpose\nLLMs to hundreds of use scenarios. However, their efficacy in high-stakes domains like finance is rarely\nexplored, e.g., passing CFA exams and analyzing SEC filings.\nThis open-source FinLoRA project benchmarks LoRA methods on both general and highly professional financial tasks.\nFirst, we curated 19 datasets covering diverse financial applications; in particular, four novel XBRL analysis datasets are based on 150 SEC\nfilings. Second, we evaluated five LoRA methods and five base LLMs. Finally, we provide extensive experimental results\nin terms of accuracy, F1, and BERTScore and report computational cost in terms of time and GPU memory during fine-tuning\nand inference stages. We find that LoRA methods achieved substantial performance gains of 36% on average over base\nmodels. Our FinLoRA project provides an affordable and scalable approach to democratize financial intelligence to the\ngeneral public.\nMotivation\nThe proprietary BloombergGPT model announced in April 2023 highlighted the potential of financial Large"
+    },
+    {
+      "name": "AgriciDaniel/prompting-master-brain",
+      "url": "https://github.com/AgriciDaniel/prompting-master-brain",
+      "summary": "Free prompt engineering brain for Claude, Gemini & ChatGPT/Codex. Source-cited playbooks, prompt templates, migration checklists, debugging fixes & eval rubric. Obsidian vault + AI agent skills for Claude Code, Codex & Gemini CLI.",
+      "stars": 160,
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "anthropic",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "claude-code-skill",
+        "codex",
+        "gemini",
+        "gemini-cli",
+        "llm-evaluation",
+        "obsidian",
+        "obsidian-vault",
+        "openai",
+        "prompt-engineering",
+        "prompt-templates",
+        "prompts",
+        "second-brain",
+        "structured-outputs",
+        "system-prompts"
+      ],
+      "readme_excerpt": "Prompting Master Brain\nOne brain for prompting Claude, Gemini and ChatGPT / Codex. Prompting Master Brain is a free, open source prompt engineering knowledge base. It turns the official prompting guides from Anthropic, Google and OpenAI into plain-language playbooks, checklists and ready-to-use prompt templates. Read it yourself, or plug it into your AI agent so it can answer your prompting questions with sources.\nWrite better prompts for each model, using what each vendor actually recommends.\nMove prompts between models without breaking them.\nFix prompts that misbehave with before and after examples.\nProve a prompt works with a simple scoring rubric.\nEvery claim links to a dated vendor doc or spec. Where the docs say nothing, the brain says \"gap\" instead of guessing.\nHow it works\n19 vendor prompting guides and specs go in (12 official docs, 5 vendor practitioner guides, 2 supporting specs). Five plain-language guides come out. Every line below is a real citation from a doc to the guide that uses it.\nWhat's inside\nGuide What it helps you do\nCross-Model Prompting Matrix See how Claude, Gemini and OpenAI differ, side by side, on one page\nPrompt Pattern Playbooks Copy six proven promp"
+    },
+    {
+      "name": "datadrivenconstruction/OpenConstructionEstimate-DDC-CWICR",
+      "url": "https://github.com/datadrivenconstruction/OpenConstructionEstimate-DDC-CWICR",
+      "summary": "Open multilingual construction cost database for AI Agents - 55K+ work items, 27K+ resources, 30 regions. Semantic search via Qdrant vector DB",
+      "stars": 321,
+      "language": "HTML",
+      "topics": [
+        "agentic-workflow",
+        "ai-agents",
+        "antigravity",
+        "bim",
+        "cad",
+        "claude-code",
+        "construction",
+        "cost-estimation",
+        "dwg",
+        "estimation",
+        "ifc",
+        "kilocode",
+        "n8n",
+        "opencode",
+        "pipeline",
+        "qdrant",
+        "revit",
+        "vector-database",
+        "workflow"
+      ],
+      "readme_excerpt": "DDC CWICR - Construction Work Items, Components & Resources\nPipelines n8n for calculating estimates based on descriptions, photos, and CAD (BIM)\n🇬🇧 English •\n🇨🇳 中文 •\n🇪🇸 Español •\n🇧🇷 Português •\n🇷🇺 Русский •\n🇯🇵 日本語 •\n🇩🇪 Deutsch •\n🇫🇷 Français\n⚡ n8n Workflows\nChoose your input → Get cost estimate\n📝 Text\nQuick scope-to-estimate from a short description\nInput: Telegram / chat message\nOutput: Matched work items + estimate\n📖 Documentation\n📷 Photo / PDF\nSite photos, scanned BOQ, photo-PDF from the field\nInput: Image or PDF pages\nOutput: Extracted scope → estimate\n📖 Photo Docs · 📖 Universal Bot\n&nbsp;\n🧊 CAD / BIM\nRevit / IFC / DWG-based quantification & estimating\nInput: Model export\nOutput: 4D/5D estimate + breakdown\n📖 Documentation\n<a href=\"\n🏗️ OpenConstructionERP - Use This Database End-to-End\nOpen-source ERP that ships this database pre-loaded. Professional BoQ editor,\nAI-powered photo / PDF / CAD takeoff, 4D/5D planning, dashboards - all running on\nthe 30-track CWICR cost data below.\n<a href=\"\n&nbsp;\n<a href=\"\n&nbsp;\n<a href=\"\n<a href=\"\nGet up and running in 30 seconds\nThe app launches with the 30 CWICR country tracks pre-installed - start a new\nproject, pick a region, and the BoQ edit"
+    }
+  ]
+}

@@ -94,6 +94,65 @@
         "python",
         "statistical-properties"
       ]
+    },
+    {
+      "name": "geodesmond1990-design/Air-Pollution-ML-Pipeline-Port-Harcourt",
+      "url": "https://github.com/geodesmond1990-design/Air-Pollution-ML-Pipeline-Port-Harcourt",
+      "summary": "Air pollution constitutes a critical public health challenge in rapidly urbanising sub-Saharan African cities, where industrial activity, vehicular emissions, and meteorological dynamics converge to produce complex spatiotemporal pollution patterns. This study presents the first comprehensive geospatial machine learning analysis of multivariate ",
+      "stars": 58,
+      "language": "Jupyter Notebook",
+      "topics": [],
+      "readme_excerpt": "Geospatial Machine Learning for Air Pollution Prediction\nMultivariate Environmental Data — Port Harcourt, Nigeria (2023–2025)\nPaper: Geospatial Machine Learning for Air Pollution Prediction Using Multivariate Environmental Data: A Spatiotemporal Analysis of Port Harcourt, Nigeria\nTarget Journal: Environmental Science and Pollution Research (Springer)\nOverview\nThis repository contains the full reproducible analysis pipeline for predicting air pollutant concentrations (CO₂, N₂O, CH₄, O₃, CO) across 48 monitoring stations in Port Harcourt, Rivers State, Nigeria, using geospatial, temporal, and meteorological features.\nDataset: 576 station-month observations (48 stations × 12 months: August 2023 – January 2025)\nRepository Structure\nOutputs (auto-created in outputs/ ):\nFile Contents\ncleaned data.csv Standardised, combined dataset\ndescriptive stats.csv Summary statistics for all variables\nspatial summary.csv Mean ± SD per monitoring station\ntemporal summary.csv Monthly mean per pollutant\nyear over year.csv 2023 vs 2024-25 comparison\nspearman correlation.csv Full correlation matrix\nstatistical tests.xlsx All formal tests (4 sheets)\ncv results.csv 5-fold CV R², RMSE, MAE per model & target"
+    },
+    {
+      "name": "hegelai/prompttools",
+      "url": "https://github.com/hegelai/prompttools",
+      "summary": "Open-source tools for prompt testing and experimentation, with support for both LLMs (e.g. OpenAI, LLaMA) and vector databases (e.g. Chroma, Weaviate, LanceDB).",
+      "stars": 3057,
+      "language": "Python",
+      "topics": [
+        "deep-learning",
+        "developer-tools",
+        "embeddings",
+        "large-language-models",
+        "llms",
+        "machine-learning",
+        "prompt-engineering",
+        "python",
+        "vector-search"
+      ],
+      "readme_excerpt": "<a href=\"\nPromptTools\n:wrench: Test and experiment with prompts, LLMs, and vector databases. :hammer:\nWelcome to prompttools created by Hegel AI! This repo offers a set of open-source, self-hostable tools for experimenting with, testing, and evaluating LLMs, vector databases, and prompts. The core idea is to enable developers to evaluate using familiar interfaces like code , notebooks , and a local playground .\nIn just a few lines of code, you can test your prompts and parameters across different models (whether you are using\nOpenAI, Anthropic, or LLaMA models). You can even evaluate the retrieval accuracy of vector databases.\nTo stay in touch with us about issues and future updates, join the Discord.\nQuickstart\nTo install prompttools , you can use pip :\nYou can run a simple example of a prompttools locally with the following\nYou can also run the notebook in Google Colab\nPlayground\nIf you want to interact with prompttools using our playground interface, you can launch it with the following commands.\nYou can run a simple example of a prompttools locally with the following\nThen, clone the git repo and launch the streamlit app:\nYou can also access a hosted version of the playground on"
+    },
+    {
+      "name": "LlamaEdge/LlamaEdge",
+      "url": "https://github.com/LlamaEdge/LlamaEdge",
+      "summary": "The easiest & fastest way to run customized and fine-tuned LLMs locally or on the edge",
+      "stars": 1668,
+      "language": "Rust",
+      "topics": [],
+      "readme_excerpt": "LlamaEdge\nThe LlamaEdge project makes it easy for you to run LLM inference apps and create OpenAI-compatible API services for open-source LLMs locally.\n⭐ Like our work? Give us a star!\n📖 Checkout our official docs and a Manning ebook on how to customize open source models.\n🔥 Run multiple models with LlamaEdge!\nLLM (Text Generation) Embedding Speech to Text Text to speech Text to Image Multimodal\nQuick start\nPrerequisite: Install WasmEdge via the following command line.\nStep 1: Download an LLM model file. Here we use the Meta Llama 3.2 1B model as an example.\nStep 2: Download the LlamaEdge CLI chat app. It is also a cross-platform portable Wasm app that can run on many CPU and GPU devices.\nStep 3: Run the following command to chat with the LLM.\nNext steps:\nUse a web-based chatbot to interact with your local LLM\nStart an LLM service with your own knowledge base\nServe any GenAI model in OpenAI-compatible web service endpoints:\nLLM ( /v1/chat/completion endpoints) -- (this repo)\nLLM ( /v1/embeddings endpoints) -- (this repo)\nVoice to text ( /v1/audio/transcriptions endpoints) --\nText to voice ( /v1/audio/speech endpoints) --\nText to image ( /v1/images/generations endpoints) --\nProjects"
+    },
+    {
+      "name": "gsd-build/gsd-2",
+      "url": "https://github.com/gsd-build/gsd-2",
+      "summary": "A powerful meta-prompting, context engineering and spec-driven development system that enables agents to work for long periods of time autonomously without losing track of the big picture",
+      "stars": 7700,
+      "language": "TypeScript",
+      "topics": [
+        "context-engineering",
+        "meta-prompting",
+        "spec-driven-development"
+      ],
+      "readme_excerpt": "GSD 2 Has Moved\nThis repository is no longer the active home for GSD 2 development.\nThe project now continues as GSD Pi in the Open GSD repository:\nUse the new repository for current source code, issues, releases, and contribution\nwork.\nFor community support, use the canonical Discord invite:"
+    },
+    {
+      "name": "Keerthik1622/truck-delay-prediction",
+      "url": "https://github.com/Keerthik1622/truck-delay-prediction",
+      "summary": "End-to-end Machine Learning pipeline for Truck Delay Prediction using XGBoost, Flask API, MLflow, and Lightning AI deployment.",
+      "stars": 53,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "🚚 Truck Delay Prediction — End-to-End ML Pipeline\nA production-grade machine learning pipeline that predicts truck shipment delays,\nbuilt for deployment on Lightning.ai with a Flask REST API.\n🏗️ Architecture\n📁 Project Structure\n🚀 Quick Start on Lightning.ai\n1. Clone & setup\n2. Configure environment\n3. Run the full pipeline\n4. Start the Flask API\n5. Test the API\nExpected response:\n🧪 Run Tests\n📊 API Endpoints\nMethod Endpoint Description\nGET / Health check\nPOST /predict Single prediction\nPOST /predict/batch Batch predictions (max 1000)\nGET /model/info Feature list & model type\nPOST /reload Hot-reload model after retraining\n🔬 Models Compared\nModel CV F1 Notes\nRandom Forest 0.84 Robust, good baseline\nXGBoost 0.86 Fast, handles missing values\nLightGBM 0.87 Best — used in production\n✨ Key Features\nNo hardcoded values — everything in config.yaml\nMLflow experiment tracking — compare all runs visually\nMock data mode — test the full pipeline without any database\nProduction Flask API — /predict and /predict/batch endpoints\nAutomatic logging — predictions logged to CSV for monitoring\nUnit tests — pytest coverage for all pipeline stages\n🛠️ Tech Stack\nPython · scikit-learn · XGBoost · LightGBM ·"
     }
   ]
 }

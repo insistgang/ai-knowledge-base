@@ -95,6 +95,87 @@
         "deep-learning",
         "graph-neural-networks"
       ]
+    },
+    {
+      "name": "barometech/PromeTorch",
+      "url": "https://github.com/barometech/PromeTorch",
+      "summary": "PromeTorch — полный аналог PyTorch, написанный с нуля на C++/CUDA. Deep learning framework from scratch.",
+      "stars": 81,
+      "language": "C++",
+      "topics": [],
+      "readme_excerpt": "PromeTorch — Российский training framework\n🌐 Languages: Русский (этот файл) · English\nSingle-dev PyTorch rewrite. Native Эльбрус E8C2 VLIW + NM Card Mini +\nNVIDIA A100. Real autograd (112 backward ops), 16 optimizers, ONNX export,\nPyTorch-compatible .pt I/O. 35-45 % PyTorch practical surface. 137K строк.\n📊 RESULTS.md — single-page canonical benchmarks.\nOn A100: qwen3:4b @ 82 tok/s greedy inference (50 % Ollama).\nOn CPU: MNIST match PyTorch ±0.5 pp, VAE 0.35 nats tighter .\nOn Эльбрус 8C2: 6.1× быстрее PyTorch 2.7.1 на MNIST MLP.\nOn NM Card Mini emulator: MNIST 88.94 %.\nPyTorch-совместимый обучающий фреймворк на C++17/CUDA с широкой dtype-поддержкой.\nReal autograd (112 backward ops + gradient hooks + anomaly mode + create graph\ndouble-bwd), 16 optimizers (SGD/Adam/AdamW/RMSprop + Lion/Sophia/LAMB/\nAdafactor/NAdam/RAdam/Adagrad/Adadelta/Adamax/AdamKiller/ASGD/LBFGS),\n16 LR schedulers , CPU SIMD + CUDA (cuBLAS/cuDNN 8/FP16 kernels),\ndistributed training (TCP DDP/FSDP/TP/Pipeline + no sync() ),\nexport (ONNX/MLIR/Mobile/JIT), ecosystem shims (HuggingFace/torchvision/\ntorchaudio/torchtext/Lightning Trainer), PyTorch-compatible save/load\n( .pt ↔ torch.load / torch.save ) .\n132,000 строк C+"
+    },
+    {
+      "name": "Modalities/modalities",
+      "url": "https://github.com/Modalities/modalities",
+      "summary": "Modalities, a PyTorch-native framework for distributed and reproducible foundation model training.",
+      "stars": 111,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "<a href=\"\n<a href=\"\n<a href=\"\nModalities is a PyTorch-native framework for distributed training of Large Language Models (LLMs) at scale. Given the complexity of distributed training and rapid advancements in the field, we aim to provide a flexible and easy-to-use framework that enables researchers and practitioners to train and evaluate LLMs efficiently. Modalities is built on top of PyTorch and leverages the latest advancements in distributed training, such as Fully Sharded Data Parallel (FSDP2), tensor parallelism, mixed precision training, Flash Attention and many more, to achieve state-of-the-art performance and throughput.\nFor a technical report on the archictecture and latest benchmarks, check out our Modalities pre-print.\nWe successfully scaled Modalities up to 2048 GPUs on two HPC centers, namely Leonardo Booster and MareNostrum 5, featuring Nvidia A100 and H100 GPUs, respectively. The results of our scaling experiments can be found here.\nBesides its scalabilty, Modalities allows to seamlessly integrate new components and features, such as custom attention mechanisms, loss functions, optimizers or models. We provide a series of tutorials to help you get started with traini"
+    },
+    {
+      "name": "modular-ml/wrapyfi",
+      "url": "https://github.com/modular-ml/wrapyfi",
+      "summary": "Robotics MOM and RPC middleware wrapper with deep-learning framework integration",
+      "stars": 81,
+      "language": "Python",
+      "topics": [
+        "0mq",
+        "distributed-computing",
+        "flask-socketio",
+        "middleware",
+        "mqtt",
+        "p2p",
+        "parallel-computing",
+        "python",
+        "robotics",
+        "ros",
+        "ros-galactic",
+        "ros-humble",
+        "ros-noetic",
+        "ros2",
+        "socketio",
+        "websocket",
+        "wrapper",
+        "yarp",
+        "zenoh",
+        "zeromq"
+      ],
+      "readme_excerpt": "Wrapyfi is a middleware communication wrapper for transmitting data across nodes, without\naltering the operation pipeline of your Python scripts. Wrapyfi introduces\na number of helper functions to make middleware integration possible without the need to learn an entire framework, just to parallelize your processes on\nmultiple machines.\nWrapyfi supports YARP, ROS, ROS 2, ZeroMQ, Websocket, Zenoh and MQTT.\nAttribution\nPlease refer to the following paper when citing Wrapyfi in academic work:\nGetting Started\nBefore using Wrapyfi, YARP, ROS, ZeroMQ, Websocket, Zenoh, or MQTT must be installed.\nYARP : Follow the YARP installation guide.\nThe yarpserver server must be running before running any YARP-based scripts. Note that the iCub package is not needed for Wrapyfi to work and does not have to be installed if you do not intend to use the iCub robot.\nROS : For installing ROS, follow the ROS installation guide [\\[Ubuntu\\]](\nWe recommend installing ROS on Conda using the RoboStack environment. The roscore server must be running before running any ROS-based scripts. Additionally, the\nWrapyfi ROS interfaces must be\nROS 2 : For installing ROS 2, follow the ROS 2 installation guide [\\[Ubuntu\\]]("
+    },
+    {
+      "name": "G-U-N/a-PyTorch-Tutorial-to-Class-Incremental-Learning",
+      "url": "https://github.com/G-U-N/a-PyTorch-Tutorial-to-Class-Incremental-Learning",
+      "summary": "a PyTorch Tutorial to Class-Incremental Learning | a Distributed Training Template of CIL with core code less than 100 lines.",
+      "stars": 110,
+      "language": "Python",
+      "topics": [
+        "cifar100",
+        "class-incremental-learning",
+        "computer-vision",
+        "continual-learning",
+        "distributed-training",
+        "incremental-learning",
+        "pytorch",
+        "pytorch-tutorial",
+        "resnet",
+        "tutorial"
+      ],
+      "readme_excerpt": "This is a PyTorch Tutorial to Class-Incremental Learning .\nBasic knowledge of PyTorch and convolutional neural networks is assumed.\nIf you're new to PyTorch, first read Deep Learning with PyTorch: A 60 Minute Blitz and Learning PyTorch with Examples.\nQuestions, suggestions, or corrections can be posted as issues.\nI'm using PyTorch 1.11.0+cu113 in Python 3.9 .\nNote: We recommend you install mathjax-plugin-for-github to read the following math formulas, or clone this repository to read locally. Here is a PDF version: README.pdf.\nKeywords: Class-Incremental Learning , PyTorch Distributed Training\nContents\nObjective\nToolbox\nConcepts\nOverview\nImplementation\nContact\nAcknowledgments\nObjective\nTo build a model that can learn novel classes while maintaining discrimination ability for old categories.\nWe will be implementing Maintaining Discrimination and Fairness in Class Incremental Learning (WA), a strong fundamental baseline for class-incremental learning methods.\nOur implementation is very efficient and straightforward to understand. Utilizing relevant open source tools such as torch.distributed, timm, continuum, etc., we keep the core code within 100 lines. We believe that both beginner"
+    },
+    {
+      "name": "owkin/GrAIdient",
+      "url": "https://github.com/owkin/GrAIdient",
+      "summary": "GrAIdient is a deep learning framework that aims at challenging the way we train and run models. ",
+      "stars": 80,
+      "language": "Swift",
+      "topics": [
+        "bu--dept-diagnostics-tools",
+        "environment--development",
+        "owner--jeanfrancoisreboud"
+      ],
+      "readme_excerpt": "[ ](\n[ ](\n[ ](\nReady for the grAIt descent?\nGrAIdient is a framework that allows deep learning models to be developed\nusing the internal GPU of a Mac, unlocking researchers to more easily train\nand run AI models on their own computers.\nGrAIdient exposes the graph of layers,\nproviding a unique way to design deep learning models for greater understanding,\ncontrol and reproducibility.\nThough deeply grounded to the data driven pipeline, the goal is to challenge\nthe very understanding of deep learning models and inject human intelligence\nwhere relevant; to transition from black box models to white box models,\nand all the gradients in between.\nCheck out this toy VGG example and\nits documentation to get started with GrAIdient today!\n✨ Key Features\ndirect access to the graph of layers and to the backward pass\nrun natively on Mac GPU (Intel GPU, eGPU, Apple Silicon)\nwritten in Swift: a compiled language with strong typing\ngradient checking to validate backward operations\nPyTorch interoperability\ngradients per batch & per sample (needed for differential privacy)\ndebug at the neuron level\n📦 Swift Package Manager\nAdd the following dependency to your Package.swift manifest:\n📚 Documentation\nThe"
     }
   ]
 }

@@ -1,0 +1,612 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-06-03T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/im4codes/imcodes",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "im4codes/imcodes",
+        "url": "https://github.com/im4codes/imcodes",
+        "summary": "Stop chatting with one AI. Command an AI Force. Self-hosted AI Agent IM: Remote Computer Use, cross-machine synced memory, 7-day quota balancing across 18+ SDKs, isolated cross-vendor review, behind-NAT 4K remote desktop & Desktop/Mobile/Watch sync.",
+        "stars": 910,
+        "language": "TypeScript",
+        "topics": [
+          "ai",
+          "ai-agents",
+          "automation",
+          "claude",
+          "claude-code",
+          "codex",
+          "codex-cli",
+          "coding-agent",
+          "computer-use",
+          "developer-tools",
+          "gemini",
+          "gemini-cli",
+          "instant-messaging",
+          "mcp",
+          "multi-agent",
+          "openai",
+          "openclaw",
+          "remote-desktop",
+          "self-hosted",
+          "workspace"
+        ],
+        "readme_excerpt": "IM.codes\nEnglish 简体中文 繁體中文 Español Русский 日本語 한국어\n📖 Full Online User Guide →\nManaging dozens of projects, tasks, devices, and AIs should be as easy as breathing.\nStop chatting with one AI. Command an AI Force.\nOne workbench — every model, every machine, under your command.\n— IM.codes\nIM.codes is a self-hosted, source-available, completely free for personal use AI Agent IM workbench built as a daily driver for running 5–10 parallel projects across machines — and 100% self-bootstrapped (built, tested, and shipped using IM.codes itself). Coding is just one workflow: server ops, Office Cloud Docs ( DOCX / XLSX / PPTX ), scheduled jobs, and Remote Computer Use (RCU) desktop/browser automation all run on the exact same loop. Neutral, zero vendor lock-in: your memory, rules, docs, and tools stay on your own infrastructure — swap any AI provider with one click, as easy as switching gas stations, so one account ban or model shift never resets your work. Turn any mini-PC or cheap VPS into a 24/7 AI robot : as long as it's on Earth, install a Controlled Node on any target device to control it via Remote Computer Use (RCU) . Connects directly via native SDK and ACP protocols across 18+ mainst"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 im4codes/imcodes，Stop chatting with one AI. Command an AI Force. Self-hosted ",
+        "tech_highlights": [
+          "TypeScript 项目, 910 stars",
+          "标签: ai, ai-agents, automation"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(910 stars)和标签(ai, ai-agents, automation)的启发式评分。",
+        "suggested_tags": [
+          "ai",
+          "ai-agents",
+          "automation",
+          "claude",
+          "claude-code"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/jerry-ai-dev/MODULAR-RAG-MCP-SERVER",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "jerry-ai-dev/MODULAR-RAG-MCP-SERVER",
+        "url": "https://github.com/jerry-ai-dev/MODULAR-RAG-MCP-SERVER",
+        "summary": "A modular RAG (Retrieval-Augmented Generation) system with MCP Server architecture. Using Skill to make AI follow each step of the spec and complete the code 100% by AI.",
+        "stars": 1228,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "Modular RAG MCP Server\n一个可插拔、可观测的模块化 RAG（检索增强生成）服务框架，通过 MCP（Model Context Protocol）协议对外暴露工具接口，支持 Copilot / Claude 等 AI 助手直接调用。同时也是一份专为 大模型相关岗位学习与面试求职 设计的实战项目与配套教学资源。\n📖 目录\n项目概述\n分支说明\n快速开始\n谁适合用这个项目 & 怎么用\n简历参考\n常见问题\n后续安排\n🏗️ 项目概述\n这个项目是什么\n本项目将 RAG 面试中最常见的核心环节—— 检索（Hybrid Search + Rerank） 、 多模态视觉处理（Image Captioning） 、 RAG 评估（Ragas + Custom） 、 生成（LLM Response） ——以及当下热门的应用协议 MCP（Model Context Protocol） 串联为一个完整的、可运行的工程项目。\n项目的一大亮点是极易适配到你自己的业务中 。得益于全链路可插拔架构，你可以快速将它结合到自己已有的项目里，无论你的背景和需求如何，都能找到适合自己的使用方式。具体的使用策略会在后文 谁适合用这个项目 & 怎么用 中详细展开。\n不只是项目，更是一整套思路\n比这个项目本身更有价值的，是它背后蕴含的一整套工程化思路 ：\n如何编写 DEV SPEC （开发规格文档）来驱动开发\n如何用 Skill 基于 Spec 自动完成代码编写\n如何用 Skill 进行自动化测试、打包、环境配置\n如何基于可插拔架构进行扩展（比如扩展到 Agent）\n学会了思路，你可以自己做全新的项目和扩展 。以上每一步的具体做法、设计思路，在笔记中都有对应的视频讲解，建议配合观看。\n核心能力一览\n模块 能力 说明\nIngestion Pipeline PDF → Markdown → Chunk → Transform → Embedding → Upsert 全链路数据摄取，支持多模态图片描述（Image Captioning）\nHybrid Search Dense (向量) + Sparse (BM25) + RRF Fusion + Rerank 粗排召回 + 精排重排的两段式检索架构\nMCP Server 标准 MCP 协议暴露 Tools query knowledge hub 、 list collections 、 get document summary\nDashboard Streamlit 六页面管理平台 系统总览 / 数据浏览 / Ingestion 管理 / 摄取追踪 / 查询追踪 / 评估面板\nEvaluation Ragas + Custom 评估体系 支持 golden test set 回归测试，拒绝\"凭感觉\"调优\nObservability 全链路"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 jerry-ai-dev/MODULAR-RAG-MCP-SERVER，A modular RAG (Retrieval-Augmented Generation) system with M",
+        "tech_highlights": [
+          "Python 项目, 1228 stars"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(1228 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/msgi/nlp-journey",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "msgi/nlp-journey",
+        "url": "https://github.com/msgi/nlp-journey",
+        "summary": "Documents, papers and codes related to  Natural Language Processing, including Topic Model, Word Embedding, Named Entity Recognition, Text Classificatin, Text Generation, Text Similarity, Machine Translation)，etc. ",
+        "stars": 1628,
+        "language": "Python",
+        "topics": [
+          "deep-learning",
+          "paper"
+        ],
+        "readme_excerpt": "nlp journey\n0. llm chat\nllm-chat\n1. Books\n1. Handbook of Graphical Models. online\n2. Deep Learning. online\n3. Neural Networks and Deep Learning. online\n4. Speech and Language Processing. online\n2. Papers\n01) Transformer papers\n1. BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding. paper\n2. GPT-2: Language Models are Unsupervised Multitask Learners. paper\n3. Transformer-XL: Transformer-XL: Attentive Language Models Beyond a Fixed-Length Context. paper\n4. XLNet: Generalized Autoregressive Pretraining for Language Understanding. paper\n5. RoBERTa: Robustly Optimized BERT Pretraining Approach. paper\n6. DistilBERT: a distilled version of BERT: smaller, faster, cheaper and lighter. paper\n7. ALBERT: A Lite BERT for Self-supervised Learning of Language Representations. paper\n8. T5: Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer. paper\n9. ELECTRA: pre-training text encoders as discriminators rather than generators. paper\n10. GPT3: Language Models are Few-Shot Learners. paper\n02) Models\n1. LSTM(Long Short-term Memory). paper\n2. Sequence to Sequence Learning with Neural Networks. paper\n3. Learning Phrase Representations using RNN"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 msgi/nlp-journey，Documents, papers and codes related to  Natural Language Pro",
+        "tech_highlights": [
+          "Python 项目, 1628 stars",
+          "标签: deep-learning, paper"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(1628 stars)和标签(deep-learning, paper)的启发式评分。",
+        "suggested_tags": [
+          "deep-learning",
+          "paper"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/codewhale-hq/Codewhale",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "codewhale-hq/Codewhale",
+        "url": "https://github.com/codewhale-hq/Codewhale",
+        "summary": "Open-source agent for terminal, web, and desktop. Contributions always welcome!",
+        "stars": 41316,
+        "language": "Rust",
+        "topics": [
+          "agent-client-protocol",
+          "agent-orchestration",
+          "ai-agent",
+          "ai-coding",
+          "cli",
+          "coding-agent",
+          "deepseek",
+          "developer-tools",
+          "llm",
+          "local-llm",
+          "mcp",
+          "multi-agent",
+          "ollama",
+          "open-source",
+          "openai-compatible",
+          "rust",
+          "terminal",
+          "tui"
+        ]
+      },
+      "analysis": {
+        "summary": "GitHub 项目 codewhale-hq/Codewhale，Open-source agent for terminal, web, and desktop. Contributi",
+        "tech_highlights": [
+          "Rust 项目, 41316 stars",
+          "标签: agent-client-protocol, agent-orchestration, ai-agent"
+        ],
+        "relevance_score": 7,
+        "reason": "基于热度(41316 stars)和标签(agent-client-protocol, agent-orchestration, ai-agent)的启发式评分。",
+        "suggested_tags": [
+          "agent-client-protocol",
+          "agent-orchestration",
+          "ai-agent",
+          "ai-coding",
+          "cli"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/jd-opensource/AnyDive",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "jd-opensource/AnyDive",
+        "url": "https://github.com/jd-opensource/AnyDive",
+        "summary": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.",
+        "stars": 902,
+        "language": "JavaScript",
+        "topics": [],
+        "readme_excerpt": "English &nbsp;·\n简体中文 &nbsp;·\n日本語 &nbsp;·\n한국어 &nbsp;·\nDeutsch &nbsp;·\nEspañol &nbsp;·\nFrançais &nbsp;·\nРусский\nA project by Joy Future Academy\nAny OS. Any device. CUA and RUA. One unified framework.\nControl computers and robots by voice in real time. Interrupt, correct or continue at any point.\nAnyDive project demo · Robot at the keyboard · macOS Preview 6 release · Verify the Mac installer\nFeature comparison\nFeature OpenSky Freefall AnyDive\nReal-time voice control ✅ ✅ ✅\nStreaming action execution ✅ ✅ ✅\nHold the next input as soon as speech is detected locally ❌ ❌ ✅\nTrack characters sent when typing is interrupted ❌ ❌ ✅\nAsk a read-only question and resume the original task ❌ ❌ ✅\nRemote Android control via AndroidWorld ❌ ❌ ✅\nSingle-arm and dual-arm simulation · LIBERO & RoboDojo ❌ ❌ ✅\nReplan robot actions mid-motion ❌ ❌ ✅\nOperate a computer through a simulated robot · ROSWorld ❌ ❌ ✅\nRobot trajectory evaluation and scoring ❌ ❌ ✅\n✅ Supported · ❌ No equivalent confirmed in the versions compared\nGet started\nAnyDive brings Computer-Use Agents (CUA) and Robot-Use Agents (RUA) into one framework. Use voice or text to steer a task as it runs, whether the agent works directly across apps or g"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 jd-opensource/AnyDive，A unified Anything-Use Agent (AUA) framework by Joy Future A",
+        "tech_highlights": [
+          "JavaScript 项目, 902 stars"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(902 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/im4codes/imcodes",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/jerry-ai-dev/MODULAR-RAG-MCP-SERVER",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/msgi/nlp-journey",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/codewhale-hq/Codewhale",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/jd-opensource/AnyDive",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 5,
+        "passed_count": 0
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-06-03.json",
+    "knowledge/articles/2026-06-03-github-trending-im4codes-imcodes.json",
+    "knowledge/articles/2026-06-03-github-trending-jerry-ai-dev-modular-rag-mcp-server.json",
+    "knowledge/articles/2026-06-03-github-trending-msgi-nlp-journey.json",
+    "knowledge/articles/2026-06-03-github-trending-codewhale-hq-codewhale.json",
+    "knowledge/articles/2026-06-03-github-trending-jd-opensource-anydive.json",
+    "knowledge/metrics/cost-2026-06-03.json"
+  ],
+  "flagged_at": "2026-12-28T17:03:14Z",
+  "iteration": 1,
+  "analyses_count": 5,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 im4codes/imcodes，Stop chatting with one AI. Command an AI Force. Self-hosted ",
+      "tech_highlights": [
+        "TypeScript 项目, 910 stars",
+        "标签: ai, ai-agents, automation"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(910 stars)和标签(ai, ai-agents, automation)的启发式评分。",
+      "suggested_tags": [
+        "ai",
+        "ai-agents",
+        "automation",
+        "claude",
+        "claude-code"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 jerry-ai-dev/MODULAR-RAG-MCP-SERVER，A modular RAG (Retrieval-Augmented Generation) system with M",
+      "tech_highlights": [
+        "Python 项目, 1228 stars"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(1228 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 msgi/nlp-journey，Documents, papers and codes related to  Natural Language Pro",
+      "tech_highlights": [
+        "Python 项目, 1628 stars",
+        "标签: deep-learning, paper"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(1628 stars)和标签(deep-learning, paper)的启发式评分。",
+      "suggested_tags": [
+        "deep-learning",
+        "paper"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 codewhale-hq/Codewhale，Open-source agent for terminal, web, and desktop. Contributi",
+      "tech_highlights": [
+        "Rust 项目, 41316 stars",
+        "标签: agent-client-protocol, agent-orchestration, ai-agent"
+      ],
+      "relevance_score": 7,
+      "reason": "基于热度(41316 stars)和标签(agent-client-protocol, agent-orchestration, ai-agent)的启发式评分。",
+      "suggested_tags": [
+        "agent-client-protocol",
+        "agent-orchestration",
+        "ai-agent",
+        "ai-coding",
+        "cli"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 jd-opensource/AnyDive，A unified Anything-Use Agent (AUA) framework by Joy Future A",
+      "tech_highlights": [
+        "JavaScript 项目, 902 stars"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(902 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/im4codes/imcodes",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/jerry-ai-dev/MODULAR-RAG-MCP-SERVER",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/msgi/nlp-journey",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/codewhale-hq/Codewhale",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/jd-opensource/AnyDive",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 0,
+      "total_count": 5,
+      "passed_count": 0
+    }
+  },
+  "errors": []
+}

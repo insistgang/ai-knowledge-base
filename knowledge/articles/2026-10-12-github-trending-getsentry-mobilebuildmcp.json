@@ -1,0 +1,33 @@
+{
+  "id": "github-20261012-getsentry-mobilebuildmcp",
+  "title": "getsentry/MobileBuildMCP: Sentry 开源的 MCP 服务器与 CLI，为 AI 编码代理提供 iOS/macOS 项目构建工具，支持 Xcod",
+  "source": "github-trending",
+  "source_url": "https://github.com/getsentry/MobileBuildMCP",
+  "collected_at": "2026-10-12T00:00:00Z",
+  "summary": "Sentry 开源的 MCP 服务器与 CLI，为 AI 编码代理提供 iOS/macOS 项目构建工具，支持 Xcode 与 xcodebuild。",
+  "analysis": {
+    "tech_highlights": [
+      "单一包同时提供 CLI 与 MCP 服务器两种模式",
+      "面向 AI 代理的 Xcode/xcodebuild 构建工具集成",
+      "提供 Cursor、Claude Code、Codex 等客户端的配置示例",
+      "附带可选的 Agent Skills 引导代理使用工具"
+    ],
+    "relevance_score": 7,
+    "reason": "为 AI 编码代理操作 iOS/macOS 构建流程提供直接可用的 MCP 工具，对移动端开发者有实际帮助；但受限于 macOS 14.5+ 与 Xcode 16+ 环境，且项目标注为非生产用途，适用范围较窄。",
+    "risks": []
+  },
+  "tags": [
+    "mcp",
+    "mcp-server",
+    "xcode",
+    "xcodebuild",
+    "ios",
+    "macos",
+    "typescript",
+    "ai-agent"
+  ],
+  "audience": [
+    "developer"
+  ],
+  "status": "reviewed"
+}

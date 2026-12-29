@@ -1,0 +1,207 @@
+{
+  "source": "github",
+  "collected_at": "2026-11-13T00:00:00Z",
+  "items": [
+    {
+      "name": "stixez/droid-mcp",
+      "url": "https://github.com/stixez/droid-mcp",
+      "summary": "Let an AI use your Android phone: an app and an SDK with 170+ MCP tools (calendar, SMS, files, camera, notifications, screen control) for Claude Code, Codex, Cursor or on-device models, with approvals on the phone.",
+      "stars": 90,
+      "language": "Kotlin",
+      "topics": [
+        "accessibility-service",
+        "ai-agent",
+        "ai-tools",
+        "android",
+        "android-automation",
+        "android-library",
+        "claude",
+        "function-calling",
+        "jitpack",
+        "kotlin",
+        "llm",
+        "local-llm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "on-device-ai",
+        "privacy",
+        "sdk",
+        "shizuku",
+        "tool-calling"
+      ],
+      "readme_excerpt": "droid-mcp\nLet an AI use your Android phone.\nAn app and an SDK that turn calendar, contacts, SMS, files, camera, notifications, screen control and more\ninto <a href=\" tools for Claude, Codex, Cursor or an on-device model.\nThree ways to use it:\nThe app: install it, allow what you're comfortable with, and connect Claude Code, Codex or Cursor. No code needed.\nSDK, on-device: your app runs a local model that calls the tools directly.\nSDK, MCP server: your app runs an HTTP server on the phone that any MCP client can reach over Wi-Fi.\nThere are 170+ tools in 50+ modules, each with only its own permissions. See all tools.\nUse your phone from Claude Code\n1. Install the app. Download droid-mcp- -arm64-v8a.apk from the latest release (older 32-bit phones: armeabi-v7a ). Obtainium can keep it updated.\n2. Allow what clients may use. The setup screen explains each permission and how many tools it unlocks. Only notifications are needed.\n3. Start the server and copy the command into a terminal on your computer:\nTo skip retyping the token, open Computers > Add a computer > \"Connect through its browser\" and copy the command from the page it gives you.\nThe same card has config for Codex and JSON for"
+    },
+    {
+      "name": "darkzOGx/youtube-automation-agent",
+      "url": "https://github.com/darkzOGx/youtube-automation-agent",
+      "summary": "Self-hosted YouTube automation and AI video generator. Turn a topic, article or GitHub repo into narrated videos and Shorts with captions, thumbnails and YouTube SEO. Review scenes, schedule uploads and learn from analytics. Works with Ollama, Gemini and OpenAI. Dashboard, CLI and MCP server.",
+      "stars": 5880,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "ai-video-generator",
+        "content-automation",
+        "content-creation",
+        "faceless-youtube",
+        "ffmpeg",
+        "mcp-server",
+        "nodejs",
+        "ollama",
+        "self-hosted",
+        "text-to-speech",
+        "text-to-video",
+        "video-automation",
+        "video-generation",
+        "youtube",
+        "youtube-api",
+        "youtube-automation",
+        "youtube-seo",
+        "youtube-shorts",
+        "youtube-uploader"
+      ],
+      "readme_excerpt": "YouTube Automation Agent\nTurn a topic, article or GitHub repository into a narrated YouTube video and vertical Shorts. This self-hosted AI video generator lets you edit the script before paying for media, fix individual scenes and download the finished files. Connect a channel when you want to schedule uploads and learn from retention data.\nDownload the 11-second sample · Quick start · AI providers · CLI · MCP · Docker\nThe demo uses a fictional channel and AI-generated illustrations. The sample is a silent MP4 rendered locally from three slides of plain text.\nQuick start\nUse Node.js 22.13+ and npm. These instructions follow master , which can be ahead of the latest release.\nThe last command prints the path to a new MP4 in data/videos/ . It uses Sharp and FFmpeg on your machine. No API key, browser download or YouTube account is required. If the optional FFmpeg binary is unavailable, install FFmpeg or set FFMPEG PATH . Troubleshooting\nMake your own video without keys\nRun npm run demo and open localhost:3456. Choose Create video → Local storyboard . Try a vertical frame, pick a backdrop and select Render MP4 . Download your cut before closing the dialog. The demo uses temporary data"
+    },
+    {
+      "name": "849879772/recruitops-agent",
+      "url": "https://github.com/849879772/recruitops-agent",
+      "summary": "Local-first recruitment intelligence and application operations agent",
+      "stars": 167,
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "campus-recruitment",
+        "fastapi",
+        "mcp",
+        "pgvector",
+        "playwright",
+        "rag",
+        "recruitment"
+      ],
+      "readme_excerpt": "RecruitOps 秋招工作台\n一个面向校园招聘的 Windows 桌面软件：发现和筛选岗位、补全 JD、匹配评分、辅助投递、维护投递进度、处理招聘邮件，并把笔试、面试和待办统一到一处。\n主要功能\n功能 能做什么\n校招岗位发现 从招聘聚合来源获取公司和校招入口，持续维护可抓取的官网来源\n岗位抓取与 JD 补全 抓取岗位列表，先按标题关键词筛选，再补全需要分析的岗位详情\n简历解析与匹配评分 从简历生成技能、项目摘要和岗位关键词，按个人背景给岗位评分并解释优势与不足\n内置招聘浏览器 在软件内打开招聘官网、保留登录状态、扫描表单并进行简历闪填\n投递记录 手动登记或从内置浏览器保存投递，维护已投递、笔试、面试、Offer 和已挂阶段\n官网进度复核 只复核未挂岗位，读取官方投递记录页并保留阶段证据，不用低优先级信息覆盖已确认进度\n招聘邮箱 通过只读 IMAP 同步招聘邮件，识别投递、测评、笔试、面试和拒信\n日程与待办 将有明确时间的招聘事项加入日程，将时间未定的事项保留为待办\n求职助理 用自然语言查询岗位、处理邮件、复核投递进度、运行抓取和管理定时任务\n自动化任务 为抓取、评分、邮箱处理和投递复核设置多个每日执行时间，查看执行详情和失败原因\n下载与启动\n系统要求\nWindows 10 或 Windows 11，64 位\n建议至少 8 GB 内存\n建议预留 3 GB 可用磁盘空间\n能访问模型 API、招聘网站和邮箱 IMAP 服务的网络\n1. 下载桌面版\n当前稳定版为 RecruitOps v0.1.7（2026-10-07），请下载 RecruitOps-v0.1.7.zip ：\nGitHub Releases\nGitee v0.1.7 更新说明\n123 云盘（永久分享，安装包与校验文件）\n下载完成后可按需核对 SHA-256：\n如果旧版已经爬取到岗位，或已有投递记录、招聘邮件，请先阅读已有数据的桌面版升级步骤。不要直接把旧版 .data 复制到不同安装路径。\n本版重点完善官网页面与截图证据复核、岗位对应关系人工确认、邮件识别重试与多岗位测评关联、定时任务启动与部分成果汇报，并优化登录保留、启动备份和投递看板。完整范围与限制见 v0.1.7 更新说明。\n2. 完整解压\n将压缩包完整解压到可写的短路径，例如：\n不要直接在压缩包预览窗口中运行，也不要只复制其中的 EXE。数据库、Python、Node.js、Chromium 和 PostgreSQL 都是软件的内部组件，必须和主程序保持原有目录结构。\n3. 启动唯一入口\n双击：\n普通用户只需要运行这一个文件，不需要启动 CMD 脚本，也不需要单独启动目录里的其他程序。首次启动会初始化本地数据库和运行组件，时间可能比之后启动稍长。\n桌面版不要求预先安装 Docker、Python、Node.js、PostgreSQL 或"
+    },
+    {
+      "name": "jxlarrea/voice-satellite-card-llm-tools",
+      "url": "https://github.com/jxlarrea/voice-satellite-card-llm-tools",
+      "summary": "LLM tools for Home Assistant that extends Voice Satellite with weather, financial, image and video search capabilities. Provides tools that conversation agents (OpenAI, Google Generative AI, Anthropic, Ollama, etc.) can use to search for images and YouTube videos, with results displayed directly on screen.",
+      "stars": 85,
+      "language": "Python",
+      "topics": [
+        "hacs",
+        "hacs-integration",
+        "home-assistant",
+        "homeassistant",
+        "homeassistant-integration",
+        "searching",
+        "videos",
+        "voice-assistant",
+        "voice-control"
+      ],
+      "readme_excerpt": "Extend your voice assistant's capabilities with web, Wikipedia, image, video search, weather forecast, and financial data tools for Home Assistant's LLM integrations. When paired with the Voice Satellite, results are displayed directly in the card UI.\nScreenshot\nTable of Contents\nHow It Works\nFeatures\nWeb Search\nWikipedia\nImage Search\nVideo Search\nWeather Forecast\nFinancial Data\nEntity Card\nPrerequisites\nInstallation\nSetup\nProvider Setup\nConfiguration Options\nTroubleshooting\nHow It Works\nThis integration registers LLM API tools with Home Assistant. When a conversation agent (OpenAI, Google Generative AI, Anthropic, Ollama, etc.) receives a request, it can call these tools to fetch results. The Voice Satellite renders the results visually.\nExample voice commands:\n\"Search the web for best restaurants in Tokyo\"\n\"Tell me about Marie Curie\"\n\"Show me pictures of golden retrievers\"\n\"Search for videos on how to make sourdough bread\"\n\"What's the weather like tomorrow?\"\n\"What's the price of Apple stock?\"\n\"How much is Bitcoin right now?\"\n\"Convert 100 USD to EUR\"\nRequires the Voice Satellite. Without it, the tools still return data to the conversation agent but there will be no visual display."
+    },
+    {
+      "name": "appcypher/awesome-mcp-servers",
+      "url": "https://github.com/appcypher/awesome-mcp-servers",
+      "summary": "Awesome MCP Servers - A curated list of Model Context Protocol servers",
+      "stars": 5871,
+      "language": "unknown",
+      "topics": [
+        "ai",
+        "anthropic-claude",
+        "awesome",
+        "context",
+        "mcp",
+        "model-context-protocol",
+        "servers",
+        "tool-use",
+        "tools"
+      ],
+      "readme_excerpt": "Awesome MCP Servers\nA curated list of awesome Model Context Protocol (MCP) servers. MCP is an open protocol that enables AI models to securely interact with local and remote resources through standardized server implementations. This list focuses on production-ready and experimental MCP servers that extend AI capabilities through file access, database connections, API integrations, and other contextual services.\n⚠️ Security Warning\n[!WARNING]\nWhen running MCP servers without proper sandboxing, they can execute arbitrary code on your system with the same permissions as the host process. This creates significant security risks.\nSecurity Risks:\n- System Access : Full access to files, network, and system resources\n- Code Execution : Can run any command on your machine\n- Prompt Injection : Malicious prompts could trigger unintended server actions\n- Data Exposure : Sensitive data may be accessed or leaked\nBest Practices:\n- Use official implementations (marked with ⭐) when available\n- Run servers in VMs or isolated environments\n- Review code before installation\n- Limit permissions to minimum required\n- Monitor server activity\nExamples of Supported Clients\nMCP Host Documentation\nClaude Des"
+    },
+    {
+      "name": "Quiet-Signals-Lab/RAG-Assistant-for-Zotero",
+      "url": "https://github.com/Quiet-Signals-Lab/RAG-Assistant-for-Zotero",
+      "summary": "An open‑source desktop RAG application that enables semantic search across your Zotero library. Easily discover conceptually related papers and ideas within your PDF collection using local or cloud‑based LLMs. The app provides source attribution, metadata filtering, and seamless integration with Zotero. macOS, Linux, Windows.",
+      "stars": 165,
+      "language": "Python",
+      "topics": [
+        "knowledge-base",
+        "knowledge-management",
+        "ollama-api",
+        "rag-chatbot",
+        "research-assistant",
+        "zotero"
+      ],
+      "readme_excerpt": "RAG Assistant for Zotero\nA reference desk for your Zotero library using semantic search of the contents of your entire PDF collection. Ask for a topic, a title, or an author and year, and the desk returns a ranked bibliography of the items in your library that bear on it, with the passages that matched, open at the page. This can then be used as context to narrow down your list in RAG Mode.\nStart in Reference Desk Mode for literature discovery.\nContinue in RAG Mode with saved context from earlier search.\nWhat It Does\nThe app indexes the full text of the PDFs in your Zotero library and searches it by meaning and by keyword. The desk has three panes:\nAsk : the query desk. What you type is read for its limits (years, authors, tags, collections, kinds of item, exclusions), shown as chips you can remove. Your searches collect in a query log so you can retrace the trail.\nBrowse : the bibliography. Items ranked by their best passage, each with a full reference, the sentence that matched and its page. Relevance is shown as strong, good, weak or see also, never as a percentage.\nVerify : the evidence. Every passage that matched the selected item, with your terms marked, one click from the PD"
+    },
+    {
+      "name": "Oct4Pie/toolbridge",
+      "url": "https://github.com/Oct4Pie/toolbridge",
+      "summary": "Enable tool/function calling for any LLM, in OpenAI and Ollama API formats, adding universal function calling to models without native support. Use local or cloud models with full agent capabilities.",
+      "stars": 82,
+      "language": "TypeScript",
+      "topics": [],
+      "readme_excerpt": "Tool calling for models that don't support it natively, through the OpenAI, Anthropic and Ollama APIs your clients already use.\nQuick start ·\nClients ·\nGateway ·\nDoctor ·\nDocs\nToolBridge sits between your client and the model. It describes the client's tools in the prompt, reads the XML the model writes back, and returns it as a normal structured tool call.\nThe model writes Your client receives\nWhat's inside\nUse it to\nStandalone proxy Give one backend tool calling and translate between API formats\nGateway Share models with a team: per-key quotas, provider failover and usage history\nDoctor Check how well a local inference server handles tool calls\nQuick start\nYou need Node.js 20 or newer. With a local Ollama server running:\ntoolbridge-proxy --help lists the other settings. Or run it from source:\nChoose a backend in .env :\nFor another OpenAI-compatible service, also set BACKEND LLM BASE URL . Then start the proxy:\nAsk for a tool call, using a model your backend has:\nIf your model already supports tools, set TOOLBRIDGE PASS TOOLS=true to send them natively. To find out, run node dist/src/cli.js doctor recommend --url --model your-model .\n[!IMPORTANT]\nOnly this computer can connect by"
+    },
+    {
+      "name": "TabularisDB/tabularis",
+      "url": "https://github.com/TabularisDB/tabularis",
+      "summary": "Tabularis is an open-source SQL workspace for MySQL/MariaDB, SQLite and PostgreSQL, with 30+ additional drivers available through plugins. Its MCP server lets AI agents explore schemas and run queries, with approval required for writes by default.",
+      "stars": 5861,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agent",
+        "ai-assistant",
+        "cross-platform",
+        "database-client",
+        "database-gui",
+        "database-tool",
+        "er-diagram",
+        "mariadb",
+        "mcp",
+        "mcp-server",
+        "mysql",
+        "postgresql",
+        "rust",
+        "sql",
+        "sql-editor",
+        "sql-notebook",
+        "sqlite",
+        "tauri",
+        "typescript",
+        "visual-query-builder"
+      ],
+      "readme_excerpt": "Tabularis\nTabularis is an open-source SQL workspace for MySQL/MariaDB, SQLite and PostgreSQL, with 30+ additional drivers available through plugins. Its MCP server lets AI agents explore schemas and run queries, with approval required for writes by default.\n<a href=\" ·\n<a href=\" ·\n<a href=\" ·\nChangelog\nEnglish ·\nItaliano ·\nEspañol ·\n中文 ·\nFrançais ·\nDeutsch ·\n日本語 ·\nРусский ·\nTagalog ·\n한국어 ·\nPortuguês (Brasil) ·\nالعربية\nThe app also supports Traditional Chinese, Vietnamese and Indonesian.\nDownload\nOr use the install script for your system:\nOr grab an installer directly:\nThe app UI is available in English, Italian, Spanish, Chinese (Simplified), Chinese (Traditional), French, German, Japanese, Russian, Korean, Tagalog, Portuguese (Brazilian), Vietnamese, Arabic and Indonesian.\n[!TIP]\nDiscord: Join our Discord server to talk with the maintainers, share feedback, and get help from the community.\nTable of Contents\nWhy tabularis?\nDatabase support\nInstallation\nInstall script\nWindows\nmacOS\nLinux (Snap)\nLinux (Flatpak)\nLinux (AppImage)\nArch Linux (AUR)\nSolus Linux (eopkg)\nUpdates\nDiscord\nChangelog\nFeatures\nConnection Management\nDatabase Explorer\nSQL Editor\nSQL Notebooks\nKeyboard Shortcuts\nVi"
+    },
+    {
+      "name": "taishan666/MaxKB4j",
+      "url": "https://github.com/taishan666/MaxKB4j",
+      "summary": "MaxKB4j is an open-source LLMOps platform for LLM workflow applications and RAG developed based on the Java language. The project mainly draws on MaxKB, Dify and FastGPT, and combines the advantages of the two into one project. It is redesigned and developed using the high-performance, high-stability and secure reliable JAVA language. ",
+      "stars": 150,
+      "language": "Java",
+      "topics": [
+        "agent",
+        "ai",
+        "chatgpt",
+        "llm",
+        "llmops"
+      ],
+      "readme_excerpt": "🧠 MaxKB4j\nMax Knowledge Brain for Java — an enterprise-grade AI brain for Java teams, with zero friction\nAn out-of-the-box, model-agnostic RAG + LLM workflow engine built on Java 21 + Spring Boot 3 (Virtual Threads)\nIntelligent customer service · Enterprise knowledge bases · Data analysis · Research & education\n[ 中文（简体） ] [ English ]\n💬 Found a problem or have a suggestion? Feel free to open an <a href=\"\n✨ Key Capabilities · 🚀 Quick Start · 🌐 (demo / demo@123456) · 📄 Docs · 🗒️ Changelog · 🤝 Contributing\nWhy Choose MaxKB4j?\nEnterprises face four common challenges when adopting LLM applications, and MaxKB4j answers each one:\nPain Point MaxKB4j Answer\nComplex integration — mainstream platforms rely on Python / TS ecosystems, making adoption costly for Java teams Pure Java native — built on the Spring Boot 3 stack; existing Java engineers can extend it directly with zero cross-language cost\nSerious hallucinations — generic LLMs know nothing about internal enterprise data Production-grade RAG — document parsing → chunking → vectorization → hybrid retrieval → Reranker re-ranking, with traceable answers\nConcurrency bottlenecks — traditional architectures cannot sustain high-concurrency Q&A"
+    },
+    {
+      "name": "SeldomQA/auto-wing",
+      "url": "https://github.com/SeldomQA/auto-wing",
+      "summary": "auto-wing is a tool that uses LLM to assist automated testing",
+      "stars": 79,
+      "language": "Python",
+      "topics": [
+        "deepseek",
+        "openai",
+        "playwright",
+        "qwen",
+        "selenium"
+      ],
+      "readme_excerpt": "auto-wing\nauto-wing is a tool that uses LLM to assist automated testing, give your automated testing wings.\nauto-wing是一个利用LLM辅助自动化测试的工具, 为你的自动化测试插上AI的翅膀。\nFeatures\n⭐ 多端支持：主流 playwright 、 selenium 、 appium 库，覆盖 Web UI 与 App UI 的 AI 操作。\n⭐ 多模型： openai 、 deepseek 、 qwen 、 doubao 、 gemini 和 kimi ，模型版本可通过环境变量自定义。\n⭐ 多种操作： ai action （页面操作）、 ai query （信息查询）、 ai assert （智能断言）、 ai function cases （功能用例生成）。\n⭐ 丰富的动作集： click 、 fill 、 press 、 select （下拉框）、 hover 、 check / uncheck 、 scroll 、 upload 。\n⭐ 视觉模式：截图随请求传给视觉模型辅助定位（ AUTOWING VISION=true ），不支持时自动降级为纯文本。\n⭐ 失败重试与重规划：动作失败/非法响应时自动携带错误信息重新规划，失效缓存自动淘汰。\n⭐ 跨 frame 覆盖：标记注入与元素采集覆盖同源 iframe 与 open Shadow DOM 。\n⭐ 智能缓存管理：进程级共享缓存，减少 LLM 调用，提升执行速度。\n⭐ 调试辅助：操作超时、失败自动截图、执行轨迹（ trace.jsonl ）、 AUTOWING DEBUG 全量日志。\n⭐ 可测试性：支持注入自定义 LLM 客户端，离线 Mock 测试无需真实模型。\n⭐ 无痛集成到现有自动化项目（ pytest 、 unittest ）中。\nInstall\n支持pip安装， python >= 3.10 。\nSetting Env\n方法一\n申请LLM需要的key，在项目的根目录下创建 .env 文件。\nProvider Website Environment Variables（ .env ）\n✅OpenAI AUTOWING MODEL PROVIDER=openai OPENAI API KEY=sk-proj-abdefghijklmnopqrstwvwxyz0123456789\n✅DeepSeek AUTOWING MODEL PROVIDER=deepseek DEEPSEEK API KEY=sk-abdefghijklmnopqrstwvwxyz0123456789\n✅千问 AUTOWING MODEL PROVIDER=qwen DASHSCOPE API KEY=s"
+    }
+  ]
+}

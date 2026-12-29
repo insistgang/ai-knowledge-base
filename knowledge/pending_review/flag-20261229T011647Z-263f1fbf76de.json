@@ -1,0 +1,759 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-11-06T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": 6.7,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/JuliaReinforcementLearning/ReinforcementLearning.jl",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 7,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "仅列出 Policy/Environment/Stop Condition/Hook 等抽象与示例组件，缺乏具体算法实现或基准数据支撑"
+        }
+      ],
+      "overall_comment": "摘要准确概括了 Julia RL 包的核心组件与设计原则，但技术细节主要停留在 README 示例层面，未展示算法覆盖或性能证据。",
+      "raw": {
+        "name": "JuliaReinforcementLearning/ReinforcementLearning.jl",
+        "url": "https://github.com/JuliaReinforcementLearning/ReinforcementLearning.jl",
+        "summary": "A reinforcement learning package for Julia",
+        "stars": 656,
+        "language": "Julia",
+        "topics": [
+          "deep-q-network",
+          "deep-reinforcement-learning",
+          "julia",
+          "machine-learning",
+          "reinforcement-learning"
+        ],
+        "readme_excerpt": "ReinforcementLearning.jl ,\nas the name says, is a package for reinforcement learning research in Julia.\nOur design principles are:\nReusability and extensibility : Provide elaborately designed components and\ninterfaces to help users implement new algorithms.\nEasy experimentation : Make it easy for new users to run benchmark\nexperiments, compare different algorithms, evaluate and diagnose agents.\nReproducibility : Facilitate reproducibility from traditional tabular\nmethods to modern deep reinforcement learning algorithms.\n🏹 Get Started\nThe above simple example demonstrates four core components in a general\nreinforcement learning experiment:\nPolicy . The\nRandomPolicy\nis the simplest instance of\nAbstractPolicy .\nIt generates a random action at each step.\nEnvironment . The\nCartPoleEnv\nis a typical\nAbstractEnv\nto test reinforcement learning algorithms.\nStop Condition . The\nStopAfterNSteps(1 000)\nis to inform that our experiment should stop after\n1 000 steps.\nHook . The\nTotalRewardPerEpisode\nstructure is one of the most common\nAbstractHook s.\nIt is used to collect the total reward of each episode in an experiment.\nCheck out the tutorial page to learn how these four\ncomponents are assemble"
+      },
+      "analysis": {
+        "summary": "Julia 语言强化学习研究包，提供策略、环境、停止条件、钩子等可复用组件与接口，便于实现新算法、运行基准实验并保证可复现性。",
+        "tech_highlights": [
+          "以 Policy/Environment/Stop Condition/Hook 四类核心组件抽象 RL 实验流程",
+          "强调可复用性与可扩展性，便于用户实现新算法",
+          "支持从传统表格方法到现代深度强化学习算法的可复现实验",
+          "内置 CartPoleEnv、RandomPolicy、StopAfterNSteps、TotalRewardPerEpisode 等示例组件"
+        ],
+        "relevance_score": 7,
+        "reason": "为 Julia 生态提供结构化的强化学习研究与实验框架，对使用 Julia 做 RL 开发或研究有直接帮助；但受众受限于 Julia 语言生态，且 README 摘录未展示性能或算法覆盖的具体证据。",
+        "suggested_tags": [
+          "reinforcement-learning",
+          "julia",
+          "deep-reinforcement-learning",
+          "machine-learning",
+          "research-framework"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "source": "github",
+      "source_index": 8,
+      "alignment_valid": true,
+      "weighted_total": 5.85,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/opendilab/awesome-multi-modal-reinforcement-learning",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 4,
+        "relevance": 6,
+        "originality": 4,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "仅论文标题与分类，无技术方法或实现细节"
+        },
+        {
+          "field": "originality",
+          "note": "典型 awesome-list，缺乏独特内容或筛选标准说明"
+        }
+      ],
+      "overall_comment": "摘要准确描述为按会议年份整理的 MMRL 论文清单；本身不含代码或实现细节，技术深度有限，与 LLM/Agent 相关性一般，属资源索引类项目。",
+      "raw": {
+        "name": "opendilab/awesome-multi-modal-reinforcement-learning",
+        "url": "https://github.com/opendilab/awesome-multi-modal-reinforcement-learning",
+        "summary": "A curated list of Multi-Modal Reinforcement Learning resources (continually updated)",
+        "stars": 622,
+        "language": "unknown",
+        "topics": [],
+        "readme_excerpt": "Awesome Multi-Modal Reinforcement Learning\nThis is a collection of research papers for Multi-Modal reinforcement learning (MMRL) .\nAnd the repository will be continuously updated to track the frontier of MMRL.\nSome papers may not be relevant to RL, but we include them anyway as they may be useful for the research of MMRL.\nWelcome to follow and star!\nIntroduction\nMulti-Modal RL agents focus on learning from video (images), language (text), or both, as humans do. We believe that it is important for intelligent agents to learn directly from images or text, since such data can be easily obtained from the Internet.\nTable of Contents\nAwesome Multi-Modal Reinforcement Learning\nIntroduction\nTable of Contents\nPapers\nICML 2026\nICLR 2026\nNeurIPS 2025\nICML 2025\nICLR 2025\nICLR 2024\nICLR 2023\nICLR 2022\nICLR 2021\nICLR 2019\nNeurIPS 2024\nNeurIPS 2023\nNeurIPS 2022\nNeurIPS 2021\nNeurIPS 2018\nICML 2024\nICML 2022\nICML 2019\nICML 2017\nCVPR 2024\nCVPR 2022\nCoRL 2022\nOther\nArXiv\nContributing\nLicense\nPapers\nICML 2026\nAIR-VLA: Vision-Language-Action Systems for Aerial Manipulation\nJianli Sun, Bin Tian, Qiyao Zhang, Chengxiang Li, Zihan Song, Zhiyong Cui, Yisheng Lv, Yonglin Tian\nKeywords: aerial manipulation b"
+      },
+      "analysis": {
+        "summary": "OpenDILab 维护的多模态强化学习（MMRL）论文精选列表，按会议年份整理，持续更新，覆盖视觉、语言与动作结合的研究方向。",
+        "tech_highlights": [
+          "按 ICML/ICLR/NeurIPS/CVPR 等会议与年份分类的论文索引",
+          "聚焦多模态强化学习，涵盖视觉-语言-动作（VLA）等前沿方向",
+          "持续更新以追踪 MMRL 研究前沿"
+        ],
+        "relevance_score": 6,
+        "reason": "作为论文资源清单，对多模态强化学习研究者有检索和入门价值，但本身不含代码或可复现实现，短期工程价值有限。",
+        "suggested_tags": [
+          "awesome-list",
+          "multi-modal",
+          "reinforcement-learning",
+          "vision-language-action",
+          "research-papers"
+        ],
+        "audience": [
+          "researcher",
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 6.7,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/JuliaReinforcementLearning/ReinforcementLearning.jl",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "仅列出 Policy/Environment/Stop Condition/Hook 等抽象与示例组件，缺乏具体算法实现或基准数据支撑"
+            }
+          ],
+          "overall_comment": "摘要准确概括了 Julia RL 包的核心组件与设计原则，但技术细节主要停留在 README 示例层面，未展示算法覆盖或性能证据。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 7.2,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/win4r/codebase-memory-mcp-pro",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "formatting",
+              "note": "topics 为空，README 摘录含 B 站推广且 explore 工具描述被截断"
+            },
+            {
+              "field": "originality",
+              "note": "价值主要依赖上游项目，fork 自身增量有限"
+            }
+          ],
+          "overall_comment": "摘要准确说明社区 fork 定位与集成修复，技术细节具体（增量索引、CALLS 边、Cypher 查询、explore 工具），但 README 摘录被截断且含推广内容，受众与标签信息不足。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 7.05,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/datamllab/HarborRL",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要提及 GRPO/PPO/DAPO 等具体算法，但 README 摘录仅笼统称“多种训练算法”，证据支持不足"
+            },
+            {
+              "field": "technical_depth",
+              "note": "更新日志条目较零散，缺少架构或实现细节"
+            }
+          ],
+          "overall_comment": "摘要概括了 Agentic RL 框架定位，技术亮点（Slime 管线、沙箱 rollout、Hub 部署、性能分析）有 README 更新日志支撑，但算法列表与成熟度证据有限。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 7.45,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/KnowledgeXLab/LeanRAG",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "架构流程描述被截断，缺少具体实现与基准细节"
+            },
+            {
+              "field": "originality",
+              "note": "性能数据来自作者自述，缺乏独立验证"
+            }
+          ],
+          "overall_comment": "摘要准确反映 AAAI-26 收录的 KG-RAG 框架，语义聚合与分层检索机制描述清晰，46% 冗余降低有 README 支撑但属作者自述。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.85,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/proroklab/VectorizedMultiAgentSimulator",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [],
+          "overall_comment": "摘要准确概括 VMAS 的向量化可微仿真器定位，技术细节充分（PyTorch 物理引擎、传感器、框架兼容），标签与受众清晰。"
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": 8.15,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/Lyra-stellAI/BYO-LLM-WIKI",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及本地优先存储（JSON/SQLite）与 Flask 单应用形态，可补充以更完整"
+            },
+            {
+              "field": "originality",
+              "note": "HNSW、上下文检索、deepagents 均为已有技术，项目价值主要在组合与本地化"
+            }
+          ],
+          "overall_comment": "摘要准确覆盖核心特性，技术细节有 README 支撑（双层 HNSW、上下文检索、deepagents 知识图谱、跨会话记忆），与 LLM/RAG/Agent 高度相关；创新多为已有技术组合，技能生成依赖 Claude 与人工审核，通用性待验证。"
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": 7.3,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/YuuLuo/spirenet",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 6,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未说明依赖用户自有游戏副本这一使用前提"
+            },
+            {
+              "field": "relevance",
+              "note": "与 AI/LLM/Agent 主题关联较弱，更偏游戏强化学习工程"
+            }
+          ],
+          "overall_comment": "摘要准确概括项目构成，技术细节（实体 Transformer、异步 PPO、无头宿主、19M EMA 权重）有来源支持；属游戏 RL 应用，与 LLM/Agent 相关性有限，胜率数据被截断无法核实。"
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": 7.65,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/The-Knowledge-Graph-Guys/vault-ld",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 7,
+            "relevance": 7,
+            "originality": 8,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据仅描述规范理念，缺少具体实现、工具链或验证案例"
+            },
+            {
+              "field": "relevance",
+              "note": "与 LLM 工作流的结合点有提及但未展开，相关性中等"
+            }
+          ],
+          "overall_comment": "摘要清晰传达 YAML-LD frontmatter + 共享 @context 映射 RDF 的核心思路，与 agent memory、知识图谱相关；定位为开放规范，实现与生态成熟度证据不足。"
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": 5.85,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/opendilab/awesome-multi-modal-reinforcement-learning",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 4,
+            "relevance": 6,
+            "originality": 4,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "仅论文标题与分类，无技术方法或实现细节"
+            },
+            {
+              "field": "originality",
+              "note": "典型 awesome-list，缺乏独特内容或筛选标准说明"
+            }
+          ],
+          "overall_comment": "摘要准确描述为按会议年份整理的 MMRL 论文清单；本身不含代码或实现细节，技术深度有限，与 LLM/Agent 相关性一般，属资源索引类项目。"
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": 8.7,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/nowledge-co/hawdb",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 9,
+            "relevance": 9,
+            "originality": 8,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "缺少性能基准或生产使用案例，成熟度无法从证据判断"
+            }
+          ],
+          "overall_comment": "摘要准确概括 AI 原生嵌入式数据库定位，技术细节丰富（统一检索流水线、显式预算、快照一致性、写时复制分支），与 Agent 上下文层需求高度契合；项目较新，生产验证证据不足。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 10,
+        "total_count": 10,
+        "passed_count": 8
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-11-06.json",
+    "knowledge/articles/2026-11-06-github-trending-win4r-codebase-memory-mcp-pro.json",
+    "knowledge/articles/2026-11-06-github-trending-datamllab-harborrl.json",
+    "knowledge/articles/2026-11-06-github-trending-knowledgexlab-leanrag.json",
+    "knowledge/articles/2026-11-06-github-trending-proroklab-vectorizedmultiagentsimulator.json",
+    "knowledge/articles/2026-11-06-github-trending-lyra-stellai-byo-llm-wiki.json",
+    "knowledge/articles/2026-11-06-github-trending-yuuluo-spirenet.json",
+    "knowledge/articles/2026-11-06-github-trending-the-knowledge-graph-guys-vault-ld.json",
+    "knowledge/articles/2026-11-06-github-trending-nowledge-co-hawdb.json",
+    "knowledge/metrics/cost-2026-11-06.json"
+  ],
+  "flagged_at": "2026-12-29T01:16:47Z",
+  "iteration": 1,
+  "analyses_count": 2,
+  "analyses": [
+    {
+      "summary": "Julia 语言强化学习研究包，提供策略、环境、停止条件、钩子等可复用组件与接口，便于实现新算法、运行基准实验并保证可复现性。",
+      "tech_highlights": [
+        "以 Policy/Environment/Stop Condition/Hook 四类核心组件抽象 RL 实验流程",
+        "强调可复用性与可扩展性，便于用户实现新算法",
+        "支持从传统表格方法到现代深度强化学习算法的可复现实验",
+        "内置 CartPoleEnv、RandomPolicy、StopAfterNSteps、TotalRewardPerEpisode 等示例组件"
+      ],
+      "relevance_score": 7,
+      "reason": "为 Julia 生态提供结构化的强化学习研究与实验框架，对使用 Julia 做 RL 开发或研究有直接帮助；但受众受限于 Julia 语言生态，且 README 摘录未展示性能或算法覆盖的具体证据。",
+      "suggested_tags": [
+        "reinforcement-learning",
+        "julia",
+        "deep-reinforcement-learning",
+        "machine-learning",
+        "research-framework"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "OpenDILab 维护的多模态强化学习（MMRL）论文精选列表，按会议年份整理，持续更新，覆盖视觉、语言与动作结合的研究方向。",
+      "tech_highlights": [
+        "按 ICML/ICLR/NeurIPS/CVPR 等会议与年份分类的论文索引",
+        "聚焦多模态强化学习，涵盖视觉-语言-动作（VLA）等前沿方向",
+        "持续更新以追踪 MMRL 研究前沿"
+      ],
+      "relevance_score": 6,
+      "reason": "作为论文资源清单，对多模态强化学习研究者有检索和入门价值，但本身不含代码或可复现实现，短期工程价值有限。",
+      "suggested_tags": [
+        "awesome-list",
+        "multi-modal",
+        "reinforcement-learning",
+        "vision-language-action",
+        "research-papers"
+      ],
+      "audience": [
+        "researcher",
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 6.7,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/JuliaReinforcementLearning/ReinforcementLearning.jl",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "仅列出 Policy/Environment/Stop Condition/Hook 等抽象与示例组件，缺乏具体算法实现或基准数据支撑"
+          }
+        ],
+        "overall_comment": "摘要准确概括了 Julia RL 包的核心组件与设计原则，但技术细节主要停留在 README 示例层面，未展示算法覆盖或性能证据。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 7.2,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/win4r/codebase-memory-mcp-pro",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "formatting",
+            "note": "topics 为空，README 摘录含 B 站推广且 explore 工具描述被截断"
+          },
+          {
+            "field": "originality",
+            "note": "价值主要依赖上游项目，fork 自身增量有限"
+          }
+        ],
+        "overall_comment": "摘要准确说明社区 fork 定位与集成修复，技术细节具体（增量索引、CALLS 边、Cypher 查询、explore 工具），但 README 摘录被截断且含推广内容，受众与标签信息不足。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 7.05,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/datamllab/HarborRL",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要提及 GRPO/PPO/DAPO 等具体算法，但 README 摘录仅笼统称“多种训练算法”，证据支持不足"
+          },
+          {
+            "field": "technical_depth",
+            "note": "更新日志条目较零散，缺少架构或实现细节"
+          }
+        ],
+        "overall_comment": "摘要概括了 Agentic RL 框架定位，技术亮点（Slime 管线、沙箱 rollout、Hub 部署、性能分析）有 README 更新日志支撑，但算法列表与成熟度证据有限。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 7.45,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/KnowledgeXLab/LeanRAG",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "架构流程描述被截断，缺少具体实现与基准细节"
+          },
+          {
+            "field": "originality",
+            "note": "性能数据来自作者自述，缺乏独立验证"
+          }
+        ],
+        "overall_comment": "摘要准确反映 AAAI-26 收录的 KG-RAG 框架，语义聚合与分层检索机制描述清晰，46% 冗余降低有 README 支撑但属作者自述。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.85,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/proroklab/VectorizedMultiAgentSimulator",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [],
+        "overall_comment": "摘要准确概括 VMAS 的向量化可微仿真器定位，技术细节充分（PyTorch 物理引擎、传感器、框架兼容），标签与受众清晰。"
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": 8.15,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/Lyra-stellAI/BYO-LLM-WIKI",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及本地优先存储（JSON/SQLite）与 Flask 单应用形态，可补充以更完整"
+          },
+          {
+            "field": "originality",
+            "note": "HNSW、上下文检索、deepagents 均为已有技术，项目价值主要在组合与本地化"
+          }
+        ],
+        "overall_comment": "摘要准确覆盖核心特性，技术细节有 README 支撑（双层 HNSW、上下文检索、deepagents 知识图谱、跨会话记忆），与 LLM/RAG/Agent 高度相关；创新多为已有技术组合，技能生成依赖 Claude 与人工审核，通用性待验证。"
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": 7.3,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/YuuLuo/spirenet",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 6,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未说明依赖用户自有游戏副本这一使用前提"
+          },
+          {
+            "field": "relevance",
+            "note": "与 AI/LLM/Agent 主题关联较弱，更偏游戏强化学习工程"
+          }
+        ],
+        "overall_comment": "摘要准确概括项目构成，技术细节（实体 Transformer、异步 PPO、无头宿主、19M EMA 权重）有来源支持；属游戏 RL 应用，与 LLM/Agent 相关性有限，胜率数据被截断无法核实。"
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": 7.65,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/The-Knowledge-Graph-Guys/vault-ld",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 7,
+          "relevance": 7,
+          "originality": 8,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据仅描述规范理念，缺少具体实现、工具链或验证案例"
+          },
+          {
+            "field": "relevance",
+            "note": "与 LLM 工作流的结合点有提及但未展开，相关性中等"
+          }
+        ],
+        "overall_comment": "摘要清晰传达 YAML-LD frontmatter + 共享 @context 映射 RDF 的核心思路，与 agent memory、知识图谱相关；定位为开放规范，实现与生态成熟度证据不足。"
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": 5.85,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/opendilab/awesome-multi-modal-reinforcement-learning",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 4,
+          "relevance": 6,
+          "originality": 4,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "仅论文标题与分类，无技术方法或实现细节"
+          },
+          {
+            "field": "originality",
+            "note": "典型 awesome-list，缺乏独特内容或筛选标准说明"
+          }
+        ],
+        "overall_comment": "摘要准确描述为按会议年份整理的 MMRL 论文清单；本身不含代码或实现细节，技术深度有限，与 LLM/Agent 相关性一般，属资源索引类项目。"
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": 8.7,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/nowledge-co/hawdb",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 9,
+          "relevance": 9,
+          "originality": 8,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "缺少性能基准或生产使用案例，成熟度无法从证据判断"
+          }
+        ],
+        "overall_comment": "摘要准确概括 AI 原生嵌入式数据库定位，技术细节丰富（统一检索流水线、显式预算、快照一致性、写时复制分支），与 Agent 上下文层需求高度契合；项目较新，生产验证证据不足。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 10,
+      "total_count": 10,
+      "passed_count": 8
+    }
+  },
+  "errors": []
+}

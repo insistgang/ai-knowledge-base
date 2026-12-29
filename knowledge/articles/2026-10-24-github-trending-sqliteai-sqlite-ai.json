@@ -1,0 +1,30 @@
+{
+  "id": "github-20261024-sqliteai-sqlite-ai",
+  "title": "sqliteai/sqlite-ai: SQLite 的 AI 原生扩展，用 SQL 查询在数据库内运行本地 LLM 推理与向量嵌入，支持 GGUF 及 Met",
+  "source": "github-trending",
+  "source_url": "https://github.com/sqliteai/sqlite-ai",
+  "collected_at": "2026-10-24T00:00:00Z",
+  "summary": "SQLite 的 AI 原生扩展，用 SQL 查询在数据库内运行本地 LLM 推理与向量嵌入，支持 GGUF 及 Metal/CUDA 加速。",
+  "analysis": {
+    "tech_highlights": [
+      "通过 SQL 聚合函数实现逐 token 流式推理",
+      "支持 GGUF 模型与 Metal/CUDA GPU 加速",
+      "在设备端完成嵌入生成与模型微调，无需 API 调用"
+    ],
+    "relevance_score": 7,
+    "reason": "将本地推理与嵌入直接集成进 SQLite，对边缘/离线应用有直接帮助；但项目自述 API 与功能仍在演进，成熟度不确定。",
+    "risks": []
+  },
+  "tags": [
+    "sqlite",
+    "llm-inference",
+    "embeddings",
+    "on-device-ai",
+    "c-extension"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "github-20261005-leggedrobotics-robotic-world-model",
+  "title": "leggedrobotics/robotic_world_model: ETH 腿足机器人实验室的论文代码库，用循环神经网络世界模型在 Isaac Lab 中做基于模型的强化学习，支持在线 M",
+  "source": "github-trending",
+  "source_url": "https://github.com/leggedrobotics/robotic_world_model",
+  "collected_at": "2026-10-05T00:00:00Z",
+  "summary": "ETH 腿足机器人实验室的论文代码库，用循环神经网络世界模型在 Isaac Lab 中做基于模型的强化学习，支持在线 MBPO-PPO 与离线不确定性感知 MOPO-PPO 两种策略优化。",
+  "analysis": {
+    "tech_highlights": [
+      "循环世界模型学习机器人动力学，策略在模型想象 rollout 上以 PPO 优化",
+      "在线 MBPO-PPO 与离线 MOPO-PPO 双模式，离线模式用世界模型集成的不确定性惩罚想象奖励",
+      "基于 Isaac Lab 与 RSL-RL 的 fork（rsl_rl_rwm），含硬件部署与真机离线策略验证",
+      "已适配 Isaac Lab 3.1 / RSL-RL 6（v2.0），旧版保留 v1.0 分支"
+    ],
+    "relevance_score": 7,
+    "reason": "面向腿足机器人基于模型 RL 的完整可复现实现，含在线/离线两种范式与真机部署，对机器人学习研究者有直接参考价值；但依赖 Isaac Lab 生态、领域较专，通用性有限。",
+    "risks": []
+  },
+  "tags": [
+    "model-based-rl",
+    "world-model",
+    "legged-locomotion",
+    "isaac-lab",
+    "ppo",
+    "offline-rl"
+  ],
+  "audience": [
+    "researcher",
+    "developer"
+  ],
+  "status": "reviewed"
+}

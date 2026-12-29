@@ -1,0 +1,32 @@
+{
+  "id": "github-20261018-samyama-ai-samyama-graph",
+  "title": "samyama-ai/samyama-graph: Rust 原生图-向量数据库，支持 openCypher、HNSW 向量检索、图算法与 RESP/HTTP 接口，宣称单",
+  "source": "github-trending",
+  "source_url": "https://github.com/samyama-ai/samyama-graph",
+  "collected_at": "2026-10-18T00:00:00Z",
+  "summary": "Rust 原生图-向量数据库，支持 openCypher、HNSW 向量检索、图算法与 RESP/HTTP 接口，宣称单机可处理 10 亿边。",
+  "analysis": {
+    "tech_highlights": [
+      "图存储与 HNSW 向量检索一体化，无需同步独立向量库",
+      "宣称 openCypher TCK 评估场景通过率 99.9%，LDBC SNB Interactive 21/21、BI 20/20",
+      "提供 Redis 兼容 RESP 与 HTTP 访问，并含 MCP server 相关主题",
+      "面向 GraphRAG、知识图谱与 AI Agent 记忆等场景"
+    ],
+    "relevance_score": 7,
+    "reason": "项目定位清晰，图查询、向量检索与图算法集成对 GraphRAG 和知识图谱开发有直接参考价值；但性能与兼容性数据主要来自项目自述，尚需独立验证，生态成熟度未知。",
+    "risks": []
+  },
+  "tags": [
+    "graph-database",
+    "vector-search",
+    "opencypher",
+    "rust",
+    "graphrag",
+    "hnsw"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "github-20260510-facebookincubator-dynolog",
+  "title": "facebookincubator/dynolog: Dynolog 是面向异构 CPU-GPU 系统的轻量级遥测守护进程，支持常驻性能监控与按需远程深度剖析，可采集内核、C",
+  "source": "github-trending",
+  "source_url": "https://github.com/facebookincubator/dynolog",
+  "collected_at": "2026-05-10T00:00:00Z",
+  "summary": "Dynolog 是面向异构 CPU-GPU 系统的轻量级遥测守护进程，支持常驻性能监控与按需远程深度剖析，可采集内核、CPU、磁盘、GPU 等指标并触发 PyTorch 分布式训练追踪。",
+  "analysis": {
+    "tech_highlights": [
+      "集成 PyTorch Profiler，可通过 dyno CLI 远程按需触发数百 GPU 的分布式训练追踪",
+      "支持 NVIDIA DCGM 与 AMD SMI 的 GPU 性能监控，以及 Intel/AMD CPU 微架构性能事件计数",
+      "采集 Linux 内核 CPU、网络、IO 遥测，并支持 OTLP 指标导出以对接 Grafana、Datadog 等后端"
+    ],
+    "relevance_score": 7,
+    "reason": "对异构 CPU-GPU 性能监控与分布式训练剖析有直接实用价值，集成 PyTorch 与 OTLP 生态；但属于特定场景的运维/性能工具，非通用框架级突破。",
+    "risks": []
+  },
+  "tags": [
+    "telemetry",
+    "performance-monitoring",
+    "pytorch",
+    "gpu",
+    "profiling",
+    "cpp"
+  ],
+  "audience": [
+    "developer",
+    "researcher",
+    "mlops"
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "github-20261013-agent-infra-sandbox",
+  "title": "agent-infra/sandbox: AIO Sandbox 将浏览器、Shell、文件、MCP 与 VSCode Server 集成于单个 Docker 容",
+  "source": "github-trending",
+  "source_url": "https://github.com/agent-infra/sandbox",
+  "collected_at": "2026-10-13T00:00:00Z",
+  "summary": "AIO Sandbox 将浏览器、Shell、文件、MCP 与 VSCode Server 集成于单个 Docker 容器，为 AI Agent 提供统一沙箱执行环境。",
+  "analysis": {
+    "tech_highlights": [
+      "单容器集成浏览器、终端、文件系统、MCP 与 VSCode Server，减少多沙箱协调成本",
+      "基于云原生轻量沙箱技术，提供统一执行环境",
+      "支持 VNC 浏览器访问与 MCP 服务，便于 Agent 工具调用",
+      "提供可复现部署的版本标签固定与云部署端口隔离建议"
+    ],
+    "relevance_score": 7,
+    "reason": "对构建 AI Agent 执行环境的开发者有直接帮助，集成度高且部署简单；但项目定位为工具集成而非底层技术突破，且 README 摘录未展示性能或安全基准数据。",
+    "risks": []
+  },
+  "tags": [
+    "ai-agent",
+    "sandbox",
+    "docker",
+    "mcp",
+    "browser-automation"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

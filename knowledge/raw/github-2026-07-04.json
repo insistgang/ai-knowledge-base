@@ -94,6 +94,105 @@
         "python",
         "statistical-properties"
       ]
+    },
+    {
+      "name": "philippgille/chromem-go",
+      "url": "https://github.com/philippgille/chromem-go",
+      "summary": "Embeddable vector database for Go with Chroma-like interface and zero third-party dependencies. In-memory with optional persistence.",
+      "stars": 1080,
+      "language": "Go",
+      "topics": [
+        "chroma",
+        "chromadb",
+        "cosine-similarity",
+        "embedded",
+        "embeddings",
+        "go",
+        "golang",
+        "in-memory",
+        "llm",
+        "llms",
+        "nearest-neighbor",
+        "rag",
+        "retrieval-augmented-generation",
+        "vector-database",
+        "vector-search"
+      ],
+      "readme_excerpt": "chromem-go\nEmbeddable vector database for Go with Chroma-like interface and zero third-party dependencies. In-memory with optional persistence.\nBecause chromem-go is embeddable it enables you to add retrieval augmented generation (RAG) and similar embeddings-based features into your Go app without having to run a separate database . Like when using SQLite instead of PostgreSQL/MySQL/etc.\nIt's not a library to connect to Chroma and also not a reimplementation of it in Go. It's a database on its own.\nThe focus is not scale (millions of documents) or number of features, but simplicity and performance for the most common use cases. On a mid-range 2020 Intel laptop CPU you can query 1,000 documents in 0.3 ms and 100,000 documents in 40 ms, with very few and small memory allocations. See Benchmarks for details.\n⚠️ The project is in beta, under heavy construction, and may introduce breaking changes in releases before v1.0.0 . All changes are documented in the CHANGELOG .\nContents\n1. Use cases\n2. Interface\n3. Features + Roadmap\n4. Installation\n5. Usage\n6. Benchmarks\n7. Development\n8. Motivation\n9. Related projects\nUse cases\nWith a vector database you can do various things:\nRetrieval augmen"
+    },
+    {
+      "name": "Curated-Awesome-Lists/awesome-llms-fine-tuning",
+      "url": "https://github.com/Curated-Awesome-Lists/awesome-llms-fine-tuning",
+      "summary": "Explore a comprehensive collection of resources, tutorials, papers, tools, and best practices for fine-tuning Large Language Models (LLMs). Perfect for ML practitioners and researchers!",
+      "stars": 535,
+      "language": "unknown",
+      "topics": [
+        "ai",
+        "awesome-list",
+        "deep-learning",
+        "fine-tuning",
+        "gpt",
+        "large-language-models",
+        "llms",
+        "machine-learning",
+        "nlp",
+        "transformers"
+      ],
+      "readme_excerpt": "Awesome LLMs Fine-Tuning\nWelcome to the curated collection of resources for fine-tuning Large Language Models (LLMs) like GPT, BERT, RoBERTa, and their numerous variants! In this era of artificial intelligence, the ability to adapt pre-trained models to specific tasks and domains has become an indispensable skill for researchers, data scientists, and machine learning practitioners.\nLarge Language Models, trained on massive datasets, capture an extensive range of knowledge and linguistic nuances. However, to unleash their full potential in specific applications, fine-tuning them on targeted datasets is paramount. This process not only enhances the models’ performance but also ensures that they align with the particular context, terminology, and requirements of the task at hand.\nIn this awesome list, we have meticulously compiled a range of resources, including tutorials, papers, tools, frameworks, and best practices, to aid you in your fine-tuning journey. Whether you are a seasoned practitioner looking to expand your expertise or a beginner eager to step into the world of LLMs, this repository is designed to provide valuable insights and guidelines to streamline your endeavors.\nTab"
+    },
+    {
+      "name": "microsoft/hve-core",
+      "url": "https://github.com/microsoft/hve-core",
+      "summary": "A refined collection of Hypervelocity Engineering components (instructions, prompts, agents, and skills) to start your project off right, or upgrade your existing projects to get the most out of GitHub Copilot",
+      "stars": 1717,
+      "language": "PowerShell",
+      "topics": [],
+      "readme_excerpt": "How it fits together · Install · Example prompts · Plan with RPI · Posters · Documentation\n[!NOTE]\nHVE Core v4.0.0 is out on GitHub Releases. Review the v4.0.0 release notes for verified VSIX downloads, or use the Migration Guide when upgrading from an older package or prompt layout. The examples in this README follow main , which uses the newer flat plugins/ catalog.\nHVE Core\nUse HVE Core in GitHub Copilot to draft requirements, plan changes, and review the results against your team's standards.\nWhat you want to do Start here\nInstall HVE Core in Copilot CLI, App, or VS Code Install HVE Core\nShare plugin defaults with a team Team Adoption Guide\nMap retired agents or prompts to consolidated skills Skill Migration Poster and Migration Guide\nBrowse workflows by engineering task Workflows and Skills Reference\nContribute skills, instructions, or canvases Contributing Guide\nHow HVE Core fits together\nOn main , HVE Core groups capabilities into focused plugins under plugins/ so teams can install the full hve-core bundle or pick only the domains they need.\nOn main , install hve-core for All core skills, or combine focused plugins ( hve-base , hve-delivery , hve-planning , and hve-trust-and"
+    },
+    {
+      "name": "orneryd/NornicDB",
+      "url": "https://github.com/orneryd/NornicDB",
+      "summary": "Nornicdb is a distributed low-latency, Graph+Vector, Temporal MVCC with all sub-ms HNSW search, graph traversal, and writes. Uses Neo4j Bolt/Cypher and qdrant's gRPC while adding intelligent features like schemas, temporal constraints, managed embeddings, reranking+llm, GPU accel, asOf reads, Policy-based Memory Decay, and MCP server.",
+      "stars": 952,
+      "language": "Go",
+      "topics": [
+        "bolt",
+        "cypher",
+        "database",
+        "enterprise-solutions",
+        "golang",
+        "graph-rag",
+        "graphql",
+        "hnsw",
+        "local-llm",
+        "mcp-server",
+        "memoryos",
+        "mvcc",
+        "neo4j",
+        "openai-api",
+        "qdrant-vector-database",
+        "snapshot-isolation",
+        "tlp",
+        "vector-database",
+        "vector-search"
+      ],
+      "readme_excerpt": "NornicDB\nGraph, vector, and historical truth in one database\nNeo4j-compatible • Hybrid graph + vector retrieval • Historical reads via MVCC\nAchieving Psygnosis for AI\nMulti-arch support: CPU CUDA Metal Vulkan\nQuick Start •\nWhat It Is •\nWhy NornicDB •\nBenchmarks •\nFeatures •\nDocs •\nComparison •\nContributors\nQuick Start\nDocker and Homebrew\nNew persistent stores use plaintext by default. To require encryption at rest,\nset NORNICDB ENCRYPTION=aes-256 and supply NORNICDB ENCRYPTION PASSWORD\nfrom a secret manager or configure a KMS key before first startup.\nExisting stores keep their format. See the encryption guide.\nOpen for the admin UI. For an authenticated, loopback-only setup and your first query, follow the quick start guide. For NVIDIA CUDA hosts, use timothyswt/nornicdb-amd64-cuda-bge:latest . For Vulkan hosts, use timothyswt/nornicdb-amd64-vulkan-bge:latest .\nNote: Docker on macOS does not expose Metal acceleration. The Apple Silicon image still runs, but GPU acceleration on macOS requires a native install from the releases page or a local build.\nLocal build\nInstall the build prerequisites, then clone, build, and start the server:\nOn Windows, run .\\bin\\nornicdb.exe serve . See c"
+    },
+    {
+      "name": "viveknaskar/everything-ai-ml",
+      "url": "https://github.com/viveknaskar/everything-ai-ml",
+      "summary": "A curated collection of learning resources for Generative AI, Machine Learning, Agentic AI, LLMs, RAG, Fine-tuning, MLOps, and more.",
+      "stars": 531,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "artificial-intelligence",
+        "machine-learning",
+        "ml",
+        "ml-ops"
+      ],
+      "readme_excerpt": "<a href=\"\nLive Site\nBrowse the interactive cheatsheet\n<a href=\"\nSponsor\nFund the project\n<a href=\"\nNewsletter\nSavvyMonk: stay updated with the latest in AI\nIncluded Count\nSections 33\nSubsections 26\nResources 339\nNew (marked NEW) 107\nGitHub repos 73\nBrowse by topic\nEvery resource lives on the website. Pick a topic to jump to it.\nTopic Resources\nAI/ML Key Concepts 16\nAI/ML Building Blocks 12\nAI/ML Roadmap 26\nGenerative AI – General 13\nGenerative AI – Advanced 6\nPrompt Engineering 13\nRAG (Retrieval-Augmented Generation) 4\nFine-tuning 3\nFrameworks 17\nAgentic AI 58\nWorkflow Automation with n8n 12\nMLOps and GenAIOps 5\nSecurity 5\nGoogle Cloud AI and ML 8\nAI Cost Optimization 4\nAdopting GenAI in Organizations 5\nAI Tools for Productivity 16\nQuantum Computing and PQC 2\nAI Augmented SDLC 6\nWeb Development Basics 3\nComing Innovations in LLMs 1\nRelease Notes 4\nCourses 12\nCertifications 4\nBooks 8\nMust-Read Research Papers 12\nTools and Frameworks 20\nYouTube Channels 5\nResearch Blogs 7\nApplied AI/ML Blogs 8\nCommunities 3\nPractice Problems 13\nInterview Preparation 8\nHow It Works\nStar History\n<a href=\"\nContributing\nFeel free to open a PR if you have useful resources to add.\nEvery resource lives in a"
     }
   ]
 }

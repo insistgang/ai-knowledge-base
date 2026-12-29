@@ -90,6 +90,99 @@
         "text-to-video",
         "video-generation"
       ]
+    },
+    {
+      "name": "opendilab/DI-engine",
+      "url": "https://github.com/opendilab/DI-engine",
+      "summary": "OpenDILab Decision AI Engine. The Most Comprehensive Reinforcement Learning Framework B.P.",
+      "stars": 3649,
+      "language": "Python",
+      "topics": [
+        "atari",
+        "distributed-reinforcement-learning",
+        "distributed-system",
+        "drl",
+        "exploration-exploitation",
+        "imitation-learning",
+        "impala",
+        "inverse-reinforcement-learning",
+        "minigrid",
+        "model-based-reinforcement-learning",
+        "mujoco",
+        "multiagent-reinforcement-learning",
+        "offline-rl",
+        "python",
+        "pytorch-rl",
+        "r2d2",
+        "reinforcement-learning",
+        "reinforcement-learning-algorithms",
+        "self-play",
+        "smac"
+      ],
+      "readme_excerpt": "Updated on 2024.12.23 DI-engine-v0.5.3\nIntroduction to DI-engine\nDocumentation 中文文档 Tutorials Feature Task & Middleware TreeTensor Roadmap\nDI-engine is a generalized decision intelligence engine for PyTorch and JAX.\nIt provides python-first and asynchronous-native task and middleware abstractions, and modularly integrates several of the most important decision-making concepts: Env, Policy and Model. Based on the above mechanisms, DI-engine supports various deep reinforcement learning algorithms with superior performance, high efficiency, well-organized documentation and unittest:\nMost basic DRL algorithms: such as DQN, Rainbow, PPO, TD3, SAC, R2D2, IMPALA\nMulti-agent RL algorithms: such as QMIX, WQMIX, MAPPO, HAPPO, ACE\nImitation learning algorithms (BC/IRL/GAIL): such as GAIL, SQIL, Guided Cost Learning, Implicit BC\nOffline RL algorithms: BCQ, CQL, TD3BC, Decision Transformer, EDAC, Diffuser, Decision Diffuser, SO2\nModel-based RL algorithms: SVG, STEVE, MBPO, DDPPO, DreamerV3\nExploration algorithms: HER, RND, ICM, NGU\nLLM + RL Algorithms: PPO-max, DPO, PromptPG, PromptAWR\nOther algorithms: such as PER, PLR, PCGrad\nMCTS + RL algorithms: AlphaZero, MuZero, please refer to LightZero"
+    },
+    {
+      "name": "Lico124378/macau-hidden-bites",
+      "url": "https://github.com/Lico124378/macau-hidden-bites",
+      "summary": "A Macau food recommendation Agent built on Thompson Sampling + StackedPareto weight fusion, with a full evaluation pipeline (5-fold CV, bootstrap CIs, stress tests) on 5,000 simulated users and 100k interactions. Competition entry for the QwenPaw AI Developer Challenge.",
+      "stars": 122,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "巷味濠江 · Macau Hidden Bites\n一个把预算、天气与等待意愿写进推荐逻辑的澳门餐饮推荐 Agent。\n「千模百炼」AI 开发者系列之学生竞赛参赛作品（队伍：UM-琢光）。\n重要声明：本项目所有食店、用户与交互数据均为比赛用虚构/模拟数据 ，仅用于验证推荐链路、因果切分、权重恢复与故障恢复方法，不代表在真实澳门游客场景中的效果。\n项目简介\n当游客说清楚预算、同行人数、天气和等待意愿后，Agent 给出一组可追溯的四维权重（口味匹配、品质稳定、便利程度、性价比），并据此完成店铺推荐。完整链路为：\n结构化知识库：50 家虚构澳门食店，含区域、菜系、价格与四维特征，5 类标签体系\n推荐引擎：Thompson Sampling 曝光分配 + StackedPareto 权重融合模型（四权重层融合 SoftLabel 的结构恢复能力与 ParetoHybrid 的策略信息）\n评估体系：5,000 名仿真用户、100,000 条模拟交互，按用户 ID 划分 5 个互斥测试折，五折交叉验证\n部署形态：封装为 QwenPaw 自定义 Skill 本地部署（见 skill/ ）\n核心结果\n方法 策略价值 NDCG@5 四权重 Cosine 四权重 MAE\nStaticPriority 0.61963 0.99677 0.97268 0.04804\nNaive 0.63735 0.99755 0.96142 0.06638\nSoftLabel 0.63789 0.99941 0.98924 0.03508\nDR 0.63213 0.98821 0.75277 0.20095\nParetoHybrid 0.63713 0.99544 0.89820 0.11743\nStackedPareto（部署模型） 0.64068 0.99902 0.98181 0.04637\n统计证据（详见 docs/FINAL RESULTS.md 与 docs/training report.pdf ）：\nStackedPareto − Naive：配对平均差 +0.003325 ，用户级 95% CI [0.003188, 0.003451] （2,000 次 bootstrap），区间完全大于 0；5,000 名用户中 3,744 名差值为正\n独立未见子集（fold 2–4，3,000 名用户）：+0.003396，95% CI [0.003219, 0.003574]\n三类压力测试（餐厅特征噪声、用户优先级漂移、特征—偏好组合偏移）下策略价值约 0.6402–0.6405，最坏下降仅 0.00047\n迭代早期的关键失败（评估陷阱的定位与修正）\n开发早期通过 10 个数据种子的对照实验 定位到评估陷阱：SoftLabel 一次性交叉拟合方案在 10/10 个数据种子上 NDCG 上"
+    },
+    {
+      "name": "raphaelmansuy/edgequake",
+      "url": "https://github.com/raphaelmansuy/edgequake",
+      "summary": "EdegQuake 🌋 High-performance GraphRAG inspired from LightRag written in Rust; Transform documents into intelligent knowledge graphs for superior retrieval and generation",
+      "stars": 2347,
+      "language": "Rust",
+      "topics": [
+        "graphrag",
+        "knowledge-graph",
+        "lightrag",
+        "rag"
+      ],
+      "readme_excerpt": "EdgeQuake\nGraph-RAG in Rust: one binary, one Postgres, any LLM — cloud or fully local.\nTurn documents into a knowledge graph and get answers with sources, not just similar chunks.\nQuick start · Pick your LLM · How it works · Honest numbers · Docs\nQuick start\nNeeds Docker. Nothing else to install: no Rust, no Node.js, no build.\nThen open The wizard detects local servers (Ollama, LM Studio, oMLX, Rapid-MLX, MLX-LM, llama.cpp) or takes an OpenAI / Anthropic key. Ports bind to 127.0.0.1 only.\nAsk your first question (after dropping a PDF into the UI, or via the API):\nHeads-up: the Ollama path pulls chat and embedding models (multiple GB the first time). Use a cloud key if you want the fastest first answer.\nService Docker quickstart make dev\nWeb UI\nREST API / Swagger · /swagger-ui see make status\nHealth see make status\nPin a version: EDGEQUAKE VERSION=0.40.13 sh quickstart.sh . More options: Docker deployment options · Enable login.\nPick your LLM\nEdgeQuake is not tied to one vendor. Configure a Connection (URL + key, encrypted at rest) in Settings → Connections , or by environment variable.\nYou want Use Guide\nBest quality, no hardware OpenAI, Anthropic, Gemini, Mistral providers\nPrivate"
+    },
+    {
+      "name": "Farama-Foundation/PettingZoo",
+      "url": "https://github.com/Farama-Foundation/PettingZoo",
+      "summary": "A standard API for multi-agent reinforcement learning environments, with popular reference environments and related utilities",
+      "stars": 3574,
+      "language": "Python",
+      "topics": [
+        "api",
+        "farama-foundation",
+        "gymnasium",
+        "marl",
+        "multi-agent-environments",
+        "multi-agent-reinforcement-learning",
+        "multi-agent-systems",
+        "pettingzoo",
+        "python",
+        "reinforcement-learning"
+      ],
+      "readme_excerpt": "<a href=\"\nPettingZoo is a Python library for multi-agent reinforcement learning. Use the AEC API when agents take turns and the Parallel API when they act simultaneously.\nDocumentation · PyPI · Contributing · Issues · Farama Discord\nEnvironments\nPettingZoo includes the following families of environments:\nAtari: Multi-player Atari 2600 games (cooperative, competitive and mixed sum)\nButterfly: Cooperative graphical games developed by us, requiring a high degree of coordination\nClassic: Classical games including card games, board games, etc.\nSISL: 2 cooperative environments, originally from\nInstallation\nTo install the base PettingZoo library: pip install pettingzoo .\nThis does not include dependencies for all families of environments (some environments can be problematic to install on certain systems).\nTo install the dependencies for one family, use pip install 'pettingzoo[atari]' , or use pip install 'pettingzoo[all]' to install all dependencies.\nWe support and maintain PettingZoo for Linux and macOS. We will accept PRs related to Windows, but do not officially support it.\nFor native preprocessing and batched training, see the SuperSuit migration guide. It includes installation from"
+    },
+    {
+      "name": "litmux4ai/litmux",
+      "url": "https://github.com/litmux4ai/litmux",
+      "summary": "⚡ Unit tests for AI. Test prompts, compare models, save money.",
+      "stars": 108,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "cli",
+        "cost-optimization",
+        "developer-tools",
+        "evaluation",
+        "llm",
+        "open-source",
+        "prompt-engineering",
+        "python",
+        "testing"
+      ],
+      "readme_excerpt": "Litmux\nUnit tests for AI. Test prompts, compare models, catch regressions.\nWhy\nEvery team shipping AI features hits the same three problems:\n1. No testing standard. REST has Postman, frontends have Cypress. LLM calls have manual spot-checking.\n2. Prompt regression is invisible. A one-word change can silently break 15% of edge cases.\n3. Model selection is vibes. \"We use GPT-4o because it's good\" — but is it $15k/month better than Gemini Flash?\nLitmux gives you a YAML config, pass/fail assertions, and a cost report. That's it.\nQuick Start\nNo database, no cloud account, no Docker.\nCore Commands\nlitmux run — unit tests for prompts\nlitmux eval — bulk evaluation against datasets\nlitmux generate — AI-generated test datasets\nlitmux cost — cost projection across models\nFinds the cheapest model that passes your tests.\nlitmux compare — side-by-side model outputs\nCloud (Optional, Free)\nSync results to a hosted dashboard for history, trends, and team visibility.\nThe CLI works fully offline. Cloud is opt-in.\nAssertion Types\nType Description\ncontains Output contains substring\nnot-contains Output does not contain substring\nregex Output matches regex pattern\njson-valid Output is valid JSON\njson-sch"
     }
   ]
 }

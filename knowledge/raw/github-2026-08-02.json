@@ -94,6 +94,101 @@
         "aiagentframework",
         "llms"
       ]
+    },
+    {
+      "name": "sdi2200262/agentic-project-management",
+      "url": "https://github.com/sdi2200262/agentic-project-management",
+      "summary": "A Spec-Driven Multi-Agent Framework for AI-Assisted Software Engineering",
+      "stars": 2467,
+      "language": "JavaScript",
+      "topics": [],
+      "readme_excerpt": "APM is an open-source framework for AI-assisted software development. As an agent's conversation grows, its LLM suffers from context decay and context pressure. APM counters the first by recording the project's intent in planning documents, and the second by splitting the work among agents in separate conversations.\nThe workflow is flexible. You can let the agents carry most of the work, or step in wherever and however you see fit, as productive friction that helps you keep authority over, and understanding of, the software being built.\nOverview\nAn APM session starts with a conversation where a Planner gathers context from your workspace and other relevant sources, then works with you to define what the session should achieve. Once you approve its understanding, it writes a Spec for what to build and a Plan for how to build it, each for your review.\nAfterwards, in a new conversation, a Manager sends assignments to its subagents or to Workers in separate conversations, reviews their work, and records the session's progress. It also maintains the Spec and Plan as the session progresses. Larger changes need your agreement.\nEach Worker takes the assignments of one area of the project,"
+    },
+    {
+      "name": "Nayjest/Gito",
+      "url": "https://github.com/Nayjest/Gito",
+      "summary": "An AI-powered GitHub code review tool that uses LLMs to detect high-confidence, high-impact issues—such as security vulnerabilities, bugs, and maintainability concerns.",
+      "stars": 496,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "ai-code-analysis",
+        "ai-code-review",
+        "ai-code-reviewer",
+        "ai-coding",
+        "ai-coding-assistant",
+        "ai-coding-tools",
+        "code-analysis",
+        "code-audit",
+        "code-quality",
+        "code-review",
+        "codereview",
+        "developer-tools",
+        "github",
+        "github-actions",
+        "github-copilot",
+        "llm",
+        "python",
+        "software-engineering",
+        "static-analysis"
+      ],
+      "readme_excerpt": "Gito is an open-source AI code reviewer that works with any language model provider.\nIt detects issues in GitHub pull requests or local codebase changes—instantly, reliably, and without vendor lock-in.\nGet consistent, thorough code reviews in seconds—no waiting for human availability.\n📋 Table of Contents\nWhy Gito?\nPerfect For\nSupported Platforms & Integrations\nSecurity & Privacy\nQuickstart\n1. Review Pull Requests via GitHub Actions\n2. Running Code Analysis Locally\nConfiguration\nGuides & Reference\nCommand Line Reference ↗\nConfiguration Cookbook ↗\nGitHub Setup Guide ↗\nGitLab Setup Guide ↗\nIntegrations\nLinear Integration ↗\nAtlassian Jira Integration ↗\nTroubleshooting ↗\nDocumentation generation with Gito ↗\nKnown Limitations\nDevelopment Setup\nContributing\nLicense\n✨ Why Gito?\n[⚡] Lightning Fast: Get detailed code reviews in seconds, not days—powered by parallelized LLM processing\n[🔧] Vendor Agnostic: Works with any language model provider (OpenAI, Anthropic, Google, local models, etc.)\n[🔒] Private & Secure: Your code goes directly to your chosen LLM inference provider or local model—no intermediary servers\n[🌐] Universal: Supports all major programming languages and frameworks\n[🔍] Compreh"
+    },
+    {
+      "name": "CursorTouch/Windows-MCP",
+      "url": "https://github.com/CursorTouch/Windows-MCP",
+      "summary": "MCP Server for Computer Use in Windows",
+      "stars": 13295,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "desktop",
+        "mcp",
+        "tools",
+        "windows",
+        "windows-automation"
+      ],
+      "readme_excerpt": "🪟 Windows-MCP\nEnglish 简体中文 繁體中文 日本語 한국어 Español Português (Brasil) Deutsch Français Русский العربية ไทย\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\nWindows-MCP is a lightweight, open-source project that enables seamless integration between AI agents and the Windows operating system. Acting as an MCP server bridges the gap between LLMs and the Windows operating system, allowing agents to perform tasks such as file navigation, application control, UI interaction, QA testing, and more.\nmcp-name: io.github.CursorTouch/Windows-MCP\nUpdates\nWindows-MCP reached 2M+ Users in Claude Desktop Extensions.\nTry out 🪟Windows-Use, an agent built using Windows-MCP.\nWindows-MCP is now available on PyPI (thus supports uvx windows-mcp )\nWindows-MCP is added to MCP Registry\nSupported Operating Systems\nWindows 10\nWindows 11\nThe current package requires Python 3.14+, which supports Windows 10 and newer. Earlier Windows versions are not supported by the current installation.\n🎥 Demos\n✨ Key Features\nSeamless Windows Integration\nInteracts natively with Windows UI elements, opens apps, controls windows, simulates user input, and more.\nUse Any LLM (Vision Optional)\nUnlike many automation tools, Windows-MCP doesn't"
+    },
+    {
+      "name": "moyangzhan/langchain4j-aideepin",
+      "url": "https://github.com/moyangzhan/langchain4j-aideepin",
+      "summary": "AI 应用平台（聊天、绘画、知识库、工作流、 MCP服务市场、语音输入输出、长期记忆） | AI application platform (Chat,Draw,RAG,Workflow,MCP marketplace, ASR,TTS, Long-term memory etc)",
+      "stars": 1415,
+      "language": "Java",
+      "topics": [
+        "ai-agent",
+        "ai-workflow",
+        "graphrag",
+        "knowlege-base",
+        "langchain4j",
+        "langgraph4j",
+        "mcp",
+        "rag"
+      ],
+      "readme_excerpt": "Getting Started\nLangChain4j-AIDeepIn — AI application platform.\nIntegrates AI chat, knowledge base (RAG), workflow orchestration, long/short-term memory, MCP tools, and more — for rapidly building intelligent business assistants.\nDemo:\nRepository Structure\nDirectory Description Docs\nserver/ Backend service (Spring Boot + langchain4j + langgraph4j) README\nadmin-web/ Admin dashboard (Vue 3 + Naive UI) README\nuser-web/ User-facing web app (Vue 3 + Naive UI) README\nDocumentation\nSection On GitHub Rendered site\nUser Guide docs/en/guide Site\nAPI Reference docs/en/api Site\nDeveloper Docs docs/en/dev Site\nDeployment & Upgrade docs/en/deployment Site\nThe rendered site is auto-built and published by GitHub Actions when docs/ changes on main . To run it locally: pnpm install && pnpm run docs:dev .\nFeatures\nFeature Description\nAI Chat Multi-character (multi-conversation) with configurable prompts, models, and parameters. Streaming output\nImage Generation Text-to-image and image editing. Supports GPT-Image-2, DashScope Wanx, and more\nKnowledge Base (RAG) Supports both vector search and knowledge graph retrieval\nAI Workflow Visual editor with conditional branching, parallel execution, and built-"
+    },
+    {
+      "name": "Farama-Foundation/Arcade-Learning-Environment",
+      "url": "https://github.com/Farama-Foundation/Arcade-Learning-Environment",
+      "summary": "A simple framework that allows researchers and hobbyists to develop AI agents for Atari 2600 games",
+      "stars": 2464,
+      "language": "C++",
+      "topics": [
+        "ale-py",
+        "arcade-learning-environment",
+        "atari",
+        "atari-2600",
+        "cpp",
+        "deep-reinforcement-learning",
+        "emulator",
+        "farama-foundation",
+        "gymnasium",
+        "gymnasium-environment",
+        "python",
+        "reinforcement-learning"
+      ],
+      "readme_excerpt": "<a href=\"\nThe Arcade Learning Environment (ALE) provides Atari 2600 games for training and evaluating AI agents.\nDocumentation · PyPI · Contributing · Issues · Farama Discord\nIt is built on top of the Atari 2600 emulator Stella and separates the details of emulation from agent design.\nThis video depicts over 50 games currently supported in the ALE.\nFor an overview of our goals for the ALE read The Arcade Learning Environment: An Evaluation Platform for General Agents.\nIf you use ALE in your research, we ask that you please cite this paper in reference to the environment. See the Citing section for BibTeX entries.\nFeatures\nObject-oriented framework with support to add agents and games.\nEmulation core uncoupled from rendering and sound generation modules for fast emulation with minimal library dependencies.\nAutomatic extraction of game score and end-of-game signal for more than 100 Atari 2600 games.\nMulti-platform code (compiled and tested under macOS, Windows, and several Linux distributions).\nPython bindings through nanobind.\nNative support for Gymnasium, the maintained fork of OpenAI Gym.\nAtari ROMs are packaged within the pip package.\nC++ based vectorizer for acting in multiple R"
     }
   ]
 }

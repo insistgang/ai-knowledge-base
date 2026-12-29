@@ -1,0 +1,168 @@
+{
+  "source": "github",
+  "collected_at": "2026-11-08T00:00:00Z",
+  "items": [
+    {
+      "name": "LHRLAB/Graph-R1",
+      "url": "https://github.com/LHRLAB/Graph-R1",
+      "summary": "[ICML 2026] Official resources of \"Graph-R1: Towards Agentic GraphRAG Framework via End-to-end Reinforcement Learning\".",
+      "stars": 600,
+      "language": "Python",
+      "topics": [
+        "chain-of-thought",
+        "graphrag",
+        "hypergraph",
+        "reinforcement-learning"
+      ],
+      "readme_excerpt": "Graph-R1: When GraphRAG Meets RL\nOfficial resources of \"Graph-R1: Towards Agentic GraphRAG Framework via End-to-end Reinforcement Learning\" . Haoran Luo, Haihong E, Guanting Chen, Qika Lin, Yikai Guo, Fangzhi Xu, Zemin Kuang, Meina Song, Xiaobao Wu, Yifan Zhu, Luu Anh Tuan. ICML 2026 \\[paper\\].\nOverview\nRecently, the GraphRAG method effectively addresses the data silos issue, significantly enhancing knowledge retrieval efficiency. Nevertheless, the disconnect between graph-structured knowledge and language modalities continues to constrain performance.\nTo bridge this gap, we propose Graph-R1 , an end-to-end reinforcement learning (RL) framework designed to improve reasoning-on-graph capabilities of large language models (LLMs).\nSpecifically, we constructs a knowledge hypergraph using n-ary relation extraction . We then employ an explicit reward mechanism within RL, enabling the LLM to iteratively execute a \" think–generate query–retrieve subgraph–rethink \" reasoning cycle. This iterative approach enables the model to effectively leverage graph knowledge to produce high-quality answers.\nBy integrating structured knowledge into LLM reasoning more flexibly via reinforcement learning,"
+    },
+    {
+      "name": "zaydmulani09/mnemo",
+      "url": "https://github.com/zaydmulani09/mnemo",
+      "summary": "Local memory server for LLM apps: extracts entities with your own LLM, keeps a knowledge graph in SQLite, returns ranked context for the next prompt. Rust, works with Ollama.",
+      "stars": 241,
+      "language": "Rust",
+      "topics": [
+        "ai-agents",
+        "knowledge-graph",
+        "llm",
+        "local-first",
+        "memory",
+        "ollama",
+        "rag",
+        "rust",
+        "self-hosted",
+        "sqlite"
+      ],
+      "readme_excerpt": "mnemo\nmnemo is a local memory server for LLM apps: send it text, it pulls out people, tools, places and how they relate using your own LLM, stores them in SQLite as a knowledge graph, and hands back a ranked context block for your next prompt.\nWebsite:\nThe run above is real output from the demo workflow: mnemo-api on a GitHub Actions runner with Ollama serving qwen2.5:3b .\nQuickstart\nDocker, with Ollama in a second container:\nOr build the binaries (Rust stable) and point them at any OpenAI-compatible endpoint:\nFrom Python:\nThe package named mnemo-sdk on PyPI is a different project. Install from this repository as shown.\nHow it works\n1. POST /ingest stores the raw text as a chunk and asks the configured LLM for entities (Person, Organization, Place, Concept, Tool, Event, Document, Other), relations and a one-line summary, as JSON.\n2. Entities are deduplicated by name and type, aliases are merged, and everything is written to SQLite. The petgraph copy in memory is updated under a write lock.\n3. POST /retrieve splits the question into keywords (stopwords dropped), finds chunks and entity names that contain them, adds the entities linked to the top chunks, then walks the graph up to gr"
+    },
+    {
+      "name": "wendell0218/Awesome-RL-for-Video-Generation",
+      "url": "https://github.com/wendell0218/Awesome-RL-for-Video-Generation",
+      "summary": "A curated list of papers on reinforcement learning for video generation",
+      "stars": 585,
+      "language": "unknown",
+      "topics": [
+        "dpo",
+        "grpo",
+        "ppo",
+        "reinforcement-learning",
+        "reward-model",
+        "video-generation"
+      ],
+      "readme_excerpt": "Awesome-RL-for-Video-Generation\n🤖 Introduction\nWelcome to the GitHub repository for Awesome-RL-for-Video-Generation ! This repository serves as a curated collection of research, resources, and tools related to Reinforcement Learning (RL) for Video Generation . Our goal is to provide an up-to-date and comprehensive overview of RL techniques used in video generation, focusing on the latest advancements. We aim to bridge the gap between RL theory and real-world applications in video generation tasks, offering a solid foundation for future research and development in this field. We hope this repository will serve as a valuable resource for anyone interested in exploring RL applications in video generation!\n🔥 News\n[February 14, 2025] We have developed an agent that automatically collects and analyzes the latest papers in the RL-based Video Generation field. It will update the Related Papers daily at 1:00 AM UTC+8.\n🔍 Related Papers\nWe are committed to offering researchers the latest advancements in the field. By regularly reviewing and evaluating recent research studies, we ensure that the list of papers stays up-to-date.\n⚠️ The paper analysis may not be accurate and is for reference onl"
+    },
+    {
+      "name": "gyorilab/indra",
+      "url": "https://github.com/gyorilab/indra",
+      "summary": "INDRA (Integrated Network and Dynamical Reasoning Assembler) is an automated model assembly system interfacing with NLP systems and databases to collect knowledge, and through a process of assembly, produce causal graphs and dynamical models.",
+      "stars": 238,
+      "language": "Python",
+      "topics": [
+        "bioinformatics",
+        "biology",
+        "computational-biology",
+        "indra",
+        "modeling",
+        "nlp",
+        "pysb",
+        "sbml",
+        "systems-biology"
+      ],
+      "readme_excerpt": "INDRA\nINDRA (Integrated Network and Dynamical Reasoning Assembler) is an automated\nmodel assembly system, originally developed for molecular systems biology and\nthen generalized to other domains (see [INDRA\nWorld]( INDRA draws on natural\nlanguage processing systems and structured databases to collect mechanistic and\ncausal assertions, represents them in a standardized form (INDRA Statements),\nand assembles them into various modeling formalisms including causal graphs and\ndynamical models.\nAt the core of INDRA are its knowledge-level assembly procedures, allowing\nsources to be assembled into coherent models, a process that involves\ncorrecting systematic input errors, finding and resolving redundancies,\ninferring missing information, filtering to a relevant scope and assessing the\nreliability of causal information.\nThe detailed INDRA documentation is available at\nContents\nINDRA Modules\nKnowledge sources\nOutput model assemblers\nInternal knowledge assembly\nOther modules\nCitation\nInstallation\nINDRA REST API\nINDRA Docker\nUsing INDRA\nFunding\nINDRA Modules\nKnowledge sources\nINDRA is currently integrated with the following natural language processing\nsystems and structured databases. These"
+    },
+    {
+      "name": "voidful/TextRL",
+      "url": "https://github.com/voidful/TextRL",
+      "summary": "Implementation of ChatGPT RLHF (Reinforcement Learning with Human Feedback) on any generation model in huggingface's transformer (blommz-176B/bloom/gpt/bart/T5/MetaICL)",
+      "stars": 565,
+      "language": "Python",
+      "topics": [
+        "chatgpt",
+        "controlled-nlg",
+        "gpt-2",
+        "gpt-3",
+        "language-model",
+        "nlg",
+        "nlp",
+        "pytorch",
+        "reinforcement-learning",
+        "rlhf"
+      ],
+      "readme_excerpt": "TextRL: Reinforcement Learning for Text Generation\n<a href=\"\n<a href=\"\nTextRL is a thin, opinionated layer on top of HuggingFace TRL that makes modern text-generation RL ergonomic: one dataclass for configuration, one trainer class per algorithm family, callable reward functions, and first-class PEFT / accelerate / vLLM support.\nv1.0 breaking change. The legacy PFRL/gym API ( TextRLEnv , TextRLActor , train agent with evaluation ) is gone. See docs/migration.md.\nSupported algorithms\nFamily Algorithms TRL trainer\nOnline GRPO, RLOO, REINFORCE++ GRPOTrainer , RLOOTrainer\nPreference (pairwise) DPO, IPO, Hinge, APO (zero/down), BCO-pair, NCA-pair, Robust-DPO, AOT, DiscoPOP, SPPO-hard, EXO-pair DPOTrainer (unified loss type )\nPreference (binary) KTO KTOTrainer\nReward model Pairwise reward training RewardTrainer\nRemoved in TRL 0.29+ and therefore not supported: PPO, OnlineDPO, ORPO, CPO, SimPO, BCO (binary). TextRL raises with a migration hint if you ask for them.\nInstall\nQuickstart\nCheck local data before loading a model\nFrom the repository root after installation, run the included example with no model download.\nExpect grpo: train=4 eval=0 . Use an inline list or a local jsonl path for"
+    },
+    {
+      "name": "DerwenAI/strwythura",
+      "url": "https://github.com/DerwenAI/strwythura",
+      "summary": "Strwythura: construct an entity-resolved knowledge graph from structured data sources and unstructured content sources, implementing an ontology pipeline, plus context engineering for optimizing AI application outcomes within a specific domain. This produces a Streamlit app, with MLOps instrumentation.",
+      "stars": 235,
+      "language": "Python",
+      "topics": [
+        "dspy",
+        "entity-embedding",
+        "entity-linking",
+        "entity-resolution",
+        "entity-resolved-knowledge-graph",
+        "epistemic-literacy",
+        "graphrag",
+        "machine-learning",
+        "named-entity-recognition",
+        "ontology",
+        "ontology-pipeline",
+        "semantic-expansion",
+        "semantic-random-walk",
+        "textgraphs",
+        "unstructured-data",
+        "vector-database"
+      ],
+      "readme_excerpt": "Strwythura: Put the Context in Context Engineering\nThis tutorial explains how to construct an entity resolved knowledge graph\nfrom structured data sources and unstructured content sources ,\nimplementing an ontology pipeline , plus context engineering for\noptimizing AI application outcomes within a specific domain.\nThe process gets enriched by entity embeddings and graph algorithms\nused in an enhanced GraphRAG approach, which implements a question/answer\nchat bot about a particular domain.\nThe material here provides hands-on experience with advanced\ntechniques as well as working code you can use elsewhere.\n<img\nsrc=\"./strwythura/resources/logo.png\"\nalt=\"Strwythura logo\"\nwidth=\"231\"\nstyle=\"display: block; margin-left: auto; margin-right: auto; width: 30%;\"\n/>\nAn article on Medium.com plus some other resources available online\nserve as \"companions\" for working with this repo.\nPlease read along while running through each of the steps in this\ntutorial:\npurpose URL\nwords\ntubes\nslides\ncodes\nquiz\nwiki\nDOI\nOverview\nWhat this tutorial includes and how to use it.\n&nbsp;\nDownstream there can be multiple patterns of usage, such as graph\nanalytics, dashboards, GraphRAG for question/answer chat b"
+    },
+    {
+      "name": "Shmuma/ptan",
+      "url": "https://github.com/Shmuma/ptan",
+      "summary": "PyTorch Agent Net: reinforcement learning toolkit for pytorch",
+      "stars": 562,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "PTAN\nPTAN stands for PyTorch AgentNet -- reimplementation of\nAgentNet library for\nPyTorch\nThis library was used in \"Deep Reinforcement Learning Hands-On\" book, here you can find sample sources.\nCode branches\nThe repository is maintained to keep dependency versions up-to-date.\nThis requires efforts and time to test all the examples on new versions, so, be patient.\nThe logic is following: there are several branches of the code, corresponding to\nmajor pytorch version code was tested. Due to incompatibilities in pytorch and other components,\ncode in the printed book might differ from the code in the repo .\nAt the moment, there are the following branches available:\nmaster : contains the code with the latest pytorch which was tested. At the moment, it is pytorch 1.7.\ntorch-1.3-book-ed2 : code printed in the book (second edition) with minor bug fixes. Uses pytorch=1.3 which\nis available only on conda repos.\ntorch-1.7 : pytorch 1.7. Merged with master.\nAll the branches uses python 3.7, more recent versions weren't tested.\nInstallation\nFrom sources:\nFrom pypi:\nFrom github:\nRequirements\nPyTorch: version 1.1.0 is required\nPyTorch Ignite: provides extra bindings for ignite\nOpenAI Gym: pip inst"
+    },
+    {
+      "name": "Ais1on/CTI-RAG",
+      "url": "https://github.com/Ais1on/CTI-RAG",
+      "summary": "CTI-RAG is a Retrieval-Augmented Generation (RAG) framework for Cyber Threat Intelligence (CTI), integrating knowledge graph and causal reasoning capabilities to provide security analysts with an intelligent threat intelligence analysis tool.",
+      "stars": 234,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "ThreatRAG\nThreatRAG 是一个面向网络威胁情报（Cyber Threat Intelligence, CTI）的 RAG 系统。它不仅做文本问答，还把知识库检索、知识图谱、多模型路由、混合检索、会话管理和后台任务串成一套可部署的威胁情报分析后端。\n项目目标是让安全分析师能够围绕攻击组织、恶意软件、漏洞、基础设施、攻击活动等实体进行可追溯的多跳分析，而不是只返回几段相似文本。\n核心能力\nCTI RAG 问答\n支持面向知识库的威胁情报问答。\n支持文件上传、文本分块、向量化和相似度检索。\n支持流式聊天接口，适合前端实时展示回答。\n支持通过 meta.db id 、 meta.model provider 、 meta.model name 等参数控制知识库和模型。\n知识图谱\n从 CTI 文本中抽取实体与关系，沉淀为可查询的图结构。\n使用 Neo4j 存储威胁实体、关系和索引结果。\n提供图谱索引器启动、停止、状态查询和立即执行接口。\n支持文件实体抽取任务，适合把威胁报告批量转为图谱数据。\n混合检索\n结合向量检索、图谱查询、查询改写和 rerank 能力。\n面向多跳问题时，可以把结构化关系和文本证据共同作为回答上下文。\n适合回答“某攻击组织使用了哪些漏洞”“某 IP 周围两跳内有哪些威胁实体”这类关系型问题。\n多模型路由\n支持 OpenAI、DeepSeek、Ollama、SiliconFlow 等模型来源的接入配置。\n支持默认模型、回退链、请求超时、流式超时和单模型重试次数。\n支持模型熔断配置，便于在模型异常时降级到备用模型。\n聊天响应会返回路由元数据，便于判断实际使用模型和是否发生降级。\n多会话聊天\n支持自动创建会话，也支持显式创建会话后继续对话。\n会话与 user id 绑定，便于做用户级隔离。\n使用 MySQL 持久化会话和消息，使用 Redis 加速运行时读取。\n提供会话列表、会话详情、更新会话、删除会话和删除消息接口。\n后台任务\n使用 RabbitMQ 投递后台任务。\nthreatrag-worker 独立运行，适合处理异步任务和运行时健康检查。\nAPI 镜像和 worker 镜像分离，便于生产环境独立扩缩容。\n系统架构\n当前 Docker Compose 部署包含：\n服务 作用 默认端口\nthreatrag FastAPI 后端 8006:8000\nthreatrag-worker 后台任务 worker 无外部端口\nmysql 会话与元数据存储 3309:3306\nredis 缓存与运行时状态 6379:6379\nrabbitmq 任务队列与管理后台 5672:5672 , 15672:15672\nneo4j 知识图谱数据库 7475:7474 , 7688:7687\nmilvus-standalone 向量数据库 19530:1953"
+    },
+    {
+      "name": "kaixindelele/DRLib",
+      "url": "https://github.com/kaixindelele/DRLib",
+      "summary": "DRLib：a Concise Deep Reinforcement Learning Library, Integrating HER, PER and D2SR for Almost Off-Policy RL Algorithms.",
+      "stars": 561,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "DRLib：A concise deep reinforcement learning library which integrats amost all of off policy RL algos with HER and PER.\nA concise deep reinforcement learning library which integrats amost all of off policy RL algos with HER and PER. The library is written based on the code in and can be achieved with tensorflow or pytorch.\nCompared with spinning up, the multi-process and experimental grid wrapper have been deleted for easy application. Besides, the code in our library is convenient to debug with pycharm\n欢迎大家关注我的最新工作D2SR，基于切换的密集转稀疏的高效奖励函数设计方法：\n核心代码已经开源在本仓库：D2SSR\n对应的中文版论文也在这个仓库中：D2SR: Transferring Dense Reward Function to Sparse by Network Resetting\n欢迎大家关注我的最新工作RHER，简洁高效的HER变体：\n最新的、全面的实验结果：\n4种tf，3种torch的HER算法在三个操作任务的测试结果。\n画图脚本示例：\n保存一个训练好的模型：net/replay buffer/norm!\n重载测试一个训练好的模型：net/replay buffer/norm!\n项目特点：\n1. tf1和pytorch两个版本的算法，前者快，后者新，任君选择；\n2. 在spinup的基础上，封装了DDPG, TD3, SAC等主流强化算法，相比原来的函数形式的封装，调用更方便，且 加了pytorch的GPU调用 ；\n3. 添加了HER和PER功能 ，非常适合做机器人相关任务的同学们；\n4. 实现了 最简单的并行自动调参 （ExperimentGrid）和多进程（MPI fork-实现了，没有完全实现）部分，适合新手在pycharm中debug，原版的直接调试经常会报错\n教程链接：【Spinning Up】四、python同时启动多个不同参数脚本\n多进程教程：没写\n5. 最后，全网最详细的环境配置教程！ 亲测两个小时内，从零配置完全套环境！\n6. 求三连，不行的话，求个star！\n1. Installation\n1. Clone the repo"
+    },
+    {
+      "name": "spcl/knowledge-graph-of-thoughts",
+      "url": "https://github.com/spcl/knowledge-graph-of-thoughts",
+      "summary": "Official Implementation of \"Affordable AI Assistants with Knowledge Graph of Thoughts\"",
+      "stars": 233,
+      "language": "Python",
+      "topics": [
+        "ai-assistant",
+        "cypher",
+        "gaia",
+        "knowledge-graph",
+        "large-language-models",
+        "llm",
+        "neo4j",
+        "networkx",
+        "rdf4j",
+        "sparql"
+      ],
+      "readme_excerpt": "Knowledge Graph of Thoughts (KGoT)\nArchitecture Overview\nSetup Guide\nQuick Start\nCitations\nThis is the official implementation of Affordable AI Assistants with Knowledge Graph of Thoughts.\nKnowledge Graph of Thoughts (KGoT) is an innovative AI assistant architecture that integrates LLM reasoning with dynamically constructed knowledge graphs (KGs).\nKGoT extracts and structures task-relevant knowledge into a dynamic KG representation, iteratively enhanced through external tools such as math solvers, web crawlers, and Python scripts.\nSuch structured representation of task-relevant knowledge enables low-cost models to solve complex tasks effectively.\nArchitecture Overview\nThe KGoT system is designed as a modular and flexible framework that consists of three main components: the Controller , the Graph Store , and the Integrated Tools , each playing a critical role in the task-solving process.\nThe Controller component offers fine-grained control over the customizable parameters in the KGoT pipeline and orchestrates the KG-based reasoning procedure.\nThe Graph Store component provides a modular interface for supporting various Knowledge Graph Backends . We initially support Neo4j, NetworkX"
+    }
+  ]
+}

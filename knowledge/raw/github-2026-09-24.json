@@ -1,0 +1,144 @@
+{
+  "source": "github",
+  "collected_at": "2026-09-24T00:00:00Z",
+  "items": [
+    {
+      "name": "google-deepmind/dm_env",
+      "url": "https://github.com/google-deepmind/dm_env",
+      "summary": "A Python interface for reinforcement learning environments",
+      "stars": 414,
+      "language": "Python",
+      "topics": [
+        "api",
+        "deep-learning",
+        "interface",
+        "machine-learning",
+        "python",
+        "reinforcement-learning"
+      ],
+      "readme_excerpt": "dm env : The DeepMind RL Environment API\nThis package describes an interface for Python reinforcement learning (RL)\nenvironments. It consists of the following core components:\ndm env.Environment : An abstract base class for RL environments.\ndm env.TimeStep : A container class representing the outputs of the\nenvironment on each time step (transition).\ndm env.specs : A module containing primitives that are used to describe the\nformat of the actions consumed by an environment, as well as the\nobservations, rewards, and discounts it returns.\ndm env.test utils : Tools for testing whether concrete environment\nimplementations conform to the dm env.Environment interface.\nPlease see the documentation [here][api docs] for more information about the\nsemantics of the environment interface and how to use it. The [examples]\nsubdirectory also contains illustrative examples of RL environments implemented\nusing the dm env interface.\nInstallation\ndm env can be installed from PyPI using pip :\nTo use dm env.test utils , install with the test utils extra:\nNote that from version 1.6 onwards, we support Python 3.7+ only.\nYou can also install it directly from our GitHub repository using pip :\nor alternativ"
+    },
+    {
+      "name": "Ch921-cell/Remember-R1",
+      "url": "https://github.com/Ch921-cell/Remember-R1",
+      "summary": "🏆 Outstanding Paper Award | Official repository for the ACM MM 2026 Oral paper “Remember-R1: Mitigating Long-Context Visual Forgetting through Reinforcement Learning”",
+      "stars": 414,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "[ACM MM 2026 Oral] Remember-R1: Mitigating Long-Context Visual Forgetting through Reinforcement Learning\nJianmin Chen ∗ ,\nJiaqi Tang ∗ ,\nWei Wei † ,\nXiaogang Xu,\nJiafei Wu,\nZhe Liu,\nQianzhou Wang\nYingying Yan,\nBotong Geng,\nYuyang Xia,\nLei Zhang,\nQifeng Chen\n∗ Equal contribution. † Corresponding author.\nOfficial repository for Remember-R1 .\n📰 News\n[2026.08.29] 🎉 Remember-R1 was selected for an Oral Presentation!\n[2026.08.04] Code released; Models and Datasets released on Hugging Face.\n[2026.08.04] Paper released on arXiv.\n[2026.07.10] 🎉 Remember-R1 was accepted by ACM MM 2026!\n🔎 Overview\nDuring training, Remember-R1 augments the answer correctness reward with three process-level rewards defined on the target reasoning trajectory:\nVisual Vocabulary Reward encourages explicit expression of visual evidence.\nVisual Memory Reward encourages persistence of visual dependence into later reasoning steps.\nVisual Key-Region Reward encourages attention to question-relevant regions.\n🛠️ Installation\nThe default launcher uses DeepSpeed ZeRO-3 and FlashAttention 2. Install versions compatible with your CUDA and PyTorch environment.\n🤖 Models\nModel Checkpoint\nRemember-R1-3B Download\nRemember-R1-7B Do"
+    },
+    {
+      "name": "Farama-Foundation/MiniWoB-plusplus",
+      "url": "https://github.com/Farama-Foundation/MiniWoB-plusplus",
+      "summary": "A collection of reinforcement learning environments for simple web interaction tasks",
+      "stars": 411,
+      "language": "HTML",
+      "topics": [],
+      "readme_excerpt": "[!IMPORTANT]\nMaintenance status: MiniWoB++ is in maintenance mode and is unlikely to\nreceive new features or substantial updates. Responses to issues and pull\nrequests may be delayed.\nThe MiniWoB++ (Mini World of Bits++) library contains a collection of over 100 web interaction environments ,\nalong with JavaScript and Python interfaces for programmatically interacting with them.\nThe Python interface follows the Gymnasium API\nand uses Selenium WebDriver\nto perform actions on the web browser.\nMiniWoB++ is an extension of the\nOpenAI MiniWoB benchmark,\nand was introduced in the paper\n[Reinforcement Learning on Web Interfaces using Workflow-Guided\nExploration](\nThe documentation website is at miniwob.farama.org.\nDevelopment on MiniWoB++ is currently ongoing to bring it up to Farama Standards for mature projects, and will be maintained long term after this point. See the Project Roadmap for more details. If you'd like to help out, you can join our discord server here: .\nInstallation\nMiniWoB++ supports Python 3.10+ on Linux and macOS.\nInstalling the MiniWoB++ Library\nTo install the MiniWoB++ library, use pip install miniwob .\nInstalling Chrome/Chromium and ChromeDriver\nWe strongly recomme"
+    },
+    {
+      "name": "ltzheng/SimpleTIR",
+      "url": "https://github.com/ltzheng/SimpleTIR",
+      "summary": "[ICLR 2026] End-to-End Reinforcement Learning for Multi-Turn Tool-Integrated Reasoning",
+      "stars": 408,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "SimpleTIR: End-to-End Reinforcement Learning for Multi-Turn Tool-Integrated Reasoning\n·\n·\n·\n·\n·\nThis repository trains LLMs to perform multi-turn Tool-Integrated Reasoning (TIR) with RL, where LLMs iteratively generate code, execute it, and think upon the execution results. This capability enables models to tackle complex mathematical problems, conduct sophisticated data analysis, and perform multi-step reasoning that mirrors human problem-solving approaches.\nKey takeaways\nInstability in multi-turn training. While Reinforcement Learning (RL) on a base model is stable for single-turn Tool-Integrated Reasoning (TIR), extending RL to multi-turn TIR suffers from erratic performance.\nStabilize training via filtering \"void\" turns. SimpleTIR identifies the problem as distributional drift from external tool outputs and multi-turn compounding errors. By filtering out trajectories that yield neither a code block nor a final answer , SimpleTIR achieves stable multi-turn training and outperforms other approaches.\nDiverse reasoning patterns with end-to-end multi-turn RL. Unlike the biased reasoning pattern imposed by Supervised Fine-Tuning (SFT), our end-to-end RL approach delivers more diverse"
+    },
+    {
+      "name": "lucidrains/q-transformer",
+      "url": "https://github.com/lucidrains/q-transformer",
+      "summary": "Implementation of Q-Transformer, Scalable Offline Reinforcement Learning via Autoregressive Q-Functions, out of Google Deepmind",
+      "stars": 406,
+      "language": "Python",
+      "topics": [
+        "artificial-intelligence",
+        "attention-mechanisms",
+        "deep-learning",
+        "offline-learning",
+        "q-learning",
+        "robotics",
+        "transformers"
+      ],
+      "readme_excerpt": "Q-transformer\nImplementation of <a href=\" Scalable Offline Reinforcement Learning via Autoregressive Q-Functions, out of Google Deepmind\nI will be keeping around the logic for Q-learning on single action just for final comparison with the proposed autoregressive Q-learning on multiple actions. Also to serve as education for myself and the public.\nThe autoregressive Q-learning formulation has been reproduced by Kotb et al.\nQ Learning is Not Yet Scalable\nInstall\nUsage\nAppreciation\n, and for the generous sponsorships, as well as my other sponsors, for affording me the independence to open source current artificial intelligence research\nTodo\n[x] first work way towards single action support\n[x] offer batchnorm-less variant of maxvit, as done in SOTA weather model metnet3\n[x] add optional deep dueling architecture\n[x] add n-step Q learning\n[x] build the conservative regularization\n[x] build out main proposal in paper (autoregressive discrete actions until last action, reward given only on last)\n[x] improvise decoder head variant, instead of concatenating previous actions at the frames + learned tokens stage. in other words, use classic encoder - decoder\n[x] allow for cross attention to f"
+    },
+    {
+      "name": "yeshenpy/Awesome-Evolutionary-Reinforcement-Learning",
+      "url": "https://github.com/yeshenpy/Awesome-Evolutionary-Reinforcement-Learning",
+      "summary": "Research Papers and Code Repository on the Integration of Evolutionary Algorithms and Reinforcement Learning",
+      "stars": 405,
+      "language": "unknown",
+      "topics": [],
+      "readme_excerpt": "[!IMPORTANT]\nOfficial companion repository for Bridging Evolutionary Algorithms and Reinforcement Learning: A Comprehensive Survey on Hybrid Algorithms .\nExplore 271 algorithm papers , including 80 with verified public code. The bilingual reading guides cover 55 papers with 87 entries across 81 unique URLs .\nAwesome Evolutionary Reinforcement Learning\nThe research companion for studying, reproducing, and extending ERL\nEvolutionary Reinforcement Learning (ERL) combines the global search and population diversity of evolutionary algorithms with the learning efficiency and decision-making capabilities of reinforcement learning. Alongside papers and verified code, this collection provides independently reviewed 中文 / English explanations so readers can move quickly from the survey taxonomy to understanding, reproducing, and extending representative methods.\nRead the survey · Browse the taxonomy · 中文 / English reading guides · Start from code · See recent work\nOverview\nLatest addition · PASTEL (AIES 2025) distills an RL expert into decision trees, then evolves the trees using preferences learned from pairwise comparisons.\n3 major directions 21 maintained branches 271 canonical algorithm w"
+    },
+    {
+      "name": "panli-sudo/ThinkReshore-SCND",
+      "url": "https://github.com/panli-sudo/ThinkReshore-SCND",
+      "summary": "A hybrid reinforcement learning and model-based planning framework for dynamic U.S. automotive supply chain network design under tariffs, disruption risk, lead-time uncertainty, and reshoring constraints.",
+      "stars": 405,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "ReshoreSCND-RL\nA focused research prototype for dynamic U.S. reshoring-aware supply chain network design in automotive components. The repository studies one technical question:\nUnder changing tariffs, demand, transportation lead times, inventory carrying costs, and geopolitical/supplier risk, when should a manufacturer shift capacity from foreign plants to U.S. plants, and how should production flow be reallocated after the network structure changes?\nThe implementation is deliberately research-scale rather than an enterprise application. It uses a synthetic but calibrated automotive-component network, a mixed discrete-continuous Markov Decision Process, a small-instance optimization baseline, and an improved hybrid reinforcement-learning method with model-based lookahead.\nResearch contribution implemented here\nThe environment separates two coupled decisions:\nDiscrete network structure : select one feasible facility configuration (domestic/foreign plant activation pattern).\nContinuous flow allocation : allocate production fractions across the active plants.\nThe improved method, ThinkReshore , combines:\n1. a neural actor-critic policy over discrete configurations and continuous allo"
+    },
+    {
+      "name": "yihaosun1124/OfflineRL-Kit",
+      "url": "https://github.com/yihaosun1124/OfflineRL-Kit",
+      "summary": "An elegant PyTorch offline reinforcement learning library for researchers.",
+      "stars": 399,
+      "language": "Python",
+      "topics": [
+        "deep-learning",
+        "deep-reinforcement-learning",
+        "offline-reinforcement-learning",
+        "offlinerl",
+        "pytorch",
+        "reinforcement-learning"
+      ],
+      "readme_excerpt": "OfflineRL-Kit: An elegant PyTorch offline reinforcement learning library.\nOfflineRL-Kit is an offline reinforcement learning library based on pure PyTorch. This library has some features which are friendly and convenient for researchers, including:\nElegant framework, the code structure is very clear and easy to use\nState-of-the-art offline RL algorithms, including model-free and model-based approaches\nHigh scalability, you can build your new algorithm with few lines of code based on the components in our library\nSupport parallel tuning, very convenient for researchers\nClear and powerful log system, easy to manage experiments\n🆕 Check out our new project: VLARLKit\nfor VLA reinforcement learning.\nSupported algorithms\nModel-free\nConservative Q-Learning (CQL)\nTD3+BC\nImplicit Q-Learning (IQL)\nEnsemble-Diversified Actor Critic (EDAC)\nMildly Conservative Q-Learning (MCQ)\nModel-based\nModel-based Offline Policy Optimization (MOPO)\nModel-Based Offline Reinforcement Learning (MOReL)\nConservative Offline Model-Based Policy Optimization (COMBO)\nRobust Adversarial Model-Based Offline Reinforcement Learning (RAMBO)\nModel-Bellman Inconsistancy Penalized Offline Reinforcement Learning (MOBILE)\nBench"
+    },
+    {
+      "name": "ZJU-REAL/SkillZero",
+      "url": "https://github.com/ZJU-REAL/SkillZero",
+      "summary": "[EMNLP 2026] Official code for \"SKILL0: In-Context Agentic Reinforcement Learning for Skill Internalization\"",
+      "stars": 392,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "curriculum-learning",
+        "in-context-reinforcement-learning",
+        "openclaw",
+        "openclaw-skills",
+        "rl",
+        "skill"
+      ],
+      "readme_excerpt": "SKILL0: In-Context Agentic Reinforcement Learning for Skill Internalization\n<a href=\"\n<a href=\"\n🔥 Overview\nWe introduce SKILL0 , an in-context reinforcement learning framework designed for skill internalization .\nSKILL0 achieves substantial improvements over the standard RL baseline on ALFWorld and Search-QA.\n🗞️ News\n2026-8-6 : 🔥🔥 We released AgentOPSD, introducing recursive credit update for SDAR.\n2026-7-29 : 🔥🔥 We released SkillRise, introducing cross-task skill evolution via agentic RL.\n2026-7-17 : 🔥🔥 We released SEED, introducing self-evolving opd beyond skill internalization.\n2026-6-25 : 🔥 We released OPID, introducing skill evolving beyond skill internalization.\n2026-5-15 : 🔥 Our new work was released: SDAR, which introduces Self-Distilled Agentic Reinforcement Learning for skill internalization.\n2026-5-07 : 🔥 Our new work was released: SKILL1, which evloves skill-augmented agents in one unified policy.\n2026-4-03 : We release our paper and code.\n🛠️ Installation\nPython environment\nLog in to Weights & Biases if you use WandB logging (scripts pass trainer.logger=['console','wandb'] in many cases):\nInstall Supported Environments\n1. ALFWorld\nInstall with pip:\nDownload PDDL & Game"
+    },
+    {
+      "name": "ReinFlow/ReinFlow",
+      "url": "https://github.com/ReinFlow/ReinFlow",
+      "summary": "[NeurIPS 2025] Flow x RL. \"ReinFlow: Fine-tuning Flow Policy with Online Reinforcement Learning\". Support VLAs e.g., Pi0, Pi0.5, GR00TN1.5. Fully open-sourced. ",
+      "stars": 391,
+      "language": "Python",
+      "topics": [
+        "actorcritic",
+        "fine-tuning",
+        "finetuning-rl",
+        "finetuning-vision-models",
+        "flow",
+        "flowmatching",
+        "locomotion",
+        "manipulation",
+        "onlinerl",
+        "pi0",
+        "policygradient",
+        "post-training",
+        "rl",
+        "robot-learning",
+        "robotics",
+        "visuomotor",
+        "vla"
+      ],
+      "readme_excerpt": "ReinFlow: Fine-tuning Flow Matching Policy with Online Reinforcement Learning\n💐 Paper accepted at NeurIPS 2025\nTonghe Zhang$^1$, Chao Yu$^{2,3}$, Sichang Su$^4$, Yu Wang$^2$\n$^1$ Carnegie Mellon University $^2$ Tsinghua University $^3$ Beijing Zhongguancun Academy $^4$ University of Texas at Austin\nInstallation\nQuick Start\nImplementation Details\nAdd Dataset/Environment\nDebug & Known Issues\nLicense\nAcknowledgement\nCitation\nThis is the official implementation of \"ReinFlow: Fine-tuning Flow Matching Policy with Online Reinforcement Learning\" .\nIf you like our work, it will be wonderful if you give us a star :star: !\n:loudspeaker: News\n[2025/11/28] 🔥 ReinFlow now supports fine-tuning GR00T VLA models from NVIDIA. Check it out at RLinf-GR00T-N1.5\n[2025/11/7] Update limitation section\n[2025/11/5] Update tips on hyperparameter tuning.\n[2025/11/2] 🔥 We scaled up ReinFlow to fine-tune VLA models such as $\\pi 0$ and $\\pi {0.5}$.\nThe code and checkpoint for the LIBERO environment are available at RLinf-pi0 .\nA technical report including results on LIBERO, MetaWorld, ManiSkill/Simpler is available at $\\pi {\\texttt{RL}}$ Online RL Fine-tuning for Flow-based Vision-Language-Action Models: arXiv:"
+    }
+  ]
+}

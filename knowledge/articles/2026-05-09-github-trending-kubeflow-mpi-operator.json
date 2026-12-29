@@ -1,0 +1,32 @@
+{
+  "id": "github-20260509-kubeflow-mpi-operator",
+  "title": "kubeflow/mpi-operator: Kubeflow 的 MPI Operator，用 Go 编写，通过 MPIJob 自定义资源在 Kubernetes ",
+  "source": "github-trending",
+  "source_url": "https://github.com/kubeflow/mpi-operator",
+  "collected_at": "2026-05-09T00:00:00Z",
+  "summary": "Kubeflow 的 MPI Operator，用 Go 编写，通过 MPIJob 自定义资源在 Kubernetes 上运行 allreduce 式分布式训练与 HPC 作业。",
+  "analysis": {
+    "tech_highlights": [
+      "提供 MPIJob CRD，声明式管理多节点 MPI 作业",
+      "支持 TensorFlow、PyTorch、Horovod、MXNet 等分布式训练框架",
+      "可通过 kustomize/kubectl 安装，并集成 Kubeflow 生态"
+    ],
+    "relevance_score": 8,
+    "reason": "面向 Kubernetes 上分布式训练与 HPC 的成熟 Operator，对需要多节点 MPI 作业编排的开发者有直接帮助；但适用范围集中在 MPI 类负载，非通用方案。",
+    "risks": []
+  },
+  "tags": [
+    "kubernetes",
+    "mpi",
+    "distributed-training",
+    "operator",
+    "kubeflow",
+    "hpc"
+  ],
+  "audience": [
+    "developer",
+    "researcher",
+    "ml-engineer"
+  ],
+  "status": "reviewed"
+}

@@ -110,6 +110,76 @@
         "security-automation",
         "security-tools"
       ]
+    },
+    {
+      "name": "TrenTorch/TrenTorch",
+      "url": "https://github.com/TrenTorch/TrenTorch",
+      "summary": "Don't memorize ML. Understand it from first principles including Inference, Cuda, Deep Learning, Data Science and Reinforcement Learning",
+      "stars": 1041,
+      "language": "Python",
+      "topics": [
+        "cli",
+        "cuda",
+        "deep-learning",
+        "education",
+        "engineering",
+        "from-scratch",
+        "inference",
+        "leetcode-alternative",
+        "machine-learning",
+        "ml-interview-prep",
+        "numpy",
+        "pyodide",
+        "python",
+        "pytorch",
+        "sveltekit"
+      ],
+      "readme_excerpt": "2220 machine learning coding problems that run in your browser, built on raw NumPy.\nOpen trentorch.com &nbsp;·&nbsp; Quickstart &nbsp;·&nbsp; Curriculum &nbsp;·&nbsp; Contributing &nbsp;·&nbsp; FAQ\n2220 coding problems\n12 topic areas\n0 import torch needed\nAbout\nMost people learn ML frameworks by importing them. TrenTorch goes the other way: every operation traces back to raw NumPy, the architecture matches what production frameworks use, and there is no import torch anywhere in the curriculum. You know what loss.backward() does because you wrote it.\nIt is for people who already use PyTorch and want to know what happens underneath, and for people preparing for ML interviews who would rather solve real problems than reread notes. You need Python and some NumPy. You do not need a GPU.\nTrenTorch runs at trentorch.com: 2220 coding problems across 12 topic areas, with Python running in your browser through WebAssembly (Pyodide) and graded instantly. Your progress is saved to your account. The code is in TrenTorch Web/ (SvelteKit).\nEvery problem has a statement, a theory section, a starter file, tests, and a reference solution you can open once you want to compare. A Problem of the Day fe"
+    },
+    {
+      "name": "shaneholloman/mcp-knowledge-graph",
+      "url": "https://github.com/shaneholloman/mcp-knowledge-graph",
+      "summary": "MCP server enabling persistent memory for Claude through a local knowledge graph - fork focused on local development",
+      "stars": 888,
+      "language": "JavaScript",
+      "topics": [
+        "ai-memory",
+        "claude-ai",
+        "knowledge-graph",
+        "mcp",
+        "memory-server",
+        "typescript"
+      ],
+      "readme_excerpt": "MCP Knowledge Graph\nPersistent memory for AI models through a local knowledge graph.\nStore and retrieve information across conversations using entities, relations, and observations. Works with Claude Code/Desktop and any MCP-compatible AI platform.\nWhy \".aim\" and \"aim \" prefixes?\nAIM stands for AI Memory - the core concept of this system. The three AIM elements provide clear organization and safety:\n.aim directories : Keep AI memory files organized and easily identifiable\naim tool prefixes : Group related memory functions together in multi-tool setups\naim safety markers : Each memory file starts with {\"type\":\" aim\",\"source\":\"mcp-knowledge-graph\"} to prevent accidental overwrites of unrelated JSONL files\nThis consistent AIM naming makes it obvious which directories, tools, and files belong to the AI memory system.\nCRITICAL: Understanding .aim dir vs aim file marker\nTwo different things with similar names:\n.aim = Project-local directory name (MUST be named exactly .aim for project detection to work)\naim = File safety marker (appears inside JSONL files: {\"type\":\" aim\",\"source\":\"mcp-knowledge-graph\"} )\nFor project-local storage:\nDirectory MUST be named .aim in your project root\nExample"
+    },
+    {
+      "name": "alex-petrenko/sample-factory",
+      "url": "https://github.com/alex-petrenko/sample-factory",
+      "summary": "High throughput synchronous and asynchronous reinforcement learning",
+      "stars": 1037,
+      "language": "Python",
+      "topics": [
+        "reinforcement-learning"
+      ],
+      "readme_excerpt": "Sample Factory\nHigh-throughput reinforcement learning codebase. Version 2 is out! 🤗\nResources:\nDocumentation:\nPaper:\nCitation: BibTeX\nDiscord:\nTwitter (for updates): @petrenko ai\nTalk (circa 2021):\nWhat is Sample Factory?\nSample Factory is one of the fastest RL libraries focused on very efficient synchronous and asynchronous implementations of policy gradients (PPO).\nSample Factory is thoroughly tested and used by many researchers and practitioners.\nOur implementation is known to reach state-of-the-art (SOTA) performance across a wide range of domains, while minimizing the required training time and hardware requirements.\nClips below demonstrate ViZDoom, IsaacGym, DMLab-30, Megaverse, Mujoco, and Atari agents trained with Sample Factory:\nKey features:\nHighly optimized algorithm architecture for maximum learning throughput\nSynchronous and asynchronous training regimes\nSerial (single-process) mode for easy debugging\nOptimal performance in both CPU-based and GPU-accelerated environments\nSingle- & multi-agent training, self-play, supports training multiple policies at once on one or many GPUs\nPopulation-Based Training (PBT)\nDiscrete, continuous, hybrid action spaces\nVector-based, image"
+    },
+    {
+      "name": "scabench-org/hound",
+      "url": "https://github.com/scabench-org/hound",
+      "summary": "Language-agnostic AI auditor that autonomously builds and refines adaptive knowledge graphs for deep, iterative code reasoning.",
+      "stars": 878,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Hound\nAutonomous agents for code security auditing\nOverview\n• Configuration\n• Workflow\n• Chatbot\n• Contributing\nOverview\nHound is a Language-agnostic AI auditor that autonomously builds and refines adaptive knowledge graphs for deep, iterative code reasoning.\nMaintenance\nHound is currently maintained by @trungkien1992.\nFor bug reports and feature requests, please open a GitHub issue.\nFor code changes, please open a pull request with a clear description\nand relevant tests where applicable.\nKey Features\nGraph-driven analysis – Flexible, agent-designed graphs that can model any aspect of a system (e.g. architecture, access control, value flows, math, etc.)\nRelational graph views – High-level graphs support cross-aspect reasoning and precise retrieval of the code snippets that back each subsystem investigated.\nBelief & hypothesis system – Observations, assumptions, and hypotheses evolve with confidence scores, enabling long-horizon reasoning and cumulative audits.\nDynamic model switching – Lightweight \"scout\" models handle exploration; heavyweight \"strategist\" models provide deep reasoning, mirroring expert workflows while keeping costs efficient.\nStrategic audit planning - Balances br"
+    },
+    {
+      "name": "facebookresearch/CompilerGym",
+      "url": "https://github.com/facebookresearch/CompilerGym",
+      "summary": "Reinforcement learning environments for compiler and program optimization tasks",
+      "stars": 1018,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\nReinforcement learning environments for compiler optimization tasks.\nCheck\nfor more information.\nIntroduction\nCompilerGym is a library of easy to use and performant reinforcement learning\nenvironments for compiler tasks. It allows ML researchers to interact with\nimportant compiler optimization problems in a language and vocabulary with which\nthey are comfortable, and provides a toolkit for systems developers to expose\nnew compiler tasks for ML research. We aim to act as a catalyst for making\ncompilers faster using ML. Key features include:\nEase of use: built on the the popular Gym\ninterface - use Python to write your agent. With CompilerGym, building ML\nmodels for compiler research problems is as easy as building ML models to play\nvideo games.\nBatteries included: includes everything required to get started. Wraps\nreal world programs and compilers to provide millions of instances for\ntraining. Provides multiple kinds of pre-computed program representations: you\ncan focus on end-to-end deep learning or features + boosted trees, all the way\nup to graph models. Appropriate reward functions and loss functions for\noptimization t"
     }
   ]
 }

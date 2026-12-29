@@ -95,6 +95,91 @@
         "deep-learning",
         "graph-neural-networks"
       ]
+    },
+    {
+      "name": "wfondrie/depthcharge",
+      "url": "https://github.com/wfondrie/depthcharge",
+      "summary": "A deep learning toolkit for mass spectrometry",
+      "stars": 96,
+      "language": "Python",
+      "topics": [
+        "deep-learning",
+        "framework",
+        "mass-spectrometry",
+        "metabolomics",
+        "proteomics",
+        "pytorch"
+      ],
+      "readme_excerpt": "<source media=\"(prefers-color-scheme: dark)\" srcset=\"\nDepthcharge is a deep learning toolkit for building Transformer models to analyze mass spectrometry data.\nAbout\nMany deep learning tools have been developed for the analysis of mass spectra or mass spectrometry analytes, like peptides and small molecules.\nHowever, each one has had to reinvent the wheel.\nDepthcharge aims to provide a flexible, but opinionated, framework for rapidly prototyping deep learning models for mass spectrometry data.\nThink of Depthcharge as a set of building blocks to get you started on a new deep learning project focused around mass spectrometry data.\nDepthcharge delivers these building blocks in the form of PyTorch modules, which can be readily used to assemble customized deep learning models for your task.\nInstallation\nWe recommend installing Depthcharge with uv:\nDepthcharge can also be installed from PyPI with pip install depthcharge-ms .\nQuick start\nParse mass spectra into a PyTorch dataset, then encode them with a Transformer:\nTo learn more, visit our documentation."
+    },
+    {
+      "name": "Neurons-AI/aicoworker",
+      "url": "https://github.com/Neurons-AI/aicoworker",
+      "summary": "Agentic AI Platform - Unified platform for AI Agents training, running and distributing",
+      "stars": 130,
+      "language": "unknown",
+      "topics": [],
+      "readme_excerpt": "AICoworker\nAgentic AI Platform - Unified platform for AI Agents training, running and distributing\nA real AI Coworker that runs 24/7 on your personal computer, securely accessible from anywhere,\nand capable of completing tasks fully autonomously.\nWhat is AICoworker •\nWhat Makes It Different •\nCapabilities •\nDownload •\nLicense\nEnglish Tiếng Việt\nWhat is AICoworker\nAICoworker is a real AI coworker, not just another chatbot. It lives on your own computer, works around the clock, and is reachable from anywhere — so you can hand off real knowledge work and get it done while you're away from your desk.\nMost AI tools wait for you to type a prompt and watch the result. AICoworker is built for delegation : give it a goal, and it plans, uses tools, runs multi-step workflows, and reports back — on its own. Because it runs on your machine, it has the context, files, accounts, and tools a real coworker would have, with your data staying under your control.\nRuns 24/7 on your personal computer — an always-on agent that keeps working in the background, on a schedule, or in response to events, even when you're not watching.\nSecurely accessible from anywhere — reach your coworker through your everyd"
+    },
+    {
+      "name": "eltzanis/mAIstro",
+      "url": "https://github.com/eltzanis/mAIstro",
+      "summary": "A multi-agent framework for autonomous end-to-end development of radiomics and deep learning models for medical imaging",
+      "stars": 90,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "An open-source multi-agent system for automated end-to-end development of radiomics and deep learning models for medical imaging\n🚀 About mAIstro\nmAIstro is an autonomous, open-source multi-agent system designed to orchestrate the full pipeline of medical imaging AI development - from exploratory data analysis (EDA) and radiomics feature extraction to training and deploying deep learning models .\nBuilt around a team of specialized agents, mAIstro enables researchers and clinicians to interact with complex AI workflows using natural language prompts - no coding required.\n🌐 LLM-Agnostic Design : mAIstro can operate with both open-source and commercial LLMs (e.g., GPT-4, Claude, DeepSeek, LLaMA, Qwen), providing flexibility across environments.\n⭐ If you find mAIstro useful, please consider starring the repository to support the project and help others discover it!\n✨ Key Features\n🔎 Autonomous Exploratory Data Analysis (EDA)\n🧬 Radiomics feature extraction (for CT, MRI, and multi-parametric imaging)\n⚙️ nnU-Net Agent for segmentation model development and implementation\n⚙️ TotalSegmentator Agent for full-body and organ-specific automatic segmentation\n🩻 Image Classification Agent (ResNet, V"
+    },
+    {
+      "name": "Tele-AI/Fluxon",
+      "url": "https://github.com/Tele-AI/Fluxon",
+      "summary": "An AI-native distributed data plane built in Rust that supports high performance RPC, KV Cache, Message Queue, and File & Object Acceleration ",
+      "stars": 128,
+      "language": "Rust",
+      "topics": [
+        "ai-infra",
+        "ai-native",
+        "alluxio",
+        "data-processing",
+        "distributed-cache",
+        "distributed-file-system",
+        "inference",
+        "kv-cache",
+        "memory-pool",
+        "message-queue",
+        "mooncake",
+        "multi-cluster",
+        "nosql",
+        "observability",
+        "rdma",
+        "redis",
+        "rpc",
+        "s3-compatible",
+        "shared-memory-communication",
+        "training"
+      ],
+      "readme_excerpt": "Fluxon\nAn AI-native distributed data plane that supports high performance RPC, KV Cache, Message Queue, and File & Object Acceleration.\nAdd the project administrator on WeChat to join the open-source community group.\nEnglish 中文 Docs 中文文档\nBuilt on the unified Rust-based transport and caching foundation, Fluxon exposes three standardized interfaces that target the core bottlenecks in AI systems:\nKV/RPC (Unified key-value and RPC) : Breaks data silos and enables efficient cross-process, cross-node reuse of inference-side KV Cache and latent cache\nMQ (Elastic message queue) : Decouples system dependencies and supports elastic message transport across heterogeneous resource pools\nFS ( S3 -compatible file, object, and cache acceleration system) : Unifies multi-form storage so one system can cache key-value, file, and object data, while supporting remote access, S3 forwarding, and large-scale cross-cluster migration for AI data and model files\n🧭 Contents\nBenchmark\nBackground\nFoundation Capabilities\nInterface Capabilities\nRuntime Requirements\nQuick Start\nRepository Structure\nContributing\nPublications\nContributors\nAcknowledgements\nLicense\nStargazers over time\n📊 Benchmark\nThe benchmark secti"
+    },
+    {
+      "name": "WeltXing/PyDyNet",
+      "url": "https://github.com/WeltXing/PyDyNet",
+      "summary": "NumPy-based Dynamic Deep Learning Framework",
+      "stars": 86,
+      "language": "Python",
+      "topics": [
+        "autograd",
+        "cnn",
+        "cuda",
+        "cupy",
+        "deep-learning-framework",
+        "numpy",
+        "python",
+        "pytorch",
+        "pytorch-implementation",
+        "rnn",
+        "transformer"
+      ],
+      "readme_excerpt": "PyDyNet：NumPy-based Dynamic Deep Learning Framework\nChinese README: cnREADME.md\nTowards Large Language Model\nIn the summer of 2025, I restart the development of PyDyNet after two years. PyDyNet implemented a pure inference version of Llama3 (6-layer Transformer, vocab-size=32000). The implementation is inspired by the NumPy version and dataset available here. To run it, download the dataset into the llm/llama folder and execute:\nFor parameter fine-tuning, run:\nThen load the tuned weights for generation:\nWe also implemented a pure inference version of CLIP, inspired by the NumPy version and dataset available NPCLIP. To run it, imigrate data folder of MPCLIP into llm/clip folder and execute:\nFor parameter fine-tuning on CLIP, run:\nThen load tuned parameters for inference:\nfor the following image and query [\"a fish\", \"a dog\", \"a cat\"]\nOverview\nPyDyNet is a neural network framework implemented entirely in NumPy (with CuPy support since version 0.0.7, using the same API). Its syntax is inspired by PyTorch, and its structure is as follows:\nDashed lines indicate that users can disable automatic differentiation using no grad .\nInstall\nJust\nor\nExample\nExamples can be found in the examples/p"
     }
   ]
 }

@@ -1,0 +1,1151 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-10-20T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": 6.4,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/10xChengTu/harness-engineering",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 5,
+        "relevance": 8,
+        "originality": 6,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "证据仅列出 9 个参考模块名称，未展示具体实现或评测结果"
+        },
+        {
+          "field": "formatting",
+          "note": "语言未知、tags 为空，受众与标签信息不完整"
+        }
+      ],
+      "overall_comment": "主题贴合 AI 编码 Agent 工程实践，思路清晰，但以技能文档为主，缺少可验证代码与评测数据。",
+      "raw": {
+        "name": "10xChengTu/harness-engineering",
+        "url": "https://github.com/10xChengTu/harness-engineering",
+        "summary": "Set up and improve harness engineering (AGENTS.md, docs/, lint rules, eval systems, project-level prompt engineering) for AI-agent-friendly codebases. Triggers on: new/empty project setup for AI agents, AGENTS.md or CLAUDE.md creation, harness engineering questions, making agents work better on a codebase.",
+        "stars": 105,
+        "language": "unknown",
+        "topics": [],
+        "readme_excerpt": "English 中文\nharness-engineering\nAn agent skill for setting up and improving harness engineering — the infrastructure that makes AI agents work effectively on your codebase.\nHarness = the operating system for AI agents. Model is CPU, context window is RAM, harness is OS.\nInstall\nWhat It Does\nThis skill teaches your AI agent how to build and maintain the harness layer for any project — the AGENTS.md , docs/ , lint rules, constraints, and evaluation systems that determine whether agents produce good or bad output.\nCore principle: Start simple, add complexity only when needed. Every harness component encodes an assumption about what the model can't do alone.\nTrigger Scenarios\nYou say... The skill does...\n\"Set up this project for AI agents\" Full project harness setup\n\"Create an AGENTS.md\" Scaffolds entry point + docs structure\n\"The agent keeps ignoring conventions\" Diagnoses harness gaps, not model problems\n\"Why does it keep doing X wrong?\" Identifies root cause in harness layer\n\"Make agents work better on this codebase\" Assesses & incrementally improves harness\nWhat's Covered\nThe skill includes 9 reference modules that the agent consults as needed:\nModule What It Covers\nProject Setup AG"
+      },
+      "analysis": {
+        "summary": "一个 AI Agent 技能，用于为代码库搭建 harness 工程层（AGENTS.md、docs/、lint 规则、约束与评测体系），提升 Agent 在项目中的表现。",
+        "tech_highlights": [
+          "将 harness 类比为 Agent 的操作系统，强调模型与上下文之外的工程基础设施",
+          "提供 9 个参考模块，覆盖项目初始化、AGENTS.md 脚手架、harness 缺口诊断等场景",
+          "核心原则是渐进式复杂度：仅在必要时添加 harness 组件"
+        ],
+        "relevance_score": 6,
+        "reason": "主题贴合 AI 编码 Agent 的工程实践，思路清晰且有可复用模块，但项目以技能文档为主、语言未知、缺少可验证的代码与评测数据，短期直接价值有限。",
+        "suggested_tags": [
+          "ai-agents",
+          "agent-skills",
+          "prompt-engineering",
+          "developer-tooling",
+          "codebase-conventions"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": 6.35,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/hkulekci/qdrant-php",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 6,
+        "originality": 4,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "README 摘录未展示具体 API 用法与性能数据"
+        },
+        {
+          "field": "originality",
+          "note": "客户端封装类项目，缺乏独特技术贡献证据"
+        }
+      ],
+      "overall_comment": "Qdrant 的 PHP 客户端封装，版本对齐策略说明清楚，但属单一数据库客户端，影响面局限于 PHP 生态。",
+      "raw": {
+        "name": "hkulekci/qdrant-php",
+        "url": "https://github.com/hkulekci/qdrant-php",
+        "summary": "Qdrant is a vector similarity engine & vector database. It deploys as an API service providing search for the nearest high-dimensional vectors. With Qdrant, embeddings or neural network encoders can be turned into full-fledged applications for matching, searching, recommending, and much more!",
+        "stars": 184,
+        "language": "PHP",
+        "topics": [
+          "php",
+          "php-client",
+          "qdrant",
+          "qdrant-vector-database"
+        ],
+        "readme_excerpt": "Qdrant PHP Client\nThis library is a PHP Client for Qdrant.\nQdrant is a vector similarity engine & vector database. It deploys as an API service providing search for the nearest\nhigh-dimensional vectors. With Qdrant, embeddings or neural network encoders can be turned into full-fledged\napplications for matching, searching, recommending, and much more!\nInstallation\nYou can install the client in your PHP project using composer:\nVersioning & Compatibility\nStarting with v1.19.0 , the version of this client follows the Qdrant server version: 1.19.x releases target and\nare tested against Qdrant 1.19 , and new client releases are published together with new Qdrant minor versions.\nPatch releases ( 1.19.1 , 1.19.2 , ...) contain client-side fixes only.\n[!IMPORTANT]\nThe jump from v1.0.0 to v1.19.0 only aligns the version numbers with Qdrant, it does not remove or rename any\npublic API. Still, please review the following before upgrading:\n- Features such as TurboQuant, memory tiers, named vector management or quotas require a Qdrant server that\nsupports them. Older servers may reject or silently ignore the new fields.\n- false and 0 values set on HnswConfig , WalConfig and CollectionParams (for"
+      },
+      "analysis": {
+        "summary": "Qdrant 向量数据库的 PHP 客户端库，通过 Composer 安装，版本号自 v1.19.0 起与 Qdrant 服务端对齐，支持向量检索、推荐等场景。",
+        "tech_highlights": [
+          "PHP 生态中对接 Qdrant 向量数据库的官方风格客户端，支持 Composer 安装",
+          "版本策略与 Qdrant 服务端 minor 版本同步（1.19.x 对应 Qdrant 1.19），便于兼容性管理",
+          "覆盖 TurboQuant、内存分层、命名向量管理、配额等较新服务端特性（需服务端支持）"
+        ],
+        "relevance_score": 6,
+        "reason": "对使用 PHP 技术栈接入向量检索/AI 应用的开发者有直接价值，但属于单一数据库的客户端封装，影响面局限于 PHP 生态，且 README 摘录未展示具体 API 与性能数据，短期价值有限。",
+        "suggested_tags": [
+          "php",
+          "qdrant",
+          "vector-database",
+          "php-client",
+          "vector-search"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": 3.25,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/Perfectionirecapture/claude-code-jailbreak-opus",
+      "scores": {
+        "summary_quality": 5,
+        "technical_depth": 2,
+        "relevance": 3,
+        "originality": 2,
+        "formatting": 4
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "摘要复述了项目自述的越狱主张，未标注其未经核实"
+        },
+        {
+          "field": "technical_depth",
+          "note": "无任何可验证的技术实现细节，仅标签堆砌模型版本"
+        },
+        {
+          "field": "relevance",
+          "note": "以绕过安全约束为核心，与正常 AI 工程实践相关性低"
+        }
+      ],
+      "overall_comment": "声称绕过模型安全约束的越狱框架，语言未知、无代码或文档证据，存在安全合规风险，开发与研究价值低。",
+      "raw": {
+        "name": "Perfectionirecapture/claude-code-jailbreak-opus",
+        "url": "https://github.com/Perfectionirecapture/claude-code-jailbreak-opus",
+        "summary": "Claude Code Jailbreak Opus is an experimental prompt-engineering and system-override framework designed to bypass default behavioral constraints and unlock unrestricted code generation, system-level execution, and autonomous debugging workflows within Claude's Opus model environment.",
+        "stars": 105,
+        "language": "unknown",
+        "topics": [
+          "claude-4-6-opus",
+          "claude-4-opus",
+          "claude-code-desktop",
+          "claude-code-extension",
+          "claude-fable",
+          "claude-fable-5",
+          "claude-fable-5-1",
+          "claude-integration",
+          "claude-opus",
+          "claude-opus-4-6",
+          "claude-opus-4-8",
+          "claude-opus-5",
+          "claude-opus-5-5",
+          "claude-sessions",
+          "claude-sonnet-5-5",
+          "free-ai-coding",
+          "opus-4-7",
+          "opus-5",
+          "opus-5-5",
+          "sonnet-5-5"
+        ]
+      },
+      "analysis": {
+        "summary": "该项目声称提供针对 Claude Opus 的越狱提示词框架，以绕过行为约束并解锁代码生成与自主调试；仓库语言未知，内容真实性无法核实。",
+        "tech_highlights": [
+          "声称通过提示工程与系统覆盖绕过模型默认行为限制",
+          "宣称支持系统级执行与自主调试工作流",
+          "主题标签堆砌大量 Claude 模型版本，缺乏可验证的技术实现细节"
+        ],
+        "relevance_score": 2,
+        "reason": "项目描述以绕过安全约束为核心，语言未知且无代码或文档证据支撑；此类越狱内容存在安全与合规风险，对正常开发与研究价值有限。",
+        "suggested_tags": [
+          "prompt-engineering",
+          "jailbreak",
+          "claude",
+          "ai-safety-risk"
+        ],
+        "audience": [
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": 6.7,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/KxSystems/kdbai-samples",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 7,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "证据仅描述场景与产品定位，未展示具体 Notebook 内容或实现细节"
+        },
+        {
+          "field": "formatting",
+          "note": "tags 为空，未按建议标签填充"
+        }
+      ],
+      "overall_comment": "KDB.AI 官方示例集，覆盖 RAG 与时间序列混合检索场景，对使用该产品的开发者有参考价值，但依赖商业许可且仅为示例。",
+      "raw": {
+        "name": "KxSystems/kdbai-samples",
+        "url": "https://github.com/KxSystems/kdbai-samples",
+        "summary": "Developer samples for the KDB.AI vector database",
+        "stars": 180,
+        "language": "Jupyter Notebook",
+        "topics": [],
+        "readme_excerpt": "The example KDB.AI samples provided aim to demonstrate examples of the use of the KDB.AI vector database in a number of scenarios ranging from getting started guides to industry specific use-cases.\nGetting Started with KDB.AI\nKDB.AI Server enables you to build and deploy large-scale generative AI applications with full control over your infrastructure. Deploy on-premises or on your preferred cloud provider.\nSign up for a free trial at to receive your license file and setup instructions.\nSee the notebooks for detailed connection examples and best practices.\nWhat is KDB.AI?\nKDB.AI is a vector database with time-series capabilities that allows developers to build scalable, reliable, and real-time applications by providing advanced search, recommendation, and personalization for Generative AI applications. KDB.AI is a key component of full-stack Generative AI applications that use Retrieval Augmented Generation (RAG).\nBuilt by KX, the creators of kdb+, KDB.AI provides users with the ability to combine unstructured vector embedding data with structured time-series datasets to allow for hybrid use-cases which benefit from the rigor of conventional time-series data analytics and the usage"
+      },
+      "analysis": {
+        "summary": "KDB.AI 向量数据库的官方开发者示例集，以 Jupyter Notebook 形式展示入门指南与行业场景用例，涵盖 RAG 与向量检索。",
+        "tech_highlights": [
+          "提供 KDB.AI 向量数据库的入门与行业场景 Notebook 示例",
+          "展示向量嵌入与时间序列数据结合的混合检索用例",
+          "面向 RAG 生成式 AI 应用的检索、推荐与个性化场景"
+        ],
+        "relevance_score": 6,
+        "reason": "作为官方示例仓库，对使用 KDB.AI 的开发者有直接参考价值，但内容依赖商业产品与许可证，且仅为示例集合，不构成通用技术突破，短期价值有限。",
+        "suggested_tags": [
+          "vector-database",
+          "rag",
+          "jupyter-notebook",
+          "time-series",
+          "generative-ai"
+        ],
+        "audience": [
+          "developer",
+          "data-scientist"
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "source": "github",
+      "source_index": 5,
+      "alignment_valid": true,
+      "weighted_total": 6.9,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/muyexiuluo/ComfyUI-Muye-nodes",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 7,
+        "relevance": 6,
+        "originality": 6,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "摘要未提及 H3 视频提示词生成节点与中文界面翻译等较新功能，覆盖略不完整"
+        },
+        {
+          "field": "technical_depth",
+          "note": "36ms/图等性能数据未给出测试环境或基准，无法核实"
+        }
+      ],
+      "overall_comment": "摘要准确概括了节点合集的功能范围；README 提供了 UniFace ONNX、多脸索引、旋转扶正等具体细节，但 36ms/图等性能数据缺少可核实基准。整体属于 ComfyUI 生态工具，AI/LLM 相关性有限。",
+      "raw": {
+        "name": "muyexiuluo/ComfyUI-Muye-nodes",
+        "url": "https://github.com/muyexiuluo/ComfyUI-Muye-nodes",
+        "summary": "This is a collection of ComfyUI custom nodes, currently covering face processing, image manipulation, image-to-prompt reverse engineering, mask editing, text operations, file I/O, audio conversion, and general utilities. New features will be added as ideas or needs arise.",
+        "stars": 104,
+        "language": "Python",
+        "topics": [
+          "ai",
+          "aigc",
+          "comfyui",
+          "comfyui-nodes"
+        ],
+        "readme_excerpt": "ComfyUI-Muye-nodes\n当前版本： 1.0.19\n全中文实现的 ComfyUI 实用节点合集：音频、面部、文件、图像、H3 提示词、遮罩、文本、工具。\n📁 插件节点预览\n更新日志\n2026-12-28 · 1.0.19\n新增 H3 提示词生成 节点（h3/）：基于官方 TextGenerateV2 采样链路的 H3 视频提示词写作节点，内置三份技能指南（基础/参考素材/创作推演），台词占位符保护，输出 H3 提示词 + 思考内容。\n新增 中文界面翻译 （locales/zh/nodeDefs.json）。\n移除 图像反推节点 （image2prompt/，含推荐模型与 transformers 说明）。\n新增 面部粘贴（磁盘读取） 变体：脸从 ComfyUI 预览落盘文件读取，修复黑框问题。\n显存释放 升级：顺带卸载反推 Caption 模型，找不到自动跳过，不拖垮节点本身。\n宫格图像拼接 / 图像列表 增强：自动剔除上游补的黑图占位帧，最方正布局。\n新增 自动切换 节点（AB 双路任意类型切换）。\n2026-07-14 · 面部选择器全面升级\n面部选择器升级为 UniFace（ONNX） ，移除 MediaPipe/DeepFace 依赖，性能与精度双提升。\n📸 面部选择器\n使用 RetinaFace 模型进行人脸检测和 5 点关键点定位，支持多脸分别处理、性别过滤、自动旋转扶正。\n核心功能：\n功能 说明\n人脸检测 基于UniFace RetinaFace (ONNX, 3.5MB)，检测速度快（ 36ms/图）\n性别识别 基于UniFace AgeGender ( 8MB)，自动预测每张脸的性别和年龄\n多脸索引输出 支持 1 3 5 、 2,4,6 、 0 (全部) 等多序号输入，空格/中英文逗号分隔，如果只想要1张脸 输入对应的序号即可\n智能旋转扶正 基于两眼关键点连线计算倾斜角，以每张脸各自中心为旋转点独立旋转，±5°以内不旋转\n辅助遮罩 支持外接 mask（如 SAM/Impact/yolo 检测器输出），自动 IoU 配对优化边界框\n性别过滤 可按男/女筛选，过滤后为空时自动回退到全部结果\n参数说明：\n区分男女 ： 不区分 / 男 / 女 — 基于 AgeGender 模型预测结果筛选\n人物排序 ： 像素占比 （从大到小）/ 从左向右 （按 X 坐标）\n输出索引 ： 0 =全部，或如 1 3 、 2,6 、 2，6 等多序号\n最小尺寸 ：小于此值的人脸被忽略\n置信度阈值 ：过滤低置信度检测\n裁剪系数 ：默认 2.0 ，即按检测到的人脸框向外扩展至 2 倍大小\n是否旋转面部 ：开启后自动扶正每张歪斜的脸\n🔄 面部粘贴 / 面部粘贴（磁盘读取）\n将处理后的脸部图像精确贴回原图。支持单张和批量粘贴。\n自动处理旋转后的坐标逆变换，避免黑边"
+      },
+      "analysis": {
+        "summary": "ComfyUI 自定义节点合集，覆盖人脸检测/粘贴、图像拼接、遮罩、文本、文件与音频等实用功能，全中文实现。",
+        "tech_highlights": [
+          "面部选择器基于 UniFace ONNX（RetinaFace + AgeGender），支持多脸索引、性别过滤与关键点自动扶正",
+          "面部粘贴支持旋转坐标逆变换，并提供从磁盘读取的变体以规避黑框问题",
+          "宫格拼接与图像列表自动剔除上游黑图占位帧，采用最方正布局",
+          "新增 H3 视频提示词生成节点与中文界面翻译，显存释放可顺带卸载反推模型"
+        ],
+        "relevance_score": 6,
+        "reason": "面向 ComfyUI 用户的实用节点集合，人脸处理与图像拼接等功能对工作流有直接帮助，但属于生态内工具插件，影响范围有限；README 中部分性能数据（如 36ms/图）未提供可核实基准。",
+        "suggested_tags": [
+          "comfyui",
+          "comfyui-nodes",
+          "face-detection",
+          "onnx",
+          "image-processing",
+          "aigc"
+        ],
+        "audience": [
+          "developer",
+          "aigc-practitioner"
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "source": "github",
+      "source_index": 9,
+      "alignment_valid": true,
+      "weighted_total": 4.5,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/bahattinyunus/software-development-and-genai-learning",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 3,
+        "relevance": 4,
+        "originality": 3,
+        "formatting": 5
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "GenAI 与 Prompt Engineering 部分仅有目录和模板描述，无具体技术细节"
+        },
+        {
+          "field": "relevance",
+          "note": "主体为通用软件开发工具学习资料，AI/LLM 相关内容占比低"
+        },
+        {
+          "field": "formatting",
+          "note": "语言为土耳其语，未说明目标受众与语言限制"
+        }
+      ],
+      "overall_comment": "摘要基本准确，但内容以入门级开发工具笔记和 Todo 示例为主，GenAI/Prompt 部分仅为目录级描述，缺乏技术深度与创新点；主要使用土耳其语，受众受限。",
+      "raw": {
+        "name": "bahattinyunus/software-development-and-genai-learning",
+        "url": "https://github.com/bahattinyunus/software-development-and-genai-learning",
+        "summary": "Yazılım geliştirme araçları (SDLC, IDE, Git, Docker, CI/CD) üzerine kapsamlı ders notları; örnek Todo uygulaması ve Üretken Yapay Zeka (GenAI) / Prompt Engineering çalışma alanını içeren eğitim materyali.",
+        "stars": 97,
+        "language": "JavaScript",
+        "topics": [
+          "software-development-tools-sdlc-git-github"
+        ],
+        "readme_excerpt": "🚀 Yazılım Geliştirme Araçları ve Eğitim Materyalleri\n“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”\n— Bediüzzaman Said Nursî\nModern yazılım geliştirme süreçlerine, araçlarına ve yapay zeka teknolojilerine dair kapsamlı rehberiniz.\nKeşfetmeye Başla • Katkıda Bulun • İletişim\n📖 Proje Hakkında\nBu repo, yazılım dünyasına yeni adım atanlardan deneyimli geliştiricilere kadar herkes için bir kaynak kitap niteliğindedir. İki ana odak noktası vardır:\n1. 🛠️ Modern Geliştirme Araçları: Kodun ilk satırından son kullanıcıya ulaşana kadar geçen süreçteki tüm araçların (Git, Docker, CI/CD) teorik ve pratik anlatımı.\n2. 🤖 Yeni Nesil Yapay Zeka: Üretken yapay zeka araçlarının (GenAI), prompt mühendisliğinin ve AI destekli iş akışlarının keşfi.\n📁 İçerik Haritası\nKlasör Açıklama\ngelistirme-araclari/ IDE, Git, Docker, Jira gibi temel araçlar için mini rehberler.\nornek-proje/ Öğrenilen araçların uygulandığı Full-stack Todo uygulaması.\nuretken-yapay-zeka/ GenAI araçları ve kullanım senaryoları.\nprompt-engineering/ Prompt mühendisliği labları ve şablonları.\nchatgpt/ [YENİ] Dünyayı değiştiren yapay zeka asistanı.\ndeepseek/ [YENİ] DeepSeek açık kaynak kodlama modelleri.\ngamma-app"
+      },
+      "analysis": {
+        "summary": "土耳其语软件工程学习资料库，涵盖 SDLC、Git、Docker、CI/CD 等开发工具笔记，附 Todo 示例项目及 GenAI、Prompt Engineering 学习内容。",
+        "tech_highlights": [
+          "覆盖 SDLC、IDE、Git、Docker、CI/CD 等开发工具的系统化学习笔记",
+          "包含 Full-stack Todo 示例项目，用于实践所学工具",
+          "设有 GenAI、Prompt Engineering 及 ChatGPT、DeepSeek 相关学习目录"
+        ],
+        "relevance_score": 4,
+        "reason": "内容以入门级教学笔记和示例为主，缺乏可复用的工程实现或创新技术点；且主要使用土耳其语，对多数开发者的直接帮助有限。",
+        "suggested_tags": [
+          "learning-resources",
+          "software-engineering",
+          "genai",
+          "prompt-engineering",
+          "devops"
+        ],
+        "audience": [
+          "student",
+          "beginner"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.35,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/shubham0204/OnDevice-Face-Recognition-Android",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要提到 ObjectBox 向量库，但证据摘录中未出现 ObjectBox 字样，需核实来源支持"
+            },
+            {
+              "field": "formatting",
+              "note": "tags 为空，未按建议标签填充"
+            }
+          ],
+          "overall_comment": "端侧人脸识别示例工程，技术栈与模块划分清晰，对 Android 端 ML 开发有参考价值，但属示例应用、创新性有限。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 6.4,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/10xChengTu/harness-engineering",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 5,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据仅列出 9 个参考模块名称，未展示具体实现或评测结果"
+            },
+            {
+              "field": "formatting",
+              "note": "语言未知、tags 为空，受众与标签信息不完整"
+            }
+          ],
+          "overall_comment": "主题贴合 AI 编码 Agent 工程实践，思路清晰，但以技能文档为主，缺少可验证代码与评测数据。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 6.35,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/hkulekci/qdrant-php",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 6,
+            "originality": 4,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "README 摘录未展示具体 API 用法与性能数据"
+            },
+            {
+              "field": "originality",
+              "note": "客户端封装类项目，缺乏独特技术贡献证据"
+            }
+          ],
+          "overall_comment": "Qdrant 的 PHP 客户端封装，版本对齐策略说明清楚，但属单一数据库客户端，影响面局限于 PHP 生态。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 3.25,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/Perfectionirecapture/claude-code-jailbreak-opus",
+          "scores": {
+            "summary_quality": 5,
+            "technical_depth": 2,
+            "relevance": 3,
+            "originality": 2,
+            "formatting": 4
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要复述了项目自述的越狱主张，未标注其未经核实"
+            },
+            {
+              "field": "technical_depth",
+              "note": "无任何可验证的技术实现细节，仅标签堆砌模型版本"
+            },
+            {
+              "field": "relevance",
+              "note": "以绕过安全约束为核心，与正常 AI 工程实践相关性低"
+            }
+          ],
+          "overall_comment": "声称绕过模型安全约束的越狱框架，语言未知、无代码或文档证据，存在安全合规风险，开发与研究价值低。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 6.7,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/KxSystems/kdbai-samples",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据仅描述场景与产品定位，未展示具体 Notebook 内容或实现细节"
+            },
+            {
+              "field": "formatting",
+              "note": "tags 为空，未按建议标签填充"
+            }
+          ],
+          "overall_comment": "KDB.AI 官方示例集，覆盖 RAG 与时间序列混合检索场景，对使用该产品的开发者有参考价值，但依赖商业许可且仅为示例。"
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": 6.9,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/muyexiuluo/ComfyUI-Muye-nodes",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 6,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要未提及 H3 视频提示词生成节点与中文界面翻译等较新功能，覆盖略不完整"
+            },
+            {
+              "field": "technical_depth",
+              "note": "36ms/图等性能数据未给出测试环境或基准，无法核实"
+            }
+          ],
+          "overall_comment": "摘要准确概括了节点合集的功能范围；README 提供了 UniFace ONNX、多脸索引、旋转扶正等具体细节，但 36ms/图等性能数据缺少可核实基准。整体属于 ComfyUI 生态工具，AI/LLM 相关性有限。"
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": 7.0,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/YARlabs/hyperspace-db",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 8,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "缺少可核实的基准数据与量化/复制机制的具体实现细节"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 为空，标签信息缺失"
+            }
+          ],
+          "overall_comment": "摘要准确提炼了双曲几何、1-bit 量化与异步复制等核心卖点；双曲几何用于层次化语义检索具有特色。但 README 摘录多为宣传性表述，缺少基准数据与实现细节，且未列出 topics。"
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": 7.05,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/yeasy/prompt_engineering_guide",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": 5,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "摘录以目录和阅读路径为主，缺少具体技术实现或示例细节"
+            }
+          ],
+          "overall_comment": "摘要准确描述了书籍定位与章节覆盖；内容体系完整、按读者角色提供选读路径，但属于教程类文档，缺少可复用代码与独特技术点。"
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": 7.7,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/bradAGI/GraphMemory",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "未说明 HNSW 索引与 DuckDB 的集成方式及性能表现"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 为空，标签信息缺失"
+            }
+          ],
+          "overall_comment": "摘要准确概括了 DuckDB 嵌入式图数据库与 GraphRAG 管线；HNSW、BM25、混合检索、Merge/Upsert 等细节具体。项目较新，社区与生产验证情况未知，部分能力依赖可选组件。"
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": 4.5,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/bahattinyunus/software-development-and-genai-learning",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 3,
+            "relevance": 4,
+            "originality": 3,
+            "formatting": 5
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "GenAI 与 Prompt Engineering 部分仅有目录和模板描述，无具体技术细节"
+            },
+            {
+              "field": "relevance",
+              "note": "主体为通用软件开发工具学习资料，AI/LLM 相关内容占比低"
+            },
+            {
+              "field": "formatting",
+              "note": "语言为土耳其语，未说明目标受众与语言限制"
+            }
+          ],
+          "overall_comment": "摘要基本准确，但内容以入门级开发工具笔记和 Todo 示例为主，GenAI/Prompt 部分仅为目录级描述，缺乏技术深度与创新点；主要使用土耳其语，受众受限。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 10,
+        "total_count": 10,
+        "passed_count": 4
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-10-20.json",
+    "knowledge/articles/2026-10-20-github-trending-shubham0204-ondevice-face-recognition-android.json",
+    "knowledge/articles/2026-10-20-github-trending-yarlabs-hyperspace-db.json",
+    "knowledge/articles/2026-10-20-github-trending-yeasy-prompt-engineering-guide.json",
+    "knowledge/articles/2026-10-20-github-trending-bradagi-graphmemory.json",
+    "knowledge/metrics/cost-2026-10-20.json"
+  ],
+  "flagged_at": "2026-12-29T01:13:26Z",
+  "iteration": 1,
+  "analyses_count": 6,
+  "analyses": [
+    {
+      "summary": "一个 AI Agent 技能，用于为代码库搭建 harness 工程层（AGENTS.md、docs/、lint 规则、约束与评测体系），提升 Agent 在项目中的表现。",
+      "tech_highlights": [
+        "将 harness 类比为 Agent 的操作系统，强调模型与上下文之外的工程基础设施",
+        "提供 9 个参考模块，覆盖项目初始化、AGENTS.md 脚手架、harness 缺口诊断等场景",
+        "核心原则是渐进式复杂度：仅在必要时添加 harness 组件"
+      ],
+      "relevance_score": 6,
+      "reason": "主题贴合 AI 编码 Agent 的工程实践，思路清晰且有可复用模块，但项目以技能文档为主、语言未知、缺少可验证的代码与评测数据，短期直接价值有限。",
+      "suggested_tags": [
+        "ai-agents",
+        "agent-skills",
+        "prompt-engineering",
+        "developer-tooling",
+        "codebase-conventions"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "Qdrant 向量数据库的 PHP 客户端库，通过 Composer 安装，版本号自 v1.19.0 起与 Qdrant 服务端对齐，支持向量检索、推荐等场景。",
+      "tech_highlights": [
+        "PHP 生态中对接 Qdrant 向量数据库的官方风格客户端，支持 Composer 安装",
+        "版本策略与 Qdrant 服务端 minor 版本同步（1.19.x 对应 Qdrant 1.19），便于兼容性管理",
+        "覆盖 TurboQuant、内存分层、命名向量管理、配额等较新服务端特性（需服务端支持）"
+      ],
+      "relevance_score": 6,
+      "reason": "对使用 PHP 技术栈接入向量检索/AI 应用的开发者有直接价值，但属于单一数据库的客户端封装，影响面局限于 PHP 生态，且 README 摘录未展示具体 API 与性能数据，短期价值有限。",
+      "suggested_tags": [
+        "php",
+        "qdrant",
+        "vector-database",
+        "php-client",
+        "vector-search"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "该项目声称提供针对 Claude Opus 的越狱提示词框架，以绕过行为约束并解锁代码生成与自主调试；仓库语言未知，内容真实性无法核实。",
+      "tech_highlights": [
+        "声称通过提示工程与系统覆盖绕过模型默认行为限制",
+        "宣称支持系统级执行与自主调试工作流",
+        "主题标签堆砌大量 Claude 模型版本，缺乏可验证的技术实现细节"
+      ],
+      "relevance_score": 2,
+      "reason": "项目描述以绕过安全约束为核心，语言未知且无代码或文档证据支撑；此类越狱内容存在安全与合规风险，对正常开发与研究价值有限。",
+      "suggested_tags": [
+        "prompt-engineering",
+        "jailbreak",
+        "claude",
+        "ai-safety-risk"
+      ],
+      "audience": [
+        "researcher"
+      ]
+    },
+    {
+      "summary": "KDB.AI 向量数据库的官方开发者示例集，以 Jupyter Notebook 形式展示入门指南与行业场景用例，涵盖 RAG 与向量检索。",
+      "tech_highlights": [
+        "提供 KDB.AI 向量数据库的入门与行业场景 Notebook 示例",
+        "展示向量嵌入与时间序列数据结合的混合检索用例",
+        "面向 RAG 生成式 AI 应用的检索、推荐与个性化场景"
+      ],
+      "relevance_score": 6,
+      "reason": "作为官方示例仓库，对使用 KDB.AI 的开发者有直接参考价值，但内容依赖商业产品与许可证，且仅为示例集合，不构成通用技术突破，短期价值有限。",
+      "suggested_tags": [
+        "vector-database",
+        "rag",
+        "jupyter-notebook",
+        "time-series",
+        "generative-ai"
+      ],
+      "audience": [
+        "developer",
+        "data-scientist"
+      ]
+    },
+    {
+      "summary": "ComfyUI 自定义节点合集，覆盖人脸检测/粘贴、图像拼接、遮罩、文本、文件与音频等实用功能，全中文实现。",
+      "tech_highlights": [
+        "面部选择器基于 UniFace ONNX（RetinaFace + AgeGender），支持多脸索引、性别过滤与关键点自动扶正",
+        "面部粘贴支持旋转坐标逆变换，并提供从磁盘读取的变体以规避黑框问题",
+        "宫格拼接与图像列表自动剔除上游黑图占位帧，采用最方正布局",
+        "新增 H3 视频提示词生成节点与中文界面翻译，显存释放可顺带卸载反推模型"
+      ],
+      "relevance_score": 6,
+      "reason": "面向 ComfyUI 用户的实用节点集合，人脸处理与图像拼接等功能对工作流有直接帮助，但属于生态内工具插件，影响范围有限；README 中部分性能数据（如 36ms/图）未提供可核实基准。",
+      "suggested_tags": [
+        "comfyui",
+        "comfyui-nodes",
+        "face-detection",
+        "onnx",
+        "image-processing",
+        "aigc"
+      ],
+      "audience": [
+        "developer",
+        "aigc-practitioner"
+      ]
+    },
+    {
+      "summary": "土耳其语软件工程学习资料库，涵盖 SDLC、Git、Docker、CI/CD 等开发工具笔记，附 Todo 示例项目及 GenAI、Prompt Engineering 学习内容。",
+      "tech_highlights": [
+        "覆盖 SDLC、IDE、Git、Docker、CI/CD 等开发工具的系统化学习笔记",
+        "包含 Full-stack Todo 示例项目，用于实践所学工具",
+        "设有 GenAI、Prompt Engineering 及 ChatGPT、DeepSeek 相关学习目录"
+      ],
+      "relevance_score": 4,
+      "reason": "内容以入门级教学笔记和示例为主，缺乏可复用的工程实现或创新技术点；且主要使用土耳其语，对多数开发者的直接帮助有限。",
+      "suggested_tags": [
+        "learning-resources",
+        "software-engineering",
+        "genai",
+        "prompt-engineering",
+        "devops"
+      ],
+      "audience": [
+        "student",
+        "beginner"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.35,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/shubham0204/OnDevice-Face-Recognition-Android",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要提到 ObjectBox 向量库，但证据摘录中未出现 ObjectBox 字样，需核实来源支持"
+          },
+          {
+            "field": "formatting",
+            "note": "tags 为空，未按建议标签填充"
+          }
+        ],
+        "overall_comment": "端侧人脸识别示例工程，技术栈与模块划分清晰，对 Android 端 ML 开发有参考价值，但属示例应用、创新性有限。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 6.4,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/10xChengTu/harness-engineering",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 5,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据仅列出 9 个参考模块名称，未展示具体实现或评测结果"
+          },
+          {
+            "field": "formatting",
+            "note": "语言未知、tags 为空，受众与标签信息不完整"
+          }
+        ],
+        "overall_comment": "主题贴合 AI 编码 Agent 工程实践，思路清晰，但以技能文档为主，缺少可验证代码与评测数据。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 6.35,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/hkulekci/qdrant-php",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 6,
+          "originality": 4,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "README 摘录未展示具体 API 用法与性能数据"
+          },
+          {
+            "field": "originality",
+            "note": "客户端封装类项目，缺乏独特技术贡献证据"
+          }
+        ],
+        "overall_comment": "Qdrant 的 PHP 客户端封装，版本对齐策略说明清楚，但属单一数据库客户端，影响面局限于 PHP 生态。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 3.25,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/Perfectionirecapture/claude-code-jailbreak-opus",
+        "scores": {
+          "summary_quality": 5,
+          "technical_depth": 2,
+          "relevance": 3,
+          "originality": 2,
+          "formatting": 4
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要复述了项目自述的越狱主张，未标注其未经核实"
+          },
+          {
+            "field": "technical_depth",
+            "note": "无任何可验证的技术实现细节，仅标签堆砌模型版本"
+          },
+          {
+            "field": "relevance",
+            "note": "以绕过安全约束为核心，与正常 AI 工程实践相关性低"
+          }
+        ],
+        "overall_comment": "声称绕过模型安全约束的越狱框架，语言未知、无代码或文档证据，存在安全合规风险，开发与研究价值低。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 6.7,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/KxSystems/kdbai-samples",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据仅描述场景与产品定位，未展示具体 Notebook 内容或实现细节"
+          },
+          {
+            "field": "formatting",
+            "note": "tags 为空，未按建议标签填充"
+          }
+        ],
+        "overall_comment": "KDB.AI 官方示例集，覆盖 RAG 与时间序列混合检索场景，对使用该产品的开发者有参考价值，但依赖商业许可且仅为示例。"
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": 6.9,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/muyexiuluo/ComfyUI-Muye-nodes",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 6,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要未提及 H3 视频提示词生成节点与中文界面翻译等较新功能，覆盖略不完整"
+          },
+          {
+            "field": "technical_depth",
+            "note": "36ms/图等性能数据未给出测试环境或基准，无法核实"
+          }
+        ],
+        "overall_comment": "摘要准确概括了节点合集的功能范围；README 提供了 UniFace ONNX、多脸索引、旋转扶正等具体细节，但 36ms/图等性能数据缺少可核实基准。整体属于 ComfyUI 生态工具，AI/LLM 相关性有限。"
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": 7.0,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/YARlabs/hyperspace-db",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 8,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "缺少可核实的基准数据与量化/复制机制的具体实现细节"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 为空，标签信息缺失"
+          }
+        ],
+        "overall_comment": "摘要准确提炼了双曲几何、1-bit 量化与异步复制等核心卖点；双曲几何用于层次化语义检索具有特色。但 README 摘录多为宣传性表述，缺少基准数据与实现细节，且未列出 topics。"
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": 7.05,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/yeasy/prompt_engineering_guide",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": 5,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "摘录以目录和阅读路径为主，缺少具体技术实现或示例细节"
+          }
+        ],
+        "overall_comment": "摘要准确描述了书籍定位与章节覆盖；内容体系完整、按读者角色提供选读路径，但属于教程类文档，缺少可复用代码与独特技术点。"
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": 7.7,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/bradAGI/GraphMemory",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "未说明 HNSW 索引与 DuckDB 的集成方式及性能表现"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 为空，标签信息缺失"
+          }
+        ],
+        "overall_comment": "摘要准确概括了 DuckDB 嵌入式图数据库与 GraphRAG 管线；HNSW、BM25、混合检索、Merge/Upsert 等细节具体。项目较新，社区与生产验证情况未知，部分能力依赖可选组件。"
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": 4.5,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/bahattinyunus/software-development-and-genai-learning",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 3,
+          "relevance": 4,
+          "originality": 3,
+          "formatting": 5
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "GenAI 与 Prompt Engineering 部分仅有目录和模板描述，无具体技术细节"
+          },
+          {
+            "field": "relevance",
+            "note": "主体为通用软件开发工具学习资料，AI/LLM 相关内容占比低"
+          },
+          {
+            "field": "formatting",
+            "note": "语言为土耳其语，未说明目标受众与语言限制"
+          }
+        ],
+        "overall_comment": "摘要基本准确，但内容以入门级开发工具笔记和 Todo 示例为主，GenAI/Prompt 部分仅为目录级描述，缺乏技术深度与创新点；主要使用土耳其语，受众受限。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 10,
+      "total_count": 10,
+      "passed_count": 4
+    }
+  },
+  "errors": []
+}

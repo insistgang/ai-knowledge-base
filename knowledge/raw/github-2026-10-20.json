@@ -1,0 +1,137 @@
+{
+  "source": "github",
+  "collected_at": "2026-10-20T00:00:00Z",
+  "items": [
+    {
+      "name": "shubham0204/OnDevice-Face-Recognition-Android",
+      "url": "https://github.com/shubham0204/OnDevice-Face-Recognition-Android",
+      "summary": "On-device customizable face recognition in Android with FaceNet and an embedded vector database",
+      "stars": 191,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-application",
+        "face-recognition",
+        "facenet",
+        "kotlin",
+        "mediapipe",
+        "objectbox",
+        "tensorflow-lite"
+      ],
+      "readme_excerpt": "On-Device Face Recognition In Android\nA simple Android app that performs on-device face recognition by comparing FaceNet embeddings against a vector database of user-given faces\nDownload the APK from the Releases\nOn-Device Face Recognition In Android\nUpdates\nGoals\nSetup\nChoosing the FaceNet model\nEnable Flat Index Search (Precise NN Search)\nChoose Mediapipe or MLKit for face detection\nWorking\nTools\nSource of TFLite models\nfacenet.tflite and facenet 512.tflite\nspoof model scale TFLite models\nblaze face short range TFLite model\nDiscussion\nImplementing face-liveness detection\nHow does this project differ from my earlier FaceRecognition With FaceNet Android project?\nSimilarities\nDifferences\nUpdates\n2025-12: Add new FaceNet models with known sources, enable MLKit for face detection and precise NN-search\n2024-09: Add face-spoof detection which uses FASNet from minivision-ai/Silent-Face-Anti-Spoofing\n2024-07: Add latency metrics on the main screen. It shows the time taken (in milliseconds) to perform face detection, face embedding and vector search.\nGoals\nProduce on-device face embeddings with FaceNet and use them to perform face recognition on a user-given set of images\nStore face-embedd"
+    },
+    {
+      "name": "10xChengTu/harness-engineering",
+      "url": "https://github.com/10xChengTu/harness-engineering",
+      "summary": "Set up and improve harness engineering (AGENTS.md, docs/, lint rules, eval systems, project-level prompt engineering) for AI-agent-friendly codebases. Triggers on: new/empty project setup for AI agents, AGENTS.md or CLAUDE.md creation, harness engineering questions, making agents work better on a codebase.",
+      "stars": 105,
+      "language": "unknown",
+      "topics": [],
+      "readme_excerpt": "English 中文\nharness-engineering\nAn agent skill for setting up and improving harness engineering — the infrastructure that makes AI agents work effectively on your codebase.\nHarness = the operating system for AI agents. Model is CPU, context window is RAM, harness is OS.\nInstall\nWhat It Does\nThis skill teaches your AI agent how to build and maintain the harness layer for any project — the AGENTS.md , docs/ , lint rules, constraints, and evaluation systems that determine whether agents produce good or bad output.\nCore principle: Start simple, add complexity only when needed. Every harness component encodes an assumption about what the model can't do alone.\nTrigger Scenarios\nYou say... The skill does...\n\"Set up this project for AI agents\" Full project harness setup\n\"Create an AGENTS.md\" Scaffolds entry point + docs structure\n\"The agent keeps ignoring conventions\" Diagnoses harness gaps, not model problems\n\"Why does it keep doing X wrong?\" Identifies root cause in harness layer\n\"Make agents work better on this codebase\" Assesses & incrementally improves harness\nWhat's Covered\nThe skill includes 9 reference modules that the agent consults as needed:\nModule What It Covers\nProject Setup AG"
+    },
+    {
+      "name": "hkulekci/qdrant-php",
+      "url": "https://github.com/hkulekci/qdrant-php",
+      "summary": "Qdrant is a vector similarity engine & vector database. It deploys as an API service providing search for the nearest high-dimensional vectors. With Qdrant, embeddings or neural network encoders can be turned into full-fledged applications for matching, searching, recommending, and much more!",
+      "stars": 184,
+      "language": "PHP",
+      "topics": [
+        "php",
+        "php-client",
+        "qdrant",
+        "qdrant-vector-database"
+      ],
+      "readme_excerpt": "Qdrant PHP Client\nThis library is a PHP Client for Qdrant.\nQdrant is a vector similarity engine & vector database. It deploys as an API service providing search for the nearest\nhigh-dimensional vectors. With Qdrant, embeddings or neural network encoders can be turned into full-fledged\napplications for matching, searching, recommending, and much more!\nInstallation\nYou can install the client in your PHP project using composer:\nVersioning & Compatibility\nStarting with v1.19.0 , the version of this client follows the Qdrant server version: 1.19.x releases target and\nare tested against Qdrant 1.19 , and new client releases are published together with new Qdrant minor versions.\nPatch releases ( 1.19.1 , 1.19.2 , ...) contain client-side fixes only.\n[!IMPORTANT]\nThe jump from v1.0.0 to v1.19.0 only aligns the version numbers with Qdrant, it does not remove or rename any\npublic API. Still, please review the following before upgrading:\n- Features such as TurboQuant, memory tiers, named vector management or quotas require a Qdrant server that\nsupports them. Older servers may reject or silently ignore the new fields.\n- false and 0 values set on HnswConfig , WalConfig and CollectionParams (for"
+    },
+    {
+      "name": "Perfectionirecapture/claude-code-jailbreak-opus",
+      "url": "https://github.com/Perfectionirecapture/claude-code-jailbreak-opus",
+      "summary": "Claude Code Jailbreak Opus is an experimental prompt-engineering and system-override framework designed to bypass default behavioral constraints and unlock unrestricted code generation, system-level execution, and autonomous debugging workflows within Claude's Opus model environment.",
+      "stars": 105,
+      "language": "unknown",
+      "topics": [
+        "claude-4-6-opus",
+        "claude-4-opus",
+        "claude-code-desktop",
+        "claude-code-extension",
+        "claude-fable",
+        "claude-fable-5",
+        "claude-fable-5-1",
+        "claude-integration",
+        "claude-opus",
+        "claude-opus-4-6",
+        "claude-opus-4-8",
+        "claude-opus-5",
+        "claude-opus-5-5",
+        "claude-sessions",
+        "claude-sonnet-5-5",
+        "free-ai-coding",
+        "opus-4-7",
+        "opus-5",
+        "opus-5-5",
+        "sonnet-5-5"
+      ]
+    },
+    {
+      "name": "KxSystems/kdbai-samples",
+      "url": "https://github.com/KxSystems/kdbai-samples",
+      "summary": "Developer samples for the KDB.AI vector database",
+      "stars": 180,
+      "language": "Jupyter Notebook",
+      "topics": [],
+      "readme_excerpt": "The example KDB.AI samples provided aim to demonstrate examples of the use of the KDB.AI vector database in a number of scenarios ranging from getting started guides to industry specific use-cases.\nGetting Started with KDB.AI\nKDB.AI Server enables you to build and deploy large-scale generative AI applications with full control over your infrastructure. Deploy on-premises or on your preferred cloud provider.\nSign up for a free trial at to receive your license file and setup instructions.\nSee the notebooks for detailed connection examples and best practices.\nWhat is KDB.AI?\nKDB.AI is a vector database with time-series capabilities that allows developers to build scalable, reliable, and real-time applications by providing advanced search, recommendation, and personalization for Generative AI applications. KDB.AI is a key component of full-stack Generative AI applications that use Retrieval Augmented Generation (RAG).\nBuilt by KX, the creators of kdb+, KDB.AI provides users with the ability to combine unstructured vector embedding data with structured time-series datasets to allow for hybrid use-cases which benefit from the rigor of conventional time-series data analytics and the usage"
+    },
+    {
+      "name": "muyexiuluo/ComfyUI-Muye-nodes",
+      "url": "https://github.com/muyexiuluo/ComfyUI-Muye-nodes",
+      "summary": "This is a collection of ComfyUI custom nodes, currently covering face processing, image manipulation, image-to-prompt reverse engineering, mask editing, text operations, file I/O, audio conversion, and general utilities. New features will be added as ideas or needs arise.",
+      "stars": 104,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "aigc",
+        "comfyui",
+        "comfyui-nodes"
+      ],
+      "readme_excerpt": "ComfyUI-Muye-nodes\n当前版本： 1.0.19\n全中文实现的 ComfyUI 实用节点合集：音频、面部、文件、图像、H3 提示词、遮罩、文本、工具。\n📁 插件节点预览\n更新日志\n2026-12-28 · 1.0.19\n新增 H3 提示词生成 节点（h3/）：基于官方 TextGenerateV2 采样链路的 H3 视频提示词写作节点，内置三份技能指南（基础/参考素材/创作推演），台词占位符保护，输出 H3 提示词 + 思考内容。\n新增 中文界面翻译 （locales/zh/nodeDefs.json）。\n移除 图像反推节点 （image2prompt/，含推荐模型与 transformers 说明）。\n新增 面部粘贴（磁盘读取） 变体：脸从 ComfyUI 预览落盘文件读取，修复黑框问题。\n显存释放 升级：顺带卸载反推 Caption 模型，找不到自动跳过，不拖垮节点本身。\n宫格图像拼接 / 图像列表 增强：自动剔除上游补的黑图占位帧，最方正布局。\n新增 自动切换 节点（AB 双路任意类型切换）。\n2026-07-14 · 面部选择器全面升级\n面部选择器升级为 UniFace（ONNX） ，移除 MediaPipe/DeepFace 依赖，性能与精度双提升。\n📸 面部选择器\n使用 RetinaFace 模型进行人脸检测和 5 点关键点定位，支持多脸分别处理、性别过滤、自动旋转扶正。\n核心功能：\n功能 说明\n人脸检测 基于UniFace RetinaFace (ONNX, 3.5MB)，检测速度快（ 36ms/图）\n性别识别 基于UniFace AgeGender ( 8MB)，自动预测每张脸的性别和年龄\n多脸索引输出 支持 1 3 5 、 2,4,6 、 0 (全部) 等多序号输入，空格/中英文逗号分隔，如果只想要1张脸 输入对应的序号即可\n智能旋转扶正 基于两眼关键点连线计算倾斜角，以每张脸各自中心为旋转点独立旋转，±5°以内不旋转\n辅助遮罩 支持外接 mask（如 SAM/Impact/yolo 检测器输出），自动 IoU 配对优化边界框\n性别过滤 可按男/女筛选，过滤后为空时自动回退到全部结果\n参数说明：\n区分男女 ： 不区分 / 男 / 女 — 基于 AgeGender 模型预测结果筛选\n人物排序 ： 像素占比 （从大到小）/ 从左向右 （按 X 坐标）\n输出索引 ： 0 =全部，或如 1 3 、 2,6 、 2，6 等多序号\n最小尺寸 ：小于此值的人脸被忽略\n置信度阈值 ：过滤低置信度检测\n裁剪系数 ：默认 2.0 ，即按检测到的人脸框向外扩展至 2 倍大小\n是否旋转面部 ：开启后自动扶正每张歪斜的脸\n🔄 面部粘贴 / 面部粘贴（磁盘读取）\n将处理后的脸部图像精确贴回原图。支持单张和批量粘贴。\n自动处理旋转后的坐标逆变换，避免黑边"
+    },
+    {
+      "name": "YARlabs/hyperspace-db",
+      "url": "https://github.com/YARlabs/hyperspace-db",
+      "summary": "[H] HyperspaceDB is a high-performance, vector database. It features 1-bit quantization, async replication, and native support for hierarchical datasets (Lorentz, Poincaré ball & Hybrid models).",
+      "stars": 167,
+      "language": "Rust",
+      "topics": [],
+      "readme_excerpt": "[H] HyperspaceDB: The Spatial AI Engine\nv4.3.0 The World's First Schema-Driven Spatial AI Engine & Extensible Vector Runtime ( hyperspace-pdk ).\nWhy Spatial AI? • Use Cases • Architecture • Benchmarks • SDKs\n🌌 What is HyperspaceDB?\nTraditional vector databases were built to search static PDF files for chatbots. HyperspaceDB is built for Autonomous Agents, Robotics, and Continuous Learning.\nIt is the world's first Spatial AI Engine — a mathematically advanced memory infrastructure that models information exactly how the physical world and human cognition are structured: as hierarchical, spatial, and dynamic graphs.\nBy combining Hyperbolic Geometry (Poincaré & Lorentz models) , Lock-Free Concurrency , and an Edge-to-Cloud Serverless architecture , HyperspaceDB allows machines to navigate massive semantic spaces in microseconds, using a fraction of the RAM required by traditional databases.\n🧠 Why a Spatial AI Engine? (Beyond RAG)\nAI is moving from text-in/text-out to autonomous action. Agents need episodic memory and spatial reasoning . HyperspaceDB provides the primitives to build it:\nFractal Knowledge Graphs: Euclidean vectors fail at hierarchies. Our native Hyperbolic engine compre"
+    },
+    {
+      "name": "yeasy/prompt_engineering_guide",
+      "url": "https://github.com/yeasy/prompt_engineering_guide",
+      "summary": "从入门到精通，掌握与大语言模型高效沟通的艺术与工程实践 | Master the art and science of prompt engineering for large language models.",
+      "stars": 99,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "大模型提示词工程指南\n从写出第一条结构化提示词，到构建可评测、可维护的 AI 应用。\n在线阅读 · English edition · GitBook 阅读\n全书目录（GitHub） · 正式 PDF（发布页）\n关于本书\nOpenAI 的 GPT 系列、Anthropic 的 Claude、Google 的 Gemini 以及众多开放权重模型，正在改变人们工作、创作和解决问题的方式。\n同一个模型，任务写得是否清楚，结果可能相差很大。 提示词工程 研究怎样把笼统的想法写成明确的指令：说明期望的结果，把复杂任务分成几步，并减少出错的可能。\n本书介绍提示词为什么有效、怎样设计，从提示词的基本结构讲起，再到思维链推理、多模态输入和智能体（Agent）设计，最后讨论企业如何在生产环境中管理提示词。\n从哪里开始\n先写一条结构化提示词 · 参照提示词的核心组成要素，把“总结这份会议纪要”改成一条提取待办事项的提示词。指定输出“事项、负责人、截止日期”三列表格，没有写明或尚未确定的信息填“未注明”。用同一份纪要测试两版提示词：“小林周五前发出报价。小陈负责核对地址，日期待定。”检查两项待办是否齐全、负责人是否正确，以及第二项截止日期是否填为“未注明”。\n系统学习提示词工程 · 从第一章开始，读完第 1–4 章掌握模型基础、提示词结构和迭代方法，再按下方的全书结构继续阅读。\n把提示词用到生产系统 · 从附录 I · 生产落地路径开始，先明确输入、输出和失败处理，再建立评测用例。根据任务需要，按附录的验收标准逐步扩展到上下文、确定性工作流、单智能体和多智能体。\n按方向选读\nAI 初学者 · 读第 1–5 章，练习提示词结构、指令设计和少样本示例。\n开发与数据实践 · 读第 1–3 章和第 6–10 章，学习推理策略、任务分解、工具调用、检索增强和多模态提示。需要测试和评估时可查阅第十二章。\n内容创作与知识工作 · 先读第 1–3 章，再读第十章的多模态提示和第十四章的行业案例。\n产品与企业应用 · 先读第 1–3 章，再从第十一章读到第十三章，了解安全治理、提示词运维和跨平台适配。\n全书结构\n基础篇（第 1–4 章） · 了解大语言模型如何处理提示词，练习设计指令、组织上下文、约束输出和迭代测试。从第一章 · 提示词工程概述开始。\n核心技术篇（第 5–7 章） · 学习少样本提示、思维链与推理模型、任务分解和提示词链。从第五章 · 少样本学习与示例驱动开始。\n高级应用篇（第 8–11 章） · 将提示词用于工具调用、智能体、检索增强生成和多模态任务，处理安全与可靠性问题。从第八章 · ReAct 与工具使用开始。\n进阶与展望（第 12–14 章） · 学习自动化优化、评估、提示词运维与跨平台适配，了解上下文工程和行业案例。从第十二章 · 自动化提示词工程开始。\n各章末尾设有小结"
+    },
+    {
+      "name": "bradAGI/GraphMemory",
+      "url": "https://github.com/bradAGI/GraphMemory",
+      "summary": "GraphRAG database - hybrid graph / vector db",
+      "stars": 161,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "GraphMemory - GraphRAG Database\nAn embedded graph database for RAG and knowledge graph applications, powered by DuckDB. Vector similarity search, full-text search, hybrid search, merge/upsert, graph traversal, and a full GraphRAG retrieval pipeline — all in a single Python package.\nFeatures\nVector Search — HNSW-indexed nearest neighbors (L2, cosine, inner product)\nFull-Text Search — BM25-scored search across node properties\nHybrid Search — Combined vector + text with configurable weights\nGraphRAG — Retrieval pipeline: hybrid search → graph expansion → context assembly → LLM Q&A\nMerge / Upsert — Deduplicate nodes by property keys and edges by (source, target, relation)\nQuery Builder — Fluent, parameterized API with multi-hop traversal\nDSPy Extraction — Entity/relationship extraction from text via DSPy (optional)\nGraph Algorithms — PageRank, centrality, components via NetworkX (optional)\nImport / Export — JSON, CSV, GraphML\nVisualizer — Interactive D3.js force-directed graph in the browser\nThread-Safe — Connection pooling, transactions, automatic retry with exponential backoff\nInstallation\nQuick Start\nUsage\nQuery Builder\nMerge / Upsert\nInsert-or-update nodes matched by property keys."
+    },
+    {
+      "name": "bahattinyunus/software-development-and-genai-learning",
+      "url": "https://github.com/bahattinyunus/software-development-and-genai-learning",
+      "summary": "Yazılım geliştirme araçları (SDLC, IDE, Git, Docker, CI/CD) üzerine kapsamlı ders notları; örnek Todo uygulaması ve Üretken Yapay Zeka (GenAI) / Prompt Engineering çalışma alanını içeren eğitim materyali.",
+      "stars": 97,
+      "language": "JavaScript",
+      "topics": [
+        "software-development-tools-sdlc-git-github"
+      ],
+      "readme_excerpt": "🚀 Yazılım Geliştirme Araçları ve Eğitim Materyalleri\n“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”\n— Bediüzzaman Said Nursî\nModern yazılım geliştirme süreçlerine, araçlarına ve yapay zeka teknolojilerine dair kapsamlı rehberiniz.\nKeşfetmeye Başla • Katkıda Bulun • İletişim\n📖 Proje Hakkında\nBu repo, yazılım dünyasına yeni adım atanlardan deneyimli geliştiricilere kadar herkes için bir kaynak kitap niteliğindedir. İki ana odak noktası vardır:\n1. 🛠️ Modern Geliştirme Araçları: Kodun ilk satırından son kullanıcıya ulaşana kadar geçen süreçteki tüm araçların (Git, Docker, CI/CD) teorik ve pratik anlatımı.\n2. 🤖 Yeni Nesil Yapay Zeka: Üretken yapay zeka araçlarının (GenAI), prompt mühendisliğinin ve AI destekli iş akışlarının keşfi.\n📁 İçerik Haritası\nKlasör Açıklama\ngelistirme-araclari/ IDE, Git, Docker, Jira gibi temel araçlar için mini rehberler.\nornek-proje/ Öğrenilen araçların uygulandığı Full-stack Todo uygulaması.\nuretken-yapay-zeka/ GenAI araçları ve kullanım senaryoları.\nprompt-engineering/ Prompt mühendisliği labları ve şablonları.\nchatgpt/ [YENİ] Dünyayı değiştiren yapay zeka asistanı.\ndeepseek/ [YENİ] DeepSeek açık kaynak kodlama modelleri.\ngamma-app"
+    }
+  ]
+}

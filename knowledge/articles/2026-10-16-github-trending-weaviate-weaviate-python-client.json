@@ -1,0 +1,33 @@
+{
+  "id": "github-20261016-weaviate-weaviate-python-client",
+  "title": "weaviate/weaviate-python-client: Weaviate 官方 Python 客户端，提供同步/异步 API，支持 REST 与 gRPC，并含 Pyodide",
+  "source": "github-trending",
+  "source_url": "https://github.com/weaviate/weaviate-python-client",
+  "collected_at": "2026-10-16T00:00:00Z",
+  "summary": "Weaviate 官方 Python 客户端，提供同步/异步 API，支持 REST 与 gRPC，并含 Pyodide 浏览器构建，可管理集合及执行向量、关键词与混合检索。",
+  "analysis": {
+    "tech_highlights": [
+      "同步与异步双客户端，覆盖 REST 和 gRPC 协议",
+      "提供 Pyodide/WebAssembly 构建，可在浏览器、marimo notebook 或 Web Worker 中运行异步客户端（经 gRPC-Web）",
+      "支持向量、关键词、混合、语义与图像检索，以及集合管理",
+      "要求 Python 3.11+，可通过 agents extra 安装 Weaviate Agents 配套包"
+    ],
+    "relevance_score": 7,
+    "reason": "作为主流开源向量数据库的官方客户端，对使用 Weaviate 构建语义/混合检索应用的开发者有直接帮助；但属于客户端 SDK，技术格局影响有限。",
+    "risks": []
+  },
+  "tags": [
+    "vector-database",
+    "python",
+    "grpc",
+    "asyncio",
+    "semantic-search",
+    "hybrid-search",
+    "pyodide"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

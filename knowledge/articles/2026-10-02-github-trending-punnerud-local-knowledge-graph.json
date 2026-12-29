@@ -1,0 +1,31 @@
+{
+  "id": "github-20261002-punnerud-local-knowledge-graph",
+  "title": "punnerud/Local_Knowledge_Graph: 本地知识图谱项目：本地模型逐步推理，推理过程转化为可用的知识图谱，全部在本机运行，通过 Ollama 连接本地模型。",
+  "source": "github-trending",
+  "source_url": "https://github.com/punnerud/Local_Knowledge_Graph",
+  "collected_at": "2026-10-02T00:00:00Z",
+  "summary": "本地知识图谱项目：本地模型逐步推理，推理过程转化为可用的知识图谱，全部在本机运行，通过 Ollama 连接本地模型。",
+  "analysis": {
+    "tech_highlights": [
+      "推理过程直接构建为知识图谱，而非仅做可视化",
+      "支持 RDF 导出，提供 reason/explore/settle 多种模式",
+      "通过 Ollama 本地运行，无需云端依赖",
+      "提供模型对比测量（如 qwen3:4b-instruct-2507 算术测试 82.5%）"
+    ],
+    "relevance_score": 6,
+    "reason": "项目思路新颖，将推理与知识图谱结合并支持本地运行，但规模较小、生态有限，短期对开发/研究的直接帮助中等，值得了解。",
+    "risks": []
+  },
+  "tags": [
+    "knowledge-graph",
+    "local-llm",
+    "ollama",
+    "rdf",
+    "reasoning"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

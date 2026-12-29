@@ -95,6 +95,64 @@
         "deep-learning",
         "graph-neural-networks"
       ]
+    },
+    {
+      "name": "microsoft/PhysioPro",
+      "url": "https://github.com/microsoft/PhysioPro",
+      "summary": "A deep learning framework for physiological data processing and understanding.",
+      "stars": 112,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "A deep learning framework for physiological data processing and understanding.\nNEWS\n[NEW🔥] Pretrained checkpoint for paper Learning Topology-Agnostic EEG Representations with Geometry-Aware Modeling is now available here.\nLearning Topology-Agnostic EEG Representations with Geometry-Aware Modeling is now available here.\nContiFormer: Continuous-Time Transformer for Irregular Time Series Modeling is now available here.\nInstallation\nTo install from source code:\nTo install in development mode:\nQuick Start\nSee quick start for a quick start guide.\nResponsible AI Transparency Information\nAn AI system includes not only the technology, but also the people who will use it, the people who will be affected by it, and the environment in which it is deployed. Creating a system that is fit for its intended purpose requires an understanding of how the technology works, its capabilities and limitations, and how to achieve the best performance. Microsoft has a broad effort to put our AI principles into practice. To find out more, see Responsible AI principles from Microsoft.\nUse of This Code\nOur goal in publishing this code is to facilitate AI research on time-series data, especially in the field of"
+    },
+    {
+      "name": "laoshan-song/Awesome-LLM-Interview",
+      "url": "https://github.com/laoshan-song/Awesome-LLM-Interview",
+      "summary": " LLM interview prep notes: Transformer, RLHF, DPO, LoRA, KV Cache,RAG, MoE, distributed training & 2026 frontier topics",
+      "stars": 147,
+      "language": "HTML",
+      "topics": [],
+      "readme_excerpt": "🧠 Awesome LLM Interview\n大模型面试知识点精华整理 · 每日持续更新\n这个仓库是什么？\n一句话 ：你备战大模型面试时，希望有人帮你把所有核心知识点整理清楚——这个仓库就是干这个的。\n每篇笔记包含： 面试高频考点 + 核心原理 + 外部图解 + 原始论文 + 视频讲解 + 工程落地追问 。\n🔥 推荐优先看这几篇\nLLM 从输入到输出：用一条链路讲清 token、embedding、Transformer、logits、解码\nLLM 能力来源与 Scaling Law：解释能力从数据、参数、计算和对齐中怎么来，补 Scaling Law 论文图\n从训练到部署：LLM 生命周期：串起数据、预训练、后训练、评估、部署和反馈闭环\nEmbedding 与向量检索：讲清语义检索、Hybrid Search、Rerank 和向量库选型\n模型网关与成本治理：把模型路由、缓存、降级、成本监控讲成生产系统能力\nLLM 安全与红队：覆盖 Prompt Injection、RAG 权限、Agent 工具安全和审计\nTransformer 架构详解：补了官方论文架构图和快速回答模板\nLoRA 及参数高效微调（PEFT）：补了 LoRA 原论文图和工程落地说明\nRAG 检索增强生成：补了 NVIDIA 官方流程图和更工程化的拆解\nMoE 混合专家模型：补了官方路由图和 serving 难点说明\nSFT 有监督微调：补了 Self-Instruct 论文图和数据验收清单\nRLHF / DPO / PPO 对比：补了 InstructGPT/RLHF 三阶段论文图和 PPO 工程角色说明\n推理加速：补了 FlashAttention 原论文图和 TTFT/TPOT 诊断维度\n解码策略：补了 Nucleus Sampling 论文图和参数联调建议\n⚡ 面试速记网页\n→ 打开速记网页（在线访问）\n220+ 道高频考题，20+ 模块，支持功能选择工作台、搜索、标签筛选、一键展开、核心论文路线图、PDF 轻量 RAG、模拟面试问答诊断、薄弱点判断测试、本地账号登录和个人记忆 notes。测试结果会直接跳转到 GitHub 上对应的 notes 文档。面试前 30 分钟速刷专用。\nPDF RAG 已接入网页：GitHub Pages 默认提供浏览器端轻量 RAG；如果配置后端 API，则升级为标准 RAG 流程。后端读取 55 个授权公开 PDF 的 chunk 索引，使用 BAAI/bge-small-zh-v1.5 生成 embedding，执行向量检索 + BM25 混合召回，可选 BAAI/bge-reranker-v2-m3 重排，并返回带 PDF 页码引用的答案。原 PDF 已提交到 notes/07 PDF面试题库/pdfs/ ，文件名使用纯哈希以避免 GitHub"
+    },
+    {
+      "name": "CROBOT974/WaterLily-RL",
+      "url": "https://github.com/CROBOT974/WaterLily-RL",
+      "summary": "This project contains a simulation framework for leveraging deep reinforcement learning in studying of the fluid dynamics. Stable BaseLine 3 and WaterLily are essential.",
+      "stars": 110,
+      "language": "Julia",
+      "topics": [],
+      "readme_excerpt": "WaterLily-RL: WaterLily-based Deep Reinforcement Learning Project\nWaterLily-RL 是一个基于 WaterLily.jl 流体动力学引擎与 Stable-Baselines3 强化学习库构建的跨语言仿真框架，主要用于流体力学场景下的智能控制与策略学习。\nWaterLily-RL 为您提供了：\n基于 Julia WaterLily 的高性能流体模拟，直接调用原生 API，无需额外 CFD 库，即可获得真实物理场\nPython 端 Gymnasium 风格环境封装，支持 Stable-Baselines3 的常用算法 (PPO, SAC, DDPG 等)\n提供 VIV (涡激振动)、翼型控制、阻力优化 等环境示例，支持扩展新的流体力学任务\n支持训练过程中的 渲染与可视化，方便调试与展示仿真效果\n模块化的接口设计，便于自由组合 场景参数、动力学模型与 RL 算法\n请查看文档以获取更多信息 (更新中)\nWaterlily-RL is a cross-language simulation framework built on the WaterLily.jl fluid dynamics engine and the Stable-Baselines3 reinforcement learning library, mainly used for intelligent control and policy learning in fluid mechanics scenarios.\nWaterlily-RL offers you:\nHigh-performance fluid simulation based on Julia WaterLily, directly calling the native API, without the need for additional CFD libraries, to obtain real fluid fields.\nGymnasium-style wrapper of enviroment in Python, supporting common algorithms of Stable-Baselines3 (PPO, SAC, DDPG, etc.)\nProvide environmental examples such as VIV (Vortex-Induced Vibration), airfoil control, drag optimization, etc., and support the expansion of new fluid dynamic tasks.\nSupport rendering and visualiza"
+    },
+    {
+      "name": "aws-neuron/torch-neuronx",
+      "url": "https://github.com/aws-neuron/torch-neuronx",
+      "summary": "A native PyTorch backend for AWS Trainium with support for eager execution, torch.compile, distributed training, and custom NKI kernels",
+      "stars": 145,
+      "language": "Python",
+      "topics": [
+        "aws",
+        "aws-neuron",
+        "deep-learning",
+        "dtensor",
+        "fsdp",
+        "inference",
+        "machine-learning",
+        "nki",
+        "pytorch",
+        "torch-compile",
+        "training",
+        "trainium"
+      ],
+      "readme_excerpt": "torch-neuronx (Beta)\ntorch-neuronx is the native PyTorch backend for AWS Trainium. It adds a neuron device to upstream PyTorch through the PrivateUse1 mechanism. You use the PyTorch APIs that you already know. Move a model to neuron , then train or run it.\nEager by default. Operations run one at a time on the device, as they do on any other PyTorch device. There is no graph to trace before you see a result.\ntorch.compile when you want it. The neuron backend for torch.compile compiles a model or a region of a model for better performance.\nDistributed training. torch.distributed , DTensor, and functional collectives run on Neuron devices, for data, tensor, and fully sharded parallelism.\nCustom kernels. Call NKI kernels from PyTorch code, in eager mode and inside torch.compile .\nIf you use the XLA-based torch-neuronx (PyTorch/XLA), see PyTorch support on Neuron. This repository is the PyTorch-native backend.\nInstallation\nYou need a Trn2 or Trn3 instance, and Python 3.12 or later. For the Python versions and operating systems that each release supports, see the release notes.\nNeuron DLAMI or Deep Learning Container (recommended). torch-neuronx is already installed. Activate the Python"
+    },
+    {
+      "name": "gradium-ai/xn",
+      "url": "https://github.com/gradium-ai/xn",
+      "summary": "Yet another minimalist deep-learning framework optimized for inference",
+      "stars": 100,
+      "language": "Rust",
+      "topics": [],
+      "readme_excerpt": "xn\nYet another minimalist deep-learning framework optimized for inference\nThird-party code\nThe kai feature runs some matmuls through Arm's\nKleidiAI kernels. They are licensed under\nApache-2.0 only, so a build with kai includes Apache-2.0 code even if you use xn under MIT.\nThey are vendored in xn-core/third party , described in the README there."
     }
   ]
 }

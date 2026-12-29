@@ -1,0 +1,30 @@
+{
+  "id": "github-20260502-othersideai-self-operating-computer",
+  "title": "OthersideAI/self-operating-computer: 开源计算机操作 AI 代理框架，多模态模型通过截图、鼠标点击和键盘输入自主控制桌面，2023 年 11 月发布，支持 G",
+  "source": "github-trending",
+  "source_url": "https://github.com/OthersideAI/self-operating-computer",
+  "collected_at": "2026-05-02T00:00:00Z",
+  "summary": "开源计算机操作 AI 代理框架，多模态模型通过截图、鼠标点击和键盘输入自主控制桌面，2023 年 11 月发布，支持 GPT-4o、Claude 3、Gemini 等多种模型。",
+  "analysis": {
+    "tech_highlights": [
+      "基于截图与坐标点击的视觉代理循环，模型自主决定鼠标键盘动作",
+      "多模态模型兼容层，已集成 GPT-4o、o1、Gemini Pro Vision、Claude 3、Qwen-VL、LLaVa",
+      "早期完整 computer-use 实现之一，采用网格叠加辅助定位点击目标"
+    ],
+    "relevance_score": 7,
+    "reason": "作为 computer-use 代理的开源早期实现，对桌面自动化与 GUI 代理研究有直接参考价值；但项目定位偏框架示例，且需依赖外部多模态模型 API，实际生产可用性未在材料中证实。",
+    "risks": []
+  },
+  "tags": [
+    "computer-use",
+    "ai-agent",
+    "desktop-automation",
+    "multimodal",
+    "gui-agent"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

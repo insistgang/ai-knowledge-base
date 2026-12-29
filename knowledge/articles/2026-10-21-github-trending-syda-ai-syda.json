@@ -1,0 +1,32 @@
+{
+  "id": "github-20261021-syda-ai-syda",
+  "title": "syda-ai/syda: Syda 是基于 LLM 的合成数据生成工具，支持结构化表、非结构化文档与 PDF/HTML，保持引用完整性，兼容多家模",
+  "source": "github-trending",
+  "source_url": "https://github.com/syda-ai/syda",
+  "collected_at": "2026-10-21T00:00:00Z",
+  "summary": "Syda 是基于 LLM 的合成数据生成工具，支持结构化表、非结构化文档与 PDF/HTML，保持引用完整性，兼容多家模型提供商。",
+  "analysis": {
+    "tech_highlights": [
+      "多 LLM 提供商支持（Claude、GPT、Gemini、Grok、Ollama 及 OpenAI 兼容 API）",
+      "引用完整性保障，避免孤儿记录",
+      "原生支持 SQLAlchemy 模型，可直接从现有模型生成数据",
+      "支持 YAML/JSON/Dict 等多种 schema 输入格式",
+      "AI 生成 PDF 等文档并与数据关联"
+    ],
+    "relevance_score": 7,
+    "reason": "对需要合成测试数据、隐私合规数据模拟的开发者有直接帮助，功能覆盖结构化与非结构化数据且避免厂商锁定；但项目较新，成熟度与大规模代码生成模式的实际效果尚待验证。",
+    "risks": []
+  },
+  "tags": [
+    "synthetic-data",
+    "llm",
+    "python",
+    "data-generation",
+    "sqlalchemy"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "github-20261008-sammcj-mcp-devtools",
+  "title": "sammcj/mcp-devtools: Go 编写的模块化 MCP 服务器，将 20+ 常用开发工具整合为单一二进制，替代多个 Node.js/Python M",
+  "source": "github-trending",
+  "source_url": "https://github.com/sammcj/mcp-devtools",
+  "collected_at": "2026-10-08T00:00:00Z",
+  "summary": "Go 编写的模块化 MCP 服务器，将 20+ 常用开发工具整合为单一二进制，替代多个 Node.js/Python MCP 服务，供 AI 编码代理使用。",
+  "analysis": {
+    "tech_highlights": [
+      "单一 Go 二进制替代多个 Node.js/Python MCP 服务器，降低内存占用与启动开销",
+      "模块化工具注册表设计，便于扩展新工具",
+      "内置 OpenTelemetry 追踪与指标支持",
+      "默认工具与可选工具分离，开箱即用"
+    ],
+    "relevance_score": 7,
+    "reason": "对使用 MCP 的 AI 编码代理开发者有直接帮助，可简化多服务器部署并提升性能；但属于工具整合类项目，非技术范式突破，且部分能力描述依赖 README 自述，未独立验证。",
+    "risks": []
+  },
+  "tags": [
+    "mcp",
+    "ai-agent",
+    "devtools",
+    "golang",
+    "opentelemetry"
+  ],
+  "audience": [
+    "developer"
+  ],
+  "status": "reviewed"
+}

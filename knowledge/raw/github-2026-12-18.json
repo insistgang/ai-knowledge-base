@@ -92,6 +92,76 @@
         "telegram"
       ],
       "readme_excerpt": "Eliza on Vibestack\nThis workspace specifies Eliza v4 on Vibestack: the kernel, the agent host,\nthe device image, the cloud services and the assistant plugins. Agents run\non the device; the cloud serves identity, billing and model access. The\nspecification covers requirements, Quint models, and the generated\ncontracts for the VibeLang and Effect implementation.\nStart with the package specifications,\nthe agent procedure and the spec reference.\nThe vendored Vibestack toolchain incorporates upstream changes through VibeStack 0.4.6. Eliza retains its repository lint and verification policies.\nSetup and verification\nUse Node 26, pnpm 10.24.0 and Dafny 4.11.\npnpm check generates the contracts, checks model traces and replay,\nproves safety obligations, runs available journeys, and lists changes for\nreview. pnpm accept records the user's review. Each package's shell is\nimplemented from its accepted specification.\nBrowser walkthroughs against shared website twins\nUse a trusted checkout of vibestack-emulators. Run pnpm install --frozen-lockfile and pnpm start there first. In the Eliza checkout, on the same machine as the server, run\nPass a returned sites[].url and the corresponding tasks[].pr"
+    },
+    {
+      "name": "CodeGraphContext/CodeGraphContext",
+      "url": "https://github.com/CodeGraphContext/CodeGraphContext",
+      "summary": "An MCP server plus a CLI tool that indexes local code into a graph database to provide context to AI assistants.",
+      "stars": 4513,
+      "language": "Python",
+      "topics": [
+        "codegraph",
+        "codegraphcontext",
+        "hacktoberfest2025",
+        "relate",
+        "relate-neo4j-hackathon",
+        "social-winter-of-code"
+      ],
+      "readme_excerpt": "🏗️ CodeGraphContext (CGC)\nTurn code repositories into a queryable graph for AI agents.\n🌐 Languages:\n🇬🇧 English\n🇨🇳 中文\n🇰🇷 한국어\n🇺🇦 Українська\n🇷🇺 Русский\n🇯🇵 日本語\n🇮🇳 தமிழ்\n🇮🇳 हिन्दी\n🇪🇸 Español (parcial)\n🇧🇷 Português (Brasil)\n🌍 Help translate CodeGraphContext to your language by raising an issue & PR on GitHub Issues!\nBridge the gap between deep code graphs and AI context.\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\nCodeGraphContext indexes source code into a property graph of files, symbols, calls, imports, and inheritance. Query it from the CLI , connect an AI assistant through MCP , or use the HTTP gateway and interactive graph viewer.\nWebsite & playground · Documentation · CLI reference · MCP tool schemas · Troubleshooting\nSponsors\nQuick navigation\nQuick start\nConnect an AI assistant\nFeatures and workflows\nSupported languages and formats\nDatabase options\nSCIP indexing\nPortable bundles\nVisualization and HTTP API\nDocker\nDevelopment and contributing\nQuick start\nRelate support and the default database policy below require CodeGraphContext\n0.6.14 or later . PyPI 0.6.13 does not include Relate; upgrade olde"
+    },
+    {
+      "name": "agentset-ai/awesome-rerankers",
+      "url": "https://github.com/agentset-ai/awesome-rerankers",
+      "summary": "A curated list of reranking models, libraries, and resources for building high-quality Retrieval-Augmented Generation (RAG) applications.",
+      "stars": 81,
+      "language": "unknown",
+      "topics": [],
+      "readme_excerpt": "Awesome Rerankers\nA curated list of reranking models, libraries, and resources for RAG applications.\nRerankers take a query and retrieved documents and reorder them by relevance. They use cross-encoders to jointly encode query-document pairs, which is slower than vector search but more accurate. Typical pipeline: retrieve 50-100 candidates with vector search, rerank to top 3-5.\nContents\nWhat are Rerankers?\nTop Models Comparison\nQuick Start\nOpen Source Models\nCross-Encoder Models\nT5-Based Models\nLLM-Based Models\nCommercial APIs\nLibraries & Frameworks\nRAG Framework Integrations\nLangChain\nLlamaIndex\nHaystack\nDatasets & Benchmarks\nEvaluation Metrics\nResearch Papers\nTutorials & Resources\nTools & Utilities\nReranker Leaderboard\nRelated Awesome Lists\nWhat are Rerankers?\nRerankers refine search results by re-scoring query-document pairs. Key differences from vector search:\nVector search (bi-encoders):\nEncodes query and documents separately\nFast (pre-computed embeddings)\nReturns 50-100 candidates\nReranking (cross-encoders):\nJointly encodes query + document\nSlower but more accurate\nRefines to top 3-5 results\nTypes: Pointwise (score each doc independently), pairwise (compare pairs), listwise ("
+    },
+    {
+      "name": "antvis/mcp-server-chart",
+      "url": "https://github.com/antvis/mcp-server-chart",
+      "summary": "🤖 A visualization mcp & skills contains 25+ visual charts using @antvis. Using for chart generation and data analysis.",
+      "stars": 4455,
+      "language": "TypeScript",
+      "topics": [
+        "antv",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "skills",
+        "visualization"
+      ],
+      "readme_excerpt": "MCP Server Chart\nA Model Context Protocol server for generating charts using AntV. We can use this mcp server for chart generation and data analysis .\nThis is a TypeScript-based MCP server that provides chart generation capabilities. It allows you to create various types of charts through MCP tools. You can also use it in Dify.\n📋 Table of Contents\n✨ Features\n🤖 Usage\n🎨 Skill Usage\n🚰 Run with SSE or Streamable transport\n🎮 CLI Options\n⚙️ Environment Variables\nVIS REQUEST SERVER\nSERVICE ID\nDISABLED TOOLS\n📠 Private Deployment\n🗺️ Generate Records\n🎛️ Tool Filtering\n🔨 Development\n📄 License\n✨ Features\nNow 26+ charts supported.\n1. generate area chart : Generate an area chart, used to display the trend of data under a continuous independent variable, allowing observation of overall data trends.\n1. generate bar chart : Generate a bar chart, used to compare values across different categories, suitable for horizontal comparisons.\n1. generate boxplot chart : Generate a boxplot , used to display the distribution of data, including the median, quartiles, and outliers.\n1. generate column chart : Generate a column chart, used to compare values across different categories, suitable for vertical compar"
+    },
+    {
+      "name": "tensorkithq/openbeam",
+      "url": "https://github.com/tensorkithq/openbeam",
+      "summary": "a desktop application for real-time Bible verse detection during live sermons. 🙂",
+      "stars": 80,
+      "language": "TypeScript",
+      "topics": [
+        "bible",
+        "openbeam",
+        "rag",
+        "rheme"
+      ],
+      "readme_excerpt": "Real-time Bible verse detection for live sermons — in your browser.\n&middot; &middot; Quick Start\nOpenBeam is the cloud companion to Rhema, a desktop application for real-time Bible verse detection during live sermons. OpenBeam brings the same multi-strategy detection pipeline to the browser — no downloads, no installation, no setup beyond a Deepgram API key.\nA preacher says \"nothing can separate us from God's love\" and OpenBeam surfaces Romans 8:38-39 in real-time, ready for your broadcast overlay.\nWhy OpenBeam exists\nRhema is a powerful desktop tool, but trying it means downloading a Tauri app, compiling Rust, setting up ONNX models, and configuring NDI. That's a lot to ask before you even know if verse detection is useful for your ministry.\nOpenBeam removes that barrier. Open a URL, enter your Deepgram key, and start detecting verses. If it changes how you do live services — and we think it will — Rhema Desktop is there when you're ready for the full broadcast production experience.\nDetection Pipeline\nOpenBeam doesn't use a single method to find verses. It runs four strategies simultaneously and merges results with confidence weighting:\nAho-Corasick Automaton — Direct References"
+    },
+    {
+      "name": "open-webui/mcpo",
+      "url": "https://github.com/open-webui/mcpo",
+      "summary": "A simple, secure MCP-to-OpenAPI proxy server",
+      "stars": 4454,
+      "language": "Python",
+      "topics": [
+        "mcp",
+        "mcp-server",
+        "mcp-to-openapi",
+        "open-webui",
+        "openapi"
+      ],
+      "readme_excerpt": "mcpo\nmcpo is an MCP-to-OpenAPI proxy. It takes any MCP server and serves its tools as a standard OpenAPI HTTP server, with interactive docs and API key auth, so they work with and any other app that speaks OpenAPI.\nRead the docs →\nWhy mcpo\nMost MCP servers talk over stdio and run as a local process. An app in the browser or on another machine cannot reach them. mcpo runs the MCP server for you and puts plain HTTP in front of it. Every tool gets its own endpoint, its own OpenAPI schema and live docs at /docs , with no glue code.\nOpen WebUI connects to Streamable HTTP MCP servers natively. Use mcpo for stdio and SSE servers, or when a client only speaks OpenAPI.\nInstallation\nPython\nFor example, with the MCP time server:\nThen open to try the tools live.\nmcpo listens on 127.0.0.1 by default. Add --host 0.0.0.0 when Open WebUI or another client runs on a different machine or in a container.\nDocker\nThe image listens on all interfaces and runs as a non-root user.\nConnect to Open WebUI\nAdd the mcpo URL as a tool server in Open WebUI. See the Open WebUI integration guide for the steps.\nRemote MCP Servers\nmcpo also proxies MCP servers that already run over the network.\nConfig File\nServe seve"
     }
   ]
 }

@@ -106,6 +106,96 @@
         "voice-ai",
         "wearables"
       ]
+    },
+    {
+      "name": "vercel/vercel-plugin",
+      "url": "https://github.com/vercel/vercel-plugin",
+      "summary": "Comprehensive Vercel ecosystem plugin — relational knowledge graph, skills for every major product, specialized agents, and Vercel conventions. Turns any AI agent into a Vercel expert.",
+      "stars": 384,
+      "language": "TypeScript",
+      "topics": [],
+      "readme_excerpt": "vercel-plugin\nGetting Started\nSupported Tools\nTool Status\nClaude Code Supported\nCursor Supported\nGitHub Copilot CLI Supported\nOpenAI Codex Supported\nGrok Build Supported\nKimi Code Supported\nOpenCode 2 Supported\nPrerequisites\nOne of the supported AI coding tools listed above\nNode.js 18+\nBun\nInstallation\nThat's it. The plugin installs Vercel context, skills, and a lightweight default hook profile.\nFor OpenCode 2, install it as a native OpenCode plugin:\nOpenCode loads the same skills, agents, commands ( /vercel:deploy , /vercel:env , /vercel:status , /vercel:bootstrap ), session context, and Vercel MCP server. Run /mcps in OpenCode to sign in to the MCP server. Node.js and Bun are not needed for OpenCode.\nFor Codex, you can use these commands instead of npx plugins add . They install the plugin from this repository, and the install does not need a ChatGPT sign-in:\nIf Codex already has the plugin, remove that copy first, so the skills do not load twice. Remove a copy from npx plugins add with codex plugin remove vercel-plugin@plugins-cli , or a copy from OpenAI's catalog with codex plugin remove vercel@openai-curated .\nCodex loads the plugin's skills and the Vercel MCP server. Run code"
+    },
+    {
+      "name": "xr843/fojin",
+      "url": "https://github.com/xr843/fojin",
+      "summary": "Buddhist Digital Text Platform — 10,500+ texts, 660+ sources, trilingual cross-canon, AI Q&A (RAG), knowledge graph, full-text search · fojin.ai: paste a passage, see which lines come from the canon",
+      "stars": 374,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "buddhism",
+        "buddhist-studies",
+        "chinese-classics",
+        "digital-humanities",
+        "docker",
+        "elasticsearch",
+        "fastapi",
+        "full-text-search",
+        "knowledge-graph",
+        "nlp",
+        "open-source",
+        "pali",
+        "parallel-reading",
+        "rag",
+        "react",
+        "sanskrit",
+        "semantic-search",
+        "tibetan"
+      ],
+      "readme_excerpt": "FoJin 佛津\nAsk the Buddhist canon — get cited, verifiable answers.\nAI Q&A grounded in the world's largest open aggregation of Buddhist texts: 600+ sources, 30+ languages, trilingual cross-canon retrieval — every answer linked back to its source passage.\nAsk a question in plain language and FoJin's assistant \"XiaoJin\" answers from the canon itself — Retrieval-Augmented Generation over 660K+ embedded passages, optional cross-encoder reranking and root-sutra recall, clickable 【《sutra》juan N】 citations that open the exact source text, anti-hallucination guards, and a citation drawer with side-by-side 汉 / 巴利 / 藏文 cross-canon parallels . You can also ask in the voice of 15 historical Buddhist masters , each scoped to their own tradition's scriptures.\nWhat makes those answers trustworthy is the corpus underneath. FoJin aggregates 660+ data sources into one searchable platform — 11,600+ texts with 25,000+ volumes of full content in Classical Chinese, Pali, Tibetan and Sanskrit (including every CBETA collection that may be redistributed), the first LLM-driven trilingual cross-canon parallel reading platform (CBETA × SuttaCentral × 84000) with LLM-verified chunk-level alignment, a 110K+ entity"
+    },
+    {
+      "name": "Dongbumlee/ontosmith",
+      "url": "https://github.com/Dongbumlee/ontosmith",
+      "summary": "A decision-model-based ontology & knowledge-graph builder — builds governed knowledge graphs from your documents, every fact gated and traceable to its evidence.",
+      "stars": 361,
+      "language": "Python",
+      "topics": [
+        "graphrag",
+        "information-extraction",
+        "knowledge-graph",
+        "llm",
+        "neo4j",
+        "ontology",
+        "rag"
+      ],
+      "readme_excerpt": "OntoSmith\nAn ontology-driven knowledge-graph builder: design the\nontology, build the graph under it, and serve it — search,\nAPI, app, and MCP — from one pipeline.\nPowered by Jev — the decision (judge) model inside\nOntoSmith — and built on Neo4j, the graph store\nunderneath, with native vector search.\nThe stack has two named pillars: Jev judges what is\ntrue enough to write, and Neo4j stores the graph —\nnative graph traversal, a vector index, and full-text\nsearch in one store. A build requires both.\nMost knowledge-graph tooling starts from whatever a model\nhappens to extract. OntoSmith starts from the ontology:\nyou design the schema first — entity and relation types,\ndefinitions, boundary examples — a human approves it, and\nthe graph is then built under that schema by a pipeline\nthat separates proposing from judging. Models propose\ncandidates; a fitted pair call converts enumerated pairs\ninto candidate triples, and deterministic gates and the\nJev decision model decide what is true enough to write.\nEvery written triple\ncarries its evidence span and provenance, and every build\nprices itself before it spends.\nThe method in one loop: cheap models propose candidate\nfacts, the Jev decision"
+    },
+    {
+      "name": "CheMiguel23/MemoryMesh",
+      "url": "https://github.com/CheMiguel23/MemoryMesh",
+      "summary": "A knowledge graph server that uses the Model Context Protocol (MCP) to provide structured memory persistence for AI models.",
+      "stars": 358,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "mcp"
+      ],
+      "readme_excerpt": "MemoryMesh\nMemoryMesh is an MCP server that gives AI models a structured, long-term memory in the form of a knowledge graph. You describe the kinds of things you want to remember in small schema files (people, projects, characters, locations, books...), and MemoryMesh turns each one into tools the AI uses to add, update and delete that information, linking related items as it goes.\nIt works for anything you can describe as things and the connections between them: a text-based RPG world, the people and teams at your company, a personal CRM, or your reading notes.\nBased on the Knowledge Graph Memory Server from the MCP servers repository.\nHow it works\nThe memory is a graph of nodes and edges :\nA node is a thing: {\"name\": \"Mara\", \"nodeType\": \"npc\", \"metadata\": [\"role: Blacksmith\", \"status: injured\"]}\nAn edge is a connection between two nodes: {\"from\": \"Mara\", \"to\": \"Riverton\", \"edgeType\": \"located in\"} . Edges can have an optional weight from 0 to 1 (strength or confidence; treated as 1 when not set).\nA schema describes one type of node. For a schema named add npc , MemoryMesh creates three tools:\nadd npc creates an NPC. Fields marked as relationships also create edges to the nodes th"
+    },
+    {
+      "name": "onblog/doctor",
+      "url": "https://github.com/onblog/doctor",
+      "summary": "Educational symptom self-check on a medical knowledge graph: pick a body part and your symptoms, and it ranks candidate diseases by how much of your input they explain. Not a diagnosis. 医疗知识图谱驱动的症状自查：选身体部位、勾选症状，按「能解释你多少症状」给候选疾病排序，并筛掉不可能的科室；覆盖 7733 种疾病、4697 个症状。仅供科普参考，不能替代诊断。",
+      "stars": 356,
+      "language": "JavaScript",
+      "topics": [
+        "chinese",
+        "cloudflare-workers",
+        "d1",
+        "d3",
+        "disease",
+        "healthcare",
+        "knowledge-graph",
+        "medical",
+        "serverless",
+        "sqlite",
+        "symptom-check",
+        "symptom-checker",
+        "typescript"
+      ],
+      "readme_excerpt": "Doctor\n医疗知识图谱 — symptom self-check on a medical knowledge graph, one page, three steps, one Worker.\n🇺🇸 English &nbsp;·&nbsp; 🇨🇳 简体中文\nFill in sex and age, tap a body part, pick symptoms. Doctor walks a disease ↔ symptom graph,\nscreens out departments that cannot apply, and ranks candidate diseases by how much of your input\nthey explain. Educational self-check only — not a diagnostic device.\nTable of contents\nWhat it does How it decides\nScreens Quick start\nAPI Using the full dataset\nDeploy Project layout\nCost and limits License\nWhat it does\nOne page, three steps — profile → symptoms → result. No route changes, no full reloads.\nBody map as the primary picker — front and back figures, with hotspots for\nhead, chest, abdomen, waist, pelvis, limbs. Hovering the head expands 眼/鼻/口/牙/耳/眉 in place.\nSymptom panel floats beside the figure — hundreds of symptoms per region, with an A–Z pinyin\nfilter, so the page never jumps around.\nReasoning graph in a modal — open any result and see your symptoms on the left, the diseases\nthey point to on the right (the current one highlighted), and the edges that connect them.\nHow it decides\n1. Map each picked symptom onto the disease ↔ symptom graph.\n2. Reve"
     }
   ]
 }

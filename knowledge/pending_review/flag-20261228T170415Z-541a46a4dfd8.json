@@ -1,0 +1,640 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-06-30T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/GH05TCREW/pentestagent",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "GH05TCREW/pentestagent",
+        "url": "https://github.com/GH05TCREW/pentestagent",
+        "summary": "PentestAgent is an AI agent framework for black-box security testing, supporting bug bounty, red-team, and penetration testing workflows.",
+        "stars": 3438,
+        "language": "Python",
+        "topics": [
+          "ai",
+          "ai-agents",
+          "ai-assistant",
+          "ai-cybersecurity",
+          "ai-hacking",
+          "ai-security-tool",
+          "blackbox-testing",
+          "ctf-tools",
+          "knowledge-graph",
+          "llm",
+          "mcp-tools",
+          "penetration-testing",
+          "pentesting-tools",
+          "red-teaming",
+          "security-automation"
+        ],
+        "readme_excerpt": "PentestAgent\nAI Penetration Testing\nRequirements\nPython 3.10+\nAPI key for OpenAI, Anthropic, or other LiteLLM-supported provider\nInstall\nConfigure\nCreate .env in the project root:\nOr for OpenAI:\nAny LiteLLM-supported model works.\nUsing a relay / custom API base\nPoint PentestAgent at any OpenAI-compatible endpoint via OPENAI API BASE :\nFor Anthropic-compatible endpoints use ANTHROPIC API BASE instead.\nSee .env.example for full provider notes and embedding options.\nRun\nDocker\nRun tools inside a Docker container for isolation and pre-installed pentesting tools.\nOption 1: Pull pre-built image (fastest)\nOption 2: Build locally\nThe container runs PentestAgent with access to Linux pentesting tools. The agent can use nmap , msfconsole , sqlmap , etc. directly via the terminal tool.\nRequires Docker to be installed and running.\nModes\nPentestAgent has three modes, accessible via commands in the TUI:\nMode Command Description\nAssist /assist One single-shot instruction, with tool execution\nAgent /agent Autonomous execution of a single task\nCrew /crew Multi-agent mode. Orchestrator spawns specialized workers\nInteract /interact Interactive mode. Chat with the agent, it will help you and guide duri"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 GH05TCREW/pentestagent，PentestAgent is an AI agent framework for black-box security",
+        "tech_highlights": [
+          "Python 项目, 3438 stars",
+          "标签: ai, ai-agents, ai-assistant"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(3438 stars)和标签(ai, ai-agents, ai-assistant)的启发式评分。",
+        "suggested_tags": [
+          "ai",
+          "ai-agents",
+          "ai-assistant",
+          "ai-cybersecurity",
+          "ai-hacking"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/vybestack/llxprt-code",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "vybestack/llxprt-code",
+        "url": "https://github.com/vybestack/llxprt-code",
+        "summary": "An open-source multi-provider AI assisted CLI development tool. Use whatever LLM you want to code in your terminal.",
+        "stars": 704,
+        "language": "TypeScript",
+        "topics": [],
+        "readme_excerpt": "&nbsp; &nbsp;\nAI-powered coding assistant that works with any LLM provider. Command-line interface for querying and editing codebases, generating applications, and automating development workflows.\nFree & Subscription Options\nGet started immediately with powerful LLM options:\nWhy Choose LLxprt Code?\nUse Your Existing Subscriptions : Use Claude Pro/Max, ChatGPT Plus/Pro (Codex) directly via OAuth. Use Kimi/Synthetic/Chutes subscriptions via keys.\nMulti-Account Failover : Configure multiple OAuth accounts that automatically failover on rate limits\nLoad Balancer Profiles : Balance requests across providers or accounts with automatic failover\nFree & Low-Cost Tiers : Start with a Google account (Gemini) or a Qwen account — see authentication for current tier availability\nProvider Flexibility : Switch between any Anthropic, Gemini, OpenAI, Kimi, or OpenAI-compatible provider\nTop Open Models : Works seamlessly with GLM 5.2, Kimi K3, MiniMax M3, and Qwen 3 Coder Next\nLocal Models : Run models locally with LM Studio, llama.cpp for complete privacy\nPrivacy First : No telemetry by default, local processing available\nSubagent Flexibility : Create agents with different models, providers, or set"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 vybestack/llxprt-code，An open-source multi-provider AI assisted CLI development to",
+        "tech_highlights": [
+          "TypeScript 项目, 704 stars"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(704 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/budtmo/docker-android",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "budtmo/docker-android",
+        "url": "https://github.com/budtmo/docker-android",
+        "summary": "Android in docker solution with noVNC supported, video recording, mcp server and AI-agent",
+        "stars": 16354,
+        "language": "Python",
+        "topics": [
+          "ai-agent",
+          "android",
+          "android-emulator",
+          "aws",
+          "azure",
+          "cloud",
+          "docker",
+          "docker-android",
+          "emulator",
+          "gcp",
+          "genymotion",
+          "jenkins",
+          "kubernetes",
+          "mcp",
+          "mcp-server",
+          "mobile-app",
+          "novnc",
+          "nvidia",
+          "ollama",
+          "vllm"
+        ],
+        "readme_excerpt": "Docker-Android is a docker image built to be used for everything related to Android. It can be used for Application development and testing (native, web and hybrid-app).\nGold Sponsors\n<a href=\"\nWebshare offers premium residential, ISP, and datacenter proxies at the lowest prices , with HTTP(S) and SOCKS5 support. 80M+ IPs in 195 countries, a 99.97% success rate, and 10 free proxies to start (no card required). Get 20% off your first purchase with code BUDTMO20 . Try this now!.\nAdvantages of using this project\n1. Emulator with different device profile and skins, such as Samsung Galaxy S6, LG Nexus 4, HTC Nexus One and more.\n2. Support vnc to be able to see what happen inside docker container\n3. Support log sharing feature where all logs can be accessed from web-UI\n4. Ability to control emulator from outside container by using adb connect\n5. Integrated with other cloud solutions, e.g. Genymotion Cloud\n6. It can be used to build Android project\n7. It can be used to run unit and UI-Test with different test-frameworks, e.g. Appium, Espresso, etc.\n8. It support (http) docker-android MCP-Server (beta-version)\n9. It support Appium MCP\n10. It support AI-Agent (beta-version) - supported loca"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 budtmo/docker-android，Android in docker solution with noVNC supported, video recor",
+        "tech_highlights": [
+          "Python 项目, 16354 stars",
+          "标签: ai-agent, android, android-emulator"
+        ],
+        "relevance_score": 7,
+        "reason": "基于热度(16354 stars)和标签(ai-agent, android, android-emulator)的启发式评分。",
+        "suggested_tags": [
+          "ai-agent",
+          "android",
+          "android-emulator",
+          "aws",
+          "azure"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/ray-project/llm-applications",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "ray-project/llm-applications",
+        "url": "https://github.com/ray-project/llm-applications",
+        "summary": "A comprehensive guide to building RAG-based LLM applications for production.",
+        "stars": 1872,
+        "language": "Jupyter Notebook",
+        "topics": [
+          "anyscale",
+          "fine-tuning",
+          "llama2",
+          "llms",
+          "machine-learning",
+          "openai",
+          "ray",
+          "serving"
+        ],
+        "readme_excerpt": "LLM Applications\nA comprehensive guide to building RAG-based LLM applications for production.\nBlog post :\nGitHub repository :\nInteractive notebook :\nAnyscale Endpoints :\nRay documentation :\nIn this guide, we will learn how to:\n💻 Develop a retrieval augmented generation (RAG) based LLM application from scratch.\n🚀 Scale the major components (load, chunk, embed, index, serve, etc.) in our application.\n✅ Evaluate different configurations of our application to optimize for both per-component (ex. retrieval score) and overall performance (quality score).\n🔀 Implement LLM hybrid routing approach to bridge the gap b/w OSS and closed LLMs.\n📦 Serve the application in a highly scalable and available manner.\n💥 Share the 1st order and 2nd order impacts LLM applications have had on our products.\nSetup\nAPI keys\nWe'll be using OpenAI to access ChatGPT models like gpt-3.5-turbo , gpt-4 , etc. and Anyscale Endpoints to access OSS LLMs like Llama-2-70b . Be sure to create your accounts for both and have your credentials ready.\nCompute\nLocal\nYou could run this on your local laptop but a we highly recommend using a setup with access to GPUs. You can set this up on your own or on Anyscale.\nAnyscale\nStart"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 ray-project/llm-applications，A comprehensive guide to building RAG-based LLM applications",
+        "tech_highlights": [
+          "Jupyter Notebook 项目, 1872 stars",
+          "标签: anyscale, fine-tuning, llama2"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(1872 stars)和标签(anyscale, fine-tuning, llama2)的启发式评分。",
+        "suggested_tags": [
+          "anyscale",
+          "fine-tuning",
+          "llama2",
+          "llms",
+          "machine-learning"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/Intelligent-Internet/ii-agent",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "Intelligent-Internet/ii-agent",
+        "url": "https://github.com/Intelligent-Internet/ii-agent",
+        "summary": "II-Agent: a new open-source framework to build and deploy intelligent agents",
+        "stars": 3407,
+        "language": "Python",
+        "topics": [
+          "agent",
+          "agentic-ai",
+          "ai",
+          "ai-agent",
+          "ai-agent-framework",
+          "llm",
+          "manus"
+        ],
+        "readme_excerpt": "II Agent\nII-Agent is an open-source AI agent built for real work — now out of beta. 100% open source under the Apache-2.0 license.\nWhether you're a solo developer, a research team, or an enterprise building internal tooling — you can run it, fork it, and extend it. No black boxes. No vendor lock-in. Bring your own API keys (BYOK) for full control over cost and model providers.\nTry the web app Join our Discord\nIntroduction\nKey Features\nBuild\nMobile App Development — Go from a short prompt to a full mobile application\nWebsite App Development — Go from a short prompt to a full website application\nStorybook Generation — Create fully illustrated picture books from a single prompt\nVideo & Image Generation — Multiple model support within one workflow\nLive Editing — Real-time editing for websites, slides, and storybooks\nPlan Mode — Visual project planning before building\nResearch\nFast Research & Deep Research — Quick answers or multi-step investigations\nInteractive Website Generation — Turn research briefs into complete websites with structure, visuals, citations, and embedded Q&A\nAutomate & Integrate\nBuilt-in & Custom Skills — Reuse workflows and connect GitHub-based processes\nApp Integra"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 Intelligent-Internet/ii-agent，II-Agent: a new open-source framework to build and deploy in",
+        "tech_highlights": [
+          "Python 项目, 3407 stars",
+          "标签: agent, agentic-ai, ai"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(3407 stars)和标签(agent, agentic-ai, ai)的启发式评分。",
+        "suggested_tags": [
+          "agent",
+          "agentic-ai",
+          "ai",
+          "ai-agent",
+          "ai-agent-framework"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/GH05TCREW/pentestagent",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/vybestack/llxprt-code",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/budtmo/docker-android",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/ray-project/llm-applications",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/Intelligent-Internet/ii-agent",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 5,
+        "passed_count": 0
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-06-30.json",
+    "knowledge/articles/2026-06-30-github-trending-gh05tcrew-pentestagent.json",
+    "knowledge/articles/2026-06-30-github-trending-vybestack-llxprt-code.json",
+    "knowledge/articles/2026-06-30-github-trending-budtmo-docker-android.json",
+    "knowledge/articles/2026-06-30-github-trending-ray-project-llm-applications.json",
+    "knowledge/articles/2026-06-30-github-trending-intelligent-internet-ii-agent.json",
+    "knowledge/metrics/cost-2026-06-30.json"
+  ],
+  "flagged_at": "2026-12-28T17:04:15Z",
+  "iteration": 1,
+  "analyses_count": 5,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 GH05TCREW/pentestagent，PentestAgent is an AI agent framework for black-box security",
+      "tech_highlights": [
+        "Python 项目, 3438 stars",
+        "标签: ai, ai-agents, ai-assistant"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(3438 stars)和标签(ai, ai-agents, ai-assistant)的启发式评分。",
+      "suggested_tags": [
+        "ai",
+        "ai-agents",
+        "ai-assistant",
+        "ai-cybersecurity",
+        "ai-hacking"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 vybestack/llxprt-code，An open-source multi-provider AI assisted CLI development to",
+      "tech_highlights": [
+        "TypeScript 项目, 704 stars"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(704 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 budtmo/docker-android，Android in docker solution with noVNC supported, video recor",
+      "tech_highlights": [
+        "Python 项目, 16354 stars",
+        "标签: ai-agent, android, android-emulator"
+      ],
+      "relevance_score": 7,
+      "reason": "基于热度(16354 stars)和标签(ai-agent, android, android-emulator)的启发式评分。",
+      "suggested_tags": [
+        "ai-agent",
+        "android",
+        "android-emulator",
+        "aws",
+        "azure"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 ray-project/llm-applications，A comprehensive guide to building RAG-based LLM applications",
+      "tech_highlights": [
+        "Jupyter Notebook 项目, 1872 stars",
+        "标签: anyscale, fine-tuning, llama2"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(1872 stars)和标签(anyscale, fine-tuning, llama2)的启发式评分。",
+      "suggested_tags": [
+        "anyscale",
+        "fine-tuning",
+        "llama2",
+        "llms",
+        "machine-learning"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 Intelligent-Internet/ii-agent，II-Agent: a new open-source framework to build and deploy in",
+      "tech_highlights": [
+        "Python 项目, 3407 stars",
+        "标签: agent, agentic-ai, ai"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(3407 stars)和标签(agent, agentic-ai, ai)的启发式评分。",
+      "suggested_tags": [
+        "agent",
+        "agentic-ai",
+        "ai",
+        "ai-agent",
+        "ai-agent-framework"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/GH05TCREW/pentestagent",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/vybestack/llxprt-code",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/budtmo/docker-android",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/ray-project/llm-applications",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/Intelligent-Internet/ii-agent",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 0,
+      "total_count": 5,
+      "passed_count": 0
+    }
+  },
+  "errors": []
+}

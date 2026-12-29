@@ -1,0 +1,159 @@
+{
+  "source": "github",
+  "collected_at": "2026-10-29T00:00:00Z",
+  "items": [
+    {
+      "name": "zero-was-here/tradingbot",
+      "url": "https://github.com/zero-was-here/tradingbot",
+      "summary": "DRL Trading - AI Gold Trading Bot    Deep reinforcement learning system for autonomous XAUUSD trading using:   - PPO & Dreamer algorithms (PyTorch)   - 140+ features: multi-timeframe, macro data, economic events   - MetaTrader 5 live trading   - 2M steps trained, targeting 80-120% annual returns   - Multiple strategies (aggressive/swing/standard)",
+      "stars": 249,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Aurum: systematic gold (XAUUSD) research and trading\nAurum v2 is a rebuild of this repo as an institutional-style systematic trading stack for spot\ngold. It covers point-in-time data, a leakage-tested feature library, 17 strategies\n(rule-based, machine learning, reinforcement learning), net-of-cost portfolio construction,\nvolatility targeting, a hard risk manager, an event-driven simulator with realistic costs and\nfinancing, walk-forward research with deflated statistics, and robustness analytics\n(parameter sweeps, Monte Carlo, decision explanations). On top sits an LLM trading\ndesk : a Claude-powered Chief Investment Officer that consults specialist agents, creates\nnew agents on demand , and makes the call. It can never bypass the risk manager.\nHonest status. Under a pre-registered protocol on 14 years of real bid/ask data, no\nstrategy has a statistically demonstrated edge (best walk-forward DSR 0.05, against a\n0.95 bar). See docs/RESULTS.md. The trend book did well in the 2025–26\nholdout (Sharpe 1.34, 95% CI [−0.08, 2.78]), but that is not proof. Use Aurum as a research and\npaper-trading platform. The v1 README's claims of \"80–120% annual returns\" had no evidence\nbehind them and"
+    },
+    {
+      "name": "ugr-sail/sinergym",
+      "url": "https://github.com/ugr-sail/sinergym",
+      "summary": "Gym environment for building simulation and control using reinforcement learning",
+      "stars": 247,
+      "language": "Python",
+      "topics": [
+        "building-control",
+        "building-energy",
+        "buildings",
+        "energyplus",
+        "framework",
+        "python",
+        "reinforcement-learning",
+        "reinforcement-learning-environments",
+        "simulation"
+      ],
+      "readme_excerpt": "<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\nAbout Sinergym\nSinergym provides a Gymnasium-based interface to interact with simulation engines such as EnergyPlus . This allows control in simulation time through custom controllers, including reinforcement learning agents.\nFor more information about Sinergym , refer to its documentation.\nMain features\n⚙️ Simulation engines compatibility . Sinergym is currently compatible with the EnergyPlus Python API for controller-building communication.\n📊 Benchmark environments . Similar to Atari or Mujoco , Sinergym allows the use of benchmarking environments to test and compare RL algorithms or custom control strategies.\n🛠️ Custom experimentation . Sinergym enables effortless customization of experimental settings. Users can create their own environments or customize pre-configured ones within Sinergym . Select your preferred reward functions, wrappers, controllers, and more!\n🏠 Automatic building model adaptation . Automatic adaptation of building models to align with user-defined settings.\n🪛 A"
+    },
+    {
+      "name": "drkostas/Minecraft-AI",
+      "url": "https://github.com/drkostas/Minecraft-AI",
+      "summary": "A Reinforcement Learning agent that learns how to solve maze missions in Minecraft.",
+      "stars": 247,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Minecraft AI\nTable of Contents\nAbout\nRequirements\nOS Requirements\nPython Requirements\nDomain Problem\nRunning the code\nMinecraft Client\nRL Agent\nResults\nConclusion\nLicense\nAbout\nIn this project, we used reinforcement learning to train a PPO agent to solve maze missions in Minecraft using the Malmo\nlibrary. The agent was tested using different action spaces rewards, and compression techniques. Our results showed that it was able\nto successfully navigate the mazes and complete the missions. This project demonstrates the potential of reinforcement learning for\nsolving complex problems in gaming environments and has potential applications in a wide range of fields. It represents an important\nstep towards realizing the full potential of reinforcement learning for solving complex problems in virtual environments.\nThe Model structure:\nTo get started, follow their respective instructions.\nRequirements\nThis project has only been tested on Ubuntu 22.04. In theory any non arm based OS should work, but it has not been tested.\nOS Requirements\nFirst, you need to install the follwioing libraries:\n1. GCC and CMake\n2. CUDA 11.0\n3. Anaconda\n4. Java 8\nPython Requirements\n1. Now you need to create a co"
+    },
+    {
+      "name": "lubludrova/rl-handbook",
+      "url": "https://github.com/lubludrova/rl-handbook",
+      "summary": "A comprehensive guide to Reinforcement Learning",
+      "stars": 245,
+      "language": "MDX",
+      "topics": [
+        "actor-critic",
+        "artificial-intelligence",
+        "book",
+        "course",
+        "deep-reinforcement-learning",
+        "handbook",
+        "machine-learning",
+        "offline-rl",
+        "policy-gradient",
+        "ppo",
+        "q-learning",
+        "reinforcement-learning",
+        "reinforcement-learning-algorithms",
+        "rlhf",
+        "sac",
+        "tutorial"
+      ],
+      "readme_excerpt": "RL Handbook\nA comprehensive guide to Reinforcement Learning.\nRead the handbook online →\nEnglish 简体中文\nAbstract\nThis handbook gives a comprehensive, up-to-date guide to reinforcement learning and sequential decision making. Starting from bandits and Markov decision processes, it progresses through value-based methods, policy gradients, actor-critic architectures, and model-based approaches. Advanced topics include imitation learning, offline RL, curiosity-driven exploration, and multi-agent systems. The material balances mathematical rigor with runnable code examples, and is designed to serve as an open, continuously updated resource for students, researchers, and engineers entering or working in the field.\nContents\nIntroduction\nIntroduction\nWhat is Reinforcement Learning?\nTaxonomy of RL Methods\nValue-Based\nMulti-Armed Bandits\nMarkov Decision Processes\nDynamic Programming\nMonte Carlo and Temporal-Difference Prediction\nSarsa and Q-Learning\nDeep Q-Networks\nDQN Improvements\nOn-Policy Policy-Based\nPolicy Gradient and REINFORCE\nActor-Critic, A2C and A3C\nTRPO\nPPO\nOff-Policy Policy-Based\nOff-Policy Policy-Based Framework\nDDPG\nTD3 and SAC\nModel-Based\nTo be done soon.\nAdvanced Topics\nTo be do"
+    },
+    {
+      "name": "huggingface/gym-hil",
+      "url": "https://github.com/huggingface/gym-hil",
+      "summary": "Human in the loop Reinforcement Learning suite",
+      "stars": 244,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "gym-hil\nA collection of gymnasium environments for Human-In-the-Loop (HIL) reinforcement learning, compatible with Hugging Face's LeRobot codebase.\nOverview\nThe gym-hil package provides environments designed for human-in-the-loop reinforcement learning. The list of environments are integrated with external devices like gamepads and keyboards, making it easy to collect demonstrations and perform interventions during learning.\nCurrently available environments:\nFranka Panda Robot : A robotic manipulation environment for Franka Panda robot based on MuJoCo\nWhat is Human-In-the-Loop (HIL) RL?\nHuman-in-the-Loop (HIL) Reinforcement Learning keeps a human inside the control loop while the agent is training. During every rollout, the policy proposes an action, but the human may instantly override it for as many consecutive steps as needed; the robot then executes the human's command instead of the policy's choice. This approach improves sample efficiency and promotes safer exploration, as corrective actions pull the system out of unrecoverable or dangerous states and guide it toward high-value behaviors.\nDemo Video\n<a href=\"\nClick the image to watch a demo of gym-hil in action!\nWe use HIL-SE"
+    },
+    {
+      "name": "xxzcc/Awesome-Credit-Assignment-in-LLM-RL",
+      "url": "https://github.com/xxzcc/Awesome-Credit-Assignment-in-LLM-RL",
+      "summary": "Curated papers, taxonomy, benchmarks, and decision guides for credit assignment in reasoning and agentic LLM reinforcement learning.",
+      "stars": 244,
+      "language": "Python",
+      "topics": [
+        "agentic-rl",
+        "awesome",
+        "awesome-list",
+        "credit-assignment",
+        "large-language-models",
+        "llm",
+        "multi-agent-systems",
+        "process-reward-model",
+        "reinforcement-learning",
+        "rlvr"
+      ],
+      "readme_excerpt": "Awesome Credit Assignment in LLM RL\nWhich token, tool call, memory operation or agent changed the outcome? Explore credit assignment in reasoning, interactive agents and multi-agent RL.\nLatest additions · Start here · Choose a method · Browse offline · CSV · JSON · CA-ID Card\nWhat you need Where to look\nAll 106 catalog entries Living catalog including related work and evaluations. Open docs/index.html from a local checkout to search and export results.\nThe 69 papers in the survey Published v3 inventory through July 31, 2026. 56 core methods and 13 adjacent or boundary papers.\nDiagnostic evidence Six diagnostics and the 42-paper subset. The full-text subset is part of the 69.\nTeam rewards Multi-agent methods · Companion MAS catalog\nFrom Reasoning to Agentic: Credit Assignment in Reinforcement Learning for Large Language Models · Chenchen Zhang\nThe 47 numbered entries and the historical figures below preserve the original reading order. The v3 inventory has its own row numbers and labels. Join the two by paper ID. The living catalog includes the v3 corpus, so the counts overlap.\nContents\nRecent Additions\nFoundational & Background\nSurveys & Overviews\nClassical RL Foundations\nRL Algori"
+    },
+    {
+      "name": "InternLM/CapRL",
+      "url": "https://github.com/InternLM/CapRL",
+      "summary": "[ICLR 2026] An official implementation of \"CapRL: Stimulating Dense Image Caption Capabilities via Reinforcement Learning\"",
+      "stars": 244,
+      "language": "Python",
+      "topics": [
+        "caption-generation",
+        "grpo",
+        "image-captioning",
+        "large-vision-language-models",
+        "llm",
+        "multi-modal",
+        "rlvr",
+        "vision-language-model"
+      ],
+      "readme_excerpt": "(ICLR 2026)CapRL: Stimulating Dense Image Caption Capabilities via Reinforcement Learning\n·\n·\n·\n·\n·\n·\n·\n·\nCapRL++: Unified Reinforcement Learning with Verifiable Rewards for Dense Image and Video Captioning\n·\n·\n·\n·\n·\n·\n·\n·\n·\n·\n·\n·\nCapRL Series Model & Dataset\nSeries Models & Resources\nCapRL 2.0 Series 🤗 CapRL-Qwen3VL-2B \\ 🤗 CapRL-Qwen3VL-4B \\ 📦 CapRL-Qwen3VL-2B-GGUF \\ 📦 CapRL-Qwen3VL-4B-GGUF \\ 🌈CapRL-Qwen3VL-4B Space\nCapRL 3.0 series (CapRL++) : CapRL-Video-4B has been released! CapRL++ extends the original image-caption RL framework to a unified image and video captioning paradigm with verifiable rewards.\nWe are excited to release the CapRL 2.0 series : CapRL-Qwen3VL-2B and CapRL-Qwen3VL-4B . These models feature fewer parameters while delivering even more powerful captioning performance.\nNotably, CapRL-Qwen3VL-2B outperforms both CapRL-Qwen2.5VL-3B and Qwen2.5VL-72B in captioning tasks, while CapRL-Qwen3VL-4B further demonstrates a significant performance leap over the 2B version.\nThis improvement in efficiency is driven by our upgraded training recipe, which includes a more rigorous QA data filter and a significantly more diverse image dataset. We welcome everyone to try them ou"
+    },
+    {
+      "name": "WangZY233/FR5_Reinforcement-learning",
+      "url": "https://github.com/WangZY233/FR5_Reinforcement-learning",
+      "summary": "本项目是基于pybullet和stable baseline3 的法奥机械臂的强化学习抓取训练代码",
+      "stars": 243,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "FR Reinforcement learning\n中文版跳转 中文版Readme\nIntroduction\nThis project is a reinforcement learning training code for grasping with the FAIRINO FR5 robotic arm, based on pybullet and stable baseline3.\nFor the video, please refer to Bilibili (please like, share, and subscribe!)\n视频详见b站（大家多多一键三连 ）【机械臂强化学习抓取】\nI. Hardware Overview\nTraining hardware: NVIDIA GeForce 3090 graphics processor and Intel(R) Core(TM) i9-10900X CPU @ 3.70GHz.\nDeployment hardware and software: NVIDIA GeForce RTX 3070 graphics processor and 11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz, using Ubuntu 20.04 with ROS Noetic.\nII.Scene Deployment Instructions\nThe FAIRINO FR5 is a high-precision industrial six-axis robotic arm with a repeatability of 0.02mm. We have added a two-finger gripper PGI-140-80 from DH Robotics to the end of the arm, which can achieve an effective stroke of 80mm and a maximum gripping force of 140N. In this experiment, we use pybullet as the simulation platform. The robotic arm will use its gripper to grasp a coffee cup placed in an 80x40x20cm space in front of it parallel to the ground. If the distance between the center of the gripper and the center of the cup is less than 1.5cm, it is judged as"
+    },
+    {
+      "name": "qiwang067/LS-Imagine",
+      "url": "https://github.com/qiwang067/LS-Imagine",
+      "summary": "[ICLR 2025 Oral] PyTorch code for the paper \"Open-World Reinforcement Learning over Long Short-Term Imagination\"",
+      "stars": 242,
+      "language": "Python",
+      "topics": [
+        "dreamer",
+        "dreamerv2",
+        "dreamerv3",
+        "minecraft",
+        "minedojo",
+        "reinforcement-learning",
+        "rl",
+        "visual-reinforcement-learning",
+        "visual-rl",
+        "world-model",
+        "world-models"
+      ],
+      "readme_excerpt": "[ICLR 2025 Oral] Open-World Reinforcement Learning over Long Short-Term Imagination\nJiajian Li\n·\nQi Wang\n·\nYunbo Wang\n·\nXin Jin\n·\nYang Li\n·\nWenjun Zeng\n·\nXiaokang Yang\nPaper &nbsp;&nbsp; &nbsp;&nbsp; arXiv &nbsp;&nbsp; &nbsp;&nbsp; Website &nbsp;&nbsp;\n⚡ Quick Start\n📥 Checkpoints Download\n📝 Citation\nTraining visual reinforcement learning agents in a high-dimensional open world presents significant challenges. While various model-based methods have improved sample efficiency by learning interactive world models, these agents tend to be \"short-sighted\", as they are typically trained on short snippets of imagined experiences. We argue that the primary challenge in open-world decision-making is improving the exploration efficiency across a vast state space, especially for tasks that demand consideration of long-horizon payoffs. In this paper, we present LS-Imgine, which extends the imagination horizon within a limited number of state transition steps, enabling the agent to explore behaviors that potentially lead to promising long-term feedback. The foundation of our approach is to build a long short-term world model . To achieve this, we simulate goal-conditioned jumpy state transition"
+    },
+    {
+      "name": "cycraig/MP-DQN",
+      "url": "https://github.com/cycraig/MP-DQN",
+      "summary": "Source code for the dissertation: \"Multi-Pass Deep Q-Networks for Reinforcement Learning with Parameterised Action Spaces\"",
+      "stars": 241,
+      "language": "Python",
+      "topics": [
+        "deep-reinforcement-learning",
+        "parameterised-action-spaces",
+        "parameterised-actions"
+      ],
+      "readme_excerpt": "Multi-Pass Deep Q-Networks\nThis repository includes several reinforcement learning algorithms for parameterised action space MDPs:\n1. P-DQN [[Xiong et al. 2018]](\nMP-DQN [[Bester et al. 2019]](\nSP-DQN [[Bester et al. 2019]](\n2. PA-DDPG [[Hausknecht & Stone 2016]](\n3. Q-PAMDP [[Masson et al. 2016]](\nMulti-Pass Deep Q-Networks (MP-DQN) fixes the over-paramaterisation problem of P-DQN by splitting the action-parameter inputs to the Q-network using several passes (in a parallel batch). Split Deep Q-Networks (SP-DQN) is a much slower solution which uses multiple Q-networks with/without shared feature-extraction layers. A weighted-indexed action-parameter loss function is also provided for P-DQN.\nDependencies\nPython 3.5+ (tested with 3.5 and 3.6)\npytorch 0.4.1 (1.0+ should work but will be slower)\ngym 0.10.5\nnumpy\nclick\nDomains\nExperiment scripts are provided to run each algorithm on the following domains with parameterised actions:\nPlatform (\nRobot Soccer Goal (\nHalf Field Offense (\nThe simplest installation method for the above OpenAI Gym environments is as follows:\nIf something goes wrong, follow the installation instructions given by the repositories above. Note that gym-soccer has b"
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "source": "github",
+  "collected_at": "2026-11-16T00:00:00Z",
+  "items": [
+    {
+      "name": "cporter202/ai-apis-you-can-ship-today",
+      "url": "https://github.com/cporter202/ai-apis-you-can-ship-today",
+      "summary": "This GitHub repo is a powerhouse collection of AI APIs you can start using immediately to ship real products — from LLM tools to computer vision and agents. One of the most valuable AI API lists on GitHub.",
+      "stars": 73,
+      "language": "unknown",
+      "topics": [
+        "agents",
+        "ai",
+        "apify",
+        "apis",
+        "awesome-list",
+        "chatgpt",
+        "computer-vision",
+        "developers",
+        "generative-ai",
+        "llm",
+        "machine-learning",
+        "mcp",
+        "openai"
+      ],
+      "readme_excerpt": "At A Glance\nStart Here\nExplore The Stack\nWhy This Repo Wins\nStar History\n🚀 Join My Skool Community\nWant to learn how to vibe code like the pros? Join my Skool community! 🎯\nI'll show you how to set up applications to use these APIs and start making money! I have the best tech stack when it comes to vibe coding that virtually costs nothing. Forget tools like Loveable, Replit, Manus, Base44, etc.\n🚀 Join Vibe Coding Community →\n⭐ Featured: APIMesa\nAPIMesa is a pay-per-call API marketplace with 150+ live APIs for AI, scraping, data, SEO, lead generation, media, and developer utilities — one API key, clear per-call credit pricing, and a live playground for every API.\nAt A Glance\nThe ultimate collection of shippable AI APIs — LLMs, vision, agents, and MCP servers ready for production products. 1,555 production-ready APIs across 5 navigable sections .\nThis repository is designed to feel like a launchpad, not a junk drawer. Pick a section folder, scan the API table, and click through to the provider — no endless flat scrolling.\nMetric Count\nTotal APIs 1,555\nCategories 5\nLast Updated 2026-09-16\nFocus AI Product Building\nLLM Generation & Reasoning\n795 APIs\nText generation, chat, reasoning, su"
+    },
+    {
+      "name": "nanbingxyz/5ire",
+      "url": "https://github.com/nanbingxyz/5ire",
+      "summary": "5ire is a cross-platform desktop AI assistant, MCP client. It compatible with major service providers,  supports local knowledge base and  tools via model context protocol servers .",
+      "stars": 5384,
+      "language": "TypeScript",
+      "topics": [
+        "knowledge-base",
+        "llms",
+        "mcp",
+        "mcp-client",
+        "model-context-protocol"
+      ],
+      "readme_excerpt": "<a href=\"\n(pronounced \"fai-er\")\nA Sleek AI Assistant & MCP Client\nOpenAI\n/ Azure\n/ Anthropic\n/ Google\n/ Mistral\n/ Doubao\n/ Grok\n/ DeepSeek\n/ Ollama\n<a href=\"\n·\n<a href=\"\n<video src=\"\nBefore to activating tools feature, ensure the following components are installed:\nPython\nNode.js\nuv (Python package manager)\nThese components are required as they constitute the runtime environment for the MCP Server. If you don't anticipate using the tools feature immediately, you may choose to skip this installation step and complete it later when the need arises.\nFor detailed installation instructions, please see our Installation Guide.\n💪 Getting involved\nIf you want to contribute code to 5ire or develop your own apps based on 5ire, start with the Development Setup Guide.\nVisit Wiki for more details.\n🚀 To integrate 5ire’s one-click server installation into your website, see the One-Click Server Installation Integration Guide.\n💬 Community\nJoin the Discord , By joining, you’ll get:\nFaster responses to your questions and issues\nDirect input on new features and improvements\nA place to share ideas, tips, and feedback with other 5ire users\nOpportunities to co-build and shape the future of 5ire together\nF"
+    },
+    {
+      "name": "microsoft/dstoolkit-text2sql-and-imageprocessing",
+      "url": "https://github.com/microsoft/dstoolkit-text2sql-and-imageprocessing",
+      "summary": "This repo accelerates development of RAG applications with rich data sources including SQL Warehouses and documents analysed with Azure Document Intelligence",
+      "stars": 110,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "azure",
+        "entity-relationship",
+        "llm",
+        "nl2sql",
+        "query-builder",
+        "rag",
+        "search",
+        "sql",
+        "text2sql",
+        "vector"
+      ],
+      "readme_excerpt": "Text2SQL and Image Processing in AI Search\nThis repo provides sample code for improving RAG applications with rich data sources including SQL Warehouses and documents analysed with Azure Document Intelligence.\nIt is intended that the plugins and skills provided in this repository, are adapted and added to your new or existing RAG application to improve the response quality.\nGot questions? Use the awesome DeepWiki linked above to see an overview of the code and approaches .\n[!IMPORTANT]\n- This repository now uses uv to manage dependencies and common utilities. See uv for more details on how to get started.\nComponents\n./text 2 sql contains an three Multi-Shot implementations for Text2SQL generation and querying which can be used to answer questions backed by a database as a knowledge base. A prompt based and vector based approach are shown, both of which exhibit great performance in answering sql queries. Additionally, a further iteration on the vector based approach is shown which uses a query cache to further speed up generation. With these plugins, your RAG application can now access and pull data from any SQL table exposed to it to answer questions.\n./image processing contains co"
+    },
+    {
+      "name": "leancodepl/arb_translate",
+      "url": "https://github.com/leancodepl/arb_translate",
+      "summary": "A command-line tool for automatically adding missing message translations to ARB files using Google Gemini LLM by LeanCode",
+      "stars": 72,
+      "language": "Dart",
+      "topics": [
+        "dart",
+        "flutter",
+        "gemini",
+        "l10n",
+        "localization"
+      ],
+      "readme_excerpt": "arb translate\n[![arb translate on pub.dev][pub badge]][pub link]\nA command-line tool for automatically generating missing translations to ARB\nfiles using Google Gemini or OpenAI ChatGPT by\nLeanCode\nInstallation\nConfiguration\narb translate has been designed to seamlessly integrate with Flutter apps\nusing flutter localizations for code generation from ARB files. Thanks to this\nintegration, the setup process for arb translate can be completed in just a few\nsteps:\n1. Generate your API key. You can create your Gemini key\nhere or your OpenAI key\nhere\n2. Save your API token in the environment variable ARB TRANSLATE API KEY or\nadd arb-translate-api-key: {your-api-key} to l10n.yaml in your project.\n3. (Optional) Select model used for translation. To do it add\narb-translate-model to l10n.yaml or use command argument --model . The default model is\ngemini-2.5-flash. For all available models see arb translate --help .\n4. (Optional) Add context of your application\narb-translate-context: {your-app-context} eg. \"sporting goods store app\"\nAll other required parameters match flutter localizations parameters and will\nbe read from l10n.yaml file. You can override them using command arguments if\nnecess"
+    },
+    {
+      "name": "exa-labs/exa-mcp-server",
+      "url": "https://github.com/exa-labs/exa-mcp-server",
+      "summary": "Exa MCP for web search and web crawling!",
+      "stars": 5380,
+      "language": "TypeScript",
+      "topics": [
+        "code-search",
+        "codesearch",
+        "crawling",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "web-search",
+        "websearch"
+      ],
+      "readme_excerpt": "Exa MCP Server\nConnect AI agents to Exa for web search, content fetching, and multi-step research.\n<a href=\"\n&nbsp;·&nbsp;\n&nbsp;·&nbsp;\nInstallation\nConnect to Exa's hosted MCP server:\nOr use a plugin when your client supports one.\nAgent Plugin\nThis repository is an Agent Plugin. Install it with any compatible client.\nClaude\nInstall from the Claude Plugin Marketplace, or run:\nCodex / ChatGPT\nInstall via Plugins in ChatGPT, or run:\nOther MCP Clients\nMost clients can be configured manually with the standard mcpServers shape:\nClient-specific configs\nExa MCP works with most other clients, point them at\nClient Where to add it\nKiro Use the Kiro power, or add manually to /.kiro/settings/mcp.json\nLM Studio Add to LM Studio, or add manually to mcp.json\nReplit Add to Replit\nGrok Build /marketplace → install Exa , then /mcp to sign in\nGemini CLI Add manually to /.gemini/settings.json\nOpenCode Add manually to opencode.json\nWindsurf Add manually to /.codeium/windsurf/mcp config.json\nGoogle Antigravity Add manually to mcp config.json\nZed Add manually to settings.json under context servers\nWarp Settings → Agents → MCP servers\nv0 by Vercel Settings → MCP connections\nAvailable Tools\nDefault Tools"
+    },
+    {
+      "name": "swarmauri/swarmauri-sdk",
+      "url": "https://github.com/swarmauri/swarmauri-sdk",
+      "summary": "Modular Python SDK and monorepo for AI agents, LLM integrations, tools, parsers, embeddings, vector stores, and extensible application workflows.",
+      "stars": 106,
+      "language": "Python",
+      "topics": [
+        "agent-framework",
+        "ai-agents",
+        "artificial-intelligence",
+        "embeddings",
+        "llm",
+        "llm-framework",
+        "microkernel",
+        "modular-framework",
+        "monorepo",
+        "nlp",
+        "orchestration",
+        "parsers",
+        "plugin-architecture",
+        "python",
+        "python-sdk",
+        "rag",
+        "swarmauri",
+        "toolkits",
+        "tools",
+        "vector-stores"
+      ],
+      "readme_excerpt": "Swarmauri SDK\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\nOverview · Installation · Quick Start · Usage · API · Contributing · Governance · License\nOverview\nSummary\nSwarmauri is a composable intelligence infrastructure SDK for building typed, pluggable Python systems. The repository contains the public swarmauri namespace package, interface contracts, reusable base classes, standard components, community integrations, plugin packages, and package-level documentation for independently installable Swarmauri distributions.\nWhy This Package\nSwarmauri separates component contracts from implementations so applications can compose agents, tools, models, parsers, vector stores, signing components, key providers, transports, middleware, billing providers, and storage adapters without locking every workflow to one provider package. The namespace package gives users stable imports while individual packages keep dependencies focused.\nWhen to Use\nUse the namespace package when composing installed components through stable public imports. Use the foundational packages when writing a component, or install a focused distribution for a specific provider or component kind."
+    },
+    {
+      "name": "patriciogonzalezvivo/glslViewer",
+      "url": "https://github.com/patriciogonzalezvivo/glslViewer",
+      "summary": "GlslViewer is a flexible console-base OpenGL Sandbox to display 2D/3D GLSL shaders without the need of an UI. It's easy to make your own UI on top of it, integrate to any project through it's WASM module, standard POSIX console IN/OUT, OSC or MCP server.",
+      "stars": 5377,
+      "language": "C++",
+      "topics": [
+        "c",
+        "c-plus-plus",
+        "console",
+        "fragment-shader",
+        "geometry",
+        "glfw",
+        "glsl",
+        "glslviewer",
+        "graphics",
+        "linux",
+        "opengl-es",
+        "osx",
+        "raspberry-pi",
+        "raspberrypi",
+        "shaders",
+        "texture",
+        "uniform",
+        "vertex-shaders",
+        "webgl"
+      ],
+      "readme_excerpt": "GlslViewer is a flexible console-base OpenGL Sandbox to display 2D/3D GLSL shaders without the need of an UI. It's easy to make your own UI on top of it, integrate to any project through it's WASM module, standard POSIX console IN/OUT, OSC or MCP server. It will load almost everything you through at it, PLY, OBJs, GLTFs, HDRs, etc and allow you to build complicated pipelines from a single vert/frag shader pair. It's compiled with it's own LYGIA library so your shader code will always be minimal, very portable and clean.\nJoing #GlslViewer channel on shader.zone discord to learn how to use it, share work and get help.\nGlslViewer gives support to:\nfragment and vertex shaders on GLSL\nresolve #include dependencies\nadding/deleting #define keys through console IN commands and OSC\nautomatically generated set of defines based on the platform, buffer, render pass, geometry attributes and materials properties.\npassing custom uniforms (float, int, vec2, vec3 and vec4) through console IN or OSC\nDifferent kinds of Textures (png, bmp, jpg, tga, hdr, gif, mp4, mov, rtc, rtsp, local camera devices and audio textures)\nimport of Cubemaps and spherical harmonics (png, jpg, tga, hdr)\nimport LST, PLY, O"
+    },
+    {
+      "name": "taladb/taladb",
+      "url": "https://github.com/taladb/taladb",
+      "summary": "TalaDB - An open-source embedded vector and document database for building local-first AI applications.",
+      "stars": 102,
+      "language": "Rust",
+      "topics": [
+        "document-database",
+        "embeded-database",
+        "hybrid-search",
+        "kotlin",
+        "local-first",
+        "localstorage",
+        "mobile",
+        "native-android",
+        "native-app",
+        "native-ios",
+        "native-macos",
+        "offline",
+        "rag",
+        "rust",
+        "sematic-search",
+        "swift",
+        "vector-database",
+        "wasm",
+        "web",
+        "webassembly"
+      ],
+      "readme_excerpt": "<a href=\"\nOne database. Everywhere your app runs.\nAn embedded document and vector database with a Rust core,\nfor browser, server and mobile apps.\n<a href=\" ·\n·\n·\n<a href=\"\nTalaDB stores JSON documents and their vector embeddings in one embedded engine. You\nquery them with MongoDB-style filters, secondary indexes, and vector, full-text and\nhybrid search, all inside your app process. There is no server to run and no cloud\nround-trip. The same Rust core runs in the browser, on Node.js, and in React Native,\nAndroid, iOS and macOS apps.\nQuickstart\nBrowser example. Node.js uses @taladb/node and React Native uses\n@taladb/react-native with the same code. Kotlin, Swift and Rust are covered under\nPlatforms.\nBrowser apps also need a small bundler setup (cross-origin isolation headers for the\nOPFS worker). See the browser guide.\nArchitecture\nEach platform has a thin binding over the taladb crate: WebAssembly in the browser,\nnapi-rs on Node.js, and the C FFI behind React Native (JSI), Kotlin (JNI) and Swift.\nFilters, indexes and search behave the same everywhere. Storage and API style follow\neach platform's conventions. More in Introduction.\nCapabilities\nDocuments and queries. Collections of JS"
+    },
+    {
+      "name": "mock-server/mockserver-monorepo",
+      "url": "https://github.com/mock-server/mockserver-monorepo",
+      "summary": "MockServer is an HTTP(S) mock server and proxy for testing that lets you mock APIs, inspect and modify live traffic, and inject failures. It supports HTTP/1.1, HTTP/2, gRPC, WebSockets, TCP and more on a single port, with additional support for HTTP/3, message brokers, and AI/LLM APIs.",
+      "stars": 5031,
+      "language": "Java",
+      "topics": [
+        "ai",
+        "chaos-engineering",
+        "grunt-plugin",
+        "homebrew",
+        "java-client",
+        "javascript-client",
+        "llm",
+        "mcp",
+        "mock-server",
+        "node-client",
+        "node-module",
+        "proxy",
+        "python",
+        "ruby-client",
+        "testing"
+      ],
+      "readme_excerpt": "MockServer &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\n=====\nMockServer mocks, records, and chaos-tests any HTTP(S) dependency your application talks to — one binary, no per-protocol setup.\nWhy MockServer\nOne port, every protocol — HTTP/1.1, HTTPS, HTTP/2, gRPC & gRPC-Web, WebSockets and raw TCP are auto-detected from the first bytes of each connection. Beyond that: HTTP/3 (QUIC, experimental), JSON-RPC for MCP/A2A mocking, and AsyncAPI-driven testing against Kafka/MQTT brokers.\nMock, proxy, or both — return canned/templated/callback responses, or sit as a proxy (port forwarding, HTTP proxy, HTTPS tunneling, SOCKS) and record, inspect, and modify real traffic in flight, with full visibility into TLS-encrypted exchanges.\nChaos engineering built in — inject latency, dropped connections, and errors on demand to see how your application copes when a dependency misbehaves.\nMock AI too — chat-completion APIs for OpenAI, Anthropic, Gemini, Bedrock, Azure OpenAI and Ollama (including streaming), plus a built-in MCP server so AI coding assistants can drive MockServer directly.\nGenerate mocks, don't hand-write them — from an OpenAPI/Swagger spec, with request matching on met"
+    },
+    {
+      "name": "fdueblab/Micro-Agent",
+      "url": "https://github.com/fdueblab/Micro-Agent",
+      "summary": "A lightweight AI agent framework for vertical domain applications | 面向垂域应用的轻量级 AI Agent 框架",
+      "stars": 101,
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "fastapi",
+        "litellm",
+        "llm",
+        "mcp",
+        "rag",
+        "react-agent",
+        "vertical-domain"
+      ],
+      "readme_excerpt": "中文 English\n为什么选择 Micro-Agent\n如果你需要为特定行业快速构建一个专业 Agent 并以 API 服务形式交付，Micro-Agent 是最短路径。\n能力 Micro-Agent LangGraph AutoGen¹ OpenClaw\n开箱即用 API 服务 ✅ ✅ ❌ ✅\n垂域知识注入 (Skills) ✅ ❌ ❌ ✅\n内置 RAG 检索增强 ✅ 生态 扩展 ✅\nMCP 集成 ✅ ✅ ✅ ✅\n流式 SSE 输出 ✅ ✅ 需自建 ✅\n多 LLM Profile 配置 ✅ ❌ ❌ ❌\n轻量（核心 <3K 行） ✅ ❌ ❌ ❌\n¹ AutoGen 已进入维护模式，新项目建议使用 Microsoft Agent Framework。\n各框架定位： Micro-Agent 面向垂域专业 Agent 服务交付 · LangGraph 面向复杂多步工作流编排 · AutoGen 面向多角色智能体协作 · OpenClaw 面向个人自主 AI 助手\n架构\n核心组件：\nLLM Layer — 通过 litellm 统一接口，一套代码切换 OpenAI / DeepSeek / Claude / Ollama 等任意模型\nAgent Core — ReAct 执行引擎（Think → Act → Observe 循环），支持 SubAgent 子任务分发与 REPL 沙箱执行\nMemory — 会话记忆系统，支持短期记忆、文件持久化、跨会话恢复\nSkills — 将领域规范、编码标准等知识注入 Agent 的 system prompt，使其具备专业能力\nRAG — 从领域知识库中检索相关文档，为推理提供上下文\nMCP / Tools — 通过 Model Context Protocol 连接外部工具和数据源\n快速开始\n环境要求\nPython ≥ 3.11\n任意 LLM API Key（OpenAI / DeepSeek / Claude / Ollama / OpenRouter 等）\n安装\n配置\n编辑 .env ，填入 API Key：\n支持任何 litellm 兼容的模型格式，如 openai/gpt-4o 、 ollama/qwen2.5 、 openrouter/qwen/qwen3-coder-flash 等。\n启动\n访问 查看 API 文档。\nDocker 部署\n定义垂域任务\n只需三步，即可将通用 Agent 转化为面向特定领域的专业智能体：\n1. 编写 Prompt 模板\n2. 注册任务\n3. 调用\n多 LLM Profile\n为不同场景配置不同的模型策略：\n任务中通过 llm profile 指定：\n内置示例任务\n项目内置了多个真实场景的 Agent 任务作为参考实现：\n任务 说明 垂域组件\n代码分析 上传代码 → 自动分析函数结构"
+    }
+  ]
+}

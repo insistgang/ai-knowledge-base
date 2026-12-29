@@ -1,0 +1,1307 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-09-05T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/master-co/css",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "master-co/css",
+        "url": "https://github.com/master-co/css",
+        "summary": "A markup-driven CSS orchestration language for developers and AI agents.",
+        "stars": 1961,
+        "language": "TypeScript",
+        "topics": [
+          "css",
+          "css-framework",
+          "design-tokens",
+          "engine",
+          "framework",
+          "language",
+          "markup-driven",
+          "master",
+          "progressive-rendering",
+          "runtime",
+          "spa",
+          "ssg",
+          "ssr",
+          "utility-classes",
+          "zero-runtime"
+        ],
+        "readme_excerpt": "<a href=\"\n▶\n<a aria-label=\"Star Master CSS on GitHub\" href=\"\n<a aria-label=\"GitHub release (latest by date including pre-releases)\" href=\"\n<a aria-label=\"NPM Package\" href=\"\n<a aria-label=\"JSDelivr\" href=\"\n<a aria-label=\"Follow @mastercorg\" href=\"\n<a aria-label=\"Github Actions\" href=\"\nMaster CSS is an open-source CSS framework for styling in markup with class names and design tokens. One project manifest generates only the CSS each page uses, and checks every class the same way in your editor, your build and your AI agents.\nEach class maps to CSS you can predict: px-md sets padding-inline: var(--spacing-md) , and bg-blue-70:hover changes the background while the link is hovered.\nGetting started\nLearn what it does in the introduction.\nSet up your framework with the installation guide.\nLook up classes, tokens and directives in the Reference.\nCompare output size and build time in the benchmarks.\nMCP server\nThis repository also contains the Master CSS Model Context Protocol (MCP) server, published as @master/css-mcp and listed in the MCP Registry as io.github.master-co/master-css . Its source lives in packages/mcp . It is built on the official MCP TypeScript SDK ( @modelcontextprotocol"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 master-co/css，A markup-driven CSS orchestration language for developers an",
+        "tech_highlights": [
+          "TypeScript 项目, 1961 stars",
+          "标签: css, css-framework, design-tokens"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(1961 stars)和标签(css, css-framework, design-tokens)的启发式评分。",
+        "suggested_tags": [
+          "css",
+          "css-framework",
+          "design-tokens",
+          "engine",
+          "framework"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/strands-agents/mcp-server",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "strands-agents/mcp-server",
+        "url": "https://github.com/strands-agents/mcp-server",
+        "summary": "This MCP server provides documentation about Strands Agents to your GenAI tools, so you can use your favorite AI coding assistant to vibe-code Strands Agents.",
+        "stars": 297,
+        "language": "Python",
+        "topics": [
+          "agentic",
+          "agentic-ai",
+          "agents",
+          "ai",
+          "anthropic",
+          "autonomous-agents",
+          "bedrock",
+          "genai",
+          "litellm",
+          "llama",
+          "llm",
+          "machine-learning",
+          "mcp",
+          "multi-agent-systems",
+          "ollama",
+          "openai",
+          "opentelemetry",
+          "python",
+          "strands-agents"
+        ],
+        "readme_excerpt": ":warning: This repository has been archived\nThe Strands Agents MCP server has moved to the strands-agents/harness-sdk monorepo.\nThe source code is now under strands-mcp/ . All new development, issues, and pull requests should go there.\n<a href=\"\nStrands Agents MCP Server\nA model-driven approach to building AI agents in just a few lines of code.\n<a href=\"\n◆ <a href=\"\n◆\n◆ <a href=\"\n◆\n◆\nThis MCP server provides curated documentation access to your GenAI tools via llms.txt files, enabling AI coding assistants to search and retrieve relevant documentation with intelligent ranking.\nFeatures\nSmart Document Search : TF-IDF based search with Markdown-aware scoring that prioritizes titles, headers, and code blocks\nSection-Based Browsing : Browse document structure via table of contents, then fetch only the section you need - more token-efficient than retrieving full pages\nCurated Content : Indexes documentation from llms.txt files with clean, human-readable titles\nOn-Demand Fetching : Lazy-loads full document content only when needed for optimal performance\nSnippet Generation : Provides contextual snippets with relevance scoring for quick overview\nReal URL Support : Works with actual HTTPS U"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 strands-agents/mcp-server，This MCP server provides documentation about Strands Agents ",
+        "tech_highlights": [
+          "Python 项目, 297 stars",
+          "标签: agentic, agentic-ai, agents"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(297 stars)和标签(agentic, agentic-ai, agents)的启发式评分。",
+        "suggested_tags": [
+          "agentic",
+          "agentic-ai",
+          "agents",
+          "ai",
+          "anthropic"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "irinabuht12-oss/google-ads-meta-ads-mcp",
+        "url": "https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp",
+        "summary": "Google Ads MCP server + Meta Ads MCP (Facebook Ads MCP) + Google Analytics MCP (GA4) + Search Console in one hosted remote MCP for Claude, ChatGPT, Cursor & n8n: OAuth login, no API keys, approval-gated writes, 7-day free trial. By Ryze AI.",
+        "stars": 9878,
+        "language": "unknown",
+        "topics": [
+          "advertising",
+          "chatgpt",
+          "claude",
+          "cursor",
+          "facebook-ads",
+          "facebook-ads-mcp",
+          "ga4",
+          "google-ads",
+          "google-ads-mcp",
+          "google-ads-mcp-server",
+          "google-analytics",
+          "google-analytics-mcp",
+          "mcp",
+          "mcp-server",
+          "meta-ads",
+          "meta-ads-mcp",
+          "meta-ads-mcp-server",
+          "model-context-protocol",
+          "n8n",
+          "remote-mcp"
+        ],
+        "readme_excerpt": "Google Ads MCP + Meta Ads MCP (Facebook Ads MCP) + GA4: one hosted MCP server for Claude, ChatGPT and Cursor\nA Google Ads MCP server, a Meta Ads MCP server (Facebook and Instagram ads), Google Analytics 4 and Google Search Console in one remote MCP for Claude, Claude Code, Claude Desktop, ChatGPT, Cursor, Windsurf and n8n: 250+ tools, OAuth login, no API keys or developer token, approval-gated writes, 7-day free trial.\nSkip the setup: use the hosted Ryze MCP (no developer token, no Google Cloud project, approval-gated writes).\nConnect Ryze in one click →\nProduct pages\nGoogle Ads MCP : tools, prompts, install per client, comparison (product page)\nGoogle Analytics MCP server : GA4 reports, realtime, AI-referral traffic from ChatGPT, Claude, Gemini and Perplexity (product page)\nMeta Ads MCP : Facebook and Instagram Ads tools, prompts, install per client (product page)\nAgent-readable index: llms.txt\nConnect in 30 seconds\nclaude.ai, Claude Desktop, ChatGPT, Cursor: Settings › Connectors › Add custom connector , paste sign in with the Google or Facebook account that owns the ads. No API keys, no developer token, nothing to install. Screenshots for every client →\nWatch: Google Ads & Meta"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 irinabuht12-oss/google-ads-meta-ads-mcp，Google Ads MCP server + Meta Ads MCP (Facebook Ads MCP) + Go",
+        "tech_highlights": [
+          "unknown 项目, 9878 stars",
+          "标签: advertising, chatgpt, claude"
+        ],
+        "relevance_score": 7,
+        "reason": "基于热度(9878 stars)和标签(advertising, chatgpt, claude)的启发式评分。",
+        "suggested_tags": [
+          "advertising",
+          "chatgpt",
+          "claude",
+          "cursor",
+          "facebook-ads"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/ThomasVitale/llm-apps-java-spring-ai",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "ThomasVitale/llm-apps-java-spring-ai",
+        "url": "https://github.com/ThomasVitale/llm-apps-java-spring-ai",
+        "summary": "Samples showing how to build Java applications powered by Generative AI and LLMs using Spring AI and Spring Boot.",
+        "stars": 792,
+        "language": "Java",
+        "topics": [
+          "embeddings",
+          "generative-ai",
+          "large-language-models",
+          "llm",
+          "ollama",
+          "openai",
+          "rag",
+          "spring-ai"
+        ],
+        "readme_excerpt": "LLM and AI-Infused Applications with Java & Spring AI\nSamples showing how to build Java applications powered by Generative AI and Large Language Models (LLMs) using Spring AI.\n🛠️ Pre-Requisites\nJava 25\nPodman/Docker\n💡 Use Cases\nChatbot\nChatbot using LLMs via Ollama.\nQuestion Answering\nQuestion answering with documents (RAG) using LLMs via Ollama and PGVector.\nSemantic Search\nSemantic search using LLMs via Ollama and PGVector.\nStructured Data Extraction\nStructured data extraction using LLMs via Ollama.\nText Classification\nText classification using LLMs via Ollama.\n🧠 Models\nChat Models\nChat completion with LLMs via different model providers:\nMistral AI\nOllama\nOpenAI\nMultiple Providers\nDecision Models\nTyped probabilistic decisions with decision models via different model providers:\nOllama\nEmbedding Models\nVector transformation (embeddings) with LLMs via different model providers:\nMistral AI\nOllama\nOpenAI\nONNX Transformers\nImage Models\nImage generation with LLMs via different model providers:\nOpenAI\nAudio Models\nSpeech generation with LLMs via different model providers:\nOpenAI\nSpeech transcription with LLMs via different model providers:\nOpenAI\nModeration Models\nComing soon\n📐 Patterns"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 ThomasVitale/llm-apps-java-spring-ai，Samples showing how to build Java applications powered by Ge",
+        "tech_highlights": [
+          "Java 项目, 792 stars",
+          "标签: embeddings, generative-ai, large-language-models"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(792 stars)和标签(embeddings, generative-ai, large-language-models)的启发式评分。",
+        "suggested_tags": [
+          "embeddings",
+          "generative-ai",
+          "large-language-models",
+          "llm",
+          "ollama"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/yomorun/yomo",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "yomorun/yomo",
+        "url": "https://github.com/yomorun/yomo",
+        "summary": "🦖 Serverless AI Agent Framework with Geo-distributed Edge AI Infra.",
+        "stars": 1936,
+        "language": "Rust",
+        "topics": [
+          "a2a-protocol",
+          "agent-framework",
+          "claude-code",
+          "distributed-cloud",
+          "function-calling",
+          "geodistributedsystems",
+          "managed-skills",
+          "mcp",
+          "openai",
+          "quic",
+          "realtime",
+          "serverless",
+          "skills",
+          "yomo"
+        ],
+        "readme_excerpt": "YoMo\nYoMo is an open-source LLM Function Calling Framework for building scalable and ultra-fast AI Agents.\n💚 We care about: Empowering Exceptional Customer Experiences in the Age of AI\nWe believe that seamless and responsive AI interactions are key to delivering outstanding customer experiences. YoMo is built with this principle at its core, focusing on speed, reliability, and scalability.\n🌶 Features\nFeatures\n⚡️ Serverless LLM Tools Deploy and Manage LLM Tools / Skills seamlessly.\n🔐 Enhanced Security TLS v1.3 encryption is applied to every data packet by design, ensuring robust security for your AI agent communications.\n📸 Effortless Agents DevOps Streamline the entire lifecycle of your LLM tools, from development to deployment. Significantly reduces operational overhead, allowing you to focus exclusively on creating innovative AI agent functionalities.\n🌎 Geo-Distributed Architecture Bring AI inference and tools closer to your users with our globally distributed architecture, resulting in significantly faster response times and a superior user experience for your AI agents.\n🚀 Getting Started\nLet's build a simple AI agent with LLM Function Calling to provide weather information:\nStep"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 yomorun/yomo，🦖 Serverless AI Agent Framework with Geo-distributed Edge AI",
+        "tech_highlights": [
+          "Rust 项目, 1936 stars",
+          "标签: a2a-protocol, agent-framework, claude-code"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(1936 stars)和标签(a2a-protocol, agent-framework, claude-code)的启发式评分。",
+        "suggested_tags": [
+          "a2a-protocol",
+          "agent-framework",
+          "claude-code",
+          "distributed-cloud",
+          "function-calling"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "source": "github",
+      "source_index": 5,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/prime-radiant-inc/evener",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "prime-radiant-inc/evener",
+        "url": "https://github.com/prime-radiant-inc/evener",
+        "summary": "A coding agent: give it a prompt and it reads, writes, runs commands, and searches code in a loop until the work is done, using native tool-calling across OpenAI, Anthropic, and Google models.",
+        "stars": 255,
+        "language": "Go",
+        "topics": [
+          "ai-agent",
+          "cli",
+          "coding-agent",
+          "go",
+          "llm"
+        ],
+        "readme_excerpt": "Evener\nEvener is a coding agent that works in your project: it reads files, runs commands, edits code, and checks the result. Use the browser workspace to follow and steer work across local and remote hosts, the CLI to run tasks from scripts, or the native iPhone client to reach your hub away from your desk. The hub connects these clients to native Evener sessions, external ACP harnesses, and recurring scheduled jobs.\nGet started to install Evener, connect a model provider, and repair a small program with a check you can run yourself.\nThese guides track main , and the installer picks the latest tagged release, which can lag them. Get started also covers installing the newest snapshot. To look around first, try the demo.\nStart the service with evener hub . Its listener ( --addr , EVENER HUB LISTEN ADDR , or TOML addr ), a client's destination ( --hub-url or EVENER HUB URL where supported), and the advertised public url are separate settings. See hub endpoints for discovery and migration.\nFind your next step\nYou want to… Read\nInstall and finish a first task Get started\nSteer work, triage Needs you, resume, or review changes Daily work\nUnderstand sessions, delegates, jobs, worktrees,"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 prime-radiant-inc/evener，A coding agent: give it a prompt and it reads, writes, runs ",
+        "tech_highlights": [
+          "Go 项目, 255 stars",
+          "标签: ai-agent, cli, coding-agent"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(255 stars)和标签(ai-agent, cli, coding-agent)的启发式评分。",
+        "suggested_tags": [
+          "ai-agent",
+          "cli",
+          "coding-agent",
+          "go",
+          "llm"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 7,
+      "source": "github",
+      "source_index": 6,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/beenuar/AiSOC",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "beenuar/AiSOC",
+        "url": "https://github.com/beenuar/AiSOC",
+        "summary": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.",
+        "stars": 9748,
+        "language": "Python",
+        "topics": [
+          "agentic-ai",
+          "ai-security",
+          "alert-triage",
+          "blue-team",
+          "cybersecurity",
+          "detection-engineering",
+          "incident-response",
+          "langgraph",
+          "llm-agents",
+          "mcp",
+          "mitre-attack",
+          "model-context-protocol",
+          "purple-team",
+          "security-operations",
+          "self-hosted",
+          "siem",
+          "soar",
+          "soc",
+          "threat-detection",
+          "threat-intelligence"
+        ],
+        "readme_excerpt": "AiSOC\nAn open-source, self-hostable AI Security Operations Center. It ingests your security telemetry, detects and correlates threats, investigates them with AI agents whose reasoning is fully auditable, and proposes responses a human approves.\nTechnical Guide (PDF) · Docs · Architecture · What actually works · Discussions\nWhat AiSOC does\nTelemetry arrives from your security tools. AiSOC normalizes it, runs the 3525 executable rules of its 7409-rule library, groups\nwhat fires into incidents, investigates each one with an AI agent whose every prompt and tool call is recorded, and proposes an\naction. New threat intelligence re-sweeps the history you already collected, and a human approves before anything reaches a\nvendor.\nStar History\n<a href=\"\nWhat it looks like running\nWatch the 90-second product tour — sign-in to AI verdict against a live full-pipeline deployment of the published images, recorded at real speed with nothing seeded. The tour and five of the six stills below are from a 2026-12-04 run (console v24.1.0); the attack-graph still is the v23.5.0 full-profile capture its caption describes. (shot list · deployment walkthrough · what is real)\nAlerts — each attributed to the c"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 beenuar/AiSOC，Open-source AI Security Operations Center: alert fusion, LLM",
+        "tech_highlights": [
+          "Python 项目, 9748 stars",
+          "标签: agentic-ai, ai-security, alert-triage"
+        ],
+        "relevance_score": 7,
+        "reason": "基于热度(9748 stars)和标签(agentic-ai, ai-security, alert-triage)的启发式评分。",
+        "suggested_tags": [
+          "agentic-ai",
+          "ai-security",
+          "alert-triage",
+          "blue-team",
+          "cybersecurity"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "source": "github",
+      "source_index": 7,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/AISecurityConsortium/AIGoat",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "AISecurityConsortium/AIGoat",
+        "url": "https://github.com/AISecurityConsortium/AIGoat",
+        "summary": "AIGoat - Open-source AI security playground for hands-on LLM red teaming. Explore prompt injection, RAG poisoning, AI agents, MCP security, and OWASP Top 10 for LLM Applications through practical attack labs, CTF challenges, and progressive defenses all running locally.",
+        "stars": 644,
+        "language": "Python",
+        "topics": [
+          "ai-goat",
+          "ai-playground",
+          "ai-security",
+          "ai-security-lab",
+          "ai-vulnerabilities",
+          "aigoat",
+          "ctf-challenges",
+          "llm-attacks",
+          "llm-red-teaming",
+          "llm-security",
+          "owasp-llm",
+          "prompt-injection",
+          "prompt-injection-testing",
+          "red-teaming"
+        ],
+        "readme_excerpt": "AIGoat (AI Goat): Open Source AI Security Playground for LLM, Agentic AI, and MCP Red Teaming\nAIGoat (also written AI Goat ) is an open source, deliberately vulnerable AI application for hands-on LLM red teaming , agentic AI security , and MCP security training. Security engineers, red teamers, students, and researchers attack a live large language model inside a realistic AI-powered e-commerce store: prompt injection, jailbreaks, system prompt leakage, RAG poisoning, supply chain backdoors, MCP tool poisoning, agent memory poisoning, and data exfiltration.\nAIGoat maps every lab to the OWASP Top 10 for LLM Applications 2026, the OWASP Top 10 for Agentic Applications 2026, and the OWASP MCP Top 10 (2025, beta). It ships 46 hands-on labs , 9 AI security CTF challenges , an Agentic Kill Chain capstone, a threat modeling guide, and 3 progressive defense levels up to NVIDIA NeMo Guardrails. Everything runs locally with Ollama, free and with no API keys, or in Google Colab if you cannot run it locally.\nThis application is intentionally vulnerable. Run it only on your own machine or a private Colab session, for learning. Do not expose it to the internet.\nWhat's new in v2.0: agent and MCP"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 AISecurityConsortium/AIGoat，AIGoat - Open-source AI security playground for hands-on LLM",
+        "tech_highlights": [
+          "Python 项目, 644 stars",
+          "标签: ai-goat, ai-playground, ai-security"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(644 stars)和标签(ai-goat, ai-playground, ai-security)的启发式评分。",
+        "suggested_tags": [
+          "ai-goat",
+          "ai-playground",
+          "ai-security",
+          "ai-security-lab",
+          "ai-vulnerabilities"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "source": "github",
+      "source_index": 8,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/melih-unsal/DemoGPT",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "melih-unsal/DemoGPT",
+        "url": "https://github.com/melih-unsal/DemoGPT",
+        "summary": "🤖 Create agentic apps in a second with your prompts. Everything you need to create an LLM Agent - tools, prompts, frameworks, and models - all in one place.",
+        "stars": 1910,
+        "language": "Python",
+        "topics": [
+          "agent",
+          "agents",
+          "ai",
+          "artificial-intelligence",
+          "autonomous-agents",
+          "chatgpt",
+          "claude-code",
+          "coding-agents",
+          "gemini-api",
+          "langchain",
+          "langchain-app",
+          "langchain-python",
+          "llms",
+          "mobile-app",
+          "openai",
+          "python",
+          "qwen",
+          "react",
+          "web-app"
+        ],
+        "readme_excerpt": "🤖 Create Agents in a Second - with the Best Tools, RAG, Knowledge Graph and Vector Databases\n⚡ Everything you need to create an LLM Agent is here. Access a comprehensive suite of tools, prompts, frameworks, and a knowledge hub of LLM models—all in one place to streamline your agent development.\n[!TIP]\nNew from the creator of DemoGPT: nightskill, your agents learn any app overnight.\nDemoGPT helps you build agents. nightskill teaches them to use real software: point it at a desktop app (Linux, Windows, macOS) or a web app, and a team of agents explores it in a sandbox, remembers what works, and turns it into verified Agent Skills and an MCP server for Claude Code, Codex, Gemini CLI or any MCP client. Open source, runs with docker compose up .\n📑 Table of Contents\nIntroduction\nArchitecture\nInstallation\nUsage\nPackage Version\nPython Interface\nSource Code Version\nDemoGPT AgentHub\nInstallation\nCreating Tools\nAvailable Tools\nCreating an Agent\nUsing an Agent\nAvailable Agent Types\nUsing ReactAgent\nUsing RAG\nCombining RAG with Agents\nTo-Do\nContribute\nCitations\nLicense\n🤖 DemoGPT AgentHub\nDemoGPT AgentHub is a powerful library that allows you to create, customize, and use AI agents with various"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 melih-unsal/DemoGPT，🤖 Create agentic apps in a second with your prompts. Everyth",
+        "tech_highlights": [
+          "Python 项目, 1910 stars",
+          "标签: agent, agents, ai"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(1910 stars)和标签(agent, agents, ai)的启发式评分。",
+        "suggested_tags": [
+          "agent",
+          "agents",
+          "ai",
+          "artificial-intelligence",
+          "autonomous-agents"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "source": "github",
+      "source_index": 9,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/skye-harris/llm_intents",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "skye-harris/llm_intents",
+        "url": "https://github.com/skye-harris/llm_intents",
+        "summary": "Exposes a variety of tools for use by LLM-backed Assist in Home Assistant",
+        "stars": 245,
+        "language": "Python",
+        "topics": [
+          "assist",
+          "hacs",
+          "hacs-integration",
+          "hassio",
+          "hassio-integration",
+          "home-assistant",
+          "home-assistant-integration",
+          "home-assistant-voice",
+          "homeassistant",
+          "homeassistant-addons",
+          "homeassistant-integration",
+          "llm-tools"
+        ],
+        "readme_excerpt": "Tools for Assist (Custom Integration for Home Assistant)\nAdditional tools for LLM-backed Assist for Home Assistant:\nWeb Search powered by your choice of Brave , Tavily , Keenable , SpecStream or SearXNG\nLocation Search powered by Google Places\nRoutes & Travel Time powered by Google Routes\nWikipedia\nWeather Forecast from your own weather entities, or any named location via Open-Meteo\nYouTube Search and Playback\nBasic Utilities — Calculator, Unit Converter, and Date Information\nEntity History — Part of the Home control domain\nEach tool is optional and configurable via the integrations UI. Some tools require API keys, but are usable on free tiers.\nA caching layer is utilised in order to reduce both API usage and latency on repeated requests for the same information within a 2-hour period.\nAdditionally, a customisable clone of Home Assistants inbuilt Assist tooling API can be enabled and used with your Conversation Agents:\nEdit the hidden prompt that the Assist API injects into your system prompt, if this is not to your liking, or conflicts with instructions that you have provided in your own prompt.\nDisable any of the default Assist API tools that you don't want your Conversation Agen"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 skye-harris/llm_intents，Exposes a variety of tools for use by LLM-backed Assist in H",
+        "tech_highlights": [
+          "Python 项目, 245 stars",
+          "标签: assist, hacs, hacs-integration"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(245 stars)和标签(assist, hacs, hacs-integration)的启发式评分。",
+        "suggested_tags": [
+          "assist",
+          "hacs",
+          "hacs-integration",
+          "hassio",
+          "hassio-integration"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/master-co/css",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/strands-agents/mcp-server",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/ThomasVitale/llm-apps-java-spring-ai",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/yomorun/yomo",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/prime-radiant-inc/evener",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/beenuar/AiSOC",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/AISecurityConsortium/AIGoat",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/melih-unsal/DemoGPT",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/skye-harris/llm_intents",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 10,
+        "passed_count": 0
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-09-05.json",
+    "knowledge/articles/2026-09-05-github-trending-master-co-css.json",
+    "knowledge/articles/2026-09-05-github-trending-strands-agents-mcp-server.json",
+    "knowledge/articles/2026-09-05-github-trending-irinabuht12-oss-google-ads-meta-ads-mcp.json",
+    "knowledge/articles/2026-09-05-github-trending-thomasvitale-llm-apps-java-spring-ai.json",
+    "knowledge/articles/2026-09-05-github-trending-yomorun-yomo.json",
+    "knowledge/articles/2026-09-05-github-trending-prime-radiant-inc-evener.json",
+    "knowledge/articles/2026-09-05-github-trending-beenuar-aisoc.json",
+    "knowledge/articles/2026-09-05-github-trending-aisecurityconsortium-aigoat.json",
+    "knowledge/articles/2026-09-05-github-trending-melih-unsal-demogpt.json",
+    "knowledge/articles/2026-09-05-github-trending-skye-harris-llm-intents.json",
+    "knowledge/metrics/cost-2026-09-05.json"
+  ],
+  "flagged_at": "2026-12-28T18:43:07Z",
+  "iteration": 1,
+  "analyses_count": 10,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 master-co/css，A markup-driven CSS orchestration language for developers an",
+      "tech_highlights": [
+        "TypeScript 项目, 1961 stars",
+        "标签: css, css-framework, design-tokens"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(1961 stars)和标签(css, css-framework, design-tokens)的启发式评分。",
+      "suggested_tags": [
+        "css",
+        "css-framework",
+        "design-tokens",
+        "engine",
+        "framework"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 strands-agents/mcp-server，This MCP server provides documentation about Strands Agents ",
+      "tech_highlights": [
+        "Python 项目, 297 stars",
+        "标签: agentic, agentic-ai, agents"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(297 stars)和标签(agentic, agentic-ai, agents)的启发式评分。",
+      "suggested_tags": [
+        "agentic",
+        "agentic-ai",
+        "agents",
+        "ai",
+        "anthropic"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 irinabuht12-oss/google-ads-meta-ads-mcp，Google Ads MCP server + Meta Ads MCP (Facebook Ads MCP) + Go",
+      "tech_highlights": [
+        "unknown 项目, 9878 stars",
+        "标签: advertising, chatgpt, claude"
+      ],
+      "relevance_score": 7,
+      "reason": "基于热度(9878 stars)和标签(advertising, chatgpt, claude)的启发式评分。",
+      "suggested_tags": [
+        "advertising",
+        "chatgpt",
+        "claude",
+        "cursor",
+        "facebook-ads"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 ThomasVitale/llm-apps-java-spring-ai，Samples showing how to build Java applications powered by Ge",
+      "tech_highlights": [
+        "Java 项目, 792 stars",
+        "标签: embeddings, generative-ai, large-language-models"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(792 stars)和标签(embeddings, generative-ai, large-language-models)的启发式评分。",
+      "suggested_tags": [
+        "embeddings",
+        "generative-ai",
+        "large-language-models",
+        "llm",
+        "ollama"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 yomorun/yomo，🦖 Serverless AI Agent Framework with Geo-distributed Edge AI",
+      "tech_highlights": [
+        "Rust 项目, 1936 stars",
+        "标签: a2a-protocol, agent-framework, claude-code"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(1936 stars)和标签(a2a-protocol, agent-framework, claude-code)的启发式评分。",
+      "suggested_tags": [
+        "a2a-protocol",
+        "agent-framework",
+        "claude-code",
+        "distributed-cloud",
+        "function-calling"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 prime-radiant-inc/evener，A coding agent: give it a prompt and it reads, writes, runs ",
+      "tech_highlights": [
+        "Go 项目, 255 stars",
+        "标签: ai-agent, cli, coding-agent"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(255 stars)和标签(ai-agent, cli, coding-agent)的启发式评分。",
+      "suggested_tags": [
+        "ai-agent",
+        "cli",
+        "coding-agent",
+        "go",
+        "llm"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 beenuar/AiSOC，Open-source AI Security Operations Center: alert fusion, LLM",
+      "tech_highlights": [
+        "Python 项目, 9748 stars",
+        "标签: agentic-ai, ai-security, alert-triage"
+      ],
+      "relevance_score": 7,
+      "reason": "基于热度(9748 stars)和标签(agentic-ai, ai-security, alert-triage)的启发式评分。",
+      "suggested_tags": [
+        "agentic-ai",
+        "ai-security",
+        "alert-triage",
+        "blue-team",
+        "cybersecurity"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 AISecurityConsortium/AIGoat，AIGoat - Open-source AI security playground for hands-on LLM",
+      "tech_highlights": [
+        "Python 项目, 644 stars",
+        "标签: ai-goat, ai-playground, ai-security"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(644 stars)和标签(ai-goat, ai-playground, ai-security)的启发式评分。",
+      "suggested_tags": [
+        "ai-goat",
+        "ai-playground",
+        "ai-security",
+        "ai-security-lab",
+        "ai-vulnerabilities"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 melih-unsal/DemoGPT，🤖 Create agentic apps in a second with your prompts. Everyth",
+      "tech_highlights": [
+        "Python 项目, 1910 stars",
+        "标签: agent, agents, ai"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(1910 stars)和标签(agent, agents, ai)的启发式评分。",
+      "suggested_tags": [
+        "agent",
+        "agents",
+        "ai",
+        "artificial-intelligence",
+        "autonomous-agents"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 skye-harris/llm_intents，Exposes a variety of tools for use by LLM-backed Assist in H",
+      "tech_highlights": [
+        "Python 项目, 245 stars",
+        "标签: assist, hacs, hacs-integration"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(245 stars)和标签(assist, hacs, hacs-integration)的启发式评分。",
+      "suggested_tags": [
+        "assist",
+        "hacs",
+        "hacs-integration",
+        "hassio",
+        "hassio-integration"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/master-co/css",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/strands-agents/mcp-server",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/ThomasVitale/llm-apps-java-spring-ai",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/yomorun/yomo",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/prime-radiant-inc/evener",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/beenuar/AiSOC",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/AISecurityConsortium/AIGoat",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/melih-unsal/DemoGPT",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/skye-harris/llm_intents",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 0,
+      "total_count": 10,
+      "passed_count": 0
+    }
+  },
+  "errors": []
+}

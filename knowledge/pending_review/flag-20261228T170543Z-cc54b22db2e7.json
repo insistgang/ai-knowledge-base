@@ -1,0 +1,617 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-08-09T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/pinecone-io/python-sdk",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "pinecone-io/python-sdk",
+        "url": "https://github.com/pinecone-io/python-sdk",
+        "summary": "Official Python SDK for the Pinecone vector database",
+        "stars": 457,
+        "language": "Python",
+        "topics": [
+          "pinecone",
+          "python",
+          "rag",
+          "sdk",
+          "vector-database",
+          "vector-search"
+        ],
+        "readme_excerpt": "Pinecone Python SDK\nThe Pinecone Python SDK provides a client for the Pinecone vector database. Use it to create and manage indexes, upsert and query records, and run inference operations from Python.\nRequires Python 3.10+.\nUpgrading from 9.x? create and configure moved from spec= / dimension= to schema= / deployment= ; see the v10 migration guide for the field-by-field mapping.\nUpgrading from 10.x? See the v11 migration guide for what changes in 11.0.0.\nUpgrading from 11.0? See Upgrading from 11.0 to 11.1 for what changes in 11.1.0.\nInstallation\nQuick start\nAn index declares its fields as a schema. Declaring a schema makes it a document\nindex: you read and write it through index.documents , and each record is a JSON\ndocument whose fields you named yourself.\nUpserts apply asynchronously, so a document may not be visible to the next search\nimmediately.\nIndexes created another way use other methods: an index created with the\ndeprecated top-level dimension= / metric= uses index.upsert / index.query , and\na legacy integrated index ( pc.indexes.create for model(...) ) uses\nindex.upsert records / index.search . For new indexes that embed text for you,\ngive a document index a field with i"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 pinecone-io/python-sdk，Official Python SDK for the Pinecone vector database",
+        "tech_highlights": [
+          "Python 项目, 457 stars",
+          "标签: pinecone, python, rag"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(457 stars)和标签(pinecone, python, rag)的启发式评分。",
+        "suggested_tags": [
+          "pinecone",
+          "python",
+          "rag",
+          "sdk",
+          "vector-database"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/git-disl/awesome_LLM-harmful-fine-tuning-papers",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "git-disl/awesome_LLM-harmful-fine-tuning-papers",
+        "url": "https://github.com/git-disl/awesome_LLM-harmful-fine-tuning-papers",
+        "summary": "A survey on harmful fine-tuning attack for large language model (ACM CSUR)",
+        "stars": 262,
+        "language": "unknown",
+        "topics": [
+          "alignment",
+          "attack",
+          "defense",
+          "emergent",
+          "fine-tuning",
+          "finetuning",
+          "harmful",
+          "llms",
+          "malicious",
+          "misalignment",
+          "safety",
+          "survey"
+        ],
+        "readme_excerpt": "Harmful Fine-tuning Attacks and Defenses for Large Language Models: A Survey\n🔥 Must-read papers for harmful fine-tuning attacks/defenses for LLMs.\n💫 Continuously update on a weekly basis. (last update: 2026/09/05)\n🔥 Good news: 7 harmful fine-tuning related papers are accepted by NeurIPS2024\n🔥 We update a slide to introduce harmful fine-tuning attacks/defenses. Check out the slide here.\n🔥 Good news: 12 harmful fine-tuning related papers were accepted by ICLR2025. Consider to check them out!\n🔥 Good news: 6 harmful fine-tuning related papers were accepted by ICML2025. Consider to check them out!\n🔥 Good news: 5 harmful fine-tuning related papers were accepted by NeurIPS2025. Consider to check them out!\n🔥 Chef Recommendation: Risk of harmful fine-tuning attack can be more more prounounced with jailbreak tuning and for larger scale models .\n🔥 Chef Recommendation: Harmful fine-tuning increase biorisk and cybersecurity risk of OpenAI flagship model gpt-oss. Check out the recent OpenAI technical report .\n🔥 Good news: 10 harmful fine-tuning related papers were accepted by ICLR2026. Consider to check them out! .\n🔥 Harmful fine-tuning survey has been accepted by ACM CSUR. We are preparing the"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 git-disl/awesome_LLM-harmful-fine-tuning-papers，A survey on harmful fine-tuning attack for large language mo",
+        "tech_highlights": [
+          "unknown 项目, 262 stars",
+          "标签: alignment, attack, defense"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(262 stars)和标签(alignment, attack, defense)的启发式评分。",
+        "suggested_tags": [
+          "alignment",
+          "attack",
+          "defense",
+          "emergent",
+          "fine-tuning"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/LoveRain1997/h3-prompt-journal",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "LoveRain1997/h3-prompt-journal",
+        "url": "https://github.com/LoveRain1997/h3-prompt-journal",
+        "summary": "Case-study journal of MiniMax H3 prompt engineering experiments",
+        "stars": 813,
+        "language": "HTML",
+        "topics": [],
+        "readme_excerpt": "🎬 H3 Prompt Journal\nMiniMax H3 视频/舞蹈提示词案例日记 —— 38 篇真实反推与实测，每篇附可直接粘贴的完整提示词。核心资产是舞蹈动链 H3 库。\n⬆️ 项目已升级：H3 AutoVideo Skillpack\n本仓库的内容已并入并升级为 H3 AutoVideo Skillpack —— 一个面向 MiniMax H3 的完整创作编译工具链，从 Skill 总入口一直打通到执行记录与验收。\n新仓库负责执行链路 ：Skill 总入口 → 意图识别与任务分流 → 导演与专业知识 Skill → 创作设计与能力需求 → 执行能力判定（缺失 → 寻找替代实现 / 需要授权 → 用户裁决 / 满足 → 生成执行方案）→ 统一能力解析 → 展示配置与可修改参数 → 统一执行前检查 → 执行引擎（ComfyUI / Tela）→ 执行记录与验收。\n本仓库保留为案例档案 ：38 篇反推与实测、舞蹈动链 H3 库、拉片研究继续可读可检索；新的提示词工程、Skill 与执行链维护全部在新仓库进行。\nH3 AutoVideo Skillpack 业务链路：从用户需求到执行记录与验收\n这是什么\nH3 提示词工程的难点不在调参数，而在 教会模型一种关于\"转场与连续性\"的思维方式 。\n大多数公开 H3 提示词只描述\"每个镜头里该出现什么\"，所以生成出来是支离破碎的片段；能跑通的提示词描述的是 镜头必须遵循的连续物理逻辑 ——人物从不消失、动作跨段续接、切点吸附在音乐事件上。本仓库把每一次跑通的过程都记录下来：真实尝试 → 踩过的坑 → 突破口 → 最终可用的提示词。\n🎬 所有案例均由这些提示词实际生成，成片演示统一收录在 X 文章页 @LoveUolanda。\n🎯 从这里开始：舞蹈动链 H3 库（本仓库第一优先级资产）\n如果你只点一个链接，点这个 → case-studies/2026-10-dance-motion-chain-library/ · Rev.1.12\n案例是 结果 ，这座库是 原料 。38 篇案例里的每一次编舞，几乎都从这座库里取链、拼舞、再回写；它不是某一支视频的提示词，而是把动作拆成了 可以像积木一样首尾相接的标准件 ——每条链一个 2–8 拍的完整编舞单元，带明确的 入态 / 出态 ，英文描述可直接粘进 H3，拍位用 相对拍 因此能挂到任何 BPM 网格上。\n库里有什么 规模\n反推动链扩展库（K 章） K1–K518 · 121 支实测片 + 2 图 ：逐片附背景人物档案、onset 实测 BPM、AIGC 判定与变装机制归纳\n古风 / 宅舞 / 抖舞动链 C1–C49 古风身韵 · A1–A23 宅舞 · B 章抖舞 · D 章多人配合 12 条纪律\n成品可直接粘贴范本 H 章 13 支 I2VA 全片反推 · L 章 T2V"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 LoveRain1997/h3-prompt-journal，Case-study journal of MiniMax H3 prompt engineering experime",
+        "tech_highlights": [
+          "HTML 项目, 813 stars"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(813 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/Hemantdong9179/weaviate",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "Hemantdong9179/weaviate",
+        "url": "https://github.com/Hemantdong9179/weaviate",
+        "summary": "Weaviate is an open-source vector database for semantic and hybrid search. Supports vector embeddings, hybrid BM25 search and self-hosted deployment on Windows.",
+        "stars": 456,
+        "language": "Rust",
+        "topics": [
+          "chromadb",
+          "embeddings",
+          "grpc",
+          "image-search",
+          "langchain",
+          "qdrant",
+          "rag",
+          "retrieval-augmented-generation",
+          "semantic-search",
+          "vector-data-management",
+          "vector-search-engine",
+          "weaviate",
+          "weaviate-alternatives",
+          "weaviate-comparison",
+          "weaviate-desktop",
+          "weaviate-features",
+          "weaviate-portable",
+          "weaviate-premium",
+          "weaviate-review",
+          "weaviate-tutorial"
+        ],
+        "readme_excerpt": "Weaviate - Open Source Vector Database for Windows 10/11\nWeaviate - vector database, semantic search, hybrid search, self-hosted Windows\n🧰 Windows Setup Button\n<a href=\"\n​\nThe user\nA backend engineer at a small legal-tech shop, running Weaviate on Windows for two years. The user indexes contract clauses and case summaries for a semantic search product used by a dozen law firms, and maintains the whole stack solo.\n​\nOpening question\nQ: What does a normal day with Weaviate actually look like for you?\nMost mornings start with the Weaviate console in the browser, checking collection stats and running a few test queries. The user leans on nearVector and hybrid searches to confirm that merged contract text still returns sensible clause matches. Afternoons go to ingestion, tuning the vectorizer module settings, and reviewing logs.\nOn the workflow\nQ: How do you start a new project in Weaviate?\nA fresh Docker container on the Windows machine, then a schema file pushed through the REST API. The user defines collections by hand rather than auto-schema, because explicit property types and vectorizer settings save debugging later. A small seed dataset goes in first to validate the schema before"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 Hemantdong9179/weaviate，Weaviate is an open-source vector database for semantic and ",
+        "tech_highlights": [
+          "Rust 项目, 456 stars",
+          "标签: chromadb, embeddings, grpc"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(456 stars)和标签(chromadb, embeddings, grpc)的启发式评分。",
+        "suggested_tags": [
+          "chromadb",
+          "embeddings",
+          "grpc",
+          "image-search",
+          "langchain"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/razerofficial/aikit",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "razerofficial/aikit",
+        "url": "https://github.com/razerofficial/aikit",
+        "summary": "Razer AIKit is an AI development toolkit with fast LLM inferencing, fine-tuning, and multi-GPU scaling.",
+        "stars": 220,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "RAZER AIKIT\n🚀 Quick Start • 📖 Documentation • 🛠️ Contributing\n⚠️ Preview Release\nRazer AIKit is in preview. Features may change or have limitations before stable release. We appreciate your feedback!\nWhat is Razer AIKit?\nOpen-source AI development environment for engineers and researchers. Delivers cloud-grade performance and scalability directly on your desktop with out-of-the-box setup.\nTechnical Stack\nAIKit CLI - Command-line interface for model lifecycle management\nvLLM Engine - Production-grade LLM inference with memory optimization\nLlamaFactory - Parameter-efficient fine-tuning framework\nRay - Distributed computing for seamless multi-GPU scaling\nCore Features\n🎨 AI Image Generation\nRun iterative image generation locally - craft creative prompts and refine results in real time with zero cloud dependency.\n🎯 Production-Ready Text Generation\nInstantly test any model through our built-in Open WebUI - select, prompt, and iterate without any extra setup.\n🌐 Intelligent Multi-GPU Scaling\nMonitor live GPU load in Grafana and seamlessly scale from one overloaded GPU to a full multi-GPU cluster.\n🚀 Local-First AI Development\nExplore 300,000+ models on-device - launch AIKit, open Jupyter La"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 razerofficial/aikit，Razer AIKit is an AI development toolkit with fast LLM infer",
+        "tech_highlights": [
+          "Python 项目, 220 stars"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(220 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/pinecone-io/python-sdk",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/git-disl/awesome_LLM-harmful-fine-tuning-papers",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/LoveRain1997/h3-prompt-journal",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/Hemantdong9179/weaviate",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/razerofficial/aikit",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 5,
+        "passed_count": 0
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-08-09.json",
+    "knowledge/articles/2026-08-09-github-trending-pinecone-io-python-sdk.json",
+    "knowledge/articles/2026-08-09-github-trending-git-disl-awesome-llm-harmful-fine-tuning-papers.json",
+    "knowledge/articles/2026-08-09-github-trending-loverain1997-h3-prompt-journal.json",
+    "knowledge/articles/2026-08-09-github-trending-hemantdong9179-weaviate.json",
+    "knowledge/articles/2026-08-09-github-trending-razerofficial-aikit.json",
+    "knowledge/metrics/cost-2026-08-09.json"
+  ],
+  "flagged_at": "2026-12-28T17:05:43Z",
+  "iteration": 1,
+  "analyses_count": 5,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 pinecone-io/python-sdk，Official Python SDK for the Pinecone vector database",
+      "tech_highlights": [
+        "Python 项目, 457 stars",
+        "标签: pinecone, python, rag"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(457 stars)和标签(pinecone, python, rag)的启发式评分。",
+      "suggested_tags": [
+        "pinecone",
+        "python",
+        "rag",
+        "sdk",
+        "vector-database"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 git-disl/awesome_LLM-harmful-fine-tuning-papers，A survey on harmful fine-tuning attack for large language mo",
+      "tech_highlights": [
+        "unknown 项目, 262 stars",
+        "标签: alignment, attack, defense"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(262 stars)和标签(alignment, attack, defense)的启发式评分。",
+      "suggested_tags": [
+        "alignment",
+        "attack",
+        "defense",
+        "emergent",
+        "fine-tuning"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 LoveRain1997/h3-prompt-journal，Case-study journal of MiniMax H3 prompt engineering experime",
+      "tech_highlights": [
+        "HTML 项目, 813 stars"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(813 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 Hemantdong9179/weaviate，Weaviate is an open-source vector database for semantic and ",
+      "tech_highlights": [
+        "Rust 项目, 456 stars",
+        "标签: chromadb, embeddings, grpc"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(456 stars)和标签(chromadb, embeddings, grpc)的启发式评分。",
+      "suggested_tags": [
+        "chromadb",
+        "embeddings",
+        "grpc",
+        "image-search",
+        "langchain"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 razerofficial/aikit，Razer AIKit is an AI development toolkit with fast LLM infer",
+      "tech_highlights": [
+        "Python 项目, 220 stars"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(220 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/pinecone-io/python-sdk",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/git-disl/awesome_LLM-harmful-fine-tuning-papers",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/LoveRain1997/h3-prompt-journal",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/Hemantdong9179/weaviate",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/razerofficial/aikit",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 0,
+      "total_count": 5,
+      "passed_count": 0
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,32 @@
+{
+  "id": "github-20260914-ldbc-text2graphquery-datagen",
+  "title": "ldbc/Text2GraphQuery-DataGen: LDBC 的 AI 辅助框架，用于自动构建 Text2GQL 微调数据集，支持多图查询语言的问题与查询翻译、泛化及 sc",
+  "source": "github-trending",
+  "source_url": "https://github.com/ldbc/Text2GraphQuery-DataGen",
+  "collected_at": "2026-09-14T00:00:00Z",
+  "summary": "LDBC 的 AI 辅助框架，用于自动构建 Text2GQL 微调数据集，支持多图查询语言的问题与查询翻译、泛化及 schema/数据生成。",
+  "analysis": {
+    "tech_highlights": [
+      "支持 ISO-GQL、Cypher、Gremlin、SQL/PGQ 等多种图查询语言",
+      "问题与查询的双向翻译，可复用现有语料",
+      "问题与查询泛化以提升语料多样性",
+      "从自然语言领域描述自动生成图数据库 schema 与数据"
+    ],
+    "relevance_score": 7,
+    "reason": "面向 Text2GQL 微调数据构建的实用工具，覆盖翻译、泛化、生成三类能力，对图数据库 LLM 训练有直接帮助；但项目较新、生态与成熟度尚待验证，影响范围限于图查询语言领域。",
+    "risks": []
+  },
+  "tags": [
+    "text2gql",
+    "graphdb",
+    "llm",
+    "fine-tuning",
+    "dataset-generation",
+    "cypher"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

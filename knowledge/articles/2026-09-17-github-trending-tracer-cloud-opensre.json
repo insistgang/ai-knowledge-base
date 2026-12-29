@@ -1,0 +1,33 @@
+{
+  "id": "github-20260917-tracer-cloud-opensre",
+  "title": "Tracer-Cloud/opensre: OpenSRE 是面向 CI/CD 可靠性的开源 CLI 智能体，可读取失败的流水线运行、追踪根因并生成修复建议供人工审",
+  "source": "github-trending",
+  "source_url": "https://github.com/Tracer-Cloud/opensre",
+  "collected_at": "2026-09-17T00:00:00Z",
+  "summary": "OpenSRE 是面向 CI/CD 可靠性的开源 CLI 智能体，可读取失败的流水线运行、追踪根因并生成修复建议供人工审核，支持自托管与自有模型。",
+  "analysis": {
+    "tech_highlights": [
+      "CLI 智能体自动分析 CI 失败运行并追踪根因",
+      "生成修复补丁供人工审核，覆盖告警与事件管理流程",
+      "自托管部署，可接入自有 LLM 或 Ollama 模型",
+      "集成 GitLab CI、Datadog、Grafana、Slack 等可观测性工具"
+    ],
+    "relevance_score": 7,
+    "reason": "针对 CI/CD 故障排查这一高频痛点，提供根因分析与修复建议，对 DevOps/SRE 团队有直接帮助；但项目处于公开 Alpha 阶段，API 与集成可能变动，稳定性尚未验证。",
+    "risks": []
+  },
+  "tags": [
+    "ci-cd",
+    "observability",
+    "llm-agent",
+    "sre",
+    "root-cause-analysis",
+    "devops"
+  ],
+  "audience": [
+    "developer",
+    "sre",
+    "devops"
+  ],
+  "status": "reviewed"
+}

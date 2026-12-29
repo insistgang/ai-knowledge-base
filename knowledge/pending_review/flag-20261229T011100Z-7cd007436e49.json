@@ -1,0 +1,898 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-10-15T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": 6.7,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/SoloCalm/MiniLoRA",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 7,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "evidence",
+          "note": "未提供训练效果或评测指标，无法判断微调收益"
+        }
+      ],
+      "overall_comment": "教学项目定位清晰，7 模块流程完整且含 assistant-only loss mask、bf16、消融实验等具体细节，但规模小（640 样本、0.5B），技术深度与原创性有限。",
+      "raw": {
+        "name": "SoloCalm/MiniLoRA",
+        "url": "https://github.com/SoloCalm/MiniLoRA",
+        "summary": "Qwen2.5-0.5B 医疗 LoRA 微调学习项目 / LLM fine-tuning tutorial",
+        "stars": 82,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "Qwen2.5-0.5B Medical LoRA Fine-Tuning Tutorial\nA hands-on learning project for LLM fine-tuning. 7 modules covering the full pipeline: data processing, SFT training, inference comparison, and ablation experiments.\nFor people with Python and PyTorch experience who want to learn LoRA fine-tuning by doing.\n中文版 README\nWhat This Project Does\nFine-tunes Qwen2.5-0.5B-Instruct (498M parameters) with LoRA SFT on 640 Chinese medical Q&A samples, then compares base vs. fine-tuned model outputs.\n7 Modules\nModule File What You Learn\n1. Data Preparation scripts/my prepare data.py jsonl I/O, data cleaning, use original train/valid/test split\n2. SFT Preprocessing scripts/my train lora.py Messages format, tokenization, assistant-only loss mask (-100)\n3. LoRA Config scripts/my train lora.py LoRA theory, get peft model, target modules\n4. Training scripts/my train lora.py TrainingArguments, Trainer, gradient accumulation, bf16\n5. Inference Comparison scripts/my infer compare.py PeftModel loading, sampling generation, VRAM management\n6. Batch Evaluation scripts/my eval lora.py Batch inference, saving results to jsonl\n7. Ablation Experiments Same script as Module 4 Comparing different ranks and data size"
+      },
+      "analysis": {
+        "summary": "基于 Qwen2.5-0.5B 的中文医疗 LoRA 微调教学项目，含 7 个模块覆盖数据处理、SFT 训练、推理对比与消融实验。",
+        "tech_highlights": [
+          "端到端 7 模块教学流程：数据清洗、SFT 预处理、LoRA 配置、训练、推理对比、批量评估、消融实验",
+          "使用 PEFT 对 Qwen2.5-0.5B-Instruct 做 LoRA SFT，含 assistant-only loss mask 与 bf16 训练",
+          "提供 base 与微调模型输出对比及不同 rank/数据量消融实验"
+        ],
+        "relevance_score": 6,
+        "reason": "面向初学者的 LoRA 微调实操教程，流程完整、可复现性较好，但规模小（640 条样本、0.5B 模型），技术深度有限，对研究或生产直接价值不高。",
+        "suggested_tags": [
+          "lora",
+          "llm-fine-tuning",
+          "peft",
+          "qwen",
+          "tutorial",
+          "sft"
+        ],
+        "audience": [
+          "developer",
+          "student"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": 4.8,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/ZeroLu/awesome-seedance-2.5",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 3,
+        "relevance": 4,
+        "originality": 4,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "摘要未说明内容依赖外部链接与时效性"
+        },
+        {
+          "field": "evidence",
+          "note": "README 中提示词正文与结果视频链接在摘录中缺失，无法核实内容质量"
+        }
+      ],
+      "overall_comment": "提示词资源合集，分类清晰但无代码或实现细节，技术深度低；与 AI/LLM 相关性偏弱（视频生成提示词），内容依赖外部链接、时效性强。",
+      "raw": {
+        "name": "ZeroLu/awesome-seedance-2.5",
+        "url": "https://github.com/ZeroLu/awesome-seedance-2.5",
+        "summary": "🚀 An awesome list of curated Seedance 2.5 prompts and examples. Your go-to resource for mastering prompt engineering and exploring the creative potential of Seedance 2.5 AI video model.",
+        "stars": 160,
+        "language": "Shell",
+        "topics": [
+          "prompt-engineering",
+          "seedance-2-5",
+          "seedance-2-5-api",
+          "seedance-2-5-prompt"
+        ],
+        "readme_excerpt": "Last updated on 2026-12-28 04:21:21\n🚀 Awesome Seedance 2.5\nEnglish 简体中文\nA curated collection of the best Seedance 2.5 prompts, video generation techniques, and resources for advanced Seedance AI experiments.\nThis repository focuses on high-fidelity Seedance 2.0 prompts sourced from X (Twitter), WeChat, and top prompt engineers. Whether you are looking for cinematic transitions, character consistency, or complex motion sequences, you will find the most effective inputs here to unlock the full potential of Seedance AI.\nTable of Contents\n1. Cinematic Film Styles\n2. Advertising & Commercial Branding\n3. UGC Style\n4. Anime & Animation Styles\n5. Short-form Drama & Web Series\n6. Social Media & Viral Memes\n7. Visual Effects & Experimental Styles\n1. Cinematic Film Styles\nTear-Filled Gunpoint Confrontation\nResult Video\nSource\n@BubbleBrain · X Post · Thread Reader\nPrompt (Original English)\nMedieval Shame Walk\nResult Video\nSource\n@techhalla · X Post · Thread Reader\nPrompt (Original English)\n1970s Mediterranean Archival Walk\nResult Video\nSource\n@hey am cherry · X Post · Thread Reader\nPrompt (Original English)\nOne Life in My Day Hip-Hop Video\nResult Video\nSource\n@AIwithkhan · X Post · Thread Read"
+      },
+      "analysis": {
+        "summary": "一个 Seedance 2.5 AI 视频模型的提示词精选合集，按电影、广告、动漫等风格分类，收录来自社交平台的提示词与示例。",
+        "tech_highlights": [
+          "按视频风格分类整理提示词（电影、广告、UGC、动漫、短剧、社媒、特效）",
+          "收录来自 X、微信等渠道的提示词与结果视频链接",
+          "提供中英文双语 README"
+        ],
+        "relevance_score": 4,
+        "reason": "本质是提示词资源清单，无代码或工具实现；对使用 Seedance 视频模型的创作者有一定参考价值，但对开发者/研究者的直接技术帮助有限，且内容依赖外部链接、时效性强。",
+        "suggested_tags": [
+          "awesome-list",
+          "prompt-engineering",
+          "ai-video",
+          "seedance",
+          "curated-resources"
+        ],
+        "audience": [
+          "creator",
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": 5.9,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/phoenix-zhou/chatglm6b-social-media-ie",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 5,
+        "relevance": 7,
+        "originality": 4,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "evidence",
+          "note": "缺少评测指标、数据集规模与复现步骤"
+        },
+        {
+          "field": "summary",
+          "note": "未提及硬件门槛（A800 80GB）对复现的影响"
+        }
+      ],
+      "overall_comment": "摘要准确描述 ChatGLM-6B + LoRA/P-Tuning 做分类与 SPO 抽取，技术路线常见；README 仅概述，缺基准评测与可复现细节，且依赖 A800 等较高硬件。",
+      "raw": {
+        "name": "phoenix-zhou/chatglm6b-social-media-ie",
+        "url": "https://github.com/phoenix-zhou/chatglm6b-social-media-ie",
+        "summary": "This project leverages the ChatGLM-6B Large Language Model (LLM), combined with LoRA and P-Tuning fine-tuning techniques, to implement text classification and Information Extraction (IE) specifically for the new media industry.",
+        "stars": 81,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "🚀 ChatGLM-6B Social Media Text Classification & IE System\nThis project leverages the ChatGLM-6B Large Language Model (LLM), combined with LoRA and P-Tuning fine-tuning techniques, to implement text classification and Information Extraction (IE) specifically for the new media industry.\nThe goal is to address the challenges of processing unstructured text in new media scenarios. By utilizing Prompt Learning, the model is fine-tuned to accurately execute SPO (Subject-Predicate-Object) triple extraction and text classification tasks.\n🌟 Project Overview\nIn practical applications, text classification and information extraction are widely used. This project harnesses ChatGLM-6B's powerful semantic understanding capabilities and fine-tunes it on domain-specific data to achieve the following:\nText Classification: Tasks such as comment sentiment analysis and topic classification (e.g., categorizing text into \"Fruits,\" \"Tablets,\" etc.).\nInformation Extraction (IE): Extracting entity relationships from unstructured text and outputting them as standard JSON-formatted triples (SPO).\n🛠️ Technology Stack & Environment\nHardware Requirements\nGPU: NVIDIA A800 (80GB)\nCPU: 8 Cores\nMemory: 48GB\nSoftware"
+      },
+      "analysis": {
+        "summary": "基于 ChatGLM-6B 结合 LoRA 与 P-Tuning 微调，面向新媒体场景实现文本分类与 SPO 三元组信息抽取。",
+        "tech_highlights": [
+          "ChatGLM-6B + LoRA/P-Tuning 参数高效微调",
+          "Prompt Learning 驱动 SPO 三元组抽取与文本分类",
+          "输出标准 JSON 格式三元组，便于下游集成"
+        ],
+        "relevance_score": 6,
+        "reason": "项目聚焦新媒体领域的中文信息抽取与分类，技术路线常见且依赖 A800 等较高硬件，README 仅提供概述，未见基准评测或可复现细节，短期参考价值有限。",
+        "suggested_tags": [
+          "chatglm",
+          "lora",
+          "p-tuning",
+          "information-extraction",
+          "text-classification",
+          "llm-finetuning"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "source": "github",
+      "source_index": 8,
+      "alignment_valid": true,
+      "weighted_total": 6.15,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/Onenightcarnival/agent-engineering-philosophy",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 4,
+        "relevance": 6,
+        "originality": 7,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "formatting",
+          "note": "仓库语言标注为 Shell 但实际为书稿，标签与受众信息可能误导。"
+        },
+        {
+          "field": "technical_depth",
+          "note": "证据仅为目录与观点描述，缺乏可验证的技术实现细节。"
+        }
+      ],
+      "overall_comment": "摘要准确概括了书稿的隐喻框架，但内容为概念性写作、无代码实现，技术深度有限；仓库语言标注为 Shell 与内容不符，需注意。",
+      "raw": {
+        "name": "Onenightcarnival/agent-engineering-philosophy",
+        "url": "https://github.com/Onenightcarnival/agent-engineering-philosophy",
+        "summary": "An engineering philosophy that treats the agent as a worker: the system prompt is a JD, skills are certifications, model tiers are degrees, memory is a career record, the sandbox is a work computer. Bilingual, 中文/English.",
+        "stars": 136,
+        "language": "Shell",
+        "topics": [
+          "agent",
+          "ai-engineering",
+          "llm"
+        ],
+        "readme_excerpt": "Agent 工程哲学\nEnglish 简体中文\n《大模型应用工程哲学》的续作——二部曲的第二部。\n第一本书从模型出发：模型是一个会出错的概率组件，工程要处理的是建在它之上的应用。这本书换了一个出发点：agent 这个自主角色——有岗位、有技能、有履历、有自己的工作环境。工程对象从\"用模型搭应用\"，转向\"设计 agent 本身\"。这是比模型高一层的抽象，不是同一层的更深一刀。\n核心视角：把 agent 当打工人看。\n系统提示词，其实是 JD ：岗位职责、权限边界、什么该做什么不该碰。\nskill，是简历上的技能条目；要跨 agent、跨环境复用，就得像 证书 一样可验证。\n基础模型，像候选人的 学历 ：Opus 是博士，Haiku 是刚毕业的本科生，岗位和学历要匹配。\n长期记忆，是 职业履历 ：做过什么、踩过什么坑，跳槽也能带走。\n带持久化卷的沙箱，是打工人的 工作电脑 ：环境稳定，今天的工作才能接到明天。\n这套人力资源视角会把 agent 工程里的许多问题重新排一遍。和第一本一样，这本书先讲\"怎么想\"，再谈\"怎么做\"。它不是 agent 框架手册，也不是 multi-agent 编排速查表。它只回答一个问题：当 agent 进入软件系统的核心位置，工程该怎么做。\n与第一本书的关系\n《大模型应用工程哲学》 讲的是怎么和一个不靠谱的 函数 相处；这一本讲怎么和一个不靠谱的 同事 相处。\n两本各自完整，可以独立阅读。但这一本站在前一本的肩膀上。凡是能在模型层讲清的，不确定性、声明式提示、类型契约、skill 可移植性，本书引用前一本，不重讲。\n完整目录\n写作进行中。章节按\"打工人\"这套抽象展开：先找到 agent 这个稳定抽象，再顺着它的一生往下写——候选人从哪里来、岗位怎么定、skill 怎么补、环境和履历怎么留、表现怎么验、什么时候该转岗或下线。最后从个体走到团队，讨论一群 agent 如何协作，哪些人类组织里的问题不能带进来。\n序章：为什么写第二本书\n抽象升了一层：从模型到 agent 这个自主角色。序章交代这本书和第一本的边界。\n概述\n不是又一本 agent 框架指南\n个人立场声明\n第一章：寻找一个稳定的抽象\nagent 工程的第一个问题不是\"怎么搭\"，是\"agent 到底是什么\"。第一章从\"会用工具的动物\"写到一个更稳的看法，停在抽象成形的地方。\n概述\n没有稳定的抽象，框架都是假的\n会用工具的动物\nskill 让整张图归位\n第二章：模型不是员工\nagent 的一生有个起点早于它自己。模型训练公司交付的不是员工，是候选人：预训练是通识教育，后训练是职业教育，模型分级是学历——而学历不说明岗位胜任。\n概述\nagent 出生以前\n预训练是通识教育\n后训练是职业教育\n学历不是岗位胜任\n第三章：岗位先于候选人\n正确的顺序是先定义岗位，再选候选人。系统提示词不是咒语"
+      },
+      "analysis": {
+        "summary": "一本中英双语的 agent 工程哲学书稿，以“agent 即打工人”为隐喻，讨论系统提示词、skill、模型分级、记忆与沙箱的工程定位。",
+        "tech_highlights": [
+          "以人力资源视角重构 agent 工程抽象：提示词=JD、skill=证书、模型=学历、记忆=履历、沙箱=工作电脑",
+          "强调先定义岗位再选模型，主张 skill 需可验证、可跨 agent 复用",
+          "与作者前作《大模型应用工程哲学》形成模型层与 agent 层的分层论述"
+        ],
+        "relevance_score": 4,
+        "reason": "属于概念性写作与观点整理，非可运行代码或框架；仓库语言标注为 Shell 但内容为书稿，写作仍在进行中，对开发与研究的直接帮助有限，适合作为设计思路参考。",
+        "suggested_tags": [
+          "agent",
+          "ai-engineering",
+          "llm",
+          "book",
+          "design-philosophy"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.95,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/lyonzin/knowledge-rag",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "evidence",
+              "note": "性能与测试数据（11.1ms、0.03ms、2,251 tests）均为 README 自述，缺少独立核实"
+            }
+          ],
+          "overall_comment": "摘要准确覆盖核心能力，技术细节具体（混合检索、重排、单进程部署、MCP 工具数），但属已有技术组合的工程集成，性能与测试数据为项目自述未独立验证。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 6.7,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/SoloCalm/MiniLoRA",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "evidence",
+              "note": "未提供训练效果或评测指标，无法判断微调收益"
+            }
+          ],
+          "overall_comment": "教学项目定位清晰，7 模块流程完整且含 assistant-only loss mask、bf16、消融实验等具体细节，但规模小（640 样本、0.5B），技术深度与原创性有限。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 4.8,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/ZeroLu/awesome-seedance-2.5",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 3,
+            "relevance": 4,
+            "originality": 4,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要未说明内容依赖外部链接与时效性"
+            },
+            {
+              "field": "evidence",
+              "note": "README 中提示词正文与结果视频链接在摘录中缺失，无法核实内容质量"
+            }
+          ],
+          "overall_comment": "提示词资源合集，分类清晰但无代码或实现细节，技术深度低；与 AI/LLM 相关性偏弱（视频生成提示词），内容依赖外部链接、时效性强。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 7.1,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/lux-db/lux",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "“最高提升 10 倍”为项目自述，缺少基准条件说明"
+            },
+            {
+              "field": "evidence",
+              "note": "项目较新，生产验证与生态情况未知"
+            }
+          ],
+          "overall_comment": "摘要准确概括 Rust 编写的 Redis 兼容多能力数据库，RESP 兼容、原生向量检索、WAL/分层存储等细节有据；但“10x faster”等性能声明及多能力成熟度无法从摘录核实。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 5.9,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/phoenix-zhou/chatglm6b-social-media-ie",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 5,
+            "relevance": 7,
+            "originality": 4,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "evidence",
+              "note": "缺少评测指标、数据集规模与复现步骤"
+            },
+            {
+              "field": "summary",
+              "note": "未提及硬件门槛（A800 80GB）对复现的影响"
+            }
+          ],
+          "overall_comment": "摘要准确描述 ChatGLM-6B + LoRA/P-Tuning 做分类与 SPO 抽取，技术路线常见；README 仅概述，缺基准评测与可复现细节，且依赖 A800 等较高硬件。"
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": 7.0,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/NextWeb4/tips-prompt-manager",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 7,
+            "relevance": 6,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及仅面向 Windows 与 Python 3.10+ 的兼容性限制，可补充以更完整。"
+            }
+          ],
+          "overall_comment": "摘要准确覆盖了核心功能与实现方式，技术细节有 README 支持，但项目定位为小型桌面工具，AI/LLM 相关性偏弱，创新性有限。"
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": 7.8,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/pinecone-io/pinecone-ts-client",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 5,
+            "formatting": 8
+          },
+          "issues": [],
+          "overall_comment": "官方 SDK 摘要准确，技术点（类型安全、全文与向量检索、托管嵌入/重排、Assistant）均有来源支持，但属厂商客户端，原创性一般。"
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": 7.5,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/FrontiersMindAI/decisionformer",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 7,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及依赖版本较激进（transformers 5.20+、部分需 nightly）这一落地风险。"
+            }
+          ],
+          "overall_comment": "摘要抓住了单次前向输出校准概率的核心机制，技术细节（confidence 定义、QLoRA/vLLM 支持、依赖版本）有据可依，项目较新但思路有特色。"
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": 6.15,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/Onenightcarnival/agent-engineering-philosophy",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 4,
+            "relevance": 6,
+            "originality": 7,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "formatting",
+              "note": "仓库语言标注为 Shell 但实际为书稿，标签与受众信息可能误导。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "证据仅为目录与观点描述，缺乏可验证的技术实现细节。"
+            }
+          ],
+          "overall_comment": "摘要准确概括了书稿的隐喻框架，但内容为概念性写作、无代码实现，技术深度有限；仓库语言标注为 Shell 与内容不符，需注意。"
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": 7.85,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/AI-Northstar-Tech/vector-io",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "可补充说明 pgvector、Weaviate、Elasticsearch 等主流库尚未支持，以反映生态成熟度。"
+            }
+          ],
+          "overall_comment": "摘要准确描述统一格式与多库导入导出能力，VDF 规范与支持矩阵有据可依，对 RAG 数据迁移有实用价值，但部分主流库尚未支持。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 10,
+        "total_count": 10,
+        "passed_count": 6
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-10-15.json",
+    "knowledge/articles/2026-10-15-github-trending-lyonzin-knowledge-rag.json",
+    "knowledge/articles/2026-10-15-github-trending-lux-db-lux.json",
+    "knowledge/articles/2026-10-15-github-trending-nextweb4-tips-prompt-manager.json",
+    "knowledge/articles/2026-10-15-github-trending-pinecone-io-pinecone-ts-client.json",
+    "knowledge/articles/2026-10-15-github-trending-frontiersmindai-decisionformer.json",
+    "knowledge/articles/2026-10-15-github-trending-ai-northstar-tech-vector-io.json",
+    "knowledge/metrics/cost-2026-10-15.json"
+  ],
+  "flagged_at": "2026-12-29T01:11:00Z",
+  "iteration": 1,
+  "analyses_count": 4,
+  "analyses": [
+    {
+      "summary": "基于 Qwen2.5-0.5B 的中文医疗 LoRA 微调教学项目，含 7 个模块覆盖数据处理、SFT 训练、推理对比与消融实验。",
+      "tech_highlights": [
+        "端到端 7 模块教学流程：数据清洗、SFT 预处理、LoRA 配置、训练、推理对比、批量评估、消融实验",
+        "使用 PEFT 对 Qwen2.5-0.5B-Instruct 做 LoRA SFT，含 assistant-only loss mask 与 bf16 训练",
+        "提供 base 与微调模型输出对比及不同 rank/数据量消融实验"
+      ],
+      "relevance_score": 6,
+      "reason": "面向初学者的 LoRA 微调实操教程，流程完整、可复现性较好，但规模小（640 条样本、0.5B 模型），技术深度有限，对研究或生产直接价值不高。",
+      "suggested_tags": [
+        "lora",
+        "llm-fine-tuning",
+        "peft",
+        "qwen",
+        "tutorial",
+        "sft"
+      ],
+      "audience": [
+        "developer",
+        "student"
+      ]
+    },
+    {
+      "summary": "一个 Seedance 2.5 AI 视频模型的提示词精选合集，按电影、广告、动漫等风格分类，收录来自社交平台的提示词与示例。",
+      "tech_highlights": [
+        "按视频风格分类整理提示词（电影、广告、UGC、动漫、短剧、社媒、特效）",
+        "收录来自 X、微信等渠道的提示词与结果视频链接",
+        "提供中英文双语 README"
+      ],
+      "relevance_score": 4,
+      "reason": "本质是提示词资源清单，无代码或工具实现；对使用 Seedance 视频模型的创作者有一定参考价值，但对开发者/研究者的直接技术帮助有限，且内容依赖外部链接、时效性强。",
+      "suggested_tags": [
+        "awesome-list",
+        "prompt-engineering",
+        "ai-video",
+        "seedance",
+        "curated-resources"
+      ],
+      "audience": [
+        "creator",
+        "developer"
+      ]
+    },
+    {
+      "summary": "基于 ChatGLM-6B 结合 LoRA 与 P-Tuning 微调，面向新媒体场景实现文本分类与 SPO 三元组信息抽取。",
+      "tech_highlights": [
+        "ChatGLM-6B + LoRA/P-Tuning 参数高效微调",
+        "Prompt Learning 驱动 SPO 三元组抽取与文本分类",
+        "输出标准 JSON 格式三元组，便于下游集成"
+      ],
+      "relevance_score": 6,
+      "reason": "项目聚焦新媒体领域的中文信息抽取与分类，技术路线常见且依赖 A800 等较高硬件，README 仅提供概述，未见基准评测或可复现细节，短期参考价值有限。",
+      "suggested_tags": [
+        "chatglm",
+        "lora",
+        "p-tuning",
+        "information-extraction",
+        "text-classification",
+        "llm-finetuning"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "一本中英双语的 agent 工程哲学书稿，以“agent 即打工人”为隐喻，讨论系统提示词、skill、模型分级、记忆与沙箱的工程定位。",
+      "tech_highlights": [
+        "以人力资源视角重构 agent 工程抽象：提示词=JD、skill=证书、模型=学历、记忆=履历、沙箱=工作电脑",
+        "强调先定义岗位再选模型，主张 skill 需可验证、可跨 agent 复用",
+        "与作者前作《大模型应用工程哲学》形成模型层与 agent 层的分层论述"
+      ],
+      "relevance_score": 4,
+      "reason": "属于概念性写作与观点整理，非可运行代码或框架；仓库语言标注为 Shell 但内容为书稿，写作仍在进行中，对开发与研究的直接帮助有限，适合作为设计思路参考。",
+      "suggested_tags": [
+        "agent",
+        "ai-engineering",
+        "llm",
+        "book",
+        "design-philosophy"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.95,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/lyonzin/knowledge-rag",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "evidence",
+            "note": "性能与测试数据（11.1ms、0.03ms、2,251 tests）均为 README 自述，缺少独立核实"
+          }
+        ],
+        "overall_comment": "摘要准确覆盖核心能力，技术细节具体（混合检索、重排、单进程部署、MCP 工具数），但属已有技术组合的工程集成，性能与测试数据为项目自述未独立验证。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 6.7,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/SoloCalm/MiniLoRA",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "evidence",
+            "note": "未提供训练效果或评测指标，无法判断微调收益"
+          }
+        ],
+        "overall_comment": "教学项目定位清晰，7 模块流程完整且含 assistant-only loss mask、bf16、消融实验等具体细节，但规模小（640 样本、0.5B），技术深度与原创性有限。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 4.8,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/ZeroLu/awesome-seedance-2.5",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 3,
+          "relevance": 4,
+          "originality": 4,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要未说明内容依赖外部链接与时效性"
+          },
+          {
+            "field": "evidence",
+            "note": "README 中提示词正文与结果视频链接在摘录中缺失，无法核实内容质量"
+          }
+        ],
+        "overall_comment": "提示词资源合集，分类清晰但无代码或实现细节，技术深度低；与 AI/LLM 相关性偏弱（视频生成提示词），内容依赖外部链接、时效性强。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 7.1,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/lux-db/lux",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "“最高提升 10 倍”为项目自述，缺少基准条件说明"
+          },
+          {
+            "field": "evidence",
+            "note": "项目较新，生产验证与生态情况未知"
+          }
+        ],
+        "overall_comment": "摘要准确概括 Rust 编写的 Redis 兼容多能力数据库，RESP 兼容、原生向量检索、WAL/分层存储等细节有据；但“10x faster”等性能声明及多能力成熟度无法从摘录核实。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 5.9,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/phoenix-zhou/chatglm6b-social-media-ie",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 5,
+          "relevance": 7,
+          "originality": 4,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "evidence",
+            "note": "缺少评测指标、数据集规模与复现步骤"
+          },
+          {
+            "field": "summary",
+            "note": "未提及硬件门槛（A800 80GB）对复现的影响"
+          }
+        ],
+        "overall_comment": "摘要准确描述 ChatGLM-6B + LoRA/P-Tuning 做分类与 SPO 抽取，技术路线常见；README 仅概述，缺基准评测与可复现细节，且依赖 A800 等较高硬件。"
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": 7.0,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/NextWeb4/tips-prompt-manager",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 7,
+          "relevance": 6,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及仅面向 Windows 与 Python 3.10+ 的兼容性限制，可补充以更完整。"
+          }
+        ],
+        "overall_comment": "摘要准确覆盖了核心功能与实现方式，技术细节有 README 支持，但项目定位为小型桌面工具，AI/LLM 相关性偏弱，创新性有限。"
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": 7.8,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/pinecone-io/pinecone-ts-client",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 5,
+          "formatting": 8
+        },
+        "issues": [],
+        "overall_comment": "官方 SDK 摘要准确，技术点（类型安全、全文与向量检索、托管嵌入/重排、Assistant）均有来源支持，但属厂商客户端，原创性一般。"
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": 7.5,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/FrontiersMindAI/decisionformer",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 7,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及依赖版本较激进（transformers 5.20+、部分需 nightly）这一落地风险。"
+          }
+        ],
+        "overall_comment": "摘要抓住了单次前向输出校准概率的核心机制，技术细节（confidence 定义、QLoRA/vLLM 支持、依赖版本）有据可依，项目较新但思路有特色。"
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": 6.15,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/Onenightcarnival/agent-engineering-philosophy",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 4,
+          "relevance": 6,
+          "originality": 7,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "formatting",
+            "note": "仓库语言标注为 Shell 但实际为书稿，标签与受众信息可能误导。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "证据仅为目录与观点描述，缺乏可验证的技术实现细节。"
+          }
+        ],
+        "overall_comment": "摘要准确概括了书稿的隐喻框架，但内容为概念性写作、无代码实现，技术深度有限；仓库语言标注为 Shell 与内容不符，需注意。"
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": 7.85,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/AI-Northstar-Tech/vector-io",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "可补充说明 pgvector、Weaviate、Elasticsearch 等主流库尚未支持，以反映生态成熟度。"
+          }
+        ],
+        "overall_comment": "摘要准确描述统一格式与多库导入导出能力，VDF 规范与支持矩阵有据可依，对 RAG 数据迁移有实用价值，但部分主流库尚未支持。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 10,
+      "total_count": 10,
+      "passed_count": 6
+    }
+  },
+  "errors": []
+}

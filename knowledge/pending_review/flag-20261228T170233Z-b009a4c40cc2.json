@@ -1,0 +1,367 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-05-23T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": 6.85,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/deanpeters/Product-Manager-Skills",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 7,
+        "originality": 6,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "证据仅描述短指令文件与ZIP上传流程，未提供框架内容或技术实现细节，深度有限"
+        }
+      ],
+      "overall_comment": "摘要准确概括了技能库定位与规模，证据支持其作为提示词/知识库类资源；技术细节限于指令文件封装与安装方式，缺乏实现层面深度。",
+      "raw": {
+        "name": "deanpeters/Product-Manager-Skills",
+        "url": "https://github.com/deanpeters/Product-Manager-Skills",
+        "summary": "Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agents.",
+        "stars": 8493,
+        "language": "HTML",
+        "topics": [
+          "ai-agents",
+          "ai-product-management",
+          "claude-skills",
+          "pm-frameworks",
+          "product-management"
+        ],
+        "readme_excerpt": "Product Manager Skills\nReady-made PM skills for your AI assistant. A skill is a short instruction file that teaches an AI how to do one PM job the way a pro would, such as writing a PRD or mapping stakeholders, so you stop re-explaining your process every time.\nTry it in five minutes\n1. Download the starter pack and unzip it.\n2. In Claude, open Settings → Capabilities → Skills and upload one skill ZIP from inside the folder. Using Claude Code, Codex or something else? Jump to Get Started.\n3. Start a chat and paste this, swapping in your own details:\nYou should see Claude name the skill it is using and start asking you questions. Arriving empty-handed is fine: the skills ask for what they need.\n97 battle-tested PM frameworks, ready for Claude, Codex, ChatGPT, and any agent that can read structured knowledge.\nWhy This Exists\nGeneric AI output is a PM's worst enemy. When you tell your agent \"write a PRD\" without shared context, you get a generic document that no stakeholder trusts and no engineer can act on.\nThis library gives both you and your AI agent the same professional foundation: the why behind each framework, the failure modes to avoid, and the judgment to apply them correctly"
+      },
+      "analysis": {
+        "summary": "面向 Claude Code、Codex 等 AI 代理的产品管理技能库，含 97 个 PM 框架指令文件，用于生成 PRD、利益相关者映射等专业输出。",
+        "tech_highlights": [
+          "以短指令文件形式封装 PM 框架，供 AI 代理直接调用",
+          "覆盖 97 个产品管理框架，强调失败模式与判断依据",
+          "兼容 Claude、Codex、ChatGPT 等多种代理，支持 ZIP 上传安装"
+        ],
+        "relevance_score": 5,
+        "reason": "属于提示词/知识库类资源而非工程代码，对 PM 与 AI 代理使用者有实用价值，但对通用开发与研究的直接技术帮助有限。",
+        "suggested_tags": [
+          "ai-agents",
+          "prompt-engineering",
+          "product-management",
+          "claude-skills",
+          "knowledge-base"
+        ],
+        "audience": [
+          "product-manager",
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 6.85,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/deanpeters/Product-Manager-Skills",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据仅描述短指令文件与ZIP上传流程，未提供框架内容或技术实现细节，深度有限"
+            }
+          ],
+          "overall_comment": "摘要准确概括了技能库定位与规模，证据支持其作为提示词/知识库类资源；技术细节限于指令文件封装与安装方式，缺乏实现层面深度。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 7.65,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/zjunlp/EasyEdit",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据未列出具体知识编辑方法名称或评测指标，技术细节依赖概括性描述"
+            }
+          ],
+          "overall_comment": "准确反映ACL 2024知识编辑框架及EasyEdit2推理时引导特性，与LLM可控性高度相关；证据未展开具体编辑算法细节。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 8.15,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/modelcontextprotocol/python-sdk",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [],
+          "overall_comment": "摘要与证据高度一致，准确覆盖MCP官方SDK的服务器/客户端、传输方式与宿主兼容性；作为官方基础设施原创性一般但实用性强。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 7.45,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/CaviraOSS/LongMemory",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据未说明检索算法、token预算机制或性能数据，技术细节停留在特性列举"
+            }
+          ],
+          "overall_comment": "摘要准确概括本地优先记忆引擎及多接入方式，证据支持SQLite持久化、溯源与可解释检索等特性；项目成熟度证据不足。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.45,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/google-research/paper-orchestra",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据仅列举流水线阶段，未说明智能体协作机制、模型选择或输出质量验证"
+            }
+          ],
+          "overall_comment": "摘要准确描述多智能体论文写作流水线及五个分工环节，与AI研究自动化相关；证据未提供生成质量或评测结果。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 5,
+        "total_count": 5,
+        "passed_count": 4
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-05-23.json",
+    "knowledge/articles/2026-05-23-github-trending-zjunlp-easyedit.json",
+    "knowledge/articles/2026-05-23-github-trending-modelcontextprotocol-python-sdk.json",
+    "knowledge/articles/2026-05-23-github-trending-caviraoss-longmemory.json",
+    "knowledge/articles/2026-05-23-github-trending-google-research-paper-orchestra.json",
+    "knowledge/metrics/cost-2026-05-23.json"
+  ],
+  "flagged_at": "2026-12-28T17:02:33Z",
+  "iteration": 1,
+  "analyses_count": 1,
+  "analyses": [
+    {
+      "summary": "面向 Claude Code、Codex 等 AI 代理的产品管理技能库，含 97 个 PM 框架指令文件，用于生成 PRD、利益相关者映射等专业输出。",
+      "tech_highlights": [
+        "以短指令文件形式封装 PM 框架，供 AI 代理直接调用",
+        "覆盖 97 个产品管理框架，强调失败模式与判断依据",
+        "兼容 Claude、Codex、ChatGPT 等多种代理，支持 ZIP 上传安装"
+      ],
+      "relevance_score": 5,
+      "reason": "属于提示词/知识库类资源而非工程代码，对 PM 与 AI 代理使用者有实用价值，但对通用开发与研究的直接技术帮助有限。",
+      "suggested_tags": [
+        "ai-agents",
+        "prompt-engineering",
+        "product-management",
+        "claude-skills",
+        "knowledge-base"
+      ],
+      "audience": [
+        "product-manager",
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 6.85,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/deanpeters/Product-Manager-Skills",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据仅描述短指令文件与ZIP上传流程，未提供框架内容或技术实现细节，深度有限"
+          }
+        ],
+        "overall_comment": "摘要准确概括了技能库定位与规模，证据支持其作为提示词/知识库类资源；技术细节限于指令文件封装与安装方式，缺乏实现层面深度。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 7.65,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/zjunlp/EasyEdit",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据未列出具体知识编辑方法名称或评测指标，技术细节依赖概括性描述"
+          }
+        ],
+        "overall_comment": "准确反映ACL 2024知识编辑框架及EasyEdit2推理时引导特性，与LLM可控性高度相关；证据未展开具体编辑算法细节。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 8.15,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/modelcontextprotocol/python-sdk",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [],
+        "overall_comment": "摘要与证据高度一致，准确覆盖MCP官方SDK的服务器/客户端、传输方式与宿主兼容性；作为官方基础设施原创性一般但实用性强。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 7.45,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/CaviraOSS/LongMemory",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据未说明检索算法、token预算机制或性能数据，技术细节停留在特性列举"
+          }
+        ],
+        "overall_comment": "摘要准确概括本地优先记忆引擎及多接入方式，证据支持SQLite持久化、溯源与可解释检索等特性；项目成熟度证据不足。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.45,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/google-research/paper-orchestra",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据仅列举流水线阶段，未说明智能体协作机制、模型选择或输出质量验证"
+          }
+        ],
+        "overall_comment": "摘要准确描述多智能体论文写作流水线及五个分工环节，与AI研究自动化相关；证据未提供生成质量或评测结果。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 5,
+      "total_count": 5,
+      "passed_count": 4
+    }
+  },
+  "errors": []
+}

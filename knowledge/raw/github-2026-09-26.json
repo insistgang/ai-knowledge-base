@@ -1,0 +1,146 @@
+{
+  "source": "github",
+  "collected_at": "2026-09-26T00:00:00Z",
+  "items": [
+    {
+      "name": "jaykorea/Isaac-RL-Two-wheel-Legged-Bot",
+      "url": "https://github.com/jaykorea/Isaac-RL-Two-wheel-Legged-Bot",
+      "summary": "two wheel legged robot for IsaacLab - reinforcement learning",
+      "stars": 360,
+      "language": "Python",
+      "topics": [
+        "bipedal-robots",
+        "isaac-gym",
+        "isaac-sim",
+        "isaaclab",
+        "reinforcement-learning",
+        "two-wheel-robot"
+      ],
+      "readme_excerpt": "Isaac LAB for Flamingo\n✨ New Features - Updated 🚀\n✔️ Flamingo rev.0.1.4 : Latest version of Flamingo added.\n✔️ Flamingo Edu v1 : Flamingo Edu version added.\n✔️ Stack Environment : Observations can be stacked with arguments.\n✔️ Constraint Manager : Constraints as Termination (CaT) method implementation added.\n✔️ CoRL : Based on rsl rl library, off-policy algorithms are implemented on off policy runner .\nSim2Real - ZeroShot Transfer\nIsaac Lab Flamingo\nSim 2 Sim framework - Lab to MuJoCo\nSimulation to Simulation framework is available on sim2sim onnx branch (Currently on migration update)\nYou can simply inference trained policy (basically export as .onnx from isaac lab)\nSetup\nThis repo is tested on Ubuntu 20.04, and I recommend you to install 'local install'\n1. Install Isaac Sim\n2. Install Isaac Lab\n3. Install lab.flamingo package\ni. clone repository\nii. install lab.flamingo pip package by running below command\nrun it on 'lab.flamingo' root path\niii. Unzip assets(usd asset) on folder\nSince git does not correctly upload '.usd' file, you should manually unzip the usd files on assests folder\nLaunch script\nTrain flamingo\nrun it on 'lab.flamingo' root path\nTrain example - track velocity\npl"
+    },
+    {
+      "name": "JIA-Lab-research/VisionReasoner",
+      "url": "https://github.com/JIA-Lab-research/VisionReasoner",
+      "summary": "[ICLR 2026] VisionReasoner: Unified Reasoning-Integrated Visual Perception via Reinforcement Learning",
+      "stars": 355,
+      "language": "Python",
+      "topics": [
+        "counting-objects",
+        "multimodal",
+        "multimodal-large-language-models",
+        "object-detection",
+        "reasoning-language-models",
+        "reinforcement-learning",
+        "segmentation",
+        "visual-perception"
+      ],
+      "readme_excerpt": "VisionReasoner: Unified Visual Perception and Reasoning via Reinforcement Learning\nCurrent VLMs are primarily used for visual captioning or visual QA tasks. In this project, we take a step further by demonstrating the potential of a single VLM to solve diverse vision tasks. We hope this work will advance the frontier of VLM research and expand the boundaries of what these models can achieve.\nPaper: 📖 VisionReasoner 📖 Seg-Zero\nHuggingFace Daily: 🤗 VisionReasoner\nModel: 🤗 VisionReasoner-7B 🤗 TaskRouter-1.5B\nOverview of VisionReasoner:\nVisionReasoner demonstrates following features:\n1. VisionReasoner is a unified framework for visual perception tasks. Through carefully crafted rewards and training strategy, VisionReasoner has strong multi-task capability, addressing diverse visual perception tasks within a shared model.\n2. We select several representative tasks to evaluate models unified visual ability, including detection tasks (e.g., COCO, RefCOCOg), segmentation tasks (e.g., ReasonSeg), counting tasks (e.g., CountBench) and VQA tasks (e.g. DocVQA).\n3. Experimental results show that VisionReasoner achieves superior performance across ten diverse visual perception tasks within a sing"
+    },
+    {
+      "name": "Sage-PhysicalAI/VLAC",
+      "url": "https://github.com/Sage-PhysicalAI/VLAC",
+      "summary": "[ICML2026] VLAC: A Vision-Language-Action-Critic Model for Robotic Real-World Reinforcement Learning",
+      "stars": 346,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "VLAC: A Vision-Language-Action-Critic Model for Robotic Real-World Reinforcement Learning\n[[ICML2026]](\n[[paper]](\n[[code]](\n[[model-2b]](\n[[model-8b]](\nVLAC-cut is ready\nA new Video Critic Model that can cut out bad or good segments in embodied trajectories.\nA dataset with rich progress annotations that includes both success and failure trajectories.\n[[Paper]](\n[[Code]](\n[[Model 30B-A3B]](\n[[Benchmark]](\n[[Full Data]](\n🚀 Interactive Demo & Homepage\n🎮 Try Interactive & Homepage\nOnline Demo is available now in Homepage, Try as you like!!!\nVLAC\nVLAC is a general-purpose pair-wise critic and manipulation model which designed for real world robot reinforcement learning and data refinement.\nIt provides robust evaluation capabilities for task progress prediction and task completion verification base one images and task description.\nVLAC trained on 3000h+ human egocentric data, 1200h+ comprehensive public robotic manipulation data, and 15h+ self-collected manipulation data.\nVLAC-8 is avaliable now [[model-8b]](\n✨ Key Features\n• Pair-wise comparison mechanism for improved progressing dense critic accuracy, better recognition of state changes, and each step can be the start of the trajector"
+    },
+    {
+      "name": "loongOpen/Unity-RL-Playground",
+      "url": "https://github.com/loongOpen/Unity-RL-Playground",
+      "summary": "Reinforcement Learning & Robot Simulation & Embodied Intelligence",
+      "stars": 341,
+      "language": "C#",
+      "topics": [],
+      "readme_excerpt": "“格物”具身智能仿真平台 (English 中文)\n格物2.0 具身智能小镇\n机器人之舞 机器人之家\n“格物”是由国家地方共建人形机器人创新中心、上海大学、清华大学联合推出的具身智能仿真训练平台。该项目基于Unity构建，旨在为研究人员和普通大众提供一个高效且友好的强化学习开发环境，适用于各类机器人。[ 格物平台微信交流群 ]\n开放原子大赛：用格物平台实现机器人1v1踢足球，火热报名中\n赛题场景在Assets/Competition目录下，提供了两套例程，TinkerPlay1、TinkerTrain1为基础版，TinkerPlay2、TinkerTrain2为升级版，参赛者需在例程基础上实现机器人自主踢球、摔倒爬起\n双击TinkerPlay1/2打开进入Tinker足球赛，预设为双人对战模式，一人通过键盘上的WASD键控制行走方向、左ctrl键复位机器人，另一人通过键盘上的上下左右键控制行走方向、右ctrl键复位机器人，空格键复位足球\nTinkerTrain1/2为对应的强化学习训练场景，直接训练即可得到TinkerPlay1/2所使用的onnx神经网络\n使用教程（持续更新）\n1. Gewu按钮使用教程\n2. 使用课程学习训练机器人摔倒起身和爬楼梯（开放原子大赛培训）\n3. 通过逆运动学实现机器人插花\n平台更新日志\n格物3.0（进行中）\nVR遥操作（100%）、大模型控制机器人（100%）、高保真场景生成（50%）、Mujoco引擎嵌入（30%）、 动作生成（20%）、机器人学导论&具身智能前沿教学（30%）\n2025.8.14，格物2.0（Gewu Playground 2.0）代码发布\n采用Unity2022（兼容团结引擎），集成主界面UI，行走、导航、操作全覆盖，提供免安装版体验\n2025.7.17，添加ROS2插件及Sim2Real例程(Go2)\n2025.7.01，添加机器人动画例程\n2025.6.29，添加人形机器人通用移动操作例程\n2025.6.23，添加模仿学习例程，让机器人学会跳舞\n2025.5.28，上线机器人乐园和清明上河图\n2025.5.25，添加复杂地形例程\n2025.4.19，添加动作重映射例程、添加四轮足例程\n2025.4.04，格物1.0（Gewu Playground 1.0）上线，全面升级\n升级至Unity2023，依赖包预置，代码优化，新增足球赛例程\n2025.3.20，格物0.1（Unity RL Playground）代码发布\n采用Unity2021，打包为UnityPackage，机器人总动员例程\n相关论文\n更多技术细节，或使用本平台进行研究请参考和引用以下论文：\n[1] Ye, Linqi, Boyang Xing, Bin Liang, Lei Jiang, Yan Peng, \"Gewu Playgroun"
+    },
+    {
+      "name": "TimeBreaker/Multi-Agent-Reinforcement-Learning-papers",
+      "url": "https://github.com/TimeBreaker/Multi-Agent-Reinforcement-Learning-papers",
+      "summary": "Multi-Agent Reinforcement Learning (MARL) papers",
+      "stars": 326,
+      "language": "unknown",
+      "topics": [
+        "marl",
+        "multi-agent-learning",
+        "multiagent-learning",
+        "multiagent-reinforcement-learning"
+      ],
+      "readme_excerpt": "Multi-Agent Reinforcement Learning papers\nThis is a collection of Multi-Agent Reinforcement Learning (MARL) papers. Each category is a potential start point for you to start your research. Some papers are listed more than once because they belong to multiple categories.\nFor MARL papers with code and MARL resources, please refer to MARL Papers with Code and MARL Resources Collection.\nI will continually update this repository and I welcome suggestions. (missing important papers, missing categories, invalid links, etc.) This is only a first draft so far and I'll add more resources in the next few months.\nUpdate (2026): A large batch of recent papers (2022–2026) has been added across most categories, plus three new sections — LLM-based Multi-Agent, Zero-Shot Coordination and Generalization — and a Recent Surveys (2022–2026) list.\nThis repository is not for commercial purposes.\nMy email: chenhao915@mails.ucas.ac.cn\nOverview\nReviews\nEnvironments\nDealing With Credit Assignment Issue\nPolicy Gradient\nCommunication\nEmergent\nOpponent Modeling\nGame Theoretic\nHierarchical\nAd Hoc Teamwork\nLeague Training\nCurriculum Learning\nMean Field\nTransfer Learning\nMeta Learning\nFairness\nExploration\nGraph Ne"
+    },
+    {
+      "name": "Peanut-Study/Reinforcement-Learning-Study-Note",
+      "url": "https://github.com/Peanut-Study/Reinforcement-Learning-Study-Note",
+      "summary": "这是我的强化学习笔记",
+      "stars": 325,
+      "language": "Jupyter Notebook",
+      "topics": [],
+      "readme_excerpt": "Reinforcement-Learning-Study-Note\n这是我的强化学习笔记\nThis is my reinforcement learning study note\nNon-CS background for both Bachelor's and Master's. Studying Reinforcement Learning myself. Feel free to comment and exchange ideas. Thank you for your criticism and correction!\nReference 参考资料\n序号 资料名称 链接\n1 吴恩达机器学习 视频\n2 西湖大学赵世钰《强化学习的数学原理》 视频 资料\n3 上海交通大学张伟楠《动手学强化学习》 资料\n4 蘑菇书强化学习 资料\nContents 笔记目录\n章节 内容 参考资料 链接\n第一章 Basic 笔记\n第二章 Dynamic Programming 笔记\n第三章 Monte Carlo 笔记\n第四章 Stochastic Approximation\n第五章 Temporal Difference 笔记\n第六章 Dyna-Q\n第七章 DQN 笔记\n第八章 Improved DQN 笔记\n第九章 Policy Gradient 笔记\n第十章 Actor-Critic 笔记\n第十一章 Trust Region Policy Optimization\n第十二章 Proximal Policy Optimization 笔记\n第十三章 Deep Deterministic Policy Gradient 笔记\n第十四章 Soft Actor-Critic\n第十五章 Imitation Learning 笔记\n第十六章 Model Predicted Control 笔记"
+    },
+    {
+      "name": "nakamotoo/dsrl_pi0",
+      "url": "https://github.com/nakamotoo/dsrl_pi0",
+      "summary": "Official implementation for pi0 steering via DSRL, Steering Your Diffusion Policy with Latent Space Reinforcement Learning (CoRL 2025)",
+      "stars": 317,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "DSRL for π₀: Diffusion Steering via Reinforcement Learning\n[website] [paper]\nOverview\nThis repository provides the official implementation for our paper: Steering Your Diffusion Policy with Latent Space Reinforcement Learning (CoRL 2025).\nSpecifically, it contains a JAX-based implementation of DSRL (Diffusion Steering via Reinforcement Learning) for steering a pre-trained generalist policy, π₀, across various environments, including:\nSimulation: Libero, Aloha\nReal Robot: Franka\nIf you find this repository useful for your research, please cite:\nInstallation\n1. Create a conda environment:\n2. Clone this repo with all submodules\n3. Install all packages and dependencies\nTraining (Simulation)\nLibero\nAloha\nTraining Logs\nWe provide sample W&B runs and logs:\nTraining (Real)\nFor real-world experiments, we use the remote hosting feature from pi0 (see here) which enables us to host the pi0 model on a higher-spec remote server, in case the robot's client machine is not powerful enough.\n0. Setup Franka robot and install DROID package [link]\n1. [On the remote server] Host pi0 droid model on your remote server\n2. [On your robot client machine] Run DSRL\nCredits\nThis repository is built upon jaxrl2"
+    },
+    {
+      "name": "vvvvvjdy/dmdr",
+      "url": "https://github.com/vvvvvjdy/dmdr",
+      "summary": "[ECCV 2026] Official Code of \"Distribution Matching Distillation Meets Reinforcement Learning\"",
+      "stars": 314,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "DMDR: Distribution Matching Distillation Meets Reinforcement Learning\nImages generated by Z-Image-Turbo.\nImages generated by SD3.5 Large finetuned through DMDR with open-source data and reward model using 4 NFE.\n🌟 Inference\n8 step Z-Image-Turbo generation (distilled by Decoupled-DMD and DMDR)\nSee Z-Image repo.\n🌠 Training\nWe now only have access to open the training demo code of ImageNet, hoping it can help the community to understand DMDR!\nRefer to SiT (class-conditional generation on ImageNet) for training few-step SiT diffusion model.\n🥂 Other Research of Our Team\nDecoupled DMD : Rethinking how DMD works and revealing a functional decoupling\nstrategy with CFG Augmentation (CA) as the primary engine for few-step conversion and Distribution\nMatching (DM) as the regularizer.\n🤝🏻 Acknowledgement\nThis code is mainly built upon DMD2, SRA, ReFL, repositories.\nThanks for their contributions to the community.\nWe also sincerely thank the opensource weights from REPA, DINOv2 and so on.\nWe only use these weights and data for research purpose.\n🌺 Citation\nIf you find DMDR useful, please kindly cite our paper:"
+    },
+    {
+      "name": "roboserg/RoboLeague",
+      "url": "https://github.com/roboserg/RoboLeague",
+      "summary": "A car soccer environment inspired by Rocket League for deep reinforcement learning experiments in an adversarial self-play setting.",
+      "stars": 314,
+      "language": "C#",
+      "topics": [
+        "car-physics",
+        "deep-reinforcement-learning",
+        "mlagent",
+        "mlagents",
+        "reinforcement-learning",
+        "reinforcement-learning-environments",
+        "rocket-league",
+        "rocketleague",
+        "unity",
+        "unity-ml",
+        "unity-ml-agents",
+        "unity3d",
+        "unityml"
+      ],
+      "readme_excerpt": "RoboLeague ML/RL Experiments\nUnity ML-Agents experiments for vehicle control, hovering, and aerial ball handling. The soccer-pitch gameplay scene and stadium assets have been removed; only ML/RL experiment scenes remain.\nSetup\nOpen with Unity 2020.1.17f1. This project uses ML-Agents Release 11; refer to its installation instructions for training setup.\nScenes\nAssets/Scenes/SimpleMLTest.unity — basic ML test environment.\nAssets/ML-Agents/Experiments/CalmHover/CalmHover.unity — hovering.\nAssets/ML-Agents/Experiments/AirDribble/AirDribble.unity — aerial ball handling; default enabled build scene.\nAssets/ML-Agents/Experiments/MaxSpeedPlusConstantRoll/MaxSpeedPlusRoll.unity — speed and constant roll.\nTraining configurations and trained ONNX models remain under Assets/ML-Agents . Shared vehicles, balls, controllers, and training surfaces remain available for the experiments.\nPreview\nLicence\nAttribution-NonCommercial 4.0 International (CC BY-NC 4.0)"
+    },
+    {
+      "name": "javifalces/HFTFramework",
+      "url": "https://github.com/javifalces/HFTFramework",
+      "summary": "HFTFramework utilized  for research on \" A reinforcement learning approach to improve the performance of the Avellaneda-Stoikov market-making algorithm \" ",
+      "stars": 313,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "algorithmic",
+        "avellaneda",
+        "avellaneda-stoikov",
+        "deep-learning",
+        "hft",
+        "high-frequency-trading",
+        "market-maker",
+        "market-making",
+        "market-making-bot",
+        "reinforcement-learning",
+        "stoikov",
+        "trading",
+        "trading-bot",
+        "trading-strategies"
+      ],
+      "readme_excerpt": "HFT Framework\nThis repository is home to a High-Frequency Trading (HFT) framework, developed using Java and Python, primarily for\nresearch applications. The framework is engineered to interface with live markets through the use of\nconnectors, which can be integrated within the\nsame process or remotely via the ZeroMQ networking library.\nA significant feature of this framework is its ability to perform backtesting at the L2 tick data level,\nutilizing the same codebase as that used for live market interfacing.\nThis capability allows for a detailed and granular analysis of trading strategies,\nproviding valuable insights into their potential performance in live markets.\nFeedback, suggestions, and modifications are welcomed and appreciated.\nPlease note: This framework has not been validated in a live trading environment. Proceed with caution and assume all\nassociated risks.\nHFT Framework\nHow-to use\n1. Create algorithm and backtest\n1.1 Java Algorithms\n1.2 Pure Python Strategies (python algo)\n2. Live trading\nMonitoring\nWeb Monitoring UI\n3. Market Engine\nXChangeEngine\nMetatraderEngine\nArquitecture\nBacktest\nLive Paper/Staging trading\nLive trading\nEnvironment settings\nOptional\nJava documentat"
+    }
+  ]
+}

@@ -116,6 +116,81 @@
       "language": "Python",
       "topics": [],
       "readme_excerpt": "Auto Ontology\nAgents can retrieve documents and query databases, but reliability gates agentic analytics: a revenue metric answered faster is worth nothing if the number is wrong. Agents need context to answer accurately: what each business concept means, where it lives, how it connects, how to calculate it, where it comes from, and whether to trust it. An ontology holds that context: a shared, governed map from the concepts people ask about to the data behind them.\nNVIDIA Auto Ontology is an open library that drafts an ontology from existing context (schemas, metadata, query history), reconciles definitions across systems, and serves it to any agent harness through MCP, CLI, and API. It complements the semantic models you already own, and Apache Ossie keeps it portable. Structured data analytics (text-to-SQL) is the first use case; the library will expand to unstructured data and more kinds of grounded agentic analysis.\nThe Auto in the name covers the first draft. Expert edits and certification remain essential, especially for business logic that schemas and metadata don't capture, such as how finance recognizes revenue or which customers count as active. Auto Ontology reduces the"
+    },
+    {
+      "name": "MarkusPfundstein/mcp-obsidian",
+      "url": "https://github.com/MarkusPfundstein/mcp-obsidian",
+      "summary": "MCP server that interacts with Obsidian via the Obsidian rest API community plugin",
+      "stars": 4594,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "MCP server for Obsidian\nMCP server to interact with Obsidian via the Local REST API community plugin.\nComponents\nTools\nThe server implements multiple tools to interact with Obsidian:\nlist files in vault: Lists all files and directories in the root directory of your Obsidian vault\nlist files in dir: Lists all files and directories in a specific Obsidian directory\nget file contents: Return the content of a single file in your vault.\nsearch: Search for documents matching a specified text query across all files in the vault\npatch content: Insert content into an existing note relative to a heading, block reference, or frontmatter field.\nappend content: Append content to a new or existing file in the vault.\ndelete file: Delete a file or directory from your vault.\nExample prompts\nIts good to first instruct Claude to use Obsidian. Then it will always call the tool.\nThe use prompts like this:\nGet the contents of the last architecture call note and summarize them\nSearch for all files where Azure CosmosDb is mentioned and quickly explain to me the context in which it is mentioned\nSummarize the last meeting notes and put them into a new note 'summary meeting.md'. Add an introduction so that I"
+    },
+    {
+      "name": "apify/actor-rag-web-browser",
+      "url": "https://github.com/apify/actor-rag-web-browser",
+      "summary": "RAG Web Browser is an Apify Actor to feed your LLM applications and RAG pipelines with up-to-date text content scraped from the web.",
+      "stars": 82,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "crawling",
+        "llm",
+        "rag",
+        "scraper",
+        "serp",
+        "store-teams",
+        "universe-team"
+      ],
+      "readme_excerpt": "actor-rag-web-browser\nThis repository contains the source code for the Apify Actor RAG Web Browser — Web browser for RAG pipelines that accepts a search query or URL list, searches the web or loads specific URLs, and returns cleaned content as Markdown.\nFor detailed documentation, see actors/apify rag-web-browser/README.md ."
+    },
+    {
+      "name": "skyhook-io/radar",
+      "url": "https://github.com/skyhook-io/radar",
+      "summary": "The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and cluster audits - all in one Go binary.",
+      "stars": 4577,
+      "language": "Go",
+      "topics": [
+        "ai-agents",
+        "argocd",
+        "cloud-native",
+        "fluxcd",
+        "gitops",
+        "helm",
+        "k8s",
+        "kubectl-plugin",
+        "kubernetes",
+        "kubernetes-dashboard",
+        "kubernetes-debugging",
+        "kubernetes-mcp",
+        "kubernetes-monitoring",
+        "kubernetes-tools",
+        "kubernetes-troubleshooting",
+        "kubernetes-ui",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "self-hosted"
+      ],
+      "readme_excerpt": "Radar\nThe missing Kubernetes interface for humans and agents.\nOpen source. Single binary. No account required. Free forever.\nQuick start · radarhq.io · Docs · Benchmarks · Releases · Slack\nRadar's dashboard and built-in MCP server share one live graph of your cluster. When a rollout stalls, follow the failing Pod back to its Deployment, inspect the diff, or ask your agent what changed.\nRun Radar locally as a kubectl plugin or desktop app, or in-cluster with Helm.\nTable of contents\nQuick start · Why Radar? · Debugging in the UI\nAI agents · Connect your agent · AI investigations · Benchmarks\nInstallation · Usage and flags · Keyboard shortcuts\nViews\nDebugging · Issues · Topology · Resources · Image filesystem · Timeline\nDelivery · Applications · Helm · Compare resources · GitOps\nNetworking · Traffic · Network path · TLS\nOperations · Metrics · Capacity · GPUs · Cost · Audit · Upgrade impact\nSecurity · Image vulnerabilities · RBAC · Authentication\nSupported resources and integrations · Security\nCommunity and support · Development · Contributing\nQuick start\nRadar opens the dashboard in your browser using your current kubectl context. Nothing is installed in your cluster.\nHomebrew · brew"
+    },
+    {
+      "name": "IAmTomShaw/f1-rag-ai",
+      "url": "https://github.com/IAmTomShaw/f1-rag-ai",
+      "summary": "This project contains a simple RAG Application created using TypeScript.",
+      "stars": 82,
+      "language": "TypeScript",
+      "topics": [],
+      "readme_excerpt": "F1-AI: Retrieval-Augmented Generation (RAG) Application\nOverview\nF1-AI is a Retrieval-Augmented Generation (RAG) application that leverages OpenAI's GPT-4 model and a vector database to provide context-aware answers to questions about Formula 1 racing. This project demonstrates how to build a RAG application using TypeScript, OpenAI, DataStax Astra DB, and Playwright.\nPrerequisites\nNode.js\nOpenAI API Key\nDataStax Astra DB\nInstallation\n1. Clone the repository:\n2. Install the dependencies:\nConfiguration\nYou'll need to paste your OpenAI API key and DataStax Astra DB credentials into the relevant files, or create a .env file in the root directory with the following environment variables:\nYou'll then need to make sure that these environment variables are referenced in your code and loaded correctly.\nUsage\nYou can modify the list of urls that I am scraping in the src/ingest.ts file. You can then run the following command to scrape the data:\nThis will scrape the data from the urls and store it in the Astra DB.\nYou can then run the following command to test the RAG application using the query defined in the src/answer.ts file:\nLicense\nThis project is licensed under the MIT License - see th"
+    },
+    {
+      "name": "cloudflare/mcp-server-cloudflare",
+      "url": "https://github.com/cloudflare/mcp-server-cloudflare",
+      "summary": "Product specific Cloudflare MCP servers",
+      "stars": 4559,
+      "language": "TypeScript",
+      "topics": [],
+      "readme_excerpt": "Cloudflare MCP Server\nModel Context Protocol (MCP) is a new, standardized protocol for managing context between large language models (LLMs) and external systems. In this repository, you can find several MCP servers allowing you to connect to Cloudflare's service from an MCP client (e.g. Cursor, Claude) and use natural language to accomplish tasks through your Cloudflare account.\nThese MCP servers allow your MCP Client to read configurations from your account, process information, make suggestions based on data, and even make those suggested changes for you. All of these actions can happen across Cloudflare's many services including application development, security and performance.\nEvery server in this repository exposes a stateless Streamable HTTP handler at /mcp through a fresh SDK v2 server factory. The retired /sse URL answers every request with a 410 Gone Problem Details response that names the /mcp URL; MCP clients show its message in their connection error. Modern 2026 requests and stateless 2025 requests share the same request-scoped implementation without an MCP protocol session. OAuth, credentials, account selection, application caches, and product Durable Objects remain"
     }
   ]
 }

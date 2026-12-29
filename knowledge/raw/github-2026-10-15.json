@@ -1,0 +1,184 @@
+{
+  "source": "github",
+  "collected_at": "2026-10-15T00:00:00Z",
+  "items": [
+    {
+      "name": "lyonzin/knowledge-rag",
+      "url": "https://github.com/lyonzin/knowledge-rag",
+      "summary": "Local RAG server for Claude Code, Cursor and other MCP clients: hybrid BM25 + vector search with cross-encoder reranking on by default, 13 MCP tools, 33 file types including code, re-indexing on file changes. One Python process with embedded ChromaDB and FastEmbed ONNX: no Docker, database server or API key; offline after the first model download.",
+      "stars": 320,
+      "language": "Python",
+      "topics": [
+        "antigravity",
+        "bm25",
+        "chromadb",
+        "claude-code",
+        "codex",
+        "cross-encoder",
+        "cursor",
+        "fastembed",
+        "hybrid-search",
+        "knowledge-base",
+        "local-ai",
+        "local-first",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "rag",
+        "reranking",
+        "retrieval-augmented-generation",
+        "semantic-search",
+        "vector-search"
+      ],
+      "readme_excerpt": "<img\nsrc=\"\nalt=\"knowledge-rag banner: local hybrid RAG for MCP. Documents flow through ingestion (parse, chunk, embed, index), hybrid search (FTS5, BM25, semantic), cross-encoder reranking, and on to the LLM.\"\nwidth=\"100%\"\n/>\nknowledge-rag: local RAG server for Claude Code, Cursor and other MCP clients\nknowledge-rag is a local retrieval-augmented generation (RAG) server for the Model Context Protocol (MCP). It indexes the documents and code on your machine and gives Claude Code, Cursor, VS Code and other MCP clients 13 tools to search them, using hybrid search (BM25 keywords plus vector similarity) with cross-encoder reranking on by default. Everything runs in one Python process with embedded ChromaDB and FastEmbed ONNX models: no Docker, no database server, no API key. Indexing and search work offline once the models are cached.\n11.1 ms median uncached hybrid query on CPU, 6.1 ms on CUDA: 36 queries over 149 chunks on one Windows host, reranker off (audit)\n0.03 ms median for a repeated query served from the cache, same workload (audit)\n75,016 chunks from 5,889 documents: full rebuild completed in a production reproduction (v4.8.3)\n2,251 tests passed on Linux × Python 3.13 (37 plat"
+    },
+    {
+      "name": "SoloCalm/MiniLoRA",
+      "url": "https://github.com/SoloCalm/MiniLoRA",
+      "summary": "Qwen2.5-0.5B 医疗 LoRA 微调学习项目 / LLM fine-tuning tutorial",
+      "stars": 82,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Qwen2.5-0.5B Medical LoRA Fine-Tuning Tutorial\nA hands-on learning project for LLM fine-tuning. 7 modules covering the full pipeline: data processing, SFT training, inference comparison, and ablation experiments.\nFor people with Python and PyTorch experience who want to learn LoRA fine-tuning by doing.\n中文版 README\nWhat This Project Does\nFine-tunes Qwen2.5-0.5B-Instruct (498M parameters) with LoRA SFT on 640 Chinese medical Q&A samples, then compares base vs. fine-tuned model outputs.\n7 Modules\nModule File What You Learn\n1. Data Preparation scripts/my prepare data.py jsonl I/O, data cleaning, use original train/valid/test split\n2. SFT Preprocessing scripts/my train lora.py Messages format, tokenization, assistant-only loss mask (-100)\n3. LoRA Config scripts/my train lora.py LoRA theory, get peft model, target modules\n4. Training scripts/my train lora.py TrainingArguments, Trainer, gradient accumulation, bf16\n5. Inference Comparison scripts/my infer compare.py PeftModel loading, sampling generation, VRAM management\n6. Batch Evaluation scripts/my eval lora.py Batch inference, saving results to jsonl\n7. Ablation Experiments Same script as Module 4 Comparing different ranks and data size"
+    },
+    {
+      "name": "ZeroLu/awesome-seedance-2.5",
+      "url": "https://github.com/ZeroLu/awesome-seedance-2.5",
+      "summary": "🚀 An awesome list of curated Seedance 2.5 prompts and examples. Your go-to resource for mastering prompt engineering and exploring the creative potential of Seedance 2.5 AI video model.",
+      "stars": 160,
+      "language": "Shell",
+      "topics": [
+        "prompt-engineering",
+        "seedance-2-5",
+        "seedance-2-5-api",
+        "seedance-2-5-prompt"
+      ],
+      "readme_excerpt": "Last updated on 2026-12-28 04:21:21\n🚀 Awesome Seedance 2.5\nEnglish 简体中文\nA curated collection of the best Seedance 2.5 prompts, video generation techniques, and resources for advanced Seedance AI experiments.\nThis repository focuses on high-fidelity Seedance 2.0 prompts sourced from X (Twitter), WeChat, and top prompt engineers. Whether you are looking for cinematic transitions, character consistency, or complex motion sequences, you will find the most effective inputs here to unlock the full potential of Seedance AI.\nTable of Contents\n1. Cinematic Film Styles\n2. Advertising & Commercial Branding\n3. UGC Style\n4. Anime & Animation Styles\n5. Short-form Drama & Web Series\n6. Social Media & Viral Memes\n7. Visual Effects & Experimental Styles\n1. Cinematic Film Styles\nTear-Filled Gunpoint Confrontation\nResult Video\nSource\n@BubbleBrain · X Post · Thread Reader\nPrompt (Original English)\nMedieval Shame Walk\nResult Video\nSource\n@techhalla · X Post · Thread Reader\nPrompt (Original English)\n1970s Mediterranean Archival Walk\nResult Video\nSource\n@hey am cherry · X Post · Thread Reader\nPrompt (Original English)\nOne Life in My Day Hip-Hop Video\nResult Video\nSource\n@AIwithkhan · X Post · Thread Read"
+    },
+    {
+      "name": "lux-db/lux",
+      "url": "https://github.com/lux-db/lux",
+      "summary": "A Redis-compatable key-value store. Up to 10x faster. Native vector support.",
+      "stars": 289,
+      "language": "Rust",
+      "topics": [
+        "database",
+        "dragonflydb",
+        "embeddings",
+        "lux",
+        "postgres",
+        "redis",
+        "rust",
+        "supabase",
+        "vector"
+      ],
+      "readme_excerpt": "Lux\nA database that works the way your app does.\nThe Application Database: one engine for tables, cache, vectors, realtime, queues, time series,\nand auth, instead of six services glued together. Written in Rust. MIT licensed forever.\n&middot;\n<a href=\"\nWhat is Lux?\nLux is a database engine for modern application state. A real app is not just rows in a primary database: it is users and sessions, cache, live UI state, semantic search, jobs, metrics, queues, durable records, and low-latency commands. Lux puts those primitives in one runtime so they can share the same operational model, connection surface, durability layer, and SDK.\nThe engine speaks RESP, so supported Redis clients can connect directly. That compatibility is intentional: Lux should be easy to adopt for cache, queues, BullMQ, pub/sub, and command-oriented workloads. But Lux is not only a cache. It also includes typed relational tables, native vector search, time series, realtime key subscriptions, streams, snapshots, WAL recovery, tiered storage, and optional app auth.\nUse Lux when you want one database process to cover the hot path of your application backend instead of stitching together Redis, Postgres, Pinecone, Ka"
+    },
+    {
+      "name": "phoenix-zhou/chatglm6b-social-media-ie",
+      "url": "https://github.com/phoenix-zhou/chatglm6b-social-media-ie",
+      "summary": "This project leverages the ChatGLM-6B Large Language Model (LLM), combined with LoRA and P-Tuning fine-tuning techniques, to implement text classification and Information Extraction (IE) specifically for the new media industry.",
+      "stars": 81,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "🚀 ChatGLM-6B Social Media Text Classification & IE System\nThis project leverages the ChatGLM-6B Large Language Model (LLM), combined with LoRA and P-Tuning fine-tuning techniques, to implement text classification and Information Extraction (IE) specifically for the new media industry.\nThe goal is to address the challenges of processing unstructured text in new media scenarios. By utilizing Prompt Learning, the model is fine-tuned to accurately execute SPO (Subject-Predicate-Object) triple extraction and text classification tasks.\n🌟 Project Overview\nIn practical applications, text classification and information extraction are widely used. This project harnesses ChatGLM-6B's powerful semantic understanding capabilities and fine-tunes it on domain-specific data to achieve the following:\nText Classification: Tasks such as comment sentiment analysis and topic classification (e.g., categorizing text into \"Fruits,\" \"Tablets,\" etc.).\nInformation Extraction (IE): Extracting entity relationships from unstructured text and outputting them as standard JSON-formatted triples (SPO).\n🛠️ Technology Stack & Environment\nHardware Requirements\nGPU: NVIDIA A800 (80GB)\nCPU: 8 Cores\nMemory: 48GB\nSoftware"
+    },
+    {
+      "name": "NextWeb4/tips-prompt-manager",
+      "url": "https://github.com/NextWeb4/tips-prompt-manager",
+      "summary": "Offline prompt engineering manager for Windows",
+      "stars": 148,
+      "language": "Python",
+      "topics": [
+        "desktop-app",
+        "local-first",
+        "offline",
+        "prompt-engineering",
+        "prompt-manager",
+        "python",
+        "sqlite",
+        "tkinter",
+        "windows"
+      ],
+      "readme_excerpt": "TIPS Prompt Manager\nAn offline Windows prompt library for organizing, searching, editing, and copying prompts with local Tkinter and SQLite storage.\nFeatures\nCreates, edits, and deletes prompts stored in a local SQLite database.\nAdds, renames, and deletes custom categories, with category-based filtering.\nSearches prompt titles and bodies and highlights matching text.\nCopies the current prompt body to the clipboard.\nProtects application entry with a local password and skips repeated verification during the same Windows boot session.\nSwitches between Chinese and English and saves the preference locally.\nRuns without a browser, user account, server, or network connection.\nRequirements and Compatibility\nOperating system: the Tkinter desktop UI, .pyw /batch launchers, PowerShell smoke test, and PyInstaller release target Windows.\nPython: pyproject.toml requires Python 3.10 or newer. requirements.txt confirms that runtime code uses only the Python standard library.\nWrite access: the program directory must permit creation and update of prompts.db , config.json , .auth session.json , and settings.json .\nBuild tooling: PyInstaller 6.20.0 is pinned in requirements-dev.txt and is needed only"
+    },
+    {
+      "name": "pinecone-io/pinecone-ts-client",
+      "url": "https://github.com/pinecone-io/pinecone-ts-client",
+      "summary": "The official TypeScript/Node client for the Pinecone vector database",
+      "stars": 278,
+      "language": "TypeScript",
+      "topics": [
+        "llm",
+        "pinecone",
+        "semantic-search",
+        "similarity-search",
+        "vector-database"
+      ],
+      "readme_excerpt": "The official Pinecone TypeScript SDK for building full-text and vector search applications.\nUse Pinecone to store, search, and manage documents and high-dimensional vectors. Search document text directly with full-text queries, or use embeddings for semantic search, recommendation systems, and RAG (Retrieval-Augmented Generation).\nFeatures\nDocument & Full-Text Search : Store documents, search text across multiple fields, and use query-string scoring with filtering and field selection\nDocument Operations : Upsert, fetch, update, and delete documents within namespaces\nVector Operations : Store, query, and manage high-dimensional vectors with metadata filtering\nIndex Management : Create serverless indexes and manage existing pod-based indexes\nIntegrated Embedding : Have Pinecone embed document text with hosted models, so you can search by meaning without managing vectors\nInference : Hosted embedding and reranking models through pc.inference\nPinecone Assistant : AI assistants powered by vector database capabilities\nType Safety : Full TypeScript support with generic type parameters for metadata\nTable of Contents\nDocumentation\nPrerequisites\nInstallation\nProductionizing\nQuickstart\nFull-te"
+    },
+    {
+      "name": "FrontiersMindAI/decisionformer",
+      "url": "https://github.com/FrontiersMindAI/decisionformer",
+      "summary": "Transformers for decision models: fine-tune, load and serve calibrated decsion-model on any Hugging Face model.",
+      "stars": 79,
+      "language": "Python",
+      "topics": [
+        "decision-model",
+        "decision-models",
+        "decoder",
+        "deep-learning",
+        "encoder",
+        "glm",
+        "jev-model",
+        "llm",
+        "machine-learning",
+        "pytorch",
+        "qwen"
+      ],
+      "readme_excerpt": "DecisionFormer\nThe simplest way to fine-tune and serve decision models on any Hugging Face model. Give it a state and typed\nquestions ; it returns a calibrated probability for every option in a single forward pass, with no text\ngeneration. Three lines to decide, one command to train, one command to serve.\nInstallation\nPython 3.10 or newer, with PyTorch 2.6+ and transformers 5.20+.\nThe latest code, or a development install:\nOptional extras, combined as pip install \"decisionformer[serve,qlora]\" :\nextra adds\nserve the /v1/systemone API server (FastAPI, uvicorn)\nqlora bitsandbytes, for QLoRA\nvllm vLLM, for the vLLM serving backend; Decision 3.0 models need its nightly build (see Serve as an API)\nfla fast Gated DeltaNet kernels for Qwen3.5 backbones\ndata datasets, for Hub datasets ( hf: inputs) and the example converters\nQuick start\nInference in Python\nchoice picks one of the criteria , noul answers yes/no with the probability of yes, and score picks one of\n2 to 10 ordered levels; every question needs a type . confidence is not the top probability: it is 1 minus the\nnormalized entropy of the probabilities, from 0 (all options equally likely) to 1 (certain), so a 0.51/0.49 choice\nhas a c"
+    },
+    {
+      "name": "Onenightcarnival/agent-engineering-philosophy",
+      "url": "https://github.com/Onenightcarnival/agent-engineering-philosophy",
+      "summary": "An engineering philosophy that treats the agent as a worker: the system prompt is a JD, skills are certifications, model tiers are degrees, memory is a career record, the sandbox is a work computer. Bilingual, 中文/English.",
+      "stars": 136,
+      "language": "Shell",
+      "topics": [
+        "agent",
+        "ai-engineering",
+        "llm"
+      ],
+      "readme_excerpt": "Agent 工程哲学\nEnglish 简体中文\n《大模型应用工程哲学》的续作——二部曲的第二部。\n第一本书从模型出发：模型是一个会出错的概率组件，工程要处理的是建在它之上的应用。这本书换了一个出发点：agent 这个自主角色——有岗位、有技能、有履历、有自己的工作环境。工程对象从\"用模型搭应用\"，转向\"设计 agent 本身\"。这是比模型高一层的抽象，不是同一层的更深一刀。\n核心视角：把 agent 当打工人看。\n系统提示词，其实是 JD ：岗位职责、权限边界、什么该做什么不该碰。\nskill，是简历上的技能条目；要跨 agent、跨环境复用，就得像 证书 一样可验证。\n基础模型，像候选人的 学历 ：Opus 是博士，Haiku 是刚毕业的本科生，岗位和学历要匹配。\n长期记忆，是 职业履历 ：做过什么、踩过什么坑，跳槽也能带走。\n带持久化卷的沙箱，是打工人的 工作电脑 ：环境稳定，今天的工作才能接到明天。\n这套人力资源视角会把 agent 工程里的许多问题重新排一遍。和第一本一样，这本书先讲\"怎么想\"，再谈\"怎么做\"。它不是 agent 框架手册，也不是 multi-agent 编排速查表。它只回答一个问题：当 agent 进入软件系统的核心位置，工程该怎么做。\n与第一本书的关系\n《大模型应用工程哲学》 讲的是怎么和一个不靠谱的 函数 相处；这一本讲怎么和一个不靠谱的 同事 相处。\n两本各自完整，可以独立阅读。但这一本站在前一本的肩膀上。凡是能在模型层讲清的，不确定性、声明式提示、类型契约、skill 可移植性，本书引用前一本，不重讲。\n完整目录\n写作进行中。章节按\"打工人\"这套抽象展开：先找到 agent 这个稳定抽象，再顺着它的一生往下写——候选人从哪里来、岗位怎么定、skill 怎么补、环境和履历怎么留、表现怎么验、什么时候该转岗或下线。最后从个体走到团队，讨论一群 agent 如何协作，哪些人类组织里的问题不能带进来。\n序章：为什么写第二本书\n抽象升了一层：从模型到 agent 这个自主角色。序章交代这本书和第一本的边界。\n概述\n不是又一本 agent 框架指南\n个人立场声明\n第一章：寻找一个稳定的抽象\nagent 工程的第一个问题不是\"怎么搭\"，是\"agent 到底是什么\"。第一章从\"会用工具的动物\"写到一个更稳的看法，停在抽象成形的地方。\n概述\n没有稳定的抽象，框架都是假的\n会用工具的动物\nskill 让整张图归位\n第二章：模型不是员工\nagent 的一生有个起点早于它自己。模型训练公司交付的不是员工，是候选人：预训练是通识教育，后训练是职业教育，模型分级是学历——而学历不说明岗位胜任。\n概述\nagent 出生以前\n预训练是通识教育\n后训练是职业教育\n学历不是岗位胜任\n第三章：岗位先于候选人\n正确的顺序是先定义岗位，再选候选人。系统提示词不是咒语"
+    },
+    {
+      "name": "AI-Northstar-Tech/vector-io",
+      "url": "https://github.com/AI-Northstar-Tech/vector-io",
+      "summary": "Comprehensive Vector Data Tooling. The universal interface for all vector database, datasets and RAG platforms. Easily export, import, backup, re-embed (using any model) or access your vector data from any vector databases or repository.",
+      "stars": 272,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "chromadb",
+        "data-backup",
+        "data-exploration-and-preprocessing",
+        "data-export",
+        "data-import",
+        "datastax",
+        "huggingface",
+        "huggingface-datasets",
+        "kdb",
+        "lancedb",
+        "milvus",
+        "parquet",
+        "pinecone",
+        "qdrant",
+        "turbopuffer",
+        "vector-database",
+        "vector-search-engine",
+        "visualization",
+        "zilliz"
+      ],
+      "readme_excerpt": "<a href=\"\nThis library uses a universal format for vector datasets to easily export and import data from all vector databases.\nRequest support for a VectorDB by voting/commenting on this poll\nSee the Contributing section to add support for your favorite vector database.\nSupported Vector Databases\nFully Supported\nVector Database Import Export\nPinecone ✅ ✅\nQdrant ✅ ✅\nMilvus ✅ ✅\nGCP Vertex AI Vector Search ✅ ✅\nKDB.AI ✅ ✅\nLanceDB ✅ ✅\nDataStax Astra DB ✅ ✅\nChroma ✅ ✅\nTurbopuffer ✅ ✅\nPartial\nVector Database Import Export\nIn Progress\nVector Database Import Export\nAzure AI Search ❌ ❌\nWeaviate ❌ ❌\nMongoDB Atlas ❌ ❌\nOpenSearch ❌ ❌\nApache Cassandra ❌ ❌\ntxtai ❌ ❌\npgvector ❌ ❌\nSQLite-VSS ❌ ❌\nNot Supported\nVector Database Import Export\nVespa ❌ ❌\nMarqo ❌ ❌\nElasticsearch ❌ ❌\nRedis Search ❌ ❌\nClickHouse ❌ ❌\nUSearch ❌ ❌\nRockset ❌ ❌\nEpsilla ❌ ❌\nActiveloop Deep Lake ❌ ❌\nApertureDB ❌ ❌\nCrateDB ❌ ❌\nMeilisearch ❌ ❌\nMyScale ❌ ❌\nNeo4j ❌ ❌\nNuclia DB ❌ ❌\nOramaSearch ❌ ❌\nTypesense ❌ ❌\nAnari AI ❌ ❌\nVald ❌ ❌\nApache Solr ❌ ❌\nInstallation\nUsing pip\nFrom source\nUniversal Vector Dataset Format (VDF) specification\n1. VDF META.json: It is a json file with the following schema VDFMeta defined in src/vdf io/meta types."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "github-20260910-preset-io-promptimize",
+  "title": "preset-io/promptimize: Promptimize 是 Python 编写的提示词工程评测与测试工具包，借鉴 TDD 思路，支持将提示词用例定义为代",
+  "source": "github-trending",
+  "source_url": "https://github.com/preset-io/promptimize",
+  "collected_at": "2026-09-10T00:00:00Z",
+  "summary": "Promptimize 是 Python 编写的提示词工程评测与测试工具包，借鉴 TDD 思路，支持将提示词用例定义为代码、动态生成变体、跨模型与参数批量执行并排名，输出性能报告。",
+  "analysis": {
+    "tech_highlights": [
+      "以代码定义 prompt cases 并绑定评估函数，引入 TDD 式提示词测试流程",
+      "动态生成提示词变体，跨引擎/模型/温度等超参数执行并排名对比",
+      "增量重评估机制，仅重跑变更部分以减少 API 调用",
+      "支持人工介入检查失败用例并覆盖误判"
+    ],
+    "relevance_score": 7,
+    "reason": "为提示词工程提供结构化、可复现的评测与超参数对比框架，对 LLM 应用开发者有直接帮助；但属于工具层封装，未涉及底层模型或评测方法创新，且项目活跃度与生态成熟度无法从给定信息确认。",
+    "risks": []
+  },
+  "tags": [
+    "prompt-engineering",
+    "llm-evaluation",
+    "testing",
+    "python",
+    "llmops"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

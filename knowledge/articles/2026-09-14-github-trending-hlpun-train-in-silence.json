@@ -1,0 +1,31 @@
+{
+  "id": "github-20260914-hlpun-train-in-silence",
+  "title": "hlpun/Train-in-Silence: 面向 LLM 微调的任务感知 MCP 服务器，按训练任务估算显存与算力，跨多家云厂商比价推荐 GPU。",
+  "source": "github-trending",
+  "source_url": "https://github.com/hlpun/Train-in-Silence",
+  "collected_at": "2026-09-14T00:00:00Z",
+  "summary": "面向 LLM 微调的任务感知 MCP 服务器，按训练任务估算显存与算力，跨多家云厂商比价推荐 GPU。",
+  "analysis": {
+    "tech_highlights": [
+      "以 MCP 服务器形式接入 Claude Code，可用自然语言触发硬件推荐",
+      "根据训练任务估算所需 VRAM/FLOPs，而非单纯罗列 GPU 价格",
+      "同时提供 CLI 与 MCP 两种使用方式，覆盖 10+ 云厂商比价"
+    ],
+    "relevance_score": 6,
+    "reason": "解决微调选卡与比价的真实痛点，MCP 集成方式新颖；但核心价值依赖实时价格数据与估算准确性，README 未提供可验证的基准或实测结果，属值得了解、短期价值有限。",
+    "risks": []
+  },
+  "tags": [
+    "mcp",
+    "llm-fine-tuning",
+    "gpu-pricing",
+    "cost-optimization",
+    "vram-estimation",
+    "python"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

@@ -99,6 +99,94 @@
         "python",
         "react"
       ]
+    },
+    {
+      "name": "Shrikant922/training-data-bot",
+      "url": "https://github.com/Shrikant922/training-data-bot",
+      "summary": "The Autonomous Pipeline from Raw Documents to Production LLM Fine-Tuning Datasets",
+      "stars": 132,
+      "language": "Python",
+      "topics": []
+    },
+    {
+      "name": "agenticloops-ai/agentic-ai-engineering",
+      "url": "https://github.com/agenticloops-ai/agentic-ai-engineering",
+      "summary": "Hands-on tutorials for building AI agents from scratch. Learn LLM APIs, prompt engineering, tool calling, and the agent loop through practical examples.",
+      "stars": 417,
+      "language": "Python",
+      "topics": [
+        "agentic",
+        "agentic-ai",
+        "agentic-loop",
+        "agentic-patterns",
+        "agentic-rag",
+        "agentic-workflow",
+        "ai-agent-frameworks",
+        "ai-agent-tools",
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "context-engineering",
+        "llm",
+        "loop-engineering",
+        "openai-api",
+        "prompt-engineering"
+      ],
+      "readme_excerpt": "English\nDeutsch\nEspañol\nfrançais\n日本語\n한국어\nPortuguês\n中文\nAgentic AI Engineering\nBuilding AI agents is engineering, not magic. Stop reading about agents. Start building them.\nThis is the repo for engineers who want to understand what's behind popular agents like Claude Code , Claude Cowork , Codex , and GitHub Copilot — and how to build one yourself.\n🔁 The whole path — from your first LLM call to a production eval harness\n🧱 No fancy frameworks — just an LLM API, some tools, and a loop\n🌱 No prior AI/ML experience required — Python basics and curiosity are enough\n💡 Build one this weekend. You'll understand agents better than reading 100 blog posts.\nIf you find this useful, a ⭐️ star helps us know we're on the right track. Join the 💬 discussion or report an 🐛 issue — your input directly shapes what we build next.\n🎯 Why this repo?\n📦 First principles, no black boxes. You build the agent loop, the tool executor, the memory layer, the eval harness from scratch — before we introduce a single framework. Learn what each abstraction is hiding before you let one hide it for you.\n⚡ Runnable in one command. uv run --directory python .py . No conda dance. No Jupyter kernel hunt.\n🔬 We take production"
+    },
+    {
+      "name": "ananthanarayanan431/llm-engineering-course",
+      "url": "https://github.com/ananthanarayanan431/llm-engineering-course",
+      "summary": "Step-by-step LLM engineering course: prompting → RAG → agents (LangGraph, MCP) → evals → fine-tuning → deployment. Runnable projects with LangChain, OpenAI, Claude, Gemini & Ollama.",
+      "stars": 129,
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "ai-engineering",
+        "fine-tuning",
+        "langchain",
+        "langgraph",
+        "llama-index",
+        "llamaindex",
+        "llm",
+        "llm-evaluation",
+        "mcp",
+        "python",
+        "rag"
+      ],
+      "readme_excerpt": "LLM Engineering Course\nA hands-on, step-by-step course for building LLM applications: from your first prompt to RAG, agents, MCP, evaluation, fine-tuning and a deployed capstone. Every project is runnable code with OpenAI, Claude, Gemini or free local models, using LangChain, LangGraph, LlamaIndex, CrewAI and more.\nWork through the stages in number order . Each stage folder has its own README with learning goals, the project order, a \"ready to move on\" checklist and a mini-project.\nQuick start\nThe repo uses uv to manage Python and packages. One command sets up everything; you don't need to install Python yourself.\n1. Install uv (once)\n2. Clone and install\n3. Add your API keys in one place\nEvery project reads its keys from this root .env file through its constant.py , so you never have to paste keys into the code. .env is git-ignored. Never commit real keys.\n4. Run a project from inside its folder\nTwo kinds of project\nLabel in the stage READMEs What it means How to run\nroot Original projects (LangChain 0.3). They share the root environment. uv sync once at the repo root, then uv run … inside the folder\nown New projects (LangChain 1.x / LangGraph). Each has its own pyproject.toml and"
+    },
+    {
+      "name": "langgptai/awesome-doubao-prompts",
+      "url": "https://github.com/langgptai/awesome-doubao-prompts",
+      "summary": "🚀 最全面的豆包AI提示词库 | DoubaoAI Prompts Collection | 字节跳动豆包提示词 | AI Prompt Engineering",
+      "stars": 390,
+      "language": "unknown",
+      "topics": [
+        "doubao",
+        "doubao-prompt",
+        "doubaoai",
+        "prompt"
+      ],
+      "readme_excerpt": "Awesome Doubao Prompts 精选豆包AI提示词大全\n🚀 豆包AI提示词库 DoubaoAI Prompts Collection 字节跳动豆包提示词 AI Prompt Engineering\n关键词 : 豆包提示词, DoubaoAI, 字节跳动AI, AI写作, 智能对话, 提示工程, ChatGPT替代, 中文AI助手, 人工智能提示词\n📖 项目简介\n本项目致力于收集、整理和分享高质量的豆包 AI 提示词，涵盖写作、编程、分析、创意等多个领域。通过这些精心设计的提示词，用户可以更有效地与豆包 AI 进行交互，获得更好的结果。\n🆕 2026 豆包模型动态\n更新于 2026-11。本仓库的提示词面向豆包对话与创作场景，以下是写提示词前值得知道的模型变化。\n豆包大模型 2.1（Doubao-Seed-2.1） ：2026 年 6 月 23 日火山引擎夏季 FORCE 大会发布，分 Pro / Turbo 两档（新华社《经济参考报》），API 在火山方舟同步上线；同时推出面向编程与 Agent 的 Doubao-Seed-Evolving ——同一个模型 ID 持续更新权重、不提供固定快照，需要可复现结果时请改用带日期的 2.1 模型 ID。9 月又推出「0915」新版，加强多模态编程与百万上下文 Agent（火山引擎开发者社区）。截至 2026-11 尚无 Seed 2.2 的官方发布。\n豆包大模型 2.0（Doubao-Seed-2.0） ：2026 年 2 月 14 日发布，距上一代整整 21 个月的跨代升级，分 Pro / Lite / Mini / Code 四档。Pro 在 IMO、CMO、ICPC 测试中均达金牌水平；多模态理解（高精度文字提取、图表、空间与运动理解、长视频）与企业级 Agent 能力（技能理解、Function Call、工具调用）大幅增强，token 效率显著提升。参考：量子位 · 央广网\nSeedance 2.0 （视频生成）与 Seedream 5.0 Lite （图像生成）：同期发布，豆包 App 内的「生图 / 生视频」均由二者驱动，本仓库 生图提示词 部分可直接套用。参考：极客公园\n写提示词的变化 ：2.0 系列推理更强，复杂任务可少写「分步骤」脚手架、多给目标与约束；Agent 类任务建议明确工具与输出格式。结构化模板见 LangGPT。\n相关：awesome-deepseek-prompts · awesome-qwen-prompts · awesome-chatgpt-zh\n🚀 快速开始\n如何使用提示词\n1. 浏览下方的提示词分类\n2. 找到适合你需求的提示词\n3. 复制提示词到豆包对话框\n4. 根据需要调整具体参数\n5. 开始与豆包对话\n📋 结构化提示词模板\n生图提示词\n人像摄影\n模型：即"
+    },
+    {
+      "name": "JuliusBrussee/cavegemma",
+      "url": "https://github.com/JuliusBrussee/cavegemma",
+      "summary": "LoRA fine-tune Gemma 4 31B to speak caveman-mode natively. Style: github.com/JuliusBrussee/caveman",
+      "stars": 127,
+      "language": "Python",
+      "topics": [
+        "caveman",
+        "fine-tuning",
+        "gemma",
+        "llm",
+        "lora",
+        "qlora",
+        "style-transfer",
+        "unsloth"
+      ],
+      "readme_excerpt": "cavegemma\nwhy use many token when few do trick — now baked in weights\nThe number •\nSee it •\nQuick start •\nEval •\nWhere it loses •\nReproduce\nGemma 4 31B, fine-tuned until it speaks caveman natively. No skill file. No system prompt. No /caveman toggle. You ask a question, it answers in about a quarter fewer tokens than the verbose reference answers, and the code blocks come back byte-exact.\nBrain big. Mouth small.\nThe number\n27% fewer output tokens than the verbose reference answers, across 193 held-out pairs. This is measured against those reference answers, not against base Gemma. Meaning preserved at 0.91–0.98 cosine. Code fences reproduced byte-exact 96–100% of the time.\nThat's the honest weighted average, and it hides a wide spread:\nChat and Q&A land hard. Long debug and refactor walkthroughs barely move, because the training filter accepted any rewrite up to 1.0× the source length and the model happily learned to sit near that ceiling. It's a filter bug, not a model limit, and it's fixable in one line.\nFidelity held while all that came off:\nGate Model Notes\ncode fence byte-exact 0.963 – 1.000 129 of 193 holdout rows carry fenced code\nsemantic similarity 0.91 – 0.98 MiniLM cosin"
     }
   ]
 }

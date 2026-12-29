@@ -1,0 +1,180 @@
+{
+  "source": "github",
+  "collected_at": "2026-10-17T00:00:00Z",
+  "items": [
+    {
+      "name": "Rana718/FyroDB",
+      "url": "https://github.com/Rana718/FyroDB",
+      "summary": "Blazing fast Redis-compatible in-memory KV store and PostgreSQL caching proxy written in Rust. Sub-microsecond query cache, vector search, and drop-in Redis replacement.",
+      "stars": 231,
+      "language": "Rust",
+      "topics": [
+        "cache",
+        "database",
+        "in-memory-database",
+        "kv-store",
+        "postgresql",
+        "redis",
+        "rust",
+        "vector-database"
+      ],
+      "readme_excerpt": "⚡ FyroDB\nUltra-high throughput, sub-millisecond in-memory multi-model database & query acceleration cache built in Rust.\nRedis®-compatible (RESP2 &amp; RESP3) &bull; Native Vector Search (HNSW) &bull; Native JSON &bull; PostgreSQL Cache Proxy &bull; Thread-per-core\n📖 Table of Contents\nOverview\nKey Features\nQuick Start with Docker\nQuick Start from Source\nConnecting with Existing Redis Clients\nSupported Data Structures & Commands\nPostgreSQL DB-Cache Proxy Mode\nPerformance & Benchmarks\nConfiguration Reference\nDocumentation & Community\nLicense\n🌟 Overview\nFyroDB is a high-performance in-memory database and caching layer built in Rust. It speaks the Redis® RESP2 and RESP3 wire protocols and works with existing Redis clients for the supported command set while offering multi-threaded concurrency and multi-model data structures.\nUnlike traditional single-threaded architectures, FyroDB uses a thread-per-core model with sharded lock-free hash tables ( customhash ), optimistic zero-copy seqlock reads ( SmallStr ), and epoch-based memory reclamation (EBR).\nIn addition to standard Key-Value operations, FyroDB natively integrates:\nVector Similarity Search : High-performance HNSW indexing with co"
+    },
+    {
+      "name": "sinanuozdemir/oreilly-llm-rl-alignment",
+      "url": "https://github.com/sinanuozdemir/oreilly-llm-rl-alignment",
+      "summary": "This training offers an intensive exploration into the frontier of reinforcement learning techniques with large language models (LLMs). We will explore advanced topics such as Reinforcement Learning with Human Feedback (RLHF), Reinforcement Learning from AI Feedback (RLAIF), Reasoning LLMs, and demonstrate practical applications such as fine-tuning",
+      "stars": 72,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "agents",
+        "ai",
+        "deepseek",
+        "dpo",
+        "grpo",
+        "llama",
+        "ppo",
+        "qwen",
+        "reinforcement-learning",
+        "reward-modeling",
+        "rloo"
+      ],
+      "readme_excerpt": "Alignment and Reinforcement Learning with Large Language Models (LLMs)\nThis repository contains Jupyter notebooks for:\n1. \"Aligning Large Language Models\" Live Session\n2. \"Reinforcement Learning with Large Language Models\" Live Lesson\n3. [Reinforcement Learning for LLM Alignment and Reasoning\n]( Video Course\nby Sinan Ozdemir. Published by Pearson, the course covers effective best practices and industry case studies in using Large Language Models (LLMs).\nAligning Large Language Models\nIn-depth exploration of various alignment techniques with hands-on case studies, such as Constitutional AI\nComprehensive coverage of evaluating alignment, offering specific tools and metrics for continuous assessment and adaptation of LLM alignment strategies\nA focus on ethical considerations and future directions, ensuring participants not only understand the current landscape but are also prepared for emerging trends and challenges in LLM alignment\nThis class is an intensive exploration into the alignment of Large Language Models (LLMs), a vital topic in modern AI development. Through a combination of theoretical insights and hands-on practice, participants will be exposed to various alignment techni"
+    },
+    {
+      "name": "5zjk5/prompt-engineering",
+      "url": "https://github.com/5zjk5/prompt-engineering",
+      "summary": "prompt 工程项目案例",
+      "stars": 129,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "📚 仓库介绍\n此仓库为大模型应用开发案例仓库，主要涵盖 prompt 工程、大模型应用、RAG 检索增强、Agent 智能体等多个技术方向的实践案例。文件夹名按照应用分类进行命名，可作为学习和项目开发的参考。\n早期有些是使用了 LangChain 框架，主要是 v0.1 版本，主要模块代码再 langchain-v0.1 目录下。在 2025.10.20 开始，LangChain 框架更新到 v1.0 版本，是官方一个全新比较的稳定的版本，主要模块代码在 langchain-langgraph-V1.0 目录下。包含 agent，rag，中间件，模型调用，上下文工程，结构化输出，工作流，图等。\n🌟 推荐项目\n深度搜索(DeepResearch)\n路径 : Agent/deep search-dev/\n技术 : FastAPI + Playwright + GLM-4.5-flash + 搜索工具\n功能 : 基于大模型的深度搜索引擎，支持多轮迭代搜索、智能内容爬取、深度分析总结。能够对用户提出的复杂主题进行全方位信息收集和分析，生成专业的研究报告。适用于市场调研、竞品分析、学术研究等场景。\nPrompt 自动优化\n路径 : Prompt/prompt自动优化/\n技术 : 智谱 GLM-4-airx 模型\n功能 : 自动化优化用户输入的 prompt，提升大模型回答质量和准确率。主要针对有正确标签的提示词优化，通过多轮迭代优化，显著提高 prompt 的有效性。\n工具检索\n路径 : Rag/tool retrieval/\n技术 : RAG（稠密，稀疏，关键词，混合） + Fastapi + Chroma 数据库 + 假设性问题\n功能 : 一套完整服务，包含服务接口，数据库，检索方法，工具假设性问题生成。用户输入问题后，通过检索假设性问题库，检索工具库，合并排序去重，得到最相关的工具，最终召回率 94%。\n深度研究(DeepResearch-langgraph)\n路径 : langchain-langgraph-V1.0/案例/Deep Research/\n技术 : langgraph-V1.0\n功能 : 官方开源，详细介绍看官方介绍就可以，这里拿过来作为学习 langgraph，改了些东西进行了适配 langgraph-v1.0，langchang-v1.0 版本，加了自定义日志，适配了某些参数更新问题，把所有子图都模块化，注释都改成中文了，使用自定义 langchian 兼容 openai 的模型，可以 debug 调试，不依赖 langsmith 可视化。\nChat Agent Langgraph\n路径 : Agent/chat agent langgraph/\n技术 : 前端对话界面 + 后端fastapi + sqlite + langgraph-v1."
+    },
+    {
+      "name": "wmaslonek/guardian-db",
+      "url": "https://github.com/wmaslonek/guardian-db",
+      "summary": "GuardianDB: High-performance, local-first decentralized database that stores and processes data, built on Rust and Iroh",
+      "stars": 227,
+      "language": "Rust",
+      "topics": [
+        "blobs",
+        "crdt",
+        "database",
+        "decentralization",
+        "distributed",
+        "edge",
+        "edge-ai",
+        "edge-computing",
+        "iroh",
+        "odm",
+        "orm",
+        "p2p",
+        "p2p-database",
+        "peer-to-peer",
+        "quic",
+        "rag",
+        "typeorm",
+        "vector",
+        "vector-search",
+        "web3"
+      ],
+      "readme_excerpt": "GuardianDB 0.20.26 · The Odyssey Release · One Year Anniversary. One Year of Innovation · 2026\nStore your data. Run your logic. Right where it lives. A database that stores and processes data.\nHigh-performance, local-first decentralized database built on Rust and Iroh\nGuardianDB is a decentralized, local-first database for apps that need peer-to-peer\nsynchronization, offline-first operation, and high performance. Every node keeps a full\nlocal replica: reads and writes are local (no server round-trip), and changes converge\nacross peers automatically over Iroh. And it doesn't stop\nat storage, it runs your business logic on the network too.\nAt a glance\nLocal-first & P2P: every node holds a full replica; reads and writes are local, changes sync automatically over Iroh. No server.\nThree store types: key-value, document, and append-only event log (LWW CRDT + causal DAG).\nPostgreSQL-compatible SQL: the real Postgres wire protocol: psql, TypeORM, node-postgres and DBeaver connect unchanged.\nSupabase-compatible gateway: a Kong-shaped HTTP layer over the SQL engine, REST, Auth (JWT), GraphQL, Storage and Realtime, served by the guardian-supabase binary.\nVector search & RAG: pgvector-compatib"
+    },
+    {
+      "name": "ColinLu50/SafeDelta",
+      "url": "https://github.com/ColinLu50/SafeDelta",
+      "summary": "The official code repo for \"Safe Delta: Consistently Preserving Safety when Fine-Tuning LLMs on Diverse Datasets\" in ICML 2025.",
+      "stars": 59,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Safe Delta: Consistently Preserving Safety when Fine-Tuning LLMs on Diverse Datasets\n, Shengcai Liu📧, Jiahao Wu, Weiyu Chen, Zhirui Zhang, Yew-Soon Ong, Qi Wang, Ke Tang\n)](\nThis repository contains the official implementation of the Safe Delta algorithm, introduced in our ICML 2025 paper Safe Delta: Consistently Preserving Safety when Fine-Tuning LLMs on Diverse Datasets .\n📚 Overview\n📖 Introduction\n✨ Getting Started\n🔧 Usage\n📃 Evaluation\n🔄 Other Models\n🔖 Citation\n📖Introduction\nSafe Delta is a safety-aware post-training method that preserves safety alignment regardless of finetuning datasets.\nKey Highlights:\nNew Problem : Identifying the challenge of preserving safety across different datasets.\nNew Approach : First safety-aware parameter modification defense method.\nRigorous Theoretical and Empirical Evaluation . Use the code in this repo to reproduce our results.\n✨Getting Started\n[//]: # (Detailed README will be provided soon!)\nInstallation\nYou can install Safe Delta dependencies by running the following commands:\nRepo Structure\nThis repository includes the following key files and directories:\nllama2 : Codes for fine-tuning, applying Safe Delta defense and evaluation on llama2. For"
+    },
+    {
+      "name": "microsoft/PromptKit",
+      "url": "https://github.com/microsoft/PromptKit",
+      "summary": "Agentic prompts are the most important code you're not engineering. PromptKit fixes that — composable, version-controlled prompt components (personas, protocols, formats, templates) that snap together into reliable, repeatable prompts for bug investigation, design docs, code review, security audits, and more. Works with any LLM.",
+      "stars": 123,
+      "language": "JavaScript",
+      "topics": [
+        "agentic-ai",
+        "ai",
+        "code-review",
+        "composable",
+        "copilot",
+        "developer-tools",
+        "llm",
+        "prompt-engineering",
+        "prompt-library",
+        "prompt-templates",
+        "software-engineering"
+      ],
+      "readme_excerpt": "PromptKit\nMIT License\nAgentic prompts are the most important code you're not engineering.\nEvery AI-assisted task — investigating bugs, writing requirements, reviewing code — lives or dies by the prompt that drives it.\nYet most teams still write these prompts ad hoc: copy-pasted, untested, inconsistent, and impossible to improve systematically.\nPromptKit treats prompts as engineered artifacts. It gives you composable,\nversion-controlled components — personas, reasoning protocols, output formats,\nand task templates — that snap together into reliable, repeatable prompts.\nThree interactive workflows cover the full engineering lifecycle: bootstrap\nspecifications from any codebase, evolve them under change with adversarial\naudits, and detect drift before it becomes debt. The same engineering rigor\nyou apply to your software now applies to the prompts that build it.\nA composable, versioned prompt library for engineering tasks — software,\nhardware, mechanical, RF, firmware, and protocol domains. Designed for\nengineers who design, build, verify, and ship.\n157 components — 15 personas · 48 protocols · 21 formats · 5 taxonomies · 64 templates across 4 pipelines\nThe Engineering Lifecycle\nPromp"
+    },
+    {
+      "name": "parqdb-io/parqdb",
+      "url": "https://github.com/parqdb-io/parqdb",
+      "summary": "Billion-scale embedded vector database built entirely on Parquet and Arrow.",
+      "stars": 217,
+      "language": "Python",
+      "topics": [
+        "approximate-nearest-neighbor",
+        "datafusion",
+        "iceberg",
+        "lakehouse",
+        "parquet",
+        "python",
+        "rust",
+        "vector-index",
+        "vector-search"
+      ],
+      "readme_excerpt": "<a href=\"\n<source media=\"(prefers-color-scheme: dark)\" srcset=\"\nEnglish\n<a href=\"\nBillion-scale embedded vector database built entirely on Parquet and Arrow.\n<a href=\"\nQuick Start\nStatus\n<a href=\"\nParqDB is an embedded vector database for larger-than-memory search and analytics\non billion-scale multimodal data, with Parquet storage and Arrow-native execution.\n<a href=\"\nIVF-LVQ8 over HTTP Range · Parquet · WebAssembly · no query server\n⭐ If ParqDB is useful, star the repo to help more people find it.\nKey Features\nBillion-scale search in bounded memory. Search one billion vectors\n(SIFT1B) at 90.3%\nrecall with 63.05 ms median latency using just 2 CPU cores and 4 GB of memory.\nEverything is Parquet. Source data and vector indexes use standard Parquet\nrather than proprietary binary formats, making indexes easy to version,\npublish, and share across engines and applications.\nPublish once, query anywhere. Publish immutable IVF-LVQ indexes to object\nstorage and search them directly from a browser over HTTP Range and\nWebAssembly, without a query server.\nMultimodal data, SQL-native search. Vector search is expressed as relational\noperations, allowing the SQL optimizer to combine it with filte"
+    },
+    {
+      "name": "Tranvanviet27/NLP-LLM-Fine-Tuning-Studio",
+      "url": "https://github.com/Tranvanviet27/NLP-LLM-Fine-Tuning-Studio",
+      "summary": "Best Open Source NLP LLM Fine-Tuning Trainer Framework 2026",
+      "stars": 58,
+      "language": "HTML",
+      "topics": [
+        "fine-tuning",
+        "llm",
+        "nlp",
+        "trainer"
+      ],
+      "readme_excerpt": "🧠 PolyglotMind — The Inclusive Fine-Tuning Foundry for Language Models\n🌍 Overview\nPolyglotMind is a next-generation workshop for shaping large language models into specialists. Where the original NLP-LLM-Fine-Tuning-Trainer laid a dependable groundwork for supervised fine-tuning and trainer loops, PolyglotMind reimagines the whole craft as a luthier's atelier — you don't just tune weights, you carve resonance into a model's voice.\nThe repository bundles a modular training orchestration layer, dataset refinement utilities, and an evaluator that speaks more than forty natural languages out of the box. Whether you are adapting a compact transformer for a niche dialect, aligning a chat assistant to a brand's tone, or compressing a sprawling model for edge deployment, PolyglotMind hands you the chisels, the calipers, and the sanding paper in one coherent toolkit.\nEvery component is designed for responsiveness across devices, from a beefy workstation with quad accelerators to a modest laptop running a quantized pipeline. The interface adapts to your screen, your region, and your language preferences without asking twice.\nPrimary intent: equip practitioners with a transparent, extensible"
+    },
+    {
+      "name": "Hajimides/SD-Anima-Prompt-Studio",
+      "url": "https://github.com/Hajimides/SD-Anima-Prompt-Studio",
+      "summary": "✨ Stunning glassmorphism UI for Stable Diffusion and Anima prompt engineering. Intelligent conflict-free composition, live preview, NSFW safety mode, WebGL animations, and bilingual interface. Pure client-side, zero installation required.",
+      "stars": 123,
+      "language": "HTML",
+      "topics": [
+        "ai-art",
+        "anime-prompt",
+        "client-side",
+        "glassmorphism",
+        "nsfw",
+        "prompt-engineering",
+        "prompt-studio",
+        "stable-diffusion",
+        "webgl"
+      ],
+      "readme_excerpt": "🎨 SD-Anima-Prompt-Studio\nA beautiful glassmorphism web UI for building Stable Diffusion & Anima prompts\nFeatures NSFW mode framework, WebGL animated background, smart prompt composition, and multi-language support\n✨ Key Features\n12+ Prompt Categories — Quality, Style, Character, Clothing, Action (Tag & Natural Language), Perspective, Composition, Background, and more\nSmart Mutual Exclusion — Automatically prevents conflicts between Action Tags and Natural Language descriptions\nNSFW Mode Ready — Complete 18+ confirmation modal with strict safety clauses (full NSFW prompt library will be added in future updates)\nDual Mode Support — Switch between SD and Anima (auto-adds Anima prefix)\nReal-time Prompt Builder — Live preview, character count, one-click copy, and shuffle\nBeautiful Character Cards — With real artwork previews (Takanashi Hoshino, Sorasaki Hina, Misono Mika, etc.)\nPowerful Search & Navigation — Full-text search + sidebar quick navigation\nStunning UI — Glassmorphism design with animated WebGL background\nMulti-language — 中文 (简体 & 繁體) + English\n🖼️ Screenshots\n(Add 3–5 screenshots here after running the app)\nMain interface\nNSFW confirmation modal\nSelected prompts + combined ou"
+    },
+    {
+      "name": "shibing624/TreeSearch",
+      "url": "https://github.com/shibing624/TreeSearch",
+      "summary": "TreeSearch: Search your codebase like a human — not like a vector database. No embeddings. No chunking. Just millisecond search over structured documents and large codebases. 无需 embedding，无需切分文档，在结构化文档和大型代码库中实现毫秒级检索。",
+      "stars": 214,
+      "language": "Python",
+      "topics": [
+        "rag",
+        "retriever",
+        "tree-structure",
+        "treesearch"
+      ],
+      "readme_excerpt": "🌐English 🇨🇳中文\n<a href=\"\nTreeSearch: Structure-Aware Document Retrieval\nTreeSearch is a structure-aware document retrieval library. No vector embeddings. No chunk splitting. SQLite FTS5 keyword matching over document tree structures. Supports Markdown, plain text, code files (Python AST + regex, Java/Go/JS/C++ etc.), HTML, XML, JSON, CSV, PDF, and DOCX.\nMillisecond-latency search over tens of thousands of documents and large codebases, with structure preservation.\nInstallation\nPython Library\nUse this when you want to call TreeSearch from Python code, such as scripts, backend services, or data pipelines:\nThen use it in code:\nPython CLI\nUse this when you're already in a Python environment but want a command-line tool right away:\nCommon commands:\nWildcard shortcuts supported in the Python CLI:\nauth for prefix matching\nauth for contains-style regex matching\nOther wildcard shapes currently fall back to regular query parsing\nExplicit query controls:\ntreesearch --regex \"o?auth\" src/ to treat the query as raw regex\ntreesearch search --query \"o?auth\" --regex for indexed search with regex\ntreesearch --fts-expression \"auth \" src/ to pass a raw FTS5 expression\ntreesearch search --fts-expression"
+    }
+  ]
+}

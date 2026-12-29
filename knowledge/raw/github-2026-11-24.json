@@ -1,0 +1,199 @@
+{
+  "source": "github",
+  "collected_at": "2026-11-24T00:00:00Z",
+  "items": [
+    {
+      "name": "rustic-ai/uni-db",
+      "url": "https://github.com/rustic-ai/uni-db",
+      "summary": "Uni is a modern, embedded database that combines property graph (OpenCypher), vector search, and columnar storage (Lance) into a single, cohesive engine. It is designed for applications requiring local, fast, and multimodal data access, backed by object storage (S3/GCS) durability.",
+      "stars": 62,
+      "language": "Rust",
+      "topics": [
+        "agentic",
+        "columnar",
+        "columnar-storage",
+        "database",
+        "embedded-database",
+        "graph",
+        "graph-algorithms",
+        "graph-database",
+        "knowledge-management",
+        "python-library",
+        "rust-crate",
+        "vector-database"
+      ],
+      "readme_excerpt": "Uni: Embedded Graph & Vector Database\nUni is an embedded database that combines a property graph (OpenCypher), vector search, and columnar storage (Lance) into a single engine. Designed for applications requiring local, fast, multimodal data access with object storage (S3/GCS/local) durability.\nPart of The Rustic Initiative by Dragonscale Industries Inc.\nKey Features\nEmbedded & Serverless: Runs as a library within your application — no server process.\nProperty Graph: OpenCypher queries with MATCH, CREATE, WHERE, ORDER BY, LIMIT, and aggregations.\nSerializable Transactions: Snapshot isolation + optimistic concurrency control, on by default — conflicting concurrent commits abort with a retriable error instead of silently losing writes.\nLocy Reasoning: Datalog-style recursive rules over the graph, with probabilistic semantics and neural predicates.\nVector Search: K-NN similarity search (L2, cosine) with pre-filter and threshold support, plus hybrid vector + BM25 fusion.\nColumnar Storage: Lance-backed persistence on local disk or object storage (S3/GCS).\nGraph Algorithms: PageRank, Louvain, shortest path, and more via the built-in algorithm library.\nForks: Named, durable, writable grap"
+    },
+    {
+      "name": "msoedov/vector_lake",
+      "url": "https://github.com/msoedov/vector_lake",
+      "summary": "S3 vector database for LLM Agents and RAG.",
+      "stars": 61,
+      "language": "Python",
+      "topics": [
+        "hnsw",
+        "llm",
+        "nearest-neighbor-search",
+        "vector-database",
+        "vector-database-embedding",
+        "vector-lake",
+        "vector-search-engine"
+      ],
+      "readme_excerpt": "VectorLake\nVectorLake is a robust, vector database designed for low maintenance, cost, efficient storage and ANN querying of any size vector data distributed across S3 files.\n🏷 Features\nInspired by article Which Vector Database Should I Use? A Comparison Cheatsheet\nVectorLake created with tradeoff to minimize db maintenance, cost and provide custom data partitioning strategies\nNative Big Data Support: Specifically designed to handle large datasets, making it ideal for big data projects.\nVector Data Handling: Capable of storing and querying high-dimensional vectors, commonly used for embedding storage in machine learning projects.projects.\nEfficient Search: Efficient nearest neighbors search, ideal for querying similar vectors in high-dimensional spaces. This makes it especially useful for querying for similar vectors in a high-dimensional space.\nData Persistence: Supports data persistence on disk, network volume and S3, enabling long-term storage and retrieval of indexed data.\nCustomizable Partitioning: Trade-off design to minimize database maintenance, cost, and provide custom data partitioning strategies.\nNative support of LLM Agents.\nFeature store for experimental data.\n📦 Instal"
+    },
+    {
+      "name": "langchain-ai/langchain-milvus",
+      "url": "https://github.com/langchain-ai/langchain-milvus",
+      "summary": "The LangChain wrapper of Milvus vector database for efficient vector search, full-text search, hybrid retrieval and RAG.",
+      "stars": 60,
+      "language": "Python",
+      "topics": [
+        "langchain",
+        "rag",
+        "search-engine",
+        "vector-database"
+      ],
+      "readme_excerpt": "🦜️🔗 LangChain Milvus\nThis repository contains the Milvus integration package for LangChain:\nlangchain-milvus - A powerful integration between LangChain and Milvus, enabling vector search and retrievers for AI applications.\nOverview\nLangChain Milvus provides seamless integration between LangChain, a framework for building applications with large language models (LLMs), and Milvus, a powerful vector database designed for similarity search and AI applications. This integration enables efficient vector storage and retrieval for AI applications like semantic search, recommendation systems, and RAG (Retrieval Augmented Generation).\nFeatures\nVector Storage : Store embeddings from any LangChain embedding model in Milvus\nSimilarity Search : Perform efficient similarity searches on vector data\nHybrid Search : Combine vector search with keyword search for improved results\nMaximal Marginal Relevance : Filter for diversity in search results\nMultiple Vector Fields : Support for multiple vector fields in a single collection\nSparse Embeddings : Support for sparse vector embeddings\nBuilt-in Functions : Support for Milvus built-in functions like BM25\nAsync Support : Full support for async operations"
+    },
+    {
+      "name": "anaslimem/CortexaDB",
+      "url": "https://github.com/anaslimem/CortexaDB",
+      "summary": "It is a simple, fast, and hard-durable embedded database designed specifically for AI agent memory. It provides a single-file-like experience (no server required) but with native support for vectors, graphs, and temporal search.",
+      "stars": 60,
+      "language": "Rust",
+      "topics": [
+        "agentic-memory",
+        "ai-agents",
+        "graph-database",
+        "python",
+        "rust",
+        "vector-database"
+      ],
+      "readme_excerpt": "CortexaDB\nSQLite for AI Agents\n📖 Read the full documentation\nCortexaDB is a lightweight, high-performance embedded database built in Rust, specifically designed to serve as the long-term memory for AI agents. It provides a single-file, zero-dependency storage solution that combines the simplicity of SQLite with the semantic power of vector search, graph relationships, and temporal indexing.\nThe Problem: Why CortexaDB?\nCurrent AI agent frameworks often struggle with \"memory\" once the context window fills up. Developers usually have to choose between complex, over-engineered vector databases (that require a running server) or simple JSON files (that are slow and lose searchability at scale).\nCortexaDB exists to provide a middle ground : a hard-durable, embedded memory engine that runs inside your agent's process. It ensures your agent never forgets, starting instantly with zero overhead, and maintaining millisecond query latencies even as it learns thousands of new facts.\nQuickstart\nInstallation\nCortexaDB is available on PyPI for Python and can be added via Cargo for Rust.\nPython\nCore Capabilities\n100x Faster Ingestion : New batch insertion system allows processing 5,000+ chunks/seco"
+    },
+    {
+      "name": "patterns-ai-core/weaviate-ruby",
+      "url": "https://github.com/patterns-ai-core/weaviate-ruby",
+      "summary": "Ruby wrapper for the Weaviate vector search database API",
+      "stars": 59,
+      "language": "Ruby",
+      "topics": [
+        "api-client",
+        "embedding-vectors",
+        "machine-learning",
+        "ml",
+        "ruby",
+        "rubyml",
+        "vector-search",
+        "vector-search-engine",
+        "weaviate"
+      ],
+      "readme_excerpt": "Weaviate\n&nbsp;&nbsp;\nRuby wrapper for the Weaviate.io API.\nPart of the Langchain.rb stack.\nAvailable for paid consulting engagements! Email me.\nInstallation\nInstall the gem and add to the application's Gemfile by executing:\n$ bundle add weaviate-ruby\nIf bundler is not being used to manage dependencies, install the gem by executing:\n$ gem install weaviate-ruby\nUsage\nInstantiating API client\nErrors\nAll errors inherit from Weaviate::Error :\nWeaviate::HTTPError - Weaviate responded with a 4xx/5xx status ( #status and #body are available). Subclasses: Weaviate::BadRequestError , Weaviate::UnauthorizedError , Weaviate::ForbiddenError , Weaviate::ResourceNotFound , Weaviate::ConflictError , Weaviate::UnprocessableEntityError , Weaviate::ServerError\nWeaviate::GraphQLError - a GraphQL query returned errors ( #errors is available)\nWeaviate::ConnectionFailed / Weaviate::TimeoutError - Weaviate could not be reached\nUsing the Collections endpoints\nclient.collections was previously called client.schema , which still works as an alias.\nUsing the Objects endpoint\nQuerying\nGet{}\nArguments such as where , near text or sort can be passed either as raw GraphQL strings or as Ruby hashes/arrays.\nHashes"
+    },
+    {
+      "name": "julianoczkowski/karpathy-llm-wiki",
+      "url": "https://github.com/julianoczkowski/karpathy-llm-wiki",
+      "summary": "A step-by-step guide to building a local knowledge base using Andrej Karpathy's LLM wiki method, Claude Code, and Obsidian. No vector databases, no complex infrastructure. Just markdown files that compound over time.",
+      "stars": 57,
+      "language": "unknown",
+      "topics": [],
+      "readme_excerpt": "LLM Wiki: Build Your AI Second Brain\nA step-by-step guide to building a local knowledge base using Andrej Karpathy's LLM wiki method, Claude Code, and Obsidian. No vector databases, no complex infrastructure. Just markdown files that compound over time.\nBased on Karpathy's original idea:\n▶️ Watch the full tutorial on YouTube\nWhat you need\nObsidian (free)\nObsidian Web Clipper (Chrome extension)\nClaude Code\nSetup\nStep 1: Create your vault\nDownload and install Obsidian. Create a new vault and inside it create a folder called raw . This is where all your source material will live before Claude Code processes it.\nStep 2: Install Obsidian Web Clipper\nInstall the Web Clipper Chrome extension. Go to its settings and change the default save location from clippings to raw . This lets you clip any article or webpage directly into your vault with one click.\nStep 3: Open your vault in Claude Code\nOpen the vault folder in your terminal and run Claude Code inside it.\nStep 4: Paste Karpathy's gist + this prompt\nCopy the full contents of Karpathy's gist into Claude Code, then append this prompt:\nClaude Code will create your folder structure, CLAUDE.md schema, index.md , and log.md automatically.\nSt"
+    },
+    {
+      "name": "cbtw-apac/qdrant-loader",
+      "url": "https://github.com/cbtw-apac/qdrant-loader",
+      "summary": "Enterprise-ready vector database toolkit for building searchable knowledge bases from multiple data sources. Supports multi-project management, automatic ingestion from Confluence/JIRA/Git, intelligent file conversion (PDF/Office/images), and semantic search. Includes MCP server for seamless AI assistant integration.",
+      "stars": 56,
+      "language": "Python",
+      "topics": [
+        "cli-tool",
+        "confluence-integration",
+        "cursor-ide",
+        "developer-tools",
+        "document-processing",
+        "embbedings",
+        "enterprise-ready",
+        "file-conversion",
+        "git-integration",
+        "jira-integration",
+        "knowledge-base",
+        "llm-integration",
+        "mcp-server",
+        "multi-project",
+        "openai",
+        "python",
+        "rag",
+        "semantic-search"
+      ],
+      "readme_excerpt": "QDrant Loader\n📝 Changelog v1.0.4 - Latest improvements and bug fixes\nA comprehensive toolkit for loading data into Qdrant vector database with advanced MCP server support for AI-powered development workflows.\nProject Archived !\nThis project has now a new home and many more features ! Go to check HarborRAG by CBTW !\n🎯 What is QDrant Loader?\nQDrant Loader is a data ingestion and retrieval system that collects content from multiple sources, processes and vectorizes it, then provides intelligent search capabilities through a Model Context Protocol (MCP) server for AI development tools.\nPerfect for:\n🤖 AI-powered development with Cursor, Windsurf, and other MCP-compatible tools\n📚 Knowledge base creation from technical documentation\n🔍 Intelligent code assistance with contextual information\n🏢 Enterprise content integration from multiple data sources\n📦 Packages\nThis monorepo contains three complementary packages:\n🔄 QDrant Loader\nData ingestion and processing engine\nCollects and vectorizes content from multiple sources into QDrant vector database.\nKey Features:\nMulti-source connectors : Git, Confluence (Cloud & Data Center), JIRA (Cloud & Data Center), Public Docs, Local Files\nFile conversio"
+    },
+    {
+      "name": "neurondb/neurondb",
+      "url": "https://github.com/neurondb/neurondb",
+      "summary": "NeuronDB PostgreSQL extension: vector similarity search (HNSW, IVFFlat), embeddings, kNN, ML in SQL, and hybrid full-text + vector retrieval.",
+      "stars": 54,
+      "language": "C",
+      "topics": [
+        "ai",
+        "database",
+        "embeddings",
+        "full-text-search",
+        "generative-ai",
+        "hnsw",
+        "hybrid-search",
+        "ivfflat",
+        "knn",
+        "machine-learning",
+        "postgres",
+        "postgres-extension",
+        "postgresql",
+        "rag",
+        "similarity-search",
+        "sql",
+        "vector-database",
+        "vector-search"
+      ],
+      "readme_excerpt": "NeuronDB - AI Database Extension for PostgreSQL\nPostgreSQL extension for vector similarity search (HNSW, IVFFlat), kNN, embeddings, machine learning, and hybrid full-text + vector search in SQL\nRun the system in 5 minutes\nFrom the repository root:\nThen run your first vector search: Simple Start or Quick Start.\nTable of Contents\nExpand full table of contents\nOverview\nKey Capabilities\nPerformance Metrics\nDocumentation\nGetting Started\nVector Search & Indexing\nML Algorithms & Analytics\nML & Embeddings\nHybrid Search & Retrieval\nReranking\nRAG Pipeline\nBackground Workers\nGPU Acceleration\nPerformance & Security\nConfiguration & Operations\nOfficial Documentation\nArchitecture\nSystem Architecture\nVector Query Flow\nHNSW Index Structure\nCompatibility\nSupport & Community\nContributing\nLicense\nAuthors\nOverview\nVectors, embeddings, and ML—inside PostgreSQL. NeuronDB keeps similarity search and models on your live rows , not in a separate database you have to sync and babysit.\nHNSW · IVFFlat · kNN · hybrid full-text + vector · RAG pieces · train & predict in SQL —all first-class in the engine.\nOne extension: same Postgres backups, HA, and security . Start with CREATE EXTENSION neurondb; , then index"
+    },
+    {
+      "name": "skegdb/skeg",
+      "url": "https://github.com/skegdb/skeg",
+      "summary": "A multi-tenant vector database focused on extreme RAM efficiency. Lightweight, scalable, and optimized for high-density deployments.",
+      "stars": 54,
+      "language": "Rust",
+      "topics": [
+        "database",
+        "multi-tenant",
+        "rag",
+        "vector-database",
+        "vector-search"
+      ],
+      "readme_excerpt": "Skeg · 0.8.1 · Medb\nSkeg is an open-source vector database and key-value store that runs in one\nprocess. You supply the vectors and can attach metadata to each one. For\nexample, you can search document embeddings for similar passages and limit the\nresults to a language or category. A single deployment can keep each tenant's\ndata separate.\nA disk-backed index stores the full-precision vectors on disk. Search uses\ncompact vector codes to find candidates, then reads their original vectors\nfrom disk to rerank them. The graph search is approximate.\nUse a Redis client for the supported key-value commands and the SKEG.\nvector commands. See Redis compatibility\nfor the supported command subset.\nInstall\nChoose the archive for your machine from the\n0.8.1 release.\nPlatform Archive\nmacOS on Apple Silicon skeg-v0.8.1-aarch64-apple-darwin.tar.gz\nLinux on ARM64 skeg-v0.8.1-aarch64-unknown-linux-gnu.tar.gz\nLinux on x86-64 skeg-v0.8.1-x86 64-unknown-linux-gnu.tar.gz\nEach archive contains the skeg executable and has a separate .sha256 file\non the release page. Below you can also start the Docker image, which is built\nfor Linux on ARM64 and x86-64.\nTo build and install the server with Cargo:\nQuickstar"
+    },
+    {
+      "name": "motedb/motedb",
+      "url": "https://github.com/motedb/motedb",
+      "summary": "AI-native embedded multimodal database for embodied AI & robotics — vectors, time series, full text and binary in one embedded SQL engine. Rust, MIT. 面向具身智能与机器人的 AI 原生嵌入式多模态数据库：向量·时序·文本·二进制，一个 SQL 引擎。",
+      "stars": 53,
+      "language": "Rust",
+      "topics": [
+        "bm25",
+        "database",
+        "diskann",
+        "edge-computing",
+        "embedded-database",
+        "embodied-ai",
+        "full-text-search",
+        "multimodal",
+        "robotics",
+        "ros",
+        "rust",
+        "spatial-index",
+        "sql",
+        "time-series",
+        "vector-database"
+      ],
+      "readme_excerpt": "MoteDB\nAI-native embedded multimodal database for embodied intelligence.\nColumnar storage engine with ACID transactions, vector search, full-text search, and spatial indexing — in a single embedded library.\nStatus: pre-1.0. The Rust embedding API and storage engine are stable and\nheavily tested; the SQL surface and multi-language FFI are still evolving.\nSee Supported SQL for the current feature set.\nQuick Start\nPrefer a 10-minute tour of the core capabilities (Python: continuous\nviews, hybrid search, Arrow, snapshot deployment)? Open\nexamples/motedb-demo.ipynb — it runs\ndirectly on Colab; pip install motedb-python is the only prerequisite.\nA minimal, runnable example ( examples/hello world.rs ):\nRun it with:\nFor the multimodal features (vector / full-text / spatial search), see\nexamples/crud.rs and the indexes overview.\nPython bindings ( pip install motedb-python , imported as motedb ) — bulk load and columnar fetch are\nfirst-class:\nPerformance\nBenchmark: 100K rows × 384-dim vectors (+TEXT/FLOAT/TIMESTAMP) on Apple\nSilicon M-series, official harness bindings/python/bench/compete bench.py\n(SQLite baseline uses the same shape; full methodology and history in\nbindings/python/bench/REA"
+    }
+  ]
+}

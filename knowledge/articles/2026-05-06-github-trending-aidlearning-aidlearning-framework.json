@@ -1,0 +1,32 @@
+{
+  "id": "github-20260506-aidlearning-aidlearning-framework",
+  "title": "aidlearning/AidLearning-FrameWork: AidLux（原 AidLearning）是面向 Android/HarmonyOS 的 ARM 端 AIoT 开发平台",
+  "source": "github-trending",
+  "source_url": "https://github.com/aidlearning/AidLearning-FrameWork",
+  "collected_at": "2026-05-06T00:00:00Z",
+  "summary": "AidLux（原 AidLearning）是面向 Android/HarmonyOS 的 ARM 端 AIoT 开发平台，在手机等设备上提供原生 Ubuntu 桌面与 AI 开发环境，支持 CPU/GPU/NPU 异构推理及端侧大模型部署。",
+  "analysis": {
+    "tech_highlights": [
+      "Android/HarmonyOS 与 Linux 共享内核原生共存，无需虚拟机或双系统",
+      "AidLite SDK 调度 CPU+GPU+NPU，针对高通芯片优化 INT4/INT8/FP16 量化",
+      "集成 ROS/ROS2、MoveIt2、Gazebo，支持 VLA 与具身智能开发",
+      "提供 AidCode 等工具链，覆盖编码到模型部署全流程"
+    ],
+    "relevance_score": 7,
+    "reason": "对端侧 AI、移动/边缘设备部署和机器人开发有直接实用价值，但强依赖特定 ARM 硬件与高通 NPU，通用性受限；README 中部分版本与模型数量声明无法独立核实。",
+    "risks": []
+  },
+  "tags": [
+    "android",
+    "edge-ai",
+    "on-device-llm",
+    "npu",
+    "ros",
+    "aiot"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

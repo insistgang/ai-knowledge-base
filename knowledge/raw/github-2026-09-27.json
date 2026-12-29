@@ -1,0 +1,142 @@
+{
+  "source": "github",
+  "collected_at": "2026-09-27T00:00:00Z",
+  "items": [
+    {
+      "name": "asieradzk/RL_Matrix",
+      "url": "https://github.com/asieradzk/RL_Matrix",
+      "summary": "Deep Reinforcement Learning in C#",
+      "stars": 312,
+      "language": "C#",
+      "topics": [
+        "cartpole",
+        "deep-learning",
+        "deep-reinforcement-learning",
+        "dotnet",
+        "dqn",
+        "gail",
+        "gail-ppo",
+        "machine-learning",
+        "multi-agent",
+        "multi-agent-reinforcement-learning",
+        "multi-environment",
+        "ppo",
+        "proximal-policy-optimization",
+        "reinforcement-learning",
+        "reinforcement-learning-agent",
+        "reinforcement-learning-algorithms",
+        "reinforcement-learning-environments",
+        "sac",
+        "soft-actor-critic"
+      ],
+      "readme_excerpt": "🚀 RLMatrix - Advanced Reinforcement Learning in C#\nRLMatrix provides a comprehensive reinforcement learning framework for C# developers with performance exceeding Python alternatives. Built with TorchSharp, RLMatrix offers a type-safe, high-performance environment for developing and deploying reinforcement learning solutions.\n💬 Get in Touch\nDiscord : Join our community server for discussions, support, and updates\nGitHub Issues : Report bugs or request features through our GitHub issues\nEmail : For business inquiries, contact adrian@sieradzki.io\n🏁 Getting Started\nPlease visit our official documentation for the most up-to-date getting started guides and tutorials.\n⚠️ Note: The examples in this repository are being updated. For more current examples, check out our testing repository.\n✨ Key Features\nComprehensive Algorithm Library : Includes PPO, DQN with all popular modifications (up to C51 and DQN Rainbow), GAIL, and more algorithms on the way\nRevolutionary DRL Workflow : Thanks to C# source generation in the toolkit, you can focus on your domain problem rather than wrestling with complex API requirements\nMulti-Head Support : Handle continuous, discrete, and mixed action spaces simul"
+    },
+    {
+      "name": "nico-bohlinger/RL-X",
+      "url": "https://github.com/nico-bohlinger/RL-X",
+      "summary": "A framework for Reinforcement Learning research.",
+      "stars": 312,
+      "language": "Python",
+      "topics": [
+        "reinforcement-learning"
+      ],
+      "readme_excerpt": "A framework for Reinforcement Learning research.\n│ Overview │ Getting Started │ Documentation │ Citation │\nOverview\nHighlights\n💡 Perfect to understand and prototype algorithms :\nOne algorithm = One directory -> No backtracking through parent classes\nAlgorithms can be easily copied out of RL-X\n⚒️ Known DL libraries : Implementations in PyTorch and JAX\n⚡ Maximum speed : Just-In-Time (JIT) compilation and parallel environments\n🧪 Mix and match and extend : Generic interfaces between algorithms and environments\n⛰️​ Custom environments : Examples for MuJoCo, Isaac Lab, ManiSkill or custom socket communication\n🚀​ GPU environments : MJX, Warp, Isaac Lab and ManiSkill can run thousands of parallel environments\n🤖​ Robot learning : Training and deployment for locomotion and motion tracking with the G1 and Go2\n⚽ RoboCup : Training for the RoboCup soccer competition in MuJoCo and MJX\n🕰️ Memory architectures : PPO with GRU, LSTM, Transformer, History Window, Mamba-2, Memory Actions\n📈 Experiments : Checkpoints, Evaluation, Console log, Tensorboard, Weights & Biases, SLURM, Docker\nImplemented Algorithms\nProximal Policy Optimization (PPO)\nProximal Policy Optimization + Differentiable Trust Region L"
+    },
+    {
+      "name": "mohmdelsayed/streaming-drl",
+      "url": "https://github.com/mohmdelsayed/streaming-drl",
+      "summary": "Deep reinforcement learning without experience replay, target networks, or batch updates.",
+      "stars": 312,
+      "language": "Python",
+      "topics": [
+        "deep-learning",
+        "deep-reinforcement-learning",
+        "machine-learning",
+        "neural-networks",
+        "reinforcement-learning"
+      ],
+      "readme_excerpt": "Streaming Deep Reinforcement Learning\nThis is the official 2026 implementation of the Streaming Deep Reinforcement Learning Finally Works paper by Mohamed Elsayed, Elena Sorina Lupu, Gautham Vasan, and A. Rupam Mahmood.\nStream-X algorithms learn directly from their stream of experience. Here we include implementation of Stream-AC, Stream-RAC, Stream-Q, and Stream-SARSA.\nFor the official implementaiton of our 2024 version of the paper, you can go to the 2024 branch.\nOverview:\nLearning from a stream of experience as it arrives, also known as streaming learning, is a core part of natural learning. However, reliable streaming learning has remained a persistent challenge in modern deep reinforcement learning (RL). Instead, most deep RL algorithms learn from old experience by storing past interactions in a buffer—an approach that can be restrictive in resource-constrained and privacy-sensitive applications. We show that both classical streaming RL, such as Q-learning and actor-critic, when used with deep neural networks, and batch deep RL, such as PPO, SAC, and DQN, when adapted to the streaming setting, often fail to learn. Across 58 Atari games and 50 continuous-control tasks, we find"
+    },
+    {
+      "name": "Intelligent-Driving-Laboratory/GOPS",
+      "url": "https://github.com/Intelligent-Driving-Laboratory/GOPS",
+      "summary": "General Optimal control Problem Solver (GOPS), an easy-to-use PyTorch reinforcement learning solver package for industrial control.",
+      "stars": 312,
+      "language": "Python",
+      "topics": [
+        "pytorch",
+        "reinforcement-learning"
+      ],
+      "readme_excerpt": "GOPS (General Optimal control Problem Solver)\nCopyright © 2022 Intelligent Driving Laboratory (iDLab). All rights reserved.\nDescription\nOptimal control is an important theoretical framework for sequential decision-making and control of industrial objects, especially for complex and high-dimensional problems with strong nonlinearity, high randomness, and multiple constraints.\nSolving the optimal control input is the key to applying this theoretical framework to practical industrial problems.\nTaking Model Predictive Control as an example, computation time solving its control input relies on receding horizon optimization, of which the real-time performance greatly restricts the application and promotion of this method.\nIn order to solve this problem, iDLab has developed a series of full state space optimal strategy solution algorithms and the set of application toolchain for industrial control based on Reinforcement Learning and Approximate Dynamic Programming theory.\nThe basic principle of this method takes an approximation function (such as neural network) as the policy carrier, and improves the online real-time performance of optimal control by offline solving and online applicatio"
+    },
+    {
+      "name": "jiupinjia/rocket-recycling",
+      "url": "https://github.com/jiupinjia/rocket-recycling",
+      "summary": "Rocket-recycling with Reinforcement Learning",
+      "stars": 309,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Rocket-recycling with Reinforcement Learning\nDeveloped by Zhengxia Zou, Ph.D..\nA lightweight 2D rocket simulator with reinforcement-learning agents for hovering and landing , inspired by SpaceX rocket recovery. The current implementation uses PPO and runs locally with live training curves and periodic simulation previews.\nSeptember 2026 update\nPPO-Clip + GAE: normalized advantages, entropy regularization, gradient clipping and KL-based early stopping. Each rollout is reused for up to four optimization epochs.\nBatched training: 32 independent environments collect 128 steps each, producing 4,096 transitions per rollout. Environment steps run sequentially in one process; neural-network inference and learning are batched. This does not launch 32 worker processes.\nPhysical state encoding: scaled position/velocity inputs and sine/cosine orientation features replace the original high-frequency positional mapping.\nQuadratic aerodynamic drag: acceleration is a drag = -k v v , with k = 0.004 m^-1 . Drag opposes motion and scales with speed squared. The coefficient preserves the original simulator's approximately 49.5 m/s terminal descent speed; it is a simulation calibration, not a measured"
+    },
+    {
+      "name": "duburcqa/jiminy",
+      "url": "https://github.com/duburcqa/jiminy",
+      "summary": "Jiminy: a fast and portable Python/C++ simulator of poly-articulated robots with OpenAI Gym interface for reinforcement learning",
+      "stars": 302,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "c-plus-plus",
+        "machine-learning",
+        "openai-gym",
+        "python",
+        "robotics",
+        "simulator"
+      ],
+      "readme_excerpt": "Jiminy is a cross-platform open-source simulator for poly-articulated systems. It was built with two ideas in mind:\nprovide a fast yet physically accurate simulator for robotics research.\nJiminy is built around Pinocchio, an open-source fast and efficient kinematics and dynamics library. Jiminy thus uses minimal coordinates and Lagrangian dynamics to simulate an articulated system: this makes Jiminy as close as numerically possible to an analytical solution, without the risk of joint violation.\nbuild an efficient and flexible platform for machine learning in robotics.\nBeside a strong focus on performance to answer machine learning's need for running computationally demanding distributed simulations, Jiminy offers convenience tools for learning via a dedicated module Gym-Jiminy. It is fully compliant with gym standard API and provides a highly customizable wrapper to interface any robotics system with state-of-the-art learning frameworks.\nKey features\nGeneral\nSimulation of multi-body systems using minimal coordinates and Lagrangian dynamics .\nComprehensive API for computing dynamic quantities and their derivatives thanks to Pinocchio.\nC++ core with full python bindings, providing us"
+    },
+    {
+      "name": "ventr1c/Awesome-RL-based-Agentic-Search-Papers",
+      "url": "https://github.com/ventr1c/Awesome-RL-based-Agentic-Search-Papers",
+      "summary": "The official repository of \"A Comprehensive Survey on Reinforcement Learning-based Agentic Search: Foundations, Roles, Optimizations, Evaluations, and Applications\".",
+      "stars": 301,
+      "language": "unknown",
+      "topics": [],
+      "readme_excerpt": "Awesome RL-based Agentic Search Papers\nThis repository summarizes recent research on reinforcement‑learning (RL)‑based agentic search systems. These systems treat information‑seeking as a decision process: when a large language model (LLM) faces a complex question, it can plan and act by issuing search queries, revising those queries, and integrating evidence into its reasoning. RL techniques allow these agents to learn when to search, how intensively to search and how to integrate retrieved evidence into reasoning.\nFor more details, please check out our survey paper: A Comprehensive Survey on Reinforcement Learning-based Agentic Search: Foundations, Roles, Optimizations, Evaluations, and Applications. If you find this repository helpful, please cite our survey paper.\nWe are actively maintaining this repository!\nContents\nOverview of RL-based Agentic Search\nIllustrative Framework of RL-based Agentic Search\nRepresentative Survey\nMethod\nEvaluation\nOverview of RL-based Agentic Search\nIllustrative Framework of RL-based Agentic Search\nRepresentative Survey\nTime Paper Title Venue\n2026.3 SoK: Agentic Retrieval-Augmented Generation (RAG): Taxonomy, Architectures, Evaluation, and Research Di"
+    },
+    {
+      "name": "fudan-generative-vision/WAM-Diff",
+      "url": "https://github.com/fudan-generative-vision/WAM-Diff",
+      "summary": "WAM-Diff: A Masked Diffusion VLA Framework with MoE and Online Reinforcement Learning for Autonomous Driving",
+      "stars": 299,
+      "language": "Python",
+      "topics": [
+        "autonomous-driving",
+        "vision-language-action-model",
+        "vla"
+      ],
+      "readme_excerpt": "WAM-Diff: A Masked Diffusion VLA Framework with MoE and Online Reinforcement Learning for Autonomous Driving\nMingwang Xu 1 &emsp;\nJiahao Cui 1 &emsp;\nFeipeng Cai 2 &emsp;\nHanlin Shang 1 &emsp;\nZhihao Zhu 1 &emsp;\nShan Luan 1 &emsp;\nYifang Xu 1 &emsp;\nNeng Zhang 2 &emsp;\nYaoyi Li 2 &emsp;\nJia Cai 2 &emsp;\nSiyu Zhu 1 &emsp;\n1 Fudan University&emsp; 2 Yinwang Intelligent Technology Co., Ltd&emsp;\n📰 News\n2025/02/01 : 🎉🎉🎉 Release the pretrained models on Huggingface.\n2025/12/06 : 🎉🎉🎉 Paper submitted on Arxiv.\n📅️ Roadmap\nStatus Milestone ETA\n✅ Release the inference source code 2025.12.21\n✅ Release the SFT and inf code 2025.12.21\n✅ Release pretrained models on Huggingface 2026.02.01\n🚀 Release NAVSIM evaluation code TBD\n🚀 Release the RL code TBD\n🔧️ Framework\n🏆 Qualitative Results on NAVSIM\nNAVSIM-v1 benchmark results\nNAVSIM-v2 benchmark results\nQuick Inference Demo\nThe WAM-Diff will be available on Hugging Face Hub soon. To quickly test the model, follow these simple steps:\n1. Clone the repository\n2. Initialize the environment\nIf you prefer conda, run the environment setup script to install necessary dependencies:\nOr you can use uv to create the environment:\n3. Prepare the Model\nDownload t"
+    },
+    {
+      "name": "montrealrobotics/DeepRLInTheWorld",
+      "url": "https://github.com/montrealrobotics/DeepRLInTheWorld",
+      "summary": "From search engines, to science, to robotics, this reposity is meant to showcase the use of reinforcement learning in the world..",
+      "stars": 298,
+      "language": "unknown",
+      "topics": [],
+      "readme_excerpt": "Deep Reinforcement Learning in The Real World\nThis repository lists the many places deep reinforcement learning is used in the world. Feel free to contribute additions to this list, and we will filter through them and accept the ones that seem to fit the criteria of real-world reinforcement learning.\nThe list\nFor each item, please include two parts, a link to an article or video to make the application clear and easy to read for the average person. Second, include a link to the paper or technical report (preferably free) that provides further details and its relation to other work (if it is available). See the posts below for examples of this format.\nDeep reinforcement learning to personalize gamer experience better at Zenga (video game company).\nLink to presentation\nHow Telus (telecommunications company) Applies Model-Based Reinforcement Learning to Reduce Energy Consumption in Data Rooms.\nLink to presentation\nDeepmind and YouTube use Deep Reinforcement Learning to optimize video compression.\nLink to Blog, Link to arXiv\nReinforcement Learning to reduce the operating cost of Google data centres by 40%.\nLink to Blog\nUpdated work allows for use on more types of datacenters with bette"
+    },
+    {
+      "name": "knoveleng/open-rs",
+      "url": "https://github.com/knoveleng/open-rs",
+      "summary": "[AAAI 2026] - Official repo for paper: \"Reinforcement Learning for Reasoning in Small LLMs: What Works and What Doesn't\"",
+      "stars": 297,
+      "language": "Python",
+      "topics": [
+        "low-resource",
+        "reasoning-language-models",
+        "reinforcement-learning"
+      ],
+      "readme_excerpt": "Open RS\nPlease press ⭐ button if you feel helpful!\nThis repository hosts the code and datasets for the Open RS project, accompanying the paper Reinforcement Learning for Reasoning in Small LLMs: What Works and What Doesn’t . The project explores enhancing reasoning capabilities in small large language models (LLMs) using reinforcement learning (RL) under resource-constrained conditions.\nWe focus on a 1.5-billion-parameter model, DeepSeek-R1-Distill-Qwen-1.5B , trained on 4 NVIDIA A40 GPUs (48 GB VRAM each) within 24 hours. By adapting the Group Relative Policy Optimization (GRPO) algorithm and leveraging a curated, compact mathematical reasoning dataset, we conducted three experiments to assess performance and behavior. Key findings include:\nSignificant reasoning improvements, e.g., AMC23 accuracy rising from 63% to 80% and AIME24 reaching 46.7%, outperforming o1-preview .\nEfficient training with just 7,000 samples at a cost of $42, compared to thousands of dollars for baseline models.\nChallenges like optimization instability and length constraints with extended training.\nThese results showcase RL-based fine-tuning as a cost-effective approach for small LLMs, making reasoning capab"
+    }
+  ]
+}

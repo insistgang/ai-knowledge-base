@@ -1,0 +1,718 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-09-12T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": 4.2,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/Shrikant922/training-data-bot",
+      "scores": {
+        "summary_quality": 5,
+        "technical_depth": 2,
+        "relevance": 7,
+        "originality": 3,
+        "formatting": 4
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "摘要截断为“Production LLM”，未完整呈现项目定位"
+        },
+        {
+          "field": "technical_depth",
+          "note": "证据仅含语言与星标，无实现细节、数据或评测信息"
+        },
+        {
+          "field": "formatting",
+          "note": "topics 为空，suggested_tags 仅泛化的 open-source，受众标注单一"
+        }
+      ],
+      "overall_comment": "仅有项目名、一句话简介和星标数，摘要被截断，缺乏技术细节与标签，难以评估实际内容。",
+      "raw": {
+        "name": "Shrikant922/training-data-bot",
+        "url": "https://github.com/Shrikant922/training-data-bot",
+        "summary": "The Autonomous Pipeline from Raw Documents to Production LLM Fine-Tuning Datasets",
+        "stars": 132,
+        "language": "Python",
+        "topics": []
+      },
+      "analysis": {
+        "summary": "GitHub 项目 Shrikant922/training-data-bot，The Autonomous Pipeline from Raw Documents to Production LLM",
+        "tech_highlights": [
+          "Python 项目, 132 stars"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(132 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": 6.75,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/agenticloops-ai/agentic-ai-engineering",
+      "scores": {
+        "summary_quality": 6,
+        "technical_depth": 6,
+        "relevance": 9,
+        "originality": 6,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "摘要截断为“Learn”，未覆盖 README 中的核心内容"
+        },
+        {
+          "field": "technical_depth",
+          "note": "有架构层面描述，但无具体代码示例、性能或评测数据"
+        },
+        {
+          "field": "formatting",
+          "note": "tags 字段为空，未与已有 topics 对齐"
+        }
+      ],
+      "overall_comment": "README 明确从零实现 agent loop、工具执行器、记忆层与评测框架，相关性高；但摘要被截断，且缺少量化效果证据。",
+      "raw": {
+        "name": "agenticloops-ai/agentic-ai-engineering",
+        "url": "https://github.com/agenticloops-ai/agentic-ai-engineering",
+        "summary": "Hands-on tutorials for building AI agents from scratch. Learn LLM APIs, prompt engineering, tool calling, and the agent loop through practical examples.",
+        "stars": 417,
+        "language": "Python",
+        "topics": [
+          "agentic",
+          "agentic-ai",
+          "agentic-loop",
+          "agentic-patterns",
+          "agentic-rag",
+          "agentic-workflow",
+          "ai-agent-frameworks",
+          "ai-agent-tools",
+          "ai-agents",
+          "anthropic",
+          "claude",
+          "context-engineering",
+          "llm",
+          "loop-engineering",
+          "openai-api",
+          "prompt-engineering"
+        ],
+        "readme_excerpt": "English\nDeutsch\nEspañol\nfrançais\n日本語\n한국어\nPortuguês\n中文\nAgentic AI Engineering\nBuilding AI agents is engineering, not magic. Stop reading about agents. Start building them.\nThis is the repo for engineers who want to understand what's behind popular agents like Claude Code , Claude Cowork , Codex , and GitHub Copilot — and how to build one yourself.\n🔁 The whole path — from your first LLM call to a production eval harness\n🧱 No fancy frameworks — just an LLM API, some tools, and a loop\n🌱 No prior AI/ML experience required — Python basics and curiosity are enough\n💡 Build one this weekend. You'll understand agents better than reading 100 blog posts.\nIf you find this useful, a ⭐️ star helps us know we're on the right track. Join the 💬 discussion or report an 🐛 issue — your input directly shapes what we build next.\n🎯 Why this repo?\n📦 First principles, no black boxes. You build the agent loop, the tool executor, the memory layer, the eval harness from scratch — before we introduce a single framework. Learn what each abstraction is hiding before you let one hide it for you.\n⚡ Runnable in one command. uv run --directory python .py . No conda dance. No Jupyter kernel hunt.\n🔬 We take production"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 agenticloops-ai/agentic-ai-engineering，Hands-on tutorials for building AI agents from scratch. Lear",
+        "tech_highlights": [
+          "Python 项目, 417 stars",
+          "标签: agentic, agentic-ai, agentic-loop"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(417 stars)和标签(agentic, agentic-ai, agentic-loop)的启发式评分。",
+        "suggested_tags": [
+          "agentic",
+          "agentic-ai",
+          "agentic-loop",
+          "agentic-patterns",
+          "agentic-rag"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": 6.6,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/ananthanarayanan431/llm-engineering-course",
+      "scores": {
+        "summary_quality": 6,
+        "technical_depth": 6,
+        "relevance": 9,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "摘要截断为“agent”，未体现 evals、微调与部署阶段"
+        },
+        {
+          "field": "technical_depth",
+          "note": "有工具链与环境管理细节，但无具体项目实现或评测结果"
+        },
+        {
+          "field": "formatting",
+          "note": "tags 为空，受众仅标 developer，未体现学习者定位"
+        }
+      ],
+      "overall_comment": "课程覆盖 prompting→RAG→agents→evals→微调→部署全链路，并说明 uv 环境与项目组织方式，实用性强；摘要截断，缺少效果验证。",
+      "raw": {
+        "name": "ananthanarayanan431/llm-engineering-course",
+        "url": "https://github.com/ananthanarayanan431/llm-engineering-course",
+        "summary": "Step-by-step LLM engineering course: prompting → RAG → agents (LangGraph, MCP) → evals → fine-tuning → deployment. Runnable projects with LangChain, OpenAI, Claude, Gemini & Ollama.",
+        "stars": 129,
+        "language": "Python",
+        "topics": [
+          "ai-agents",
+          "ai-engineering",
+          "fine-tuning",
+          "langchain",
+          "langgraph",
+          "llama-index",
+          "llamaindex",
+          "llm",
+          "llm-evaluation",
+          "mcp",
+          "python",
+          "rag"
+        ],
+        "readme_excerpt": "LLM Engineering Course\nA hands-on, step-by-step course for building LLM applications: from your first prompt to RAG, agents, MCP, evaluation, fine-tuning and a deployed capstone. Every project is runnable code with OpenAI, Claude, Gemini or free local models, using LangChain, LangGraph, LlamaIndex, CrewAI and more.\nWork through the stages in number order . Each stage folder has its own README with learning goals, the project order, a \"ready to move on\" checklist and a mini-project.\nQuick start\nThe repo uses uv to manage Python and packages. One command sets up everything; you don't need to install Python yourself.\n1. Install uv (once)\n2. Clone and install\n3. Add your API keys in one place\nEvery project reads its keys from this root .env file through its constant.py , so you never have to paste keys into the code. .env is git-ignored. Never commit real keys.\n4. Run a project from inside its folder\nTwo kinds of project\nLabel in the stage READMEs What it means How to run\nroot Original projects (LangChain 0.3). They share the root environment. uv sync once at the repo root, then uv run … inside the folder\nown New projects (LangChain 1.x / LangGraph). Each has its own pyproject.toml and"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 ananthanarayanan431/llm-engineering-course，Step-by-step LLM engineering course: prompting → RAG → agent",
+        "tech_highlights": [
+          "Python 项目, 129 stars",
+          "标签: ai-agents, ai-engineering, fine-tuning"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(129 stars)和标签(ai-agents, ai-engineering, fine-tuning)的启发式评分。",
+        "suggested_tags": [
+          "ai-agents",
+          "ai-engineering",
+          "fine-tuning",
+          "langchain",
+          "langgraph"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": 5.6,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/langgptai/awesome-doubao-prompts",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 4,
+        "relevance": 6,
+        "originality": 4,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "以提示词文本与模板为主，无代码、工具或评测支撑"
+        },
+        {
+          "field": "summary",
+          "note": "摘要未提及 README 中的模型版本动态与结构化模板"
+        },
+        {
+          "field": "formatting",
+          "note": "tags 为空，受众标注 developer 与 general-user 但未区分场景"
+        }
+      ],
+      "overall_comment": "中文豆包提示词合集，分类清晰并附模型动态说明，对提示工程用户有参考价值；但属资源汇编，缺少工程实现与可验证数据，模型发布信息无法独立核实。",
+      "raw": {
+        "name": "langgptai/awesome-doubao-prompts",
+        "url": "https://github.com/langgptai/awesome-doubao-prompts",
+        "summary": "🚀 最全面的豆包AI提示词库 | DoubaoAI Prompts Collection | 字节跳动豆包提示词 | AI Prompt Engineering",
+        "stars": 390,
+        "language": "unknown",
+        "topics": [
+          "doubao",
+          "doubao-prompt",
+          "doubaoai",
+          "prompt"
+        ],
+        "readme_excerpt": "Awesome Doubao Prompts 精选豆包AI提示词大全\n🚀 豆包AI提示词库 DoubaoAI Prompts Collection 字节跳动豆包提示词 AI Prompt Engineering\n关键词 : 豆包提示词, DoubaoAI, 字节跳动AI, AI写作, 智能对话, 提示工程, ChatGPT替代, 中文AI助手, 人工智能提示词\n📖 项目简介\n本项目致力于收集、整理和分享高质量的豆包 AI 提示词，涵盖写作、编程、分析、创意等多个领域。通过这些精心设计的提示词，用户可以更有效地与豆包 AI 进行交互，获得更好的结果。\n🆕 2026 豆包模型动态\n更新于 2026-11。本仓库的提示词面向豆包对话与创作场景，以下是写提示词前值得知道的模型变化。\n豆包大模型 2.1（Doubao-Seed-2.1） ：2026 年 6 月 23 日火山引擎夏季 FORCE 大会发布，分 Pro / Turbo 两档（新华社《经济参考报》），API 在火山方舟同步上线；同时推出面向编程与 Agent 的 Doubao-Seed-Evolving ——同一个模型 ID 持续更新权重、不提供固定快照，需要可复现结果时请改用带日期的 2.1 模型 ID。9 月又推出「0915」新版，加强多模态编程与百万上下文 Agent（火山引擎开发者社区）。截至 2026-11 尚无 Seed 2.2 的官方发布。\n豆包大模型 2.0（Doubao-Seed-2.0） ：2026 年 2 月 14 日发布，距上一代整整 21 个月的跨代升级，分 Pro / Lite / Mini / Code 四档。Pro 在 IMO、CMO、ICPC 测试中均达金牌水平；多模态理解（高精度文字提取、图表、空间与运动理解、长视频）与企业级 Agent 能力（技能理解、Function Call、工具调用）大幅增强，token 效率显著提升。参考：量子位 · 央广网\nSeedance 2.0 （视频生成）与 Seedream 5.0 Lite （图像生成）：同期发布，豆包 App 内的「生图 / 生视频」均由二者驱动，本仓库 生图提示词 部分可直接套用。参考：极客公园\n写提示词的变化 ：2.0 系列推理更强，复杂任务可少写「分步骤」脚手架、多给目标与约束；Agent 类任务建议明确工具与输出格式。结构化模板见 LangGPT。\n相关：awesome-deepseek-prompts · awesome-qwen-prompts · awesome-chatgpt-zh\n🚀 快速开始\n如何使用提示词\n1. 浏览下方的提示词分类\n2. 找到适合你需求的提示词\n3. 复制提示词到豆包对话框\n4. 根据需要调整具体参数\n5. 开始与豆包对话\n📋 结构化提示词模板\n生图提示词\n人像摄影\n模型：即"
+      },
+      "analysis": {
+        "summary": "收集整理豆包AI提示词的中文提示词库，涵盖写作、编程、分析、创意等场景，并附豆包模型动态说明。",
+        "tech_highlights": [
+          "按写作、编程、分析、创意等场景分类整理提示词",
+          "提供结构化提示词模板与生图提示词示例",
+          "附带豆包模型版本动态及提示词写法建议"
+        ],
+        "relevance_score": 4,
+        "reason": "属于提示词资源合集，对使用豆包的用户有参考价值，但不涉及代码、工具或可复用的工程实现，技术深度有限；README 中关于模型发布的信息无法独立核实。",
+        "suggested_tags": [
+          "prompt-engineering",
+          "doubao",
+          "awesome-list",
+          "chinese-ai"
+        ],
+        "audience": [
+          "developer",
+          "general-user"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 4.2,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/Shrikant922/training-data-bot",
+          "scores": {
+            "summary_quality": 5,
+            "technical_depth": 2,
+            "relevance": 7,
+            "originality": 3,
+            "formatting": 4
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要截断为“Production LLM”，未完整呈现项目定位"
+            },
+            {
+              "field": "technical_depth",
+              "note": "证据仅含语言与星标，无实现细节、数据或评测信息"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 为空，suggested_tags 仅泛化的 open-source，受众标注单一"
+            }
+          ],
+          "overall_comment": "仅有项目名、一句话简介和星标数，摘要被截断，缺乏技术细节与标签，难以评估实际内容。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 6.75,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/agenticloops-ai/agentic-ai-engineering",
+          "scores": {
+            "summary_quality": 6,
+            "technical_depth": 6,
+            "relevance": 9,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要截断为“Learn”，未覆盖 README 中的核心内容"
+            },
+            {
+              "field": "technical_depth",
+              "note": "有架构层面描述，但无具体代码示例、性能或评测数据"
+            },
+            {
+              "field": "formatting",
+              "note": "tags 字段为空，未与已有 topics 对齐"
+            }
+          ],
+          "overall_comment": "README 明确从零实现 agent loop、工具执行器、记忆层与评测框架，相关性高；但摘要被截断，且缺少量化效果证据。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 6.6,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/ananthanarayanan431/llm-engineering-course",
+          "scores": {
+            "summary_quality": 6,
+            "technical_depth": 6,
+            "relevance": 9,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要截断为“agent”，未体现 evals、微调与部署阶段"
+            },
+            {
+              "field": "technical_depth",
+              "note": "有工具链与环境管理细节，但无具体项目实现或评测结果"
+            },
+            {
+              "field": "formatting",
+              "note": "tags 为空，受众仅标 developer，未体现学习者定位"
+            }
+          ],
+          "overall_comment": "课程覆盖 prompting→RAG→agents→evals→微调→部署全链路，并说明 uv 环境与项目组织方式，实用性强；摘要截断，缺少效果验证。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 5.6,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/langgptai/awesome-doubao-prompts",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 4,
+            "relevance": 6,
+            "originality": 4,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "以提示词文本与模板为主，无代码、工具或评测支撑"
+            },
+            {
+              "field": "summary",
+              "note": "摘要未提及 README 中的模型版本动态与结构化模板"
+            },
+            {
+              "field": "formatting",
+              "note": "tags 为空，受众标注 developer 与 general-user 但未区分场景"
+            }
+          ],
+          "overall_comment": "中文豆包提示词合集，分类清晰并附模型动态说明，对提示工程用户有参考价值；但属资源汇编，缺少工程实现与可验证数据，模型发布信息无法独立核实。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.85,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/JuliusBrussee/cavegemma",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 8,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要未体现评测指标与失败分析，信息略简"
+            },
+            {
+              "field": "technical_depth",
+              "note": "未说明 LoRA 超参、训练数据规模与复现步骤细节"
+            },
+            {
+              "field": "formatting",
+              "note": "tags 为空，受众未标注研究者与开发者区分"
+            }
+          ],
+          "overall_comment": "将极简风格通过 LoRA 烘焙进权重，给出 193 条留出样本上的 token 缩减、语义相似度与代码保真指标，并坦承训练过滤缺陷，证据充分；Gemma 4 31B 等细节无法从摘录独立核实。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 5,
+        "total_count": 5,
+        "passed_count": 1
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-09-12.json",
+    "knowledge/articles/2026-09-12-github-trending-juliusbrussee-cavegemma.json",
+    "knowledge/metrics/cost-2026-09-12.json"
+  ],
+  "flagged_at": "2026-12-28T22:26:10Z",
+  "iteration": 1,
+  "analyses_count": 4,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 Shrikant922/training-data-bot，The Autonomous Pipeline from Raw Documents to Production LLM",
+      "tech_highlights": [
+        "Python 项目, 132 stars"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(132 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 agenticloops-ai/agentic-ai-engineering，Hands-on tutorials for building AI agents from scratch. Lear",
+      "tech_highlights": [
+        "Python 项目, 417 stars",
+        "标签: agentic, agentic-ai, agentic-loop"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(417 stars)和标签(agentic, agentic-ai, agentic-loop)的启发式评分。",
+      "suggested_tags": [
+        "agentic",
+        "agentic-ai",
+        "agentic-loop",
+        "agentic-patterns",
+        "agentic-rag"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 ananthanarayanan431/llm-engineering-course，Step-by-step LLM engineering course: prompting → RAG → agent",
+      "tech_highlights": [
+        "Python 项目, 129 stars",
+        "标签: ai-agents, ai-engineering, fine-tuning"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(129 stars)和标签(ai-agents, ai-engineering, fine-tuning)的启发式评分。",
+      "suggested_tags": [
+        "ai-agents",
+        "ai-engineering",
+        "fine-tuning",
+        "langchain",
+        "langgraph"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "收集整理豆包AI提示词的中文提示词库，涵盖写作、编程、分析、创意等场景，并附豆包模型动态说明。",
+      "tech_highlights": [
+        "按写作、编程、分析、创意等场景分类整理提示词",
+        "提供结构化提示词模板与生图提示词示例",
+        "附带豆包模型版本动态及提示词写法建议"
+      ],
+      "relevance_score": 4,
+      "reason": "属于提示词资源合集，对使用豆包的用户有参考价值，但不涉及代码、工具或可复用的工程实现，技术深度有限；README 中关于模型发布的信息无法独立核实。",
+      "suggested_tags": [
+        "prompt-engineering",
+        "doubao",
+        "awesome-list",
+        "chinese-ai"
+      ],
+      "audience": [
+        "developer",
+        "general-user"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 4.2,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/Shrikant922/training-data-bot",
+        "scores": {
+          "summary_quality": 5,
+          "technical_depth": 2,
+          "relevance": 7,
+          "originality": 3,
+          "formatting": 4
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要截断为“Production LLM”，未完整呈现项目定位"
+          },
+          {
+            "field": "technical_depth",
+            "note": "证据仅含语言与星标，无实现细节、数据或评测信息"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 为空，suggested_tags 仅泛化的 open-source，受众标注单一"
+          }
+        ],
+        "overall_comment": "仅有项目名、一句话简介和星标数，摘要被截断，缺乏技术细节与标签，难以评估实际内容。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 6.75,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/agenticloops-ai/agentic-ai-engineering",
+        "scores": {
+          "summary_quality": 6,
+          "technical_depth": 6,
+          "relevance": 9,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要截断为“Learn”，未覆盖 README 中的核心内容"
+          },
+          {
+            "field": "technical_depth",
+            "note": "有架构层面描述，但无具体代码示例、性能或评测数据"
+          },
+          {
+            "field": "formatting",
+            "note": "tags 字段为空，未与已有 topics 对齐"
+          }
+        ],
+        "overall_comment": "README 明确从零实现 agent loop、工具执行器、记忆层与评测框架，相关性高；但摘要被截断，且缺少量化效果证据。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 6.6,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/ananthanarayanan431/llm-engineering-course",
+        "scores": {
+          "summary_quality": 6,
+          "technical_depth": 6,
+          "relevance": 9,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要截断为“agent”，未体现 evals、微调与部署阶段"
+          },
+          {
+            "field": "technical_depth",
+            "note": "有工具链与环境管理细节，但无具体项目实现或评测结果"
+          },
+          {
+            "field": "formatting",
+            "note": "tags 为空，受众仅标 developer，未体现学习者定位"
+          }
+        ],
+        "overall_comment": "课程覆盖 prompting→RAG→agents→evals→微调→部署全链路，并说明 uv 环境与项目组织方式，实用性强；摘要截断，缺少效果验证。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 5.6,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/langgptai/awesome-doubao-prompts",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 4,
+          "relevance": 6,
+          "originality": 4,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "以提示词文本与模板为主，无代码、工具或评测支撑"
+          },
+          {
+            "field": "summary",
+            "note": "摘要未提及 README 中的模型版本动态与结构化模板"
+          },
+          {
+            "field": "formatting",
+            "note": "tags 为空，受众标注 developer 与 general-user 但未区分场景"
+          }
+        ],
+        "overall_comment": "中文豆包提示词合集，分类清晰并附模型动态说明，对提示工程用户有参考价值；但属资源汇编，缺少工程实现与可验证数据，模型发布信息无法独立核实。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.85,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/JuliusBrussee/cavegemma",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 8,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要未体现评测指标与失败分析，信息略简"
+          },
+          {
+            "field": "technical_depth",
+            "note": "未说明 LoRA 超参、训练数据规模与复现步骤细节"
+          },
+          {
+            "field": "formatting",
+            "note": "tags 为空，受众未标注研究者与开发者区分"
+          }
+        ],
+        "overall_comment": "将极简风格通过 LoRA 烘焙进权重，给出 193 条留出样本上的 token 缩减、语义相似度与代码保真指标，并坦承训练过滤缺陷，证据充分；Gemma 4 31B 等细节无法从摘录独立核实。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 5,
+      "total_count": 5,
+      "passed_count": 1
+    }
+  },
+  "errors": []
+}

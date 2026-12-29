@@ -1,0 +1,30 @@
+{
+  "id": "github-20261011-zetaalphavector-ragelo",
+  "title": "zetaalphavector/RAGElo: RAGElo 是一个基于 Elo 评分系统的 RAG 智能体评估工具，通过 LLM 成对评判多个提示与流水线变体的回答，",
+  "source": "github-trending",
+  "source_url": "https://github.com/zetaalphavector/RAGElo",
+  "collected_at": "2026-10-11T00:00:00Z",
+  "summary": "RAGElo 是一个基于 Elo 评分系统的 RAG 智能体评估工具，通过 LLM 成对评判多个提示与流水线变体的回答，生成锦标赛式排名。",
+  "analysis": {
+    "tech_highlights": [
+      "用 Elo 锦标赛排名比较不同 RAG 流水线与提示变体",
+      "借助强 LLM 作为成对评判者，规避与金标准直接比对",
+      "提供 Python 库与 CLI 两种使用方式"
+    ],
+    "relevance_score": 7,
+    "reason": "针对 RAG 评估这一实际痛点提供可直接使用的排名工具，对构建和调优 RAG 系统的开发者有直接帮助；但方法依赖 LLM 评判，规模与可靠性受限于外部模型，且项目成熟度与社区影响尚不明确。",
+    "risks": []
+  },
+  "tags": [
+    "rag",
+    "llm-evaluation",
+    "elo-rating",
+    "python",
+    "llm-as-judge"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

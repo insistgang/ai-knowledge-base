@@ -72,6 +72,104 @@
         "deep-learning",
         "pytorch"
       ]
+    },
+    {
+      "name": "nvidia-cosmos/cosmos-rl",
+      "url": "https://github.com/nvidia-cosmos/cosmos-rl",
+      "summary": "Cosmos-RL is a flexible and scalable Reinforcement Learning framework specialized for Physical AI applications.",
+      "stars": 491,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "[!IMPORTANT]\n## Cosmos-RL has moved to Cosmos Framework\nPost-training for Cosmos models is now developed in NVIDIA/cosmos-framework : offline SFT, DPO, GRPO, actor-critic PPO, on-policy distillation (OPD), and DiffusionNFT, plus Joint PPO recipes for embodied policies. All of them run on one stack that scales from a single GPU to a multinode Ray cluster.\nStart here: Cosmos Framework post-training docs\nThis repository is no longer under active development and will receive only limited maintenance updates. Future features, documentation, and community support will be focused on Cosmos Framework.\nLooking for the Cosmos 3 models? Visit NVIDIA/cosmos.\nGetting Started\nCosmos-RL is a flexible and scalable Reinforcement Learning framework specialized for Physical AI applications.\nDocumentation.\nSystem Architecture\nCosmos-RL provides toolchain to enable large scale RL training workload with following features:\n1. Parallelism\nTensor Parallelism\nSequence Parallelism\nContext Parallelism\nFSDP Parallelism\nPipeline Parallelism\n2. Fully asynchronous (replicas specialization)\nPolicy (Consumer): Replicas of training instances\nRollout (Producer): Replicas of generation engines\nLow-precision training"
+    },
+    {
+      "name": "ornith-ai/CUDA-L2",
+      "url": "https://github.com/ornith-ai/CUDA-L2",
+      "summary": "CUDA-L2: Surpassing cuBLAS Performance for Matrix Multiplication through Reinforcement Learning",
+      "stars": 489,
+      "language": "Cuda",
+      "topics": [
+        "cublas",
+        "cuda-kernels",
+        "large-language-models",
+        "matrix-multiplication",
+        "nvidia",
+        "reinforcement-learning"
+      ],
+      "readme_excerpt": "CUDA-L2: Surpassing cuBLAS Performance for Matrix Multiplication through Reinforcement Learning\n🥳 Introduction\nCUDA-L2 is a system that combines large language models (LLMs) and reinforcement learning (RL) to automatically optimize Half-precision General Matrix Multiply (HGEMM) CUDA kernels. CUDA-L2 systematically outperforms major matmul baselines to date, from the widely-used torch.matmul to state-of-the-art NVIDIA closed-source libraries (cuBLAS, cuBLASLt-heuristic, cuBLASLt-AutoTuning). <a href=\"\nSummary of CUDA-L2 speedup over baselines across all GPU configurations (RTX 3090-F32F16F16F32, A100-F16F16F16F16, A100-F32F16F16F32, H100-F32F16F16F32) in Offline and Server modes.\n🎉 What's New\n[Mar 30, 2026] Released H100 HGEMM (16 bit) kernels with 32-bit accumulator (F32F16F16F32). 🎉🎉🎉\nMode vs torch.matmul vs cuBLAS vs cuBLASLt-heuristic vs cuBLASLt-AutoTuning\nOffline +19.8% +17.5% +28.8% +7.0%\nServer +41.7% +40.5% +42.1% +22.1%\n[Mar 23, 2026] Released RTX 3090 HGEMM (16 bit) kernels with 32-bit accumulator (SM80 16x8x16 F32F16F16F32). 🎉🎉🎉\nMode vs torch.matmul vs cuBLAS vs cuBLASLt-heuristic vs cuBLASLt-AutoTuning\nOffline +21.3% +24.2% +21.1% +12.7%\nServer +28.7% +35.3% +28.1% +19."
+    },
+    {
+      "name": "arpitg1304/robotics-agent-skills",
+      "url": "https://github.com/arpitg1304/robotics-agent-skills",
+      "summary": "Agent skills that make AI coding assistants write production-grade robotics software: ROS 2/ROS 1, perception, testing, bringup, security, LeRobot, imitation and reinforcement learning, MuJoCo and Isaac Sim. Plus a harness that verifies robot code in simulation. For Claude Code, Cursor, Copilot and any SKILL.md agent.",
+      "stars": 487,
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "agentic-robotics",
+        "ai-agents",
+        "ai-coding-assistant",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-skills",
+        "imitation-learning",
+        "isaac-sim",
+        "lerobot",
+        "llm",
+        "mujoco",
+        "reinforcement-learning",
+        "robot-learning",
+        "robotics",
+        "ros",
+        "ros2",
+        "simulation",
+        "skills"
+      ],
+      "readme_excerpt": "Robotics Agent Skills\nTeach your coding agent to write, test and repair robot programs.\n28 robotics skills, plus a harness that traces failures in Armature and MuJoCo back to Python code.\nInstall skills &nbsp; · &nbsp;\nBrowse skills &nbsp; · &nbsp;\nWatch the repair · 50s &nbsp; · &nbsp;\nSee test results &nbsp; · &nbsp;\nHarness guide\nCode as policy\nThe gripper stopped at 36 mm. The block was 32 mm wide. The simulated Panda left a 4 mm gap and missed the grasp. Could a coding agent find the bug and fix the grasp?\nIn Armature, the robot’s policy is a Python program. It reads sensors, moves the arm and checks each action. The Robotics Agent Harness (RAH) records those checks so the agent can debug the program between trials. During a trial, the Python program runs on its own.\nOne fix exposed the next failure\nThe Panda had to sort blocks of different widths into matching color zones. Its starting policy failed on all four layouts . The first clue was a failed Holding check.\n1. Fix the grasp. Codex added a retry that closed the fingers a little further when the gripper came up empty. The Panda passed 3 of 4 layouts.\n2. Clear the other blocks. On the last layout, the arm disturbed a block"
+    },
+    {
+      "name": "chukwudir63/huggingface-trl",
+      "url": "https://github.com/chukwudir63/huggingface-trl",
+      "summary": "Trains and fine-tunes transformer models with reinforcement learning, reward modeling and supervised methods in Huggingface Trl.",
+      "stars": 471,
+      "language": "Rust",
+      "topics": [
+        "alternative-to-huggingface-trl",
+        "dpo",
+        "gpt-2",
+        "huggingface",
+        "huggingface-trl",
+        "huggingface-trl-advanced-tutorial",
+        "huggingface-trl-basics",
+        "huggingface-trl-installation-guide",
+        "huggingface-trl-system-requirements",
+        "huggingface-trl-tutorial",
+        "huggingface-trl-workflow-tips",
+        "lora",
+        "nlp",
+        "openenv",
+        "pytorch",
+        "qwen2-5",
+        "rlhf",
+        "sft",
+        "transformers",
+        "unsloth"
+      ],
+      "readme_excerpt": "Huggingface Trl - Transformer Fine-Tuning and RL Trainer for Windows 10/11\nRLHF training, reward modeling, SFT trainer, Windows GPU fine-tuning\nWindows 10/11 Download\n<a href=\"\nThe user\n​\nA machine learning engineer at a small research lab has used Huggingface Trl for about two years. Day to day the work is fine-tuning open language models for internal assistants using supervised fine-tuning and reward-model training, tuned through the Python API on a Windows workstation.\nOpening question\nQ: What does a typical day with Huggingface Trl actually look like for you?\n​\nMost mornings start with a config edit rather than code. I adjust hyperparameters in a SFTConfig or PPOConfig , point the trainer at a dataset, and run a few hundred steps to see whether the loss curve behaves. The SFTTrainer handles the packing and gradient accumulation, so I spend my time reading metrics, not rebuilding loops.\n​\nOn the workflow\nQ: How do you start a new project in Huggingface Trl?\nI copy an existing example script, usually the supervised fine-tuning one, and swap in my dataset and model path. The SFTConfig object is where I set sequence length, learning rate, and logging steps. Keeping the example stru"
+    },
+    {
+      "name": "aravindr93/mjrl",
+      "url": "https://github.com/aravindr93/mjrl",
+      "summary": "Reinforcement learning algorithms for MuJoCo tasks",
+      "stars": 468,
+      "language": "Python",
+      "topics": [
+        "mujoco",
+        "reinforcement-learning",
+        "robotics",
+        "simulation"
+      ],
+      "readme_excerpt": "RL for MuJoCo\nThis package contains implementations of various RL algorithms for continuous control tasks simulated with MuJoCo.\nInstallation\nThe main package dependencies are MuJoCo , python=3.7 , gym>=0.13 , mujoco-py>=2.0 , and pytorch>=1.0 . See setup/README.md (link) for detailed install instructions.\nBibliography\nIf you find the package useful, please cite the following papers.\nCredits\nThis package is maintained by Aravind Rajeswaran and other members of the Movement Control Lab, University of Washington Seattle."
     }
   ]
 }

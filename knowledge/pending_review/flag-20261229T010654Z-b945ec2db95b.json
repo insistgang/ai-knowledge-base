@@ -1,0 +1,959 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-10-05T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": 6.85,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/biocypher/biocypher",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 7,
+        "originality": 6,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "摘要中“支持 PostgreSQL、RDF 等多种输出”在 README 摘录中未直接出现，证据支持不足。"
+        },
+        {
+          "field": "technical_depth",
+          "note": "缺少架构与性能等具体技术细节。"
+        }
+      ],
+      "overall_comment": "摘要与 README 一致，框架定位清晰；但摘录未展示架构、性能或适配器细节，技术深度有限，AI/LLM 相关性偏间接。",
+      "raw": {
+        "name": "biocypher/biocypher",
+        "url": "https://github.com/biocypher/biocypher",
+        "summary": "A unifying framework for biomedical research knowledge graphs",
+        "stars": 355,
+        "language": "Python",
+        "topics": [
+          "ai-ready",
+          "biochatter",
+          "bioinformatics",
+          "biomedical",
+          "framework",
+          "knowledge-graph",
+          "neo4j",
+          "ontology",
+          "postgresql",
+          "rdf",
+          "rdfs",
+          "retrieval-augmented-generation",
+          "sql"
+        ],
+        "readme_excerpt": "BioCypher\n❓ Description\nKnowledge graphs (KGs) are an [approach to knowledge\nrepresentation]( that uses graph\nstructure to facilitate exploration and analysis of complex data, often\nleveraging semantic information. They are popular in many research areas,\nincluding the life sciences, due to their versatile use, for instance in data\nstorage, integration, reasoning, and more recently in artificial intelligence.\nThe creation of KGs is a complex task; BioCypher helps you in creating and\nmaintaining your own KG. For more overview, usage notes, and a tutorial, read\nthe docs here.\n<img\nstyle=\"display: block;\nmargin-left: auto;\nmargin-right: auto;\nwidth: 70%;\"\nsrc=\"\nalt=\"Graphical Abstract\" />\n📖 Documentation\nTutorial and developer docs at For a quickstart into your\nown pipeline, you can refer to our [project\ntemplate]( and for an overview of\nexisting and planned adapters for resources and outputs, as well as other\nfeatures, visit our [GitHub Project\nBoard](\n⚙️ Installation / Usage\nInstall the package from PyPI using pip install biocypher . For Neo4j online mode\nsupport, install with pip install biocypher[neo4j] . More comprehensive\ninstallation and configuration instructions can be found"
+      },
+      "analysis": {
+        "summary": "BioCypher 是用于构建和维护生物医学知识图谱的 Python 框架，支持 Neo4j、PostgreSQL、RDF 等多种输出，并提供适配器与项目模板。",
+        "tech_highlights": [
+          "统一的知识图谱构建与维护框架，面向生物医学数据集成",
+          "支持 Neo4j、PostgreSQL、RDF/RDFS 等多种图与关系存储输出",
+          "提供资源适配器、项目模板及教程文档，便于快速搭建流水线",
+          "面向 AI 就绪与检索增强生成（RAG）场景"
+        ],
+        "relevance_score": 7,
+        "reason": "对生物医学知识图谱构建与数据集成有直接帮助，提供多后端输出和适配器生态；但适用范围集中在生物医学领域，且 README 摘录未展示具体性能或架构细节。",
+        "suggested_tags": [
+          "knowledge-graph",
+          "biomedical",
+          "python",
+          "neo4j",
+          "ontology",
+          "rag"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": 6.1,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/DeepReinforcementLearning/DeepReinforcementLearningInAction",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 5,
+        "relevance": 6,
+        "originality": 4,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "未说明具体算法或模型架构，仅提及依赖与测试。"
+        }
+      ],
+      "overall_comment": "准确描述为教材配套 Notebook 代码；属教学示例，技术深度与原创性有限，与 AI/LLM/Agent 相关性较弱。",
+      "raw": {
+        "name": "DeepReinforcementLearning/DeepReinforcementLearningInAction",
+        "url": "https://github.com/DeepReinforcementLearning/DeepReinforcementLearningInAction",
+        "summary": "Code from the Deep Reinforcement Learning in Action book from Manning, Inc",
+        "stars": 852,
+        "language": "Jupyter Notebook",
+        "topics": [],
+        "readme_excerpt": "Deep Reinforcement Learning In Action\nCode Snippets from the Deep Reinforcement Learning in Action book from Manning, Inc\nHow this is Organized\nThe code snippets, listings, and projects are all embedded in Jupyter Notebooks\norganized by chapter. Visit for\ninstructions on installing Jupyter Notebooks.\nThe chapter directories contain the maintained notebooks. See Book compatibility and corrections for API updates and corrections to printed listings, and Errata for links to maintained chapters and the immutable pre-refresh source. Model architectures and the methods described in the text are preserved; stochastic learning results vary between runs.\nRequirements\nIn order to run many of the projects, you'll need at least the NumPy library\nand PyTorch.\nUse a fresh Python 3.13 environment and launch each notebook from its chapter directory. Run python -m unittest discover -s tests -v for the fast checks. See validation results for full training outcomes and tested limits.\nContribute\nIf you experience any issues running the examples, please file an issue.\nIf you see typos or other errors in the book, please edit the Errata.md file and create a pull request.\nAutomated tests\nSee TESTING.md f"
+      },
+      "analysis": {
+        "summary": "Manning《Deep Reinforcement Learning in Action》配套代码，按章节组织的 Jupyter Notebook，涵盖强化学习算法与 PyTorch 实现。",
+        "tech_highlights": [
+          "按章节组织的 Notebook 代码与书中示例对应",
+          "依赖 NumPy 与 PyTorch，提供单元测试与勘误文档",
+          "包含 API 更新说明与可复现性提示（随机结果有波动）"
+        ],
+        "relevance_score": 6,
+        "reason": "作为教材配套代码，对学习强化学习有参考价值，但属于教学示例而非工具或框架，对实际开发/研究的直接帮助有限。",
+        "suggested_tags": [
+          "reinforcement-learning",
+          "pytorch",
+          "jupyter-notebook",
+          "education"
+        ],
+        "audience": [
+          "developer",
+          "researcher",
+          "student"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": 6.25,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/chauncygu/Safe-Reinforcement-Learning-Baselines",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 5,
+        "relevance": 6,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "主要为列表式资源汇总，未展示算法实现细节。"
+        }
+      ],
+      "overall_comment": "摘要准确反映其为资源汇总型仓库；覆盖基准环境与基线列表，但缺少统一代码框架与实现细节，AI/LLM 相关性偏间接。",
+      "raw": {
+        "name": "chauncygu/Safe-Reinforcement-Learning-Baselines",
+        "url": "https://github.com/chauncygu/Safe-Reinforcement-Learning-Baselines",
+        "summary": "The repository is for safe reinforcement learning baselines.",
+        "stars": 817,
+        "language": "Jupyter Notebook",
+        "topics": [
+          "baseline",
+          "reinforcement-learning",
+          "robotics",
+          "safe-reinforcement-learning",
+          "safe-robot-learning",
+          "safety"
+        ],
+        "readme_excerpt": "Safe-Reinforcement-Learning-Baselines\nThe repository is for Safe Reinforcement Learning (RL) research, in which we investigate various safe RL baselines and safe RL benchmarks, including single agent RL and multi-agent RL. If any authors do not want their paper to be listed here, please feel free to contact . (This repository is under actively development. We appreciate any constructive comments and suggestions)\nYou are more than welcome to update this list! If you find a paper about Safe RL which is not listed here, please\nfork this repository, add it and merge back;\nor report an issue here;\nor email .\nThe README is organized as follows:\nSafe-Reinforcement-Learning-Baselines\n1. Environments Supported\n1.1. Safe Single Agent RL benchmarks\n1.2. Safe Multi-Agent RL benchmarks\n2. Safe RL Baselines\n2.1. Safe Single Agent RL Baselines\n2.2. Safe Multi-Agent RL Baselines\n3. Surveys\n4. Theses\n5. Book\n6. Tutorials\n7. Exercise\nPublication\n1. Environments Supported\n1.1. Safe Single Agent RL benchmarks\nAI Safety Gridworlds\nSafety-Gym\nSafety-Gymnasium\n1.2. Safe Multi-Agent RL benchmarks\nSafe Multi-Agent Mujoco\nSafe Multi-Agent Isaac Gym\nSafe Multi-Agent Robosuite\n2. Safe RL Baselines\n2.1. Safe S"
+      },
+      "analysis": {
+        "summary": "安全强化学习基线仓库，汇总单智能体与多智能体安全RL基准环境、算法基线、综述、论文与教程资源。",
+        "tech_highlights": [
+          "覆盖单智能体与多智能体安全RL基准环境（Safety-Gym、Safety-Gymnasium、Safe Multi-Agent Mujoco等）",
+          "整理安全RL算法基线与论文列表，便于对比研究",
+          "包含综述、学位论文、书籍、教程与练习等学习资源",
+          "社区可协作更新，仓库处于活跃开发状态"
+        ],
+        "relevance_score": 7,
+        "reason": "对安全强化学习研究者与开发者有直接参考价值，提供基准环境与基线算法索引；但主要是资源汇总列表，非可直接运行的统一代码框架，且README摘录未展示具体实现细节。",
+        "suggested_tags": [
+          "safe-reinforcement-learning",
+          "reinforcement-learning",
+          "benchmark",
+          "robotics",
+          "multi-agent"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "source": "github",
+      "source_index": 7,
+      "alignment_valid": true,
+      "weighted_total": 4.9,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/momenbasel/htb-writeups",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 5,
+        "relevance": 2,
+        "originality": 4,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "relevance",
+          "note": "主题为网络安全 CTF 题解，与 AI/LLM/Agent 相关性极低"
+        },
+        {
+          "field": "evidence",
+          "note": "500+ 靶机、400+ 挑战等规模声明无法从给定信息核实"
+        }
+      ],
+      "overall_comment": "内容聚合型渗透测试题解仓库，索引与可视化工具设计尚可，但与 AI/LLM/Agent 主题基本无关，规模声明无法核实。",
+      "raw": {
+        "name": "momenbasel/htb-writeups",
+        "url": "https://github.com/momenbasel/htb-writeups",
+        "summary": "The most comprehensive Hack The Box writeup collection - 500+ machines, 400+ challenges, interactive knowledge graph, skill trees, attack path diagrams, ProLabs, Sherlocks, OSCP/CPTS/CRTO prep. Browse: momenbasel.github.io/htb-writeups",
+        "stars": 342,
+        "language": "HTML",
+        "topics": [
+          "active-directory",
+          "cheatsheet",
+          "ctf",
+          "ctf-writeups",
+          "cybersecurity",
+          "ethical-hacking",
+          "hack-the-box",
+          "hacking",
+          "hackthebox",
+          "htb",
+          "htb-writeups",
+          "infosec",
+          "oscp",
+          "penetration-testing",
+          "pentest",
+          "privilege-escalation",
+          "red-team",
+          "security",
+          "web-security",
+          "writeups"
+        ],
+        "readme_excerpt": "Hack The Box Writeups - The Ultimate HTB Resource\nThe most comprehensive collection of Hack The Box writeups , walkthroughs , and cheatsheets on GitHub. 500+ machines, 400+ challenges, ProLabs, Sherlocks (DFIR), CTF events, penetration testing methodology, and OSCP/CPTS certification prep - all in one place.\nWhy this repo? Unlike scattered blog posts and single-author collections, this is a structured, searchable index of the entire HTB ecosystem - machines from 2017 to 2026, every CTF event, every challenge category, every ProLab - cross-referenced by technique, difficulty, OS, and certification relevance. Whether you're preparing for OSCP , CPTS , CRTO , or just sharpening your skills, start here.\nBrowse the site for the best experience - interactive tools, search, and dark theme.\nInteractive Tools\nTool Description\nMachine Finder Search & Filter Find machines by difficulty, OS, technique, CVE, or certification. Table and card views with real-time filtering.\nKnowledge Graph Visual Explorer Interactive D3.js force-directed graph mapping 70+ machines to 40+ techniques and 5 certifications.\nAttack Paths Flowcharts Mermaid diagrams showing complete attack chains for 25+ machines - fro"
+      },
+      "analysis": {
+        "summary": "Hack The Box 写题解合集，声称收录 500+ 靶机、400+ 挑战及 ProLabs/Sherlocks，并提供知识图谱、攻击路径图与 OSCP/CPTS 备考索引。",
+        "tech_highlights": [
+          "结构化可搜索的 HTB 靶机/挑战索引，按技术、难度、OS、认证相关性交叉引用",
+          "D3.js 交互式知识图谱，映射 70+ 靶机与 40+ 技术及 5 项认证",
+          "Mermaid 攻击路径流程图，覆盖 25+ 靶机的完整攻击链",
+          "Machine Finder 支持按难度、OS、技术、CVE、认证实时筛选"
+        ],
+        "relevance_score": 6,
+        "reason": "对渗透测试学习者和认证备考者有实用参考价值，索引与可视化工具设计不错；但本质是内容聚合型写题解仓库，非技术框架或工具，且规模与质量声明（500+ 靶机等）无法从给定信息核实，短期技术价值有限。",
+        "suggested_tags": [
+          "hackthebox",
+          "ctf-writeups",
+          "penetration-testing",
+          "oscp",
+          "security-education"
+        ],
+        "audience": [
+          "developer",
+          "student",
+          "security-practitioner"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 8.25,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/LeCAR-Lab/BFM-Zero",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 8,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及最小训练代码（RTX 4090 支持）尚未发布这一限制。"
+            }
+          ],
+          "overall_comment": "摘要准确概括项目定位与开源内容；README 提供了训练环境、依赖与分支结构等具体细节，但最小训练代码尚未发布，且缺少基准结果。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 6.85,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/biocypher/biocypher",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要中“支持 PostgreSQL、RDF 等多种输出”在 README 摘录中未直接出现，证据支持不足。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "缺少架构与性能等具体技术细节。"
+            }
+          ],
+          "overall_comment": "摘要与 README 一致，框架定位清晰；但摘录未展示架构、性能或适配器细节，技术深度有限，AI/LLM 相关性偏间接。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 6.1,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/DeepReinforcementLearning/DeepReinforcementLearningInAction",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 5,
+            "relevance": 6,
+            "originality": 4,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "未说明具体算法或模型架构，仅提及依赖与测试。"
+            }
+          ],
+          "overall_comment": "准确描述为教材配套 Notebook 代码；属教学示例，技术深度与原创性有限，与 AI/LLM/Agent 相关性较弱。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 8.45,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/THUDM/DeepDive",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 8,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及模型检查点尚未发布。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "README 未给出基准评测结果，效果需自行验证。"
+            }
+          ],
+          "overall_comment": "摘要准确涵盖数据合成、多轮 RL 与开源内容；与 LLM Agent 高度相关，方法细节较具体，但模型权重未发布且无基准结果。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 6.25,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/chauncygu/Safe-Reinforcement-Learning-Baselines",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 5,
+            "relevance": 6,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "主要为列表式资源汇总，未展示算法实现细节。"
+            }
+          ],
+          "overall_comment": "摘要准确反映其为资源汇总型仓库；覆盖基准环境与基线列表，但缺少统一代码框架与实现细节，AI/LLM 相关性偏间接。"
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": 7.1,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/Ramseygithub/ai-legal-compliance-assistant",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要未提及依赖阿里云百炼 Embedding API 这一关键约束"
+            },
+            {
+              "field": "evidence",
+              "note": "readme 摘录在“Generates pr”处截断，问答生成部分细节无法核实"
+            }
+          ],
+          "overall_comment": "RAG 与知识图谱结合的垂直法律合规工程链路清晰，但场景局限于纽约州酒类定价法规且依赖阿里云百炼 API，通用性受限。"
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": 8.05,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/GAIR-NLP/DeepResearcher",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 8,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "evidence",
+              "note": "性能提升数据（28.9/7.2 分）来自项目自述，缺少实验设置与基线细节"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 为空，标签需补充"
+            }
+          ],
+          "overall_comment": "端到端 RL 训练深度研究智能体并开源 7B 模型，技术细节与性能数据具体，AI 相关性高；性能数据为项目自述，需独立复现。"
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": 4.9,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/momenbasel/htb-writeups",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 5,
+            "relevance": 2,
+            "originality": 4,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "relevance",
+              "note": "主题为网络安全 CTF 题解，与 AI/LLM/Agent 相关性极低"
+            },
+            {
+              "field": "evidence",
+              "note": "500+ 靶机、400+ 挑战等规模声明无法从给定信息核实"
+            }
+          ],
+          "overall_comment": "内容聚合型渗透测试题解仓库，索引与可视化工具设计尚可，但与 AI/LLM/Agent 主题基本无关，规模声明无法核实。"
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": 7.3,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/leggedrobotics/robotic_world_model",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 6,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "relevance",
+              "note": "属机器人强化学习，与 AI/LLM/Agent 主题仅间接相关"
+            },
+            {
+              "field": "evidence",
+              "note": "readme 摘录含截断的 HTML 链接片段，部分内容不完整"
+            }
+          ],
+          "overall_comment": "腿足机器人基于模型 RL 的完整实现，含在线/离线双范式与真机部署，技术细节扎实；领域专精，与 LLM/Agent 关联较弱。"
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": 7.6,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/snap-stanford/stark",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "evidence",
+              "note": "readme 摘录在“Semi-Str”处截断，基准规模与数据构成细节无法核实"
+            }
+          ],
+          "overall_comment": "NeurIPS D&B 收录的文本+关系型知识库检索基准，提供人工查询集、多基线与 pip 包，对 RAG 评测有直接价值。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 10,
+        "total_count": 10,
+        "passed_count": 6
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-10-05.json",
+    "knowledge/articles/2026-10-05-github-trending-lecar-lab-bfm-zero.json",
+    "knowledge/articles/2026-10-05-github-trending-thudm-deepdive.json",
+    "knowledge/articles/2026-10-05-github-trending-ramseygithub-ai-legal-compliance-assistant.json",
+    "knowledge/articles/2026-10-05-github-trending-gair-nlp-deepresearcher.json",
+    "knowledge/articles/2026-10-05-github-trending-leggedrobotics-robotic-world-model.json",
+    "knowledge/articles/2026-10-05-github-trending-snap-stanford-stark.json",
+    "knowledge/metrics/cost-2026-10-05.json"
+  ],
+  "flagged_at": "2026-12-29T01:06:54Z",
+  "iteration": 1,
+  "analyses_count": 4,
+  "analyses": [
+    {
+      "summary": "BioCypher 是用于构建和维护生物医学知识图谱的 Python 框架，支持 Neo4j、PostgreSQL、RDF 等多种输出，并提供适配器与项目模板。",
+      "tech_highlights": [
+        "统一的知识图谱构建与维护框架，面向生物医学数据集成",
+        "支持 Neo4j、PostgreSQL、RDF/RDFS 等多种图与关系存储输出",
+        "提供资源适配器、项目模板及教程文档，便于快速搭建流水线",
+        "面向 AI 就绪与检索增强生成（RAG）场景"
+      ],
+      "relevance_score": 7,
+      "reason": "对生物医学知识图谱构建与数据集成有直接帮助，提供多后端输出和适配器生态；但适用范围集中在生物医学领域，且 README 摘录未展示具体性能或架构细节。",
+      "suggested_tags": [
+        "knowledge-graph",
+        "biomedical",
+        "python",
+        "neo4j",
+        "ontology",
+        "rag"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "Manning《Deep Reinforcement Learning in Action》配套代码，按章节组织的 Jupyter Notebook，涵盖强化学习算法与 PyTorch 实现。",
+      "tech_highlights": [
+        "按章节组织的 Notebook 代码与书中示例对应",
+        "依赖 NumPy 与 PyTorch，提供单元测试与勘误文档",
+        "包含 API 更新说明与可复现性提示（随机结果有波动）"
+      ],
+      "relevance_score": 6,
+      "reason": "作为教材配套代码，对学习强化学习有参考价值，但属于教学示例而非工具或框架，对实际开发/研究的直接帮助有限。",
+      "suggested_tags": [
+        "reinforcement-learning",
+        "pytorch",
+        "jupyter-notebook",
+        "education"
+      ],
+      "audience": [
+        "developer",
+        "researcher",
+        "student"
+      ]
+    },
+    {
+      "summary": "安全强化学习基线仓库，汇总单智能体与多智能体安全RL基准环境、算法基线、综述、论文与教程资源。",
+      "tech_highlights": [
+        "覆盖单智能体与多智能体安全RL基准环境（Safety-Gym、Safety-Gymnasium、Safe Multi-Agent Mujoco等）",
+        "整理安全RL算法基线与论文列表，便于对比研究",
+        "包含综述、学位论文、书籍、教程与练习等学习资源",
+        "社区可协作更新，仓库处于活跃开发状态"
+      ],
+      "relevance_score": 7,
+      "reason": "对安全强化学习研究者与开发者有直接参考价值，提供基准环境与基线算法索引；但主要是资源汇总列表，非可直接运行的统一代码框架，且README摘录未展示具体实现细节。",
+      "suggested_tags": [
+        "safe-reinforcement-learning",
+        "reinforcement-learning",
+        "benchmark",
+        "robotics",
+        "multi-agent"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "Hack The Box 写题解合集，声称收录 500+ 靶机、400+ 挑战及 ProLabs/Sherlocks，并提供知识图谱、攻击路径图与 OSCP/CPTS 备考索引。",
+      "tech_highlights": [
+        "结构化可搜索的 HTB 靶机/挑战索引，按技术、难度、OS、认证相关性交叉引用",
+        "D3.js 交互式知识图谱，映射 70+ 靶机与 40+ 技术及 5 项认证",
+        "Mermaid 攻击路径流程图，覆盖 25+ 靶机的完整攻击链",
+        "Machine Finder 支持按难度、OS、技术、CVE、认证实时筛选"
+      ],
+      "relevance_score": 6,
+      "reason": "对渗透测试学习者和认证备考者有实用参考价值，索引与可视化工具设计不错；但本质是内容聚合型写题解仓库，非技术框架或工具，且规模与质量声明（500+ 靶机等）无法从给定信息核实，短期技术价值有限。",
+      "suggested_tags": [
+        "hackthebox",
+        "ctf-writeups",
+        "penetration-testing",
+        "oscp",
+        "security-education"
+      ],
+      "audience": [
+        "developer",
+        "student",
+        "security-practitioner"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 8.25,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/LeCAR-Lab/BFM-Zero",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 8,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及最小训练代码（RTX 4090 支持）尚未发布这一限制。"
+          }
+        ],
+        "overall_comment": "摘要准确概括项目定位与开源内容；README 提供了训练环境、依赖与分支结构等具体细节，但最小训练代码尚未发布，且缺少基准结果。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 6.85,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/biocypher/biocypher",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要中“支持 PostgreSQL、RDF 等多种输出”在 README 摘录中未直接出现，证据支持不足。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "缺少架构与性能等具体技术细节。"
+          }
+        ],
+        "overall_comment": "摘要与 README 一致，框架定位清晰；但摘录未展示架构、性能或适配器细节，技术深度有限，AI/LLM 相关性偏间接。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 6.1,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/DeepReinforcementLearning/DeepReinforcementLearningInAction",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 5,
+          "relevance": 6,
+          "originality": 4,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "未说明具体算法或模型架构，仅提及依赖与测试。"
+          }
+        ],
+        "overall_comment": "准确描述为教材配套 Notebook 代码；属教学示例，技术深度与原创性有限，与 AI/LLM/Agent 相关性较弱。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 8.45,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/THUDM/DeepDive",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 8,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及模型检查点尚未发布。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "README 未给出基准评测结果，效果需自行验证。"
+          }
+        ],
+        "overall_comment": "摘要准确涵盖数据合成、多轮 RL 与开源内容；与 LLM Agent 高度相关，方法细节较具体，但模型权重未发布且无基准结果。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 6.25,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/chauncygu/Safe-Reinforcement-Learning-Baselines",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 5,
+          "relevance": 6,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "主要为列表式资源汇总，未展示算法实现细节。"
+          }
+        ],
+        "overall_comment": "摘要准确反映其为资源汇总型仓库；覆盖基准环境与基线列表，但缺少统一代码框架与实现细节，AI/LLM 相关性偏间接。"
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": 7.1,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/Ramseygithub/ai-legal-compliance-assistant",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要未提及依赖阿里云百炼 Embedding API 这一关键约束"
+          },
+          {
+            "field": "evidence",
+            "note": "readme 摘录在“Generates pr”处截断，问答生成部分细节无法核实"
+          }
+        ],
+        "overall_comment": "RAG 与知识图谱结合的垂直法律合规工程链路清晰，但场景局限于纽约州酒类定价法规且依赖阿里云百炼 API，通用性受限。"
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": 8.05,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/GAIR-NLP/DeepResearcher",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 8,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "evidence",
+            "note": "性能提升数据（28.9/7.2 分）来自项目自述，缺少实验设置与基线细节"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 为空，标签需补充"
+          }
+        ],
+        "overall_comment": "端到端 RL 训练深度研究智能体并开源 7B 模型，技术细节与性能数据具体，AI 相关性高；性能数据为项目自述，需独立复现。"
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": 4.9,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/momenbasel/htb-writeups",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 5,
+          "relevance": 2,
+          "originality": 4,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "relevance",
+            "note": "主题为网络安全 CTF 题解，与 AI/LLM/Agent 相关性极低"
+          },
+          {
+            "field": "evidence",
+            "note": "500+ 靶机、400+ 挑战等规模声明无法从给定信息核实"
+          }
+        ],
+        "overall_comment": "内容聚合型渗透测试题解仓库，索引与可视化工具设计尚可，但与 AI/LLM/Agent 主题基本无关，规模声明无法核实。"
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": 7.3,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/leggedrobotics/robotic_world_model",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 6,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "relevance",
+            "note": "属机器人强化学习，与 AI/LLM/Agent 主题仅间接相关"
+          },
+          {
+            "field": "evidence",
+            "note": "readme 摘录含截断的 HTML 链接片段，部分内容不完整"
+          }
+        ],
+        "overall_comment": "腿足机器人基于模型 RL 的完整实现，含在线/离线双范式与真机部署，技术细节扎实；领域专精，与 LLM/Agent 关联较弱。"
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": 7.6,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/snap-stanford/stark",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "evidence",
+            "note": "readme 摘录在“Semi-Str”处截断，基准规模与数据构成细节无法核实"
+          }
+        ],
+        "overall_comment": "NeurIPS D&B 收录的文本+关系型知识库检索基准，提供人工查询集、多基线与 pip 包，对 RAG 评测有直接价值。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 10,
+      "total_count": 10,
+      "passed_count": 6
+    }
+  },
+  "errors": []
+}

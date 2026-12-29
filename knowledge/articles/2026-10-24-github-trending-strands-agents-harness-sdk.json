@@ -1,0 +1,32 @@
+{
+  "id": "github-20261024-strands-agents-harness-sdk",
+  "title": "strands-agents/harness-sdk: Strands Agents 开源 SDK，用于在 Python/TypeScript/Rust 中构建生产级 AI A",
+  "source": "github-trending",
+  "source_url": "https://github.com/strands-agents/harness-sdk",
+  "collected_at": "2026-10-24T00:00:00Z",
+  "summary": "Strands Agents 开源 SDK，用于在 Python/TypeScript/Rust 中构建生产级 AI Agent，内置工具调用、MCP、多智能体、记忆、追踪与评测等能力。",
+  "analysis": {
+    "tech_highlights": [
+      "模型驱动方式，数行代码即可构建 Agent，支持任意模型与云平台",
+      "内置生命周期控制（轮次限制、token 预算、取消、停止原因）",
+      "覆盖 MCP、多智能体模式、记忆/会话、流式输出、护栏、追踪与评测",
+      "进程内运行，无需托管控制平面，支持 Python、TypeScript 及 Rust 预览"
+    ],
+    "relevance_score": 7,
+    "reason": "功能覆盖 Agent 开发全链路，对构建生产级 AI Agent 有直接帮助；但同类框架竞争激烈，且 README 摘录不完整，成熟度与生态需进一步核实。",
+    "risks": []
+  },
+  "tags": [
+    "ai-agents",
+    "agent-framework",
+    "sdk",
+    "mcp",
+    "typescript",
+    "python"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

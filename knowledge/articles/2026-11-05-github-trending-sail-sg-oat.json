@@ -1,0 +1,31 @@
+{
+  "id": "github-20261105-sail-sg-oat",
+  "title": "sail-sg/oat: Oat 是面向 LLM 在线对齐的研究型框架，支持 RL、偏好学习等算法，采用分布式 Actor-Learner-Ora",
+  "source": "github-trending",
+  "source_url": "https://github.com/sail-sg/oat",
+  "collected_at": "2026-11-05T00:00:00Z",
+  "summary": "Oat 是面向 LLM 在线对齐的研究型框架，支持 RL、偏好学习等算法，采用分布式 Actor-Learner-Oracle 架构。",
+  "analysis": {
+    "tech_highlights": [
+      "分布式 Actor-Learner-Oracle 架构：Actor 用 vLLM 加速采样，Learner 用 DeepSpeed ZeRO 提升显存效率，Oracle 以 Mosec 远程服务提供模型奖励",
+      "覆盖 PPO、GRPO、DPO、RLHF、RLVR、Thompson Sampling 等在线对齐与探索算法",
+      "持续跟进前沿：Dr. GRPO 修正优化偏差、LoRA-RL 支持、FP16 与 BF16 精度对比研究"
+    ],
+    "relevance_score": 8,
+    "reason": "对 LLM 对齐与 RL 训练研究有直接帮助，架构清晰且算法覆盖广，并持续集成最新方法；但定位为研究型框架，生产成熟度与生态规模尚不确定。",
+    "risks": []
+  },
+  "tags": [
+    "llm-alignment",
+    "reinforcement-learning",
+    "rlhf",
+    "distributed-training",
+    "grpo",
+    "vllm"
+  ],
+  "audience": [
+    "researcher",
+    "developer"
+  ],
+  "status": "reviewed"
+}

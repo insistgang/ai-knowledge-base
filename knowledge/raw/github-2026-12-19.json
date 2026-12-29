@@ -93,6 +93,107 @@
         "voice-assistant"
       ],
       "readme_excerpt": "🎙️ Pipecat: Real-Time Voice & Multimodal AI Agents\nPipecat is an open-source Python framework for building real-time voice and multimodal conversational agents. Build a single voice agent or a full multi-agent system where specialists hand off, fan out in parallel, and coordinate over a shared bus, locally or distributed across processes and machines. Orchestrate audio and video, AI services, transports, and conversation pipelines effortlessly, so you can focus on what makes your agents unique.\nWant to dive right in? Run pipecat init quickstart or follow the quickstart guide.\n🚀 What you can build\nVoice Assistants – natural, streaming conversations with AI\nMulti-Agent Systems – specialists that hand off, fan out in parallel, or run as sidecars over a shared bus\nAI Companions – coaches, meeting assistants, characters\nMultimodal Interfaces – voice, video, images, and more\nInteractive Storytelling – creative tools with generative media\nBusiness Agents – customer intake, support bots, guided flows\nComplex Dialog Systems – design logic with structured conversations\n🧠 Why Pipecat?\nVoice-first : Integrates speech recognition, text-to-speech, and conversation handling\nPluggable : Supports m"
+    },
+    {
+      "name": "letta-ai/agent-file",
+      "url": "https://github.com/letta-ai/agent-file",
+      "summary": "Agent File (.af): An open file format for serializing stateful AI agents with persistent memory and behavior. Share, checkpoint, and version control agents across compatible frameworks.",
+      "stars": 1228,
+      "language": "TypeScript",
+      "topics": [],
+      "readme_excerpt": "<a href=\"\nAgent File (.af): An open file format for stateful agents .\n[View .af Schema ] [Download .af Examples ] [Contributing ]\nAgent File ( .af ) is an open standard file format for serializing stateful AI agents. Originally designed for the Letta framework, Agent File provides a portable way to share agents with persistent memory and behavior.\nAgent Files package all components of a stateful agent: system prompts, editable memory (personality and user information), tool configurations (code and schemas), and LLM settings. By standardizing these elements in a single format, Agent File enables seamless transfer between compatible frameworks, while allowing for easy checkpointing and version control of agent state.\nBrowsing Agents\nEach agent in this directory has been trained and tuned for specific purposes. You can explore them at:\nFeatured Agents\nAgent Author Description\nLoop @letta-ai A ChatGPT alternative focused on memory. Direct, dry, remembers everything.\nDeploying an Agent\nYou can deploy any agent file to your own Letta server using the ADE, REST API, or SDK.\nUsing the Agent Development Environment (ADE)\n1. Download the .af file from this repository\n2. Open Letta ADE\n3. Cl"
+    },
+    {
+      "name": "haris-musa/excel-mcp-server",
+      "url": "https://github.com/haris-musa/excel-mcp-server",
+      "summary": "Excel MCP server: let AI (Claude, Cursor, Codex) create and edit Excel files with charts, PivotTables, slicers and formulas. No Excel required.",
+      "stars": 4448,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "automation",
+        "charts",
+        "claude",
+        "cursor",
+        "excel",
+        "formulas",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "openpyxl",
+        "pivot-table",
+        "python",
+        "spreadsheet",
+        "stdio",
+        "streamable-http",
+        "toolcalling",
+        "vba",
+        "xlsx"
+      ],
+      "readme_excerpt": "<source media=\"(prefers-color-scheme: dark)\" srcset=\"\nExcel MCP Server\nAn open-source Model Context Protocol (MCP) server that lets\nClaude, Cursor, VS Code Copilot, Codex and other AI clients create, read and edit Excel files:\ncharts, PivotTables, formulas, tables and more. It is built on openpyxl , needs no Microsoft\nExcel , and runs on Windows, macOS and Linux.\nInstall and try it at excelmcpserver.com , or see\nQuick start below.\nFeatures\nCharts and PivotTables\nCreate Excel charts with AI: column, bar, line, area, pie, doughnut, radar, scatter and\nbubble, with combos, secondary axes, trendlines and error bars\nThe Excel 2016 chart types: waterfall, histogram, Pareto, box and whisker, treemap, sunburst\nand funnel\nReal PivotTables that Excel refreshes (grouping, calculated fields, \"show values as\",\nlayouts, filters), plus slicers and timelines for PivotTables and tables\nSparklines (line, column, win/loss)\nFormulas and dynamic arrays\nFormulas are calculated without Excel by a built-in engine (479 functions, checked\nagainst more than 25,000 formulas recorded from real Excel), so read range returns values\nfor files that were never opened in Excel, and edits save those results with the f"
+    },
+    {
+      "name": "xuemian168/kuno",
+      "url": "https://github.com/xuemian168/kuno",
+      "summary": "KUNO CMS A full-stack blog application with Go backend and Next.js frontend, containerized with Docker for easy deployment.一个i18n的CMS系统",
+      "stars": 80,
+      "language": "TypeScript",
+      "topics": [
+        "blog",
+        "cms",
+        "content-management-system",
+        "i18n",
+        "llms",
+        "markdown",
+        "multilingual",
+        "nextjs",
+        "rag"
+      ],
+      "readme_excerpt": "中文 English\nKUNO\nKUNO /ˈkuːnoʊ/ — a lightweight, i18n-first CMS built with Go and Next.js. The name comes from \"坤\" (kūn, earth in the I Ching), meaning to carry and support all things.\nA full-stack blog system containerized with Docker for easy deployment.\nDemo\nQUT.EDU.KG\nFeatures\nMarkdown editor with live preview and Mermaid diagram support\n70+ language interface (i18n powered by next-intl)\nDark / light theme toggle\nResponsive, mobile-first layout\nCategory and tag management\nAdmin panel for content management\nCustomizable site title, subtitle, and branding\nSEO optimization with LLMs.txt support for AI search engines\nUsage analytics and performance monitoring\nDocker one-click deployment with blue-green strategy (< 2s downtime)\nHealth checks and automatic rollback on failed deployments\nSupported Languages\nRegion Languages\nCore Chinese, English\nAsian Japanese, Korean, Thai, Vietnamese, Indonesian, Malay, Filipino, Myanmar, Khmer, Lao\nEuropean Spanish, French, German, Russian, Portuguese, Italian, Dutch, Swedish, Danish, Norwegian, Finnish, Polish, Czech, Slovak, Hungarian, Romanian, Bulgarian, Croatian, Serbian, Slovenian, Estonian, Latvian, Lithuanian, Ukrainian, Belarusian, Turkish,"
+    },
+    {
+      "name": "polyuiislab-org/infiAgent",
+      "url": "https://github.com/polyuiislab-org/infiAgent",
+      "summary": "Build your own Cowork, AI Scientist and other SoTA Agents just by editing config files. Support anthropic skills. An infinite-horizon agent framework designed for long-running, complex tasks.",
+      "stars": 1189,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "framework",
+        "sdk",
+        "sdk-python"
+      ],
+      "readme_excerpt": "MLA V3 - Build Domain-Specific SOTA-Level AI Agents\nEnglish 简体中文\n🌟 Introduction\nInfiAgent, also called MLA (Multi-Level Agent), is a framework for long-running general-purpose and domain-specific agents. Define responsibilities, prompts, and tools in YAML, delegate complex work to cooperating agents, and keep execution records and artifacts in files so each step can retrieve the context it needs.\nKey Features\n✅ Long-running execution: Thinking, ReAct, and ReAct Lite loops combine bounded action windows, file-based handoffs, and context compression.\n✅ Hierarchical and parallel agents: retain Researcher's multi-level orchestration and OpenCowork's general-purpose assistant; run independent instances of the same child agent, collect results, and cancel background work.\n✅ Resumable sessions: atomic state writes and durable tool receipts support continuation after interruption. Calls with uncertain side effects are reported for inspection.\n✅ Persistent memory and workspaces: sessions keep separate execution records while sharing project files and artifacts through a workspace.\n✅ Agent Skills and extensible tools: compatible with the Agent Skills standard, custom Python tools, and MCP.\n✅"
+    },
+    {
+      "name": "fengzhizi715/OpenVitamin",
+      "url": "https://github.com/fengzhizi715/OpenVitamin",
+      "summary": "OpenVitamin is a local-first AI execution platform that unifies Agents, Workflows, and multi-model inference into a single programmable system — designed for building real, production-grade AI applications.",
+      "stars": 80,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "agent-orchestration",
+        "agent-runtime",
+        "ai",
+        "ai-agents",
+        "ai-platform",
+        "ai-platforms",
+        "execution-engine",
+        "fastapi",
+        "llama-cpp",
+        "llm",
+        "local-ai",
+        "local-first",
+        "model-routing",
+        "multi-model",
+        "onnxruntime",
+        "openai-compatible",
+        "rag",
+        "workflow"
+      ],
+      "readme_excerpt": "OpenVitamin 大模型与智能体应用平台\n本地优先的 AI 平台，统一承载模型推理、图片生成、工作流编排与智能体能力组合。\nEnglish README\n项目简介\n本地优先、隐私优先 ：面向个人与团队的可私有部署推理平台，统一承载模型推理、工作流执行与智能体能力编排，强调可观测、可审计、可扩展。\n技术架构 ：采用 Vue 前端 + FastAPI 推理网关 。网关统一接入多种推理后端（如 Ollama、LM Studio、本地 GGUF、OpenAI 兼容 API 等），并支持与 OpenClaw 进行后端集成；前端不直连模型与工具，所有调用通过网关统一出口。\n分层角色 ：\nWeb UI ：控制台，负责界面与交互\n推理网关 ：中枢，负责模型路由、请求编排与执行策略\nAgent / Plugin ：能力模块，以插件形式扩展（Skill、Tool、RAG、记忆等）\n亮点\n统一推理网关，覆盖 LLM 、 VLM 、 Embedding 、 ASR 与 Image Generation\n本地模型与云端模型统一纳入一个控制面管理\n文生图工作台支持异步任务、历史记录、缩略图、warmup 与取消\n智能体系统支持 Intent Rules 、 Skill Discovery 、 Tool Calling 与 Direct Tool Result\nWorkflow Control Plane 支持版本化、执行历史与分支 / 循环治理\n内置知识库、RAG、记忆、日志、设置与备份能力\n支持 OpenClaw 后端集成，可作为统一模型入口接入现有 Agent 运行环境\n截图\n适用场景\n统一管理本地模型与云端模型\n搭建多模态聊天与视觉能力\n用 Agent + Skill + Tool 组织能力\n用 Workflow 编排多步 AI 流程\n管理知识库、RAG 与长期记忆\n运行本地文生图模型并管理生成任务\n将 OpenClaw 作为上游模型后端接入统一推理网关\n核心能力\n统一推理 API：LLM / VLM / Embedding / ASR / Image Generation\n多后端模型管理：本地与云端统一接入\n多模态聊天：文本、图像、视觉感知\n文生图工作台：异步任务、历史、缩略图、取消、warmup、详情页\nAgent 系统：Plan-Based 执行、Skill 语义发现、Intent Rules、Tool 调用\nWorkflow Control Plane：版本化、执行记录、节点级状态、分支/循环治理\n知识库与 RAG\n备份与恢复：数据库备份、 model.json 备份\n系统设置、日志、监控与运行时治理\n文生图支持\nQwen Image ：MLX 路径\nFLUX / FLUX.2 / SDXL ：Diffusers 路径\n当前文生图控制面已支持：\nPOST /api/"
     }
   ]
 }

@@ -107,6 +107,66 @@
         "typescript"
       ],
       "readme_excerpt": "OriginLayer\nMulti-modal forensic analysis for AI-generated images.\nOriginLayer runs seven independent measurements over one image and issues one report. Three of\nthose measurements are weighted into a verdict — a local classifier, a vision-language read and an\nin-browser frequency analysis — and the report shows each read's own confidence, status and\nlatency next to the others. When the reads disagree, the verdict says so instead of hiding it.\nVersion 2.0.0 · MIT · Next.js 14 App Router + a Python FastAPI model server.\nWhat you get\nA verdict with a band, not a boolean. Five states — AI GENERATED , LIKELY AI , UNCERTAIN ,\nLIKELY REAL , REAL — derived from a calibrated score, plus a trust line that names the spread\nbetween the reads.\nSeven measurements per image. Each one is scored and timed on its own row.\nAttribution, when there is evidence for it. Six generator profiles (DALL-E, Midjourney,\nStable Diffusion, Adobe Firefly, Google Imagen, Flux) and a watermark cascade for SynthID, C2PA\nand Stable Diffusion marks.\nA spatial map. Artifact regions are flagged with coordinates and severity rather than a\nsingle whole-frame number.\nReliability accounting. Disagreement-aware calibration,"
+    },
+    {
+      "name": "awslabs/agentcore-rl-toolkit",
+      "url": "https://github.com/awslabs/agentcore-rl-toolkit",
+      "summary": "Scalable, Composable Reinforcement Learning for Real-World Agents with Bedrock AgentCore.",
+      "stars": 133,
+      "language": "Python",
+      "topics": [
+        "agentcore",
+        "agentic-ai",
+        "agentic-rl",
+        "microvm",
+        "rl",
+        "sandbox"
+      ],
+      "readme_excerpt": "🚀 AgentCore RL Toolkit (ART)\nScalable, Composable Reinforcement Learning for Real-World Agents.\nWebsite · Documentation · Getting Started · Blogs · Examples\nAgentCore RL Toolkit (ART) helps developers improve custom agents with\nreinforcement learning on AWS Bedrock AgentCore Runtime . It brings together\nscalable, sandboxed rollouts, token-level trajectory capture, training integrations,\nand examples spanning coding, office automation, and customer service.\nBring your agent framework, tools, and environments. Define your reward function\nand choose either a self-hosted or a managed training backend while keeping most\nof your production code intact.\n📰 News\n[2026/12] Our new AWS Machine Learning Blog post with Phylo shows how training biomedical database agents with ART improved their accuracy from 47.8% to 73.2% .\n[2026/10] Day-0 support for Amazon SageMaker Training Sessions: train your agents on AgentCore and SageMaker with no GPU cluster to manage — a GSM8K agent on GPT-OSS-20B goes from 3% → 83% eval accuracy. See the setup guide.\n🎯 Agents We've Trained\nOur experiments include Strands and OpenHands agents working with real\nrepositories, office applications, and stateful customer-s"
+    },
+    {
+      "name": "wgyhhhh/Mathematical-Foundations-of-Reinforcement-Learning-Notes",
+      "url": "https://github.com/wgyhhhh/Mathematical-Foundations-of-Reinforcement-Learning-Notes",
+      "summary": "《强化学习中的数学原理》笔记-个人学习的思考和补充",
+      "stars": 132,
+      "language": "HTML",
+      "topics": [
+        "knowledge-sharing",
+        "personal-notes",
+        "reinforcement-learning"
+      ],
+      "readme_excerpt": "<a href=\"\n🚀 立即在线阅读\n🤖 《强化学习中的数学原理》-个人笔记与思考总结\n理解强化学习的数学原理，并通过实例深入掌握核心算法\n🎯 笔记介绍\n&emsp;&emsp;本笔记是对赵世钰老师所著《强化学习中的数学原理》的个人思考与总结， 笔者将其做成了网页模式，方便大家随时随地在掌上设备阅读 。在此基础上，我还补充了对书中核心算法的实现，以便读者能获得更直观的理解。书中首先从基础概念入手，讲解Bellman公式和Bellman最优公式，接着扩展到基于模型（model-based）和无模型（model-free）的强化学习算法，最终推广到基于函数逼近的强化学习算法。若读者在强化学习方面没有背景知识，只需具备一定的线性代数和概率论基础即可阅读本书。而对于已有一些强化学习知识背景的读者，本笔记则可以帮助深入理解相关问题。\n📖 内容导航\n章节 关键内容 状态\n前言 本笔记的缘起、背景及阅读建议 ✅\n第一章 基本概念 强化学习的基本概念 ✅\n第二章 状态值与贝尔曼方程 回报、状态值、Bellman方程 ✅\n第三章 最优状态值与贝尔曼最优方程 最优状态值、最优策略、Bellman最优方程 ✅\n第四章 值迭代与策略迭代 值迭代算法、策略迭代算法、截断策略迭代算法 ✅\n第五章 蒙特卡罗方法 MC Basic、MC Exploring Starts、MC-Greedy ✅\n第六章 随机近似算法 Robbins-Monro算法、Dvoretzky定理、随机梯度下降 ✅\n第七章 时序差分算法 Sarsa、n步Sarsa、Q-learning、 Off-policy、On-policy ✅\n第八章 值函数方法 基于值函数的TD算法、Sarsa、Q-learning ✅\n第九章 策略梯度方法 策略梯度、REINFORCE ✅\n第十章 演员-评论家算法 优势演员-评论家、异策略演员-评论家、确定性演员-评论家 ✅\n算法实现详解 核心算法Python实现 🚧\n🚧 算法实现详解\n笔者正在使用Python实现本书中的部分核心算法，读者可以通过结合阅读，获得更直观的理解。同时笔者正在同步实现近年来RL4LLM的一些算法理论知识和代码复现的讲解。\n🤝 如何贡献\n如果你对强化学习感兴趣，可以参与到该笔记的完善中！❤️\n💡 内容完善 - 帮助改进笔记内容\n📝 报告问题 - 发现问题请提交 Issue"
+    },
+    {
+      "name": "sharpa-robotics/sharpa-rl-lab",
+      "url": "https://github.com/sharpa-robotics/sharpa-rl-lab",
+      "summary": "Sharpa reinforcement learning example in  Isaac Lab",
+      "stars": 132,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Overview\nThis is a repo for reinforcement learning sim2real rotation demo on SharpaWave, provides a step-by-step guide for training, visualizing and deploying.\n1. Environment Setup\n1.1. Follow the official Isaaclab installation guide:\nInstall IsaacLab.\nUbuntu 22.04, conda environment, release/2.2.0 and release/2.3.0 have been tested.\nCAUTION⚠️: A minimum of 32GB RAM is required. For specific requirements, please refer to requirements.\n1.2. Install this repo:\n2. Training\n2.1. Generate grasp cache\n2.2. Train the policy\n2.3. Distillation\n3. Visualization\n3.1. Visualize trained policy\n3.2. Visualize distillated policy\n4. Deploy\n4.1. Prepare SharpaWave and object\n1. Calibrate SharpaWave through SharpaPilot.\n2. A cylinder with radius of 24mm and height of 60mm via 3D priting is recommended under default configuration.\n4.2. Deploy on SharpaWave (HostComputer Tactile, Recommended)\n4.2.1. Configure docker\n4.2.2. Deploy\n4.3. Deploy on SharpaWave (OnBoard Tactile)\n4.3.1. Configure SharpaWaveSDK (For Deploy)\n4.3.2. Deploy\n5. Configure your own task via modifying the config file\nPlease refer to rl isaaclab/tasks/inhand rotate/sharpa wave env cfg.py and rl isaaclab/tasks/inhand rotate/sharpa wav"
+    },
+    {
+      "name": "AMD-AGI/AgentKernelArena",
+      "url": "https://github.com/AMD-AGI/AgentKernelArena",
+      "summary": "AgentKernelArena is a platform for evaluating and training AI agents for GPU kernel optimization, combining realistic tasks, correctness validation, and performance-based rewards for reinforcement learning.",
+      "stars": 132,
+      "language": "Python",
+      "topics": [
+        "agent-evaluation",
+        "gpu-kernels",
+        "llamas"
+      ],
+      "readme_excerpt": "AgentKernelArena: An RL Environment for GPU Kernel Agents\nDevelop and evaluate kernel optimization policies with real GPU feedback.\nAgentKernelArena (AKA) provides GPU optimization tasks, controlled execution and independently evaluated reward signals for agent reinforcement learning. Tasks range from individual operators to end-to-end model workloads. Use Arena to collect task outcomes for an external RL pipeline, evaluate trained policies, and compare agents, models, prompts or tools under the same conditions.\nQuickstart · Tasks · Rewards and results · Agent comparison · Documentation\nChoose what to evaluate\nTask scope What the agent can change What Arena measures\nKernel tasks Implement and optimize one operator in one scenario in the language the run selects ( target language : Triton, Gluon, HIP, FlyDSL or AMDGPU assembly). Correctness against a high-precision PyTorch reference and cold-cache CUDA-graph GPU time against the task's vendored baseline.\nEnd-to-end tasks Rewrite kernel implementations and fuse computation across the model's declared source trees. Model correctness and serving throughput under a fixed workload.\nFor end-to-end tasks, model weights, precision, TP/EP/PP"
+    },
+    {
+      "name": "Tsinghua-dhy/UR2",
+      "url": "https://github.com/Tsinghua-dhy/UR2",
+      "summary": "UR2: Unify RAG and Reasoning through Reinforcement Learning",
+      "stars": 131,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "UR²: Unified RAG and Reasoning through Reinforcement Learning\nPaper Link : [\nModel Link : Modelscope UR2 Models\n🎉 Accepted as ACL 2026 ORAL Paper\n🔍 Overview\nUR² is a general framework that unifies retrieval-augmented generation (RAG) and reinforcement learning (RL) for dynamic coordination between retrieval and reasoning .\nIt scales across mathematical reasoning, medical QA, and general-domain tasks , matching or surpassing GPT-4o-mini with 3B–8B open-source models.\n✨ Highlights\n🚀 Unified RAG + RL Framework — bridges knowledge retrieval and multi-step reasoning.\n🎯 Difficulty-Aware Curriculum — learns when to retrieve, reducing unnecessary calls.\n📚 Hybrid Knowledge Access — combines offline corpora + LLM summaries for accuracy and robustness.\n🏆 Two-Stage RL Optimization — decouples retrieval skill acquisition and answer refinement.\n🌏 Strong Multi-Domain Generalization — performs well in math , medicine , MMLU-Pro , and open-domain QA .\n🛠 Method Overview\n1. LLM-Summarized Retrieval Corpus\nOffline curated corpora + concise LLM summaries.\nReduces hallucinations, boosts cross-domain robustness.\n2. Difficulty-Aware Curriculum\nCategorizes samples into Easy / Medium / Hard.\nRetrieval only"
     }
   ]
 }

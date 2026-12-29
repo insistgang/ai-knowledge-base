@@ -1,0 +1,616 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-08-16T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/ThinkFlowLab/system1-agents",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "ThinkFlowLab/system1-agents",
+        "url": "https://github.com/ThinkFlowLab/system1-agents",
+        "summary": "System 1 decision models (Jev, Laya, Cua-S1) as brain for agents: Browser use, computer use, games and robotics",
+        "stars": 189,
+        "language": "Python",
+        "topics": [
+          "ai-agents",
+          "browser-agent",
+          "browser-automation",
+          "claude-code-plugin",
+          "computer-use",
+          "cua",
+          "decision-model",
+          "jev",
+          "laya",
+          "mcp-server",
+          "openjiuwen",
+          "system-one"
+        ],
+        "readme_excerpt": "[!NOTE]\nGive your agents a System 1 decision model. Start from a prebuilt agent or build your own.\nDescribe the task. Claude Code or Codex runs a prebuilt agent or builds a new one, on Jev,\nLaya or Cua-S1 Nano.\nBrowser use, computer use, robotics and games ship ready to run.\nUp to 6× faster and 25× cheaper than a chat model, at the same score.\nQuickstart · From Claude Code or Codex · Benchmarks · Docs\nscenario Jev chat model speedup Jev cost chat model cost more expensive\nBrowser use (Allrecipes)† 35.7 s 138.7 s 3.89× $0.091356 $1.494331 16.4×\nCustom agent (ticket router, 30 tickets) 12.7 s 65.3 s 5.14× $0.000764 $0.014800 19.4×\nComputer use (Windows Calculator) 17.2 s 30.1 s 1.75× $0.000447 $0.003002 6.7×\nRobotics (ALFWorld) 7.4 s 25.7 s 3.47× $0.000221 $0.002800\\ 12.7×\nGames (2048, 20 moves) 27.1 s 68.5 s 2.53× $0.000447 $0.006139 13.7×\nGames (Millionaire) 15.3 s 21.6 s 1.41× $0.000168 $0.000892 5.3×\nGames (Blackjack) 2.3 s 14.7 s 6.39× $0.000021 $0.000531 25.3×\n† The first Allrecipes task of the WebVoyager task set\n(He et al., 2024, Apache-2.0, attribution in NOTICE): a vegetarian\nlasagna with over 100 reviews, 4.5 stars or more, for 6. The chat model of that row is Claude Fable"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 ThinkFlowLab/system1-agents，System 1 decision models (Jev, Laya, Cua-S1) as brain for ag",
+        "tech_highlights": [
+          "Python 项目, 189 stars",
+          "标签: ai-agents, browser-agent, browser-automation"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(189 stars)和标签(ai-agents, browser-agent, browser-automation)的启发式评分。",
+        "suggested_tags": [
+          "ai-agents",
+          "browser-agent",
+          "browser-automation",
+          "claude-code-plugin",
+          "computer-use"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/kingbootoshi/nano-banana-2-skill",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "kingbootoshi/nano-banana-2-skill",
+        "url": "https://github.com/kingbootoshi/nano-banana-2-skill",
+        "summary": "AI image generation CLI powered by Gemini 3 Pro. Green screen transparency, reference images, style transfer. Also a Claude Code plugin.",
+        "stars": 429,
+        "language": "TypeScript",
+        "topics": [],
+        "readme_excerpt": "Nano Banana 2 Skill\nAI image generation CLI powered by Gemini 3.1 Flash Image Preview (default) with support for Gemini 3 Pro and any Gemini model. Multi-resolution (512-4K), aspect ratios, cost tracking, broadcast-grade green screen transparency, reference images, and style transfer.\nAlso ships as a Claude Code skill for AI-assisted image generation workflows.\nInstall\nRequirements: Bun, FFmpeg + ImageMagick (for transparent mode)\nGet a Gemini API key at Google AI Studio.\nNow you can use nano-banana from anywhere.\nAs a Claude Code Skill\nWhen installed as a Claude Code skill, just say /init and Claude will clone the repo, install deps, and link the command for you. Then use it by saying \"generate an image of...\" and Claude handles the rest.\nFallback (if bun link doesn't work)\nUsage\nModels\nAlias Model Best For\nflash , nb2 Gemini 3.1 Flash Image Preview Speed, cost, high-volume\npro , nb-pro Gemini 3 Pro Image Preview Highest quality, complex composition\nAspect Ratios\nSupported: 1:1 , 16:9 , 9:16 , 4:3 , 3:4 , 3:2 , 2:3 , 4:5 , 5:4 , 21:9\nReference Images\nEdit, transform, or combine existing images:\nTransparent Assets\nGenerate assets with transparent backgrounds using AI-powered backgr"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 kingbootoshi/nano-banana-2-skill，AI image generation CLI powered by Gemini 3 Pro. Green scree",
+        "tech_highlights": [
+          "TypeScript 项目, 429 stars"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(429 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/BaseModelAI/cleora",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "BaseModelAI/cleora",
+        "url": "https://github.com/BaseModelAI/cleora",
+        "summary": "Cleora AI is a general-purpose open-source model for efficient, scalable learning of stable and inductive entity embeddings for heterogeneous relational data. Created by Synerise.com team.",
+        "stars": 546,
+        "language": "Python",
+        "topics": [
+          "ai",
+          "cleora-embeddings",
+          "datasets",
+          "deepwalk",
+          "embeddings",
+          "entity",
+          "graphs",
+          "hypergraphs",
+          "inductive-entity-embeddings",
+          "machine-learning",
+          "ml",
+          "pytorch-biggraph",
+          "synerise"
+        ],
+        "readme_excerpt": "Cleora\nGraph embeddings in seconds, on a CPU.\nNo sampling, no training, no GPU - and ahead of nine established methods\nat finding what belongs together.\nQuick start &nbsp;·&nbsp;\nBenchmarks &nbsp;·&nbsp;\nPerformance &nbsp;·&nbsp;\nMethodology &nbsp;·&nbsp;\nAll results &nbsp;·&nbsp;\n<a href=\"\npip install pycleora\n23 of 26 graphs on which Cleora is the best of 10 methods at finding a node's held-out neighbours\n1.4 s to embed ogbn-arxiv (169,343 nodes, 1.2M edges) at 1024 dimensions. The baselines: 10.0 s to 18.1 min\n6 GB of memory for Yelp (716,847 nodes, 6.6M edges). The baselines: 15 to 62 GB\nCleora dominates every one of the nine baselines head to head: ahead in 457 of 488 comparisons (94%), and on at least 75% of the graphs against each of them, in every use ( table ).\nTen methods on 26 public graphs at 1024 dimensions; one fixed configuration per method, baselines run from their\nauthors' code. Every benchmark table and figure on this page is generated from the result files, and the\nbenchmark is one command: benchmarks/replicate.sh .\nWhy Cleora\nCleora turns a graph or hypergraph into one vector per node by repeating a single step:\nevery vector becomes the normalised average of its"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 BaseModelAI/cleora，Cleora AI is a general-purpose open-source model for efficie",
+        "tech_highlights": [
+          "Python 项目, 546 stars",
+          "标签: ai, cleora-embeddings, datasets"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(546 stars)和标签(ai, cleora-embeddings, datasets)的启发式评分。",
+        "suggested_tags": [
+          "ai",
+          "cleora-embeddings",
+          "datasets",
+          "deepwalk",
+          "embeddings"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/eosphoros-ai/DB-GPT",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "eosphoros-ai/DB-GPT",
+        "url": "https://github.com/eosphoros-ai/DB-GPT",
+        "summary": "Open-Source Product for Controlled Data Agents",
+        "stars": 20463,
+        "language": "Python",
+        "topics": [
+          "agents",
+          "bgi",
+          "database",
+          "deepseek",
+          "gpt",
+          "gpt-4",
+          "hacktoberfest",
+          "llm",
+          "private",
+          "rag",
+          "security",
+          "vicuna"
+        ],
+        "readme_excerpt": "DB-GPT: Open-Source Product for Controlled Data Agents\nFrom a data question to verifiable queries, analytical reports, and reusable dashboards.\nEnglish · 简体中文 · 日本語 · हिन्दी · മലയാളം · தமிழ்\nQuick start\nConnect your data, establish business definitions, choose expert methods, execute within configured tool and runtime boundaries, and deliver results you can inspect, edit, and reuse.\nDB-GPT goes beyond translating natural language into SQL. It brings data connections, business semantics, expert skills, task orchestration, and analytical artifacts into one workflow: a practical assistant for users and an extensible foundation for developers building AI-native data applications.\nProduct demo · Why DB-GPT? · Product modules · Safety and execution boundaries · Quick start · Community\nProduct demo\nWhy DB-GPT?\nBusiness context before queries\n“Revenue” can mean different date attribution, refund treatment, and scope. The Semantic Center organizes schema metadata, business meanings, metric formulas, and published versions so an agent can work from explicit definitions rather than guess them again for each question.\nExpert methods, not just answers\nUse specialized plugins for queries, analys"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 eosphoros-ai/DB-GPT，Open-Source Product for Controlled Data Agents",
+        "tech_highlights": [
+          "Python 项目, 20463 stars",
+          "标签: agents, bgi, database"
+        ],
+        "relevance_score": 7,
+        "reason": "基于热度(20463 stars)和标签(agents, bgi, database)的启发式评分。",
+        "suggested_tags": [
+          "agents",
+          "bgi",
+          "database",
+          "deepseek",
+          "gpt"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/shhivv/biome-s1",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "shhivv/biome-s1",
+        "url": "https://github.com/shhivv/biome-s1",
+        "summary": "Biome-S1: a A family of tiny System-1 executors for computer-use agents",
+        "stars": 188,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "Biome-S1\nA family of tiny, fast \"System 1\" models for computer-use agents.\nBiome-S1 is an experiment in whether small, fast decision models can be useful for computer-use agents: a planner decides what to do, and a tiny model handles the step-by-step execution. FreeCAD is the testbed. The next step is the same approach for applications without a scripting API, using the operating system's accessibility tree as the interface.\nYou give a Biome-S1 model a goal, an ordered list of features like \"plate 40×30×10 → Ø6 hole at (10, 0) → polar pattern ×6 → fillet the top edges\" . It builds the part step by step. At every step it reads FreeCAD's live state and scores the actions currently available, in a single forward pass ( 1 ms on CPU). No LLM, no vision model, no screenshots.\nModel What it operates Size Held-out parts built correctly, and cleanly Weights\nTaiga-S1 FreeCAD commands : it picks the next command (sketch, pad, pattern, ...) and the runtime fills in each command's dialog 1.2M params 90–100% per suite (100% on every length suite) huggingface.co/shhivv/taiga-s1 · release/hf\nMesa-S1 FreeCAD's interface : toolbar buttons, dialog fields, dropdowns, check boxes, OK and Cancel 1.2M pa"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 shhivv/biome-s1，Biome-S1: a A family of tiny System-1 executors for computer",
+        "tech_highlights": [
+          "Python 项目, 188 stars"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(188 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/ThinkFlowLab/system1-agents",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/kingbootoshi/nano-banana-2-skill",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/BaseModelAI/cleora",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/eosphoros-ai/DB-GPT",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/shhivv/biome-s1",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 5,
+        "passed_count": 0
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-08-16.json",
+    "knowledge/articles/2026-08-16-github-trending-thinkflowlab-system1-agents.json",
+    "knowledge/articles/2026-08-16-github-trending-kingbootoshi-nano-banana-2-skill.json",
+    "knowledge/articles/2026-08-16-github-trending-basemodelai-cleora.json",
+    "knowledge/articles/2026-08-16-github-trending-eosphoros-ai-db-gpt.json",
+    "knowledge/articles/2026-08-16-github-trending-shhivv-biome-s1.json",
+    "knowledge/metrics/cost-2026-08-16.json"
+  ],
+  "flagged_at": "2026-12-28T17:06:05Z",
+  "iteration": 1,
+  "analyses_count": 5,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 ThinkFlowLab/system1-agents，System 1 decision models (Jev, Laya, Cua-S1) as brain for ag",
+      "tech_highlights": [
+        "Python 项目, 189 stars",
+        "标签: ai-agents, browser-agent, browser-automation"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(189 stars)和标签(ai-agents, browser-agent, browser-automation)的启发式评分。",
+      "suggested_tags": [
+        "ai-agents",
+        "browser-agent",
+        "browser-automation",
+        "claude-code-plugin",
+        "computer-use"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 kingbootoshi/nano-banana-2-skill，AI image generation CLI powered by Gemini 3 Pro. Green scree",
+      "tech_highlights": [
+        "TypeScript 项目, 429 stars"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(429 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 BaseModelAI/cleora，Cleora AI is a general-purpose open-source model for efficie",
+      "tech_highlights": [
+        "Python 项目, 546 stars",
+        "标签: ai, cleora-embeddings, datasets"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(546 stars)和标签(ai, cleora-embeddings, datasets)的启发式评分。",
+      "suggested_tags": [
+        "ai",
+        "cleora-embeddings",
+        "datasets",
+        "deepwalk",
+        "embeddings"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 eosphoros-ai/DB-GPT，Open-Source Product for Controlled Data Agents",
+      "tech_highlights": [
+        "Python 项目, 20463 stars",
+        "标签: agents, bgi, database"
+      ],
+      "relevance_score": 7,
+      "reason": "基于热度(20463 stars)和标签(agents, bgi, database)的启发式评分。",
+      "suggested_tags": [
+        "agents",
+        "bgi",
+        "database",
+        "deepseek",
+        "gpt"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 shhivv/biome-s1，Biome-S1: a A family of tiny System-1 executors for computer",
+      "tech_highlights": [
+        "Python 项目, 188 stars"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(188 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/ThinkFlowLab/system1-agents",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/kingbootoshi/nano-banana-2-skill",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/BaseModelAI/cleora",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/eosphoros-ai/DB-GPT",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/shhivv/biome-s1",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 0,
+      "total_count": 5,
+      "passed_count": 0
+    }
+  },
+  "errors": []
+}

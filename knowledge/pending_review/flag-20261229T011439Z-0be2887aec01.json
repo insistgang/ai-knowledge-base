@@ -1,0 +1,1047 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-10-25T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": 6.9,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/attilaszasz/sdd-pilot",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 8,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "README 摘录未提供实现机制、性能或效果验证数据，技术深度有限。"
+        },
+        {
+          "field": "originality",
+          "note": "分阶段工作流与角色代理属常见模式，缺乏可验证的独特创新。"
+        }
+      ],
+      "overall_comment": "摘要准确概括了规范驱动工作流与质量门禁，但证据仅显示提示词/流程封装，缺少效果数据与实现细节。",
+      "raw": {
+        "name": "attilaszasz/sdd-pilot",
+        "url": "https://github.com/attilaszasz/sdd-pilot",
+        "summary": "Replace chaotic AI code generation with a disciplined, spec-driven workflow. SDD Pilot enforces structured development phases and quality gates, leveraging AI agents to conduct online research for best practices and plan your architecture before a single line of code is written.",
+        "stars": 101,
+        "language": "JavaScript",
+        "topics": [
+          "antigravity",
+          "claude-code",
+          "codex",
+          "copilot-coding-agent",
+          "developer-tools",
+          "gemini-cli-extension",
+          "github-copilot",
+          "opencode",
+          "spec-driven",
+          "spec-driven-development",
+          "spec-kit",
+          "vscode",
+          "windsurf"
+        ],
+        "readme_excerpt": "SDD Pilot\nEnhance your AI coding tool with a structured, spec-driven delivery workflow.\nWhat is SDD Pilot?\nMost AI coding tools jump straight to code. SDD Pilot adds a spec-driven development layer on top — so you specify what to build before how to build it.\nPhase-by-phase process — each feature moves through Specify → Plan → Tasks → Implement → QC\nQuality gates — you cannot skip ahead; each phase requires the previous phase's artifacts\nStructured artifacts — specs, plans, tasks, and QC reports live under specs/ /\nSpecialized agents — a dedicated role (Product Manager, Architect, Engineer, QC) handles each phase\nAutopilot mode — run the full pipeline unattended with a single command\nRuntime output: Workflow and sub-agent communication is compact by default. Milestone updates prefer done / issues / next , while safety warnings, destructive actions, and parser-sensitive artifacts stay explicit.\nCompatibility: Works with GitHub Copilot , Antigravity , Windsurf , OpenCode , Claude Code , and OpenAI Codex .\nCodex behavior: Codex wrappers explicitly stop for user answers at interactive decision points instead of inferring the recommended option. /sddp-autopilot remains the explicit unat"
+      },
+      "analysis": {
+        "summary": "SDD Pilot 为 AI 编码工具增加规范驱动开发层，按 Specify→Plan→Tasks→Implement→QC 分阶段推进，并设置质量门禁与专用角色代理。",
+        "tech_highlights": [
+          "分阶段工作流与质量门禁，禁止跳过前置产物",
+          "specs/ 目录下结构化产物（规范、计划、任务、QC 报告）",
+          "PM/架构师/工程师/QC 等专用代理分工",
+          "支持 autopilot 无人值守全流程",
+          "兼容 Copilot、Claude Code、Codex、Windsurf、OpenCode 等"
+        ],
+        "relevance_score": 6,
+        "reason": "思路清晰、对使用 AI 编码工具的团队有流程约束价值，但本质是提示词/工作流封装，缺乏可验证的技术创新，且 README 未提供效果数据，短期价值有限。",
+        "suggested_tags": [
+          "spec-driven-development",
+          "ai-coding-agents",
+          "developer-workflow",
+          "quality-gates",
+          "vscode"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": 5.9,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/awakesecurity/spectacle",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 3,
+        "originality": 6,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "relevance",
+          "note": "形式化验证工具与 AI/LLM/Agent 主题关联度低，证据未体现 AI 相关应用。"
+        },
+        {
+          "field": "technical_depth",
+          "note": "仅提及 TLA 风格规约与反例生成，缺少模型检查算法或实现细节。"
+        }
+      ],
+      "overall_comment": "摘要准确描述嵌入式规约语言与模型检查器，但证据与 AI/LLM/Agent 关联很弱，受众较窄。",
+      "raw": {
+        "name": "awakesecurity/spectacle",
+        "url": "https://github.com/awakesecurity/spectacle",
+        "summary": "Embedded specification language & model checker in Haskell",
+        "stars": 181,
+        "language": "Haskell",
+        "topics": [],
+        "readme_excerpt": "spectacle\nLanguage.Spectacle defines an embedded language for writing formal specifications of software in the temporal logic of actions. Specifications written in spectacle can be model-checked and shown to either be correct with respect to temporal properties or refuted by a counterexample. Examples of specifications written in spectacle are provided under test/integration ."
+      },
+      "analysis": {
+        "summary": "Spectacle 是用 Haskell 实现的嵌入式规约语言与模型检查器，基于时序逻辑 TLA 编写软件形式化规约，可验证时序性质或给出反例。",
+        "tech_highlights": [
+          "嵌入式 DSL：在 Haskell 中直接编写 TLA 风格形式化规约",
+          "内置模型检查器，支持时序性质验证与反例生成",
+          "提供 test/integration 下的规约示例"
+        ],
+        "relevance_score": 6,
+        "reason": "面向形式化验证与模型检查的细分工具，对相关研究者有参考价值，但受众较窄、生态影响有限，短期对一般开发帮助不大。",
+        "suggested_tags": [
+          "haskell",
+          "formal-verification",
+          "model-checking",
+          "tla",
+          "dsl"
+        ],
+        "audience": [
+          "researcher",
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": 6.8,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/MaySudo/Misceo",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 5,
+        "relevance": 8,
+        "originality": 6,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "仅提供预编译二进制与文档，源码未公开，无法验证路由与状态保护实现。"
+        },
+        {
+          "field": "originality",
+          "note": "路由与质量门控思路有参考价值，但缺乏可核实的独特实现证据。"
+        }
+      ],
+      "overall_comment": "摘要准确概括低价优先路由与质量门控，但仓库不含源码，实现细节无法核实。",
+      "raw": {
+        "name": "MaySudo/Misceo",
+        "url": "https://github.com/MaySudo/Misceo",
+        "summary": "Local Anthropic-compatible AI gateway with cheap-first routing, quality gates, safe model handoffs, and an embedded cost dashboard.",
+        "stars": 176,
+        "language": "unknown",
+        "topics": [
+          "ai-agents",
+          "ai-gateway",
+          "anthropic-api",
+          "claude-code",
+          "cost-optimization",
+          "llm-router",
+          "local-first",
+          "model-routing",
+          "multi-model"
+        ],
+        "readme_excerpt": "Misceo\nEnglish · 简体中文\n[!IMPORTANT]\nThis is the official public documentation, issue tracker, and release home\nfor Misceo. The product is distributed as prebuilt binaries through npm.\nSource code is not included in this repository.\nCut AI-agent costs without breaking conversations or tool loops.\nMisceo is a local Anthropic-compatible gateway. It routes eligible requests\nthrough a lower-cost model, checks the completed candidate, and escalates to a\nstronger model when policy requires it.\nUnlike a request-only router, Misceo also protects agent state: session\ncontinuity, cross-model transcript compatibility, and ownership of active tool\nloops.\nWhy Misceo\nStrong-only routing is simple but pays strong-model cost for every request.\nCheap-only routing lowers spend but cannot recover when the answer is empty,\nmalformed, or inadequate.\nA static router decides before generation. Misceo can also inspect the first\ncompleted candidate before choosing which answer the client receives.\nStrategy Decision point Trade-off\nStrong-only Before generation Consistent quality posture; strong-model cost on every request.\nCheap-only Before generation Lowest routing overhead; no automatic recovery.\nStatic ro"
+      },
+      "analysis": {
+        "summary": "Misceo 是本地 Anthropic 兼容 AI 网关，先走低价模型、质量门控后再升级强模型，并保护会话与工具循环状态。",
+        "tech_highlights": [
+          "先低价模型生成、检查候选结果后再决定是否升级强模型",
+          "保护 agent 状态：会话连续性、跨模型对话兼容与工具循环归属",
+          "内置成本仪表盘，强调本地优先与成本优化"
+        ],
+        "relevance_score": 6,
+        "reason": "路由与质量门控思路对降低 AI agent 成本有参考价值，但仓库仅提供预编译二进制和文档，源码未公开，无法核实实现细节，短期直接采用与二次开发价值有限。",
+        "suggested_tags": [
+          "ai-gateway",
+          "llm-router",
+          "cost-optimization",
+          "anthropic-api",
+          "local-first"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "source": "github",
+      "source_index": 7,
+      "alignment_valid": true,
+      "weighted_total": 6.9,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/cybergis/rs-embed",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 7,
+        "relevance": 6,
+        "originality": 6,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "relevance",
+          "note": "主题为遥感基础模型嵌入，与 LLM/Agent 生态关联有限。"
+        },
+        {
+          "field": "evidence",
+          "note": "项目较新，缺少成熟度与生态验证证据。"
+        }
+      ],
+      "overall_comment": "摘要准确说明一行代码获取遥感基础模型嵌入及自有数据支持；与 AI/LLM/Agent 的直接相关性较弱，偏地理空间基础模型工具。",
+      "raw": {
+        "name": "cybergis/rs-embed",
+        "url": "https://github.com/cybergis/rs-embed",
+        "summary": "One line code to get any remote sensing foundation model embeddings for any place and any time",
+        "stars": 172,
+        "language": "Python",
+        "topics": [
+          "earth-observation",
+          "embeddings",
+          "geospatial",
+          "geospatial-foundation-model",
+          "remote-sensing",
+          "remote-sensing-foundation-model",
+          "representation-learning"
+        ],
+        "readme_excerpt": "One line code to get Any Remote Sensing Foundation Model (RSFM) embeddings for Any Place and Any Time\nDocs · StartNow · Releases · Changelog · UseCase · Paper\n🔥 News\nv0.4.0 (Nov 2026): Google Earth Engine downloads are 3–10× faster , with identical pixels. Upgrade with pip install -U rs-embed .\nv0.3.0 (Sep 2026): Bring your own data : embed your own arrays or GeoTIFFs with get embedding from data , no GEE account needed. Guide\nGet Start on I-GUIDE Today!\nTL;DR\nInstall\nFor local development:\nIf this is your first time using Google Earth Engine, authenticate once:\nQuick Example\nTip: Default settings are designed as a trade-off between compute cost and embedding quality. If you have sufficient compute resources, check Choosing Settings and individual model pages to get the best results.\nSee the visualization helper and end-to-end notebook in the repository:\nexamples/plot utils.py\nexamples/playground.ipynb\nBring Your Own Data\n🆕 New: you can now compute embeddings from imagery you already have (your own patches, GeoTIFFs, training cubes), with no Google Earth Engine fetch and no provider auth.\nRegister the pixels once as UserData (raw provider values plus collection, band names, and opt"
+      },
+      "analysis": {
+        "summary": "rs-embed 提供一行代码获取任意地点、任意时间的遥感基础模型嵌入，支持 GEE 下载与自有 GeoTIFF/数组数据。",
+        "tech_highlights": [
+          "统一接口调用多种遥感基础模型（RSFM）生成嵌入",
+          "支持 Google Earth Engine 数据获取，v0.4.0 称下载提速 3–10 倍",
+          "支持自有数据（数组/GeoTIFF）嵌入，无需 GEE 账号",
+          "提供可视化辅助与端到端 notebook 示例"
+        ],
+        "relevance_score": 7,
+        "reason": "对遥感/地理空间开发者与研究者有直接帮助，降低多模型嵌入获取门槛；但项目较新，生态与成熟度尚待验证。",
+        "suggested_tags": [
+          "remote-sensing",
+          "geospatial",
+          "foundation-model",
+          "embeddings",
+          "google-earth-engine"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "source": "github",
+      "source_index": 9,
+      "alignment_valid": true,
+      "weighted_total": 6.3,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/imagine-art/cli",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 5,
+        "relevance": 7,
+        "originality": 4,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "evidence",
+          "note": "未说明模型能力、定价或生成质量，技术细节较少。"
+        }
+      ],
+      "overall_comment": "摘要准确描述 CLI 的多模态生成与 MCP 一键配置；技术深度有限，本质是商业服务封装，依赖账号与付费服务。",
+      "raw": {
+        "name": "imagine-art/cli",
+        "url": "https://github.com/imagine-art/cli",
+        "summary": "Official ImagineArt CLI: AI image, video and music generation from your terminal, plus one-command MCP setup for Claude Code, Cursor and Codex.",
+        "stars": 92,
+        "language": "Shell",
+        "topics": [
+          "ai",
+          "ai-art",
+          "ai-image-generator",
+          "ai-video-generator",
+          "claude-code",
+          "cli",
+          "codex",
+          "cursor",
+          "generative-ai",
+          "higgsfield-alternative",
+          "image-generation",
+          "imagine-art",
+          "imagineart",
+          "mcp",
+          "mcp-server",
+          "model-context-protocol",
+          "text-to-image",
+          "text-to-music",
+          "text-to-video",
+          "video-generation"
+        ],
+        "readme_excerpt": "ImagineArt CLI: AI image, video and music generation from your terminal\nGenerate images in Claude Code: run npx imagineart install claude-code , type /mcp in Claude Code and sign in to ImagineArt, then ask Claude for an image.\nContents\nWhat is ImagineArt CLI?\nInstall\nQuickstart (60 seconds)\nExamples\nModels\nConnect your AI apps\nCommands\nUse it from an agent\nEnvironment variables\nUpdating\nUninstall\nTroubleshooting\nSame prompt, 4 models\nUse it in your app\nRelated projects\nLicense\nWhat is ImagineArt CLI?\nImagineArt CLI is the command-line tool for ImagineArt. It does two jobs. It renders images, videos and music straight from your terminal, and it adds the ImagineArt MCP server ( to the AI apps on your machine so Claude, Cursor, Codex and others can generate for you. Sign in once with your ImagineArt account; there are no keys to copy.\nInstall\nThe CLI is published on npm as @imagineartofficial/mcp . It requires Node 20 or newer ( node -v ).\nnpm (macOS, Linux, Windows)\nThis installs three names for the same command: imagine , imagineart and imagine-mcp .\nmacOS / Linux: Homebrew\nInstalls the same three commands from the ImagineArt Homebrew tap and pulls in Node if you don't have it. The"
+      },
+      "analysis": {
+        "summary": "ImagineArt 官方 CLI，可在终端生成图像、视频和音乐，并一键为 Claude Code、Cursor、Codex 配置 MCP 服务器。",
+        "tech_highlights": [
+          "终端直接生成图像、视频、音乐",
+          "一键配置 MCP 服务器接入 Claude Code/Cursor/Codex",
+          "通过 npm 和 Homebrew 分发，支持 Node 20+"
+        ],
+        "relevance_score": 6,
+        "reason": "对使用 AI 编程代理生成多模态内容的开发者有直接便利，但本质是商业服务的 CLI 封装，技术深度有限，且依赖 ImagineArt 账号与付费服务。",
+        "suggested_tags": [
+          "cli",
+          "mcp",
+          "generative-ai",
+          "image-generation",
+          "video-generation",
+          "ai-agent"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 6.9,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/attilaszasz/sdd-pilot",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "README 摘录未提供实现机制、性能或效果验证数据，技术深度有限。"
+            },
+            {
+              "field": "originality",
+              "note": "分阶段工作流与角色代理属常见模式，缺乏可验证的独特创新。"
+            }
+          ],
+          "overall_comment": "摘要准确概括了规范驱动工作流与质量门禁，但证据仅显示提示词/流程封装，缺少效果数据与实现细节。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 5.9,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/awakesecurity/spectacle",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 3,
+            "originality": 6,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "relevance",
+              "note": "形式化验证工具与 AI/LLM/Agent 主题关联度低，证据未体现 AI 相关应用。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "仅提及 TLA 风格规约与反例生成，缺少模型检查算法或实现细节。"
+            }
+          ],
+          "overall_comment": "摘要准确描述嵌入式规约语言与模型检查器，但证据与 AI/LLM/Agent 关联很弱，受众较窄。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 7.65,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/zilliztech/deep-searcher",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "未提供检索/推理流程细节或基准测试数据，部分能力仍在开发中。"
+            },
+            {
+              "field": "originality",
+              "note": "agentic RAG 与深度研究组合较常见，证据未显示独特技术突破。"
+            }
+          ],
+          "overall_comment": "摘要准确，覆盖多 LLM 与向量数据库的私有数据深度研究，AI 相关性高，但缺少基准与独特算法证据。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 7.45,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/josephleblanc/ploke",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "未说明向量-图数据库构建方式与检索实现细节，稳定性未验证。"
+            },
+            {
+              "field": "formatting",
+              "note": "证据未明确列出受众标签，需依赖推断。"
+            }
+          ],
+          "overall_comment": "摘要准确描述 Rust 专用 RAG 终端工具，向量-图数据库与 cargo test 集成有特色，但处于早期 Alpha。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 6.8,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/MaySudo/Misceo",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 5,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "仅提供预编译二进制与文档，源码未公开，无法验证路由与状态保护实现。"
+            },
+            {
+              "field": "originality",
+              "note": "路由与质量门控思路有参考价值，但缺乏可核实的独特实现证据。"
+            }
+          ],
+          "overall_comment": "摘要准确概括低价优先路由与质量门控，但仓库不含源码，实现细节无法核实。"
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": 8.05,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/osaurus-ai/osaurus",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "evidence",
+              "note": "README 摘录未提供性能、稳定性或实际使用案例，技术深度只能依据架构描述判断。"
+            }
+          ],
+          "overall_comment": "摘要准确概括了纯 Swift、本地优先、模型可替换的 macOS 代理框架；技术细节主要来自 README 的架构描述，缺少性能与成熟度证据。"
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": 7.3,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/existential-birds/beagle",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": 5,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "evidence",
+              "note": "未提供技能实际效果、评测或使用反馈，无法验证质量。"
+            }
+          ],
+          "overall_comment": "摘要准确，技能数量、领域和兼容 Agent 描述清楚；本质是提示词/技能集合，技术深度与原创性有限。"
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": 6.9,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/cybergis/rs-embed",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 6,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "relevance",
+              "note": "主题为遥感基础模型嵌入，与 LLM/Agent 生态关联有限。"
+            },
+            {
+              "field": "evidence",
+              "note": "项目较新，缺少成熟度与生态验证证据。"
+            }
+          ],
+          "overall_comment": "摘要准确说明一行代码获取遥感基础模型嵌入及自有数据支持；与 AI/LLM/Agent 的直接相关性较弱，偏地理空间基础模型工具。"
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": 8.15,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/steel-dev/steel-browser",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "evidence",
+              "note": "反检测效果与资源管理细节缺少实测数据，需实际验证。"
+            }
+          ],
+          "overall_comment": "摘要准确覆盖浏览器 API 的核心能力；技术细节具体（Puppeteer/CDP、会话、代理、反检测、调试），但属于基础设施封装层。"
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": 6.3,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/imagine-art/cli",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 5,
+            "relevance": 7,
+            "originality": 4,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "evidence",
+              "note": "未说明模型能力、定价或生成质量，技术细节较少。"
+            }
+          ],
+          "overall_comment": "摘要准确描述 CLI 的多模态生成与 MCP 一键配置；技术深度有限，本质是商业服务封装，依赖账号与付费服务。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 10,
+        "total_count": 10,
+        "passed_count": 5
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-10-25.json",
+    "knowledge/articles/2026-10-25-github-trending-zilliztech-deep-searcher.json",
+    "knowledge/articles/2026-10-25-github-trending-josephleblanc-ploke.json",
+    "knowledge/articles/2026-10-25-github-trending-osaurus-ai-osaurus.json",
+    "knowledge/articles/2026-10-25-github-trending-existential-birds-beagle.json",
+    "knowledge/articles/2026-10-25-github-trending-steel-dev-steel-browser.json",
+    "knowledge/metrics/cost-2026-10-25.json"
+  ],
+  "flagged_at": "2026-12-29T01:14:39Z",
+  "iteration": 1,
+  "analyses_count": 5,
+  "analyses": [
+    {
+      "summary": "SDD Pilot 为 AI 编码工具增加规范驱动开发层，按 Specify→Plan→Tasks→Implement→QC 分阶段推进，并设置质量门禁与专用角色代理。",
+      "tech_highlights": [
+        "分阶段工作流与质量门禁，禁止跳过前置产物",
+        "specs/ 目录下结构化产物（规范、计划、任务、QC 报告）",
+        "PM/架构师/工程师/QC 等专用代理分工",
+        "支持 autopilot 无人值守全流程",
+        "兼容 Copilot、Claude Code、Codex、Windsurf、OpenCode 等"
+      ],
+      "relevance_score": 6,
+      "reason": "思路清晰、对使用 AI 编码工具的团队有流程约束价值，但本质是提示词/工作流封装，缺乏可验证的技术创新，且 README 未提供效果数据，短期价值有限。",
+      "suggested_tags": [
+        "spec-driven-development",
+        "ai-coding-agents",
+        "developer-workflow",
+        "quality-gates",
+        "vscode"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "Spectacle 是用 Haskell 实现的嵌入式规约语言与模型检查器，基于时序逻辑 TLA 编写软件形式化规约，可验证时序性质或给出反例。",
+      "tech_highlights": [
+        "嵌入式 DSL：在 Haskell 中直接编写 TLA 风格形式化规约",
+        "内置模型检查器，支持时序性质验证与反例生成",
+        "提供 test/integration 下的规约示例"
+      ],
+      "relevance_score": 6,
+      "reason": "面向形式化验证与模型检查的细分工具，对相关研究者有参考价值，但受众较窄、生态影响有限，短期对一般开发帮助不大。",
+      "suggested_tags": [
+        "haskell",
+        "formal-verification",
+        "model-checking",
+        "tla",
+        "dsl"
+      ],
+      "audience": [
+        "researcher",
+        "developer"
+      ]
+    },
+    {
+      "summary": "Misceo 是本地 Anthropic 兼容 AI 网关，先走低价模型、质量门控后再升级强模型，并保护会话与工具循环状态。",
+      "tech_highlights": [
+        "先低价模型生成、检查候选结果后再决定是否升级强模型",
+        "保护 agent 状态：会话连续性、跨模型对话兼容与工具循环归属",
+        "内置成本仪表盘，强调本地优先与成本优化"
+      ],
+      "relevance_score": 6,
+      "reason": "路由与质量门控思路对降低 AI agent 成本有参考价值，但仓库仅提供预编译二进制和文档，源码未公开，无法核实实现细节，短期直接采用与二次开发价值有限。",
+      "suggested_tags": [
+        "ai-gateway",
+        "llm-router",
+        "cost-optimization",
+        "anthropic-api",
+        "local-first"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "rs-embed 提供一行代码获取任意地点、任意时间的遥感基础模型嵌入，支持 GEE 下载与自有 GeoTIFF/数组数据。",
+      "tech_highlights": [
+        "统一接口调用多种遥感基础模型（RSFM）生成嵌入",
+        "支持 Google Earth Engine 数据获取，v0.4.0 称下载提速 3–10 倍",
+        "支持自有数据（数组/GeoTIFF）嵌入，无需 GEE 账号",
+        "提供可视化辅助与端到端 notebook 示例"
+      ],
+      "relevance_score": 7,
+      "reason": "对遥感/地理空间开发者与研究者有直接帮助，降低多模型嵌入获取门槛；但项目较新，生态与成熟度尚待验证。",
+      "suggested_tags": [
+        "remote-sensing",
+        "geospatial",
+        "foundation-model",
+        "embeddings",
+        "google-earth-engine"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "ImagineArt 官方 CLI，可在终端生成图像、视频和音乐，并一键为 Claude Code、Cursor、Codex 配置 MCP 服务器。",
+      "tech_highlights": [
+        "终端直接生成图像、视频、音乐",
+        "一键配置 MCP 服务器接入 Claude Code/Cursor/Codex",
+        "通过 npm 和 Homebrew 分发，支持 Node 20+"
+      ],
+      "relevance_score": 6,
+      "reason": "对使用 AI 编程代理生成多模态内容的开发者有直接便利，但本质是商业服务的 CLI 封装，技术深度有限，且依赖 ImagineArt 账号与付费服务。",
+      "suggested_tags": [
+        "cli",
+        "mcp",
+        "generative-ai",
+        "image-generation",
+        "video-generation",
+        "ai-agent"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 6.9,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/attilaszasz/sdd-pilot",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "README 摘录未提供实现机制、性能或效果验证数据，技术深度有限。"
+          },
+          {
+            "field": "originality",
+            "note": "分阶段工作流与角色代理属常见模式，缺乏可验证的独特创新。"
+          }
+        ],
+        "overall_comment": "摘要准确概括了规范驱动工作流与质量门禁，但证据仅显示提示词/流程封装，缺少效果数据与实现细节。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 5.9,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/awakesecurity/spectacle",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 3,
+          "originality": 6,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "relevance",
+            "note": "形式化验证工具与 AI/LLM/Agent 主题关联度低，证据未体现 AI 相关应用。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "仅提及 TLA 风格规约与反例生成，缺少模型检查算法或实现细节。"
+          }
+        ],
+        "overall_comment": "摘要准确描述嵌入式规约语言与模型检查器，但证据与 AI/LLM/Agent 关联很弱，受众较窄。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 7.65,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/zilliztech/deep-searcher",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "未提供检索/推理流程细节或基准测试数据，部分能力仍在开发中。"
+          },
+          {
+            "field": "originality",
+            "note": "agentic RAG 与深度研究组合较常见，证据未显示独特技术突破。"
+          }
+        ],
+        "overall_comment": "摘要准确，覆盖多 LLM 与向量数据库的私有数据深度研究，AI 相关性高，但缺少基准与独特算法证据。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 7.45,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/josephleblanc/ploke",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "未说明向量-图数据库构建方式与检索实现细节，稳定性未验证。"
+          },
+          {
+            "field": "formatting",
+            "note": "证据未明确列出受众标签，需依赖推断。"
+          }
+        ],
+        "overall_comment": "摘要准确描述 Rust 专用 RAG 终端工具，向量-图数据库与 cargo test 集成有特色，但处于早期 Alpha。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 6.8,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/MaySudo/Misceo",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 5,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "仅提供预编译二进制与文档，源码未公开，无法验证路由与状态保护实现。"
+          },
+          {
+            "field": "originality",
+            "note": "路由与质量门控思路有参考价值，但缺乏可核实的独特实现证据。"
+          }
+        ],
+        "overall_comment": "摘要准确概括低价优先路由与质量门控，但仓库不含源码，实现细节无法核实。"
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": 8.05,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/osaurus-ai/osaurus",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "evidence",
+            "note": "README 摘录未提供性能、稳定性或实际使用案例，技术深度只能依据架构描述判断。"
+          }
+        ],
+        "overall_comment": "摘要准确概括了纯 Swift、本地优先、模型可替换的 macOS 代理框架；技术细节主要来自 README 的架构描述，缺少性能与成熟度证据。"
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": 7.3,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/existential-birds/beagle",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": 5,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "evidence",
+            "note": "未提供技能实际效果、评测或使用反馈，无法验证质量。"
+          }
+        ],
+        "overall_comment": "摘要准确，技能数量、领域和兼容 Agent 描述清楚；本质是提示词/技能集合，技术深度与原创性有限。"
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": 6.9,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/cybergis/rs-embed",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 6,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "relevance",
+            "note": "主题为遥感基础模型嵌入，与 LLM/Agent 生态关联有限。"
+          },
+          {
+            "field": "evidence",
+            "note": "项目较新，缺少成熟度与生态验证证据。"
+          }
+        ],
+        "overall_comment": "摘要准确说明一行代码获取遥感基础模型嵌入及自有数据支持；与 AI/LLM/Agent 的直接相关性较弱，偏地理空间基础模型工具。"
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": 8.15,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/steel-dev/steel-browser",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "evidence",
+            "note": "反检测效果与资源管理细节缺少实测数据，需实际验证。"
+          }
+        ],
+        "overall_comment": "摘要准确覆盖浏览器 API 的核心能力；技术细节具体（Puppeteer/CDP、会话、代理、反检测、调试），但属于基础设施封装层。"
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": 6.3,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/imagine-art/cli",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 5,
+          "relevance": 7,
+          "originality": 4,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "evidence",
+            "note": "未说明模型能力、定价或生成质量，技术细节较少。"
+          }
+        ],
+        "overall_comment": "摘要准确描述 CLI 的多模态生成与 MCP 一键配置；技术深度有限，本质是商业服务封装，依赖账号与付费服务。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 10,
+      "total_count": 10,
+      "passed_count": 5
+    }
+  },
+  "errors": []
+}

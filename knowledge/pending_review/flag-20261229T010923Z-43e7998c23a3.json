@@ -1,0 +1,940 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-10-10T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": 5.65,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/lehoanglong95/rag-all-in-one",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 3,
+        "relevance": 7,
+        "originality": 3,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "evidence",
+          "note": "语言标注为 unknown，README 摘录仅列目录分类，缺少实现与评估证据"
+        }
+      ],
+      "overall_comment": "摘要正确识别为资源导航清单；但证据未显示可运行代码、基准或原创实现，技术深度与原创性有限。",
+      "raw": {
+        "name": "lehoanglong95/rag-all-in-one",
+        "url": "https://github.com/lehoanglong95/rag-all-in-one",
+        "summary": "🧠 Guide to Building RAG (Retrieval-Augmented Generation) Applications",
+        "stars": 359,
+        "language": "unknown",
+        "topics": [
+          "generative-ai",
+          "llms",
+          "rag"
+        ],
+        "readme_excerpt": "RAG All-in-one\nHello there! 👋\nI'm Long Le, a Machine Learning Engineer passionate about building AI systems. This repository is my collection of RAG (Retrieval-Augmented Generation) resources to help you build powerful AI applications.\nFeel free to connect with me on social media to discuss AI, machine learning, or this project:\nIntroduction\nRAG All-in-one is a guide to building Retrieval-Augmented Generation (RAG) applications. It offers a comprehensive collection of tools, libraries, and frameworks for RAG systems, organized by key components of the RAG architecture. This resource serves as a centralized directory to help you discover the most relevant technologies for each part of your RAG pipeline.\nRAG Architecture Diagram\nRAG Components\nComponent Description\n📚 Courses and Learning Materials Comprehensive courses and learning resources for mastering RAG systems\n📄 Document Ingestor Tools for ingesting and processing raw documents. Document loaders, parsers, and preprocessing tools\n✂️ Chunking Techniques Methods and tools for breaking down documents into manageable pieces for processing and retrieval\n🔍 Retrieval Advanced techniques and methods for retrieving relevant information"
+      },
+      "analysis": {
+        "summary": "个人整理的 RAG 资源合集，按架构组件分类收录课程、文档摄取、分块与检索等工具和框架，属于导航型清单而非可运行代码。",
+        "tech_highlights": [
+          "按 RAG 架构组件（摄取、分块、检索等）组织资源目录",
+          "汇总课程与学习材料，便于入门检索增强生成",
+          "定位为集中式技术选型参考，而非实现库"
+        ],
+        "relevance_score": 5,
+        "reason": "作为 RAG 工具与学习资源的导航清单，对入门选型有一定参考价值；但仓库语言标注为 unknown，README 摘录未显示可运行代码、基准或原创实现，短期直接帮助有限，故评为值得了解。",
+        "suggested_tags": [
+          "rag",
+          "llm",
+          "awesome-list",
+          "resource-collection",
+          "generative-ai"
+        ],
+        "audience": [
+          "developer",
+          "researcher",
+          "beginner"
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "source": "github",
+      "source_index": 5,
+      "alignment_valid": true,
+      "weighted_total": 6.1,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/MelihGulum/Comprehensive-Data-Science-AI-Project-Portfolio",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 5,
+        "relevance": 6,
+        "originality": 4,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "README 仅罗列项目与工具，未提供具体方法、指标或结果，技术深度证据不足"
+        },
+        {
+          "field": "originality",
+          "note": "属个人项目合集，无统一框架或可复用库，特色证据有限"
+        }
+      ],
+      "overall_comment": "摘要准确概括了个人作品集的范围与形式；证据仅列出项目主题和工具名，缺少可验证的方法与结果细节，原创性有限。",
+      "raw": {
+        "name": "MelihGulum/Comprehensive-Data-Science-AI-Project-Portfolio",
+        "url": "https://github.com/MelihGulum/Comprehensive-Data-Science-AI-Project-Portfolio",
+        "summary": "A curated collection of AI, data engineering, and DevOps projects featuring real-world applications, advanced techniques, and tutorials—ideal for learners and practitioners exploring data science and machine learning.",
+        "stars": 352,
+        "language": "Jupyter Notebook",
+        "topics": [
+          "agentic-ai",
+          "agents",
+          "ai-project",
+          "cloud-computing",
+          "comprehensive",
+          "data-engineering",
+          "data-science",
+          "deep-learning",
+          "devops",
+          "end-to-end",
+          "etl",
+          "exploratory-data-analysis-eda",
+          "image-processing",
+          "kubernetes",
+          "machine-learning",
+          "model-optimization",
+          "neural-network",
+          "rag",
+          "time-series",
+          "tutorial"
+        ],
+        "readme_excerpt": "Comprehensive Data Science & AI Project Portfolio\nA curated collection of projects across Machine Learning , Deep Learning , Data Engineering , Data Analysis , AI Systems , and Cloud/MLOps .\nThis repository showcases end-to-end workflows , real-world datasets, deployment-ready pipelines, and reproducible best practices.\nEach project folder contains a dedicated README with setup instructions, methodology, and results.\nBuilt using modern tools and frameworks commonly used in industry:\nPython • Scikit-Learn • TensorFlow\nSQL • Kafka • Docker • Terraform\nFlask • AWS • GCP\n📍 Quick Navigation\n🌟 Featured Projects\n🤖 Machine Learning\n🧠 Deep Learning\n⚙️ Data Engineering\n📊 Data Analysis\n🦾 AI Systems\n📘 Tutorials\n☁️ Cloud & DevOps\n🗺 Roadmap\n🤝 Contributing\nFeatured Projects\nA selection of the most impactful and advanced projects:\nProject Domain Key Tools\nUrban Sound Classification & Deployment Audio AI CNN, Optuna, Flask\nFace Mask Detection (Real-Time) Computer Vision MobileNetV2, Transfer Learning\nUrban Sound Research Project Audio ML/DL CNN, LSTM, A/B Testing\nUniversity Information Retrieval System AI Systems / RAG RAG, LLM, Vector DB\nNBA Player Stats ETL Pipeline Data Engineering Web Scraping,"
+      },
+      "analysis": {
+        "summary": "个人数据科学与 AI 项目作品集，涵盖机器学习、深度学习、数据工程、RAG 与云/MLOps 的端到端示例，含各项目 README 与教程。",
+        "tech_highlights": [
+          "覆盖 ML/DL、数据工程、AI 系统与云/DevOps 的多领域项目集合",
+          "包含 RAG/LLM、向量数据库、CNN/LSTM、ETL 等实践主题",
+          "使用 Python、Scikit-Learn、TensorFlow、Kafka、Docker、Terraform、Flask 等常见工具",
+          "每个项目目录提供独立 README，说明设置、方法与结果"
+        ],
+        "relevance_score": 5,
+        "reason": "作为学习型作品集，主题覆盖面广且包含端到端流程，适合参考项目结构与工具链；但属于个人项目合集，缺乏统一框架、可复用库或可验证的基准结果，对开发与研究的直接帮助有限。",
+        "suggested_tags": [
+          "data-science",
+          "machine-learning",
+          "data-engineering",
+          "mlops",
+          "rag",
+          "portfolio"
+        ],
+        "audience": [
+          "developer",
+          "learner"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "source": "github",
+      "source_index": 7,
+      "alignment_valid": true,
+      "weighted_total": 6.9,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/21st-dev/magic-mcp",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 8,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "当前仓库仅为薄兼容代理，核心实现不在本仓库，技术细节有限"
+        },
+        {
+          "field": "originality",
+          "note": "功能已迁移至 21st MCP，本仓库独立价值有限"
+        }
+      ],
+      "overall_comment": "摘要准确说明其为兼容代理及 UI 设计 MCP 定位；核心功能已迁移，仓库本身技术细节有限。",
+      "raw": {
+        "name": "21st-dev/magic-mcp",
+        "url": "https://github.com/21st-dev/magic-mcp",
+        "summary": "Give your agent taste. The 21st MCP server for your editor, formerly Magic MCP: find real UI with its code, show options, check the UI your agent wrote",
+        "stars": 7305,
+        "language": "TypeScript",
+        "topics": [
+          "21st",
+          "ai-agents",
+          "claude",
+          "codex",
+          "cursor",
+          "cursor-plugin",
+          "design",
+          "mcp",
+          "model-context-protocol",
+          "react",
+          "shadcn-ui",
+          "tailwindcss",
+          "ui-components"
+        ],
+        "readme_excerpt": "Magic MCP is now the 21st MCP\nGive your agent taste\nYour agent finds real interfaces with their code, shows you options\nand checks the UI it wrote.\n·\n<a href=\" ·\n·\n<a href=\"\n<a href=\"\n<source media=\"(max-width: 600px)\" srcset=\"\nThe Magic MCP server ( @21st-dev/magic ) has been replaced by the unified 21st MCP , installed with the 21st CLI . Setup is at 21st.dev/mcp. This package remains published as a thin compatibility proxy so old configs keep working.\nInstall the 21st MCP (recommended)\nOne command connects Cursor, Claude Code, Codex and VS Code, and adds canvases and Taste.\n<a href=\"\n<source media=\"(max-width: 600px)\" srcset=\"\n<source media=\"(prefers-reduced-motion: reduce)\" srcset=\"\nOr add the server by hand. It is a plain HTTP MCP server:\nThe client opens a 21st.dev sign-in page on first use (OAuth). If your client has no OAuth support, add \"headers\": { \"x-api-key\": \"YOUR 21ST API KEY\" } to the entry instead.\nGet an API key at 21st.dev/mcp.\nOld Magic API keys were reset. Keys issued by the old Magic console no longer work anywhere. Generate a fresh key at 21st.dev/mcp.\nWhat this package does now (v0.2.0+)\nnpx -y @21st-dev/magic@latest API KEY=\"...\" still works: since v0.2.0 it"
+      },
+      "analysis": {
+        "summary": "21st MCP（原 Magic MCP）是面向 AI 编码代理的 UI 设计 MCP 服务器，可查找真实 UI 组件代码、展示选项并检查生成的界面；本仓库现为兼容代理。",
+        "tech_highlights": [
+          "通过 MCP 协议为 Cursor、Claude Code、Codex、VS Code 等编辑器接入 UI 组件检索与设计能力",
+          "支持 OAuth 登录或 x-api-key 请求头认证的 HTTP MCP 服务器",
+          "v0.2.0 起原 @21st-dev/magic 包转为薄兼容代理，旧配置仍可运行"
+        ],
+        "relevance_score": 6,
+        "reason": "对使用 AI 编码代理做前端 UI 开发的团队有直接帮助，但当前仓库仅为兼容代理，核心功能已迁移至 21st MCP 与 21st CLI，且依赖外部服务与 API Key，短期独立价值有限。",
+        "suggested_tags": [
+          "mcp",
+          "ai-agents",
+          "ui-components",
+          "react",
+          "tailwindcss",
+          "shadcn-ui"
+        ],
+        "audience": [
+          "developer",
+          "designer"
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "source": "github",
+      "source_index": 9,
+      "alignment_valid": true,
+      "weighted_total": 5.95,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/quint-co/quint-llm-kit",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 5,
+        "relevance": 6,
+        "originality": 4,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "README 仅列出环境组件，缺少 agent/MCP 服务器的具体实现细节"
+        },
+        {
+          "field": "formatting",
+          "note": "topics 为空，标签信息缺失"
+        }
+      ],
+      "overall_comment": "摘要准确标注已弃用状态；仓库声明未经充分测试且仅供内部使用，技术细节与参考价值有限。",
+      "raw": {
+        "name": "quint-co/quint-llm-kit",
+        "url": "https://github.com/quint-co/quint-llm-kit",
+        "summary": "Agents and tools for using Quint with LLMs",
+        "stars": 144,
+        "language": "Quint",
+        "topics": [],
+        "readme_excerpt": "Quint LLM Kit\nWe've deprecated this repository. We recommend using the Quint agent skills.\n[![Apache-2.0][apache-badge]][apache-url]\n[apache-url]:\nA containerized development environment for using Claude Code with Quint-related agents, commands and MCP servers.\nAbout\nThis tooling was initially developed for the experiments reported in our blog post Reliable Software in the LLM Era . We invite you to check it out to learn about our vision for LLM-assisted formal specification! Since that initial work, we've been actively using and refining these tools internally at Informal Systems for our own Quint projects.\n⚠️ DISCLAIMER : The agents and tools in this repository were developed for internal use at Informal Systems and have not been thoroughly evaluated or tested for general public use. They are provided as-is without any warranties or guarantees. We make no representations about their suitability, reliability, or fitness for any particular purpose. Use at your own risk. We accept no responsibility or liability for any consequences, damages, or issues that may arise from using these tools.\nOverview\nThis project provides a Docker-based environment that includes:\nGo 1.24.1\nPython 3 wi"
+      },
+      "analysis": {
+        "summary": "已弃用的 Quint 与 LLM 集成工具集，提供基于 Docker 的 Claude Code 开发环境，含 Quint 相关 agent、命令与 MCP 服务器，用于 LLM 辅助形式化规约。",
+        "tech_highlights": [
+          "容器化开发环境，集成 Go 1.24.1 与 Python 3",
+          "提供 Quint 相关 agents、commands 与 MCP 服务器",
+          "面向 LLM 辅助形式化规约的实践工具链"
+        ],
+        "relevance_score": 4,
+        "reason": "仓库已明确弃用并推荐改用 Quint agent skills，且作者声明未经充分测试、仅供内部使用，短期参考价值有限。",
+        "suggested_tags": [
+          "llm",
+          "formal-verification",
+          "mcp",
+          "docker",
+          "deprecated"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.7,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/aimclub/OSA",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "evidence",
+              "note": "未提供生成质量、PR 成功率或基准数据，无法评估实际效果"
+            }
+          ],
+          "overall_comment": "摘要准确覆盖 README、文档、CI/CD 与自动 PR 等核心能力；技术细节来自 README，但缺少 LLM 生成质量与自动 PR 可靠性的证据。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 8.7,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/BrowserMCP/mcp",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 9,
+            "relevance": 9,
+            "originality": 8,
+            "formatting": 8
+          },
+          "issues": [],
+          "overall_comment": "摘要准确概括本地 Chrome 控制架构；技术细节充分，包括守护进程、扩展中继、配对码与安全限制，证据支持度高。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 5.65,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/lehoanglong95/rag-all-in-one",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 3,
+            "relevance": 7,
+            "originality": 3,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "evidence",
+              "note": "语言标注为 unknown，README 摘录仅列目录分类，缺少实现与评估证据"
+            }
+          ],
+          "overall_comment": "摘要正确识别为资源导航清单；但证据未显示可运行代码、基准或原创实现，技术深度与原创性有限。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 7.1,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/dh1011/llm-term",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 5,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "evidence",
+              "note": "未说明支持的模型范围、命令执行沙箱或错误处理细节"
+            }
+          ],
+          "overall_comment": "摘要准确描述 CLI 功能与双实现；安全确认机制和便携构建有具体说明，但整体属于轻量封装，创新性有限。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.95,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/Coding-Solo/godot-mcp",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "evidence",
+              "note": "未提供权限边界、安全限制或实际调试效果验证数据"
+            }
+          ],
+          "overall_comment": "摘要准确概括 MCP 服务器能力；场景管理、调试输出捕获与 UID 支持等细节具体，但属于特定引擎生态工具。"
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": 6.1,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/MelihGulum/Comprehensive-Data-Science-AI-Project-Portfolio",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 5,
+            "relevance": 6,
+            "originality": 4,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "README 仅罗列项目与工具，未提供具体方法、指标或结果，技术深度证据不足"
+            },
+            {
+              "field": "originality",
+              "note": "属个人项目合集，无统一框架或可复用库，特色证据有限"
+            }
+          ],
+          "overall_comment": "摘要准确概括了个人作品集的范围与形式；证据仅列出项目主题和工具名，缺少可验证的方法与结果细节，原创性有限。"
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": 7.65,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/tetsuo-ai/agenc-core",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "Terminal-Bench 84.5%/$27 为 README 自述，缺乏独立验证"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 标签较泛，未体现 daemon/headless 等关键特性"
+            }
+          ],
+          "overall_comment": "摘要准确，daemon 与多客户端架构、模型无关性等细节有来源支持；基准成绩为自述且未独立核实，需谨慎看待。"
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": 6.9,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/21st-dev/magic-mcp",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "当前仓库仅为薄兼容代理，核心实现不在本仓库，技术细节有限"
+            },
+            {
+              "field": "originality",
+              "note": "功能已迁移至 21st MCP，本仓库独立价值有限"
+            }
+          ],
+          "overall_comment": "摘要准确说明其为兼容代理及 UI 设计 MCP 定位；核心功能已迁移，仓库本身技术细节有限。"
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": 7.3,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/opendatalab/MinerU-HTML",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "未说明模型训练方式、评估指标或与规则方法的对比数据"
+            },
+            {
+              "field": "originality",
+              "note": "正文提取属已有领域，改进型工具，特色证据有限"
+            }
+          ],
+          "overall_comment": "摘要准确，SLM 正文提取与 RAG/Agent 数据管道相关性明确；README 中日期与 7.3T 数据集规模声明无法核实。"
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": 5.95,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/quint-co/quint-llm-kit",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 5,
+            "relevance": 6,
+            "originality": 4,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "README 仅列出环境组件，缺少 agent/MCP 服务器的具体实现细节"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 为空，标签信息缺失"
+            }
+          ],
+          "overall_comment": "摘要准确标注已弃用状态；仓库声明未经充分测试且仅供内部使用，技术细节与参考价值有限。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 10,
+        "total_count": 10,
+        "passed_count": 6
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-10-10.json",
+    "knowledge/articles/2026-10-10-github-trending-aimclub-osa.json",
+    "knowledge/articles/2026-10-10-github-trending-browsermcp-mcp.json",
+    "knowledge/articles/2026-10-10-github-trending-dh1011-llm-term.json",
+    "knowledge/articles/2026-10-10-github-trending-coding-solo-godot-mcp.json",
+    "knowledge/articles/2026-10-10-github-trending-tetsuo-ai-agenc-core.json",
+    "knowledge/articles/2026-10-10-github-trending-opendatalab-mineru-html.json",
+    "knowledge/metrics/cost-2026-10-10.json"
+  ],
+  "flagged_at": "2026-12-29T01:09:23Z",
+  "iteration": 1,
+  "analyses_count": 4,
+  "analyses": [
+    {
+      "summary": "个人整理的 RAG 资源合集，按架构组件分类收录课程、文档摄取、分块与检索等工具和框架，属于导航型清单而非可运行代码。",
+      "tech_highlights": [
+        "按 RAG 架构组件（摄取、分块、检索等）组织资源目录",
+        "汇总课程与学习材料，便于入门检索增强生成",
+        "定位为集中式技术选型参考，而非实现库"
+      ],
+      "relevance_score": 5,
+      "reason": "作为 RAG 工具与学习资源的导航清单，对入门选型有一定参考价值；但仓库语言标注为 unknown，README 摘录未显示可运行代码、基准或原创实现，短期直接帮助有限，故评为值得了解。",
+      "suggested_tags": [
+        "rag",
+        "llm",
+        "awesome-list",
+        "resource-collection",
+        "generative-ai"
+      ],
+      "audience": [
+        "developer",
+        "researcher",
+        "beginner"
+      ]
+    },
+    {
+      "summary": "个人数据科学与 AI 项目作品集，涵盖机器学习、深度学习、数据工程、RAG 与云/MLOps 的端到端示例，含各项目 README 与教程。",
+      "tech_highlights": [
+        "覆盖 ML/DL、数据工程、AI 系统与云/DevOps 的多领域项目集合",
+        "包含 RAG/LLM、向量数据库、CNN/LSTM、ETL 等实践主题",
+        "使用 Python、Scikit-Learn、TensorFlow、Kafka、Docker、Terraform、Flask 等常见工具",
+        "每个项目目录提供独立 README，说明设置、方法与结果"
+      ],
+      "relevance_score": 5,
+      "reason": "作为学习型作品集，主题覆盖面广且包含端到端流程，适合参考项目结构与工具链；但属于个人项目合集，缺乏统一框架、可复用库或可验证的基准结果，对开发与研究的直接帮助有限。",
+      "suggested_tags": [
+        "data-science",
+        "machine-learning",
+        "data-engineering",
+        "mlops",
+        "rag",
+        "portfolio"
+      ],
+      "audience": [
+        "developer",
+        "learner"
+      ]
+    },
+    {
+      "summary": "21st MCP（原 Magic MCP）是面向 AI 编码代理的 UI 设计 MCP 服务器，可查找真实 UI 组件代码、展示选项并检查生成的界面；本仓库现为兼容代理。",
+      "tech_highlights": [
+        "通过 MCP 协议为 Cursor、Claude Code、Codex、VS Code 等编辑器接入 UI 组件检索与设计能力",
+        "支持 OAuth 登录或 x-api-key 请求头认证的 HTTP MCP 服务器",
+        "v0.2.0 起原 @21st-dev/magic 包转为薄兼容代理，旧配置仍可运行"
+      ],
+      "relevance_score": 6,
+      "reason": "对使用 AI 编码代理做前端 UI 开发的团队有直接帮助，但当前仓库仅为兼容代理，核心功能已迁移至 21st MCP 与 21st CLI，且依赖外部服务与 API Key，短期独立价值有限。",
+      "suggested_tags": [
+        "mcp",
+        "ai-agents",
+        "ui-components",
+        "react",
+        "tailwindcss",
+        "shadcn-ui"
+      ],
+      "audience": [
+        "developer",
+        "designer"
+      ]
+    },
+    {
+      "summary": "已弃用的 Quint 与 LLM 集成工具集，提供基于 Docker 的 Claude Code 开发环境，含 Quint 相关 agent、命令与 MCP 服务器，用于 LLM 辅助形式化规约。",
+      "tech_highlights": [
+        "容器化开发环境，集成 Go 1.24.1 与 Python 3",
+        "提供 Quint 相关 agents、commands 与 MCP 服务器",
+        "面向 LLM 辅助形式化规约的实践工具链"
+      ],
+      "relevance_score": 4,
+      "reason": "仓库已明确弃用并推荐改用 Quint agent skills，且作者声明未经充分测试、仅供内部使用，短期参考价值有限。",
+      "suggested_tags": [
+        "llm",
+        "formal-verification",
+        "mcp",
+        "docker",
+        "deprecated"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.7,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/aimclub/OSA",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "evidence",
+            "note": "未提供生成质量、PR 成功率或基准数据，无法评估实际效果"
+          }
+        ],
+        "overall_comment": "摘要准确覆盖 README、文档、CI/CD 与自动 PR 等核心能力；技术细节来自 README，但缺少 LLM 生成质量与自动 PR 可靠性的证据。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 8.7,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/BrowserMCP/mcp",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 9,
+          "relevance": 9,
+          "originality": 8,
+          "formatting": 8
+        },
+        "issues": [],
+        "overall_comment": "摘要准确概括本地 Chrome 控制架构；技术细节充分，包括守护进程、扩展中继、配对码与安全限制，证据支持度高。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 5.65,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/lehoanglong95/rag-all-in-one",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 3,
+          "relevance": 7,
+          "originality": 3,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "evidence",
+            "note": "语言标注为 unknown，README 摘录仅列目录分类，缺少实现与评估证据"
+          }
+        ],
+        "overall_comment": "摘要正确识别为资源导航清单；但证据未显示可运行代码、基准或原创实现，技术深度与原创性有限。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 7.1,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/dh1011/llm-term",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 5,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "evidence",
+            "note": "未说明支持的模型范围、命令执行沙箱或错误处理细节"
+          }
+        ],
+        "overall_comment": "摘要准确描述 CLI 功能与双实现；安全确认机制和便携构建有具体说明，但整体属于轻量封装，创新性有限。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.95,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/Coding-Solo/godot-mcp",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "evidence",
+            "note": "未提供权限边界、安全限制或实际调试效果验证数据"
+          }
+        ],
+        "overall_comment": "摘要准确概括 MCP 服务器能力；场景管理、调试输出捕获与 UID 支持等细节具体，但属于特定引擎生态工具。"
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": 6.1,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/MelihGulum/Comprehensive-Data-Science-AI-Project-Portfolio",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 5,
+          "relevance": 6,
+          "originality": 4,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "README 仅罗列项目与工具，未提供具体方法、指标或结果，技术深度证据不足"
+          },
+          {
+            "field": "originality",
+            "note": "属个人项目合集，无统一框架或可复用库，特色证据有限"
+          }
+        ],
+        "overall_comment": "摘要准确概括了个人作品集的范围与形式；证据仅列出项目主题和工具名，缺少可验证的方法与结果细节，原创性有限。"
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": 7.65,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/tetsuo-ai/agenc-core",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "Terminal-Bench 84.5%/$27 为 README 自述，缺乏独立验证"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 标签较泛，未体现 daemon/headless 等关键特性"
+          }
+        ],
+        "overall_comment": "摘要准确，daemon 与多客户端架构、模型无关性等细节有来源支持；基准成绩为自述且未独立核实，需谨慎看待。"
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": 6.9,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/21st-dev/magic-mcp",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "当前仓库仅为薄兼容代理，核心实现不在本仓库，技术细节有限"
+          },
+          {
+            "field": "originality",
+            "note": "功能已迁移至 21st MCP，本仓库独立价值有限"
+          }
+        ],
+        "overall_comment": "摘要准确说明其为兼容代理及 UI 设计 MCP 定位；核心功能已迁移，仓库本身技术细节有限。"
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": 7.3,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/opendatalab/MinerU-HTML",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "未说明模型训练方式、评估指标或与规则方法的对比数据"
+          },
+          {
+            "field": "originality",
+            "note": "正文提取属已有领域，改进型工具，特色证据有限"
+          }
+        ],
+        "overall_comment": "摘要准确，SLM 正文提取与 RAG/Agent 数据管道相关性明确；README 中日期与 7.3T 数据集规模声明无法核实。"
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": 5.95,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/quint-co/quint-llm-kit",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 5,
+          "relevance": 6,
+          "originality": 4,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "README 仅列出环境组件，缺少 agent/MCP 服务器的具体实现细节"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 为空，标签信息缺失"
+          }
+        ],
+        "overall_comment": "摘要准确标注已弃用状态；仓库声明未经充分测试且仅供内部使用，技术细节与参考价值有限。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 10,
+      "total_count": 10,
+      "passed_count": 6
+    }
+  },
+  "errors": []
+}

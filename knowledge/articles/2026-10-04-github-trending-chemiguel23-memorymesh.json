@@ -1,0 +1,31 @@
+{
+  "id": "github-20261004-chemiguel23-memorymesh",
+  "title": "CheMiguel23/MemoryMesh: MemoryMesh 是基于 MCP 的知识图谱记忆服务器，用 schema 文件定义节点类型并自动生成增删改工具，为 ",
+  "source": "github-trending",
+  "source_url": "https://github.com/CheMiguel23/MemoryMesh",
+  "collected_at": "2026-10-04T00:00:00Z",
+  "summary": "MemoryMesh 是基于 MCP 的知识图谱记忆服务器，用 schema 文件定义节点类型并自动生成增删改工具，为 AI 模型提供结构化长期记忆。",
+  "analysis": {
+    "tech_highlights": [
+      "基于 MCP 协议，可接入支持 MCP 的 AI 客户端",
+      "通过小型 schema 文件定义节点类型，自动生成 add/update/delete 工具",
+      "以节点和带权重的边表示实体及关系，支持关联链接",
+      "基于 MCP servers 仓库的 Knowledge Graph Memory Server 扩展"
+    ],
+    "relevance_score": 7,
+    "reason": "面向 MCP 生态的实用记忆层实现，schema 驱动自动生成工具降低了接入成本，对构建 AI 长期记忆和知识图谱应用有直接帮助；但属于已有知识图谱记忆服务器的扩展，影响范围有限。",
+    "risks": []
+  },
+  "tags": [
+    "mcp",
+    "knowledge-graph",
+    "ai-memory",
+    "typescript",
+    "llm"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

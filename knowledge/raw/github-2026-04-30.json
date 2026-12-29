@@ -90,6 +90,133 @@
         "developer-tools",
         "python"
       ]
+    },
+    {
+      "name": "szczyglis-dev/py-gpt",
+      "url": "https://github.com/szczyglis-dev/py-gpt",
+      "summary": "Desktop AI Assistant powered by GPT, Gemini, Claude, Grok, Ollama, DeepSeek, Perplexity, and more - chat, agents, tools, MCP, plugins, RAG, vision, voice, image and video generation, speech synthesis and speech recognition, web search, memory, presets, canvas, assistants, themes, computer use. Windows, Linux, and Mac.",
+      "stars": 2079,
+      "language": "Python",
+      "topics": [
+        "agents",
+        "ai",
+        "ai-assistant",
+        "artificial-intelligence",
+        "autonomous-agent",
+        "chatbot",
+        "claude",
+        "deepseek",
+        "desktop-app",
+        "gemini",
+        "gpt-5",
+        "gpt-6-astra",
+        "grok",
+        "jev",
+        "llama-index",
+        "llm",
+        "mcp",
+        "ollama",
+        "openai",
+        "perplexity"
+      ],
+      "readme_excerpt": "PyGPT - Desktop AI Assistant\nRelease: 2.9.1 build: 2026-10-06 Python: >=3.10, <3.14\nOfficial website: pygpt.net Documentation Add-ons Discord\nGet it from: PyPi Snap Store Microsoft Store AppImage\nPrebuilt binaries for Linux and Windows: Download (64-bit)\nDonate: Buy Me A Coffee GitHub Sponsors PayPal\nOverview\nPyGPT is an open-source desktop AI assistant for Linux , Windows and macOS . It supports models from OpenAI ( GPT-6 Astra , GPT-5.6 , GPT-4 , etc.), Google Gemini , Anthropic Claude , xAI Grok , Perplexity / Sonar , DeepSeek , plus models available through HuggingFace , LlamaIndex , OpenAI-compatible APIs, and local Ollama installations such as DeepSeek , Qwen , gpt-oss , Gemma , Mistral , Llama , and others.\nBeyond chat, PyGPT includes Agents with Chat, Orchestrator and Swarm workflows, Agent Skills, plugins and MCP connectors, RAG, files and attachments, Python/IPython and system tools, web search, vision and camera input, image and video generation, Computer use, realtime voice, speech input/output, memory, automation, and external integrations. Models can use local and remote tools, work with files, call APIs, and control the desktop or browser when enabled.\nScreenshots (v"
+    },
+    {
+      "name": "ErlichLiu/DeepClaude",
+      "url": "https://github.com/ErlichLiu/DeepClaude",
+      "summary": "Unleash Next-Level AI! 🚀  💻 Code Generation: DeepSeek r1 + Claude 3.7 Sonnet - Unparalleled Performance! 📝 Content Creation: DeepSeek r1 + Gemini 2.5 Pro - Superior Quality! 🔌 OpenAI-Compatible. 🌊 Streaming & Non-Streaming Support.  ✨ Experience the Future of AI – Today! Click to Try Now! ✨",
+      "stars": 2922,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "claude-3-7-sonnet",
+        "deepseek",
+        "gemini"
+      ],
+      "readme_excerpt": "DeepClaude 🐬🧠 - OpenAI Compatible（deepclaude & deepgemini）\n特别说明：\n在最新的 1.0 版本，我们已经实现了配置界面，部署更简单。\n1.编程：推荐 DeepSeek r1 + Claude Sonnet 4 组合，效果最好；\n2.内容创作：推荐 DeepSeek r1 + Gemini 2.5 Flash 或 Gemini 2.5 Pro 组合，效果最好，并且可以完全免费使用。\n对于不太会部署，只是希望使用上最强组合模型的朋友，可以直接访问 Erlich 个人网站自助购买按量付费的 API：\n也可以直接联系 Erlich（微信号：geekthings）\n赞助商：问小白 （丝滑使用 DeepSeek r1 满血版， 支持联网、上传文件、图片、AI 创作 PPT 等）\n友情链接：Ten Agent:\n更新日志：\n2025-05-29.2：更新 Docker Image 运行平台支持，可以通过 docker pull erlichliu/deepclaude 拉取到本地运行，自动选择合适的平台版本。\n2025-05-29.1：feat: 系统配置添加 deepseek r1 的 max tokens 设置，降低成本。\n2025-05-27.2: 支持配置文件的导入导出模式，方便升级或部署后反复进行配置。\n2025-05-27.1: 适配 Gemini API 流式响应上的结束标记处理顺序问题。\n2025-05-22.3: 优化 openai 兼容格式返回结束标志，改善近期 deepgeminipro 中断回复的问题。\n2025-05-22.2: 优化组合模型之间的衔接 Prompt，提高不同模型本身的能力表达。\n2025-05-22.1: 支持可关闭 gemini 2.5 flash 的思考，节省 tokens 消耗，针对 gemini 2.5 pro 采用提示词优化的方式也可以平均每次降低 30% 的成本消耗。\n2025-05-16.1: 支持更友好的多段落报错返回，尤其是针对超过上下文长度的报错返回，可以更好的适配前端界面的报错。\n2025-03-22.1: 支持根据不同模型设置是否开启代理，提高运行效率。\n2025-03-10.1: deepseek r1 推理部分 max token 改为 5，节省输出 Tokens 消耗；非流式输出部分增加 reasoning content 数据字段的返回；将非流式输出设置为缺省值，方便 dify 等工具使用。\n2025-03-05.1: 更改docker compose配置, 使用volume将容器配置文件绑定至本地, 避免重启容器时丢失配置. 同时设置失败自动重启.\n2025-03-02.1: 更新 1.0 版本，支持图形化配置界面，取消 .env 配置，"
+    },
+    {
+      "name": "withcatai/node-llama-cpp",
+      "url": "https://github.com/withcatai/node-llama-cpp",
+      "summary": "Run AI models locally on your machine with node.js bindings for llama.cpp. Enforce a JSON schema on the model output on the generation level",
+      "stars": 2224,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "bindings",
+        "catai",
+        "cmake",
+        "cmake-js",
+        "cuda",
+        "embedding",
+        "function-calling",
+        "gguf",
+        "gpu",
+        "grammar",
+        "json-schema",
+        "llama",
+        "llama-cpp",
+        "llm",
+        "metal",
+        "nodejs",
+        "prebuilt-binaries",
+        "self-hosted",
+        "vulkan"
+      ],
+      "readme_excerpt": "node-llama-cpp\nRun AI models locally on your machine\nPre-built bindings are provided with a fallback to building from source with cmake\n✨ New: Structured Decisions with any model ✨\nFeatures\nRun LLMs locally on your machine\nMetal, CUDA and Vulkan support\nPre-built binaries are provided, with a fallback to building from source without node-gyp or Python\nAdapts to your hardware automatically, no need to configure anything\nA Complete suite of everything you need to use LLMs in your projects\nUse the CLI to chat with a model without writing any code\nUp-to-date with the latest llama.cpp . Download and compile the latest release with a single CLI command\nEnforce a model to generate output in a parseable format, like JSON, or even force it to follow a specific JSON schema\nProvide a model with functions it can call on demand to retrieve information or perform actions\nEmbedding and reranking support\nStructured decisions support with any model\nSafe against special token injection attacks\nGreat developer experience with full TypeScript support, and complete documentation\nMuch more\nDocumentation\nGetting started guide\nAPI reference\nCLI help\nBlog\nChangelog\nRoadmap\nTry It Without Installing\nChat wi"
+    },
+    {
+      "name": "zhayujie/CowAgent",
+      "url": "https://github.com/zhayujie/CowAgent",
+      "summary": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
+      "stars": 48561,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "chatgpt-on-wechat",
+        "claude",
+        "claude-code",
+        "codex",
+        "cowagent",
+        "deepseek",
+        "harness",
+        "llm",
+        "mcp",
+        "multi-agent",
+        "openai",
+        "openclaw",
+        "personal-agent",
+        "skills"
+      ],
+      "readme_excerpt": "[English] [ 中文 ] [ 繁體中文 ] [ 日本語 ]\nCowAgent is your own open-source AI agent. It runs on your computer, phone and server, plans and completes tasks proactively with tools, skills and MCP, and builds up memory and knowledge through long-term memory, a knowledge base and self-evolution. Your data is stored locally and synced across devices. It's also an open, extensible Agent Harness.\nCowAgent is multi-model, multi-channel and multi-agent, lightweight and built to extend. Plug in any major LLM provider, keep it online 24/7, and reach it from the web, desktop and mobile apps, and all major IM platforms.\n&nbsp;·&nbsp;\n&nbsp;·&nbsp;\n&nbsp;·&nbsp;\n&nbsp;·&nbsp;\n&nbsp;·&nbsp;\n🎬 Demo\nYour browser can't play this video.\n🌟 Highlights\nCapability Description\nTasks Decomposes complex tasks and loops over tools until the goal is reached; runs tasks in the background and on schedule, with approval points for key steps\nMulti-Agent Build a team of Agents, each with its own role, model, skills, and knowledge, collaborating within a shared conversation; external agents such as Claude Code and Codex can join\nMemory Three-tier architecture (context → daily → core), automatic Deep Dream distillation, hyb"
+    },
+    {
+      "name": "OpenAdaptAI/OpenAdapt",
+      "url": "https://github.com/OpenAdaptAI/OpenAdapt",
+      "summary": "The open-source computer-use harness for regulated industries. Turns human or agent demos into reliable local workflows with zero AI cost on repeat runs, verifies consequential actions, and signs proof receipts for auditability and provenance.",
+      "stars": 1961,
+      "language": "Python",
+      "topics": [
+        "agent-harness",
+        "ai-agents",
+        "browser-automation",
+        "computer-use",
+        "desktop-automation",
+        "gui-agents",
+        "healthcare-automation",
+        "human-in-the-loop",
+        "local-first",
+        "mcp",
+        "playwright",
+        "rpa",
+        "self-healing-automation",
+        "verification",
+        "workflow-automation",
+        "workflow-compiler"
+      ],
+      "readme_excerpt": "OpenAdapt\nVerify, compile, and replay any GUI workflow or AI agent, with a receipt for every write.\nWebsite · Docs · Chrome Extension · Watch Real Runs · Proof · Discord\nGUI agents frequently report a task done when a save never persisted or a policy was violated (for example, 17/24 silent errors on single-tab HealthAdminBench and 44/44 unescalated failures on ST-WebAgentBench below). OpenAdapt wraps Python tools and browser or desktop agents with pinned record-identity checks, duplicate-submit protection, explicit post-action checks, an on-disk write-ahead log, deterministic compiled replay, and a signed Ed25519 receipt recording how each write was checked.\nOpenAdapt Commons\nBuild a small computer-use task with a verifier, or break someone else's verifier. The verifiers run offline.\nPick a good first issue , read about the Commons, or see the signed results. This sparse checkout is about 6.8 MB:\nQuickstart\nInstall\nFor browser workflows without the CLI, install the Chrome extension: OpenAdapt Co-Pilot on the Chrome Web Store .\nWrap Any Python Agent or Tool in 2 Lines\nAdd pinned record checks, duplicate-submit protection on uncertain writes, a post-action check, and a signed Ed25519"
     }
   ]
 }

@@ -1,0 +1,32 @@
+{
+  "id": "github-20261022-huggingface-chat-ui",
+  "title": "huggingface/chat-ui: HuggingFace 开源的 LLM 聊天界面，基于 SvelteKit 构建，驱动 HuggingChat；现仅支持",
+  "source": "github-trending",
+  "source_url": "https://github.com/huggingface/chat-ui",
+  "collected_at": "2026-10-22T00:00:00Z",
+  "summary": "HuggingFace 开源的 LLM 聊天界面，基于 SvelteKit 构建，驱动 HuggingChat；现仅支持 OpenAI 兼容 API。",
+  "analysis": {
+    "tech_highlights": [
+      "SvelteKit + TypeScript + TailwindCSS 的现代全栈架构",
+      "仅通过 OPENAI_BASE_URL 与 /models 对接任意 OpenAI 兼容服务（llama.cpp、Ollama、OpenRouter 等）",
+      "支持多种数据库选项与可选 Docker 镜像部署",
+      "移除厂商专属集成，统一协议降低维护成本"
+    ],
+    "relevance_score": 7,
+    "reason": "生产级开源聊天前端，可直接复用或自托管，对构建 LLM 应用有直接帮助；但定位为界面层，技术突破性有限。",
+    "risks": []
+  },
+  "tags": [
+    "llm",
+    "chat-ui",
+    "sveltekit",
+    "typescript",
+    "openai-api",
+    "self-hosted"
+  ],
+  "audience": [
+    "developer",
+    "product-engineer"
+  ],
+  "status": "reviewed"
+}

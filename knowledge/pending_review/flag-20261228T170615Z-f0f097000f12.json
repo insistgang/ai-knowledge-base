@@ -1,0 +1,642 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-08-26T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/Farama-Foundation/MO-Gymnasium",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "Farama-Foundation/MO-Gymnasium",
+        "url": "https://github.com/Farama-Foundation/MO-Gymnasium",
+        "summary": "Multi-objective Gymnasium environments for reinforcement learning",
+        "stars": 1184,
+        "language": "Python",
+        "topics": [
+          "farama-foundation",
+          "gymnasium",
+          "gymnasium-environment",
+          "mo-gymnasium",
+          "morl",
+          "mujoco",
+          "multi-objective",
+          "multi-objective-reinforcement-learning",
+          "multi-objective-rl",
+          "python",
+          "reinforcement-learning"
+        ],
+        "readme_excerpt": "<a href=\"\nMO-Gymnasium provides environments for multi-objective reinforcement learning. They follow the Gymnasium API and return a NumPy array with one reward per objective.\nDocumentation · PyPI · Contribute to docs · Issues · Farama Discord\nEnvironments\nMO-Gymnasium includes environments taken from the MORL literature, as well as multi-objective versions of classical environments, such as MuJoCo.\nBrowse the grid world, classical control, MuJoCo, and other environments.\nInstallation\nTo install MO-Gymnasium, use:\nThis does not include dependencies for all families of environments (some can be problematic to install on certain systems). You can install these dependencies for one family like pip install \"mo-gymnasium[mujoco]\" or use pip install \"mo-gymnasium[all]\" to install all dependencies.\nThe mario extra requires Python 3.13 or newer for NumPy 2 support. On Python 3.11 and 3.12, all omits this extra.\nAPI\nAs for Gymnasium, the MO-Gymnasium API models environments as simple Python env classes. Creating environment instances and interacting with them is very simple - here's an example using the \"minecart-v0\" environment:\nFor details on multi-objective MDPs (MOMDPs) and other MORL de"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 Farama-Foundation/MO-Gymnasium，Multi-objective Gymnasium environments for reinforcement lea",
+        "tech_highlights": [
+          "Python 项目, 1184 stars",
+          "标签: farama-foundation, gymnasium, gymnasium-environment"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(1184 stars)和标签(farama-foundation, gymnasium, gymnasium-environment)的启发式评分。",
+        "suggested_tags": [
+          "farama-foundation",
+          "gymnasium",
+          "gymnasium-environment",
+          "mo-gymnasium",
+          "morl"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/lucasrosati/claude-code-memory-setup",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "lucasrosati/claude-code-memory-setup",
+        "url": "https://github.com/lucasrosati/claude-code-memory-setup",
+        "summary": "Up to 71.5x fewer tokens per session on Claude Code with Obsidian + Graphify. Persistent memory, codebase knowledge graphs, and chat import pipeline. 🇧🇷 PT-BR included.",
+        "stars": 1111,
+        "language": "Python",
+        "topics": [
+          "ai-tools",
+          "claude-code",
+          "coding-agent",
+          "developer-productivity",
+          "graphify",
+          "knowledge-graph",
+          "obsidian",
+          "second-brain",
+          "token-optimization",
+          "zettelkasten"
+        ],
+        "readme_excerpt": "Claude Code + Obsidian + Graphify: The Definitive Guide to Token Savings & Persistent Memory\nPersistent memory across sessions with Obsidian Zettelkasten and selective code context with Graphify. Token savings depend on the task; the historical 71.5x/session and 499x/query claims are author-reported and not reproducible from published data.\nA complete setup to turn Claude Code into an agent with long-term memory and full codebase awareness — without wasting tokens re-reading files.\n🇧🇷 Leia em Português\nTable of Contents\n1. The Problem\n2. The Solution (Overview)\n3. Part 1 — Obsidian as Persistent Memory\n4. Part 2 — Chat Import Pipeline\n5. Part 3 — Graphify (Codebase Knowledge Graph)\n6. Part 4 — Complete Workflow\n7. Part 5 — Auto-Save Hook (Safety Net)\n8. Real Results\n9. Troubleshooting\nThe Problem\nWhen working with Claude Code, two problems silently eat your tokens:\nProblem 1 — Amnesia between sessions. Every time you open a new session, you have to re-explain your project: stack, past decisions, current bugs, what's left to do. Claude Code remembers nothing from the previous session.\nProblem 2 — Codebase re-reading. Repeated source exploration can consume context tokens, but how mu"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 lucasrosati/claude-code-memory-setup，Up to 71.5x fewer tokens per session on Claude Code with Obs",
+        "tech_highlights": [
+          "Python 项目, 1111 stars",
+          "标签: ai-tools, claude-code, coding-agent"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(1111 stars)和标签(ai-tools, claude-code, coding-agent)的启发式评分。",
+        "suggested_tags": [
+          "ai-tools",
+          "claude-code",
+          "coding-agent",
+          "developer-productivity",
+          "graphify"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/lasgroup/SDPO",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "lasgroup/SDPO",
+        "url": "https://github.com/lasgroup/SDPO",
+        "summary": "Reinforcement Learning via Self-Distillation (SDPO)",
+        "stars": 1177,
+        "language": "Python",
+        "topics": [
+          "distillation",
+          "llm",
+          "reasoning",
+          "rl"
+        ],
+        "readme_excerpt": "Reinforcement Learning via Self-Distillation (SDPO)\n📖 Introduction •\n📊 Main Results •\n🚀 Getting Started\nUsage Documentation •\nCitation\n📖 Introduction\nLarge language models are increasingly post-trained with reinforcement learning in verifiable domains such as code and math. Yet, current methods for reinforcement learning with verifiable rewards (RLVR) learn only from a scalar outcome reward per attempt, creating a severe credit-assignment bottleneck. Many verifiable environments actually provide rich textual feedback, such as runtime errors or judge evaluations, that explain why an attempt failed. We formalize this setting as Reinforcement Learning with Rich Feedback (RLRF):\nWe propose Self-Distilled Policy Optimization (SDPO) , a reinforcement learning framework that augments on-policy optimization with self-distillation from the model’s own high-reward trajectories.\nSDPO converts tokenized feedback into a dense learning signal without any external teacher or explicit reward model. SDPO treats the current model conditioned on feedback as a self-teacher and distills its feedback-informed next-token predictions back into the policy. In this way, SDPO leverages the model's ability to"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 lasgroup/SDPO，Reinforcement Learning via Self-Distillation (SDPO)",
+        "tech_highlights": [
+          "Python 项目, 1177 stars",
+          "标签: distillation, llm, reasoning"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(1177 stars)和标签(distillation, llm, reasoning)的启发式评分。",
+        "suggested_tags": [
+          "distillation",
+          "llm",
+          "reasoning",
+          "rl"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/heathersherry/Knowledge-Graph-Tutorials-and-Papers",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "heathersherry/Knowledge-Graph-Tutorials-and-Papers",
+        "url": "https://github.com/heathersherry/Knowledge-Graph-Tutorials-and-Papers",
+        "summary": "Insightful Tutorials and Papers about Knowledge Graphs",
+        "stars": 1085,
+        "language": "unknown",
+        "topics": [
+          "awesome",
+          "awesome-kg",
+          "awesome-list",
+          "data-integration",
+          "entity-linking",
+          "information-extration",
+          "kg",
+          "kgqa",
+          "knowledge-base",
+          "knowledge-graph",
+          "knowledge-graph-completion",
+          "knowledge-graph-construction",
+          "knowledge-graph-embedding",
+          "knowledge-graph-for-recommendation",
+          "knowledge-graph-question-answering",
+          "knowledge-graph-reasoning",
+          "knowledge-graph-representation",
+          "knowledge-graphs",
+          "mmkg"
+        ],
+        "readme_excerpt": "Research Topics in Knowledge Graph\n====\nPapers and Materials from All Areas\nNote 1: The papers from the database/data science communities are marked with 🌟.\nNote 2: From Nov 2023, I started to add papers related to LLM in each session, marked with 🔥.\n0. Overview\nSurvey of Knowledge Graphs - General Concepts, Scientific Problems, Applications, Challenges, and Directions) [link]\n1. Knowledge Extraction and Integration to Construct KGs\nKnowledge Graph Construction (Demo or System) [[link]](\nAbout Domain-Specific Knowledge Bases [[link]](\nAbout Multi-Modal Knowledge Graph (MMKG) [link]\nNamed Entity Recognition, Entity Extraction and Entity Typing [[link]](\nCoreference Resolution [[link]](\nEntity Linking and Entity Disambiguation [[link]](\nEntity Resolution, Entity Matching and Entity Alignment [[link]](\nRelation Extraction [[link]](\nGeneral Information Extraction, Open Information Extraction, Open KG Construction, and Open KG Canonicalization [[link]](\nRelation Linking and Relation Disambiguation [[link]](\n2. Mining and Refinement of KGs\nKnowledge Graph Embedding, Learning, Reasoning, Rule Mining, and Path Finding [[link]](\nKnowledge Base Refinement (Incompleteness, Incorrectness, and"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 heathersherry/Knowledge-Graph-Tutorials-and-Papers，Insightful Tutorials and Papers about Knowledge Graphs",
+        "tech_highlights": [
+          "unknown 项目, 1085 stars",
+          "标签: awesome, awesome-kg, awesome-list"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(1085 stars)和标签(awesome, awesome-kg, awesome-list)的启发式评分。",
+        "suggested_tags": [
+          "awesome",
+          "awesome-kg",
+          "awesome-list",
+          "data-integration",
+          "entity-linking"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/PRIME-RL/TTRL",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "PRIME-RL/TTRL",
+        "url": "https://github.com/PRIME-RL/TTRL",
+        "summary": "[NeurIPS 2025] TTRL: Test-Time Reinforcement Learning",
+        "stars": 1142,
+        "language": "Python",
+        "topics": [
+          "llm",
+          "reasoning",
+          "rl"
+        ],
+        "readme_excerpt": "TTRL: Test-Time Reinforcement Learning\n🎉 News •\n📖 Introduction •\n📊 Main Results\n✨ Getting Started •\n📨 Contact •\n🎈 Citation •\n🌟 Star History\nWelcome to the Era of Experience. --David Silver, Richard S. Sutton\n🎉News\n[2026-03-10] We investigate the mechanisms and potential applications of Unsupervised RLVR (URLVR), and find that it is particularly well suited for test-time training and quantifying model priors. Here is code. URLVR paper is accepted to ICLR 2026!\n[2025-09-18] TTRL paper is accepted to NeurIPS 2025!\n[2025-08-17] We bump into verl v0.4.1, and now you can enable TTRL by simply setting +ttrl.enable=True !\n[2025-05-23] We update both the paper and the code, with the implementation based on the verl.\n[2025-04-24] We release the code and experimental logs. Check it out: Getting Started.\n[2025-04-23] We present TTRL (Test-Time Reinforcement Learning), an open-source solution for online RL on data without ground-truth labels, especially test data.\n📖Introduction\nWe investigate Reinforcement Learning (RL) on data without explicit labels for reasoning tasks in Large Language Models (LLMs).\nThe core challenge of the problem is reward estimation during inference while not having acc"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 PRIME-RL/TTRL，[NeurIPS 2025] TTRL: Test-Time Reinforcement Learning",
+        "tech_highlights": [
+          "Python 项目, 1142 stars",
+          "标签: llm, reasoning, rl"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(1142 stars)和标签(llm, reasoning, rl)的启发式评分。",
+        "suggested_tags": [
+          "llm",
+          "reasoning",
+          "rl"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/Farama-Foundation/MO-Gymnasium",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/lucasrosati/claude-code-memory-setup",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/lasgroup/SDPO",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/heathersherry/Knowledge-Graph-Tutorials-and-Papers",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/PRIME-RL/TTRL",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 5,
+        "passed_count": 0
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-08-26.json",
+    "knowledge/articles/2026-08-26-github-trending-farama-foundation-mo-gymnasium.json",
+    "knowledge/articles/2026-08-26-github-trending-lucasrosati-claude-code-memory-setup.json",
+    "knowledge/articles/2026-08-26-github-trending-lasgroup-sdpo.json",
+    "knowledge/articles/2026-08-26-github-trending-heathersherry-knowledge-graph-tutorials-and-papers.json",
+    "knowledge/articles/2026-08-26-github-trending-prime-rl-ttrl.json",
+    "knowledge/metrics/cost-2026-08-26.json"
+  ],
+  "flagged_at": "2026-12-28T17:06:15Z",
+  "iteration": 1,
+  "analyses_count": 5,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 Farama-Foundation/MO-Gymnasium，Multi-objective Gymnasium environments for reinforcement lea",
+      "tech_highlights": [
+        "Python 项目, 1184 stars",
+        "标签: farama-foundation, gymnasium, gymnasium-environment"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(1184 stars)和标签(farama-foundation, gymnasium, gymnasium-environment)的启发式评分。",
+      "suggested_tags": [
+        "farama-foundation",
+        "gymnasium",
+        "gymnasium-environment",
+        "mo-gymnasium",
+        "morl"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 lucasrosati/claude-code-memory-setup，Up to 71.5x fewer tokens per session on Claude Code with Obs",
+      "tech_highlights": [
+        "Python 项目, 1111 stars",
+        "标签: ai-tools, claude-code, coding-agent"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(1111 stars)和标签(ai-tools, claude-code, coding-agent)的启发式评分。",
+      "suggested_tags": [
+        "ai-tools",
+        "claude-code",
+        "coding-agent",
+        "developer-productivity",
+        "graphify"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 lasgroup/SDPO，Reinforcement Learning via Self-Distillation (SDPO)",
+      "tech_highlights": [
+        "Python 项目, 1177 stars",
+        "标签: distillation, llm, reasoning"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(1177 stars)和标签(distillation, llm, reasoning)的启发式评分。",
+      "suggested_tags": [
+        "distillation",
+        "llm",
+        "reasoning",
+        "rl"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 heathersherry/Knowledge-Graph-Tutorials-and-Papers，Insightful Tutorials and Papers about Knowledge Graphs",
+      "tech_highlights": [
+        "unknown 项目, 1085 stars",
+        "标签: awesome, awesome-kg, awesome-list"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(1085 stars)和标签(awesome, awesome-kg, awesome-list)的启发式评分。",
+      "suggested_tags": [
+        "awesome",
+        "awesome-kg",
+        "awesome-list",
+        "data-integration",
+        "entity-linking"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 PRIME-RL/TTRL，[NeurIPS 2025] TTRL: Test-Time Reinforcement Learning",
+      "tech_highlights": [
+        "Python 项目, 1142 stars",
+        "标签: llm, reasoning, rl"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(1142 stars)和标签(llm, reasoning, rl)的启发式评分。",
+      "suggested_tags": [
+        "llm",
+        "reasoning",
+        "rl"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/Farama-Foundation/MO-Gymnasium",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/lucasrosati/claude-code-memory-setup",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/lasgroup/SDPO",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/heathersherry/Knowledge-Graph-Tutorials-and-Papers",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/PRIME-RL/TTRL",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 0,
+      "total_count": 5,
+      "passed_count": 0
+    }
+  },
+  "errors": []
+}

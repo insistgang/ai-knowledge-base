@@ -1,0 +1,33 @@
+{
+  "id": "github-20260507-alibaba-tinyneuralnetwork",
+  "title": "alibaba/TinyNeuralNetwork: 阿里开源的 PyTorch 深度学习模型压缩框架，支持剪枝、量化、NAS 与模型转换，已用于天猫精灵等千万级 IoT 设",
+  "source": "github-trending",
+  "source_url": "https://github.com/alibaba/TinyNeuralNetwork",
+  "collected_at": "2026-05-07T00:00:00Z",
+  "summary": "阿里开源的 PyTorch 深度学习模型压缩框架，支持剪枝、量化、NAS 与模型转换，已用于天猫精灵等千万级 IoT 设备部署。",
+  "analysis": {
+    "tech_highlights": [
+      "计算图捕获与自动图修改，简化剪枝和量化流程",
+      "支持 OneShot(L1/L2/FPGM)、ADMM 等多种剪枝算法",
+      "支持训练后量化与量化感知训练",
+      "支持 PyTorch 模型转换为等价模型描述文件",
+      "已在千万级 IoT 设备上实际部署验证"
+    ],
+    "relevance_score": 8,
+    "reason": "面向边缘部署的模型压缩工具链完整，覆盖剪枝、量化、转换等核心环节，且有大规模量产落地案例，对端侧 AI 开发有直接帮助；但主要面向 PyTorch 生态，通用性受限。",
+    "risks": []
+  },
+  "tags": [
+    "model-compression",
+    "quantization",
+    "pruning",
+    "pytorch",
+    "edge-ai",
+    "model-conversion"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "draft"
+}

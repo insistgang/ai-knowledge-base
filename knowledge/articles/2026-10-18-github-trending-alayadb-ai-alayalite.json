@@ -1,0 +1,32 @@
+{
+  "id": "github-20261018-alayadb-ai-alayalite",
+  "title": "AlayaDB-AI/AlayaLite: AlayaLite 是 C++ 编写的轻量向量数据库，提供内存图索引与 RaBitQ 路径，以及面向十亿级数据的 LAS",
+  "source": "github-trending",
+  "source_url": "https://github.com/AlayaDB-AI/AlayaLite",
+  "collected_at": "2026-10-18T00:00:00Z",
+  "summary": "AlayaLite 是 C++ 编写的轻量向量数据库，提供内存图索引与 RaBitQ 路径，以及面向十亿级数据的 LASER 磁盘量化图索引，并附 Python SDK。",
+  "analysis": {
+    "tech_highlights": [
+      "同一包内提供内存图 + RaBitQ 低延迟检索路径与 LASER 磁盘量化图索引",
+      "LASER 面向超出内存容量的十亿级数据集，热数据驻留 SSD、仅搜索工作集在内存",
+      "使用 C++20 协程优化多线程扩展，支持量化方法、度量与数据类型定制",
+      "提供 Python 直观 API，Collection 支持 ANN 结果与文档 ID、元数据过滤的混合检索"
+    ],
+    "relevance_score": 7,
+    "reason": "对需要向量检索的开发者有直接帮助，磁盘量化图索引与混合检索设计有实用价值；但项目较新，LASER 在 v1 仅支持 Linux x86_64、float32 且维度≥128、仅 L2 度量，生态与成熟度尚待验证。",
+    "risks": []
+  },
+  "tags": [
+    "vector-database",
+    "ann-search",
+    "hnsw",
+    "quantization",
+    "cpp20",
+    "python-sdk"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

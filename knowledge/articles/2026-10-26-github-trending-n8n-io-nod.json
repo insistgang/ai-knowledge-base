@@ -1,0 +1,33 @@
+{
+  "id": "github-20261026-n8n-io-nod",
+  "title": "n8n-io/nod: n8n 开源的本地个人 AI 代理，自带浏览器与电脑操作能力，可跨 Gmail、日历、Slack、Notion 执行任务",
+  "source": "github-trending",
+  "source_url": "https://github.com/n8n-io/nod",
+  "collected_at": "2026-10-26T00:00:00Z",
+  "summary": "n8n 开源的本地个人 AI 代理，自带浏览器与电脑操作能力，可跨 Gmail、日历、Slack、Notion 执行任务，并在行动前征求确认。",
+  "analysis": {
+    "tech_highlights": [
+      "本地优先（local-first）架构，运行在用户机器上，可自选 LLM 模型",
+      "具备独立浏览器与 computer-use 能力，可完成登录、填表等真实网站任务",
+      "行动前请求用户确认（human-in-the-loop），并支持可查看、编辑、遗忘的记忆",
+      "集成 Gmail、Calendar、Slack、Notion 及 MCP，支持 Telegram/WhatsApp 机器人",
+      "基于 Electron + TypeScript，macOS 14+ 桌面应用形态"
+    ],
+    "relevance_score": 7,
+    "reason": "项目由 n8n 团队开源，聚焦本地个人代理与 computer-use，架构思路（本地运行、模型可选、行动前确认、可审计记忆）对构建 AI 代理有直接参考价值；但当前仅支持 macOS 14+，且处于早期阶段，生态与成熟度尚待验证。",
+    "risks": []
+  },
+  "tags": [
+    "ai-agent",
+    "computer-use",
+    "local-first",
+    "browser-automation",
+    "electron",
+    "mcp"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

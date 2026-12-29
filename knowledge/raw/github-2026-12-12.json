@@ -103,6 +103,93 @@
         "testing"
       ],
       "readme_excerpt": "⛵️ ArkSim\nSimulate multi-turn conversations with your AI agent. Find failures before production.\nWhat is ArkSim?\nAgents fail in ways that only show up mid-conversation. They misinterpret intent three turns in, call the wrong tool, or hallucinate a policy that does not exist. Single-turn testing misses all of this.\nArkSim generates LLM-powered synthetic users that hold realistic multi-turn conversations with your agent. Each user has a distinct profile, goal, and knowledge level. They push back, ask follow-ups, and behave like real users would.\nYou define scenarios, ArkSim simulates conversations, then evaluates every turn across metrics like helpfulness, faithfulness, and goal completion. The output is an interactive report showing exactly where your agent broke and why.\nQuickstart\nHave an agent? Test it in 3 commands:\nThis generates config.yaml , scenarios.json , and a starter my agent.py .\nFor HTTP or A2A agents: arksim init --agent-type chat completions or arksim init --agent-type a2a .\nFor Anthropic or Google as the evaluation LLM: pip install \"arksim[anthropic]\" or pip install \"arksim[google]\" .\nJust exploring? Try an example:\nWhat you'll see\nThe report tells you where your ag"
+    },
+    {
+      "name": "10-OASIS-01/minrl",
+      "url": "https://github.com/10-OASIS-01/minrl",
+      "summary": "MinRL provides clean, minimal implementations of fundamental reinforcement learning algorithms in a customizable GridWorld environment. The project focuses on educational clarity and implementation simplicity while maintaining production-quality code standards.",
+      "stars": 128,
+      "language": "Python",
+      "topics": [
+        "deepreinforcementlearning",
+        "gridworld-environment",
+        "qlearning",
+        "reinforcement-learning"
+      ],
+      "readme_excerpt": "MinRL\nLearn reinforcement learning by reading the learning loop.\nSmall implementations of tabular and deep RL, with the mathematics kept close to the code.\nStart with a grid, learn a value function, then follow the same ideas into DQN and PPO.\nEach agent owns its training loop and update rule. No trainer framework or configuration file\nis needed to run the lessons; experiment tracking is an optional next step.\nQ-learning on a 5×5 grid, seed 0, 1,500 episodes. Squares mark the start; the circle marks\nthe final state. Traps terminate the episode—they are not walls. Reproduce this figure.\nStart in a few minutes\nOr use the locked development environment: uv sync --python 3.11 --all-extras --frozen .\nFollow the ideas, in order\nLesson Question Run with python -m Read next\n1 · Environment What are state, action and reward? examples.basic navigation GridWorld\n2 · Planning What if we know every transition? examples.value iteration example Value / policy iteration\n3 · Q-learning Can experience replace the model? examples.q learning example Q-learning update\n4 · Monte Carlo Can we learn from complete returns? examples.monte carlo example Monte Carlo prediction\n5 · Search Can we simulate befor"
+    },
+    {
+      "name": "abmoRobotics/RLRoverLab",
+      "url": "https://github.com/abmoRobotics/RLRoverLab",
+      "summary": "Rover and space-related reinforcement learning environments implemented for Isaac Sim and Isaac Lab.",
+      "stars": 127,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "RLRoverLab\nIntroduction\nWelcome to RLRoverLab! This project implements Reinforcement Learning (RL) agents using Isaac Sim and Isaac Lab. Navigation is the currently supported workflow; manipulation remains development scaffolding and is not part of the validated release surface.\nFeatures\nNavigation Tasks : RL environments for the AAU Rover and ExoMy, including state, height-map, camera, and RGB-D observations.\nIsaac Sim and Isaac Lab Integration : Utilizes the advanced simulation environments of Isaac Sim and the Isaac Lab framework for realistic task scenarios.\nExpandable Framework : Architecture designed for easy extension with new tasks and functionalities.\nGetting Started\nTo get started with RLRoverLab, please refer to our Installation Guide. The guide provides comprehensive steps for setting up the suite using Docker as well as instructions for native installation.\nQuick Links\nInstallation Guide\nExamples and Tutorials\nAdding Custom Robots and Tasks\nTrain agents in parallel\nVideo of trained RL-agent\nSupport\nIf you have questions, suggestions, feel free to contact us.\nContact Us : For direct inquiries, reach out to Anton Bjørndahl Mortensen at antonbm2008@gmail.com.\nCitation\nPle"
+    },
+    {
+      "name": "aimarket/awesome-autonomous-drone-racing",
+      "url": "https://github.com/aimarket/awesome-autonomous-drone-racing",
+      "summary": "Curated resources for autonomous drone racing: AI Grand Prix, A2RL, RL tutorials  Resources, tools, and starter code for autonomous drone racing competitions including the Anduril AI Grand Prix, AlphaPilot, A2RL, and NeurIPS Game of Drones. Covers simulation environments, reinforcement learning, computer vision, and trajectory planning.",
+      "stars": 127,
+      "language": "unknown",
+      "topics": [
+        "ai-grand-prix",
+        "airsim",
+        "alphapilot",
+        "anduril",
+        "autonomous-drone",
+        "computer-vision",
+        "deep-learning",
+        "drone-racing",
+        "flightmare",
+        "gymnasium",
+        "pybullet",
+        "quadrotor",
+        "reinforcement-learning",
+        "robotics",
+        "trajectory-planning"
+      ],
+      "readme_excerpt": "Awesome Autonomous Drone Racing\nA curated personal list of resources for autonomous drone racing competitions, including AI Grand Prix, A2RL, and AlphaPilot.\nContents\nCompetitions\nSimulators\nFrameworks & Libraries\nState Estimation\nDatasets\nPapers\nTutorials & Courses\nHardware\nCommunity\nAI Research\nExperimental & Emerging\nCompetitions\nActive\nAI Grand Prix - $500K autonomous drone race conceived by Anduril's Palmer Luckey, run with the Drone Champions League on identical Neros Technologies drones (software only, no human pilots). Inaugural 2026 season: virtual qualifiers (May–July), a Southern California physical qualifier (September), and finals in Ohio (November).\nA2RL - Abu Dhabi's ongoing autonomous racing league (ASPIRE), spanning autonomous cars and a vision-only drone championship (single forward-facing RGB camera + IMU; LiDAR/stereo/GPS prohibited). Its 2025 drone race was the first event where AI beat human champions (won by TU Delft); the most recent edition, the Jan 2026 Drone Championship (UMEX), saw FPV world champion Minchan Kim narrowly beat the autonomous drone while TII Racing set the fastest AI lap (12.032s).\nHistorical\nPurdue Autonomous Drone Racing - Indoor fixed-w"
+    },
+    {
+      "name": "Agent-One-Lab/AgentFly",
+      "url": "https://github.com/Agent-One-Lab/AgentFly",
+      "summary": "Scalable and extensible reinforcement learning for LM agents.",
+      "stars": 126,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "agent-rl",
+        "agentfly",
+        "agentic",
+        "agentrl",
+        "chat-template",
+        "framework",
+        "llm",
+        "mcp",
+        "multi-modal",
+        "nlp",
+        "reasoning",
+        "reinforcement-learning",
+        "reward",
+        "rl",
+        "system",
+        "tool",
+        "tool-use",
+        "training",
+        "vision-language"
+      ],
+      "readme_excerpt": "🪽AgentFly: Training scalable LLM agents with RL (multi-turn, async tools/rewards, multimodal)\nAgentFly is an extensible framework for building LLM agents with reinforcement learning. It supports multi-turn training by adapting traditional RL methods with token-level masking. It features a decorator-based interface for defining tools and reward functions, enabling seamless extension and ease of use. To support high-throughput training, it implemented asynchronous execution of tool calls and reward computations, and design a centralized resource management system for scalable environment coordination. A suite of prebuilt tools and environments are provided.\nNews\n4/2026 SWE and SimuScene : Added SWE-Bench style (R2E-Gym) tasks and SimuScene training.\n3/2026 Resource System : Added a resource system for better environment and container management, and integrated SWE like tasks training.\n12/2025 Method-Based Tool : Support using @tool for a class method\n12/2025 Verl Update : Updated verl to 0.6.x version.\n08/2025 Multi-Modal (Vision) Agent Training Support : Thanks to the powerful template system, AgentFly now supports training vision-language agents! 🎉 Train agents that can see and und"
+    },
+    {
+      "name": "yunhaif/regrind",
+      "url": "https://github.com/yunhaif/regrind",
+      "summary": "A Minimalist Retargeting-Guided Reinforcement Learning Recipe for Dexterous Manipulation",
+      "stars": 126,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "REGRIND\nImplementation of \"A Minimalist Retargeting-Guided Reinforcement Learning Recipe for Dexterous Manipulation\".\nInstallation\nFirst follow the IsaacLab official instructions to install IsaacSim 5.1.0 and IsaacLab 2.3.0.\nThen set up the regrind conda environment with the following commands:\nRetargeting\nNote: The retargeted trajectories are also provided in this repository. You can directly\nstart training without running retargeting.\nDependencies\nThe retargeter relies on Drake ( pydrake ), which is not part of the\ncore install (so import regrind works without it). Install it into the regrind env:\nLicense (Mosek)\nThe optimizer defaults to the Mosek QP solver, which requires a license:\nMosek offers free personal academic licenses\nand trial licenses. Download the license file and point Drake at it explicitly:\n(Drake also ships the license-free Clarabel solver; the retargeter exposes a solver= argument if\nyou prefer to use it instead of Mosek.)\nRunning retargeting\nMake sure the path environment variables are set ( source scripts/set path.sh ) so demos, keypoints,\nand assets resolve, then run:\nThe output .h5 follows the schema expected by load retargeted traj (keys robot pos ,\nrobot"
     }
   ]
 }

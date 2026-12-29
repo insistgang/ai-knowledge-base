@@ -1,0 +1,159 @@
+{
+  "source": "github",
+  "collected_at": "2026-09-28T00:00:00Z",
+  "items": [
+    {
+      "name": "MichalBortkiewicz/JaxGCRL",
+      "url": "https://github.com/MichalBortkiewicz/JaxGCRL",
+      "summary": "Online Goal-Conditioned Reinforcement Learning in JAX. ICLR 2025 Spotlight.",
+      "stars": 296,
+      "language": "Python",
+      "topics": [
+        "goal-conditioned-rl",
+        "jax",
+        "reinforcement-learning",
+        "unsupervised-reinforcement-learning"
+      ],
+      "readme_excerpt": "JaxGCRL\n<a href= \"\n<a href=\"\n<a href= \"\n<a href= \"\n<a href= \"\nInstallation Quick Start Environments Baselines Citation\nAccelerating Goal-Conditioned RL Algorithms and Research\narXiv link:\nWe provide blazingly fast goal-conditioned environments based on MJX and BRAX for\nquick experimentation with goal-conditioned self-supervised reinforcement learning.\nBlazingly Fast Training - Train 10 million environment steps in 10\nminutes on a single GPU, up to $22\\times$ faster than prior implementations.\nComprehensive Benchmarking - Includes 10+ diverse environments and multiple pre-implemented baselines for out-of-the-box evaluation.\nModular Implementation - Designed for clarity and scalability,\nallowing for easy modification of algorithms.\nInstallation 📂\nEditable Install (Recommended)\nAfter cloning the repository, run one of the following commands.\nWith GPU on Linux:\n[!NOTE]\nMake sure you have the correct CUDA version installed, i.e. CUDA >= 12.3.\nYou can check your CUDA version with nvcc --version command.\nIf you have an older version, you can create a new conda environment with the correct version of CUDA and JaxGCRL package using the following command:\nbash\nconda env create -f environment"
+    },
+    {
+      "name": "NVlabs/alpamayo-recipes",
+      "url": "https://github.com/NVlabs/alpamayo-recipes",
+      "summary": "Developer Hub for NVIDIA Alpamayo, containing ready-to-use recipes for fine-tuning, reinforcement-learning post-training, quantization, and deployment.",
+      "stars": 296,
+      "language": "Python",
+      "topics": [
+        "alpamayo",
+        "autonomous-driving",
+        "autonomous-vehicles",
+        "fine-tuning",
+        "nvidia",
+        "physical-ai",
+        "post-training",
+        "quantization",
+        "reasoning",
+        "recipes",
+        "reinforcement-learning",
+        "robotics",
+        "self-driving-car",
+        "vision-language-action",
+        "vla",
+        "world-models"
+      ],
+      "readme_excerpt": "NVIDIA Alpamayo Developer Hub\nOpen platform for reasoning-based autonomous driving and robotic navigation. Vision Language Action models, closed-loop simulation, reinforcement learning, reasoning-based auto-labeling, and open driving datasets for transparent driving.\n<a href=\"\nWhat's New\nNVIDIA Alpamayo 2 Edge for robotics is a 2B-parameter reasoning vision-language-action model with spatial reasoning and instruction-following navigation, enabling autonomous mobility across embodiments and industries. Model weights and code are available on Hugging Face and GitHub.\nNVIDIA Alpamayo 2 Edge is an open 2B-parameter in-vehicle reasoning vision-language-action model built on the Nemotron-based backbone of NVIDIA Cosmos 3 Edge. Model weights and code are available on Hugging Face and GitHub.\nNVIDIA AlpaJudge is a reasoning evaluation model for autonomous driving, with reference-based and reference-free checkpoints. Model weights and code are available on Hugging Face and GitHub.\nNVIDIA Alpamayo 2 Super is an open 34B reasoning Vision Language Action model for end-to-end autonomous driving, built on the NVIDIA Cosmos 3 backbone. Model weights and code are available on Hugging Face and GitH"
+    },
+    {
+      "name": "enlite-ai/maze",
+      "url": "https://github.com/enlite-ai/maze",
+      "summary": "Maze Applied Reinforcement Learning Framework",
+      "stars": 295,
+      "language": "Python",
+      "topics": [
+        "applied-machine-learning",
+        "automation",
+        "data-science",
+        "decision-making",
+        "deep-learning",
+        "distributed",
+        "documentation",
+        "framework",
+        "machine-learning",
+        "monitoring",
+        "optimization",
+        "python",
+        "reinforcement-learning",
+        "simulation"
+      ],
+      "readme_excerpt": "Applied Reinforcement Learning with Python\nMazeRL is an application oriented Deep Reinforcement Learning (RL) framework, addressing real-world decision problems.\nOur vision is to cover the complete development life cycle of RL applications ranging from simulation\nengineering up to agent development, training and deployment.\nThis is a preliminary, non-stable release of Maze. It is not yet complete and not all of our interfaces have settled\nyet. Hence, there might be some breaking changes on our way towards the first stable release.\nSpotlight Features\nBelow we list a few selected Maze features.\nDesign and visualize your policy and value networks with the\nPerception Module.\nIt is based on PyTorch and provides a large variety of neural network building blocks and model styles.\nQuickly compose powerful representation learners from building blocks such as: dense,\nconvolution, graph convolution and attention, recurrent architectures, action- and observation masking,\nself-attention etc.\nCreate the conditions for efficient RL training without writing boiler plate code, e.g. by supporting\nbest practices like pre-processing and\nnormalizing your observations.\nMaze supports advanced environment"
+    },
+    {
+      "name": "xiaomi-mlab/MindDrive",
+      "url": "https://github.com/xiaomi-mlab/MindDrive",
+      "summary": "[ECCV 2026] Official code of “MindDrive: A Vision-Language-Action Model for Autonomous Driving via Online Reinforcement Learning”",
+      "stars": 294,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "[🎉ECCV 26] MindDrive: A Vision-Language-Action Model for Autonomous Driving Utilizing Language as Action in Online Reinforcement Learning\nHaoyu Fu 1\\ , Diankun Zhang 2\\ , Zongchuang Zhao 1 , Jianfeng Cui 2 , Hongwei Xie 2† , Bing Wang 2 , Guang Chen 2 , Dingkang Liang 1† , Xiang Bai 1\n1 Huazhong University of Science & Technology, 2 Xiaomi EV\n(\\ ) Equal contribution. (†) Project leader.\nAbstract\nCurrent Vision-Language-Action (VLA) paradigms in autonomous driving primarily rely on Imitation Learning (IL), which introduces inherent challenges such as distribution shift and causal confusion. Online Reinforcement Learning offers a promising pathway to address these issues through trial-and-error learning. However, applying online reinforcement learning to VLA models in autonomous driving is hindered by inefficient exploration in continuous action spaces. To overcome this limitation, we propose MindDrive, a VLA framework comprising a large language model (LLM) with two distinct sets of LoRA parameters. The one LLM serves as a Decision Expert for scenario reasoning and driving decision-making, while the other acts as an Action Expert that dynamically maps linguistic decisions into feasi"
+    },
+    {
+      "name": "FLAIROx/Kinetix",
+      "url": "https://github.com/FLAIROx/Kinetix",
+      "summary": "Reinforcement learning on general 2D physics environments in JAX. ICLR 2025 Oral.",
+      "stars": 291,
+      "language": "Python",
+      "topics": [
+        "machine-learning",
+        "physics-engine",
+        "reinforcement-learning"
+      ],
+      "readme_excerpt": "<a href= \"\n<a href= \"\n<a href= \"\n<a href= \"\n<a href= \"\n<a href= \"\n<a href= \"\nUpdate: We've released a large offline dataset of expert trajectories here!\nKinetix\nKinetix is a framework for reinforcement learning in a 2D rigid-body physics world, written entirely in JAX.\nKinetix can represent a huge array of physics-based tasks within a unified framework.\nWe use Kinetix to investigate the training of large, general reinforcement learning agents by procedurally generating millions of tasks for training.\nYou can play with Kinetix in our online editor, or have a look at the JAX physics engine and graphics library we made for Kinetix. Finally, see our docs for more information and more in-depth examples.\nThe above shows specialist agents trained on their respective levels.\n📊 Paper TL; DR\nWe train a general agent on millions of procedurally generated physics tasks.\nEvery task has the same goal: make the green and blue touch, without green touching red .\nThe agent can act through applying torque via motors and force via thrusters.\nThe above shows a general agent zero-shotting unseen randomly generated levels.\nWe then investigate the transfer capabilities of this agent to unseen handmade le"
+    },
+    {
+      "name": "OpenMLRL/CoMLRL",
+      "url": "https://github.com/OpenMLRL/CoMLRL",
+      "summary": "Open-Source Library for Cooperative Multi-LLM Reinforcement Learning",
+      "stars": 289,
+      "language": "Python",
+      "topics": [
+        "comlrl",
+        "llm-collaboration",
+        "magrpo",
+        "mappo",
+        "marl",
+        "multi-agent-reinforcement-learning",
+        "multi-agent-systems",
+        "multi-llm",
+        "multi-llm-colaboration",
+        "multi-turn-reasoning",
+        "openmlrl",
+        "research"
+      ],
+      "readme_excerpt": "Co operative M ulti- L LM R einforcement L earning ( CoMLRL ) is an open-source library for training multiple LLMs to collaborate using Multi-Agent Reinforcement Learning (MARL). It provides implementations of various MARL algorithms for LLM collaboration and support for different environments and benchmarks.\nInstallation\nCoMLRL can be installed from PyPI, conda-forge, or source and supports Python 3.10 or later. Users should also install a PyTorch build compatible with their device.\nFeatures\nCooperative trainers for LLM collaboration:\nMulti-Agent REINFORCE : Critic-free policy gradient methods, including MAREINFORCE, MAGRPO, MARLOO, MAREMAX.\nAligned individual response joint with joint mode='aligned' .\nCartesian-product joint responses with joint mode='cross' .\nDecentralized actors or a centralized actor with collaboration mode='centralized' .\nMulti-Agent Actor-Critic: Actor-Critic methods, including IAC and MAAC.\nIndependent actor-critic (separate critic or value-head over LLM backbone).\nCentralized critic over joint prompts with separate actors.\nDecentralized actors or a centralized actor with collaboration mode='centralized' .\nMulti-Agent Preference Learning: MADPO, MARLHF, and"
+    },
+    {
+      "name": "WoodOxen/tactics2d",
+      "url": "https://github.com/WoodOxen/tactics2d",
+      "summary": "Tactics2D: A Reinforcement Learning Environment Library with Generative Scenarios for Driving Decision-making ",
+      "stars": 289,
+      "language": "Python",
+      "topics": [
+        "autonomous-driving",
+        "gym-environment",
+        "python3",
+        "reinforcement-learning",
+        "simulator"
+      ],
+      "readme_excerpt": "Tactics2D: A Reinforcement Learning Environment Library for Driving Decision-making\nEN CN\nAbout\n[!note]\nThis is the official codebase for Course AU7043 in Shanghai Jiao Tong University under branch AU7043 .\ntactics2d is an open-source Python library that provides diverse and challenging traffic scenarios for the development and evaluation of reinforcement learning-based decision-making models in autonomous driving. tactics2d stands out with the following key features:\nCompatibility\n📦 Trajectory dataset -- Enables seamless importation of various real-world trajectory datasets, including Argoverse, Dragon Lake Parking (DLP), INTERACTION, LevelX Series (HighD, InD, RounD, ExiD), NuPlan, and Waymo Open Motion Dataset (WOMD), encompassing both trajectory parsing and map information.\n📄 Map format -- Enables parsing and conversion of commonly used open map formats like OpenDRIVE, Lanelet2-style OpenStreetMap (OSM), and SUMO roadnet.\nCustomizability\n🚗 Traffic participants -- Supports the creation of new traffic participant classes with customizable physical attributes, physics dynamics/kinematics models, and behavior models.\n🚧 Road elements -- Support the definition of new road elements, w"
+    },
+    {
+      "name": "Plankson/awesome-explainable-reinforcement-learning",
+      "url": "https://github.com/Plankson/awesome-explainable-reinforcement-learning",
+      "summary": "A Survey on Explainable Reinforcement Learning: Concepts, Algorithms, Challenges",
+      "stars": 284,
+      "language": "unknown",
+      "topics": [
+        "explainable-reinforcement-learning",
+        "reinforcement-learning"
+      ],
+      "readme_excerpt": "Awesome Explainable Reinforcement Learning\nA list of selected paper and possible corresponding codes in our review paper A Survey on Explainable Reinforcement Learning: Concepts, Algorithms, Challenges.\nIf you find there is a missed paper or a possible mistake in our survey, please feel free to email me ( ) or pull a request here. I am more than glad to receive your advice. Thanks!\nCitation\nIf you find this survey useful for your research, please consider citing\n🔥 News\n[x] 2025.2.10: We have updated our review paper with the latest revisions and incorporated newly published research from 2023 to 2024.\n[x] 2023.11.01: We have updated our review paper with the latest revisions and incorporated newly published research from 2022 to 2023.\nTable of Contents\nOverview\nSurveys\nExplainability in RL\nAgent Model Explaining\nReward Explaining\nState Explaining\nTask Explaining\nHuman knowledge for RL paradigm\nExplainable AI Library\n✨ Overview\n[x] 📖 RL paradigm-based Explainable RL Taxonomy\n[x] 👓 Review of human knowledge-based RL explainability\n[x] 🚀 List of Current XRL research literatures and codes links\nIn this survey, we provide a comprehensive review of existing works on eXplainable Reinforce"
+    },
+    {
+      "name": "keraJLi/rejax",
+      "url": "https://github.com/keraJLi/rejax",
+      "summary": "Hardware-Accelerated Reinforcement Learning Algorithms in pure Jax!",
+      "stars": 283,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Rejax\nHardware-Accelerated Reinforcement Learning Algorithms in pure Jax!\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\nRejax is a library of RL algorithms which are implemented in pure Jax.\nIt allows you to accelerate your RL pipelines by using jax.jit , jax.vmap , jax.pmap or any other transformation on whole training algorithms.\nUse it to quickly search for hyperparameters, evaluate agents for multiple seeds in parallel, or run meta-evolution experiments on your GPUs and TPUs.\nIf you're new to rejax and want to learn more about it,\n📸 Take a tour\n🏗 Installing rejax\n1. Install via pip: pip install rejax\n2. Install from source: pip install git+\n⚡ Vectorize training for incredible speedups!\nUse jax.jit on the whole train function to run training exclusively on your GPU!\nUse jax.vmap and jax.pmap on the initial seed or hyperparameters to train a whole batch of agents in parallel!\nBenchmark on an A100 80G and a Intel Xeon 4215R CPU. Note that the hyperparameters were set to the default values of cleanRL, including buffer sizes. Shrinking the buffers can yield additional speedups due to better caching, and enables training of even more agents in parallel.\n🤖 Implemented algorithms\nAlgorithm L"
+    },
+    {
+      "name": "CodeGoat24/Pref-GRPO",
+      "url": "https://github.com/CodeGoat24/Pref-GRPO",
+      "summary": "Official implementation of Pref-GRPO: Pairwise Preference Reward-based GRPO for Stable Text-to-Image Reinforcement Learning",
+      "stars": 283,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "﻿\nPref-GRPO: Pairwise Preference Reward-based GRPO for Stable Text-to-Image Reinforcement Learning\nUnifiedReward Team\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n🔥 News\nPlease leave us a star if you find this work helpful.\n[2026/02] Support Z-Image , FLUX.1-Kontext-dev , FLUX.2-Klein (T2I/I2I) , Qwen-Image-Edit and Wan2.2 .\n[2026/02] Support UnifiedReward-Flex-based Pref-GRPO for both image and video generation.\nMore News\n[2025/11] Support Qwen-Image , Wan2.1 and FLUX.1-dev .\n[2025/11] Nano Banana Pro , FLUX.2-dev and Z-Image are added to all Leaderboards.\n[2025/9] Seedream-4.0 , GPT-4o , Imagen-4-Ultra , Nano Banana , Lumina-DiMOO , OneCAT , Echo-4o , OmniGen2 , and Infinity are added to all Leaderboards.\n[2025/8] Release Leaderboard ( English ), Leaderboard ( English Long ), Leaderboard ( Chinese Long ) and Leaderboard ( Chinese ).\n😊 Awesome Works using Pref-GRPO\nShanghai AI Lab, CUHK ETCHR: Editing To Clarify and Harness Reasoning\nHKU, Alibaba AesRM: Improving Video Aesthetics with Expert-Level Feedback\nByteDance, THU, CUHK AgenticGen: Reward-Guided Agentic Video Generation for Advertising\nKuaishou Kolors, THU, ZJU GCPO: Principled RL for Flow Matching Emerges from the Chu"
+    }
+  ]
+}

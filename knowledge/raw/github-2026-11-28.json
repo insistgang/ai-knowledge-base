@@ -1,0 +1,164 @@
+{
+  "source": "github",
+  "collected_at": "2026-11-28T00:00:00Z",
+  "items": [
+    {
+      "name": "presstab/jrdev",
+      "url": "https://github.com/presstab/jrdev",
+      "summary": "JrDev is a free open-source AI developer assistant for the terminal. It provides CLI/TUI interfaces to interact with LLMs for code generation, project context management, and Git operations.",
+      "stars": 68,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "JrDev Terminal - An agentic coding toolkit for developers.\nKey Features\nProject Chat - Persistent conversations with file context.\nSmart Project Indexing - Scans codebase, infers conventions, creates a powerful overview of project and key files ( /init )\nAI Code Generation - Efficient and structured code agent uses multiple AI models to save on cost and produce better results ( /code )\nSmart Controls - Only let JrDev make the changes you want. Review code diffs, edit them directly, or reprompt for changes.\nGit Integration - Speed up development with PR summaries, code reviews, and commit messages\nModel Flexibility - Easily add new models on the fly\nFile Context Control - Let the agent figure out what files are needed for tasks, or add them to context manually\nReal-time Monitoring - Streaming view of tokens, costs, and ability to cancel anytime\nInstallation\nInstall JrDev directly from the Python Package Index (PyPI):\nFor developers or to get the very latest updates, you can install from the GitHub repository:\nCode Generation\nJrDev operates within the context of your current working directory. Navigate to your project directory and enter jrdev .\n1. Initialize Project:\nIf this is your"
+    },
+    {
+      "name": "openJiuwen-ai/agent-core-rust",
+      "url": "https://github.com/openJiuwen-ai/agent-core-rust",
+      "summary": "openjiuwen-rust is the Rust implementation of openJiuwen Core, providing a high-performance, embeddable runtime for large language model applications and agents.",
+      "stars": 118,
+      "language": "Rust",
+      "topics": [],
+      "readme_excerpt": "openJiuwen Core (Rust)\nEnglish 简体中文\nOverview\nopenjiuwen-rust is the Rust implementation of openJiuwen Core, providing a high-performance, embeddable runtime for large language model applications and agents. Built on a Rust core, the project also ships Java (JNI) and HarmonyOS (NAPI) bindings so the same agent, workflow, and tool capabilities can be reused across languages and deployment environments.\nCore capabilities:\nRuntime support for ReAct Agents, Workflows, and Duplex Agents;\nLLM clients, message handling, and output processing;\nTool registration and invocation, plus an MCP (Model Context Protocol) client;\nA2A (Agent2Agent) client, server, and streaming event handling;\nSessions, context, checkpoints, and streaming output;\nAsynchronous execution, parallel graph execution, and distributed Runner capabilities;\nNative extension interfaces for Java and HarmonyOS applications.\nWhy a Rust core\nHigh-performance async runtime : built on Tokio and Rust async, suited to high-concurrency I/O, streaming responses, and long-lived agents.\nCross-language reuse : core logic is implemented once and exposed to Java and HarmonyOS applications through JNI and NAPI.\nComplete protocol coverage : bu"
+    },
+    {
+      "name": "dograh-hq/dograh",
+      "url": "https://github.com/dograh-hq/dograh",
+      "summary": "Open source voice AI platform. Self-hosted alternative to Vapi and Retell. On Prem, BYOK across  Speech to Speech or LLM/STT/TTS, with a visual workflow builder, MCP native and telephony support.",
+      "stars": 6485,
+      "language": "Python",
+      "topics": [
+        "ai-calling",
+        "asterisk-ari",
+        "conversational-ai",
+        "inbound-calls",
+        "local-llm",
+        "no-code",
+        "on-prem-voice-agent-platform",
+        "open-source",
+        "open-source-voice-ai",
+        "outbound-calls",
+        "pipecat",
+        "python",
+        "self-hosted",
+        "speech-to-speech",
+        "speech-to-text",
+        "telephony",
+        "text-to-speech",
+        "vapi-alternative",
+        "voice-agents",
+        "voice-ai-platform"
+      ],
+      "readme_excerpt": "Dograh AI\n<a href=\"\nThe open-source, self-hostable alternative to Vapi & Retell — build production voice agents with a visual workflow builder, test them in minutes, and let AI coding assistants help design and edit them through MCP.\n<a href=\"\n&nbsp;\n&nbsp;\n<a href=\"\n&nbsp;·&nbsp;\n📜 BSD 2-Clause &nbsp;·&nbsp;\n🌐 中文 &nbsp;·&nbsp;\n🌐 日本語\n100% open source , self-hostable — no vendor lock-in, unlike Vapi or Retell\nFull control & transparency — every line of code is open, with flexible LLM / TTS / STT integration\nMaintained by YC alumni and exit founders , committed to keeping voice AI open\n&nbsp;\n&nbsp;\n🎥 Featured\n<a href=\"\nFeatured by Better Stack — a hands-on look at Dograh\n📺 Prefer a 2-minute product walkthrough? Click here.\n<a href=\"\n⚖️ Dograh vs Vapi vs Retell\nAn honest comparison on the axes that matter most to teams evaluating voice AI platforms.\nDograh Vapi Retell\nLicense BSD 2-Clause (open source) Proprietary Proprietary\nSelf-hostable ✅ Yes — one Docker command ❌ SaaS only ❌ SaaS only\nPricing Free (self-host) · usage-based (cloud) Per-minute SaaS Per-minute SaaS\nBring your own LLM / STT / TTS ✅ Any provider, or use Dograh's stack Configurable within their integrations Configurab"
+    },
+    {
+      "name": "spardanviro/Godot_AI",
+      "url": "https://github.com/spardanviro/Godot_AI",
+      "summary": "Native C++ AI assistant module for the Godot 4.7 editor - multi-provider LLM chat, GDScript code generation & execution, scene-aware context, on-demand API docs and gotchas injection",
+      "stars": 66,
+      "language": "C++",
+      "topics": [
+        "ai",
+        "anthropic",
+        "cpp",
+        "editor-plugin",
+        "gdscript",
+        "gemini",
+        "godot",
+        "godot4",
+        "llm",
+        "openai"
+      ],
+      "readme_excerpt": "Godot AI Assistant\nEnglish 简体中文\nAI assistant support inside the Godot editor as a native ai assistant module, compatible with Godot 4.7+ (godot-master).\nThis project adds a docked AI panel to the editor, supports multiple LLM providers, and can execute AI-generated editor actions through EditorScript workflows. It is built for scene editing, script generation, project setup, file-aware prompting, asset generation, and debugging assistance directly inside Godot.\nOverview\nai assistant is a native C++ Godot module. It is not a GDExtension and not a regular addon distributed as project files. It is intended to live under the Godot engine source tree and be compiled into the editor build.\nOnce enabled, the module registers:\nAIAssistantPlugin as an editor plugin\nAIAssistantPanel as the main dock UI\nProvider integrations for Anthropic, OpenAI-compatible APIs, Gemini, DeepSeek, and GLM\nHelper systems for response parsing, script execution, context collection, permissions, checkpoints, error monitoring, web search, asset generation, and mention-aware input\nOn-demand API doc and gotchas injection (zero static overhead for unrelated topics)\nThe panel is mounted in the right dock area of the e"
+    },
+    {
+      "name": "montimaj/agribound",
+      "url": "https://github.com/montimaj/agribound",
+      "summary": "An AI-powered field boundary delineation toolkit combining satellite foundation models, embeddings, and global training data for accurate agricultural parcel/field boundary mapping.",
+      "stars": 108,
+      "language": "Python",
+      "topics": [
+        "agriculture",
+        "computer-vision",
+        "field-boundary",
+        "geoai",
+        "geospatial",
+        "geospatial-foundation-model",
+        "pre-trained-model",
+        "satellite-embeddings"
+      ],
+      "readme_excerpt": "agribound\nAgricultural field boundary delineation from satellite imagery\nOverview\nAgribound runs published field-boundary models, geospatial foundation models\nand embedding-based methods on satellite and aerial imagery through one\nconfiguration and one pipeline: composite → optional fine-tuning → delineation\n→ optional SAM refinement → study-area selection → post-processing → LULC crop\nfilter → export. It supports eleven sources (Landsat, Landsat panchromatic,\nSentinel-2, HLS, NAIP and SPOT 6/7 composites built on Google Earth Engine;\nUSGS NAIP Plus without Earth Engine; local GeoTIFFs; Google Satellite Embedding\nand TESSERA embeddings) and seven engines (Delineate-Anything, Fields of The\nWorld, GeoAI Mask R-CNN, DINOv3, Prithvi-EO-2.0, embedding clustering and\nensembles).\nEvery run is seeded, caches its intermediates under content-addressed names,\nand writes a provenance record (configuration and hash, package versions,\ndevice, step timings, model weights, counts, warnings) next to its output.\nThe package also provides object-level evaluation against reference\nboundaries, tiling of large regions for HPC clusters, a query helper for the\npublished Fields of The World polygons, and a"
+    },
+    {
+      "name": "e2b-dev/fragments",
+      "url": "https://github.com/e2b-dev/fragments",
+      "summary": "Open-source Next.js template for building apps that are fully generated by AI. By E2B.",
+      "stars": 6431,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "ai-code-generation",
+        "anthropic",
+        "claude",
+        "claude-ai",
+        "code-interpreter",
+        "e2b",
+        "javascript",
+        "llm",
+        "nextjs",
+        "react",
+        "sandbox",
+        "typescript"
+      ],
+      "readme_excerpt": "Fragments by E2B\nThis is an open-source version of apps like Anthropic's Claude Artifacts, Vercel v0, or GPT Engineer.\nPowered by the E2B SDK.\n→ Try on fragments.e2b.dev\nFeatures\nBased on Next.js 14 (App Router, Server Actions), shadcn/ui, TailwindCSS, Vercel AI SDK.\nUses the E2B SDK by E2B to securely execute code generated by AI.\nStreaming in the UI.\nCan install and use any package from npm, pip.\nSupported stacks (add your own):\n🔸 Python interpreter\n🔸 Next.js\n🔸 Vue.js\n🔸 Streamlit\n🔸 Gradio\nSupported LLM Providers (add your own):\n🔸 OpenAI\n🔸 Anthropic\n🔸 Google AI\n🔸 Mistral\n🔸 Groq\n🔸 Fireworks\n🔸 Together AI\n🔸 Ollama\nIntegrates with Morph Apply model for token efficient, accurate and faster code editing.\nMake sure to give us a star!\nGet started\nPrerequisites\ngit\nRecent version of Node.js and npm package manager\nE2B API Key\nLLM Provider API Key\n1. Clone the repository\nIn your terminal:\n2. Install the dependencies\nEnter the repository:\nRun the following to install the required dependencies:\n3. Set the environment variables\nCreate a .env.local file and set the following:\n4. Start the development server\n5. Build the web app\nCustomize\nAdding custom personas\n1. Make sure E2B CLI is installed"
+    },
+    {
+      "name": "chihebnabil/lovable-boilerplate",
+      "url": "https://github.com/chihebnabil/lovable-boilerplate",
+      "summary": "A Lovable-inspired React boilerplate that brings no-code AI UI generation into clean code. Fully open, customizable, and structured to work seamlessly with GitHub Copilot",
+      "stars": 65,
+      "language": "TypeScript",
+      "topics": [
+        "boilerplate",
+        "copilot",
+        "copilot-enabled",
+        "cursor-rules",
+        "lovable",
+        "lovable-dev",
+        "react",
+        "react-boilerplate"
+      ],
+      "readme_excerpt": "Lovable Boilerplate\nReverse-engineered Lovable AI app builder turned into a developer-friendly React boilerplate with comprehensive AI coding assistant instructions.\nOne-Click Setup\nWhat is this?\nThis boilerplate reverse-engineers the magic behind Lovable's no-code AI app builder into a traditional React codebase that developers can understand, modify, and extend. It bridges the gap between no-code AI generation and developer control.\n💡 Built something with Lovable or using this boilerplate?\nUpgrade to a fullstack Next.js app in minutes with NextLovable.com\nGet production-ready performance, better SEO, and full control.\nTech Stack\nTechnology Purpose Version\nReact UI Library 19.2.0\nTypeScript Type Safety 5.9.3\nVite Build Tool 7.1.12\nshadcn/ui Component Library Latest\nTailwind CSS Styling 3.4.18\nReact Router Navigation 7.9.5\nTanStack Query Data Fetching 5.90.6\nReact Hook Form Form Handling 7.66.0\nZod Schema Validation 4.1.12\nSupabase Backend & Database 2.80.0\nFeatures\n⚡ Lightning Fast Development with Vite and React 19\n🎨 40+ Pre-built Components from shadcn/ui\n🎯 Type-Safe with TypeScript 5.9\n🗄️ Backend Ready with Supabase integration\n📱 Responsive Design with Tailwind CSS\n🔄 Smart Data"
+    },
+    {
+      "name": "depot/depot.ai",
+      "url": "https://github.com/depot/depot.ai",
+      "summary": "Embed machine learning models in your Dockerfile",
+      "stars": 105,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "depot",
+        "huggingface"
+      ],
+      "readme_excerpt": "🔮 depot.ai\ndepot.ai is a free, open-source Docker registry for public machine learning models that makes it easy to include those models in your own Dockerfile .\nThe registry serves the top 100 models on Hugging Face, as defined in models/models.yaml . You can see a full list of models, or open a PR to add a new model.\nTable of Contents\nUsage\nHow it works\nContributing\nAdd a Model\nLicense\nUsage\nEach of model is published as a Docker image, named after its Hugging Face repository. For example, the stable-diffusion-v1-5 model is published as depot.ai/runwayml/stable-diffusion-v1-5 .\nYou can then use the COPY --from command in your Dockerfile to copy the model contents into your own image:\n👉 If you build images with Depot, this is all you need to do! Depot is preconfigured to use BuildKit and eStargz to optimially build your image with the COPY command. If you COPY specific files from a model repo, Depot will pull just those files from the model image, rather than the entire repo contents, speeding up your build.\nOtherwise, if you are not using Depot and would like the same lazy-loading support, you will need to do two things:\n1. You will need to use BuildKit as your Docker build engin"
+    },
+    {
+      "name": "PacktPublishing/Hands-On-Automated-Testing-with-Playwright",
+      "url": "https://github.com/PacktPublishing/Hands-On-Automated-Testing-with-Playwright",
+      "summary": "Code files for the Packt book \"Hands-On Automated Testing with Playwright\": a practical guide to end-to-end web testing, covering test setup, locators, fixtures, API testing, visual regression, AI-powered test generation, and CI/CD, with real-world e-commerce and SPA projects.",
+      "stars": 64,
+      "language": "TypeScript",
+      "topics": [],
+      "readme_excerpt": "Hands On Automated Testing with Playwright\nThis is the code repository for Hands-On Automated Testing with Playwright , published by Packt.\nA practical guide to building fast, reliable, and scalable end-to-end tests with Microsoft's Playwright\nWhat is this book about?\nPlaywright has quickly become one of the leading frameworks for modern web\ntest automation. This book is a comprehensive, hands-on guide for developers\nand QA professionals who want to master end-to-end testing, from writing\nyour first test to building resilient test suites that scale with your\napplication.\nYou'll start by setting up your testing environment and learn the\nfundamentals of locators, assertions, and fixtures. From there, the book\nprogresses into more advanced territory: API testing, visual regression\ntesting, AI-powered test generation, parallel execution, and integrating\nyour test suite into a CI/CD pipeline. Throughout, real-world projects,\nincluding an e-commerce platform and a single-page application, give you\nhands-on experience you can apply directly to your own projects.\nThis book covers the following exciting features:\nSet up and configure Playwright for cross-browser testing\nGenerate and refine"
+    },
+    {
+      "name": "AIAnytime/Medical-RAG-using-Bio-Mistral-7B",
+      "url": "https://github.com/AIAnytime/Medical-RAG-using-Bio-Mistral-7B",
+      "summary": "This is a RAG implementation using Open Source stack. BioMistral 7B has been used to build this app along with PubMedBert as an embedding model, Qdrant as a self hosted Vector DB, and Langchain & Llama CPP as an orchestration frameworks.",
+      "stars": 95,
+      "language": "HTML",
+      "topics": [],
+      "readme_excerpt": "Medical-RAG-using-Bio-Mistral-7B\nThis is a RAG implementation using Open Source stack. BioMistral 7B has been used to build this app along with PubMedBert as an embedding model, Qdrant as a self hosted Vector DB, and Langchain &amp; Llama CPP as an orchestration frameworks.\nReference Implementation on Intel AI PC\nDisclaimer\nThis demo is intended only for the purpose of exploring new LLM use cases at the edge and not recommended for production-grade medical chatbot\nDevice Under Test\nProcessor: Intel® Core™ Ultra 7 165H\nOS: Windows 11 Pro 23H2\nRAM: 64GB\nPython 3.11.9\nPrerequisite\nInstall Microsoft Visual C++ compiler toolset required for installing llama-cpp-python\nSteps\n1. Clone this repository\n2. Create a Python virtual environment and install the dependencies\n3. Download the INT4 version of BioMistral-7B model in GGUF format\n4. Download the embedding model\n5. Install Docker Desktop for Windows with optional proxy settings\n6. Create the Qdrant container\nAccess the Dashboard using\n7. Create embeddings for the new documents in data\nCheck the new Collection on the Qdrant Dashboard\n8. Run the application\nSample Outputs\nAbout AI Anytime\nThis project is by AI Anytime. Tutorials are on Yo"
+    }
+  ]
+}

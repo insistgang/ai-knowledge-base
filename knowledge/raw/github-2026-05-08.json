@@ -95,6 +95,72 @@
         "deep-learning",
         "graph-neural-networks"
       ]
+    },
+    {
+      "name": "Neuraxio/Neuraxle",
+      "url": "https://github.com/Neuraxio/Neuraxle",
+      "summary": "The world's cleanest AutoML library ✨ - Do hyperparameter tuning with the right pipeline abstractions to write clean deep learning production pipelines. Let your pipeline steps have hyperparameter spaces. Design steps in your pipeline like components. Compatible with Scikit-Learn, TensorFlow, and most other libraries, frameworks and MLOps environments.",
+      "stars": 613,
+      "language": "Python",
+      "topics": [
+        "deep-learning",
+        "framework",
+        "hyperparameter-optimization",
+        "hyperparameter-search",
+        "hyperparameter-tuning",
+        "hyperparameters",
+        "machine-learning",
+        "neuraxle",
+        "parallel",
+        "pipeline",
+        "pipeline-framework",
+        "python-library",
+        "scikit-learn"
+      ],
+      "readme_excerpt": "Neuraxle Pipelines\n==================\nCode Machine Learning Pipelines - The Right Way.\n:target:\n:target:\n:target:\n:target:\n:target:\n:target:\n.. image:: assets/images/neuraxle logo.png\n:alt: Neuraxle Logo\n:align: center\nNeuraxle is a Machine Learning (ML) library for building clean machine learning pipelines using the right abstractions.\nComponent-Based : Build encapsulated steps, then compose them to build complex pipelines.\nEvolving State : Each pipeline step can fit, and evolve through the learning process\nHyperparameter Tuning : Optimize your pipelines using AutoML, where each pipeline step has their own hyperparameter space.\nCompatible : Use your favorite machine learning libraries inside and outside Neuraxle pipelines.\nProduction Ready : Pipeline steps can manage how they are saved by themselves, and the lifecycle of the objects allow for train, and test modes.\nStreaming Pipeline : Transform data in many pipeline steps at the same time in parallel using multiprocessing Queues.\nDocumentation\nYou can find the Neuraxle documentation on the website . It also contains multiple examples demonstrating some of its features.\nInstallation\nSimply do:\n.. code:: bash\npip install neuraxle\nE"
+    },
+    {
+      "name": "PrimeIntellect-ai/prime-diloco",
+      "url": "https://github.com/PrimeIntellect-ai/prime-diloco",
+      "summary": "prime is a framework for efficient, globally distributed training of AI models over the internet.",
+      "stars": 858,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "prime - decentralized training at scale\nprime (previously called ZeroBand) is a framework for efficient, globally distributed training of AI models over the internet.\nKey Features\nElasticDeviceMesh for Fault Tolerant Training:\nIn Prime, we’ve added a new distributed abstraction called ElasticDeviceMesh which encapsulates dynamic global process groups for fault-tolerant communication across the internet and local process groups for communication within a node or datacenter.\nThe ElasticDeviceMesh manages the resizing of the global process groups when nodes join or leave, unlike the standard DeviceMesh in torch distributed, which will crash and require a cold restart to resize the process group.\nIn order to know when to resize the process groups, we use a heartbeat mechanism to discover dead nodes and remove them from the process group. Crashing nodes will attempt a best effort deathrattle to fail their own heartbeat quickly, saving its comrades the timeout.\nAsynchronous distributed checkpointing\nDue to the size of the model, checkpointing can be an expensive operation, taking up to 20 minutes on the nodes we tested. This would reduce our compute utilisation if it blocked the main tra"
+    },
+    {
+      "name": "awslabs/handwritten-text-recognition-for-apache-mxnet",
+      "url": "https://github.com/awslabs/handwritten-text-recognition-for-apache-mxnet",
+      "summary": "This repository lets you train neural networks models for performing end-to-end full-page handwriting recognition using the Apache MXNet deep learning frameworks on the IAM Dataset.",
+      "stars": 527,
+      "language": "Jupyter Notebook",
+      "topics": [],
+      "readme_excerpt": "Handwritten Text Recognition (OCR) with MXNet Gluon\nLocal Setup\ngit clone --recursive\nYou need to install SCLITE for WER evaluation\nYou can follow the following bash script from this folder:\nYou also need hsnwlib\nif \"AssertionError: Please enter credentials for the IAM dataset in credentials.json or as arguments\" occurs rename credentials.json.example and to credentials.json with your username and password.\nOverview\nThe pipeline is composed of 3 steps:\nDetecting the handwritten area in a form [blog post], [jupyter notebook], [python script]\nDetecting lines of handwritten texts [blog post], [jupyter notebook], [python script]\nRecognising characters and applying a language model to correct errors. [blog post], [jupyter notebook], [python script]\nThe entire inference pipeline can be found in this notebook. See the pretrained models section for the pretrained models.\nA recorded talk detailing the approach is available on youtube. [video]\nThe corresponding slides are available on slideshare. [slides]\nPretrained models:\nYou can get the models by running python get models.py :\nSample results\nThe greedy, lexicon search, and beam search outputs present similar and reasonable predictions for"
+    },
+    {
+      "name": "PrimeIntellect-ai/OpenDiloco",
+      "url": "https://github.com/PrimeIntellect-ai/OpenDiloco",
+      "summary": "OpenDiLoCo: An Open-Source Framework for Globally Distributed Low-Communication Training",
+      "stars": 612,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "OpenDiLoCo\nThis repository contains the training code and experiment results for the paper OpenDiLoCo: An Open-Source Framework for Globally Distributed Low-Communication Training.\nImportant Notice : OpenDiLoCo is no longer maintained. For our production-ready distributed training solution, please check out prime, which offers improved fault tolerance, bandwidth utilization, and scalability.\nSetup\nBefore running the experiment scripts, you must first setup the environment.\nYou can clone the repository and setup a conda environment or use our pre-built docker image.\nCloning the repository\nClone the repository along with the submodules:\nEnvironment setup\nCreate a new conda environment and activate it:\nor with virtualenv:\nInstall python dependencies:\nOptionally, you can install flash-attn to use Flash Attention 2.\nThis requires your system to have cuda compiler set up.\nDocker container\nIf you prefer to run your experiments in a reproduceable container, you can use our pre-built docker image containing the repository and pre-installed dependencies.\nExperiments\nThis section describes the configurations we used for the experiments reported in the paper.\nThe scripts to launch the experime"
+    },
+    {
+      "name": "AndreaVidali/Deep-QLearning-Agent-for-Traffic-Signal-Control",
+      "url": "https://github.com/AndreaVidali/Deep-QLearning-Agent-for-Traffic-Signal-Control",
+      "summary": "A framework where a deep Q-Learning Reinforcement Learning agent tries to choose the correct traffic light phase at an intersection to maximize traffic efficiency.",
+      "stars": 509,
+      "language": "Python",
+      "topics": [
+        "deep-reinforcement-learning",
+        "q-learning",
+        "sumo",
+        "traffic",
+        "traffic-light-controller",
+        "traffic-signal"
+      ],
+      "readme_excerpt": "Deep Q-Learning Agent for Traffic Signal Control\nNote: this project was refactored in November 2025 to improve clarity and modernize the tooling. The previous version is available at this commit.\nA PyTorch-based Deep Q-Learning agent that learns to operate a single 4-way intersection in SUMO . The repo bundles a configurable training pipeline, a small CLI, and plotting utilities so you can focus on experimenting.\nAgent : epsilon-greedy DQN with experience replay and a configurable fully connected network.\nEnvironment : fixed SUMO intersection; state is 80 binary cells from discretized incoming lanes; 4 traffic-signal actions.\nOutputs : trained model, copied settings, and plots for rewards, delay, and queue lengths.\nPrerequisites\nuv installed.\nPython 3.13 (see pyproject.toml ; you can manage Python versions directly via uv, which can download it for you).\nSUMO installed and available via sumo / sumo-gui on your PATH. To do so, the environment variable SUMO HOME must be set. For specific instructions, check out the official installation page.\nGPU is optional; the default configuration trains on CPU.\nNote: as of November 2025, macOS Tahoe and SUMO-GUI have an issue that can crash the"
     }
   ]
 }

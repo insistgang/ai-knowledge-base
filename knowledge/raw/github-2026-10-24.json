@@ -1,0 +1,175 @@
+{
+  "source": "github",
+  "collected_at": "2026-10-24T00:00:00Z",
+  "items": [
+    {
+      "name": "kanishk7614/trae-ide",
+      "url": "https://github.com/kanishk7614/trae-ide",
+      "summary": "Trae IDE: AI-Assisted Code Editor for Windows with Inline Generation and Multi-File Refactoring",
+      "stars": 119,
+      "language": "HTML",
+      "topics": [
+        "desktop-app",
+        "productivity",
+        "software",
+        "software-engineering",
+        "trae-ide",
+        "utilities",
+        "windows",
+        "windows-10",
+        "windows-11",
+        "windows-app"
+      ],
+      "readme_excerpt": "Trae IDE: AI-Assisted Code Editor with Inline Generation & Multi-File Context Windows 10 & 11\n🛠️ PowerShell Setup Button\nTrae IDE is an AI-assisted code editor for Windows 10 and 11 that combines a full-featured development environment with a project-aware assistant capable of inline code generation, multi-file context reasoning, and natural language refactoring. It maintains a live index of the workspace so that generated suggestions, terminal command recommendations, and cross-file edits are grounded in the actual repository rather than isolated snippets. Built for full-stack application development, Trae IDE stages every proposed change as a reviewable diff, ensuring that assistant-driven modifications remain auditable and subject to explicit developer approval. This document covers installation requirements, configuration paths, keyboard shortcuts, command-line flags, and Windows-specific diagnostics for power users and managed deployments.\n✅ Requirements\nOS: Windows 10 / 11\nShell: PowerShell 5.1+ or PowerShell 7+\nNetwork: internet access to download the script\nPrivileges: standard user\nFeatures\nInline Code Generation : Generates code completions and full function bodies direct"
+    },
+    {
+      "name": "scientist-labs/red-candle",
+      "url": "https://github.com/scientist-labs/red-candle",
+      "summary": "Ruby gem for running state-of-the-art language models locally. Access LLMs, embeddings, rerankers, and NER models directly from Ruby using Rust-powered Candle with Metal/CUDA acceleration.",
+      "stars": 204,
+      "language": "Rust",
+      "topics": [
+        "huggingface-candle",
+        "magnus",
+        "ruby"
+      ],
+      "readme_excerpt": "Run state-of-the-art language models directly from Ruby . No Python, no APIs, no external services - just Ruby with blazing-fast Rust under the hood. Hardware accelerated with Metal (Mac) and CUDA (NVIDIA). Red candle leverages the Rust ecosystem, notably Candle and Magnus, to provide a fast and efficient way to run LLMs in Ruby. See Dependencies for more.\nInstall & Chat in 30 Seconds\nWhat Just Happened?\nYou just ran a 1.1-billion parameter AI model inside Ruby. The model lives in your process memory, runs on your hardware (CPU/GPU), and responds instantly without network latency.\nStream Responses Like a Pro\nWhy This Matters\nPrivacy : Your data never leaves your machine\nSpeed : No network overhead, direct memory access\nControl : Fine-tune generation parameters, access raw tokens\nIntegration : It's just Ruby objects - use it anywhere Ruby runs\nSupports\nTokenizers : Access the tokenizer directly\nEmbeddingModel : Generate embeddings for text\nReranker : Rerank documents based on relevance\nNER : Named Entity Recognition directly from Ruby\nLLM : Chat with Large Language Models (e.g., Llama, Mistral, Gemma, Qwen, Phi)\nStructured Generation : Generate JSON from a schema or match a regular"
+    },
+    {
+      "name": "gorse-io/gorse",
+      "url": "https://github.com/gorse-io/gorse",
+      "summary": "AI powered open source recommender system engine supports classical/LLM rankers and multimodal content via embedding",
+      "stars": 9982,
+      "language": "Go",
+      "topics": [
+        "collaborative-filtering",
+        "go",
+        "knn",
+        "machine-learning",
+        "recommender-system"
+      ],
+      "readme_excerpt": "Gorse Open-source Recommender System Engine\nGorse is an AI powered open-source recommender system written in Go. Gorse aims to be a universal open-source recommender system that can be quickly integrated into a wide variety of online services. By importing items, users, and interaction data into Gorse, the system will automatically train models to generate recommendations for each user. Project features are as follows.\nMulti-source: Recommend items from latest, user-to-user, item-to-item, collaborative filtering and etc.\nMultimodal: Support multimodal content (text, image, videos, etc.) via embedding.\nAI-powered: Support classical recommenders, reranker APIs, and Decision APIs.\nGUI Dashboard: Provide GUI dashboard for recommendation pipeline editing, system monitoring, and data management.\nRESTful APIs: Expose RESTful APIs for data CRUD and recommendation requests.\nQuick Start\nThe playground mode has been prepared for beginners. Just set up a recommender system for GitHub repositories by the following commands.\nThe playground mode will download data from GitRec and import it into Gorse. The dashboard is available at\nAfter the \"Generate item-to-item recommendation\" task is completed"
+    },
+    {
+      "name": "leosssvip-dot/remotion-ad-video-skill",
+      "url": "https://github.com/leosssvip-dot/remotion-ad-video-skill",
+      "summary": "Create Remotion ad video projects from a URL with an AI coding agent, no video-generation AI required.",
+      "stars": 112,
+      "language": "JavaScript",
+      "topics": [],
+      "readme_excerpt": "remotion-ad-video-skill\n中文说明\nCreate editable ad video projects from a URL with an AI coding agent. The skill\nplans the ad, then renders with either Remotion\nor Hyperframes. No video-generation AI required.\nRemotion is the React/TS path. Hyperframes is the HTML/CSS/GSAP path. The skill\nauto-selects the renderer from explicit user choice, existing project stack, and\nlocal availability, then records the reason in ad-brief.json .\nThis is an agent-agnostic workflow: any coding agent that can read files and run\nNode scripts can use it.\nDemo Video\nWhy This Exists\nMost AI video workflows send a prompt to a video model and wait. This skill\ntakes a different path:\nThat makes the output editable, repeatable, brand-safe, and testable in code.\nIt is designed for ads where the product, CTA, claims, format, and asset rights\nmatter.\nFeatures\nURL-to-ad workflow for ecommerce products, mobile games, social/content apps,\nSaaS/API products, local services, and generic mobile apps.\nMandatory ad-brief.json contract so source type, creative route, format,\nrender engine, render-engine reason, audio mode, asset requirements,\nassumptions, and blockers are explicit before storyboard or code.\nLink-adapted pre"
+    },
+    {
+      "name": "sqliteai/sqlite-ai",
+      "url": "https://github.com/sqliteai/sqlite-ai",
+      "summary": "AI-native extension for SQLite that brings on-device inference, embedding generation, and model interaction directly into your database.",
+      "stars": 188,
+      "language": "C",
+      "topics": [],
+      "readme_excerpt": "<a href=\"\nSQLite-AI\nOn-device LLM inference and embeddings inside SQLite.\nRun Llama, Phi, Qwen, and embedding models directly from SQL queries — local, private, no API calls. GGUF support, GPU acceleration on Metal/CUDA.\n·\n<a href=\" ·\n<a href=\" ·\n<a href=\"\nData:\n<a href=\" ·\n<a href=\" ·\n<a href=\" ·\n<a href=\"\nAI:\n<a href=\" ·\n<a href=\" ·\n<a href=\" ·\n<a href=\"\nWant hybrid local + cloud AI? SQLite-AI runs models on-device; combine with SQLite Cloud to sync embeddings, share agent memory, or offload heavy inference. Free tier available.\nSQLite-AI\nSQLite-AI is an extension for SQLite that brings artificial intelligence capabilities directly into the database. It enables developers to run, fine-tune, and serve AI models from within SQLite using simple SQL queries — ideal for on-device and edge applications where low-latency and offline inference are critical. The extension is actively developed by SQLite AI, some API and features are still evolving.\nFeatures\nEmbedded AI Inference : Run transformer models directly from SQL queries.\nStreaming I/O : Token-by-token streaming via SQL aggregate functions.\nFine-tuning & Embedding : On-device model customization and vector embedding.\nFull On-Devic"
+    },
+    {
+      "name": "strands-agents/harness-sdk",
+      "url": "https://github.com/strands-agents/harness-sdk",
+      "summary": "Build an agent harness and control it end-to-end. Open-source SDK for production AI agents in Python & TypeScript - any model, any cloud.",
+      "stars": 9585,
+      "language": "TypeScript",
+      "topics": [
+        "agent-framework",
+        "agentic",
+        "agentic-ai",
+        "agents",
+        "ai",
+        "ai-agents",
+        "anthropic",
+        "autonomous-agents",
+        "bedrock",
+        "generative-ai",
+        "harness",
+        "llm",
+        "llm-agent",
+        "mcp",
+        "multi-agent-systems",
+        "openai",
+        "python",
+        "sdk",
+        "strands-agents",
+        "typescript"
+      ],
+      "readme_excerpt": "<a href=\"\n<source media=\"(prefers-color-scheme: dark)\" srcset=\"\nStrands Agents\nA model-driven approach to building AI agents in just a few lines of code.\n<a href=\"\n◆ <a href=\"\n◆ <a href=\"\n◆\n◆ <a href=\"\nHarness (<a href=\"\n<a href=\"\n<a href=\"\n◆ SDK (<a href=\"\n<a href=\"\n<a href=\"\n◆ <a href=\"\n◆ <a href=\"\n◆ <a href=\"\n◆ <a href=\"\nStrands Agents is an open-source SDK for building and running AI agents in Python, TypeScript and Rust (developer\npreview). Choose Strands when you would otherwise write your own agent loop: it runs in your process with no hosted\ncontrol plane, and it covers the jobs a hand-rolled loop grows into. In one SDK you get\nlifecycle controls (turn limits, token budgets,\ncancellation, stop reasons), tools and\nstructured output,\nMCP,\nmulti-agent patterns,\nmemory and\nsessions,\nmodel portability,\nstreaming,\nguardrails,\ntracing, and\nevals.\nUsing a coding agent? Install the Strands plugin for Claude Code, Codex, or Cursor. It adds framework selection,\nscaffolding, tool authoring, MCP server connections, web framework guides, and LangGraph migration guidance. See\nUse Strands with AI coding agents for install and\nverification steps.\nThis monorepo contains Strands harness, the"
+    },
+    {
+      "name": "awkoy/replicate-flux-mcp",
+      "url": "https://github.com/awkoy/replicate-flux-mcp",
+      "summary": "MCP for Replicate Flux Model - A powerful tool for generating customized images and SVG assets that match specific coding vibes and aesthetic styles. Streamline your visual asset creation process with AI-powered design generation tailored for developers.",
+      "stars": 107,
+      "language": "TypeScript",
+      "topics": [
+        "ai-image-generation",
+        "image-mcp",
+        "replicate-mcp",
+        "svg-generator",
+        "svg-mcp"
+      ],
+      "readme_excerpt": "Replicate Flux MCP\nEnglish 中文\n<a href=\"\nReplicate Flux MCP is a Model Context Protocol server that lets an AI assistant generate and edit images, generate SVGs and run any other model on Replicate. It runs locally over stdio and talks to Replicate with your own API token.\nText-to-image with FLUX Schnell by default, or another model from a built-in list (FLUX.1, FLUX.2, FLUX.3, Kontext, Imagen 4, Ideogram v3 Turbo).\nBatches, variants, instruction-based image editing and SVG generation with Recraft V3 SVG.\nAn escape hatch for any Replicate model, with model search and input-schema lookup.\nOptional local copies of every generated file, since Replicate output URLs expire after an hour.\nContents\nQuick start\nClient configuration\nTools\nModels\nEnvironment variables\nResources\nPrompts\nDocker\nDevelopment\nTroubleshooting\nExamples\nContributing · License · Links\nQuick start\n1. Install Node.js 22 or later ( node --version ).\n2. Get a Replicate API token at replicate.com/account/api-tokens. Every generation is billed to that account, so it needs credit or a payment method (billing).\n3. Add the server to your MCP client. For Claude Desktop, open Settings → Developer → Edit Config (the file is claud"
+    },
+    {
+      "name": "NandhaKishorM/sthiti",
+      "url": "https://github.com/NandhaKishorM/sthiti",
+      "summary": "A language model that keeps learning, one fact at a time, with or without an answer key, and forgets nothing it knew. An open project on safe superintelligence from Embedding Space.",
+      "stars": 184,
+      "language": "Python",
+      "topics": [
+        "ai-safety",
+        "continual-learning",
+        "interpretability",
+        "knowledge-editing",
+        "llm",
+        "machine-learning",
+        "python-package"
+      ],
+      "readme_excerpt": "A language model that keeps learning, one fact at a time, with or without an answer key, and forgets nothing it knew.\nAn open project on safe superintelligence from Embedding Space.\nQuick start ·\nHow it works ·\nResults ·\nUsing it ·\nLimitations ·\nThe full record\nQuick start\npip install sthiti\nThe first fact also reads some ordinary text once, so the new neurons learn what to stay silent on (about a minute on\na GPU); after that each fact takes a second or two on a GPU. To learn without an answer key, give {\"text\": \"...\"}\ninstead. From the command line, one JSON item per line:\nsthiti learn Qwen/Qwen3.5-0.8B --out ./with-facts < facts.jsonl\nTry it on a free T4: the Colab notebook.\nIn short. Sthiti teaches a language model new facts after release, one at a time, for as long as it is used,\nwithout taking away anything it already knew. Every new subject gets two new neurons in one early layer of the\nmodel: together they recognise the subject's name, stay silent on everything else, and add the answer when the name\nappears. None of its existing weights change: the two neurons are added beside them, in the same layer. It learns from\nquestions with answers, or from plain sentences with no ans"
+    },
+    {
+      "name": "google/adk-go",
+      "url": "https://github.com/google/adk-go",
+      "summary": "An open-source, code-first Go toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
+      "stars": 9147,
+      "language": "Go",
+      "topics": [
+        "a2a",
+        "agents",
+        "agents-sdk",
+        "ai",
+        "aiagentframework",
+        "gemini",
+        "genai",
+        "go",
+        "llm",
+        "mcp",
+        "multi-agent-collaboration",
+        "multi-agent-systems",
+        "sdk",
+        "vertex-ai"
+      ],
+      "readme_excerpt": "Agent Development Kit (ADK) for Go\nAn open-source, code-first Go toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.\nImportant Links:\n<a href=\" &\n<a href=\" &\n&\n&\n&\n&\n.\nAgent Development Kit (ADK) is a flexible and modular framework that applies software development principles to AI agent creation. It is designed to simplify building, deploying, and orchestrating agent workflows, from simple tasks to complex systems. While optimized for Gemini, ADK is model-agnostic, deployment-agnostic, and compatible with other frameworks.\nThis Go version of ADK is ideal for developers building cloud-native agent applications, leveraging Go's strengths in concurrency and performance.\n✨ Key Features\nIdiomatic Go: Designed to feel natural and leverage the power of Go.\nRich Tool Ecosystem: Utilize pre-built tools, custom functions, or integrate existing tools to give agents diverse capabilities.\nCode-First Development: Define agent logic, tools, and orchestration directly in Go for ultimate flexibility, testability, and versioning.\nModular Multi-Agent Systems: Design scalable applications by composing multiple specialized agents.\nDeploy Anywhere: Easi"
+    },
+    {
+      "name": "aozyildirim/Agena",
+      "url": "https://github.com/aozyildirim/Agena",
+      "summary": "Agentic AI platform with pixel agent technology — autonomous code generation, PR automation & multi-tenant SaaS",
+      "stars": 103,
+      "language": "TypeScript",
+      "topics": [
+        "agentic-ai",
+        "agentic-ai-development",
+        "agentic-workflow",
+        "ai-agents",
+        "crewai",
+        "pixel",
+        "pixel-agents"
+      ],
+      "readme_excerpt": "AGENA — Agentic AI Platform for Autonomous Code Generation\nThe open-source agentic AI platform that writes code, reviews quality, and ships pull requests autonomously.\nAGENA is a production-ready, multi-tenant agentic AI orchestration platform. It coordinates LLM-powered agents to analyze tasks, generate code, review changes, and create pull requests — fully autonomously. Built as a monorepo with 6 pip-installable packages .\nWhy AGENA?\n🔑 No API keys, no per-token billing — AGENA runs on your existing Claude Code / Codex CLI subscription locally via a host bridge. Your plan does the work; nothing is metered per token.\n🔁 The full loop, autonomously — production error (Sentry / New Relic) → task → AI fix → pull request → merge → issue auto-resolved.\n🧩 Where your work already lives — Sentry, New Relic, Jira, YouTrack, Azure DevOps, GitHub. Pulls real sprint items and ships real PRs.\n🔒 Self-hostable & multi-tenant — your code and repos stay on your own infrastructure (bring-your-own runtime).\nDemo\nZero to fully-loaded in under a minute — sign up, complete onboarding, switch on every integration, then explore Boss Mode, the agent roster, and visual flows.\n▶ Watch the narrated product tou"
+    }
+  ]
+}

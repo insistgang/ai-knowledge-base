@@ -1,0 +1,33 @@
+{
+  "id": "github-20260505-pibotspace-pibot",
+  "title": "pibotspace/PiBot: PiBot 是本地优先的桌面 AI 智能体团队应用，支持多 Bot 群聊、沙箱执行、策略审批与手机远程确认，可接入 Cl",
+  "source": "github-trending",
+  "source_url": "https://github.com/pibotspace/PiBot",
+  "collected_at": "2026-05-05T00:00:00Z",
+  "summary": "PiBot 是本地优先的桌面 AI 智能体团队应用，支持多 Bot 群聊、沙箱执行、策略审批与手机远程确认，可接入 Claude Code、Codex 等编码代理。",
+  "analysis": {
+    "tech_highlights": [
+      "本地优先架构，支持 Ollama 本地模型与自有 API Key，无遥测",
+      "统一策略引擎与沙箱执行，高风险操作需人工审批，macOS 支持自动检查点回滚",
+      "Android 端通过端到端加密连接远程审批并接收结果",
+      "可将 Claude Code、Codex、Cursor、OpenCode、Antigravity 作为 Bot 接入群聊协作",
+      "支持 MCP、浏览器自动化与 computer use，跨 macOS/Windows/Linux"
+    ],
+    "relevance_score": 7,
+    "reason": "项目定位清晰，多智能体协作、沙箱审批与远程确认对本地 AI 编码代理落地有直接参考价值；但功能较多且依赖第三方代理，实际成熟度与稳定性需进一步验证。",
+    "risks": []
+  },
+  "tags": [
+    "ai-agent",
+    "multi-agent",
+    "local-first",
+    "mcp",
+    "sandbox",
+    "desktop-app"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

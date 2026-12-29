@@ -1,0 +1,166 @@
+{
+  "source": "github",
+  "collected_at": "2026-11-01T00:00:00Z",
+  "items": [
+    {
+      "name": "Marine-RL/MarineGym",
+      "url": "https://github.com/Marine-RL/MarineGym",
+      "summary": "[IROS 2025] MarineGym: A High-Performance Reinforcement Learning Platform for Underwater Robotics; Contact Email: zjuoyh@163.com",
+      "stars": 205,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "MarineGym\nMarineGym is a large-scale parallel framework designed for reinforcement learning research on unmanned underwater vehicles (UUVs). It is built upon OmniDrones and Isaac Sim, offering the following features:\nEfficiency: Achieve a simulation speed of up to 10 7 steps per second.\nFidelity: Accurately replicate the physical environment, including physical laws, kinematics, and dynamics.\nFlexibility: Ensure compatibility with existing RL frameworks and offer user-friendly APIs to facilitate seamless integration and usage.\nEvaluation: Assesses and contrasts various RL strategies through multiple tasks.\n[!TIP]\n🚀 Collaborate with us on Underwater Embodied AI!\nWe are actively seeking research partners in the field of Underwater Embodied Intelligence and Reinforcement Learning. If you are interested in leveraging MarineGym for your project, please contact us at:\n📮 Email : zjuoyh@163.com\nInstallation\nTo install MarineGym, we recommend reading one of the following guides:\nInstallation from Source (recommended for development)\nDocker Environment (recommended for training purposes; no visualization interface)\nIf you encounter any issues, you can find solutions to common problems in the"
+    },
+    {
+      "name": "chengruiz/cusrl",
+      "url": "https://github.com/chengruiz/cusrl",
+      "summary": "Customizable Reinforcement Learning",
+      "stars": 202,
+      "language": "Python",
+      "topics": [
+        "reinforcement-learning"
+      ],
+      "readme_excerpt": "CusRL: Customizable Reinforcement Learning\nCusRL is a flexible and modular reinforcement-learning framework designed for customization.\nBy breaking down complex algorithms into minimal components, it allows users to easily modify\nor integrate components instead of rebuilding the entire algorithm from scratch, making it\nparticularly well-suited for advancing robotics learning.\nNote: This project is under active development , which means the interface is unstable\nand breaking changes are likely to occur frequently.\nSetup\nCusRL requires Python 3.10 or later. It can be installed via PyPI with:\nor by cloning this repository and installing it with:\nQuick Start\nList all available experiments:\nTrain a PPO agent and evaluate it:\nOr if you have IssacLab installed:\nTry distributed training:\nHighlights\nCusRL provides a modular and extensible framework for RL with the following key features:\nModular Design : Components are highly decoupled, allowing for free combination and customization\nDiverse Network Architectures : Support for MLP, CNN, RNNs, Transformer and custom architectures\nModern Training Techniques : Built-in support for distributed and mixed-precision training\nImplemented Algorithms"
+    },
+    {
+      "name": "col14m/cadrille",
+      "url": "https://github.com/col14m/cadrille",
+      "summary": "cadrille: Multi-modal CAD Reconstruction with Online Reinforcement Learning",
+      "stars": 201,
+      "language": "Python",
+      "topics": [
+        "cad",
+        "cadquery",
+        "llm",
+        "pytorch",
+        "qwen2-vl",
+        "vlm"
+      ],
+      "readme_excerpt": "cadrille : Multi-modal CAD Reconstruction with Online Reinforcement Learning\nNews :\n:fire: May, 2025. cadrille is state-of-the-art in three CAD reconstruction benchmarks: DeepCAD, Fusion360, CC3D.\nThis repository contains an implementation of cadrille , a multi-modal (point clouds / images / text) 3D CAD reconstruction method introduced in our paper:\ncadrille: Multi-modal CAD Reconstruction with Online Reinforcement Learning\nMaksim Kolodiazhnyi,\nDenis Tarasov,\nDmitrii Zhemchuzhnikov,\nAlexander Nikulin,\nIlya Zisman,\nAnna Vorontsova,\nAnton Konushin,\nVladislav Kurenkov,\nDanila Rukhovich\nInstallation\nInstall Python packages according to our Dockerfile. We support DeepCAD (test), Fusion360 (test), Text2CAD (train / val / test), and CAD-Recode (train, val) datasets. Follow our instruction to download and preprocess data.\nTrain\nTo start training run train.py script:\nTo disable some of the modalities set --mode to img or pc , or disable --use-text . We don't provide RL fine-tuning code for now. Alternatively both SFT and RL models can be downloaded from :hugs: HuggningFace.\nInference\nTo predict CadQuery codes run test.py script:\nTo run on other datasets and modalities use --split fusion360"
+    },
+    {
+      "name": "rewarped/rewarped",
+      "url": "https://github.com/rewarped/rewarped",
+      "summary": "Reinforcement learning in differentiable multiphysics simulation with NVIDIA Warp.",
+      "stars": 201,
+      "language": "Python",
+      "topics": [
+        "differentiable-simulation",
+        "nvidia-warp",
+        "reinforcement-learning",
+        "robotics"
+      ],
+      "readme_excerpt": "<a href=\"\n<a href=\"\n<a href=\"\nRewarped\nRewarped 🌀 is a platform for reinforcement learning in parallel differentiable multiphysics simulation, built on NVIDIA/warp . Rewarped supports:\nparallel environments : to train RL agents at scale.\ndifferentiable simulation : to compute batched analytic gradients for optimization.\nmultiphysics : (CRBA, FEM, MPM, XPBD) physics solvers and coupling to support interaction between rigid bodies, articulations, and various deformables.\nWe use Rewarped to re-implement a variety of RL tasks from prior works, and demonstrate that first-order RL algorithms (which use differentiable simulation to compute first-order analytic gradients) can be scaled to a range of challenging manipulation and locomotion tasks that involve interaction between rigid bodies, articulations, and deformables.\nFor control and reinforcement learning algorithms, see etaoxing/mineral .\nSetup\nWe have tested on the following environment: RTX 4090, Ubuntu 22.04, CUDA 12.5, Python 3.10, PyTorch 2.\nSee mineral/docs/rewarped.md for scripts to reproduce the original paper experiments on rewarped==1.3.0 .\nUsage\nTasks\ndflex &#8226; AntRun\nisaacgymenvs &#8226; HandReorient\nplasticinelab &#8"
+    },
+    {
+      "name": "nzolman/sindy-rl",
+      "url": "https://github.com/nzolman/sindy-rl",
+      "summary": "Code for \"SINDy-RL for Interpretable and Efficient Model-Based Reinforcement Learning\" by Zolman et al. ",
+      "stars": 200,
+      "language": "Python",
+      "topics": [
+        "control",
+        "data-driven-dynamics",
+        "discovery",
+        "dynamics",
+        "ml",
+        "rl",
+        "sindy",
+        "sparse-identification-of-nonlinear-dynamics"
+      ],
+      "readme_excerpt": "SINDy-RL\nThis repository houses the code associated with the paper \"SINDy-RL for Interpretable and Efficient Model-Based Reinforcement Learning\" . A video abstract of the work can be found here.\nWhile we do provide some amount of documentation, the intent for this repository is for research code illustrating the ideas and results of the paper; it is not expected to be used as a standalone pacakge, nor officially maintained.\nHowever, the code is still being updated and cleaned to make it easier to read and use. Please check back for additional updates, and please use Github for any discussions, inquiries, and/or issues.\nGetting Started\nThis repository has only been tested on linux machines (Ubuntu). For issues with Mac/Windows, please leave a Git Issue. While there is no reason to suspect that this code will not work with other versions of Python 3.x, it has only been tested with Python=3.9.13, Python=3.10.6, and Python==3.10.12. For just using the algorithms with gymnasium , dm control , or other easy-installation environments, you should be able to simply clone this repository and install from the requirements file. See \"Local Installation\" below. The fluids environments are a bit"
+    },
+    {
+      "name": "PacktPublishing/Tensorflow-2-Reinforcement-Learning-Cookbook",
+      "url": "https://github.com/PacktPublishing/Tensorflow-2-Reinforcement-Learning-Cookbook",
+      "summary": "Tensorflow 2 Reinforcement Learning Cookbook, published by Packt ",
+      "stars": 198,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "rl-agents",
+        "rl-algorithms",
+        "rl-android-app",
+        "rl-web-app",
+        "rl-web-service",
+        "stock-trading",
+        "train-agents"
+      ],
+      "readme_excerpt": "TensorFlow 2 Reinforcement Learning Cookbook\nThis is the code repository for TensorFlow 2 Reinforcement Learning Cookbook, published by Packt.\nOver 50 recipes to help you build, train, and deploy learning agents for real-world applications\nWhat is this book about?\nWith deep reinforcement learning, you can build intelligent agents, products, and services that can go beyond computer vision or perception to perform actions. TensorFlow 2.x is the latest major release of the most popular deep learning framework used to develop and train deep neural networks (DNNs). This book contains easy-to-follow recipes for leveraging TensorFlow 2.x to develop artificial intelligence applications.\nStarting with an introduction to the fundamentals of deep reinforcement learning and TensorFlow 2.x, the book covers OpenAI Gym, model-based RL, model-free RL, and how to develop basic agents. You'll discover how to implement advanced deep reinforcement learning algorithms such as actor-critic, deep deterministic policy gradients, deep-Q networks, proximal policy optimization, and deep recurrent Q-networks for training your RL agents. As you advance, you’ll explore the applications of reinforcement learning"
+    },
+    {
+      "name": "utilForever/baba-is-auto",
+      "url": "https://github.com/utilForever/baba-is-auto",
+      "summary": "Baba Is You simulator using C++ with some reinforcement learning",
+      "stars": 194,
+      "language": "C++",
+      "topics": [
+        "baba-is-you",
+        "babaisyou",
+        "cplusplus",
+        "cpp",
+        "cpp17",
+        "python-api",
+        "reinforcement-learning",
+        "rl",
+        "rl-environment",
+        "simulator-game"
+      ],
+      "readme_excerpt": "A C++17 Baba Is You simulator with Python bindings, GUI, and reinforcement-learning examples\nWhat This Project Does\nbaba-is-auto simulates a subset of Baba Is You: it loads a text map, parses rules formed by word tiles, applies movement and object interactions, and exposes the resulting state to C++ and Python callers.\nAPI references for both languages are published in the baba-is-auto documentation.\nThe repository provides:\nA reusable C++17 simulator library.\nA pyBaba Python extension built with pybind11.\nA pygame GUI that consumes the Python API.\nGym-style reinforcement-learning environments with DQN and REINFORCE examples.\nAn optional C++ ImGui level editor.\nFor the simulator design and behavior contract, see ARCHITECTURE.md. Contributors and coding agents should also read AGENTS.md.\nWhat Is Baba Is You?\nBaba Is You is an award-winning puzzle game in which the rules are physical blocks. Moving those blocks can change the player, obstacles, and win condition while a level is in progress.\nDemo\nQuick Start\nPrerequisites\nCMake 3.31.6 or later\nA C++17 compiler\nPython 3 with development headers\nGit\nPlatform-specific tools:\nWindows: Visual Studio 2022 with the Desktop development with"
+    },
+    {
+      "name": "NVlabs/alpagym",
+      "url": "https://github.com/NVlabs/alpagym",
+      "summary": "AlpaGym is a reinforcement-learning framework for end-to-end autonomous-driving policies.",
+      "stars": 191,
+      "language": "Python",
+      "topics": [
+        "autonomous-driving",
+        "autonomous-vehicles",
+        "closed-loop-simulation",
+        "end-to-end-driving",
+        "nvidia",
+        "physical-ai",
+        "policy-learning",
+        "reinforcement-learning",
+        "rl",
+        "robotics",
+        "self-driving-car",
+        "simulation"
+      ],
+      "readme_excerpt": "AlpaGym\nAlpaGym is a reinforcement-learning framework for end-to-end autonomous-driving\npolicies. It runs a policy in closed loop inside a simulator, scores the\nresulting drives, and trains on them — so the policy learns from the\nconsequences of its own steering rather than from logged ground truth alone.\nIt stands on two systems: AlpaSim provides\nthe closed-loop simulator (the environment), and\nCosmos-RL provides distributed\nrollout and training orchestration (the trainer). AlpaGym is the harness that\nwires them to a driving policy and keeps the interfaces small enough to swap any\none piece.\n[!NOTE]\nThis repository contains the initial release of AlpaGym. A major update is coming soon,\nbringing substantial throughput improvements, new training recipes, and support for\nadditional models, including a recipe for post-training\nAlpamayo 2 Edge.\nAlpaGym currently supports the\nAlpamayo 1.5 model with 10b parameters.\nTable of Contents\nSupport\nQuick Start\nConfiguration\nArchitecture\nDocumentation\nSupport\n📣 Usage questions and discussion about AlpaGym : please join us on the Alpamayo NV Developer Forum.\n🐛 Code-level bugs, documentation issues, and feature requests : file a GitHub issue using"
+    },
+    {
+      "name": "ShengrenHOU/Optimal-Energy-System-Scheduling-Combining-Mixed-Integer-Programming-and-Deep-Reinforcement-Learning",
+      "url": "https://github.com/ShengrenHOU/Optimal-Energy-System-Scheduling-Combining-Mixed-Integer-Programming-and-Deep-Reinforcement-Learning",
+      "summary": "The Source code for paper \"Optimal Energy System Scheduling Combining Mixed-Integer Programming and Deep Reinforcement Learning\".   Safe reinforcement learning, energy management ",
+      "stars": 190,
+      "language": "Python",
+      "topics": [
+        "deep-reinforcement-learning",
+        "energy-management",
+        "power-system",
+        "reinforcement-learning",
+        "safe-reinforcement-learning"
+      ],
+      "readme_excerpt": "Optimal Energy System Scheduling Using A Constraint-Aware Reinforcement Learning Algorithm\nThis repository accompanies the paper Optimal Energy System Scheduling Using A Constraint-Aware Reinforcement Learning Algorithm .\nWhat Is In The Repository\nMIP DQN.py\nDefault training entrypoint. It now routes environment interaction through Actor MIP , which projects actor outputs into the MIP-constrained action space.\nrandom generator battery.py\nSingle-battery environment used by the default training flow.\nrandom generator more battery.py\nMulti-battery environment variant kept for follow-up experiments.\nParameters.py\nUnit and battery parameter definitions.\ndata/\nHistorical PV, price, and load time series.\nCore Idea\nThe neural actor still proposes a continuous action. Actor MIP then solves a mixed-integer surrogate problem over the critic network so that the executed action respects the implemented action-space constraint:\npower balance within grid exchange limits\nThe current repository keeps the historical constraint scope and does not add new paper constraints that were not already encoded in code.\nRuntime Dependencies\nBase training flow:\nnumpy\npandas\ntorch\nActor MIP path:\npyomo\nomlt\nonnx"
+    },
+    {
+      "name": "zli12321/Vision-SR1",
+      "url": "https://github.com/zli12321/Vision-SR1",
+      "summary": "Reinforcement Learning of Vision Language Models with Self Visual Perception Reward",
+      "stars": 188,
+      "language": "Python",
+      "topics": [
+        "grpo",
+        "qwen-vl",
+        "reinforcement-learning",
+        "self-evolving-ai",
+        "self-improvement",
+        "self-rewarding",
+        "vision-language-models",
+        "visual-perception-reward"
+      ],
+      "readme_excerpt": "Vision-SR1: Self-Rewarding Vision-Language Model via Reasoning Decomposition\n[📖 Paper]\nModels:\n🤗 Vision-SR1-7B\n🤗 Vision-SR1-7B-Cold-Start\nDatasets:\n📊 Vision-SR1-Cold-Start-9K\n📊 Vision-SR1-47K\nTraining Curves:\n📈 Vision-SR1\n👀 About Vision-SR1\nVision-SR1 is a self-rewarded RL training framework to decompose VLMs' language reasoning into visual perception reasoning and language reasoning. Inspired by the awesome works of e.g. Vision-R1, Visionary-R1, R1-VL, we leverage VLM's self evolving and reasoning ability to Reward Itself .\nBecause VLMs fuse the vision encoder with the LLM backbone only late in pretraining, they often rely primarily on language reasoning rather than visual perception. Standard RL training tends to recall prior language knowledge for accuracy gains while neglecting vision . External LLM-based perception rewards can help but introduce bias and heavy latency. We instead propose a self-reward framework, enabling the model to provide its own visual and reasoning feedback with no latency .\nBesides vision decomposition, We constructed two datasets: Vision-SR1-Cold-9K for SFT and Vision-SR1-47K for RL.\n🔍 Dataset\nOur training dataset is sourced from 23 sources and evenly s"
+    }
+  ]
+}

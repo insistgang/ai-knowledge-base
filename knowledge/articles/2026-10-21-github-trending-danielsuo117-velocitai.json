@@ -1,0 +1,32 @@
+{
+  "id": "github-20261021-danielsuo117-velocitai",
+  "title": "DanielSuo117/velocitai: VelocitAI 是基于 Python、Playwright 与 pytest 的 AI 代理治理框架，通过 13 个",
+  "source": "github-trending",
+  "source_url": "https://github.com/DanielSuo117/velocitai",
+  "collected_at": "2026-10-21T00:00:00Z",
+  "summary": "VelocitAI 是基于 Python、Playwright 与 pytest 的 AI 代理治理框架，通过 13 个可组合技能和强制规则，让 AI 代理生成、执行并调试 UI 测试代码。",
+  "analysis": {
+    "tech_highlights": [
+      "以 Agent Harness 形式提供 13 个可组合技能，覆盖页面测试生成、定位符替换、等待策略与调试",
+      "通过 hooks 与 scripts 校验闸门强制约束 AI 代理行为，而非仅提供提示词",
+      "定位符采用六级优先级（P0 ARIA 至 P5 XPath）以降低测试脆弱性",
+      "支持 Claude Code、Copilot CLI、Gemini CLI 及手动安装"
+    ],
+    "relevance_score": 6,
+    "reason": "项目将 AI 编码代理与 UI 自动化测试方法论结合，思路有参考价值；但 README 中的 4 倍效率数据缺少可核实依据，且 hooks 存在静默失效（fail-open）风险，整体更偏方法论与配置集合，短期直接收益有限。",
+    "risks": []
+  },
+  "tags": [
+    "ai-agent",
+    "ui-automation",
+    "playwright",
+    "pytest",
+    "test-generation",
+    "agent-harness"
+  ],
+  "audience": [
+    "developer",
+    "qa-engineer"
+  ],
+  "status": "reviewed"
+}

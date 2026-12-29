@@ -1,0 +1,32 @@
+{
+  "id": "github-20261017-parqdb-io-parqdb",
+  "title": "parqdb-io/parqdb: ParqDB 是基于 Parquet 与 Arrow 的嵌入式向量数据库，支持十亿级向量在有限内存下检索，索引以标准 P",
+  "source": "github-trending",
+  "source_url": "https://github.com/parqdb-io/parqdb",
+  "collected_at": "2026-10-17T00:00:00Z",
+  "summary": "ParqDB 是基于 Parquet 与 Arrow 的嵌入式向量数据库，支持十亿级向量在有限内存下检索，索引以标准 Parquet 存储，可通过 HTTP Range 与 WebAssembly 在浏览器中直接查询。",
+  "analysis": {
+    "tech_highlights": [
+      "索引与源数据均采用标准 Parquet 格式，便于版本管理、发布及跨引擎共享",
+      "IVF-LVQ8 索引支持通过 HTTP Range 与 WebAssembly 在浏览器端直接检索，无需查询服务器",
+      "向量检索以关系操作表达，可交由 SQL 优化器与过滤条件组合",
+      "README 声称在 SIFT1B 十亿向量上以 2 核 4GB 内存达到 90.3% 召回率、63.05ms 中位延迟（未独立验证）"
+    ],
+    "relevance_score": 7,
+    "reason": "将向量索引标准化为 Parquet 并支持无服务器浏览器端检索，对 lakehouse 与嵌入式检索场景有直接参考价值；但项目较新，性能声明与生态成熟度尚待独立验证。",
+    "risks": []
+  },
+  "tags": [
+    "vector-database",
+    "parquet",
+    "arrow",
+    "approximate-nearest-neighbor",
+    "webassembly",
+    "lakehouse"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

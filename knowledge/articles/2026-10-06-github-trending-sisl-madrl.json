@@ -1,0 +1,32 @@
+{
+  "id": "github-20261006-sisl-madrl",
+  "title": "sisl/MADRL: 斯坦福 SISL 的多智能体深度强化学习环境集合，含 Pursuit Evasion、Waterworld、Multi-",
+  "source": "github-trending",
+  "source_url": "https://github.com/sisl/MADRL",
+  "collected_at": "2026-10-06T00:00:00Z",
+  "summary": "斯坦福 SISL 的多智能体深度强化学习环境集合，含 Pursuit Evasion、Waterworld、Multi-Agent Walker、Multi-Ant，依赖 OpenAI Gym 与 rllab 多智能体分支。",
+  "analysis": {
+    "tech_highlights": [
+      "提供 4 个多智能体强化学习环境实现",
+      "支持课程学习（curriculum）示例运行",
+      "策略定义基于 TensorFlow（rllab sandbox）",
+      "README 指出其中两个环境的维护版本已并入 PettingZoo"
+    ],
+    "relevance_score": 6,
+    "reason": "作为 MADRL 环境与策略代码参考有价值，但依赖已停止维护的 rllab 多智能体分支，安装门槛高；且核心环境已有 PettingZoo 维护版本，短期直接使用价值有限。",
+    "risks": []
+  },
+  "tags": [
+    "multi-agent",
+    "reinforcement-learning",
+    "deep-learning",
+    "gym",
+    "rllab",
+    "python"
+  ],
+  "audience": [
+    "researcher",
+    "developer"
+  ],
+  "status": "reviewed"
+}

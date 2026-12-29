@@ -1,0 +1,991 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-10-01T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": 6.7,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/adoresever/graph-memory",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 7,
+        "relevance": 7,
+        "originality": 6,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "未体现保留最近五轮对话、移除推理/工具轨迹、原文问答作为证据等关键设计"
+        },
+        {
+          "field": "technical_depth",
+          "note": "75% 压缩率与 20 轮基准均为项目自述，无第三方验证"
+        },
+        {
+          "field": "formatting",
+          "note": "topics 仅列插件生态标签，缺少 knowledge-graph、memory 等主题"
+        }
+      ],
+      "overall_comment": "摘要抓住了图谱记忆与跨会话复用核心，但遗漏了证据中较具体的机制（保留最近五轮、LPA+PPR 排序、原文证据保留）；压缩 75% 为自述基准，缺乏独立验证。",
+      "raw": {
+        "name": "adoresever/graph-memory",
+        "url": "https://github.com/adoresever/graph-memory",
+        "summary": "Deepseek Harness、Openclaw知识图谱记忆插件。2026年4月受邀发布在清华大学讨论会。Knowledge Graph + Memory；Knowledge Graph Context Engine for OpenClaw — extracts structured triples from conversations, compresses context 75%, enables cross-session experience reuse",
+        "stars": 685,
+        "language": "TypeScript",
+        "topics": [
+          "claude-code",
+          "codex",
+          "deepseek",
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "dsh-plugins",
+          "knowledge-graph",
+          "memory",
+          "openclaw",
+          "openclaw-plugin",
+          "opencode"
+        ],
+        "readme_excerpt": "Graph Memory\nBound the context. Keep the memory.\nA native DeepSeek Harness memory plugin that keeps recent conversation turns, archives older history, and recalls exact source-backed knowledge when it matters.\n中文 ·\n<a href=\" ·\n20-turn benchmark ·\nUpgrade guide\nThe problem it solves\nGraph Memory owns the model-visible historical surface without deleting DSH's event log. By default it keeps the newest five completed user turns, removes completed reasoning/tool traces from future requests, and recalls relevant older or cross-session source Q/A automatically.\nThe 1.6 turn-memory navigation upgrade\nBefore Now\nExtract TASK / SKILL / EVENT directly from messages Create one self-contained turn summary, then derive SPO from that same sentence\nGraph nodes could become the factual payload Summary, SPO, and communities only navigate; original question and final answer remain the evidence\nOld memories from the active session could be filtered wholesale Exclude only sources still visible in the fresh window; archived same-session and cross-session recall share one path\nCommunity expansion could pull a whole neighborhood Local LPA narrows candidates, query-time PPR ranks them, and only matched Q/"
+      },
+      "analysis": {
+        "summary": "DeepSeek Harness/OpenClaw 的知识图谱记忆插件，用 TypeScript 实现，压缩上下文并支持跨会话经验复用。",
+        "tech_highlights": [
+          "从对话抽取结构化三元组（SPO）构建知识图谱",
+          "保留最近若干轮对话、归档旧历史，按需召回带原始问答证据的记忆",
+          "本地 LPA 社区发现 + 查询时 PPR 排序做候选筛选",
+          "声称压缩上下文约 75%，提供 20 轮基准测试"
+        ],
+        "relevance_score": 6,
+        "reason": "思路清晰（图谱导航 + 原文证据、跨会话召回），对 Agent 记忆系统有参考价值；但项目较新、生态绑定特定插件（DSH/OpenClaw），压缩率等指标仅来自自述基准，缺乏独立验证，短期通用价值有限。",
+        "suggested_tags": [
+          "knowledge-graph",
+          "agent-memory",
+          "context-compression",
+          "typescript",
+          "llm-plugin"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "source": "github",
+      "source_index": 5,
+      "alignment_valid": true,
+      "weighted_total": 6.9,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/AtomGraph/LinkedDataHub",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 7,
+        "relevance": 6,
+        "originality": 6,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "tech_highlights",
+          "note": "OWL、三元组存储、OpenID Connect/WebID 等未在 evidence 中出现，属无证据推断"
+        },
+        {
+          "field": "relevance",
+          "note": "与 AI/LLM/Agent 的直接关联未在证据中体现，相关性评分偏高"
+        }
+      ],
+      "overall_comment": "摘要准确概括了平台定位与许可，技术细节有 README 支撑；但属知识图谱细分领域，与 AI/LLM/Agent 关联较弱，且分析中提到的 OWL、三元组存储、OpenID Connect/WebID 等细节在给定证据中未出现。",
+      "raw": {
+        "name": "AtomGraph/LinkedDataHub",
+        "url": "https://github.com/AtomGraph/LinkedDataHub",
+        "summary": "The low-code Knowledge Graph application platform. Apache license.",
+        "stars": 647,
+        "language": "Java",
+        "topics": [
+          "data-driven",
+          "data-management",
+          "declarative",
+          "framework",
+          "knowledge-graph",
+          "linked-data",
+          "linked-open-data",
+          "low-code",
+          "ontology-driven-development",
+          "openid-connect",
+          "owl",
+          "platform",
+          "rdf",
+          "semantic-web",
+          "sparql",
+          "triplestore",
+          "webid",
+          "xslt"
+        ],
+        "readme_excerpt": "The low-code Knowledge Graph application platform\nLinkedDataHub (LDH) is open source software you can use to manage data, create visualizations and build apps on RDF Knowledge Graphs.\nVersion 6 redraws the interface on a design system that ships with the platform: the app shell, content blocks, action bar, property lists, tables, modals and forms all render one class vocabulary, and ldh.css is the single app layer a dataspace stylesheet overrides. Bootstrap 2 is gone with the bs2: template modes — the CHANGELOG has what that means for an application stylesheet written against it.\nWe started the project with the intention to use it for Linked Data publishing, but gradually realized that we've built a multi-purpose data-driven platform.\nWe are building LinkedDataHub primarily for:\nresearchers who need an RDF-native FAIR data environment that can consume and collect Linked Data and SPARQL documents and follows the FAIR principles\ndevelopers who are looking for a declarative full stack framework for Knowledge Graph application development, with out-of-the-box UI and API\nWhat makes LinkedDataHub unique is its completely data-driven architecture : applications and documents are defined a"
+      },
+      "analysis": {
+        "summary": "LinkedDataHub 是 Apache 许可的低代码知识图谱应用平台，基于 Java，支持 RDF/SPARQL 数据管理、可视化与应用构建，面向 FAIR 数据环境与声明式全栈开发。",
+        "tech_highlights": [
+          "完全数据驱动的架构，应用与文档以声明式方式定义",
+          "原生支持 RDF、SPARQL、OWL 与三元组存储，面向 Linked Data 发布",
+          "内置 UI 与 API，提供开箱即用的知识图谱应用开发能力",
+          "版本 6 引入统一设计系统与 ldh.css 样式层，移除 Bootstrap 2 模板模式",
+          "支持 OpenID Connect 与 WebID 等身份认证机制"
+        ],
+        "relevance_score": 7,
+        "reason": "对知识图谱、语义网与 FAIR 数据管理方向的开发者和研究者有直接帮助，提供声明式全栈框架与现成 UI/API；但属于细分领域平台，通用开发场景价值有限。",
+        "suggested_tags": [
+          "knowledge-graph",
+          "linked-data",
+          "rdf",
+          "sparql",
+          "semantic-web",
+          "low-code",
+          "java"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 7,
+      "source": "github",
+      "source_index": 6,
+      "alignment_valid": true,
+      "weighted_total": 6.9,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/comunica/comunica",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 7,
+        "relevance": 6,
+        "originality": 6,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "tech_highlights",
+          "note": "'模块化查询引擎架构'在 evidence 中无直接依据"
+        },
+        {
+          "field": "relevance",
+          "note": "未体现与 AI/LLM/Agent 的关联，相关性评分偏高"
+        }
+      ],
+      "overall_comment": "摘要与 README 一致，查询方式列举具体；但属语义网/联邦查询细分工具，与 AI/LLM/Agent 关联有限，'模块化查询引擎架构'缺乏证据支撑。",
+      "raw": {
+        "name": "comunica/comunica",
+        "url": "https://github.com/comunica/comunica",
+        "summary": "📬 A high-performance querying framework for decentralized knowledge graphs",
+        "stars": 636,
+        "language": "TypeScript",
+        "topics": [
+          "decentralization",
+          "federation",
+          "graphql",
+          "hacktoberfest",
+          "heterogeneity",
+          "javascript",
+          "mcp",
+          "query-engine",
+          "rdf",
+          "sparql",
+          "triple-pattern-fragments"
+        ],
+        "readme_excerpt": "<a href=\"\nA high-performance knowledge graph querying framework for JavaScript\nFlexible SPARQL and GraphQL over decentralized RDF on the Web.\nLearn more about Comunica on our website.\nComunica is an open-source project that is used by many other projects,\nand is being maintained by a group of volunteers.\nIf you would like to support this project, you may consider:\nContributing directly by writing code or documentation; or\nContributing indirectly by funding this project via Open Collective.\nSupported by\nComunica is a community-driven project, sustained by the Comunica Association.\nIf you are using Comunica, becoming a sponsor or member is a way to make Comunica sustainable in the long-term.\nOur top sponsors are shown below!\nQuery with Comunica\nRead one of our guides to get started with querying:\nQuerying from the command line\nUpdating from the command line\nQuerying local files from the command line\nQuerying in a JavaScript app\nUpdating in a JavaScript app\nQuerying in a JavaScript browser app\nSetting up a SPARQL endpoint\nQuerying from a Docker container\nSetting up a Web client\nQuery using the latest development version\nOr jump right into one of the available query engines:\nComunica S"
+      },
+      "analysis": {
+        "summary": "Comunica 是 TypeScript 编写的知识图谱查询框架，支持在 Web 上对去中心化 RDF 数据进行 SPARQL 与 GraphQL 联邦查询，提供 CLI、JS 应用、浏览器、Docker 及 SPARQL 端点等多种使用方式。",
+        "tech_highlights": [
+          "支持 SPARQL 与 GraphQL 查询，面向去中心化 RDF 知识图谱",
+          "联邦查询与异构数据源整合能力",
+          "提供 CLI、JavaScript 应用、浏览器、Docker 和 SPARQL 端点等多种部署方式",
+          "模块化查询引擎架构，社区驱动并由 Comunica Association 维护"
+        ],
+        "relevance_score": 7,
+        "reason": "对语义网、知识图谱和联邦查询方向的开发者有直接帮助，提供成熟的查询引擎与多种集成方式；但属于特定领域工具，对通用开发影响有限。",
+        "suggested_tags": [
+          "sparql",
+          "rdf",
+          "knowledge-graph",
+          "federated-query",
+          "typescript",
+          "graphql"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "source": "github",
+      "source_index": 9,
+      "alignment_valid": true,
+      "weighted_total": 6.65,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/codejunkie99/graph-engineering",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 6,
+        "relevance": 8,
+        "originality": 6,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "'9 阶段流水线'仅列出四阶段示例，完整九阶段未在证据中呈现"
+        },
+        {
+          "field": "formatting",
+          "note": "仓库无 topics、语言未知，标签与受众依据不足"
+        }
+      ],
+      "overall_comment": "摘要概括了课程转化与任务图编排，与 Agent 架构相关；但仓库语言未知、无 topics，README 仅部分摘录，代码与可复用性无法核实，技术深度受限。",
+      "raw": {
+        "name": "codejunkie99/graph-engineering",
+        "url": "https://github.com/codejunkie99/graph-engineering",
+        "summary": "Graph engineering for AI agents: the 9-stage knowledge-graph pipeline (translated from SEU's graduate course) + task-graph orchestration patterns, as a Claude skill with teaching mode and paste-ready workflows",
+        "stars": 593,
+        "language": "unknown",
+        "topics": [],
+        "readme_excerpt": "Graph Engineering\nThe discipline of designing the structures AI agents work through — not the prompts.\nIt has two halves:\n1. Knowledge graphs — what agents remember . Nodes are entities and facts, edges are\nrelationships with time and provenance. Ontology → extraction → fusion → serving.\n2. Task graphs — how agents work . Nodes are jobs, edges are execution dependencies.\nParallel fan-out, separate verifiers, the stop rule, the human gate.\nPrompt engineers steered the model's words. Loop engineers steered its iterations.\nGraph engineers steer its topology .\nThis repo turns Southeast University's graduate Knowledge Graph course\n(npubird/KnowledgeGraphCourse, 4.4K★,\ntaught in Chinese since 2019) — plus the modern agent-orchestration research behind\ntask graphs — into things you can actually use today.\nWhat's inside\nPath What it is\ngraph-engineering/ The skill. Hand it to your agent (Claude Code / any skill-compatible harness) — it learns the full 9-stage knowledge-graph pipeline, the task-graph patterns, and a teaching mode that explains every stage with diagrams drawn from your domain.\ngraph-engineering/references/ The distilled course: curriculum map (translated, with links to the o"
+      },
+      "analysis": {
+        "summary": "将东南大学知识图谱课程与任务图编排模式整理为 Claude skill，涵盖 9 阶段知识图谱流水线、任务图模式与教学模式。",
+        "tech_highlights": [
+          "9 阶段知识图谱流水线：本体→抽取→融合→服务",
+          "任务图编排模式：并行扇出、独立验证器、停止规则、人工关卡",
+          "以 Claude skill 形式交付，含教学模式与可直接粘贴的工作流"
+        ],
+        "relevance_score": 6,
+        "reason": "内容聚焦 AI agent 的知识图谱与任务图编排方法论，对 agent 架构设计有参考价值；但仓库语言未知、无 topics，且 README 仅摘录部分，实际代码与可复用性无法核实，短期直接帮助有限。",
+        "suggested_tags": [
+          "knowledge-graph",
+          "ai-agents",
+          "orchestration",
+          "claude-skill",
+          "llm"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.25,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/yongliang-wu/DFT",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据未给出奖励修正的具体公式或实现细节，技术深度只能依据摘要与局限性声明判断"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 为空，tags 未填充，受众仅由分析推断而非来源明确标注"
+            }
+          ],
+          "overall_comment": "准确概括了 ICLR 2026 论文与 DFT 方法，并如实反映作者对适用边界的限定；但证据仅含 README 片段，缺少方法细节与实验数据，标签和受众字段为空。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 7.3,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/swarmclawai/swarmvault",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据中未直接出现 MCP 服务器相关描述，该亮点属推断，需来源佐证"
+            },
+            {
+              "field": "originality",
+              "note": "与同类 LLM Wiki/知识图谱工具思路相近，差异化证据有限"
+            }
+          ],
+          "overall_comment": "摘要准确覆盖本地优先、Markdown 图谱、离线启发式提供器与 MCP 集成等要点；但 README 片段被截断，部分技术亮点（如 MCP 服务器）在证据中未直接出现。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 7.45,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/databrickslabs/ontobricks",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "OWL/RDFS/SHACL/SPARQL/SWRL/R2RML 等标准列表未在 readme_excerpt 中出现，来源支持不足"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 仅含少量标签，未覆盖 ontology、databricks 等关键主题"
+            }
+          ],
+          "overall_comment": "摘要准确反映 Databricks 表转知识图谱、开放标准与 MCP 暴露能力；证据片段主要描述 0.9.5 修复项，OWL/SHACL/SPARQL 等标准清单未在摘录中直接出现。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 6.7,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/adoresever/graph-memory",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 7,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未体现保留最近五轮对话、移除推理/工具轨迹、原文问答作为证据等关键设计"
+            },
+            {
+              "field": "technical_depth",
+              "note": "75% 压缩率与 20 轮基准均为项目自述，无第三方验证"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 仅列插件生态标签，缺少 knowledge-graph、memory 等主题"
+            }
+          ],
+          "overall_comment": "摘要抓住了图谱记忆与跨会话复用核心，但遗漏了证据中较具体的机制（保留最近五轮、LPA+PPR 排序、原文证据保留）；压缩 75% 为自述基准，缺乏独立验证。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.3,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/xoai/sage-wiki",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "未提及 19 个 MCP 工具、别名消解与逐事实引用置信度等具体细节"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 为空，标签与受众需补充"
+            }
+          ],
+          "overall_comment": "摘要准确概括 LLM 编译 wiki、图谱、MCP 查询与引用溯源；证据支持 19 个 MCP 工具与 evidenced graph 设计，但项目较新、成熟度未验证。"
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": 6.9,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/AtomGraph/LinkedDataHub",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 6,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "tech_highlights",
+              "note": "OWL、三元组存储、OpenID Connect/WebID 等未在 evidence 中出现，属无证据推断"
+            },
+            {
+              "field": "relevance",
+              "note": "与 AI/LLM/Agent 的直接关联未在证据中体现，相关性评分偏高"
+            }
+          ],
+          "overall_comment": "摘要准确概括了平台定位与许可，技术细节有 README 支撑；但属知识图谱细分领域，与 AI/LLM/Agent 关联较弱，且分析中提到的 OWL、三元组存储、OpenID Connect/WebID 等细节在给定证据中未出现。"
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": 6.9,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/comunica/comunica",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 6,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "tech_highlights",
+              "note": "'模块化查询引擎架构'在 evidence 中无直接依据"
+            },
+            {
+              "field": "relevance",
+              "note": "未体现与 AI/LLM/Agent 的关联，相关性评分偏高"
+            }
+          ],
+          "overall_comment": "摘要与 README 一致，查询方式列举具体；但属语义网/联邦查询细分工具，与 AI/LLM/Agent 关联有限，'模块化查询引擎架构'缺乏证据支撑。"
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": 8.45,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/neo4j-labs/agent-memory",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 8,
+            "formatting": 8
+          },
+          "issues": [],
+          "overall_comment": "摘要准确，三层记忆架构、POLE+O 模型、多阶段实体抽取与双 SDK 均有 README 支撑，与 Agent 记忆高度相关；实验性项目风险已在分析中说明。"
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": 7.25,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/ScottDuncanAI/PID-to-Knowledge-Graph",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 7,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "tech_highlights",
+              "note": "'级联、联锁、VFD'等细节在 README 摘录中有提及，但缺少精度/基准验证说明"
+            }
+          ],
+          "overall_comment": "摘要准确反映 Claude skill 定位与图谱覆盖范围，技术点有 README 支撑；场景细分、依赖 Claude Code 生态，且无精度或基准验证，通用价值有限。"
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": 6.65,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/codejunkie99/graph-engineering",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "'9 阶段流水线'仅列出四阶段示例，完整九阶段未在证据中呈现"
+            },
+            {
+              "field": "formatting",
+              "note": "仓库无 topics、语言未知，标签与受众依据不足"
+            }
+          ],
+          "overall_comment": "摘要概括了课程转化与任务图编排，与 Agent 架构相关；但仓库语言未知、无 topics，README 仅部分摘录，代码与可复用性无法核实，技术深度受限。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 10,
+        "total_count": 10,
+        "passed_count": 6
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-10-01.json",
+    "knowledge/articles/2026-10-01-github-trending-yongliang-wu-dft.json",
+    "knowledge/articles/2026-10-01-github-trending-swarmclawai-swarmvault.json",
+    "knowledge/articles/2026-10-01-github-trending-databrickslabs-ontobricks.json",
+    "knowledge/articles/2026-10-01-github-trending-xoai-sage-wiki.json",
+    "knowledge/articles/2026-10-01-github-trending-neo4j-labs-agent-memory.json",
+    "knowledge/articles/2026-10-01-github-trending-scottduncanai-pid-to-knowledge-graph.json",
+    "knowledge/metrics/cost-2026-10-01.json"
+  ],
+  "flagged_at": "2026-12-29T01:05:24Z",
+  "iteration": 1,
+  "analyses_count": 4,
+  "analyses": [
+    {
+      "summary": "DeepSeek Harness/OpenClaw 的知识图谱记忆插件，用 TypeScript 实现，压缩上下文并支持跨会话经验复用。",
+      "tech_highlights": [
+        "从对话抽取结构化三元组（SPO）构建知识图谱",
+        "保留最近若干轮对话、归档旧历史，按需召回带原始问答证据的记忆",
+        "本地 LPA 社区发现 + 查询时 PPR 排序做候选筛选",
+        "声称压缩上下文约 75%，提供 20 轮基准测试"
+      ],
+      "relevance_score": 6,
+      "reason": "思路清晰（图谱导航 + 原文证据、跨会话召回），对 Agent 记忆系统有参考价值；但项目较新、生态绑定特定插件（DSH/OpenClaw），压缩率等指标仅来自自述基准，缺乏独立验证，短期通用价值有限。",
+      "suggested_tags": [
+        "knowledge-graph",
+        "agent-memory",
+        "context-compression",
+        "typescript",
+        "llm-plugin"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "LinkedDataHub 是 Apache 许可的低代码知识图谱应用平台，基于 Java，支持 RDF/SPARQL 数据管理、可视化与应用构建，面向 FAIR 数据环境与声明式全栈开发。",
+      "tech_highlights": [
+        "完全数据驱动的架构，应用与文档以声明式方式定义",
+        "原生支持 RDF、SPARQL、OWL 与三元组存储，面向 Linked Data 发布",
+        "内置 UI 与 API，提供开箱即用的知识图谱应用开发能力",
+        "版本 6 引入统一设计系统与 ldh.css 样式层，移除 Bootstrap 2 模板模式",
+        "支持 OpenID Connect 与 WebID 等身份认证机制"
+      ],
+      "relevance_score": 7,
+      "reason": "对知识图谱、语义网与 FAIR 数据管理方向的开发者和研究者有直接帮助，提供声明式全栈框架与现成 UI/API；但属于细分领域平台，通用开发场景价值有限。",
+      "suggested_tags": [
+        "knowledge-graph",
+        "linked-data",
+        "rdf",
+        "sparql",
+        "semantic-web",
+        "low-code",
+        "java"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "Comunica 是 TypeScript 编写的知识图谱查询框架，支持在 Web 上对去中心化 RDF 数据进行 SPARQL 与 GraphQL 联邦查询，提供 CLI、JS 应用、浏览器、Docker 及 SPARQL 端点等多种使用方式。",
+      "tech_highlights": [
+        "支持 SPARQL 与 GraphQL 查询，面向去中心化 RDF 知识图谱",
+        "联邦查询与异构数据源整合能力",
+        "提供 CLI、JavaScript 应用、浏览器、Docker 和 SPARQL 端点等多种部署方式",
+        "模块化查询引擎架构，社区驱动并由 Comunica Association 维护"
+      ],
+      "relevance_score": 7,
+      "reason": "对语义网、知识图谱和联邦查询方向的开发者有直接帮助，提供成熟的查询引擎与多种集成方式；但属于特定领域工具，对通用开发影响有限。",
+      "suggested_tags": [
+        "sparql",
+        "rdf",
+        "knowledge-graph",
+        "federated-query",
+        "typescript",
+        "graphql"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "将东南大学知识图谱课程与任务图编排模式整理为 Claude skill，涵盖 9 阶段知识图谱流水线、任务图模式与教学模式。",
+      "tech_highlights": [
+        "9 阶段知识图谱流水线：本体→抽取→融合→服务",
+        "任务图编排模式：并行扇出、独立验证器、停止规则、人工关卡",
+        "以 Claude skill 形式交付，含教学模式与可直接粘贴的工作流"
+      ],
+      "relevance_score": 6,
+      "reason": "内容聚焦 AI agent 的知识图谱与任务图编排方法论，对 agent 架构设计有参考价值；但仓库语言未知、无 topics，且 README 仅摘录部分，实际代码与可复用性无法核实，短期直接帮助有限。",
+      "suggested_tags": [
+        "knowledge-graph",
+        "ai-agents",
+        "orchestration",
+        "claude-skill",
+        "llm"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.25,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/yongliang-wu/DFT",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据未给出奖励修正的具体公式或实现细节，技术深度只能依据摘要与局限性声明判断"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 为空，tags 未填充，受众仅由分析推断而非来源明确标注"
+          }
+        ],
+        "overall_comment": "准确概括了 ICLR 2026 论文与 DFT 方法，并如实反映作者对适用边界的限定；但证据仅含 README 片段，缺少方法细节与实验数据，标签和受众字段为空。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 7.3,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/swarmclawai/swarmvault",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据中未直接出现 MCP 服务器相关描述，该亮点属推断，需来源佐证"
+          },
+          {
+            "field": "originality",
+            "note": "与同类 LLM Wiki/知识图谱工具思路相近，差异化证据有限"
+          }
+        ],
+        "overall_comment": "摘要准确覆盖本地优先、Markdown 图谱、离线启发式提供器与 MCP 集成等要点；但 README 片段被截断，部分技术亮点（如 MCP 服务器）在证据中未直接出现。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 7.45,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/databrickslabs/ontobricks",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "OWL/RDFS/SHACL/SPARQL/SWRL/R2RML 等标准列表未在 readme_excerpt 中出现，来源支持不足"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 仅含少量标签，未覆盖 ontology、databricks 等关键主题"
+          }
+        ],
+        "overall_comment": "摘要准确反映 Databricks 表转知识图谱、开放标准与 MCP 暴露能力；证据片段主要描述 0.9.5 修复项，OWL/SHACL/SPARQL 等标准清单未在摘录中直接出现。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 6.7,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/adoresever/graph-memory",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 7,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未体现保留最近五轮对话、移除推理/工具轨迹、原文问答作为证据等关键设计"
+          },
+          {
+            "field": "technical_depth",
+            "note": "75% 压缩率与 20 轮基准均为项目自述，无第三方验证"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 仅列插件生态标签，缺少 knowledge-graph、memory 等主题"
+          }
+        ],
+        "overall_comment": "摘要抓住了图谱记忆与跨会话复用核心，但遗漏了证据中较具体的机制（保留最近五轮、LPA+PPR 排序、原文证据保留）；压缩 75% 为自述基准，缺乏独立验证。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.3,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/xoai/sage-wiki",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "未提及 19 个 MCP 工具、别名消解与逐事实引用置信度等具体细节"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 为空，标签与受众需补充"
+          }
+        ],
+        "overall_comment": "摘要准确概括 LLM 编译 wiki、图谱、MCP 查询与引用溯源；证据支持 19 个 MCP 工具与 evidenced graph 设计，但项目较新、成熟度未验证。"
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": 6.9,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/AtomGraph/LinkedDataHub",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 6,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "tech_highlights",
+            "note": "OWL、三元组存储、OpenID Connect/WebID 等未在 evidence 中出现，属无证据推断"
+          },
+          {
+            "field": "relevance",
+            "note": "与 AI/LLM/Agent 的直接关联未在证据中体现，相关性评分偏高"
+          }
+        ],
+        "overall_comment": "摘要准确概括了平台定位与许可，技术细节有 README 支撑；但属知识图谱细分领域，与 AI/LLM/Agent 关联较弱，且分析中提到的 OWL、三元组存储、OpenID Connect/WebID 等细节在给定证据中未出现。"
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": 6.9,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/comunica/comunica",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 6,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "tech_highlights",
+            "note": "'模块化查询引擎架构'在 evidence 中无直接依据"
+          },
+          {
+            "field": "relevance",
+            "note": "未体现与 AI/LLM/Agent 的关联，相关性评分偏高"
+          }
+        ],
+        "overall_comment": "摘要与 README 一致，查询方式列举具体；但属语义网/联邦查询细分工具，与 AI/LLM/Agent 关联有限，'模块化查询引擎架构'缺乏证据支撑。"
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": 8.45,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/neo4j-labs/agent-memory",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 8,
+          "formatting": 8
+        },
+        "issues": [],
+        "overall_comment": "摘要准确，三层记忆架构、POLE+O 模型、多阶段实体抽取与双 SDK 均有 README 支撑，与 Agent 记忆高度相关；实验性项目风险已在分析中说明。"
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": 7.25,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/ScottDuncanAI/PID-to-Knowledge-Graph",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 7,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "tech_highlights",
+            "note": "'级联、联锁、VFD'等细节在 README 摘录中有提及，但缺少精度/基准验证说明"
+          }
+        ],
+        "overall_comment": "摘要准确反映 Claude skill 定位与图谱覆盖范围，技术点有 README 支撑；场景细分、依赖 Claude Code 生态，且无精度或基准验证，通用价值有限。"
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": 6.65,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/codejunkie99/graph-engineering",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "'9 阶段流水线'仅列出四阶段示例，完整九阶段未在证据中呈现"
+          },
+          {
+            "field": "formatting",
+            "note": "仓库无 topics、语言未知，标签与受众依据不足"
+          }
+        ],
+        "overall_comment": "摘要概括了课程转化与任务图编排，与 Agent 架构相关；但仓库语言未知、无 topics，README 仅部分摘录，代码与可复用性无法核实，技术深度受限。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 10,
+      "total_count": 10,
+      "passed_count": 6
+    }
+  },
+  "errors": []
+}

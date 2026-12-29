@@ -1,0 +1,507 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-05-04T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": 6.8,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/reacher-z/Awesome-CUA",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 5,
+        "relevance": 8,
+        "originality": 6,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "未提及条目审核状态分级（已审核/待审核/候选）这一特色，可补充。"
+        },
+        {
+          "field": "technical_depth",
+          "note": "README 摘录未展示 JSONL/SQLite 字段结构或 API 细节，技术深度证据有限。"
+        }
+      ],
+      "overall_comment": "准确概括了 CUA 资源目录的定位与数据形态，但证据仅支持目录结构与审核状态，缺乏具体技术实现细节。",
+      "raw": {
+        "name": "reacher-z/Awesome-CUA",
+        "url": "https://github.com/reacher-z/Awesome-CUA",
+        "summary": "Open, source-backed catalog of computer-use agents: reviewed papers, GUI models, datasets, benchmarks, tools, and reusable JSONL/SQLite data.",
+        "stars": 1669,
+        "language": "Python",
+        "topics": [
+          "agent-evaluation",
+          "agentic-ai",
+          "ai-agents",
+          "awesome",
+          "awesome-list",
+          "awesome-resources",
+          "benchmarks",
+          "browser-agents",
+          "computer-use",
+          "computer-use-agents",
+          "datasets",
+          "gui-agents",
+          "gui-grounding",
+          "llm-agents",
+          "mobile-agents",
+          "papers",
+          "reinforcement-learning",
+          "research",
+          "vision-language-models",
+          "web-agents"
+        ],
+        "readme_excerpt": "A source-backed collection of papers, models, datasets, benchmarks and tools for agents that use computers.\nEnglish · 简体中文\nSearch the website · Papers · Topics · Data · API · Agent guide · Contribute\nIf this collection is useful, a star on GitHub helps others find it.\nCurated entries were reviewed against a first-party source snapshot; records awaiting review have their bibliographic identity checked; candidates are discovered identifiers awaiting resolution. Coverage ledger\nFeatured benchmarks:\nWebsite reconstruction Browser agents\nCan AI agents rebuild websites through browser exploration? ★ Star on GitHub Open-source benchmark for browser AI agents on daily tasks. ★ Star on GitHub\nFeatured: Awesome Reverse Engineering Anything — a collection of tools, case studies and research for reverse-engineering websites, games, apps, native binaries, firmware and protocols.\nContents\nFind by task\nExplore\nUse the data\nHighlights\nRecently reviewed\nData files and local queries\nWhat “verified” means\nMaintain and verify\nAcknowledgments and reuse\nStar History\nFind by task\nYour task Start here What you can find\nFind papers Surveys · Paper–asset connections Reviewed surveys first, then the code, da"
+      },
+      "analysis": {
+        "summary": "Awesome-CUA 是计算机使用智能体（CUA）的资源目录，收录论文、GUI 模型、数据集、基准与工具，并提供 JSONL/SQLite 数据。",
+        "tech_highlights": [
+          "按任务分类的 CUA 论文、模型、数据集与基准索引",
+          "提供可复用的 JSONL/SQLite 结构化数据与 API 入口",
+          "条目区分已审核、待审核与候选状态，并附覆盖情况记录"
+        ],
+        "relevance_score": 6,
+        "reason": "对 CUA/GUI 智能体研究有资料检索价值，但本质是资源清单而非可直接复用的技术实现，短期工程价值有限。",
+        "suggested_tags": [
+          "awesome-list",
+          "computer-use-agents",
+          "gui-agents",
+          "benchmarks",
+          "datasets"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": 6.7,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/zubair-trabzada/ai-legal-claude",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 7,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "未提示 README 中成本与效率数据缺乏可核实来源。"
+        },
+        {
+          "field": "technical_depth",
+          "note": "仅列出命令与并行代理数量，未说明代理编排或提示词实现细节。"
+        }
+      ],
+      "overall_comment": "摘要准确覆盖技能包功能与规模，但 README 中的成本/效率数据无来源，属营销性表述，技术深度以命令封装为主。",
+      "raw": {
+        "name": "zubair-trabzada/ai-legal-claude",
+        "url": "https://github.com/zubair-trabzada/ai-legal-claude",
+        "summary": "AI Legal Assistant skill for Claude Code. Contract review, risk analysis, NDA generation, compliance auditing, negotiation strategy, and PDF reports — 14 skills, 5 parallel agents. If you want to learn how to sell this to real businesses, check out the Skool community",
+        "stars": 1928,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "AI-powered contract review and legal document generation. Review contracts, flag risks,\ngenerate NDAs, check compliance, negotiate terms, and produce client-ready PDF reports — all from Claude Code.\nEvery contract has hidden risks. This tool finds them in 60 seconds.\nWhy This Matters\nMetric Value\nAverage legal review cost $300–$500/hour\nBasic contract review $1,500–$3,000\nFreelancers who don't read contracts 82%\nCost of one bad clause $10,000+\nSmall businesses without legal review 67%\nTime to review with this tool Under 60 seconds\nQuick Start\nThat's it. One command installs all 14 skills, 5 agents, and the PDF generation scripts.\nAll 14 Commands\nContract Analysis\nCommand What It Does\n/legal review Flagship — Full contract review with 5 parallel agents. Returns a Contract Safety Score, clause-by-clause analysis, and prioritized recommendations.\n/legal risks Deep risk analysis with severity scoring for every clause. Estimates financial exposure.\n/legal compare Side-by-side comparison of two contract versions. Flags additions, removals, and dangerous changes.\n/legal plain Translates every clause from legalese into plain English anyone can understand.\n/legal negotiate Generates specifi"
+      },
+      "analysis": {
+        "summary": "面向 Claude Code 的法律助手技能包，提供合同审查、风险分析、NDA 生成、合规审计与 PDF 报告，含 14 个技能和 5 个并行代理。",
+        "tech_highlights": [
+          "14 个 /legal 命令覆盖审查、风险、对比、谈判等场景",
+          "5 个并行代理执行合同审查并输出安全评分与逐条分析",
+          "一键安装技能、代理与 PDF 生成脚本"
+        ],
+        "relevance_score": 6,
+        "reason": "作为 Claude Code 技能包，对合同审查类工作流有实用价值，但属于提示词/技能封装而非通用技术突破，且 README 中的成本与效率数据缺乏可核实来源，适用面较窄。",
+        "suggested_tags": [
+          "claude-code",
+          "legal-tech",
+          "contract-review",
+          "ai-agents",
+          "python"
+        ],
+        "audience": [
+          "developer",
+          "practitioner"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 6.8,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/reacher-z/Awesome-CUA",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 5,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及条目审核状态分级（已审核/待审核/候选）这一特色，可补充。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "README 摘录未展示 JSONL/SQLite 字段结构或 API 细节，技术深度证据有限。"
+            }
+          ],
+          "overall_comment": "准确概括了 CUA 资源目录的定位与数据形态，但证据仅支持目录结构与审核状态，缺乏具体技术实现细节。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 6.7,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/zubair-trabzada/ai-legal-claude",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提示 README 中成本与效率数据缺乏可核实来源。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "仅列出命令与并行代理数量，未说明代理编排或提示词实现细节。"
+            }
+          ],
+          "overall_comment": "摘要准确覆盖技能包功能与规模，但 README 中的成本/效率数据无来源，属营销性表述，技术深度以命令封装为主。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 8.15,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/netease-youdao/BCEmbedding",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "可补充其为 QAnything 底层组件这一事实，增强定位说明。"
+            }
+          ],
+          "overall_comment": "摘要与证据高度一致，覆盖 Embedding/Reranker 双模型、双语跨语言、MTEB 与 LlamaIndex 评测及框架集成，技术细节充分。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 7.05,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/walidboulanouar/freefall",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及 README 中的仿冒站点/仓库安全警示，属重要风险信息。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "未说明快慢模型分工的具体触发机制或屏幕流处理方式。"
+            }
+          ],
+          "overall_comment": "摘要准确反映语音+屏幕代理与模型无关特性，快慢模型分工有参考价值；但跨平台成熟度与实现细节证据不足。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.45,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/MiG-NJU/MiniSkydive",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及 Skydive-Arena 基准，可作为评测维度补充。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "规划模式校验与 shell 工具调用细节仅一句带过，证据有限。"
+            }
+          ],
+          "overall_comment": "摘要准确概括全双工流式交互、记忆与 MCP 扩展，技术要点较具体；平台成熟度限制已说明。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 5,
+        "total_count": 5,
+        "passed_count": 3
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-05-04.json",
+    "knowledge/articles/2026-05-04-github-trending-netease-youdao-bcembedding.json",
+    "knowledge/articles/2026-05-04-github-trending-walidboulanouar-freefall.json",
+    "knowledge/articles/2026-05-04-github-trending-mig-nju-miniskydive.json",
+    "knowledge/metrics/cost-2026-05-04.json"
+  ],
+  "flagged_at": "2026-12-28T17:01:20Z",
+  "iteration": 1,
+  "analyses_count": 2,
+  "analyses": [
+    {
+      "summary": "Awesome-CUA 是计算机使用智能体（CUA）的资源目录，收录论文、GUI 模型、数据集、基准与工具，并提供 JSONL/SQLite 数据。",
+      "tech_highlights": [
+        "按任务分类的 CUA 论文、模型、数据集与基准索引",
+        "提供可复用的 JSONL/SQLite 结构化数据与 API 入口",
+        "条目区分已审核、待审核与候选状态，并附覆盖情况记录"
+      ],
+      "relevance_score": 6,
+      "reason": "对 CUA/GUI 智能体研究有资料检索价值，但本质是资源清单而非可直接复用的技术实现，短期工程价值有限。",
+      "suggested_tags": [
+        "awesome-list",
+        "computer-use-agents",
+        "gui-agents",
+        "benchmarks",
+        "datasets"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "面向 Claude Code 的法律助手技能包，提供合同审查、风险分析、NDA 生成、合规审计与 PDF 报告，含 14 个技能和 5 个并行代理。",
+      "tech_highlights": [
+        "14 个 /legal 命令覆盖审查、风险、对比、谈判等场景",
+        "5 个并行代理执行合同审查并输出安全评分与逐条分析",
+        "一键安装技能、代理与 PDF 生成脚本"
+      ],
+      "relevance_score": 6,
+      "reason": "作为 Claude Code 技能包，对合同审查类工作流有实用价值，但属于提示词/技能封装而非通用技术突破，且 README 中的成本与效率数据缺乏可核实来源，适用面较窄。",
+      "suggested_tags": [
+        "claude-code",
+        "legal-tech",
+        "contract-review",
+        "ai-agents",
+        "python"
+      ],
+      "audience": [
+        "developer",
+        "practitioner"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 6.8,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/reacher-z/Awesome-CUA",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 5,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及条目审核状态分级（已审核/待审核/候选）这一特色，可补充。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "README 摘录未展示 JSONL/SQLite 字段结构或 API 细节，技术深度证据有限。"
+          }
+        ],
+        "overall_comment": "准确概括了 CUA 资源目录的定位与数据形态，但证据仅支持目录结构与审核状态，缺乏具体技术实现细节。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 6.7,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/zubair-trabzada/ai-legal-claude",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提示 README 中成本与效率数据缺乏可核实来源。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "仅列出命令与并行代理数量，未说明代理编排或提示词实现细节。"
+          }
+        ],
+        "overall_comment": "摘要准确覆盖技能包功能与规模，但 README 中的成本/效率数据无来源，属营销性表述，技术深度以命令封装为主。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 8.15,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/netease-youdao/BCEmbedding",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "可补充其为 QAnything 底层组件这一事实，增强定位说明。"
+          }
+        ],
+        "overall_comment": "摘要与证据高度一致，覆盖 Embedding/Reranker 双模型、双语跨语言、MTEB 与 LlamaIndex 评测及框架集成，技术细节充分。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 7.05,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/walidboulanouar/freefall",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及 README 中的仿冒站点/仓库安全警示，属重要风险信息。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "未说明快慢模型分工的具体触发机制或屏幕流处理方式。"
+          }
+        ],
+        "overall_comment": "摘要准确反映语音+屏幕代理与模型无关特性，快慢模型分工有参考价值；但跨平台成熟度与实现细节证据不足。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.45,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/MiG-NJU/MiniSkydive",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及 Skydive-Arena 基准，可作为评测维度补充。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "规划模式校验与 shell 工具调用细节仅一句带过，证据有限。"
+          }
+        ],
+        "overall_comment": "摘要准确概括全双工流式交互、记忆与 MCP 扩展，技术要点较具体；平台成熟度限制已说明。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 5,
+      "total_count": 5,
+      "passed_count": 3
+    }
+  },
+  "errors": []
+}

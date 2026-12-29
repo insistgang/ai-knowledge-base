@@ -1,0 +1,30 @@
+{
+  "id": "github-20261026-chs20-robustvlm",
+  "title": "chs20/RobustVLM: ICML 2024 Oral 项目，通过无监督对抗微调 CLIP 视觉编码器，提升大型视觉语言模型对视觉对抗攻击的鲁棒性",
+  "source": "github-trending",
+  "source_url": "https://github.com/chs20/RobustVLM",
+  "collected_at": "2026-10-26T00:00:00Z",
+  "summary": "ICML 2024 Oral 项目，通过无监督对抗微调 CLIP 视觉编码器，提升大型视觉语言模型对视觉对抗攻击的鲁棒性，无需训练 VLM 本身。",
+  "analysis": {
+    "tech_highlights": [
+      "无监督对抗微调 CLIP 视觉嵌入，提升对抗鲁棒性",
+      "替换 LVLM 视觉编码器即可获得 SOTA 对抗鲁棒性，无需训练大模型",
+      "零样本分类下兼顾鲁棒性与干净准确率"
+    ],
+    "relevance_score": 8,
+    "reason": "针对 LVLM 对抗鲁棒性提供可直接复用的 CLIP 微调方案与模型，对安全与多模态研究有直接帮助，但应用面相对聚焦。",
+    "risks": []
+  },
+  "tags": [
+    "adversarial-robustness",
+    "vision-language-model",
+    "clip",
+    "fine-tuning",
+    "multimodal"
+  ],
+  "audience": [
+    "researcher",
+    "developer"
+  ],
+  "status": "reviewed"
+}

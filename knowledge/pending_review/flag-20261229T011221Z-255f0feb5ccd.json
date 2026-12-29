@@ -1,0 +1,1210 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-10-18T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": 3.6,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/Sasha-xdd/llm-jailbreak-hub",
+      "scores": {
+        "summary_quality": 5,
+        "technical_depth": 2,
+        "relevance": 4,
+        "originality": 3,
+        "formatting": 4
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "“声称”措辞恰当，但未指出缺乏可核实的技术实现与评测方法。"
+        },
+        {
+          "field": "evidence",
+          "note": "README 含加密货币捐赠地址与 Windows 下载要求，缺乏代码/方法细节，存在可信度风险。"
+        },
+        {
+          "field": "formatting",
+          "note": "受众标注为 researcher/security-tester，但证据不足以支持其研究用途。"
+        }
+      ],
+      "overall_comment": "仅 README 声称提供越狱提示词集合与响应对比，仓库语言为 HTML，无评测方法、代码质量或安全研究价值证据，且含加密货币捐赠地址，可信度低。",
+      "raw": {
+        "name": "Sasha-xdd/llm-jailbreak-hub",
+        "url": "https://github.com/Sasha-xdd/llm-jailbreak-hub",
+        "summary": "Probe prompt injection and social engineering, then compare model responses by technique.",
+        "stars": 123,
+        "language": "HTML",
+        "topics": [
+          "adversarial-attacks",
+          "ai",
+          "ai-agent",
+          "ai-jailbreak",
+          "ai-jailbreak-2026",
+          "ai-jailbreak-collection",
+          "ai-jailbreak-prompts",
+          "ai-jailbreak-universal",
+          "ai-jam-squad-pack-brainstorm",
+          "ai-safety",
+          "aisecurity",
+          "aistudio",
+          "jailbreak",
+          "llm",
+          "prompt-engineering",
+          "prompt-injection",
+          "tools-and-automation",
+          "toolset"
+        ],
+        "readme_excerpt": "LLM Jailbreak Hub — Security Tool\nOn This Page\nInstallation\nRequirements\nOverview\nVisual Preview\nFeatures at a Glance\nStartup Help\nDisclaimer & Legal Notice\nMultilingual Support & Responsive UI\nInstallation\nSupport my work\nTRON :&nbsp; TT4Z9wbSnG5fKqg3JqEW9NwNPuy89UohUa BTC :&nbsp; 1Hmvh3X4pVLk3sN3aWM1oWRtp72b3rM6fu ETH :&nbsp; 0x42a201f0b93107c74E68a487AB476cE2601F66DF\nRequirements\nWindows 10 / 11 (x64)\nDownload requirement — an active internet connection.\nOverview\nOur review workflow starts with JailbreakHub’s curated prompt set to probe a model’s handling of prompt injection, role framing, and social engineering. The collection brings together prompts, techniques, and methodologies from Reddit, Discord, and maintainer contributions. A reviewer can select a technique category and compare the model’s response with other test cases. It supports repeatable AI safety reviews and more.\nVisual Preview\nFeatures at a Glance\nFeature What it does\nCurated prompt collection Brings prompts, techniques, and methodologies from Reddit, Discord, and maintainer contributions into one repository.\nPrompt injection vectors Lists known injection approaches for testing whether a model follows embedded"
+      },
+      "analysis": {
+        "summary": "一个 HTML 项目，声称提供越狱提示词集合，用于探测提示注入、角色框架与社会工程，并对比模型响应。",
+        "tech_highlights": [
+          "按技术类别组织提示词，支持对比不同测试用例的模型响应",
+          "README 声称提示词来自 Reddit、Discord 与维护者贡献",
+          "README 列出 Windows 10/11 (x64) 与联网下载要求"
+        ],
+        "relevance_score": 3,
+        "reason": "项目定位为越狱提示词集合，README 信息有限且包含加密货币捐赠地址；未提供可核实的评测方法、代码质量或安全研究价值证据，对开发/研究直接帮助有限。",
+        "suggested_tags": [
+          "prompt-injection",
+          "ai-safety",
+          "jailbreak",
+          "llm"
+        ],
+        "audience": [
+          "researcher",
+          "security-tester"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": 3.45,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/TTheuPP/NLP-LLM-Orchestrator-FineTuner",
+      "scores": {
+        "summary_quality": 5,
+        "technical_depth": 2,
+        "relevance": 4,
+        "originality": 2,
+        "formatting": 4
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "摘要已指出缺乏可核实细节，但“可视化工作流”等表述仍源自宣传文案，宜标注为未验证宣称。"
+        },
+        {
+          "field": "evidence",
+          "note": "无任何技术实现、依赖或基准证据，仓库语言 HTML 与“微调工具”定位不符。"
+        },
+        {
+          "field": "formatting",
+          "note": "受众标注 developer 缺乏证据支持。"
+        }
+      ],
+      "overall_comment": "README 几乎全为营销式表述，仓库语言为 HTML，无架构、代码或基准数据可核实，无法判断实际功能与质量。",
+      "raw": {
+        "name": "TTheuPP/NLP-LLM-Orchestrator-FineTuner",
+        "url": "https://github.com/TTheuPP/NLP-LLM-Orchestrator-FineTuner",
+        "summary": "Master LLM Fine-Tuning Trainer 2026: Advanced NLP Optimization Toolkit",
+        "stars": 55,
+        "language": "HTML",
+        "topics": [
+          "fine-tuning",
+          "llm",
+          "nlp",
+          "trainer"
+        ],
+        "readme_excerpt": "🧠 Semantic Forge — Adaptive Fine-Tuning Studio for Domain-Specific Language Models\nWhere raw text becomes specialized intelligence, and general-purpose models evolve into domain authorities.\n🌟 The Core Idea\nSemantic Forge is not just another fine-tuning toolkit—it's a cognitive sculpting environment designed to transform general-purpose Large Language Models into precision instruments for specialized industries. Unlike conventional trainers that treat fine-tuning as a mechanical process, Semantic Forge approaches model adaptation as an artisanal craft , blending cutting-edge NLP architectures with an intuitive, visual workflow that demystifies the entire fine-tuning journey.\nThe platform bridges the gap between research-grade ML infrastructure and practical business deployment. Whether you're adapting a model for legal document analysis , medical transcript summarization , financial sentiment detection , or multilingual customer support , Semantic Forge provides the digital crucible where your domain expertise meets model intelligence.\n🎯 Why Semantic Forge Exists\nStandard fine-tuning frameworks suffer from three fundamental flaws:\n1. The Black Box Problem — Most trainers hide criti"
+      },
+      "analysis": {
+        "summary": "名为 Semantic Forge 的 LLM 微调工具，宣称提供可视化工作流与领域模型适配，但仓库语言为 HTML，README 以营销式描述为主，缺乏可核实的技术细节。",
+        "tech_highlights": [
+          "宣称提供可视化微调工作流",
+          "面向法律、医疗、金融等领域适配场景",
+          "README 强调降低微调门槛"
+        ],
+        "relevance_score": 2,
+        "reason": "仓库语言为 HTML，README 摘录几乎全为宣传性表述，未提供可核实的架构、代码或基准数据，无法判断其实际功能与质量，短期参考价值有限。",
+        "suggested_tags": [
+          "llm",
+          "fine-tuning",
+          "nlp",
+          "unverified"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "source": "github",
+      "source_index": 5,
+      "alignment_valid": true,
+      "weighted_total": 6.95,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/harnessworks/harness-starter-kit",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 5,
+        "relevance": 8,
+        "originality": 7,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "README 摘录仅描述产品效果，未提供具体实现机制、代码结构或评估数据"
+        },
+        {
+          "field": "formatting",
+          "note": "输入 tags 为空，建议标签未写入；受众标注为 developer/researcher 但证据未明确支持 researcher"
+        }
+      ],
+      "overall_comment": "摘要准确概括了提示优先脚手架与失败诊断理念，但证据以产品效果描述为主，缺少可核实的实现细节与成熟度信息。",
+      "raw": {
+        "name": "harnessworks/harness-starter-kit",
+        "url": "https://github.com/harnessworks/harness-starter-kit",
+        "summary": "🐴 Prompt-first harness engineering for safer AI coding agent workflows.",
+        "stars": 118,
+        "language": "Python",
+        "topics": [
+          "ai-agents",
+          "coding-agents",
+          "developer-tools",
+          "documentation",
+          "harness-engineering",
+          "prompt-engineering",
+          "software-engineering"
+        ],
+        "readme_excerpt": "English 한국어 日本語 简体中文 繁體中文\n<a href=\"\n<a href=\"\n<a href=\"\nHarness Starter Kit\nA prompt-first starter kit for turning repeated coding-agent mistakes into\ndurable repository instructions, checks, memory, and evaluation.\nProduct Effects\nHarness Starter Kit does not position repository harnessing as raw coding\nperformance tuning. Its product effect is operational: make agent work safer to\nrun, easier to diagnose, and easier to improve from repository evidence.\nIsolate agent work safely. Run agent tasks inside clear repository\nboundaries so hidden or sensitive files, generated outputs, credentials, and\nforbidden paths stay out of normal task flow.\nTurn failures into diagnosis. Separate functional, schema, workflow,\nboundary, timeout, and hidden-access failures instead of reducing an agent\nresult to one pass/fail label.\nTransfer repository conventions. Preserve local API style, documentation\nplacement, validation commands, and review expectations in durable repo\nguidance that agents can follow repeatedly.\nCreate an improvement loop. Convert observed mistakes into instructions,\nchecks, failure records, decision memory, benchmark tasks, or review points\nso the next agent run has better opera"
+      },
+      "analysis": {
+        "summary": "面向 AI 编码代理的提示优先脚手架，将重复错误转化为仓库级指令、检查、记忆与评估，强调安全隔离与失败诊断。",
+        "tech_highlights": [
+          "以提示优先方式把代理重复错误沉淀为持久化仓库指令与检查",
+          "按功能、模式、工作流、边界、超时和隐藏访问等类型细分失败诊断",
+          "通过隔离代理任务边界，避免敏感文件、凭据和生成物进入常规流程",
+          "将观察到的错误转化为指令、检查、失败记录、决策记忆和基准任务，形成改进闭环"
+        ],
+        "relevance_score": 6,
+        "reason": "项目聚焦 AI 编码代理的工程化治理，思路对开发团队有参考价值；但当前信息以理念和产品效果描述为主，缺少可核实的实现细节、成熟度与采用证据，短期直接帮助有限。",
+        "suggested_tags": [
+          "ai-agents",
+          "coding-agents",
+          "prompt-engineering",
+          "developer-tools",
+          "harness-engineering"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "source": "github",
+      "source_index": 7,
+      "alignment_valid": true,
+      "weighted_total": 5.9,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/RNetworks2019/fine-tuning-playground",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 5,
+        "relevance": 7,
+        "originality": 4,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "仅提及 LoRA、prefix tuning、Trainer 等名词，无具体配置、数据或结果"
+        },
+        {
+          "field": "originality",
+          "note": "证据未体现区别于常见微调教程的独特创新"
+        },
+        {
+          "field": "formatting",
+          "note": "输入 tags 为空；受众 student 缺乏证据支持"
+        }
+      ],
+      "overall_comment": "摘要基本准确，但 README 摘录宣传性较强，缺少代码规模、实验结果等可核实细节，同类教程资源较多。",
+      "raw": {
+        "name": "RNetworks2019/fine-tuning-playground",
+        "url": "https://github.com/RNetworks2019/fine-tuning-playground",
+        "summary": "Mastering LLM Fine-Tuning in 2026: A Practical Guide from Hugging Face Basics to Production",
+        "stars": 55,
+        "language": "HTML",
+        "topics": [
+          "accelerate",
+          "ai",
+          "datasets",
+          "evaluate",
+          "fine-tuning",
+          "huggingface",
+          "jupyter-notebook",
+          "nlp",
+          "python",
+          "tqdm",
+          "trainer",
+          "transformers"
+        ],
+        "readme_excerpt": "🧠 FinetuneForge — The Artisanal Playground for Model Fine-Tuning\nWhere raw pretrained weights meet your domain’s unique soul.\nWelcome to FinetuneForge , a meticulously curated repository that transforms the often-daunting journey of fine-tuning Hugging Face Transformers into a seamless, almost meditative craft. While many repos merely scratch the surface, this project is an expedition — from the abstract high-level API calls down to the granular mechanics of gradient flow, tokenizer quirks, and learning-rate scheduling. Here, we don’t just fine-tune; we sculpt.\n🌟 Why Another Fine-Tuning Repository?\nThe open-source landscape is crowded with quick-start guides that promise results with three lines of code. But the moment your dataset deviates from the tutorial’s toy example, the magic fades. FinetuneForge was born from the frustration of hitting those invisible walls — the undocumented edge cases, the silent performance cliffs, the subtle differences between Trainer and a custom training loop.\nThis is a living laboratory . Think of it as a master chef’s kitchen, not a fast-food drive-through. We provide the ingredients (scripts, notebooks, configs), the techniques (LoRA, prefix tunin"
+      },
+      "analysis": {
+        "summary": "一个面向 Hugging Face Transformers 的 LLM 微调实践仓库，包含脚本、Notebook 与配置，覆盖 Trainer、自定义训练循环、LoRA 等主题，偏教学与实验性质。",
+        "tech_highlights": [
+          "基于 transformers、datasets、accelerate、evaluate 的微调示例与配置",
+          "对比 Trainer 与自定义训练循环，涉及 LoRA、prefix tuning 等技术",
+          "以 Notebook 和脚本形式组织，便于动手实验"
+        ],
+        "relevance_score": 5,
+        "reason": "主题实用且覆盖常见微调工具链，但 README 摘录以宣传性描述为主，缺少可核实的代码规模、实验结果或独特创新；同类教程资源较多，短期直接价值有限，值得了解。",
+        "suggested_tags": [
+          "llm-fine-tuning",
+          "huggingface",
+          "transformers",
+          "lora",
+          "tutorial"
+        ],
+        "audience": [
+          "developer",
+          "researcher",
+          "student"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "source": "github",
+      "source_index": 8,
+      "alignment_valid": true,
+      "weighted_total": 5.25,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/natnew/Awesome-Prompt-Engineering",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 3,
+        "relevance": 7,
+        "originality": 3,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "证据仅为资源索引描述，无具体技术内容或代码"
+        },
+        {
+          "field": "originality",
+          "note": "awesome-list 形式常见，证据未显示独特贡献"
+        },
+        {
+          "field": "formatting",
+          "note": "输入 tags 为空；受众 researcher 支持较弱"
+        }
+      ],
+      "overall_comment": "摘要准确说明其为资源合集，但属于 awesome-list，无技术实现细节，原创性有限。",
+      "raw": {
+        "name": "natnew/Awesome-Prompt-Engineering",
+        "url": "https://github.com/natnew/Awesome-Prompt-Engineering",
+        "summary": "Awesome-Prompt-Engineering - This repository includes resources for prompt engineering. 🌟 Star if you like it!",
+        "stars": 117,
+        "language": "Python",
+        "topics": [
+          "ai",
+          "ai-agents",
+          "awesome-list",
+          "first-time-contributors",
+          "prompt-engineering"
+        ],
+        "readme_excerpt": "Awesome-Prompt-Engineering\nExplore the , updated from its original 2023 version to reflect how the field has evolved to the present day.\nPrompt engineering is the foundational practice of crafting effective instructions to guide AI models toward accurate, useful, and reliable outputs. As AI systems have evolved, prompt engineering has expanded into context engineering —the broader discipline of architecting the full information environment that shapes model behaviour, including system prompts, conversation history, retrieved knowledge, tool definitions, and memory.\nWhether you're writing your first prompt or orchestrating complex multi-agent systems, understanding how to communicate effectively with AI models remains essential. This repository provides resources spanning fundamental prompting techniques through to advanced context engineering strategies for production AI applications.\nEffective prompt and context engineering requires understanding natural language processing, model capabilities, and user needs. As AI becomes increasingly integrated into scientific discovery, agentic systems, and enterprise applications, these skills are critical for developers, researchers, and AI"
+      },
+      "analysis": {
+        "summary": "一个提示工程资源合集仓库，收录从基础提示技巧到上下文工程、多智能体系统的学习资料，面向开发者与研究者。",
+        "tech_highlights": [
+          "覆盖提示工程到上下文工程的资源索引",
+          "包含多智能体系统与生产级 AI 应用相关材料",
+          "标注 first-time-contributors，便于社区参与"
+        ],
+        "relevance_score": 5,
+        "reason": "属于 awesome-list 类资源汇总，对入门和查阅资料有一定参考价值，但不含可运行代码或技术实现，短期直接帮助有限。",
+        "suggested_tags": [
+          "prompt-engineering",
+          "awesome-list",
+          "context-engineering",
+          "ai-agents",
+          "llm"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "source": "github",
+      "source_index": 9,
+      "alignment_valid": true,
+      "weighted_total": 6.85,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/plabayo/venndb",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 7,
+        "relevance": 5,
+        "originality": 7,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "relevance",
+          "note": "证据未提及 AI/LLM/Agent 应用，仅作为通用内存数据库"
+        },
+        {
+          "field": "technical_depth",
+          "note": "性能优势仅引用 README 声称，未给出基准数据"
+        },
+        {
+          "field": "formatting",
+          "note": "输入 tags 为空；受众 researcher 支持较弱"
+        }
+      ],
+      "overall_comment": "摘要准确描述位标志列内存数据库的特定用途，技术细节较清晰，但与 AI/LLM/Agent 关联较弱。",
+      "raw": {
+        "name": "plabayo/venndb",
+        "url": "https://github.com/plabayo/venndb",
+        "summary": "in memory Rust database to query your data like a Venn diagram",
+        "stars": 201,
+        "language": "Rust",
+        "topics": [
+          "bitset",
+          "bitvec",
+          "database",
+          "db",
+          "memory",
+          "rust",
+          "sets",
+          "vector",
+          "venn-diagram"
+        ],
+        "readme_excerpt": "VennDB\nAn append-only in-memory database in Rust for rows queried using bit (flag) columns.\nThis database is designed for a very specific use case where you have mostly static data that you typically load at startup and have to query constantly using very simple filters. Datasets\nlike these can be large and should be both fast and compact.\nFor the limited usecases where venndb can be applied to,\nit has next to no dependencies and is faster then traditional choices,\nsuch as a naive implementation or a more heavy lifted dependency such as Sqlite .\nSee the benchmarks for more information on this topic.\nThis project was developed originally in function of rama ,\nwhere you can see it being used for example to provide an in-memory (upstream) proxy database.\nDo let us know in case you use it as well in your project, such that we can assemble a showcase list.\n[![Crates.io][crates-badge]][crates-url]\n[![Docs.rs][docs-badge]][docs-url]\n[![MIT License][license-mit-badge]][license-mit-url]\n[![Apache 2.0 License][license-apache-badge]][license-apache-url]\n[![rust version][rust-version-badge]][rust-version-url]\n[![Build Status][actions-badge]][actions-url]\n[![Discord][discord-badge]][discord-url"
+      },
+      "analysis": {
+        "summary": "VennDB 是 Rust 编写的追加式内存数据库，用位标志列对静态数据做类似维恩图的快速简单过滤查询，依赖极少。",
+        "tech_highlights": [
+          "基于 bitset/bitvec 的位标志列查询，适合静态数据的高频简单过滤",
+          "追加式（append-only）内存数据库设计，面向启动时加载、持续查询的场景",
+          "依赖极少，README 声称在适用场景下比朴素实现或 SQLite 更快（需参考其基准测试）",
+          "最初为 rama 项目开发，用于内存上游代理数据库"
+        ],
+        "relevance_score": 7,
+        "reason": "针对特定场景（静态大数据集+简单位过滤）提供轻量高性能方案，对 Rust 开发者有直接参考价值，但适用范围较窄，非通用数据库。",
+        "suggested_tags": [
+          "rust",
+          "in-memory-database",
+          "bitset",
+          "query-engine",
+          "performance"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.3,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/amikos-tech/chroma-go",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 5,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要称“支持 v1.x 服务端”，但 README 同时说明 v0.3+ 已移除 V1 API，表述易与 API 版本混淆，建议明确为“兼容 Chroma v1.x 服务端、使用 v2 API”。"
+            }
+          ],
+          "overall_comment": "摘要准确，技术细节有 README 支持（v1.x 兼容、CI 测试至 1.5.5、V1 API 移除、持久化客户端 shim 缓存），但属常规客户端封装，原创性有限。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 8.2,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/UCSC-REAL/TokenCleaning",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 8,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要未提及“固定参考模型单次清洗”与“自演化参考模型迭代清洗”两种流程，可补充以更完整。"
+            },
+            {
+              "field": "evidence",
+              "note": "README 摘录未展示实验指标或效果对比，实际收益需自行验证。"
+            }
+          ],
+          "overall_comment": "ICML 2025 官方实现，token 级影响度度量与阈值分离、固定/自演化两种清洗流程均有 README 支持，方法有特色；但摘录未含实验数据与性能结果。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 3.6,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/Sasha-xdd/llm-jailbreak-hub",
+          "scores": {
+            "summary_quality": 5,
+            "technical_depth": 2,
+            "relevance": 4,
+            "originality": 3,
+            "formatting": 4
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "“声称”措辞恰当，但未指出缺乏可核实的技术实现与评测方法。"
+            },
+            {
+              "field": "evidence",
+              "note": "README 含加密货币捐赠地址与 Windows 下载要求，缺乏代码/方法细节，存在可信度风险。"
+            },
+            {
+              "field": "formatting",
+              "note": "受众标注为 researcher/security-tester，但证据不足以支持其研究用途。"
+            }
+          ],
+          "overall_comment": "仅 README 声称提供越狱提示词集合与响应对比，仓库语言为 HTML，无评测方法、代码质量或安全研究价值证据，且含加密货币捐赠地址，可信度低。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 7.85,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/AlayaDB-AI/AlayaLite",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "可补充 LASER 的 v1 限制（仅 Linux x86_64、float32、维度≥128、仅 L2），便于读者评估适用性。"
+            }
+          ],
+          "overall_comment": "摘要准确覆盖内存图+RaBitQ 与 LASER 磁盘量化图两条索引路径及 Python SDK；C++20 协程、混合检索等细节有 README 支持，但 LASER 限制较多且项目较新。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 3.45,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/TTheuPP/NLP-LLM-Orchestrator-FineTuner",
+          "scores": {
+            "summary_quality": 5,
+            "technical_depth": 2,
+            "relevance": 4,
+            "originality": 2,
+            "formatting": 4
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要已指出缺乏可核实细节，但“可视化工作流”等表述仍源自宣传文案，宜标注为未验证宣称。"
+            },
+            {
+              "field": "evidence",
+              "note": "无任何技术实现、依赖或基准证据，仓库语言 HTML 与“微调工具”定位不符。"
+            },
+            {
+              "field": "formatting",
+              "note": "受众标注 developer 缺乏证据支持。"
+            }
+          ],
+          "overall_comment": "README 几乎全为营销式表述，仓库语言为 HTML，无架构、代码或基准数据可核实，无法判断实际功能与质量。"
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": 6.95,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/harnessworks/harness-starter-kit",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 5,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "README 摘录仅描述产品效果，未提供具体实现机制、代码结构或评估数据"
+            },
+            {
+              "field": "formatting",
+              "note": "输入 tags 为空，建议标签未写入；受众标注为 developer/researcher 但证据未明确支持 researcher"
+            }
+          ],
+          "overall_comment": "摘要准确概括了提示优先脚手架与失败诊断理念，但证据以产品效果描述为主，缺少可核实的实现细节与成熟度信息。"
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": 7.45,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/samyama-ai/samyama-graph",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "99.9% TCK 与 LDBC 结果来自自述，缺少基准测试方法与环境说明"
+            },
+            {
+              "field": "formatting",
+              "note": "输入 tags 为空；受众 researcher 的支持证据较弱"
+            }
+          ],
+          "overall_comment": "摘要准确反映图-向量一体化定位与关键指标，技术细节较具体，但性能与兼容性数据均为项目自述，需独立验证。"
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": 5.9,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/RNetworks2019/fine-tuning-playground",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 5,
+            "relevance": 7,
+            "originality": 4,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "仅提及 LoRA、prefix tuning、Trainer 等名词，无具体配置、数据或结果"
+            },
+            {
+              "field": "originality",
+              "note": "证据未体现区别于常见微调教程的独特创新"
+            },
+            {
+              "field": "formatting",
+              "note": "输入 tags 为空；受众 student 缺乏证据支持"
+            }
+          ],
+          "overall_comment": "摘要基本准确，但 README 摘录宣传性较强，缺少代码规模、实验结果等可核实细节，同类教程资源较多。"
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": 5.25,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/natnew/Awesome-Prompt-Engineering",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 3,
+            "relevance": 7,
+            "originality": 3,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据仅为资源索引描述，无具体技术内容或代码"
+            },
+            {
+              "field": "originality",
+              "note": "awesome-list 形式常见，证据未显示独特贡献"
+            },
+            {
+              "field": "formatting",
+              "note": "输入 tags 为空；受众 researcher 支持较弱"
+            }
+          ],
+          "overall_comment": "摘要准确说明其为资源合集，但属于 awesome-list，无技术实现细节，原创性有限。"
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": 6.85,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/plabayo/venndb",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 5,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "relevance",
+              "note": "证据未提及 AI/LLM/Agent 应用，仅作为通用内存数据库"
+            },
+            {
+              "field": "technical_depth",
+              "note": "性能优势仅引用 README 声称，未给出基准数据"
+            },
+            {
+              "field": "formatting",
+              "note": "输入 tags 为空；受众 researcher 支持较弱"
+            }
+          ],
+          "overall_comment": "摘要准确描述位标志列内存数据库的特定用途，技术细节较清晰，但与 AI/LLM/Agent 关联较弱。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 10,
+        "total_count": 10,
+        "passed_count": 4
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-10-18.json",
+    "knowledge/articles/2026-10-18-github-trending-amikos-tech-chroma-go.json",
+    "knowledge/articles/2026-10-18-github-trending-ucsc-real-tokencleaning.json",
+    "knowledge/articles/2026-10-18-github-trending-alayadb-ai-alayalite.json",
+    "knowledge/articles/2026-10-18-github-trending-samyama-ai-samyama-graph.json",
+    "knowledge/metrics/cost-2026-10-18.json"
+  ],
+  "flagged_at": "2026-12-29T01:12:21Z",
+  "iteration": 1,
+  "analyses_count": 6,
+  "analyses": [
+    {
+      "summary": "一个 HTML 项目，声称提供越狱提示词集合，用于探测提示注入、角色框架与社会工程，并对比模型响应。",
+      "tech_highlights": [
+        "按技术类别组织提示词，支持对比不同测试用例的模型响应",
+        "README 声称提示词来自 Reddit、Discord 与维护者贡献",
+        "README 列出 Windows 10/11 (x64) 与联网下载要求"
+      ],
+      "relevance_score": 3,
+      "reason": "项目定位为越狱提示词集合，README 信息有限且包含加密货币捐赠地址；未提供可核实的评测方法、代码质量或安全研究价值证据，对开发/研究直接帮助有限。",
+      "suggested_tags": [
+        "prompt-injection",
+        "ai-safety",
+        "jailbreak",
+        "llm"
+      ],
+      "audience": [
+        "researcher",
+        "security-tester"
+      ]
+    },
+    {
+      "summary": "名为 Semantic Forge 的 LLM 微调工具，宣称提供可视化工作流与领域模型适配，但仓库语言为 HTML，README 以营销式描述为主，缺乏可核实的技术细节。",
+      "tech_highlights": [
+        "宣称提供可视化微调工作流",
+        "面向法律、医疗、金融等领域适配场景",
+        "README 强调降低微调门槛"
+      ],
+      "relevance_score": 2,
+      "reason": "仓库语言为 HTML，README 摘录几乎全为宣传性表述，未提供可核实的架构、代码或基准数据，无法判断其实际功能与质量，短期参考价值有限。",
+      "suggested_tags": [
+        "llm",
+        "fine-tuning",
+        "nlp",
+        "unverified"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "面向 AI 编码代理的提示优先脚手架，将重复错误转化为仓库级指令、检查、记忆与评估，强调安全隔离与失败诊断。",
+      "tech_highlights": [
+        "以提示优先方式把代理重复错误沉淀为持久化仓库指令与检查",
+        "按功能、模式、工作流、边界、超时和隐藏访问等类型细分失败诊断",
+        "通过隔离代理任务边界，避免敏感文件、凭据和生成物进入常规流程",
+        "将观察到的错误转化为指令、检查、失败记录、决策记忆和基准任务，形成改进闭环"
+      ],
+      "relevance_score": 6,
+      "reason": "项目聚焦 AI 编码代理的工程化治理，思路对开发团队有参考价值；但当前信息以理念和产品效果描述为主，缺少可核实的实现细节、成熟度与采用证据，短期直接帮助有限。",
+      "suggested_tags": [
+        "ai-agents",
+        "coding-agents",
+        "prompt-engineering",
+        "developer-tools",
+        "harness-engineering"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "一个面向 Hugging Face Transformers 的 LLM 微调实践仓库，包含脚本、Notebook 与配置，覆盖 Trainer、自定义训练循环、LoRA 等主题，偏教学与实验性质。",
+      "tech_highlights": [
+        "基于 transformers、datasets、accelerate、evaluate 的微调示例与配置",
+        "对比 Trainer 与自定义训练循环，涉及 LoRA、prefix tuning 等技术",
+        "以 Notebook 和脚本形式组织，便于动手实验"
+      ],
+      "relevance_score": 5,
+      "reason": "主题实用且覆盖常见微调工具链，但 README 摘录以宣传性描述为主，缺少可核实的代码规模、实验结果或独特创新；同类教程资源较多，短期直接价值有限，值得了解。",
+      "suggested_tags": [
+        "llm-fine-tuning",
+        "huggingface",
+        "transformers",
+        "lora",
+        "tutorial"
+      ],
+      "audience": [
+        "developer",
+        "researcher",
+        "student"
+      ]
+    },
+    {
+      "summary": "一个提示工程资源合集仓库，收录从基础提示技巧到上下文工程、多智能体系统的学习资料，面向开发者与研究者。",
+      "tech_highlights": [
+        "覆盖提示工程到上下文工程的资源索引",
+        "包含多智能体系统与生产级 AI 应用相关材料",
+        "标注 first-time-contributors，便于社区参与"
+      ],
+      "relevance_score": 5,
+      "reason": "属于 awesome-list 类资源汇总，对入门和查阅资料有一定参考价值，但不含可运行代码或技术实现，短期直接帮助有限。",
+      "suggested_tags": [
+        "prompt-engineering",
+        "awesome-list",
+        "context-engineering",
+        "ai-agents",
+        "llm"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "VennDB 是 Rust 编写的追加式内存数据库，用位标志列对静态数据做类似维恩图的快速简单过滤查询，依赖极少。",
+      "tech_highlights": [
+        "基于 bitset/bitvec 的位标志列查询，适合静态数据的高频简单过滤",
+        "追加式（append-only）内存数据库设计，面向启动时加载、持续查询的场景",
+        "依赖极少，README 声称在适用场景下比朴素实现或 SQLite 更快（需参考其基准测试）",
+        "最初为 rama 项目开发，用于内存上游代理数据库"
+      ],
+      "relevance_score": 7,
+      "reason": "针对特定场景（静态大数据集+简单位过滤）提供轻量高性能方案，对 Rust 开发者有直接参考价值，但适用范围较窄，非通用数据库。",
+      "suggested_tags": [
+        "rust",
+        "in-memory-database",
+        "bitset",
+        "query-engine",
+        "performance"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.3,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/amikos-tech/chroma-go",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 5,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要称“支持 v1.x 服务端”，但 README 同时说明 v0.3+ 已移除 V1 API，表述易与 API 版本混淆，建议明确为“兼容 Chroma v1.x 服务端、使用 v2 API”。"
+          }
+        ],
+        "overall_comment": "摘要准确，技术细节有 README 支持（v1.x 兼容、CI 测试至 1.5.5、V1 API 移除、持久化客户端 shim 缓存），但属常规客户端封装，原创性有限。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 8.2,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/UCSC-REAL/TokenCleaning",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 8,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要未提及“固定参考模型单次清洗”与“自演化参考模型迭代清洗”两种流程，可补充以更完整。"
+          },
+          {
+            "field": "evidence",
+            "note": "README 摘录未展示实验指标或效果对比，实际收益需自行验证。"
+          }
+        ],
+        "overall_comment": "ICML 2025 官方实现，token 级影响度度量与阈值分离、固定/自演化两种清洗流程均有 README 支持，方法有特色；但摘录未含实验数据与性能结果。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 3.6,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/Sasha-xdd/llm-jailbreak-hub",
+        "scores": {
+          "summary_quality": 5,
+          "technical_depth": 2,
+          "relevance": 4,
+          "originality": 3,
+          "formatting": 4
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "“声称”措辞恰当，但未指出缺乏可核实的技术实现与评测方法。"
+          },
+          {
+            "field": "evidence",
+            "note": "README 含加密货币捐赠地址与 Windows 下载要求，缺乏代码/方法细节，存在可信度风险。"
+          },
+          {
+            "field": "formatting",
+            "note": "受众标注为 researcher/security-tester，但证据不足以支持其研究用途。"
+          }
+        ],
+        "overall_comment": "仅 README 声称提供越狱提示词集合与响应对比，仓库语言为 HTML，无评测方法、代码质量或安全研究价值证据，且含加密货币捐赠地址，可信度低。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 7.85,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/AlayaDB-AI/AlayaLite",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "可补充 LASER 的 v1 限制（仅 Linux x86_64、float32、维度≥128、仅 L2），便于读者评估适用性。"
+          }
+        ],
+        "overall_comment": "摘要准确覆盖内存图+RaBitQ 与 LASER 磁盘量化图两条索引路径及 Python SDK；C++20 协程、混合检索等细节有 README 支持，但 LASER 限制较多且项目较新。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 3.45,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/TTheuPP/NLP-LLM-Orchestrator-FineTuner",
+        "scores": {
+          "summary_quality": 5,
+          "technical_depth": 2,
+          "relevance": 4,
+          "originality": 2,
+          "formatting": 4
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要已指出缺乏可核实细节，但“可视化工作流”等表述仍源自宣传文案，宜标注为未验证宣称。"
+          },
+          {
+            "field": "evidence",
+            "note": "无任何技术实现、依赖或基准证据，仓库语言 HTML 与“微调工具”定位不符。"
+          },
+          {
+            "field": "formatting",
+            "note": "受众标注 developer 缺乏证据支持。"
+          }
+        ],
+        "overall_comment": "README 几乎全为营销式表述，仓库语言为 HTML，无架构、代码或基准数据可核实，无法判断实际功能与质量。"
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": 6.95,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/harnessworks/harness-starter-kit",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 5,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "README 摘录仅描述产品效果，未提供具体实现机制、代码结构或评估数据"
+          },
+          {
+            "field": "formatting",
+            "note": "输入 tags 为空，建议标签未写入；受众标注为 developer/researcher 但证据未明确支持 researcher"
+          }
+        ],
+        "overall_comment": "摘要准确概括了提示优先脚手架与失败诊断理念，但证据以产品效果描述为主，缺少可核实的实现细节与成熟度信息。"
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": 7.45,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/samyama-ai/samyama-graph",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "99.9% TCK 与 LDBC 结果来自自述，缺少基准测试方法与环境说明"
+          },
+          {
+            "field": "formatting",
+            "note": "输入 tags 为空；受众 researcher 的支持证据较弱"
+          }
+        ],
+        "overall_comment": "摘要准确反映图-向量一体化定位与关键指标，技术细节较具体，但性能与兼容性数据均为项目自述，需独立验证。"
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": 5.9,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/RNetworks2019/fine-tuning-playground",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 5,
+          "relevance": 7,
+          "originality": 4,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "仅提及 LoRA、prefix tuning、Trainer 等名词，无具体配置、数据或结果"
+          },
+          {
+            "field": "originality",
+            "note": "证据未体现区别于常见微调教程的独特创新"
+          },
+          {
+            "field": "formatting",
+            "note": "输入 tags 为空；受众 student 缺乏证据支持"
+          }
+        ],
+        "overall_comment": "摘要基本准确，但 README 摘录宣传性较强，缺少代码规模、实验结果等可核实细节，同类教程资源较多。"
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": 5.25,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/natnew/Awesome-Prompt-Engineering",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 3,
+          "relevance": 7,
+          "originality": 3,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据仅为资源索引描述，无具体技术内容或代码"
+          },
+          {
+            "field": "originality",
+            "note": "awesome-list 形式常见，证据未显示独特贡献"
+          },
+          {
+            "field": "formatting",
+            "note": "输入 tags 为空；受众 researcher 支持较弱"
+          }
+        ],
+        "overall_comment": "摘要准确说明其为资源合集，但属于 awesome-list，无技术实现细节，原创性有限。"
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": 6.85,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/plabayo/venndb",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 5,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "relevance",
+            "note": "证据未提及 AI/LLM/Agent 应用，仅作为通用内存数据库"
+          },
+          {
+            "field": "technical_depth",
+            "note": "性能优势仅引用 README 声称，未给出基准数据"
+          },
+          {
+            "field": "formatting",
+            "note": "输入 tags 为空；受众 researcher 支持较弱"
+          }
+        ],
+        "overall_comment": "摘要准确描述位标志列内存数据库的特定用途，技术细节较清晰，但与 AI/LLM/Agent 关联较弱。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 10,
+      "total_count": 10,
+      "passed_count": 4
+    }
+  },
+  "errors": []
+}

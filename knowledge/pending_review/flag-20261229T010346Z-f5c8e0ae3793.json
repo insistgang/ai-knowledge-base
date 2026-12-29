@@ -1,0 +1,528 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-09-20T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": 6.25,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/duckmartians/G-Labs-Studio",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 5,
+        "relevance": 6,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "README 摘录主要是下载与平台列表，未展示 MCP 服务器或工作流的具体实现细节。"
+        },
+        {
+          "field": "relevance",
+          "note": "核心是内容生成工具，AI Agent 相关性主要体现在 MCP/REST 集成，非代理本身。"
+        }
+      ],
+      "overall_comment": "摘要覆盖了多平台批量生成与 MCP/REST 集成，但证据多为下载说明，缺乏实现细节，依赖第三方账号与未公开接口，可验证性有限。",
+      "raw": {
+        "name": "duckmartians/G-Labs-Studio",
+        "url": "https://github.com/duckmartians/G-Labs-Studio",
+        "summary": "Desktop app for batch AI image & video generation with your own accounts - Google Flow (Veo 3.1, Omni Flash, Nano Banana), Google Vids, Google Pics, GPT Image, Meta Vibes, Meta Muse, Dreamina and Grok. Queue, parallel runs, workflows, video tools, MCP server for AI agents (Claude Code, Codex, Cursor) and REST API.",
+        "stars": 209,
+        "language": "unknown",
+        "topics": [
+          "ai-agent",
+          "automation",
+          "claude-code",
+          "codex",
+          "dreamina",
+          "dreamina-api",
+          "google-flow",
+          "google-pics",
+          "google-vids",
+          "mcp",
+          "mcp-server",
+          "muse",
+          "muse-api",
+          "nano-banana",
+          "nano-banana-api",
+          "omni-flash",
+          "rest-api",
+          "veo-api",
+          "vibes-ai",
+          "webhook-api"
+        ],
+        "readme_excerpt": "G-Labs Studio: Every AI platform and creative tool in one app\nGoogle Flow, Vids, Pics, GPT Image, Meta Vibes, Meta Muse, Grok, Dreamina and a full toolkit: Flow Agent, characters, workflows, video editing, logo removal, upscaling. One app, one plan, running in bulk on your own accounts.\nEnglish ·\nTiếng Việt ·\n简体中文 ·\nEspañol ·\nPortuguês ·\nРусский ·\nहिन्दी ·\nবাংলা ·\nไทย ·\nTürkçe ·\nاردو ·\nالعربية ·\nDeutsch ·\nBahasa Indonesia ·\n한국어 ·\nУкраїнська\nBatch AI image and video app for 8 platforms (Google Flow, Vids, Pics, GPT Image, Meta Vibes, Meta Muse, Grok, Dreamina) plus 19 tools: Flow Agent, workflows, video editing, logo removal, MCP &amp; REST API for AI agents.\nFull guide, screenshots and videos: duckspace.net/en/g-labs-studio\nGet started\nDownload\nDownload the latest build from duckspace.net , then choose the file that matches your machine:\nYour machine Download Notes\n🪟 Windows 10/11 (64-bit) Windows · Microsoft Store For any Windows PC\n🍎 Mac with Apple chip (M1/M2/M3/M4) macOS ARM Macs from late 2020 onward\n🍎 Mac with Intel chip macOS Intel Older Macs (before 2020)\nNot sure which chip your Mac has? Click the menu (top-left) → About This Mac :\nA Chip line reading \"Apple M1 / M2 / M3…\""
+      },
+      "analysis": {
+        "summary": "G-Labs Studio 是一款桌面应用，支持在自有账号上批量生成 AI 图像和视频，覆盖 Google Flow、Vids、Pics、GPT Image、Meta Vibes、Muse、Grok、Dreamina 等平台，并提供队列、并行运行、工作流、视频工具、MCP 服务器和 REST API。",
+        "tech_highlights": [
+          "聚合 8 个 AI 图像/视频平台，支持批量与并行生成",
+          "提供 MCP 服务器，可接入 Claude Code、Codex、Cursor 等 AI 代理",
+          "内置工作流、视频编辑、去 Logo、放大等 19 项工具",
+          "提供 REST API 与 Webhook，便于自动化集成"
+        ],
+        "relevance_score": 6,
+        "reason": "项目面向多平台 AI 内容批量生产，MCP/REST 集成对自动化工作流有一定价值；但仓库语言未知、未提供源码细节，且依赖第三方平台账号与未公开接口，长期可用性和可验证性存疑，因此评为值得了解但短期价值有限。",
+        "suggested_tags": [
+          "ai-video-generation",
+          "batch-automation",
+          "mcp-server",
+          "desktop-app",
+          "rest-api"
+        ],
+        "audience": [
+          "developer",
+          "content-creator"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": 6.85,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/OpenByteInc/QuantDinger",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 7,
+        "originality": 6,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "README 摘录多为赞助商与快速安装内容，未展示回测、风控或 MCP 的实现细节。"
+        },
+        {
+          "field": "summary",
+          "note": "“最完整”等表述来自项目自述，证据不足以验证。"
+        }
+      ],
+      "overall_comment": "摘要完整列出量化交易全链路功能，AI Agent/MCP 集成相关；但证据以赞助商和安装说明为主，核心实现与生产验证缺乏支撑。",
+      "raw": {
+        "name": "OpenByteInc/QuantDinger",
+        "url": "https://github.com/OpenByteInc/QuantDinger",
+        "summary": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-asset execution, risk controls, monitoring, MCP, and multi-tenant SaaS in one auditable stack.",
+        "stars": 14730,
+        "language": "Python",
+        "topics": [
+          "agentic-ai",
+          "ai-agents",
+          "backtesting",
+          "crypto",
+          "finance",
+          "fintech",
+          "investment",
+          "llm",
+          "market-data",
+          "mcp",
+          "mcp-server",
+          "multi-agent",
+          "portfolio-management",
+          "python",
+          "quant",
+          "quantitative-finance",
+          "risk-management",
+          "self-hosted",
+          "stock-market",
+          "technical-analysis"
+        ],
+        "readme_excerpt": "English ·\n简体中文 ·\n繁體中文 ·\n日本語 ·\n한국어 ·\nDeutsch ·\nFrançais ·\nРусский ·\nالعربية ·\nไทย ·\nTiếng Việt\n<a href=\"\nAI-Powered Quant Trading OS · Open Byte Inc.\nResearch with AI → Build in Python → Backtest → Paper trade → Go live\n&nbsp;·&nbsp; Watch the demo &nbsp;·&nbsp; Quick install\n<a href=\"\n&nbsp;·&nbsp; &nbsp;·&nbsp;\nSponsors\n<a href=\"\n<source media=\"(prefers-color-scheme: dark)\" srcset=\"\nAtlas Cloud\nAI inference sponsor\n<a href=\"\n<source media=\"(prefers-color-scheme: dark)\" srcset=\"\nAmazon Web Services\nCloud infrastructure sponsor\n<a href=\"\nOpenAI\nOpen-source development tooling sponsor\n&nbsp;&nbsp;\nNVIDIA Inception\nSign up through an exchange referral link for up to 20% back on trading fees\n<a href=\" ·\n<a href=\" ·\n<a href=\" ·\n<a href=\" ·\n<a href=\" ·\n<a href=\"\nEach exchange sets its own rates and eligibility rules. QuantDinger may earn a referral commission.\nQuick start · Overview · Product tour · AI agents, MCP and CLI · Documentation · Community and support · Architecture\nQuick start\nWindows and macOS · Desktop launcher · Troubleshooting\n1. Install Docker Desktop · Windows · macOS\n2. Download launcher ZIP · SHA-256\n3. Extract the entire folder, then double-click the file for your sys"
+      },
+      "analysis": {
+        "summary": "QuantDinger 是自托管开源量化交易操作系统，集成 AI 研究、Python 策略、因子发现、回测优化、模拟/实盘多资产执行、风控、监控、MCP 与多租户 SaaS。",
+        "tech_highlights": [
+          "覆盖研究到实盘的全链路量化交易栈，支持多资产与模拟/实盘执行",
+          "内置 AI Agent、MCP 服务与 CLI，便于自动化研究与策略开发",
+          "包含因子发现、回测优化、风控监控及多租户 SaaS 能力",
+          "自托管、可审计架构，提供 Docker 桌面启动器与多语言文档"
+        ],
+        "relevance_score": 7,
+        "reason": "项目功能完整且面向量化开发与 AI Agent 集成，对开发者和研究者有直接参考价值；但 README 摘录未展示核心实现细节、性能或生产验证，实际质量与成熟度仍需进一步核实。",
+        "suggested_tags": [
+          "quantitative-finance",
+          "agentic-ai",
+          "backtesting",
+          "mcp",
+          "self-hosted",
+          "python"
+        ],
+        "audience": [
+          "developer",
+          "researcher",
+          "quant-trader"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 8.45,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/microsoft/Hybrid-Computer-Use",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 8,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及项目语言为 Go 及 125 stars 等元信息，但非必需。"
+            }
+          ],
+          "overall_comment": "摘要准确概括了 MCP 服务器与三通道接口，技术细节有 README 支撑，与计算机使用代理高度相关，跨平台无障碍树方案有特色。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 6.25,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/duckmartians/G-Labs-Studio",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 5,
+            "relevance": 6,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "README 摘录主要是下载与平台列表，未展示 MCP 服务器或工作流的具体实现细节。"
+            },
+            {
+              "field": "relevance",
+              "note": "核心是内容生成工具，AI Agent 相关性主要体现在 MCP/REST 集成，非代理本身。"
+            }
+          ],
+          "overall_comment": "摘要覆盖了多平台批量生成与 MCP/REST 集成，但证据多为下载说明，缺乏实现细节，依赖第三方账号与未公开接口，可验证性有限。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 7.2,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/cosai-oasis/project-codeguard",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "README 摘录仅列出风险类别，未说明规则集规模、格式或与代理的具体集成机制。"
+            }
+          ],
+          "overall_comment": "摘要准确，聚焦 AI 生成代码的安全规则，与编码代理治理直接相关，CoSAI 背景增加可信度；但证据未展示规则数量与集成方式。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 6.85,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/OpenByteInc/QuantDinger",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "README 摘录多为赞助商与快速安装内容，未展示回测、风控或 MCP 的实现细节。"
+            },
+            {
+              "field": "summary",
+              "note": "“最完整”等表述来自项目自述，证据不足以验证。"
+            }
+          ],
+          "overall_comment": "摘要完整列出量化交易全链路功能，AI Agent/MCP 集成相关；但证据以赞助商和安装说明为主，核心实现与生产验证缺乏支撑。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.45,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/shreyvaughn/osmodive",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据未说明语音识别管线、动作执行或错误处理的具体实现。"
+            },
+            {
+              "field": "summary",
+              "note": "未提及项目处于早期版本且可能出错的风险，摘要可更完整。"
+            }
+          ],
+          "overall_comment": "摘要准确描述语音控制桌面代理及多模型后端，Accessibility 优先、按需视觉的架构有参考价值；项目自述为早期版本，成熟度有限。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 5,
+        "total_count": 5,
+        "passed_count": 3
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-09-20.json",
+    "knowledge/articles/2026-09-20-github-trending-microsoft-hybrid-computer-use.json",
+    "knowledge/articles/2026-09-20-github-trending-cosai-oasis-project-codeguard.json",
+    "knowledge/articles/2026-09-20-github-trending-shreyvaughn-osmodive.json",
+    "knowledge/metrics/cost-2026-09-20.json"
+  ],
+  "flagged_at": "2026-12-29T01:03:46Z",
+  "iteration": 1,
+  "analyses_count": 2,
+  "analyses": [
+    {
+      "summary": "G-Labs Studio 是一款桌面应用，支持在自有账号上批量生成 AI 图像和视频，覆盖 Google Flow、Vids、Pics、GPT Image、Meta Vibes、Muse、Grok、Dreamina 等平台，并提供队列、并行运行、工作流、视频工具、MCP 服务器和 REST API。",
+      "tech_highlights": [
+        "聚合 8 个 AI 图像/视频平台，支持批量与并行生成",
+        "提供 MCP 服务器，可接入 Claude Code、Codex、Cursor 等 AI 代理",
+        "内置工作流、视频编辑、去 Logo、放大等 19 项工具",
+        "提供 REST API 与 Webhook，便于自动化集成"
+      ],
+      "relevance_score": 6,
+      "reason": "项目面向多平台 AI 内容批量生产，MCP/REST 集成对自动化工作流有一定价值；但仓库语言未知、未提供源码细节，且依赖第三方平台账号与未公开接口，长期可用性和可验证性存疑，因此评为值得了解但短期价值有限。",
+      "suggested_tags": [
+        "ai-video-generation",
+        "batch-automation",
+        "mcp-server",
+        "desktop-app",
+        "rest-api"
+      ],
+      "audience": [
+        "developer",
+        "content-creator"
+      ]
+    },
+    {
+      "summary": "QuantDinger 是自托管开源量化交易操作系统，集成 AI 研究、Python 策略、因子发现、回测优化、模拟/实盘多资产执行、风控、监控、MCP 与多租户 SaaS。",
+      "tech_highlights": [
+        "覆盖研究到实盘的全链路量化交易栈，支持多资产与模拟/实盘执行",
+        "内置 AI Agent、MCP 服务与 CLI，便于自动化研究与策略开发",
+        "包含因子发现、回测优化、风控监控及多租户 SaaS 能力",
+        "自托管、可审计架构，提供 Docker 桌面启动器与多语言文档"
+      ],
+      "relevance_score": 7,
+      "reason": "项目功能完整且面向量化开发与 AI Agent 集成，对开发者和研究者有直接参考价值；但 README 摘录未展示核心实现细节、性能或生产验证，实际质量与成熟度仍需进一步核实。",
+      "suggested_tags": [
+        "quantitative-finance",
+        "agentic-ai",
+        "backtesting",
+        "mcp",
+        "self-hosted",
+        "python"
+      ],
+      "audience": [
+        "developer",
+        "researcher",
+        "quant-trader"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 8.45,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/microsoft/Hybrid-Computer-Use",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 8,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及项目语言为 Go 及 125 stars 等元信息，但非必需。"
+          }
+        ],
+        "overall_comment": "摘要准确概括了 MCP 服务器与三通道接口，技术细节有 README 支撑，与计算机使用代理高度相关，跨平台无障碍树方案有特色。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 6.25,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/duckmartians/G-Labs-Studio",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 5,
+          "relevance": 6,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "README 摘录主要是下载与平台列表，未展示 MCP 服务器或工作流的具体实现细节。"
+          },
+          {
+            "field": "relevance",
+            "note": "核心是内容生成工具，AI Agent 相关性主要体现在 MCP/REST 集成，非代理本身。"
+          }
+        ],
+        "overall_comment": "摘要覆盖了多平台批量生成与 MCP/REST 集成，但证据多为下载说明，缺乏实现细节，依赖第三方账号与未公开接口，可验证性有限。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 7.2,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/cosai-oasis/project-codeguard",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "README 摘录仅列出风险类别，未说明规则集规模、格式或与代理的具体集成机制。"
+          }
+        ],
+        "overall_comment": "摘要准确，聚焦 AI 生成代码的安全规则，与编码代理治理直接相关，CoSAI 背景增加可信度；但证据未展示规则数量与集成方式。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 6.85,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/OpenByteInc/QuantDinger",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "README 摘录多为赞助商与快速安装内容，未展示回测、风控或 MCP 的实现细节。"
+          },
+          {
+            "field": "summary",
+            "note": "“最完整”等表述来自项目自述，证据不足以验证。"
+          }
+        ],
+        "overall_comment": "摘要完整列出量化交易全链路功能，AI Agent/MCP 集成相关；但证据以赞助商和安装说明为主，核心实现与生产验证缺乏支撑。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.45,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/shreyvaughn/osmodive",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据未说明语音识别管线、动作执行或错误处理的具体实现。"
+          },
+          {
+            "field": "summary",
+            "note": "未提及项目处于早期版本且可能出错的风险，摘要可更完整。"
+          }
+        ],
+        "overall_comment": "摘要准确描述语音控制桌面代理及多模型后端，Accessibility 优先、按需视觉的架构有参考价值；项目自述为早期版本，成熟度有限。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 5,
+      "total_count": 5,
+      "passed_count": 3
+    }
+  },
+  "errors": []
+}

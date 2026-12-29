@@ -1,0 +1,163 @@
+{
+  "source": "github",
+  "collected_at": "2026-09-25T00:00:00Z",
+  "items": [
+    {
+      "name": "ZJU-REAL/SDAR",
+      "url": "https://github.com/ZJU-REAL/SDAR",
+      "summary": "Official code for \"Self-Distilled Agentic Reinforcement Learning\" and RetireOPD",
+      "stars": 390,
+      "language": "Python",
+      "topics": [
+        "agentic-ai",
+        "agentic-skill",
+        "opsd",
+        "rl",
+        "skill"
+      ],
+      "readme_excerpt": "Self-Distilled Agentic Reinforcement Learning\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n🔥 Overview\nWe introduce SDAR , a Self-Distilled Agentic Reinforcement learning method with gating mechanism.\n🗞️ Awesome Work Powered by SDAR\nSDAR is known as the first open-sourced framework that unifies Agentic RL with OP(S)D, providing a codebase that has supported the following works (listed in reverse time order and most recent first):\nSCOPE : Selective Critical-Step On-Policy Self-Distillation for Agentic Reinforcement Learning [[Paper]]( [[Code]](\nCORD : Conflict-Aware Optimization for Joint RL and Distillation in Agents [[Paper]]( [[Code]](\nMore Methods, Better Agents? A Reality Check on Self-Distillation in Agentic Reinforcement Learning [[Paper]]( [[Code]](\nRELAY : Selective Self-Distillation with Adaptive Hand-off for Rubric-Based Reinforcement Learning [[Paper]]( [[Code]](\nGATS : Guide, Then Let Go: Gap-Adaptive Teacher Scheduling for Sparse-Reward Agentic RL [[Paper]]( [[Code]](\nAlignOPSD : Beyond Timestamps: Decision-Aligned On-Policy Distillation for Long-Horizon Agents [[Paper]]( [[Code]](\nPR-OPD : Privileged Representation On-policy Self-Distillation for Agentic Reinforcement Learn"
+    },
+    {
+      "name": "lupinjia/LeggedGym-Ex",
+      "url": "https://github.com/lupinjia/LeggedGym-Ex",
+      "summary": "legged robot environments for reinforcement learning in multiple simulators (IsaacGym, Genesis, IsaacSim)",
+      "stars": 389,
+      "language": "Python",
+      "topics": [
+        "legged-robots",
+        "multiple-simulator",
+        "reinforcement-learning"
+      ],
+      "readme_excerpt": "🦿 LeggedGym-Ex\nA legged gym based framework for training legged robots in Genesis, IsaacGym and IsaacSim.\n🌟 Features\nTotally based on legged gym\nThis framework keeps most apis and conventions consistent with legged gym, providing good readability and better control over training pipeline.\nIntegration of multiple simulators\nWe support training in either of three simulators: IsaacGym, Genesis and IsaacSim.\nQuick tips for choosing among three simulators:\nFaster training but worse rendering -> IsaacGym\nBoth training speed and support for fluid, soft materials -> Genesis\nMore realistic rendering at the cost of training speed -> IsaacSim.\nAccelerated depth image rendering based on warp\nWe integrate warp into this framework to accelerate the depth image rendering on Nvidia GPU.\nIncorporation of various methods in published RL papers\nMethod Paper Link Code\nPeriodic Gait Reward Sim-to-Real Learning of All Common Bipedal Gaits via Periodic Reward Composition go2 wtw\nWalk These Ways Walk These Ways: Tuning Robot Control for Generalization with Multiplicity of Behavior go2 wtw\nSystem Identification Learning Agile Bipedal Motions on a Quadrupedal Robot go2 sysid\nTeacher-Student Rapid Locomotion"
+    },
+    {
+      "name": "opendilab/awesome-RLVR",
+      "url": "https://github.com/opendilab/awesome-RLVR",
+      "summary": "A curated list of reinforcement learning with verifiable rewards (continually updated)",
+      "stars": 386,
+      "language": "unknown",
+      "topics": [
+        "reinforcement-learning"
+      ],
+      "readme_excerpt": "Awesome RLVR — Reinforcement Learning with Verifiable Rewards\nA curated collection of surveys, tutorials, codebases and papers on\nReinforcement Learning with Verifiable Rewards (RLVR) —\na rapidly emerging paradigm that aligns both LLMs and other agents through\nobjective, externally verifiable signals.\n<img\nsrc=\"./assets/rlvr.png\"\nstyle=\"border-radius:0.3125em;\nbox-shadow:0 2px 4px rgba(34,36,38,.12),\n0 2px 10px rgba(34,36,38,.08);\" />\nAn overview of how Reinforcement Learning with Verifiable Rewards (RLVR) works.\n(Figure taken from <a href=\"\n“Tülu 3: Pushing Frontiers in\nOpen Language Model Post-Training” )\nWhy RLVR?\nRLVR couples reinforcement learning with objective, externally verifiable signals , yielding a training paradigm that is simultaneously powerful and trustworthy:\nGround-truth rewards – unit tests, formal proofs, or fact-checkers provide binary, tamper-proof feedback.\nIntrinsic safety & auditability – every reward can be traced back to a transparent verifier run, simplifying debugging and compliance.\nStrong generalization – models trained on verifiable objectives tend to extrapolate to unseen tasks with minimal extra data.\nEmergent “aha-moments” – sparse, high-precision"
+    },
+    {
+      "name": "NVlabs/alpamayo1.5",
+      "url": "https://github.com/NVlabs/alpamayo1.5",
+      "summary": "NVIDIA Alpamayo 1.5 Nano is an open 10B reasoning VLA model for autonomous vehicles with reinforcement-learning enhanced reasoning, navigation guidance, and visual question answering.",
+      "stars": 383,
+      "language": "Python",
+      "topics": [
+        "alpamayo",
+        "autonomous-driving",
+        "autonomous-vehicles",
+        "chain-of-causation",
+        "end-to-end-driving",
+        "nvidia",
+        "physical-ai",
+        "reasoning",
+        "robotics",
+        "self-driving-car",
+        "trajectory-prediction",
+        "vision-language-action",
+        "visual-question-answering",
+        "vla",
+        "world-models"
+      ],
+      "readme_excerpt": "🏔️ Alpamayo 1.5\nSupercharging Autonomous Driving with Interactive, Steerable Reasoning\nUpdates\n[May 2026] SFT and RL post-training scripts are available in Alpamayo Recipes: Alpamayo 1.5 SFT and Alpamayo 1.x RL post-training.\n📖 Please read the HuggingFace Model Card first!\nThe model card contains comprehensive details on model architecture, inputs/outputs, licensing, and tested hardware configurations. This GitHub README focuses on setup, usage, and frequently asked questions.\nSupport\n📣 Usage questions and discussion about Alpamayo 1.5 : please join us on the Alpamayo NV Developer Forum.\n🐛 Code-level bugs, documentation issues, and feature requests : file a GitHub issue using the appropriate template (Bug report, Documentation request, or Feature request). The relevant NVIDIA responder is auto-assigned via the assignees: field on the template.\n🚨 Security vulnerabilities : please use NVIDIA's Vulnerability Disclosure Program. Do not file security issues publicly here.\nPrerequisites\nNVIDIA GPU with CUDA support\nCUDA Toolkit 12.x with nvcc (required to compile flash-attn from source). If you don't have it, see Troubleshooting for a fallback using PyTorch's built-in SDPA.\nPython 3.12\nH"
+    },
+    {
+      "name": "reiniscimurs/DRL-robot-navigation-IR-SIM",
+      "url": "https://github.com/reiniscimurs/DRL-robot-navigation-IR-SIM",
+      "summary": "Deep Reinforcement Learning for mobile robot navigation in IR-SIM simulation. Using DRL (SAC, TD3, PPO, DDPG) neural networks, a robot learns to navigate to a random goal point in a simulated environment while avoiding obstacles.",
+      "stars": 378,
+      "language": "Python",
+      "topics": [
+        "ddpg",
+        "ddpg-pytorch",
+        "drl",
+        "drl-pytorch",
+        "ir-sim",
+        "obstacle-avoidance",
+        "obstacle-avoidance-robot",
+        "ppo",
+        "ppo-pytorch",
+        "robot-navigation",
+        "sac",
+        "sac-pytorch",
+        "td3",
+        "td3-pytorch"
+      ],
+      "readme_excerpt": "DRL Robot navigation in IR-SIM\nDeep Reinforcement Learning algorithm implementation for simulated robot navigation in IR-SIM. Using 2D laser sensor data\nand information about the goal point a robot learns to navigate to a specified point in the environment.\nInstallation\nPackage versioning is managed with poetry \\\npip install poetry\nClone the repository \\\ngit clone\nNavigate to the cloned location and install using poetry \\\npoetry install\nTraining the model\nRun the training by executing the train.py file \\\npoetry run python robot nav/rl train.py\nTo open tensorbord, in a new terminal execute \\\ntensorboard --logdir runs\nSources\nPackage Description Source\nIR-SIM Light-weight robot simulator\nPythonRobotics Python code collection of robotics algorithms (Path planning)\nModels\nModel Description Model Source\nTD3 Twin Delayed Deep Deterministic Policy Gradient model\nSAC Soft Actor-Critic model\nPPO Proximal Policy Optimization model\nDDPG Deep Deterministic Policy Gradient model Updated from TD3\nCNNTD3 TD3 model with 1D CNN encoding of laser state -\nRCPG Recurrent Convolution Policy Gradient - adding recurrence layers (lstm/gru/rnn) to CNNTD3 model -\nMARL: TD3-G2ANet G2ANet attention encoder fo"
+    },
+    {
+      "name": "alexfrom0815/IR-BPP",
+      "url": "https://github.com/alexfrom0815/IR-BPP",
+      "summary": "Packing irregular objects with deep reinforcement learning.",
+      "stars": 374,
+      "language": "Python",
+      "topics": [
+        "3d-packing",
+        "irregular-packing",
+        "irregular-shape",
+        "packing-algorithms",
+        "reinforcement-learning"
+      ],
+      "readme_excerpt": "IR-BPP: Learning Physically Realizable Skills for Online Packing of General 3D Shapes\nWe develop a learning-based solver for packing arbitrarily-shaped (irregular) objects in a physically realizable problem setting, which is arguably the most challenging setting of bin packing problems. This work is newly been accepted by ACM Transactions on Graphics (TOG) .\nSee these links for video demonstration: YouTube, bilibili\nWe release our source code and build well-established benchmark datasets. Our datasets consist of training and testing objects, separated into regular cube sets and large-scale irregular sets with various geometric characteristics, and specifying a container size.\nAs our reviewers suggested, although there have been numerous packing papers using RL for higher packing density, there is a lack of a common dataset to benchmark performance. We believe that having such a common benchmark would greatly facilitate research and comparison of different techniques.\nIf you are interested, please star this repo!\nPaper\nFor more details, please see our paper Learning Physically Realizable Skills for Online Packing of General 3D Shapes. If this code is useful for your work, please cit"
+    },
+    {
+      "name": "mshoe/PARC",
+      "url": "https://github.com/mshoe/PARC",
+      "summary": "PARC: Physics-based Augmentation with Reinforcement Learning for Character Controllers",
+      "stars": 373,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "PARC\nProject page:\nInstallation\nTested with Ubuntu 22.04\nOptional : Install Isaac Gym ( for motion tracking\nInstall requirements:\nand it should be good to go. If pytorch is not being able to detect CUDA, try reinstalling:\nYou can then run scripts such as:\nMotionscope\nMotionscope is my motion/terrain editor, as well as motion generator visualizer, built on top of Polyscope: You can run it by running:\nBefore that, you must edit the config file parc/motionscope/motionscope config.yaml to load the motion you want, as well as optionally load an MDM model.\nDataset and Models\nDownload the datasets from the initial iteration and each stage of PARC.\nNew release:\nTwo separate PARC experiments (Dec 2024 with 4 iterations, April 2025 with 5 iterations).\nNew small model ( 30 mb).\nThese files are loaded with anim/motion lib.py and anim/kin char model.py.\nYou can view them with scripts/run motionscope.py, by editing the \"motion filepath\" param in parc/motionscope/motionscope config.yaml\nIf you only want the data without installing the whole repo, check out the script: scripts/read motion data.py\nYou should only need numpy (and maybe pytorch?) to read the data.\n(Old release:\nThe password is \"PARC\""
+    },
+    {
+      "name": "THUDM/AgentRL",
+      "url": "https://github.com/THUDM/AgentRL",
+      "summary": "Scaling Agentic Reinforcement Learning with a Multi-Turn, Multi-Task Framework",
+      "stars": 371,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "AgentRL\nScaling Agentic Reinforcement Learning with a Multi-Turn, Multi-Task Framework\n📃 Paper\nTable of Contents\nQuickstart\nArchitectural Overview\nTraining Overview\nInstallation\nGetting Started\nPlacement Group\nWorkers\nData\nEnvironment Overview\nController\nTask Worker\nTransport Layer\nDeployment\nEvaluation\nagentrl-eval\nAcknowledgements\nLicense\nCitation\nQuickstart\nFor a minimal example of how to use the environment framework,\nrefer to examples/simple-calculator .\nFor the environment and training data used in our paper,\nsee AgentBench FC.\nFor reproducing the training results in our paper,\nrefer to examples/training/agentrl trainer.py .\nArchitectural Overview\nThis project mainly consists of two parts: the training framework and the environment deployment framework.\nFor the training framework, see Training Overview.\nThe code is available in the trainer directory.\nFor the environment deployment framework, see Environment Overview.\nThe code of the controller and the task worker is available in controller and worker respectively.\nTraining Overview\nAgentRL training package provide basic workers and components to compose a training routine.\nInstallation\nGetting Started\nWe take async trainer.py"
+    },
+    {
+      "name": "jxx123/simglucose",
+      "url": "https://github.com/jxx123/simglucose",
+      "summary": "A Type-1 Diabetes simulator implemented in Python for Reinforcement Learning purpose",
+      "stars": 362,
+      "language": "Python",
+      "topics": [
+        "artificial-pancreas",
+        "diabetes",
+        "glucose-monitoring",
+        "openai-gym",
+        "python",
+        "reinforcement-learning",
+        "rllab",
+        "simulation",
+        "simulator",
+        "simulator-controls"
+      ],
+      "readme_excerpt": "simglucose\nA Type-1 Diabetes simulator implemented in Python for Reinforcement Learning purpose\nThis simulator is a python implementation of the FDA-approved UVa/Padova Simulator (2008 version) for research purpose only. The simulator includes 30 virtual patients, 10 adolescents, 10 adults, 10 children. There is documentation of the virtual patient's parameters.\nHOW TO CITE : Jinyu Xie. Simglucose v0.2.1 (2018) \\[Online\\]. Available: Accessed on: Month-Date-Year.\nNotice : simglucose no longer supports python 3.7 and 3.8, please update to >=3.9 verison. Thanks!\nAnnouncement (08/20/2023) : simglucose now supports gymnasium! Check examples/run gymnasium.py for usage.\nAnimation CVGA Plot BG Trace Plot Risk Index Stats\nMain Features\nSimulation environment follows OpenAI gym and rllab APIs. It returns observation, reward, done, info at each step, which means the simulator is \"reinforcement-learning-ready\".\nSupports customized reward function. The reward function is a function of blood glucose measurements in the last hour. By default, the reward at each step is risk[t-1] - risk[t] . risk[t] is the risk index at time t defined in this paper.\nSupports parallel computing. The simulator simu"
+    },
+    {
+      "name": "dvalenciar/robotic_arm_environment",
+      "url": "https://github.com/dvalenciar/robotic_arm_environment",
+      "summary": "Doosan robotic arm, simulation, control, visualization in Gazebo and ROS2 for Reinforcement Learning.",
+      "stars": 362,
+      "language": "Python",
+      "topics": [
+        "doosan",
+        "gazebo-simulator",
+        "reinforcement-learning",
+        "robotic-arm",
+        "ros2",
+        "roscontrol"
+      ],
+      "readme_excerpt": "Robotic Arm Simulation in ROS 2 and Gazebo\n## 🚀 Migrated to ROS 2 Jazzy + Gazebo Harmonic — June 2026\nThis repository has been fully migrated from ROS 2 Foxy + Gazebo Classic\n(both end-of-life) to ROS 2 Jazzy + Gazebo Harmonic on Ubuntu 24.04.\nThe arm, the target sphere, and the full RL environment all run on the new\nstack. Everything below targets Jazzy + Harmonic. If you need the old\nFoxy / Gazebo Classic version, check the git history before this update.\nGeneral Overview\nThis repository shows, from scratch , how to:\n1. Simulate a 6-DoF robotic arm (Doosan a0912 / m1013) in Gazebo and ROS 2 .\n2. Use a custom Reinforcement Learning environment to test the arm with your own RL algorithms.\n3. Run a reacher task : the arm reaches a visual target (green sphere) that resets to a new random position each episode.\nPrerequisites\nYou only need the platform installed first:\nRequirement Version (tested)\nUbuntu 24.04\nROS 2 Jazzy — install\nDependencies\nThe apt command below installs everything else this repo needs — Gazebo\nHarmonic (pulled in by ros-gz ), the ros gz bridge/sim, ros2 control ,\ngz ros2 control , and the controllers. Safe to run on any ROS 2 Jazzy install;\npackages you already ha"
+    }
+  ]
+}

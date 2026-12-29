@@ -1,0 +1,33 @@
+{
+  "id": "github-20261023-tyktechnologies-tyk",
+  "title": "TykTechnologies/tyk: Tyk 是 Go 编写的云原生开源 API 与 AI 网关，支持 REST、GraphQL、TCP、gRPC 及 MCP",
+  "source": "github-trending",
+  "source_url": "https://github.com/TykTechnologies/tyk",
+  "collected_at": "2026-10-23T00:00:00Z",
+  "summary": "Tyk 是 Go 编写的云原生开源 API 与 AI 网关，支持 REST、GraphQL、TCP、gRPC 及 MCP，内置限流、鉴权、分析等能力。",
+  "analysis": {
+    "tech_highlights": [
+      "单一网关同时支持 REST、GraphQL、TCP、gRPC 与 MCP 多种协议",
+      "内置限流、鉴权、分析等 API 管理能力，无需额外插件",
+      "提供 AI/LLM 网关与 MCP 网关能力，面向模型调用治理",
+      "云原生设计，支持 Kubernetes 部署，提供开源与商业版本"
+    ],
+    "relevance_score": 8,
+    "reason": "成熟的开源 API 网关，功能完整且覆盖 MCP/LLM 网关等新兴场景，对构建微服务与 AI 接入层的开发者有直接帮助；但商业版与开源版功能边界需自行核实。",
+    "risks": []
+  },
+  "tags": [
+    "api-gateway",
+    "go",
+    "mcp",
+    "llm-gateway",
+    "kubernetes",
+    "graphql"
+  ],
+  "audience": [
+    "developer",
+    "architect",
+    "platform-engineer"
+  ],
+  "status": "reviewed"
+}

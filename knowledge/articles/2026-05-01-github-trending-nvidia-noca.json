@@ -1,0 +1,32 @@
+{
+  "id": "github-20260501-nvidia-noca",
+  "title": "NVIDIA/NOCA: NVIDIA 开源的计算机使用智能体实验工具包，提供 CLI 在隔离目标机上运行桌面、浏览器与终端任务，并支持安全策略与",
+  "source": "github-trending",
+  "source_url": "https://github.com/NVIDIA/NOCA",
+  "collected_at": "2026-05-01T00:00:00Z",
+  "summary": "NVIDIA 开源的计算机使用智能体实验工具包，提供 CLI 在隔离目标机上运行桌面、浏览器与终端任务，并支持安全策略与行为审计。",
+  "analysis": {
+    "tech_highlights": [
+      "基于 NVIDIA OpenShell 沙箱，提供文件系统与网络访问的运行时控制",
+      "智能体沙箱与目标机分离，通过目标用户会话执行操作",
+      "支持多 VM/沙箱并行实验，可切换规划与执行模型",
+      "记录工具审批、操作轨迹与结果，便于安全研究审计"
+    ],
+    "relevance_score": 7,
+    "reason": "面向 AI 智能体安全与计算机使用研究，提供可复现的隔离实验框架和审计能力，对相关开发者与研究者有直接帮助；但项目自述为实验性工具包，生态与成熟度尚待观察。",
+    "risks": []
+  },
+  "tags": [
+    "ai-agent",
+    "computer-use",
+    "sandbox",
+    "security",
+    "cli",
+    "nvidia"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

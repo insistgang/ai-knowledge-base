@@ -90,6 +90,80 @@
         "testing"
       ],
       "readme_excerpt": "EvalForge\nPortable evaluation evidence and policy gates for RAG applications and AI assistants.\nEvalForge turns AI evaluation results into reviewable release evidence. Import promptfoo, Ragas, or supported DeepEval results, enforce a versioned policy, and publish JSON, JUnit, SARIF, and Markdown reports in your existing CI system. The gate runs offline with two direct dependencies and no hosted account.\nStatus: v0.6.0 alpha. The gate and offline evaluator are usable today. Integrations have explicit, tested format boundaries; the project is still seeking independently verified downstream adoption.\nContributions welcome: follow the first PR guide\nor browse good first issues.\nYou can contribute through a fork without repository write access.\nWhy EvalForge?\nAI projects can calculate useful metrics and still lack a shared answer to a maintainer's release question: what changed, which limits were enforced, and where is the machine-readable evidence? Evaluation frameworks use different result shapes, while CI platforms understand established formats such as JUnit and SARIF.\nEvalForge provides that missing, deliberately narrow interoperability layer. It does not try to replace Ragas, Deep"
+    },
+    {
+      "name": "amazon-far/forget-me-not",
+      "url": "https://github.com/amazon-far/forget-me-not",
+      "summary": "Forget-Me-Not: Long-horizon Visual Memory for Humanoid Control with Large-Scale Reinforcement Learning",
+      "stars": 126,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Forget-Me-Not: Long-horizon Visual Memory for Humanoid Control with Large-Scale Reinforcement Learning\nThis repository provides the implementation for the paper:\nForget-Me-Not: Long-horizon Visual Memory for Humanoid Control with Large-Scale Reinforcement Learning\\\nNico Bohlinger, Jan Peters, Carmelo Sferrazza\nPaper / Project page\nOverview\nForget-Me-Not is an architecture that maintains a long-horizon visual memory for reinforcement learning policies, managing memory entries by their attention scores rather than first-in-first-out. This repository contains the JAX training and evaluation code for the Unitree G1 with a single depth camera across our three tasks, built on top of holosoma.\nGetting Started\nTrain Forget-Me-Not on stepping stones without box, stepping stones with box, and motion tracking:\nHere, --devices sets the number of GPUs and --seed sets the random seed. The motion tracking task loads reference motions from the directory specified by HOLOSOMA BONES ROOT , following the format documented in forget me not/environments/jax/tracking/bones.py . The Bones-SEED dataset is not included and has to be obtained separately under its own license.\nThe configs/ directory also inc"
+    },
+    {
+      "name": "InSync-robotics/InSync",
+      "url": "https://github.com/InSync-robotics/InSync",
+      "summary": "⚡ Code release for \"InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning\"",
+      "stars": 126,
+      "language": "Python",
+      "topics": [
+        "agentic-robotics",
+        "computer-vision",
+        "reinforcement-learning",
+        "vision-language-action",
+        "vision-language-model",
+        "world-action-model"
+      ],
+      "readme_excerpt": "Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning\n1 , Guanyou&nbsp;Li 1 , <a href=\"\n<a href=\" <a href=\" <a href=\" <a href=\"\n1 UC&nbsp;Berkeley &nbsp; 2 UCSF &nbsp; 3 Duke&nbsp;University\nEqual contribution &nbsp; †Equal advising &nbsp; ‡Project lead\nInSync enables the System 2 planner to understand System 1's execution.\n💡 The idea\nThe System 2 planner (a VLM) often loses track of what the System 1 low-level policy actually did: it asks for the apple while the gripper still holds the lettuce, or reports holding the orange after a failed grasp. An outcome reward cannot tell which command was wrong.\nInSync trains the planner with reinforcement learning and adds a rule-based world-state verifier : every command is checked against the world state before and after execution, and verified inconsistencies are penalised in the reward. The verifier is used only during training.\n📊 Results\nSR : task success (%). Inc. : planning inconsistency: verified inconsistencies per 100 executed actions (EB-ALFRED), or the share (%) of planner decisions that the verifier flags (RoboLab-120, LIBERO-PRO).\nSymbolic skills: EB-ALFRED, and zero-shot to EB-Habitat\nPlanner Method EB&#"
+    },
+    {
+      "name": "microsoft/thinkingbox",
+      "url": "https://github.com/microsoft/thinkingbox",
+      "summary": "thinkingbox is a framework for defining tool as MCP servers, running LLM agents against them, and evaluating agent behavior — for offline training-data generation, reinforcement-learning training loops, and model evaluation.",
+      "stars": 126,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "ThinkingBox\nIntroduction\nThinkingBox is a framework designed to:\nDefine tool mocks as MCP servers.\nCreate scenarios and test cases.\nRun an LLM agent and enable interaction with tools.\nEvaluate the outcomes of agent execution.\nIt can be used to:\nGenerate conversations for \"offline\" LLM training or evaluation.\nTrain LLMs with reinforcement learning, using the entire system in the training loop.\nIt supports:\nSpawning and initializing multiple isolated tool execution environments.\nLLM Agent loop with tool use.\nInteraction with a simulated (LLM) User that responds based on a prompt with added context.\nRepositories\nThinkingBox is split across 3 repositories:\nthinkingbox (this repo) — the\nframework: the tb CLI, the MCP Session Proxy, the agent/user/judge loop,\nand the evaluation harness. Ships a single bundled scenario ( cloud drive )\nand its matching MCP server ( mcp cloud drive.py ) only as an offline\nsmoke-test for an install — see Verify install.\nthinkingbox-data — the\ncurated datasets, the MCP tool server packages (under servers/ , e.g.\nthinkingbox tools , ms toloka servers ), and supporting data files\n(embeddings, knowledge bases, etc.) under support/ . This is where real\nscenarios,"
+    },
+    {
+      "name": "RobustFieldAutonomyLab/Multi_Robot_Distributional_RL_Navigation",
+      "url": "https://github.com/RobustFieldAutonomyLab/Multi_Robot_Distributional_RL_Navigation",
+      "summary": "[ICRA 2024] Decentralized Multi-Robot Navigation for Autonomous Surface Vehicles with Distributional Reinforcement Learning ",
+      "stars": 123,
+      "language": "Python",
+      "topics": [
+        "collision-avoidance",
+        "distributional-rl",
+        "icra2024",
+        "marine-robotics",
+        "planning-under-uncertainty"
+      ],
+      "readme_excerpt": "Multi Robot Distributional RL Navigation\nThis repository contains the code implementation of our ICRA 2024 paper here. We proposed a Distributional Reinforcement Learning (Distributional RL) based decentralized multi-robot collision avoidance method for Autonomous Surface Vehicles, which can work safely in congested waters with unknown current disturbances. Each vehicle equipped with the trained agent makes independent action decisions based on (1) ego observation of surrounding objects including static obstacles and other vehicles, and (2) level of risk sensitivity. The performance of our approach is shown in the video here.\nIf you find this repository useful, please cite our paper\nTrain RL Agents\nOur proposed Distributional RL based policy model (IQN), and a traditional RL based model (DQN) used for comparison, can be trained by running the following command. You can also skip this training section and run experiments with the provided pretrained models.\nReplace CONFIG FILE with the path to the training config file. Example training config files are provided in config directory.\nP and -D flags are optional. -P can be used to specify the number of processes to be run in parallel w"
+    },
+    {
+      "name": "lucialuka/DroneLab",
+      "url": "https://github.com/lucialuka/DroneLab",
+      "summary": "Open source 3D physics real world simulation and online Reinforcement Learning (RL) platform for training autonomous drone with low latency local AI systems that suit your specific deployment environment.",
+      "stars": 123,
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "drone",
+        "drone-ai",
+        "drone-simulation",
+        "edge",
+        "edge-ai",
+        "edge-computing",
+        "embodied-ai",
+        "fpv",
+        "fpv-drone",
+        "fpv-simulator",
+        "reinforcement-learning",
+        "reinforcement-learning-environments",
+        "sim2real",
+        "simulation"
+      ],
+      "readme_excerpt": "DroneLab\nFly, train, and reshape robots in a living 3D studio — right in your Mac.\nEnglish ·\n简体中文\n&nbsp;·&nbsp;\n&nbsp;·&nbsp;\n🎬 Watch the Studio Demo\nPick a robot, spin the 3D Earth to a real-world location, fly live, and train autonomous policies. Click the preview to open the showcase.\n🔥 Why You'll Love DroneLab\n92 Drone/Robot Classes — Start with the Holybro X500 V2 or browse the stock designs in Device → Warehouse . The full catalog includes 36 sourced 3D meshes. And if you have your own design or customized from those 92 classes, you can bring your own design or adjust those existing drones/robots right in the app!\nReal-World 3D Playgrounds — Fly through 6 handcrafted arenas or load real terrain and local atmospheric conditions. The engine models rotor response throughout each integration step and checks swept contact with thin obstacles.\nMarine Surveys and Underwater Training — Build a seabed from GMRT multibeam coverage or try the offline canyon. Inspect the relief in Seafloor view and train an AUV with pressure depth, DVL, and sonar observations. Marine simulator guide\nMeet Lucia, Your AI Co-Pilot — Skip tedious menus. Tell Lucia what you want in plain English (or Chinese),"
     }
   ]
 }

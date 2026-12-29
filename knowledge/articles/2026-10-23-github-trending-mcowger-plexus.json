@@ -1,0 +1,32 @@
+{
+  "id": "github-20261023-mcowger-plexus",
+  "title": "mcowger/plexus: Plexus 是自托管的统一 AI API 网关，支持 OpenAI、Anthropic、Gemini 等多家提供商的协",
+  "source": "github-trending",
+  "source_url": "https://github.com/mcowger/plexus",
+  "collected_at": "2026-10-23T00:00:00Z",
+  "summary": "Plexus 是自托管的统一 AI API 网关，支持 OpenAI、Anthropic、Gemini 等多家提供商的协议双向转换、模型路由、配额与故障转移，并内置 Web 控制台。",
+  "analysis": {
+    "tech_highlights": [
+      "多协议双向转换：兼容 OpenAI Chat Completions/Responses、Anthropic Messages、Gemini 原生接口，支持流式与工具调用",
+      "统一路由与治理：模型别名、配额追踪、故障转移、OAuth 订阅与 API Key 混合接入",
+      "内置 Web 控制台：实时吞吐、Token 拆分、成本统计与请求级调试追踪",
+      "支持 MCP 网关与远程/本地 MCP 服务器接入"
+    ],
+    "relevance_score": 7,
+    "reason": "对需要多模型接入、协议兼容与成本治理的开发者有直接帮助，自托管单二进制/容器部署降低集成成本；但属于已有同类方案（如 LiteLLM）的竞争实现，创新性中等，且 README 摘录未提供性能与稳定性数据。",
+    "risks": []
+  },
+  "tags": [
+    "ai-gateway",
+    "llm-proxy",
+    "openai-compatible",
+    "mcp",
+    "typescript",
+    "self-hosted"
+  ],
+  "audience": [
+    "developer",
+    "platform-engineer"
+  ],
+  "status": "reviewed"
+}

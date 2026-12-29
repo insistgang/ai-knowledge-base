@@ -90,6 +90,99 @@
         "machine-learning",
         "nlp"
       ]
+    },
+    {
+      "name": "PKU-Alignment/safe-rlhf",
+      "url": "https://github.com/PKU-Alignment/safe-rlhf",
+      "summary": "Safe RLHF: Constrained Value Alignment via Safe Reinforcement Learning from Human Feedback",
+      "stars": 1631,
+      "language": "Python",
+      "topics": [
+        "ai-safety",
+        "alpaca",
+        "beaver",
+        "datasets",
+        "deepspeed",
+        "gpt",
+        "large-language-models",
+        "llama",
+        "llm",
+        "llms",
+        "reinforcement-learning",
+        "reinforcement-learning-from-human-feedback",
+        "rlhf",
+        "safe-reinforcement-learning",
+        "safe-reinforcement-learning-from-human-feedback",
+        "safe-rlhf",
+        "safety",
+        "transformer",
+        "transformers",
+        "vicuna"
+      ],
+      "readme_excerpt": "Constrained Value-Aligned LLM via Safe RLHF\nBeaver is a highly modular open-source RLHF framework developed by the PKU-Alignment team at Peking University.\nIt aims to provide training data and a reproducible code pipeline for alignment research, especially constrained alignment LLM research via Safe RLHF methods.\nThe key features of Beaver are:\nSupport SFT , RLHF and Safe RLHF training for popular pre-trained models: LLaMA, OPT, Baichuan, etc.\nProvide a large human-labeled dataset (up to 1M pairs) including both helpful and harmless preferences to support reproducible RLHF research.\nSupport training for Reward Model & Cost Model, and provide pre-trained checkpoints.\nSupport customized parameters and datasets for SFT and RLHF.\nProvide multi-scale metrics for safety constraints verification, e.g., BIG-bench, GPT-4 Evaluation.\n🦫 What's New?\n🎉 2024/06/13 : We are pleased to announce the open-sourcing of our PKU-SafeRLHF dataset version 1.0. This release advances over the initial beta version by incorporating human-AI joint annotations, expanding the scope of harm categories, and introducing detailed severity level labels. For further details and access, please visit our dataset page on"
+    },
+    {
+      "name": "NPC-Worldwide/npcpy",
+      "url": "https://github.com/NPC-Worldwide/npcpy",
+      "summary": "The python library for research and development in NLP, multimodal LLMs, Agents, ML, Knowledge Graphs, and more.",
+      "stars": 1538,
+      "language": "Python",
+      "topics": [
+        "agents",
+        "ai",
+        "llm",
+        "mcp",
+        "mcp-client",
+        "mcp-server",
+        "ollama",
+        "perplexity",
+        "python",
+        "sql",
+        "superintelligence",
+        "superintelligence-research",
+        "yaml"
+      ],
+      "readme_excerpt": "<a href=\"\nnpcpy\nnpcpy is a library that provides key primitives for research and development with multimodal language models, agentic AI, and knowledge graphs. Its flexible framework makes it easy to engineer powerful AI applications with support for local ( llama.cpp , LM Studio , ollama , omlx ) and cloud providers. Build multi-agent teams and simplify context engineering through the NPC Context-Agent-Tool data layer which ensures compliance through software rather than prompts.\nQuick Examples\nCreate and use personas\nDirect LLM call\nTry out almost 200 different models from 15 different providers with OrcaRouter using our referral link!\nTyped decisions instead of generated text\nSometimes you do not want prose back from a model. You want a label, a yes/no\nprobability, or a value on a rubric, fast, with a confidence your code can\nthreshold on. That is what the npcpy Decision Module is for. It exposes a single\nflat function, get decision response, that works with any supported provider\nand returns a typed answer with probabilities.\nThe local Ollama backend needs no API key and no training, so it is the quickest\nway to try this:\nquestion type selects the answer shape: 'choice' picks o"
+    },
+    {
+      "name": "open-thought/reasoning-gym",
+      "url": "https://github.com/open-thought/reasoning-gym",
+      "summary": "[NeurIPS 2025 Spotlight] Reasoning Environments for Reinforcement Learning with Verifiable Rewards",
+      "stars": 1585,
+      "language": "Python",
+      "topics": [
+        "gym",
+        "large-language-models",
+        "reinforcement-learning"
+      ],
+      "readme_excerpt": "Reasoning Gym\n🧠 About\nReasoning Gym is a community-created Python library of procedural dataset generators and algorithmically verifiable reasoning environments for training reasoning models with reinforcement learning (RL). The goal is to generate virtually infinite training data with adjustable complexity.\nIt currently provides more than 100 tasks over many domains, including but not limited to algebra , arithmetic , computation , cognition , geometry , graph theory , logic , and many common games .\nSome tasks have a single correct answer, while others, such as Rubik's Cube and Countdown#Numbers Round>), have many correct solutions. To support this, we provide a standard interface for procedurally verifying solutions.\n🖼️ Dataset Gallery\nIn GALLERY.md, you can find example outputs of all datasets available in reasoning-gym .\n⬇️ Installation\nThe reasoning-gym package requires Python >= 3.10.\nInstall the latest published package from PyPI via pip :\nNote that this project is currently under active development, and the version published on PyPI may be a few days behind main .\n✨ Quickstart\nStarting to generate tasks using Reasoning Gym is straightforward:\nOutput:\nUse keyword arguments"
+    },
+    {
+      "name": "s2b-dev/smart-second-brain",
+      "url": "https://github.com/s2b-dev/smart-second-brain",
+      "summary": "A free, open-source Obsidian plugin that makes your vault smarter: better search, an interactive knowledge graph, and an AI assistant that knows your notes.",
+      "stars": 1370,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "local-first",
+        "obsidian",
+        "obsidian-md",
+        "obsidian-plugin",
+        "rag",
+        "semantic-search"
+      ],
+      "readme_excerpt": "<source media=\"(prefers-color-scheme: dark)\" srcset=\"\n<source media=\"(prefers-color-scheme: light)\" srcset=\"\nSmart Second Brain is a free , open-source Obsidian plugin that adds better search, an interactive knowledge graph, and an AI assistant that knows your notes.\nSearch surfaces your notes, the graph groups them into the topics your vault is actually about, and the assistant can draw on both when answering. Search and the graph work right away with no AI provider. Connecting one unlocks the full agent. Runs on desktop and mobile.\nsmartsecondbrain.dev has a demo video, the features, setup guides, and documentation.\n<source media=\"(prefers-color-scheme: dark)\" srcset=\"\nFeatures\nSearch that combines keyword matching with meaning, so you find the note you were thinking of rather than the one you typed (how it works)\nSmart Graph that works out what your vault is about: notes grouped into topics from your links, your tags, and what you wrote, with nothing to maintain (how it works)\nAgents that read and write your notes, draw charts and dashboards live from them as widgets, with skills, memory, MCP, and integrations with your other plugins\nInstall\nInstall Smart Second Brain from Obsid"
+    },
+    {
+      "name": "google-deepmind/bsuite",
+      "url": "https://github.com/google-deepmind/bsuite",
+      "summary": "bsuite is a collection of carefully-designed experiments that investigate core capabilities of a reinforcement learning (RL) agent",
+      "stars": 1570,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Behaviour Suite for Reinforcement Learning ( bsuite )\nIntroduction\nbsuite is a collection of carefully-designed experiments that investigate core\ncapabilities of a reinforcement learning (RL) agent with two main objectives.\n1. To collect clear, informative and scalable problems that capture key issues\nin the design of efficient and general learning algorithms.\n2. To study agent behavior through their performance on these shared\nbenchmarks.\nThis library automates evaluation and analysis of any agent on these benchmarks.\nIt serves to facilitate reproducible, and accessible, research on the core\nissues in RL, and ultimately the design of superior learning algorithms.\nGoing forward, we hope to incorporate more excellent experiments from the\nresearch community, and commit to a periodic review of the experiments from a\ncommittee of prominent researchers.\nFor a more comprehensive overview, see the accompanying [paper].\nTechnical overview\nbsuite is a collection of experiments , defined in the [ experiments ]\nsubdirectory. Each subdirectory corresponds to one experiment and contains:\nA file defining an RL environment, which may be configurable to provide\ndifferent levels of difficulty or di"
     }
   ]
 }

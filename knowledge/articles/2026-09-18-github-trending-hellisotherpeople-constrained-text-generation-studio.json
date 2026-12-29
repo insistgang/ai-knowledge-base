@@ -1,0 +1,30 @@
+{
+  "id": "github-20260918-hellisotherpeople-constrained-text-generation-studio",
+  "title": "Hellisotherpeople/Constrained-Text-Generation-Studio: CTGS 是 COLING 2022 论文的代码仓库，提供受约束文本生成写作助手，支持禁用字母、音节数、部分变位词等约束",
+  "source": "github-trending",
+  "source_url": "https://github.com/Hellisotherpeople/Constrained-Text-Generation-Studio",
+  "collected_at": "2026-09-18T00:00:00Z",
+  "summary": "CTGS 是 COLING 2022 论文的代码仓库，提供受约束文本生成写作助手，支持禁用字母、音节数、部分变位词等约束，通过采样前过滤或惩罚词元实现。",
+  "analysis": {
+    "tech_highlights": [
+      "在采样前对词表概率分布进行硬过滤或惩罚，保证生成文本不违反约束",
+      "支持多种约束组合，如禁用特定字母、强制音节数、部分变位词等",
+      "相比微调，在受约束写作数据集上报告了更优的困惑度"
+    ],
+    "relevance_score": 7,
+    "reason": "为受约束文本生成提供可直接使用的工具和论文实现，对 NLP 研究与创意写作开发有直接帮助，但应用范围相对专门。",
+    "risks": []
+  },
+  "tags": [
+    "constrained-generation",
+    "llm",
+    "nlp",
+    "text-generation",
+    "python"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

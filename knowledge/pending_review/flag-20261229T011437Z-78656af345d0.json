@@ -1,0 +1,1022 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-10-24T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": 6.15,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/kanishk7614/trae-ide",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 5,
+        "relevance": 7,
+        "originality": 4,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "仅描述功能概念（实时索引、diff 暂存），无架构、模型或实现细节证据"
+        },
+        {
+          "field": "originality",
+          "note": "AI 代码编辑器赛道同质化严重，证据未体现独特技术点"
+        },
+        {
+          "field": "formatting",
+          "note": "topics 含 trae-ide 等泛标签，受众仅 developer，未区分部署/运维场景"
+        }
+      ],
+      "overall_comment": "摘要准确概括了 Trae IDE 的定位与 diff 审查设计，但证据主要是安装文档，缺少可核实的核心实现细节，仓库语言为 HTML 也削弱了技术可信度。",
+      "raw": {
+        "name": "kanishk7614/trae-ide",
+        "url": "https://github.com/kanishk7614/trae-ide",
+        "summary": "Trae IDE: AI-Assisted Code Editor for Windows with Inline Generation and Multi-File Refactoring",
+        "stars": 119,
+        "language": "HTML",
+        "topics": [
+          "desktop-app",
+          "productivity",
+          "software",
+          "software-engineering",
+          "trae-ide",
+          "utilities",
+          "windows",
+          "windows-10",
+          "windows-11",
+          "windows-app"
+        ],
+        "readme_excerpt": "Trae IDE: AI-Assisted Code Editor with Inline Generation & Multi-File Context Windows 10 & 11\n🛠️ PowerShell Setup Button\nTrae IDE is an AI-assisted code editor for Windows 10 and 11 that combines a full-featured development environment with a project-aware assistant capable of inline code generation, multi-file context reasoning, and natural language refactoring. It maintains a live index of the workspace so that generated suggestions, terminal command recommendations, and cross-file edits are grounded in the actual repository rather than isolated snippets. Built for full-stack application development, Trae IDE stages every proposed change as a reviewable diff, ensuring that assistant-driven modifications remain auditable and subject to explicit developer approval. This document covers installation requirements, configuration paths, keyboard shortcuts, command-line flags, and Windows-specific diagnostics for power users and managed deployments.\n✅ Requirements\nOS: Windows 10 / 11\nShell: PowerShell 5.1+ or PowerShell 7+\nNetwork: internet access to download the script\nPrivileges: standard user\nFeatures\nInline Code Generation : Generates code completions and full function bodies direct"
+      },
+      "analysis": {
+        "summary": "Trae IDE 是面向 Windows 10/11 的 AI 辅助代码编辑器，支持内联代码生成、多文件上下文推理与自然语言重构，变更以可审查 diff 呈现。",
+        "tech_highlights": [
+          "基于工作区实时索引的多文件上下文推理，使建议与跨文件编辑贴合实际仓库",
+          "所有 AI 提议的修改以可审查 diff 暂存，需开发者显式批准，保证可审计性",
+          "面向 Windows 10/11 的 PowerShell 安装脚本与诊断说明，覆盖快捷键、命令行参数等配置"
+        ],
+        "relevance_score": 5,
+        "reason": "项目定位为 AI 辅助 IDE，具备多文件上下文与 diff 审查等实用设计，但仓库语言为 HTML、描述偏安装文档，未见可核实的核心实现或开源代码，短期对开发/研究的直接价值有限，值得了解。",
+        "suggested_tags": [
+          "ai-code-editor",
+          "windows",
+          "code-generation",
+          "refactoring",
+          "developer-tools"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 7,
+      "source": "github",
+      "source_index": 6,
+      "alignment_valid": true,
+      "weighted_total": 6.95,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/awkoy/replicate-flux-mcp",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 7,
+        "relevance": 7,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "未提及依赖 Replicate API token 与计费这一使用前提"
+        },
+        {
+          "field": "formatting",
+          "note": "suggested_tags 未包含 replicate-mcp 等仓库自带 topic，标签与来源 topics 不完全一致"
+        }
+      ],
+      "overall_comment": "摘要准确，技术点（stdio、模型列表、SVG、本地缓存）均有来源支持；本质是 Replicate API 的 MCP 封装，创新性有限，依赖付费 token。",
+      "raw": {
+        "name": "awkoy/replicate-flux-mcp",
+        "url": "https://github.com/awkoy/replicate-flux-mcp",
+        "summary": "MCP for Replicate Flux Model - A powerful tool for generating customized images and SVG assets that match specific coding vibes and aesthetic styles. Streamline your visual asset creation process with AI-powered design generation tailored for developers.",
+        "stars": 107,
+        "language": "TypeScript",
+        "topics": [
+          "ai-image-generation",
+          "image-mcp",
+          "replicate-mcp",
+          "svg-generator",
+          "svg-mcp"
+        ],
+        "readme_excerpt": "Replicate Flux MCP\nEnglish 中文\n<a href=\"\nReplicate Flux MCP is a Model Context Protocol server that lets an AI assistant generate and edit images, generate SVGs and run any other model on Replicate. It runs locally over stdio and talks to Replicate with your own API token.\nText-to-image with FLUX Schnell by default, or another model from a built-in list (FLUX.1, FLUX.2, FLUX.3, Kontext, Imagen 4, Ideogram v3 Turbo).\nBatches, variants, instruction-based image editing and SVG generation with Recraft V3 SVG.\nAn escape hatch for any Replicate model, with model search and input-schema lookup.\nOptional local copies of every generated file, since Replicate output URLs expire after an hour.\nContents\nQuick start\nClient configuration\nTools\nModels\nEnvironment variables\nResources\nPrompts\nDocker\nDevelopment\nTroubleshooting\nExamples\nContributing · License · Links\nQuick start\n1. Install Node.js 22 or later ( node --version ).\n2. Get a Replicate API token at replicate.com/account/api-tokens. Every generation is billed to that account, so it needs credit or a payment method (billing).\n3. Add the server to your MCP client. For Claude Desktop, open Settings → Developer → Edit Config (the file is claud"
+      },
+      "analysis": {
+        "summary": "基于 TypeScript 的 MCP 服务器，通过 Replicate API 让 AI 助手生成/编辑图像与 SVG，支持 FLUX 等模型及任意 Replicate 模型。",
+        "tech_highlights": [
+          "MCP 协议 stdio 本地运行，接入 Claude Desktop 等客户端",
+          "默认 FLUX Schnell 文生图，支持 FLUX.1/2/3、Kontext、Imagen 4、Ideogram v3 等模型",
+          "支持批量生成、变体、指令式图像编辑与 Recraft V3 SVG 生成",
+          "通用 Replicate 模型调用通道，含模型搜索与输入 schema 查询",
+          "可选本地保存生成文件，规避 Replicate 输出 URL 一小时过期"
+        ],
+        "relevance_score": 6,
+        "reason": "面向开发者的实用 MCP 集成，能直接为 AI 助手补齐图像/SVG 生成能力，但本质是 Replicate API 的封装，依赖付费 token，创新性与通用影响有限。",
+        "suggested_tags": [
+          "mcp",
+          "ai-image-generation",
+          "replicate",
+          "svg",
+          "typescript"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "source": "github",
+      "source_index": 7,
+      "alignment_valid": true,
+      "weighted_total": 6.9,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/NandhaKishorM/sthiti",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 6,
+        "relevance": 7,
+        "originality": 8,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "“不遗忘旧知识”等表述为项目自述主张，摘要未标注其未经独立验证"
+        },
+        {
+          "field": "technical_depth",
+          "note": "README 摘录未提供具体基准数据、模型规模或可扩展性证据，无法支撑效果判断"
+        }
+      ],
+      "overall_comment": "摘要忠实转述了“每主题新增两个神经元、不改原权重”的核心思路，方向有价值且具特色；但证据仅为自述性主张，缺少可核实的基准结果与独立验证，技术深度受限。",
+      "raw": {
+        "name": "NandhaKishorM/sthiti",
+        "url": "https://github.com/NandhaKishorM/sthiti",
+        "summary": "A language model that keeps learning, one fact at a time, with or without an answer key, and forgets nothing it knew. An open project on safe superintelligence from Embedding Space.",
+        "stars": 184,
+        "language": "Python",
+        "topics": [
+          "ai-safety",
+          "continual-learning",
+          "interpretability",
+          "knowledge-editing",
+          "llm",
+          "machine-learning",
+          "python-package"
+        ],
+        "readme_excerpt": "A language model that keeps learning, one fact at a time, with or without an answer key, and forgets nothing it knew.\nAn open project on safe superintelligence from Embedding Space.\nQuick start ·\nHow it works ·\nResults ·\nUsing it ·\nLimitations ·\nThe full record\nQuick start\npip install sthiti\nThe first fact also reads some ordinary text once, so the new neurons learn what to stay silent on (about a minute on\na GPU); after that each fact takes a second or two on a GPU. To learn without an answer key, give {\"text\": \"...\"}\ninstead. From the command line, one JSON item per line:\nsthiti learn Qwen/Qwen3.5-0.8B --out ./with-facts < facts.jsonl\nTry it on a free T4: the Colab notebook.\nIn short. Sthiti teaches a language model new facts after release, one at a time, for as long as it is used,\nwithout taking away anything it already knew. Every new subject gets two new neurons in one early layer of the\nmodel: together they recognise the subject's name, stay silent on everything else, and add the answer when the name\nappears. None of its existing weights change: the two neurons are added beside them, in the same layer. It learns from\nquestions with answers, or from plain sentences with no ans"
+      },
+      "analysis": {
+        "summary": "Sthiti 是一个 Python 包，通过为每个新主题在模型早期层添加两个神经元来持续学习新事实，声称不修改原有权重、不遗忘旧知识，支持有答案或无答案学习。",
+        "tech_highlights": [
+          "每个新主题在早期层新增两个神经元，原有权重保持不变",
+          "支持有答案键和无答案键（纯文本）两种学习模式",
+          "提供 pip 安装与命令行 JSONL 批量学习接口，可在 T4 GPU 上运行"
+        ],
+        "relevance_score": 6,
+        "reason": "项目针对持续学习与知识编辑这一有价值方向，思路清晰且易用，但 README 仅给出自述性主张，未提供可核实的基准结果或独立验证，实际效果与可扩展性尚不确定，短期价值有限。",
+        "suggested_tags": [
+          "continual-learning",
+          "knowledge-editing",
+          "llm",
+          "ai-safety",
+          "interpretability"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "source": "github",
+      "source_index": 9,
+      "alignment_valid": true,
+      "weighted_total": 6.6,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/aozyildirim/Agena",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 6,
+        "relevance": 7,
+        "originality": 6,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "“production-ready”为项目自述，摘要未标注其缺乏可核实证据"
+        },
+        {
+          "field": "technical_depth",
+          "note": "6 个 pip 包与 TypeScript 主语言并存的具体构成未核实，架构细节缺失"
+        },
+        {
+          "field": "formatting",
+          "note": "audience 中的 devops-engineer、platform-engineer 在来源中无直接依据"
+        }
+      ],
+      "overall_comment": "摘要抓住了本地 CLI 桥接与端到端 PR 自动化闭环两个要点；但 README 多为营销性描述，“production-ready”声明缺少架构细节、测试与基准数据支撑。",
+      "raw": {
+        "name": "aozyildirim/Agena",
+        "url": "https://github.com/aozyildirim/Agena",
+        "summary": "Agentic AI platform with pixel agent technology — autonomous code generation, PR automation & multi-tenant SaaS",
+        "stars": 103,
+        "language": "TypeScript",
+        "topics": [
+          "agentic-ai",
+          "agentic-ai-development",
+          "agentic-workflow",
+          "ai-agents",
+          "crewai",
+          "pixel",
+          "pixel-agents"
+        ],
+        "readme_excerpt": "AGENA — Agentic AI Platform for Autonomous Code Generation\nThe open-source agentic AI platform that writes code, reviews quality, and ships pull requests autonomously.\nAGENA is a production-ready, multi-tenant agentic AI orchestration platform. It coordinates LLM-powered agents to analyze tasks, generate code, review changes, and create pull requests — fully autonomously. Built as a monorepo with 6 pip-installable packages .\nWhy AGENA?\n🔑 No API keys, no per-token billing — AGENA runs on your existing Claude Code / Codex CLI subscription locally via a host bridge. Your plan does the work; nothing is metered per token.\n🔁 The full loop, autonomously — production error (Sentry / New Relic) → task → AI fix → pull request → merge → issue auto-resolved.\n🧩 Where your work already lives — Sentry, New Relic, Jira, YouTrack, Azure DevOps, GitHub. Pulls real sprint items and ships real PRs.\n🔒 Self-hostable & multi-tenant — your code and repos stay on your own infrastructure (bring-your-own runtime).\nDemo\nZero to fully-loaded in under a minute — sign up, complete onboarding, switch on every integration, then explore Boss Mode, the agent roster, and visual flows.\n▶ Watch the narrated product tou"
+      },
+      "analysis": {
+        "summary": "AGENA 是 TypeScript 编写的多租户 Agentic AI 编排平台，通过本地 CLI 桥接驱动智能体完成代码生成、审查与 PR 自动化，并集成 Sentry、Jira、GitHub 等工具。",
+        "tech_highlights": [
+          "通过 host bridge 复用本地 Claude Code / Codex CLI 订阅，无需 API key 与按 token 计费",
+          "端到端自治闭环：生产错误（Sentry/New Relic）→ 任务 → AI 修复 → PR → 合并 → 自动关闭 issue",
+          "多租户、可自托管，代码与仓库保留在自有基础设施",
+          "集成 Sentry、New Relic、Jira、YouTrack、Azure DevOps、GitHub 等外部系统",
+          "Monorepo 结构，README 称包含 6 个可 pip 安装的包（与 TypeScript 主语言并存，具体构成未核实）"
+        ],
+        "relevance_score": 6,
+        "reason": "项目定位清晰，覆盖错误监控到 PR 的完整自动化链路，且本地 CLI 桥接方案有成本优势；但 README 多为营销性描述，缺少可核实的架构细节、测试与基准数据，成熟度与“production-ready”声明尚待验证，短期对开发者的直接帮助有限。",
+        "suggested_tags": [
+          "agentic-ai",
+          "ai-agents",
+          "code-generation",
+          "pr-automation",
+          "multi-tenant",
+          "typescript",
+          "devops"
+        ],
+        "audience": [
+          "developer",
+          "devops-engineer",
+          "platform-engineer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 6.15,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/kanishk7614/trae-ide",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 5,
+            "relevance": 7,
+            "originality": 4,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "仅描述功能概念（实时索引、diff 暂存），无架构、模型或实现细节证据"
+            },
+            {
+              "field": "originality",
+              "note": "AI 代码编辑器赛道同质化严重，证据未体现独特技术点"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 含 trae-ide 等泛标签，受众仅 developer，未区分部署/运维场景"
+            }
+          ],
+          "overall_comment": "摘要准确概括了 Trae IDE 的定位与 diff 审查设计，但证据主要是安装文档，缺少可核实的核心实现细节，仓库语言为 HTML 也削弱了技术可信度。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 8.1,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/scientist-labs/red-candle",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "未给出性能数据或支持模型规模上限等量化证据"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 缺少 llm/local-inference 等关键标签"
+            }
+          ],
+          "overall_comment": "摘要准确，技术细节有 README 支撑（Magnus 绑定、Metal/CUDA、流式、结构化生成），Ruby 生态本地推理定位清晰。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 7.7,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/gorse-io/gorse",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "未说明具体排序模型、嵌入模型或流水线实现细节"
+            },
+            {
+              "field": "originality",
+              "note": "推荐系统引擎领域已有多个开源方案，差异化证据不足"
+            }
+          ],
+          "overall_comment": "摘要与 README 高度一致，多源推荐、多模态嵌入、LLM 排序器与 GUI 面板均有证据支持，但缺少性能与生产成熟度数据。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 7.0,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/leosssvip-dot/remotion-ad-video-skill",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 8,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "未说明 Skill 的具体实现方式、依赖版本或渲染质量证据"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 为空，缺少标签；受众含 marketer 但证据未体现非开发者使用路径"
+            }
+          ],
+          "overall_comment": "用代码化渲染替代视频生成模型的思路有特色，ad-brief.json 契约与双渲染引擎选择机制有证据支撑；但项目较新、验证有限，topics 为空。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.3,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/sqliteai/sqlite-ai",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "未提供支持的模型规模、性能或微调流程细节"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 为空，缺少 sqlite/llm 等标签"
+            },
+            {
+              "field": "summary",
+              "note": "摘要未提及项目自述 API 与功能仍在演进这一成熟度风险"
+            }
+          ],
+          "overall_comment": "SQL 内本地推理与嵌入的定位清晰，流式聚合函数、GGUF、GPU 加速有证据；但项目自述 API 仍在演进，成熟度存疑，topics 为空。"
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": 7.75,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/strands-agents/harness-sdk",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及 Rust 为 developer preview，也未说明进程内运行、无托管控制平面这一关键定位"
+            },
+            {
+              "field": "formatting",
+              "note": "suggested_tags 缺少 rust 与 python 标签，与 README 所述多语言支持不完全对应"
+            }
+          ],
+          "overall_comment": "摘要准确概括了 Strands Agents 的定位与核心能力，技术细节有 README 支持；但同类 Agent 框架竞争激烈，差异化有限，且 README 摘录不完整，成熟度与生态需进一步核实。"
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": 6.95,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/awkoy/replicate-flux-mcp",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 7,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及依赖 Replicate API token 与计费这一使用前提"
+            },
+            {
+              "field": "formatting",
+              "note": "suggested_tags 未包含 replicate-mcp 等仓库自带 topic，标签与来源 topics 不完全一致"
+            }
+          ],
+          "overall_comment": "摘要准确，技术点（stdio、模型列表、SVG、本地缓存）均有来源支持；本质是 Replicate API 的 MCP 封装，创新性有限，依赖付费 token。"
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": 6.9,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/NandhaKishorM/sthiti",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 8,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "“不遗忘旧知识”等表述为项目自述主张，摘要未标注其未经独立验证"
+            },
+            {
+              "field": "technical_depth",
+              "note": "README 摘录未提供具体基准数据、模型规模或可扩展性证据，无法支撑效果判断"
+            }
+          ],
+          "overall_comment": "摘要忠实转述了“每主题新增两个神经元、不改原权重”的核心思路，方向有价值且具特色；但证据仅为自述性主张，缺少可核实的基准结果与独立验证，技术深度受限。"
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": 7.5,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/google/adk-go",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "README 摘录在“Deploy Anywhere”处截断，部署与评估能力细节缺乏证据"
+            },
+            {
+              "field": "formatting",
+              "note": "suggested_tags 未包含仓库 topic 中的 a2a，与来源 topics 不完全对应"
+            }
+          ],
+          "overall_comment": "摘要准确反映 Google ADK Go 版的代码优先、模块化多智能体与云原生定位，技术点有来源支持；项目较新，生态成熟度待观察，README 摘录信息有限。"
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": 6.6,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/aozyildirim/Agena",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "“production-ready”为项目自述，摘要未标注其缺乏可核实证据"
+            },
+            {
+              "field": "technical_depth",
+              "note": "6 个 pip 包与 TypeScript 主语言并存的具体构成未核实，架构细节缺失"
+            },
+            {
+              "field": "formatting",
+              "note": "audience 中的 devops-engineer、platform-engineer 在来源中无直接依据"
+            }
+          ],
+          "overall_comment": "摘要抓住了本地 CLI 桥接与端到端 PR 自动化闭环两个要点；但 README 多为营销性描述，“production-ready”声明缺少架构细节、测试与基准数据支撑。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 10,
+        "total_count": 10,
+        "passed_count": 6
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-10-24.json",
+    "knowledge/articles/2026-10-24-github-trending-scientist-labs-red-candle.json",
+    "knowledge/articles/2026-10-24-github-trending-gorse-io-gorse.json",
+    "knowledge/articles/2026-10-24-github-trending-leosssvip-dot-remotion-ad-video-skill.json",
+    "knowledge/articles/2026-10-24-github-trending-sqliteai-sqlite-ai.json",
+    "knowledge/articles/2026-10-24-github-trending-strands-agents-harness-sdk.json",
+    "knowledge/articles/2026-10-24-github-trending-google-adk-go.json",
+    "knowledge/metrics/cost-2026-10-24.json"
+  ],
+  "flagged_at": "2026-12-29T01:14:37Z",
+  "iteration": 1,
+  "analyses_count": 4,
+  "analyses": [
+    {
+      "summary": "Trae IDE 是面向 Windows 10/11 的 AI 辅助代码编辑器，支持内联代码生成、多文件上下文推理与自然语言重构，变更以可审查 diff 呈现。",
+      "tech_highlights": [
+        "基于工作区实时索引的多文件上下文推理，使建议与跨文件编辑贴合实际仓库",
+        "所有 AI 提议的修改以可审查 diff 暂存，需开发者显式批准，保证可审计性",
+        "面向 Windows 10/11 的 PowerShell 安装脚本与诊断说明，覆盖快捷键、命令行参数等配置"
+      ],
+      "relevance_score": 5,
+      "reason": "项目定位为 AI 辅助 IDE，具备多文件上下文与 diff 审查等实用设计，但仓库语言为 HTML、描述偏安装文档，未见可核实的核心实现或开源代码，短期对开发/研究的直接价值有限，值得了解。",
+      "suggested_tags": [
+        "ai-code-editor",
+        "windows",
+        "code-generation",
+        "refactoring",
+        "developer-tools"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "基于 TypeScript 的 MCP 服务器，通过 Replicate API 让 AI 助手生成/编辑图像与 SVG，支持 FLUX 等模型及任意 Replicate 模型。",
+      "tech_highlights": [
+        "MCP 协议 stdio 本地运行，接入 Claude Desktop 等客户端",
+        "默认 FLUX Schnell 文生图，支持 FLUX.1/2/3、Kontext、Imagen 4、Ideogram v3 等模型",
+        "支持批量生成、变体、指令式图像编辑与 Recraft V3 SVG 生成",
+        "通用 Replicate 模型调用通道，含模型搜索与输入 schema 查询",
+        "可选本地保存生成文件，规避 Replicate 输出 URL 一小时过期"
+      ],
+      "relevance_score": 6,
+      "reason": "面向开发者的实用 MCP 集成，能直接为 AI 助手补齐图像/SVG 生成能力，但本质是 Replicate API 的封装，依赖付费 token，创新性与通用影响有限。",
+      "suggested_tags": [
+        "mcp",
+        "ai-image-generation",
+        "replicate",
+        "svg",
+        "typescript"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "Sthiti 是一个 Python 包，通过为每个新主题在模型早期层添加两个神经元来持续学习新事实，声称不修改原有权重、不遗忘旧知识，支持有答案或无答案学习。",
+      "tech_highlights": [
+        "每个新主题在早期层新增两个神经元，原有权重保持不变",
+        "支持有答案键和无答案键（纯文本）两种学习模式",
+        "提供 pip 安装与命令行 JSONL 批量学习接口，可在 T4 GPU 上运行"
+      ],
+      "relevance_score": 6,
+      "reason": "项目针对持续学习与知识编辑这一有价值方向，思路清晰且易用，但 README 仅给出自述性主张，未提供可核实的基准结果或独立验证，实际效果与可扩展性尚不确定，短期价值有限。",
+      "suggested_tags": [
+        "continual-learning",
+        "knowledge-editing",
+        "llm",
+        "ai-safety",
+        "interpretability"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "AGENA 是 TypeScript 编写的多租户 Agentic AI 编排平台，通过本地 CLI 桥接驱动智能体完成代码生成、审查与 PR 自动化，并集成 Sentry、Jira、GitHub 等工具。",
+      "tech_highlights": [
+        "通过 host bridge 复用本地 Claude Code / Codex CLI 订阅，无需 API key 与按 token 计费",
+        "端到端自治闭环：生产错误（Sentry/New Relic）→ 任务 → AI 修复 → PR → 合并 → 自动关闭 issue",
+        "多租户、可自托管，代码与仓库保留在自有基础设施",
+        "集成 Sentry、New Relic、Jira、YouTrack、Azure DevOps、GitHub 等外部系统",
+        "Monorepo 结构，README 称包含 6 个可 pip 安装的包（与 TypeScript 主语言并存，具体构成未核实）"
+      ],
+      "relevance_score": 6,
+      "reason": "项目定位清晰，覆盖错误监控到 PR 的完整自动化链路，且本地 CLI 桥接方案有成本优势；但 README 多为营销性描述，缺少可核实的架构细节、测试与基准数据，成熟度与“production-ready”声明尚待验证，短期对开发者的直接帮助有限。",
+      "suggested_tags": [
+        "agentic-ai",
+        "ai-agents",
+        "code-generation",
+        "pr-automation",
+        "multi-tenant",
+        "typescript",
+        "devops"
+      ],
+      "audience": [
+        "developer",
+        "devops-engineer",
+        "platform-engineer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 6.15,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/kanishk7614/trae-ide",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 5,
+          "relevance": 7,
+          "originality": 4,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "仅描述功能概念（实时索引、diff 暂存），无架构、模型或实现细节证据"
+          },
+          {
+            "field": "originality",
+            "note": "AI 代码编辑器赛道同质化严重，证据未体现独特技术点"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 含 trae-ide 等泛标签，受众仅 developer，未区分部署/运维场景"
+          }
+        ],
+        "overall_comment": "摘要准确概括了 Trae IDE 的定位与 diff 审查设计，但证据主要是安装文档，缺少可核实的核心实现细节，仓库语言为 HTML 也削弱了技术可信度。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 8.1,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/scientist-labs/red-candle",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "未给出性能数据或支持模型规模上限等量化证据"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 缺少 llm/local-inference 等关键标签"
+          }
+        ],
+        "overall_comment": "摘要准确，技术细节有 README 支撑（Magnus 绑定、Metal/CUDA、流式、结构化生成），Ruby 生态本地推理定位清晰。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 7.7,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/gorse-io/gorse",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "未说明具体排序模型、嵌入模型或流水线实现细节"
+          },
+          {
+            "field": "originality",
+            "note": "推荐系统引擎领域已有多个开源方案，差异化证据不足"
+          }
+        ],
+        "overall_comment": "摘要与 README 高度一致，多源推荐、多模态嵌入、LLM 排序器与 GUI 面板均有证据支持，但缺少性能与生产成熟度数据。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 7.0,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/leosssvip-dot/remotion-ad-video-skill",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 8,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "未说明 Skill 的具体实现方式、依赖版本或渲染质量证据"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 为空，缺少标签；受众含 marketer 但证据未体现非开发者使用路径"
+          }
+        ],
+        "overall_comment": "用代码化渲染替代视频生成模型的思路有特色，ad-brief.json 契约与双渲染引擎选择机制有证据支撑；但项目较新、验证有限，topics 为空。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.3,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/sqliteai/sqlite-ai",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "未提供支持的模型规模、性能或微调流程细节"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 为空，缺少 sqlite/llm 等标签"
+          },
+          {
+            "field": "summary",
+            "note": "摘要未提及项目自述 API 与功能仍在演进这一成熟度风险"
+          }
+        ],
+        "overall_comment": "SQL 内本地推理与嵌入的定位清晰，流式聚合函数、GGUF、GPU 加速有证据；但项目自述 API 仍在演进，成熟度存疑，topics 为空。"
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": 7.75,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/strands-agents/harness-sdk",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及 Rust 为 developer preview，也未说明进程内运行、无托管控制平面这一关键定位"
+          },
+          {
+            "field": "formatting",
+            "note": "suggested_tags 缺少 rust 与 python 标签，与 README 所述多语言支持不完全对应"
+          }
+        ],
+        "overall_comment": "摘要准确概括了 Strands Agents 的定位与核心能力，技术细节有 README 支持；但同类 Agent 框架竞争激烈，差异化有限，且 README 摘录不完整，成熟度与生态需进一步核实。"
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": 6.95,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/awkoy/replicate-flux-mcp",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 7,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及依赖 Replicate API token 与计费这一使用前提"
+          },
+          {
+            "field": "formatting",
+            "note": "suggested_tags 未包含 replicate-mcp 等仓库自带 topic，标签与来源 topics 不完全一致"
+          }
+        ],
+        "overall_comment": "摘要准确，技术点（stdio、模型列表、SVG、本地缓存）均有来源支持；本质是 Replicate API 的 MCP 封装，创新性有限，依赖付费 token。"
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": 6.9,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/NandhaKishorM/sthiti",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 8,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "“不遗忘旧知识”等表述为项目自述主张，摘要未标注其未经独立验证"
+          },
+          {
+            "field": "technical_depth",
+            "note": "README 摘录未提供具体基准数据、模型规模或可扩展性证据，无法支撑效果判断"
+          }
+        ],
+        "overall_comment": "摘要忠实转述了“每主题新增两个神经元、不改原权重”的核心思路，方向有价值且具特色；但证据仅为自述性主张，缺少可核实的基准结果与独立验证，技术深度受限。"
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": 7.5,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/google/adk-go",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "README 摘录在“Deploy Anywhere”处截断，部署与评估能力细节缺乏证据"
+          },
+          {
+            "field": "formatting",
+            "note": "suggested_tags 未包含仓库 topic 中的 a2a，与来源 topics 不完全对应"
+          }
+        ],
+        "overall_comment": "摘要准确反映 Google ADK Go 版的代码优先、模块化多智能体与云原生定位，技术点有来源支持；项目较新，生态成熟度待观察，README 摘录信息有限。"
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": 6.6,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/aozyildirim/Agena",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "“production-ready”为项目自述，摘要未标注其缺乏可核实证据"
+          },
+          {
+            "field": "technical_depth",
+            "note": "6 个 pip 包与 TypeScript 主语言并存的具体构成未核实，架构细节缺失"
+          },
+          {
+            "field": "formatting",
+            "note": "audience 中的 devops-engineer、platform-engineer 在来源中无直接依据"
+          }
+        ],
+        "overall_comment": "摘要抓住了本地 CLI 桥接与端到端 PR 自动化闭环两个要点；但 README 多为营销性描述，“production-ready”声明缺少架构细节、测试与基准数据支撑。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 10,
+      "total_count": 10,
+      "passed_count": 6
+    }
+  },
+  "errors": []
+}

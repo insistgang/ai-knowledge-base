@@ -1,0 +1,31 @@
+{
+  "id": "github-20261105-ucsc-vlaa-medreason",
+  "title": "UCSC-VLAA/MedReason: MedReason 利用医学知识图谱将临床问答转化为逐步推理链，构建 32,682 条高质量医学推理数据集，并开源 Me",
+  "source": "github-trending",
+  "source_url": "https://github.com/UCSC-VLAA/MedReason",
+  "collected_at": "2026-11-05T00:00:00Z",
+  "summary": "MedReason 利用医学知识图谱将临床问答转化为逐步推理链，构建 32,682 条高质量医学推理数据集，并开源 MedReason-8B 模型与生成代码。",
+  "analysis": {
+    "tech_highlights": [
+      "基于结构化医学知识图谱生成可解释的思维路径（thinking paths）",
+      "覆盖 7 个医学数据集，产出 32,682 条带逐步解释的问答对",
+      "开源 SFT 数据、模型（MedReason-8B）及 CoT 生成代码",
+      "据 README 称，微调后的 MedReason-8B 达到 SOTA 性能"
+    ],
+    "relevance_score": 7,
+    "reason": "面向医疗 LLM 推理的可解释性与忠实性，提供可直接用于 SFT 的数据集、模型和生成管线，对医疗 AI 开发者与研究者有直接帮助；但领域较专，且 SOTA 等性能声明来自项目自述，未独立核实。",
+    "risks": []
+  },
+  "tags": [
+    "medical-llm",
+    "knowledge-graph",
+    "chain-of-thought",
+    "dataset",
+    "reasoning"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

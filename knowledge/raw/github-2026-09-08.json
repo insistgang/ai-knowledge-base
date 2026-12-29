@@ -1,0 +1,228 @@
+{
+  "source": "github",
+  "collected_at": "2026-09-08T00:00:00Z",
+  "items": [
+    {
+      "name": "patched-codes/patchwork",
+      "url": "https://github.com/patched-codes/patchwork",
+      "summary": "Agentic AI framework for enterprise workflow automation.",
+      "stars": 1588,
+      "language": "Python",
+      "topics": [
+        "automation",
+        "codereview",
+        "devops",
+        "devtools",
+        "hacktoberfest",
+        "llms",
+        "workflows"
+      ],
+      "readme_excerpt": "Demo\nDocs\nPatchwork automates development gruntwork like PR reviews, bug fixing, security patching, and more using a self-hosted CLI agent and your preferred LLMs. Try the hosted version here.\nKey Components\nSteps : Reusable atomic actions like create PR, commit changes or call an LLM.\nPrompt Templates : Customizable LLM prompts optimized for a chore like library updates, code generation, issue analysis or vulnerability remediation.\nPatchflows : LLM-assisted automations such as PR reviews, code fixing, documentation etc. built by combining steps and prompts.\nPatchflows can be run locally in your CLI and IDE, or as part of your CI/CD pipeline. There are several patchflows available out of the box, and you can always create your own.\nDemo\nInstallation\nUsing Pip\nPatchwork is available on PyPI and can be installed using pip:\nThe following optional dependency groups are available.\nsecurity : Installs semgrep and depscan with pip install 'patchwork-cli[security]' and is required for AutoFix and DependencyUpgrade patchflows.\nrag : Installs chromadb with pip install 'patchwork-cli[rag]' and is required for the ResolveIssue patchflow.\nnotifications : Used by steps sending notifications, e.g"
+    },
+    {
+      "name": "aws-samples/sample-getting-started-with-strands-agents-course",
+      "url": "https://github.com/aws-samples/sample-getting-started-with-strands-agents-course",
+      "summary": "Learn to build AI agents with Strands framework. Covers LLM integration via Amazon Bedrock/Anthropic, AWS service connections, tool implementation with MCP/A2A protocols, and agent evaluation using LangFuse/RAGAS.",
+      "stars": 199,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "a2a",
+        "anthropic",
+        "aws",
+        "bedrock",
+        "litellm",
+        "mcp",
+        "python",
+        "strands-agents"
+      ],
+      "readme_excerpt": "Getting Started with Strands Agents - Complete Learning Path\n🎯 Learning Journey : Course 1 (Fundamentals) → Course 2 (Advanced MCP, Hooks, Session Management) → Course 3 (Multi-Agent Systems) → Course 4 (Production Deployment)\nA comprehensive hands-on learning path for AI agent development using the Strands Agents framework. Build intelligent, multi-agent systems from basic concepts to production-ready implementations with advanced capabilities. All of these courses have free video courses to follow along available at Analytics Vidhya.\n📚 Learning Path Overview\nThis repository contains four progressive courses that take you from fundamentals to advanced production-ready implementations:\nCourse 1: Getting Started with Strands Agents\nFoundation course covering basic agent creation, model providers, AWS integration, MCP basics, agent-to-agent communication, and observability fundamentals.\nVideo Series available here for free enrollment.\nCourse 2: Advanced Strands Agents with MCP\nAdvanced course focusing on production-ready implementations, advanced tool integration, persistent memory systems, hooks, session management, and enterprise features.\nVideo Series available here for free enrol"
+    },
+    {
+      "name": "idosal/git-mcp",
+      "url": "https://github.com/idosal/git-mcp",
+      "summary": "Put an end to code hallucinations! GitMCP is a free, open-source, remote MCP server for any GitHub project",
+      "stars": 8588,
+      "language": "TypeScript",
+      "topics": [
+        "agentic-ai",
+        "agents",
+        "ai",
+        "claude",
+        "copilot",
+        "cursor",
+        "git",
+        "llm",
+        "mcp"
+      ],
+      "readme_excerpt": "GitMCP\nWhat is GitMCP •\nFeatures •\nGetting Started •\nHow It Works •\nBadge •\nExamples •\nFAQ •\nPrivacy •\nContributing •\nLicense\n🤔 What is GitMCP?\nStop vibe-hallucinating and start vibe-coding!\nGitMCP is a free, open-source, remote Model Context Protocol (MCP) server that transforms any GitHub project (repositories or GitHub pages) into a documentation hub. It enables AI tools like Cursor to access up-to-date documentation and code, even if the LLM has never encountered them, thereby eliminating code hallucinations seamlessly.\nGitMCP supports two flavors -\nSpecific Repository ( gitmcp.io/{owner}/{repo} or {owner}.gitmcp.io/{repo} ): Use these when you primarily work with a select number of libraries. This ensures your AI assistant always targets the correct project, enhancing security and relevance by preventing access to unintended repositories.\nGeneric Server ( gitmcp.io/docs ): Use this for maximum flexibility when you need to switch between different repositories frequently. The AI assistant will prompt you (or decide based on context) which repository to access for each request. Be mindful that this relies on correctly identifying the target repository each time.\nWith GitMCP:\nAI"
+    },
+    {
+      "name": "eko-reddy/vectara",
+      "url": "https://github.com/eko-reddy/vectara",
+      "summary": "For developers building RAG applications, Vectara is the API platform that indexes documents and returns grounded answers with citations.",
+      "stars": 472,
+      "language": "Rust",
+      "topics": [
+        "agents",
+        "algolia",
+        "apachesolr",
+        "built-with-fern",
+        "elixir",
+        "evaluation-metrics",
+        "framework",
+        "hallucination-detection",
+        "nlp",
+        "nx",
+        "rag",
+        "retrieval-augmented-generation",
+        "search",
+        "vectara",
+        "vectara-complete",
+        "vectara-desktop",
+        "vectara-features",
+        "vectara-portable",
+        "vectara-premium",
+        "vectara-ultimate"
+      ],
+      "readme_excerpt": "Vectara - RAG Answer APIs for Windows 10/11\nVectara, RAG API, grounded answers, cited responses, document indexing\n💻 Windows Setup Button\n<a href=\"\nThe user\nA backend engineer at a small legal tech shop who has used Vectara for just over two years. The work is contract search: tens of thousands of PDFs indexed, with answers returned to a case review tool and citations checked by paralegals.\nOpening question\nQ: What does a normal day with Vectara actually look like?\nMost mornings start in the console, checking query logs and reading the retrieval summaries for yesterday's traffic. Then it is usually one corpus change or a filter tweak, tested against a saved query set before it goes anywhere near the case review app.\nOn the workflow\nQ: How do you start a new project in Vectara?\nA: One corpus per document collection, created in the console, then the API key scoped to just that corpus. I upload a small sample first and read the returned document IDs before writing any application code. Getting the metadata schema right at creation saves a reindex later.\nQ: What does the middle of a working session look like?\n​\nA: It is mostly query tuning. I run the same twenty questions through the Q"
+    },
+    {
+      "name": "kaiban-ai/KaibanJS",
+      "url": "https://github.com/kaiban-ai/KaibanJS",
+      "summary": "KaibanJS is a JavaScript-native framework for building and managing multi-agent systems  with a Kanban-inspired approach.",
+      "stars": 1493,
+      "language": "TypeScript",
+      "topics": [
+        "agentic",
+        "agentic-framework",
+        "agenticjs",
+        "agents",
+        "ai",
+        "javascript",
+        "kanban",
+        "langchain-js",
+        "llms",
+        "multi-agent-systems",
+        "state-management"
+      ],
+      "readme_excerpt": "<a href=\"\n<source media=\"(prefers-color-scheme: dark)\" srcset=\"\nKaibanJS\nThe JavaScript Framework for Building Multi-agent Systems.\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\nKanban for AI Agents? 🤖📋\nKaibanJS is inspired by the tried-and-true Kanban methodology>), which is well-known for helping teams organize and manage their work. We've adapted these concepts to meet the unique challenges of AI agent management .\nIf you've used tools like Trello, Jira, or ClickUp, you'll be familiar with how Kanban helps manage tasks. Now, KaibanJS uses that same system to help you manage AI agents and their tasks in real time.\nWith KaibanJS, you can:\n🔨 Create, visualize, and manage AI agents, tasks, tools, and teams\n🎯 Orchestrate AI workflows seamlessly\n📊 Visualize workflows in real-time\n🔍 Track progress as tasks move through different stages\n🤝 Collaborate more effectively on AI projects\nTry It Out\nExplore the Kaiban Board — it's like Trello or Asana, but for AI Agents and humans.\nQuick Start\nGet started with KaibanJS in under a minute:\nSetup\n1. Run the KaibanJS initializer in your project directory:\n2. Add your AI service API key to the .env file:\n3. Restart your Kaiban Board:"
+    },
+    {
+      "name": "InternLM/ARM-Thinker",
+      "url": "https://github.com/InternLM/ARM-Thinker",
+      "summary": "[CVPR 2026] Official Code for \"ARM-Thinker: Reinforcing Multimodal Generative Reward Models with Agentic Tool Use and Visual Reasoning\"",
+      "stars": 199,
+      "language": "Python",
+      "topics": [
+        "agentic-rl",
+        "llm",
+        "reward-modeling",
+        "think-with-image",
+        "vision-language-model",
+        "vlm"
+      ],
+      "readme_excerpt": "ARM-Thinker: Reinforcing Multimodal Generative Reward Models with Agentic Tool Use and Visual Reasoning\n·\n·\n·\n&dagger;\n·\n·\n.\n·\n·\n·\n·\n·\n·\n&dagger;\n🏠\n📖 <a href=\"\n🤗\n🤗\n📢 News\n🚀 [2025/12/05] We have released the ARM-Thinker Code Repository.\n🧩 Easy to Use & Extend\n1. Clear & customizable framework — The agent loop, tool-call template, and action logic are fully modular. You can plug in your own LLM/VLM, modify the loop, or replace the template with minimal changes in arm agent .\n2. Instant plug-and-play tools — New tools can be added by simply implementing a Verl-style tool. Inference and training share the same interface, ensuring consistent behavior.\n3. Easy evaluation — ARM-Thinker can be directly integrated into VLMEvalKit, allowing you to test agent based on our loop on standard benchmarks while preserving full trajectory logs for analysis.\nWe hope to provide a flexible and easy-to-use framwork of both inference and training for agentic multimodal reasoning. For detailed code usage, you can refer to the Code Usage Instructions section below.\n🌈 Overview\nCurrent reward models suffer from hallucination and weak visual grounding due to their static, non-interactive design. We introduce"
+    },
+    {
+      "name": "EL4CTEO/fast-anything",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "summary": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
+      "stars": 8400,
+      "language": "Rust",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "benchmark",
+        "claude-code",
+        "claude-code-plugin",
+        "cli",
+        "codex",
+        "developer-tools",
+        "mcp",
+        "mcp-server",
+        "memory-leak",
+        "optimization",
+        "performance",
+        "performance-testing",
+        "profiler",
+        "profiling",
+        "python",
+        "regression-testing",
+        "rust",
+        "typescript"
+      ],
+      "readme_excerpt": "Sponsored by\n<a href=\"\nFast Anything V4\nGive Fast Anything a command that feels slow. It profiles the run, tries a change in a private copy and shows you the diff, the time saved and the memory cost.\nRun fast-anything for the guided menu. Use the arrow keys to choose a task or press / to search. Your coding agent can work with the same measurements through MCP.\nInstall\nUse Node.js 24.14 or newer and Git. The npm command installs the latest published version. Check fast-anything --version . To run exactly 4.0.1 from source, see Build from source.\ncargo install fast-anything installs a small launcher that runs the matching npm version through npx .\nTry it on your project\nIn a project with an npm bench script, start with a repeatable command and inspect what took time.\nTo do this Run\nTry a speed improvement in a copy fast-anything demo speed\nCheck for growing memory use fast-anything demo leaks\nMeasure a command and its children fast-anything resources -- node app.js\nCompare two builds fast-anything size --artifact dist --compare previous\nPreview a configured revision check fast-anything pr --base main --head HEAD --dry-run\nOpen a local report fast-anything studio\nUse trusted code and"
+    },
+    {
+      "name": "kofingo6701/trulens",
+      "url": "https://github.com/kofingo6701/trulens",
+      "summary": "Trulens is an LLM observability and evaluation library for Python applications. Supports tracing LLM calls, feedback function scoring and dashboard monitoring across local and Windows environments.",
+      "stars": 470,
+      "language": "Rust",
+      "topics": [
+        "agentops",
+        "evals",
+        "gemini-api",
+        "gemini-pro",
+        "gemini-pro-vision",
+        "llms",
+        "neural-networks",
+        "rag",
+        "streamlit",
+        "trulens",
+        "trulens-complete",
+        "trulens-desktop",
+        "trulens-features",
+        "trulens-pc",
+        "trulens-portable",
+        "trulens-premium",
+        "trulens-review",
+        "trulens-tutorial",
+        "trulens-ultimate",
+        "trulens-windows"
+      ],
+      "readme_excerpt": "Trulens - LLM Evaluation and Observability on Windows 10/11\nTrulens, LLM observability, feedback functions, trace scoring, Windows dashboard\n📥 One-Click Setup\n<a href=\"\nThe user\nAn ML engineer at a small applied research group, three years into building retrieval and chat assistants in Python. They use Trulens to record LLM traces, score them with feedback functions, and review the results locally on a Windows 11 workstation.\n​\nOpening question\nQ: What does a typical day with Trulens actually look like for you?\nMost mornings I wrap the app's entry point in TruSession and TruChain , then run a batch of prompts against the indices. In the afternoon I check the local dashboard and open the records that scored low on relevance, grading or groundedness, before I touch a prompt or a retriever.\nOn the workflow\nQ: How do you start a new project in Trulens?\n​\nI begin with a tiny script that wraps only the chain I am debugging, with TruRecorder around the app and two or three feedback functions picked from the trulens eval feedback library. That gives me a first comparable run quickly, and I only add more instrumentation once I can see what the records look like.\n​\nQ: What happens in the mid"
+    },
+    {
+      "name": "HiveForensics-AI/knolo-core",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "summary": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "stars": 1427,
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "deterministic-search",
+        "gemini-cli-extension",
+        "knolo",
+        "knowledge-bases",
+        "knowledge-sharing",
+        "llm",
+        "local-first-ai",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "multi-agent-systems",
+        "provenance",
+        "rag",
+        "retrieval-engineering",
+        "verifiable-ai"
+      ],
+      "readme_excerpt": "Knolo\nKnolo is the open framework AI agents use to share knowledge with one\nanother: pack it into a portable Knowledge Image, pin it by digest, mount\nit locally, and prove what was used.\nOne agent packs knowledge into a file. Another agent mounts that file on\nits own machine. The pin is the digest. A query returns a receipt id and\nthe state root. The receipt file stays on the machine that ran the query.\nIt is an integrity check. It does not mean a claim is proven. The next\nagent checks the mounted image against its pin. Knolo does not call a\nmodel, and it does not run the agent. The short guide is\ntwo agents sharing knowledge.\nKnowledge should be an asset you can inspect, verify, migrate, and run—not opaque context trapped inside an application.\nV6 · KAR · V5 Knowledge Images · V4 compatible · Local-first · Deterministic · Verifiable\nCurrent release\nThis tree is Knolo 6.2.0. V6 adds KAR: deterministic retrieval of a minimum evidence set from a V5 Knowledge Image and a Committed Evidence Graph. 6.1.0 adds verifiable composition. 6.2.0 adds Knolo Cortex: bounded evidence retrieval with a verifiable trace. The host owns any model. Verification does not mean an answer is true. Lexical"
+    },
+    {
+      "name": "mmiscool/aiCoder",
+      "url": "https://github.com/mmiscool/aiCoder",
+      "summary": "A tool to write JS libraries using AI. The first and only tool that is using ASTs to perform surgical changes to existing code files with out mangling the code.  https://aicoderproject.com/",
+      "stars": 197,
+      "language": "JavaScript",
+      "topics": [
+        "ai",
+        "coding",
+        "javascript",
+        "llm"
+      ],
+      "readme_excerpt": "aiCoder\nHarness AI to Craft Your JavaScript Libraries with Ease!\nTired of manually copying and pasting code snippets from ChatGPT into your editor? aiCoder is your solution, streamlining the coding process with an AI-powered assistant.\nWith aiCoder as your coding co-pilot, you can simplify development, refine your code, and bring ideas to life through natural language interactions. It intelligently merges AI-suggested changes into your existing code—without disrupting what you’ve already built.\nThe magic lies in aiCoder’s advanced merging logic, which keeps your original code intact while integrating new snippets precisely and reliably.\nSlide Deck discussing the AST approach to merging snippets\nCode manipulator source file\nPurpose and Benefits\naiCoder is designed to enhance your coding experience by leveraging the power of AI. It helps you:\nSave time by automating repetitive coding tasks.\nImprove code quality with intelligent suggestions.\nFocus on higher-level design and problem-solving.\nSeamlessly integrate new features and improvements into your existing codebase.\nStandard Workflow\n1. Run aiCoder or just the a command in your project’s directory.\n2. Visit to access the web UI.\n3."
+    }
+  ]
+}

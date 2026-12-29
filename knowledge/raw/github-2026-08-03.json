@@ -94,6 +94,93 @@
         "aiagentframework",
         "llms"
       ]
+    },
+    {
+      "name": "agentuniverse-ai/agentUniverse",
+      "url": "https://github.com/agentuniverse-ai/agentUniverse",
+      "summary": "agentUniverse is a LLM multi-agent framework that allows developers to easily build multi-agent applications. ",
+      "stars": 2444,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "ai",
+        "ai-agents",
+        "autonomous",
+        "awesome",
+        "awesome-list",
+        "llm",
+        "multi-agent",
+        "python"
+      ],
+      "readme_excerpt": "agentUniverse\nLanguage version: English 中文 日本語\nWhat is agentUniverse?\nagentUniverse is a multi-agent framework based on large language models. It provides flexible and easily extensible capabilities for building individual agents. The core of agentUniverse is a rich set of multi-agent collaborative pattern components (serving as a collaborative pattern factory), which allows agents to perform their respective duties and maximize their capabilities when solving problems in different fields; at the same time, agentUniverse focuses on the integration of domain experience, helping you smoothly integrate domain experience into the work of intelligent agents.🎉🎉🎉\n🌈🌈🌈agentUniverse originates from the real-world financial business practices of AntGroup ( dedicated to assisting developers and enterprises in effortlessly constructing domain-expert-level intelligent agents that collaborate to accomplish tasks.\nWe look forward to your practice and communication and sharing of Patterns in different fields through the community. This framework has already placed many useful components that have been tested in real business scenarios in terms of multi-agent cooperation, and will continue to be enr"
+    },
+    {
+      "name": "dlants/magenta.nvim",
+      "url": "https://github.com/dlants/magenta.nvim",
+      "summary": "A tool-use-focused LLM plugin for neovim.",
+      "stars": 469,
+      "language": "TypeScript",
+      "topics": [],
+      "readme_excerpt": "magenta.nvim\nMagenta provides transparent tools to empower AI workflows in neovim. It allows fluid shifting of control between the developer and the AI, from AI automation and agent-led feature planning and development.\nDeveloped by dlants.me: I was tempted by other editors due to lack of high-quality agentic coding support in neovim. I missed neovim a lot, though, so I decided to go back and implement my own. I now happily code in neovim using magenta, and find that it's just as good as cursor, windsurf, ampcode & claude code.\nI sometimes write about AI, neovim and magenta specifically:\nWith AI, you barely need a frontend framework\nHow does AI change software engineering?\nWhy I don't think AGI is imminent\nAI whiplash, and neovim in the age of AI\nAI is not mid\n🔍 Also check out pkb : A CLI for building a local knowledge base with LLM-based context augmentation and embeddings for semantic search. Can be used as a claude skill.\nNote : I mostly develop using the Anthropic provider, so Claude Opus is recommended. I decided to drop support for other providers for now, since I am more interested in exploring the features space. If another provider becomes significantly better or cheaper,"
+    },
+    {
+      "name": "LaurieWired/GhidraMCP",
+      "url": "https://github.com/LaurieWired/GhidraMCP",
+      "summary": "MCP Server for Ghidra",
+      "stars": 12418,
+      "language": "Java",
+      "topics": [],
+      "readme_excerpt": "ghidraMCP\nghidraMCP is an Model Context Protocol server for allowing LLMs to autonomously reverse engineer applications. It exposes numerous tools from core Ghidra functionality to MCP clients.\nFeatures\nMCP Server + Ghidra Plugin\nDecompile and analyze binaries in Ghidra\nAutomatically rename methods and data\nList methods, classes, imports, and exports\nInstallation\nPrerequisites\nInstall Ghidra 12.1.4\nInstall uv (or Python 3.10+ with pip install git+ then use ghidra-mcp as the command below)\nGhidra\nFirst, download the latest release from this repository. This contains the Ghidra plugin and Python MCP client. Then, you can directly import the plugin into Ghidra.\n1. Run Ghidra\n2. Select File -> Install Extensions\n3. Click the + button\n4. Select the ghidra 12.1.4 PUBLIC GhidraMCP.zip from the downloaded release\n5. Restart Ghidra\n6. Make sure the GhidraMCPPlugin is enabled in File -> Configure -> Developer\n7. Optional : Configure the port in Ghidra with Edit -> Tool Options -> GhidraMCP HTTP Server\nVideo Installation Guide:\nMCP Clients\nTheoretically, any MCP client should work with ghidraMCP. Most clients accept a JSON config like the following:\nThe server IP and port are configurable and"
+    },
+    {
+      "name": "aws-samples/generative-ai-use-cases",
+      "url": "https://github.com/aws-samples/generative-ai-use-cases",
+      "summary": "Application implementation with business use cases for safely utilizing generative AI in business operations",
+      "stars": 1413,
+      "language": "TypeScript",
+      "topics": [
+        "aws",
+        "bedrock",
+        "chatbot",
+        "claude",
+        "generative-ai",
+        "image-generation",
+        "lambda",
+        "llm",
+        "rag",
+        "react",
+        "sagemaker",
+        "typescript"
+      ],
+      "readme_excerpt": "Generative AI Use Cases (GenU)\nEnglish 日本語 한국어\nWell-architected application implementation with business use cases for utilizing generative AI in business operations\nWhat's New\nSee the Release Notes for what changed in each release, what is coming in the next one, and what to check before updating.\nGenU Usage Patterns\nHere we introduce GenU's features and options by usage pattern. For comprehensive deployment options, please refer to this document.\n[!TIP]\nClick on a usage pattern to see details\nI want to experience generative AI use cases\nGenU provides a variety of standard use cases leveraging generative AI. These use cases can serve as seeds for ideas on how to utilize generative AI in business operations, or they can be directly applied to business as-is. We plan to continuously add more refined use cases in the future. If unnecessary, you can also hide specific use cases with an option. Here are the use cases. Use cases marked (option) are turned on with a deployment option.\nUse Case\nDescription\nChat\nYou can interact with large language models (LLMs) in a chat format. The existence of platforms that allow direct dialogue with LLMs enables quick responses to specific and new use"
+    },
+    {
+      "name": "datopian/portaljs",
+      "url": "https://github.com/datopian/portaljs",
+      "summary": "🌀 AI-native framework for building data portals. Scaffold a full portal from a brief and load datasets in minutes with agentic skills — any backend (CKAN, GitHub, Frictionless).",
+      "stars": 2379,
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai",
+        "ai-agents",
+        "ckan",
+        "claude-code",
+        "data-mesh",
+        "data-portal",
+        "datahub",
+        "dataverse",
+        "dkan",
+        "mcp",
+        "nextjs",
+        "open-data",
+        "open-data-portal",
+        "opendatasoft",
+        "openmetadata",
+        "skills",
+        "socrata"
+      ],
+      "readme_excerpt": "PortalJS\nThe AI-native framework for building data portals.\nDescribe the portal you want — your agent helps you choose an architecture, scaffolds it, and loads your data.\n<a href=\"\n·\n<a href=\"\n·\nQuickstart\nCreate a portal — one command, nothing to install beyond Node 22+:\nYou get the three surfaces — Home, a Catalog ( /search ), and a dataset Showcase\n( /@ / ) — over sample data. Plain, editable Next.js, no lock-in. Add your\nown CSV/JSON to datasets.json and it renders automatically.\nBuild it with your AI assistant — PortalJS ships Claude Code\nskills that do the assembly. Install them once (into /.claude/commands ):\nThen, in a Claude Code session from any directory:\n/portaljs-new-portal scaffolds the three surfaces; /portaljs-add-dataset (or /portaljs-add-resource ) loads data;\n/portaljs-connect-ckan points it at a CKAN backend; /portaljs-deploy ships it. (All skills + install →)\nPrefer the bare template — plain Next.js, no AI, no lock-in:\nYou get Home, a Catalog ( /search ), and a dataset Showcase ( /@ / ) over\nsample data. Add your own CSV/JSON to datasets.json and it renders automatically.\n⭐ If it's useful, a star helps others find it.\nWhy PortalJS\nBuilding a data portal has alw"
     }
   ]
 }

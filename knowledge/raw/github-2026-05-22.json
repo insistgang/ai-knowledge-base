@@ -102,6 +102,130 @@
         "qqbot",
         "telegram"
       ]
+    },
+    {
+      "name": "MervinPraison/PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "summary": "Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or fully offline on your own computer.",
+      "stars": 10639,
+      "language": "Python",
+      "topics": [
+        "agents",
+        "ai",
+        "ai-agent-framework",
+        "ai-agent-sdk",
+        "ai-agents",
+        "ai-agents-sdk",
+        "aiagents",
+        "air-gapped",
+        "framework",
+        "llm",
+        "multi-agent",
+        "multi-agent-system",
+        "multi-agents",
+        "on-premise",
+        "openclaw",
+        "private-ai",
+        "python",
+        "regulated-industries",
+        "self-hosted"
+      ],
+      "readme_excerpt": "PraisonAI\nAI agents that run on your own computers, even fully offline.\n2M+ downloads · 9.3K stars · 600+ releases in the last year · 80+ contributors · MIT\nAI team chat\nFour agents work as one team, each taking its turn under its own name, with spend caps (per member, per chat). Try it in your browser (no bot tokens needed, only your model's API key, such as OPENAI API KEY ):\nThen run the same team in a Telegram group, each agent as its own bot, with a 07:00 local-time run: praisonai-bot gateway start --config examples/yaml/team-chat.yaml . Setup steps are at the top of team-chat.yaml .\nAgents\nPython agent framework: teams, workflows, memory, tools.\npip install praisonaiagents\nYour first agent\nBot\nYour agent on Telegram, Discord, Slack and WhatsApp, 24/7. Add [bot] for Discord and Slack.\npip install praisonai-bot\npraisonai-bot onboard\nCode\nAn agent in your terminal that reads and edits your code.\npip install praisonai-code\npraisonai-code code\nMCP\nYour agents and tools inside Cursor, Claude Desktop and other MCP clients.\npip install praisonai-mcp\npraisonai-mcp connect cursor\nTrain\nFine-tune an open model on your own GPUs, and train agents on past runs.\npip install \"praisonai-train["
+    },
+    {
+      "name": "containers/ramalama",
+      "url": "https://github.com/containers/ramalama",
+      "summary": "RamaLama is an open-source developer tool that simplifies the local serving of AI models from any source and facilitates their use for inference in production, all through the familiar language of containers.",
+      "stars": 3148,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "containers",
+        "cuda",
+        "hacktoberfest",
+        "hip",
+        "inference-server",
+        "intel",
+        "llamacpp",
+        "llm",
+        "podman",
+        "vllm"
+      ],
+      "readme_excerpt": "<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\nRamaLama strives to make working with AI simple, straightforward, and familiar by using OCI containers.\nDescription\nRamaLama is an open-source tool that simplifies the local use and serving of AI models for inference from any source through the familiar approach of containers. It allows engineers to use container-centric development patterns and benefits to extend to AI use cases.\nRamaLama eliminates the need to configure the host system by instead pulling a container image specific to the GPUs discovered on the host system, and allowing you to work with various models and platforms.\nEliminates the complexity for users to configure the host system for AI.\nDetects and pulls an accelerated container image specific to the GPUs on the host system, handling dependencies and hardware optimization.\nRamaLama supports multiple AI model registries, including OCI Container Registries.\nModels are treated similarly to how Podman and Docker treat container images.\nUse common container commands to work with AI models.\nRun AI models securely in rootless containers, isolating the model from the underlying host.\nKeep data secure by defaulti"
+    },
+    {
+      "name": "zhouxiaoka/autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "summary": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "stars": 25507,
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "ai-video-editor",
+        "claude-code",
+        "content-repurposing",
+        "desktop-app",
+        "douyin",
+        "instagram-reels",
+        "local-first",
+        "mcp",
+        "mcp-server",
+        "open-source",
+        "opusclip-alternative",
+        "podcast",
+        "subtitles",
+        "tiktok",
+        "video-clipping",
+        "video-editing-software",
+        "whisper",
+        "xiaohongshu",
+        "youtube-shorts"
+      ],
+      "readme_excerpt": "AutoClip\nTurn any video, link, or live stream into ready-to-post clips.\nThe open-source OpusClip alternative — local-first AI clipping for podcasts, interviews, and gaming streams with smart reframing, captions, covers, titles, and built-in MCP for AI agents . Zero subscriptions, no paywall.\n&nbsp;&nbsp;\nmacOS (Homebrew): brew install --cask autoclip\nWatch finished clips · 100+ Free Styles · Quick start · Docs · Releases\nEnglish · 简体中文 · 繁體中文 · 日本語 · 한국어 · Español · Português · Русский · Français · Bahasa Indonesia · Türkçe · Tiếng Việt · Deutsch · Italiano · Polski · ไทย · Nederlands · Українська · हिन्दी · العربية\nOverview\nDrop in a link, local video, or live stream replay — AutoClip finds the best moments, tracks the speaker, burns in captions, generates covers, and exports ready-to-post clips for TikTok, Shorts, Reels, YouTube, Douyin, Xiaohongshu, and Bilibili.\nLocal-first by design: cutting and rendering run directly on your computer with no upload queues and no monthly fee. Bring your own API key or run 100% offline with Ollama / LM Studio + Whisper / SenseVoice .\nPaste a link or drop in a file → Choose a platform and start a task → Track progress on the home screen → Open t"
+    },
+    {
+      "name": "timescale/pgai",
+      "url": "https://github.com/timescale/pgai",
+      "summary": "A suite of tools to develop RAG, semantic search, and other AI applications more easily with PostgreSQL",
+      "stars": 5785,
+      "language": "PLpgSQL",
+      "topics": [
+        "ai",
+        "llm",
+        "postgresql",
+        "rag"
+      ],
+      "readme_excerpt": "Power your RAG and Agentic applications with PostgreSQL\n<a href=\" ·\n·\n·\n<a href=\"\nAs of February 2026, this project is no longer being maintained or supported.\nA Python library that transforms PostgreSQL into a robust, production-ready retrieval engine for RAG and Agentic applications.\n🔄 Automatically create and synchronize vector embeddings from PostgreSQL data and S3 documents. Embeddings update automatically as data changes.\n🤖 Semantic Catalog: Enable natural language to SQL with AI . Automatically generate database descriptions and power text-to-SQL for agentic applications.\n🔍 Powerful vector and semantic search with pgvector and pgvectorscale.\n🛡️ Production-ready out-of-the-box: Supports batch processing for efficient embedding generation, with built-in handling for model failures, rate limits, and latency spikes.\n🐘 Works with any PostgreSQL database, including Timescale Cloud, Amazon RDS, Supabase and more.\nBasic Architecture :\nThe system consists of an application you write, a PostgreSQL database, and stateless vectorizer workers. The application defines a vectorizer configuration to embed data from sources like PostgreSQL or S3. The workers read this configuration, processe"
+    },
+    {
+      "name": "droidrun/mobilerun",
+      "url": "https://github.com/droidrun/mobilerun",
+      "summary": "Open-source mobile automation framework for Android and iOS. Use Python, the CLI, or MCP to control local devices and emulators or automate workflows across cloud phone fleets. Run mobile tests and phone benchmarks, and let AI agents control phones. 🤖",
+      "stars": 10538,
+      "language": "Python",
+      "topics": [
+        "agent-testing",
+        "ai",
+        "ai-agent",
+        "ai-framework",
+        "android",
+        "android-automation",
+        "benchmarking-framework",
+        "ios",
+        "ios-automation",
+        "mcp",
+        "mobile",
+        "mobile-agent",
+        "mobile-agent-framework",
+        "mobile-automation",
+        "mobile-testing",
+        "mobile-use",
+        "mobile-use-agent",
+        "phone",
+        "phone-automation",
+        "phone-testing"
+      ],
+      "readme_excerpt": "Computer use for Android and iOS: give an AI agent a phone.\nAn open source mobile agent framework for local and cloud phones.\nLet an AI agent navigate any app from a plain-language goal: automate testing, sign-ups, and data collection.\nUse the MCP server for Android and iOS phones from a chat, or script each tap in Python.\nDeutsch\nEspañol\nFrançais\n日本語\n한국어\nPortuguês\nРусский\n中文\nMCP · Connect a phone · Features · Examples · Extend · Documentation\nWhat does a phone use agent do?\nMobilerun is an open source framework for controlling real Android phones and iPhones, locally or in the cloud, built first for AI agents. Give a phone use agent a goal in plain language: it opens the app, reads the screen, and decides where to tap or what to type next. It can test a shopping cart or collect data from apps without an API. The same device API works without an LLM too: script taps and typing directly, or save a successful run as a macro and replay it.\nStart with one phone or run the same workflow across a fleet of devices. Each cloud phone can have its own identity:\nA phone number and mailbox let the agent receive verification codes and finish signing up.\nSaved credentials let a hosted agent sign"
     }
   ]
 }

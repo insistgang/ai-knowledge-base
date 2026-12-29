@@ -1,0 +1,199 @@
+{
+  "source": "github",
+  "collected_at": "2026-11-05T00:00:00Z",
+  "items": [
+    {
+      "name": "facebookresearch/BenchMARL",
+      "url": "https://github.com/facebookresearch/BenchMARL",
+      "summary": "BenchMARL is a library for benchmarking Multi-Agent Reinforcement Learning (MARL). BenchMARL allows to quickly compare different MARL algorithms, tasks, and models while being systematically grounded in its two core tenets: reproducibility and standardization.",
+      "stars": 702,
+      "language": "Python",
+      "topics": [
+        "benchmark",
+        "machine-learning",
+        "marl",
+        "multi-agent",
+        "multi-agent-reinforcement-learning",
+        "pytorch",
+        "reinforcement-learning",
+        "rl",
+        "robotics",
+        "torch"
+      ],
+      "readme_excerpt": "BenchMARL\nWatch the talk on multi-agent simulation and learning in BenchMARL and TorchRL.\nWatch the lecture on creating a custom scenario in VMAS and training it in BenchMARL\nWhat is BenchMARL 🧐?\nBenchMARL is a Multi-Agent Reinforcement Learning (MARL) training library created to enable reproducibility\nand benchmarking across different MARL algorithms and environments.\nIts mission is to present a standardized interface that allows easy integration of new algorithms and environments to\nprovide a fair comparison with existing solutions.\nBenchMARL uses TorchRL as its backend, which grants it high performance\nand state-of-the-art implementations.\nIt also uses hydra for flexible and modular configuration,\nand its data reporting is compatible with marl-eval\nfor standardised and statistically strong evaluations.\nBenchMARL core design tenets are:\nReproducibility through systematical grounding and standardization of configuration\nStandardised and statistically-strong plotting and reporting\nExperiments that are independent of the algorithm, environment, and model choices\nBreadth over the MARL ecosystem\nEasy implementation of new algorithms, environments, and models\nLeveraging the know-how an"
+    },
+    {
+      "name": "Glitch-Cat-Club/graph-memory-starter",
+      "url": "https://github.com/Glitch-Cat-Club/graph-memory-starter",
+      "summary": "Knowledge graph memory for AI assistants: three SQLite tables, one recursive query, one prompt hook.",
+      "stars": 293,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "graph-memory-starter\nA knowledge graph your AI assistant reads before it answers.\nThree SQLite tables, one recursive query, one prompt hook. No server, no API key.\nPurpose: demonstrate the design's effectiveness so you can apply it to your own system.\nWhich one\nrag/ works on notes as they are, matches meaning when words differ\ngraph modelled docs, typed links, multi-hop answers walked by code\nStart with rag/. Move up when your questions chain facts across\ndocuments and you are willing to model for it.\nSet up\nTwo pastes, both for Claude Code, opened in the folder you keep your notes in.\nThe first is the RAG. The second is the digest, which turns every session you\nclose into a note the RAG can find.\nCheck Python first. In a terminal, try python3 --version , then\npython --version , then py --version . One of them prints a 3.x version. If\nnone does, install Python from python.org with \"Add to PATH\" ticked.\nPaste one, the RAG\nThen /exit and open Claude Code again, so the hook loads.\nPaste two, the digest\nThen /exit and open Claude Code again.\nWhich model does what\nbge-small-en-v1.5 local, 67 MB, your CPU, no key. Turns text into a\n384-dim vector for the meaning leg of the search. Downlo"
+    },
+    {
+      "name": "tkn-tub/ns3-gym",
+      "url": "https://github.com/tkn-tub/ns3-gym",
+      "summary": "ns3-gym - The Playground for Reinforcement Learning in Networking Research",
+      "stars": 700,
+      "language": "C++",
+      "topics": [
+        "gym-environment",
+        "ns3",
+        "openai-gym",
+        "reinforcement-learning",
+        "reinforcement-learning-environments"
+      ],
+      "readme_excerpt": "ns3-gym\n============\nOpenAI Gym is a toolkit for reinforcement learning (RL) widely used in research. The network simulator ns-3 is the de-facto standard for academic and industry studies in the areas of networking protocols and communication technologies. ns3-gym is a framework that integrates both OpenAI Gym and ns-3 in order to encourage usage of RL in networking research.\nInstallation\n============\nWe recommend using Linux (e.g. Ubuntu 22 or higher).\n1. Install all dependencies required by ns-3.\nCheck ns-3 requirements\n2. Install ZMQ, Protocol Buffers and pkg-config libs:\n3. Download and install ns3\n4. Clone ns3-gym repository into contrib directory and change the branch:\nCheck working with cmake\nIt is important to use the opengym as the name of the ns3-gym app directory.\n5. Configure and build ns-3 project:\nNote: Opengym Protocol Buffer messages (C++ and Python) are build during configure.\n6. Install ns3gym located in model/ns3gym (Python3 required)\nor\n7. (Optional) Install all libraries required by your agent (like tensorflow, keras, etc.).\n8. Run example:\n9. (Optional) Start ns-3 simulation script and Gym agent separately in two terminals (useful for debugging):\nExamples\n===="
+    },
+    {
+      "name": "ThHanke/ontosphere",
+      "url": "https://github.com/ThHanke/ontosphere",
+      "summary": "Browser-based RDF/ontology knowledge graph editor — load RDF from files, URLs or SPARQL endpoints; author nodes and edges on the canvas; run OWL-RL reasoning; apply multi-algorithm layout and clustering. AI-native via MCP tool surface and relay bridge. Fully client-side, no backend required.",
+      "stars": 290,
+      "language": "TypeScript",
+      "topics": [
+        "fair-data",
+        "graph-editor",
+        "json-ld",
+        "knowledge-graph",
+        "linked-data",
+        "mcp",
+        "model-context-protocol",
+        "ontology",
+        "owl",
+        "rdf",
+        "reactodia",
+        "reasoning",
+        "semantic-web",
+        "sparql",
+        "turtle",
+        "visualization"
+      ],
+      "readme_excerpt": "Knowledge graphs, verified in your browser.\nOntosphere loads RDF and OWL data, reasons over it with a complete OWL 2 DL reasoner, validates it with SHACL\nagainst what the reasoner inferred, and proposes repairs the reasoner has checked.\nNo server. No installation. Your records stay in your browser.\nComplete · OWL 2 DL &nbsp;·&nbsp; Aware · validation sees inference &nbsp;·&nbsp; Private · 100&#37; client-side\n&nbsp;\n&nbsp;\n&nbsp;\nSilence is not conformance.\nA SHACL shape that targets a class selects nothing until the reasoner has derived that class.\nValidate only the asserted graph and the shape stays quiet, which reads like a pass.\nOntosphere validates after reasoning, counts the shapes that select focus nodes, and shows which constraints reasoning switched on.\nTry it on the PMD Core chemical-composition record:\nWhat you get\nFrom record to repaired dataset\nBuilt for agents\nThe same verified view is open to AI agents through 42 Model Context Protocol tools.\nAn agent edits the graph, and the tab answers with one structured diagnosis the reasoner produced.\nGet started\nOpen the , or run it yourself:\nLoad data on startup with a URL parameter. A file, a URL or a SPARQL endpoint all work"
+    },
+    {
+      "name": "utilForever/RosettaStone",
+      "url": "https://github.com/utilForever/RosettaStone",
+      "summary": "Hearthstone simulator using C++ with some reinforcement learning",
+      "stars": 693,
+      "language": "C++",
+      "topics": [
+        "cplusplus",
+        "cpp",
+        "cpp17",
+        "hearthstone",
+        "hearthstone-api",
+        "hearthstone-simulator",
+        "python-api",
+        "reinforcement-learning",
+        "rl",
+        "rl-environment",
+        "simulator-game"
+      ],
+      "readme_excerpt": "A C++23 Hearthstone simulator with C++, Python, console, and tooling interfaces\nRosettaStone models Hearthstone's normal play mode and Battlegrounds. The core simulator is shared by the C++ API, the pyRosetta Python extension, and the console and utility programs.\nWhat This Project Does\nProvides a reusable C++23 Hearthstone simulator library.\nModels cards, entities, zones, tasks, triggers, auras, and game flow.\nKeeps normal play and Battlegrounds in separate simulator trees.\nExposes the simulator to Python through pybind11.\nIncludes console and utility executables, card data, and C++ and Python tests.\nFor deeper design details, see ARCHITECTURE.md. For coding-agent rules, see AGENTS.md.\nQuick Start\nPrerequisites\nA C++23 compiler\nCMake 3.31.6 or later\nvcpkg with VCPKG ROOT set\nPython 3.12 or later for the Python API and tests\nGit\n1. Clone\n2. Build\n3. Run the C++ Tests\nmacOS, Linux, and WSL:\nWindows release builds:\n4. Install and Test the Python API\nOptional LibTorch RL Build\nRosettaRL trains a shared LibTorch policy-value model from C++ or Python ( BUILD RL=OFF by default). For build instructions and training examples, see the RosettaRL guide.\nRun both complete training smoke loops"
+    },
+    {
+      "name": "UCSC-VLAA/MedReason",
+      "url": "https://github.com/UCSC-VLAA/MedReason",
+      "summary": "MedReason: Eliciting Factual Medical Reasoning Steps in LLMs via Knowledge Graphs",
+      "stars": 285,
+      "language": "Python",
+      "topics": [
+        "medical-dataset",
+        "medical-large-language-models",
+        "reasoning",
+        "reasoning-models"
+      ],
+      "readme_excerpt": "MedReason: Eliciting Factual Medical Reasoning Steps in LLMs via Knowledge Graphs\n📃 Paper ｜🤗 MedReason-8B 📚 MedReason Data\n📢 News\n[🏆 May 26, 2025]Our dataset wins 3rd prize on Huggingface Reasoning Datasets Competition!\n[📄💥 Apr 1, 2025] Our arXiv paper is released.\nStar 🌟 us if you think it is helpful!!\n⚡Introduction\nMedReason is a large-scale high-quality medical reasoning dataset designed to enable faithful and explainable medical problem-solving in large language models (LLMs).\nWe utilize a structured medical knowledge graph (KG) to convert clinical QA pairs into logical chains of reasoning, or “thinking paths”.\nOur pipeline generates detailed reasoning for various medical questions from 7 medical datasets, resulting in a dataset of 32,682 question-answer pairs, each with detailed, step-by-step explanations.\nBy finetuning with proposed MedReason dataset, our best model MedReason-8B, achieves state-of-the-art performance.\nWe open-sourced our models, data, and code here.\n📚 Data\nData Access\nData Description Link\nMedReason Our quality filtered data for SFT Link\nData Generation\nWe provide the code for generating Chain-of-Thought reasoning based on medical QA pairs and knowledge-graph"
+    },
+    {
+      "name": "sail-sg/oat",
+      "url": "https://github.com/sail-sg/oat",
+      "summary": "🌾 OAT: A research-friendly framework for LLM online alignment, including reinforcement learning, preference learning, etc.",
+      "stars": 682,
+      "language": "Python",
+      "topics": [
+        "alignment",
+        "distributed-rl",
+        "distributed-training",
+        "dpo",
+        "dueling-bandits",
+        "grpo",
+        "llm",
+        "llm-aligment",
+        "llm-exploration",
+        "online-alignment",
+        "online-rl",
+        "ppo",
+        "r1-zero",
+        "reasoning",
+        "rlhf",
+        "thompson-sampling"
+      ],
+      "readme_excerpt": "Installation Usage Examples Citation\nUpdates\n31/10/2025: We advocate for re-evaluating precision choices in RL training (Precision RL) — demonstrating that FP16 offers superior performance and stability compared to the de facto BF16.\n02/10/2025: We add LoRA-RL support and validate its performance as comparable to full fine-tuning RL (super excited to be highlighted by John Schulman).\n21/03/2025: We incorporate Dr. GRPO, which fixes the optimization bias in GRPO.\n26/01/2025: We support reinforcement learning with verifiable rewards (RLVR) for math reasoning.\n20/10/2024: We open source Oat, an online LLM alignment framework developed during a research project on online LLM exploration (sample-efficient alignment).\nIntroduction\nOat 🌾 is a simple yet efficient framework for running online LLM alignment algorithms. Its key features include:\nHigh Efficiency : Oat implements a distributed Actor-Learner-Oracle architecture, with each component being optimized using state-of-the-art tools:\nActor : Utilizes vLLM for accelerated online response sampling.\nLearner : Leverages DeepSpeed ZeRO strategies to enhance memory efficiency.\nOracle : Model-based oracle by Mosec as a remote service, suppor"
+    },
+    {
+      "name": "LastKnightCoder/tau",
+      "url": "https://github.com/LastKnightCoder/tau",
+      "summary": "本地优先的个人知识工作台：所见即所得 Markdown、白板、数据库、知识地图与 AI | Local-first personal knowledge workspace with WYSIWYG Markdown, whiteboard, database, knowledge graph & AI",
+      "stars": 283,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "cross-platform",
+        "electron",
+        "knowledge-base",
+        "knowledge-graph",
+        "local-first",
+        "markdown",
+        "markdown-editor",
+        "mcp",
+        "note-taking",
+        "personal-knowledge-management",
+        "pkm",
+        "spaced-repetition",
+        "tauri",
+        "whiteboard",
+        "wysiwyg"
+      ],
+      "readme_excerpt": "<a href=\" href=\" href=\" href=\" href=\" href=\"\n为什么是 Tau\nTau 适合想把读到的、想到的东西攒成自己的知识，并且每天用它安排事情的人。读书划线、写卡片和文章、做闪卡复习、管待办和日程，内容之间可以互相引用。\n免费，不用注册 ：下载打开就能写，没有账号墙。\n数据在你手里 ：整份资料库保存在自己的电脑里，断网也能写作和复习，随时导出标准 Markdown。\n开箱即用，少折腾 ：写作、白板、数据库、闪卡、知识地图与 AI 原生一体，不必花大量时间拼凑插件。\n多端可用 ：支持 macOS（Apple 芯片 / Intel）、Windows、Android；电脑上已有的 Markdown 文件也能直接打开编辑，不必导入。\n核心体验\n所见即所得写作\n熟悉的 Markdown 语法，敲下去就是排好的样子，不分编辑和预览。斜杠菜单内置表格、代码块、公式、待办、图片、音视频等十几种块；写短的用卡片，写长的用文章，成体系的放进项目。\n无限白板\n思维导图、形状、箭头、画框随手摆，支持手绘笔触与多套配色，卡片和文章可以直接嵌进画布。排好画框顺序，一键进入演示，详情见白板。\n多视图数据库\n同一份数据，支持表格、看板、画廊、日历、时间轴、图表六种视图随时切换，筛选、排序、分组、公式与汇总各自保存；也支持「实时查询」把卡片、待办与日记自动汇总成表，详情见数据库与查询数据库。\n知识地图\n敲 [[ 就能连上写过的任何一条内容。卡片、文章和项目文档自动聚成主题，看得见谁连着谁，还能按时间回放整张知识地图如何一点点长出来。\n知识闭环：一个想法的一生\n一个想法从收进来到分享出去，不需要在五六个工具之间来回倒腾：\n阶段 做什么 对应能力与文档\n01 输入 在网页、PDF、电子书、视频字幕或微信读书里划线，自动记下出处 浏览器伴读 · PDF 标注 · 电子书 · 视频笔记 · 音频笔记\n02 消化 把多份资料放进同一个工作区，读不懂直接问 AI，生成大纲、导图与测验 Notebook\n03 输出 用自己的话沉淀为卡片、长文章或带目录结构的项目文档 卡片 · 文章 · 项目 · 创作模式\n04 复习 按遗忘规律用闪卡巩固记忆，借「漫步」把尘封的旧想法重新翻出来 闪卡卡组 · 漫步\n05 总览 在知识地图看清主题聚类、双向关联与 AI 洞见 知识地图 · 双向关联 · AI 洞见\n06 分享 单篇公开分享、勾选内容一键发布成静态博客，或邀请他人实时协作 公开分享 · 博客发布 · 实时协作\nAI：认识你写过的一切\n不是又一个孤立的聊天框。连接你自己的模型服务后（见接入模型与服务），AI 读得到你的卡片、文章与待办，能动手修改，也会提醒你哪里还没想清楚：\n小管家 ：说一句话，替你查资料、改笔记、排待办与日程，每一步工具调用都摆在眼前。\nAI 洞见 ：对照整"
+    },
+    {
+      "name": "citylearn-project/CityLearn",
+      "url": "https://github.com/citylearn-project/CityLearn",
+      "summary": "Open-source Gymnasium environment for energy coordination and demand response in buildings and energy communities, with PV, batteries, electric vehicles, thermostats, and flexible loads. Compare controllers, from simple rules to reinforcement learning, on the same scenarios and KPIs. An LF Energy Sandbox project.",
+      "stars": 678,
+      "language": "Python",
+      "topics": [
+        "battery-storage",
+        "building-energy",
+        "demand-response",
+        "electric-vehicles",
+        "energy-communities",
+        "gymnasium",
+        "lf-energy",
+        "multi-agent-reinforcement-learning",
+        "python",
+        "reinforcement-learning",
+        "simulation",
+        "smart-grid"
+      ],
+      "readme_excerpt": "<a href=\"\nCityLearn is an open-source Gymnasium environment for energy coordination and demand response in buildings and energy communities, with PV, batteries, electric vehicles, thermostats, and flexible loads. Compare controllers, from simple rules to reinforcement learning, on the same scenarios and KPIs.\nA simulation can also include electrical limits, local energy sharing, changing members and assets, and data or equipment failures. CityLearn is an LF Energy Sandbox project, developed in the open by its community.\n<a href=\"\nGet started\nCityLearn needs Python 3.10 or newer. The documentation takes you from there:\nInstall CityLearn: the steps, and the optional dependencies.\nRun your first simulation: one day of a public community. The next pages compare the results with a reference and show how to write your own controller.\nWhat you can simulate: the equipment, the markets, the limits and the failures that a community can have.\nDatasets and benchmarks: the public communities to compare controllers on, and how to build your own.\nKPIs: how the results are measured and compared.\nCityLearn UI: look at the results of a simulation in the browser, or set up a new one step by step.\nThe"
+    },
+    {
+      "name": "AstraZeneca/awesome-drug-discovery-knowledge-graphs",
+      "url": "https://github.com/AstraZeneca/awesome-drug-discovery-knowledge-graphs",
+      "summary": "A collection of research papers, datasets and software related to knowledge graphs for drug discovery. Accompanies the paper \"A review of biomedical datasets relating to drug discovery: a knowledge graph perspective\" (Briefings in Bioinformatics, 2022)",
+      "stars": 281,
+      "language": "unknown",
+      "topics": [
+        "awesome-list",
+        "drug-discovery",
+        "drug-discovery-knowledge-graph",
+        "knowledge-graph"
+      ],
+      "readme_excerpt": "Awesome Drug Discovery Knowledge Graphs\nA collection of datasets and associated research papers related to knowledge graphs suitable for use in drug discovery.\nOverview\nDrug discovery and development is a complex and costly process. Machine learning approaches are being investigated to help improve the effectiveness and speed of multiple stages of the drug discovery pipeline. Of these, those that use Knowledge Graphs (KG) have promise in many tasks, including drug repurposing, drug toxicity prediction and target gene-disease prioritisation. In a drug discovery KG, crucial elements including genes, diseases and drugs are represented as entities, whilst relationships between them indicate an interaction. However, to construct high-quality KGs, suitable data is required. In this review, we detail publicly available sources suitable for use in constructing drug discovery focused KGs. We aim to help guide machine learning and KG practitioners who are interested in applying new techniques to the drug discovery field, but who may be unfamiliar with the relevant data sources. The datasets are selected via strict criteria, categorised according to the primary type of information contained w"
+    }
+  ]
+}

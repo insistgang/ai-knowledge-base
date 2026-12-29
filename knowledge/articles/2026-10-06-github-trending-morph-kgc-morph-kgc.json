@@ -1,0 +1,35 @@
+{
+  "id": "github-20261006-morph-kgc-morph-kgc",
+  "title": "morph-kgc/morph-kgc: Morph-KGC 是基于 pandas 的 RDF 知识图谱生成引擎，支持 R2RML/RML 映射，通过映射分区优化",
+  "source": "github-trending",
+  "source_url": "https://github.com/morph-kgc/morph-kgc",
+  "collected_at": "2026-10-06T00:00:00Z",
+  "summary": "Morph-KGC 是基于 pandas 的 RDF 知识图谱生成引擎，支持 R2RML/RML 映射，通过映射分区优化大规模数据物化性能。",
+  "analysis": {
+    "tech_highlights": [
+      "基于 pandas 的映射分区机制，显著降低大规模数据源执行时间与内存消耗",
+      "支持 R2RML、RML、YARRRML 及 RML-FNML 转换函数（含 Python UDF）",
+      "支持 RDF 1.2 生成与 RML 1.2，兼容 RDFLib、Oxigraph 集成",
+      "覆盖关系数据库、表格文件、JSON/XML、云数据湖、Neo4j 及 HTTP API 等多种数据源",
+      "支持有状态函数与共享上下文（如 SKOS 词表或 SPARQL 端点对账）"
+    ],
+    "relevance_score": 8,
+    "reason": "面向知识图谱构建与数据集成场景，提供成熟的 RML/R2RML 映射引擎，支持多种异构数据源与大规模物化优化，对数据工程与语义网开发者有直接帮助。",
+    "risks": []
+  },
+  "tags": [
+    "knowledge-graph",
+    "rdf",
+    "rml",
+    "r2rml",
+    "data-integration",
+    "etl",
+    "python"
+  ],
+  "audience": [
+    "developer",
+    "data-engineer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

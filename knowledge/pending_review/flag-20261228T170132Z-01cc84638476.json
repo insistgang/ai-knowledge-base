@@ -1,0 +1,681 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-05-08T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": 6.75,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/Neuraxio/Neuraxle",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 7,
+        "relevance": 6,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "relevance",
+          "note": "证据仅涉及通用 ML 流水线与 AutoML，未体现 LLM/Agent 相关能力"
+        },
+        {
+          "field": "originality",
+          "note": "组件化流水线与超参数调参在同类工具中较常见，证据未给出独特优势"
+        }
+      ],
+      "overall_comment": "摘要准确概括了组件化流水线、超参数空间与流式并行等特性；但证据未体现项目活跃度与生态影响力，且与 AI/LLM/Agent 的直接关联较弱。",
+      "raw": {
+        "name": "Neuraxio/Neuraxle",
+        "url": "https://github.com/Neuraxio/Neuraxle",
+        "summary": "The world's cleanest AutoML library ✨ - Do hyperparameter tuning with the right pipeline abstractions to write clean deep learning production pipelines. Let your pipeline steps have hyperparameter spaces. Design steps in your pipeline like components. Compatible with Scikit-Learn, TensorFlow, and most other libraries, frameworks and MLOps environments.",
+        "stars": 613,
+        "language": "Python",
+        "topics": [
+          "deep-learning",
+          "framework",
+          "hyperparameter-optimization",
+          "hyperparameter-search",
+          "hyperparameter-tuning",
+          "hyperparameters",
+          "machine-learning",
+          "neuraxle",
+          "parallel",
+          "pipeline",
+          "pipeline-framework",
+          "python-library",
+          "scikit-learn"
+        ],
+        "readme_excerpt": "Neuraxle Pipelines\n==================\nCode Machine Learning Pipelines - The Right Way.\n:target:\n:target:\n:target:\n:target:\n:target:\n:target:\n.. image:: assets/images/neuraxle logo.png\n:alt: Neuraxle Logo\n:align: center\nNeuraxle is a Machine Learning (ML) library for building clean machine learning pipelines using the right abstractions.\nComponent-Based : Build encapsulated steps, then compose them to build complex pipelines.\nEvolving State : Each pipeline step can fit, and evolve through the learning process\nHyperparameter Tuning : Optimize your pipelines using AutoML, where each pipeline step has their own hyperparameter space.\nCompatible : Use your favorite machine learning libraries inside and outside Neuraxle pipelines.\nProduction Ready : Pipeline steps can manage how they are saved by themselves, and the lifecycle of the objects allow for train, and test modes.\nStreaming Pipeline : Transform data in many pipeline steps at the same time in parallel using multiprocessing Queues.\nDocumentation\nYou can find the Neuraxle documentation on the website . It also contains multiple examples demonstrating some of its features.\nInstallation\nSimply do:\n.. code:: bash\npip install neuraxle\nE"
+      },
+      "analysis": {
+        "summary": "Neuraxle 是一个 Python 机器学习流水线库，提供组件化步骤、超参数空间与 AutoML 调参，兼容 Scikit-Learn、TensorFlow 等，并支持流式并行流水线。",
+        "tech_highlights": [
+          "组件化流水线抽象，每个步骤可自带超参数空间并参与 AutoML 调参",
+          "与 Scikit-Learn、TensorFlow 等主流框架兼容，可嵌入现有 MLOps 环境",
+          "支持基于多进程队列的流式并行流水线，可同时处理多个步骤",
+          "步骤可自行管理保存与生命周期，支持训练/测试模式"
+        ],
+        "relevance_score": 6,
+        "reason": "流水线抽象与超参数调参设计清晰，对构建可维护的 ML 生产流水线有参考价值；但项目活跃度与生态影响力未在给定信息中体现，且同类工具竞争激烈，短期直接价值有限。",
+        "suggested_tags": [
+          "machine-learning",
+          "pipeline",
+          "automl",
+          "hyperparameter-tuning",
+          "python"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": 6.55,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/awslabs/handwritten-text-recognition-for-apache-mxnet",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 7,
+        "relevance": 5,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "relevance",
+          "note": "传统 OCR 项目，与 LLM/Agent 主题关联较弱"
+        },
+        {
+          "field": "technical_depth",
+          "note": "证据未给出模型结构、训练超参等更具体技术细节"
+        }
+      ],
+      "overall_comment": "摘要准确描述三步 OCR 流水线；技术细节有 WER 评估与预训练模型，但基于已停止维护的 MXNet，且与 AI/LLM/Agent 相关性有限。",
+      "raw": {
+        "name": "awslabs/handwritten-text-recognition-for-apache-mxnet",
+        "url": "https://github.com/awslabs/handwritten-text-recognition-for-apache-mxnet",
+        "summary": "This repository lets you train neural networks models for performing end-to-end full-page handwriting recognition using the Apache MXNet deep learning frameworks on the IAM Dataset.",
+        "stars": 527,
+        "language": "Jupyter Notebook",
+        "topics": [],
+        "readme_excerpt": "Handwritten Text Recognition (OCR) with MXNet Gluon\nLocal Setup\ngit clone --recursive\nYou need to install SCLITE for WER evaluation\nYou can follow the following bash script from this folder:\nYou also need hsnwlib\nif \"AssertionError: Please enter credentials for the IAM dataset in credentials.json or as arguments\" occurs rename credentials.json.example and to credentials.json with your username and password.\nOverview\nThe pipeline is composed of 3 steps:\nDetecting the handwritten area in a form [blog post], [jupyter notebook], [python script]\nDetecting lines of handwritten texts [blog post], [jupyter notebook], [python script]\nRecognising characters and applying a language model to correct errors. [blog post], [jupyter notebook], [python script]\nThe entire inference pipeline can be found in this notebook. See the pretrained models section for the pretrained models.\nA recorded talk detailing the approach is available on youtube. [video]\nThe corresponding slides are available on slideshare. [slides]\nPretrained models:\nYou can get the models by running python get models.py :\nSample results\nThe greedy, lexicon search, and beam search outputs present similar and reasonable predictions for"
+      },
+      "analysis": {
+        "summary": "AWS Labs 基于 Apache MXNet Gluon 的手写文本识别项目，提供在 IAM 数据集上训练端到端整页手写识别模型的流程，包含区域检测、行检测和字符识别三步。",
+        "tech_highlights": [
+          "端到端整页手写识别流水线：手写区域检测、文本行检测、字符识别与语言模型纠错",
+          "提供 Jupyter Notebook 和 Python 脚本形式的各步骤实现及完整推理流程",
+          "支持在 IAM 数据集上训练，并提供预训练模型下载脚本",
+          "使用 SCLITE 进行词错误率（WER）评估"
+        ],
+        "relevance_score": 6,
+        "reason": "项目提供了完整的手写 OCR 训练与推理流程，对 OCR 开发者有参考价值；但基于已停止维护的 Apache MXNet，且依赖 IAM 数据集凭证，长期实用性和可迁移性有限。",
+        "suggested_tags": [
+          "ocr",
+          "handwriting-recognition",
+          "mxnet",
+          "deep-learning",
+          "jupyter-notebook"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": 6.5,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/PrimeIntellect-ai/OpenDiloco",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 6,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "证据仅提及低通信训练与实验脚本，缺少算法与通信机制细节"
+        },
+        {
+          "field": "originality",
+          "note": "项目已停止维护，创新性主要来自原论文，证据未展开"
+        }
+      ],
+      "overall_comment": "摘要准确标注了停止维护与推荐替代项目；作为论文复现参考有价值，但技术细节在证据中较少，且已不再维护。",
+      "raw": {
+        "name": "PrimeIntellect-ai/OpenDiloco",
+        "url": "https://github.com/PrimeIntellect-ai/OpenDiloco",
+        "summary": "OpenDiLoCo: An Open-Source Framework for Globally Distributed Low-Communication Training",
+        "stars": 612,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "OpenDiLoCo\nThis repository contains the training code and experiment results for the paper OpenDiLoCo: An Open-Source Framework for Globally Distributed Low-Communication Training.\nImportant Notice : OpenDiLoCo is no longer maintained. For our production-ready distributed training solution, please check out prime, which offers improved fault tolerance, bandwidth utilization, and scalability.\nSetup\nBefore running the experiment scripts, you must first setup the environment.\nYou can clone the repository and setup a conda environment or use our pre-built docker image.\nCloning the repository\nClone the repository along with the submodules:\nEnvironment setup\nCreate a new conda environment and activate it:\nor with virtualenv:\nInstall python dependencies:\nOptionally, you can install flash-attn to use Flash Attention 2.\nThis requires your system to have cuda compiler set up.\nDocker container\nIf you prefer to run your experiments in a reproduceable container, you can use our pre-built docker image containing the repository and pre-installed dependencies.\nExperiments\nThis section describes the configurations we used for the experiments reported in the paper.\nThe scripts to launch the experime"
+      },
+      "analysis": {
+        "summary": "OpenDiLoCo 是论文配套的开源框架，用于全球分布式低通信量训练，含训练代码与实验配置；项目已停止维护，官方推荐改用 prime。",
+        "tech_highlights": [
+          "面向全球分布式场景的低通信量训练实现",
+          "提供论文实验脚本与可复现 Docker 镜像",
+          "支持 conda/virtualenv 环境与可选 Flash Attention 2"
+        ],
+        "relevance_score": 5,
+        "reason": "项目已明确停止维护，官方引导至 prime；作为论文复现与低通信分布式训练参考仍有价值，但不宜作为新项目基础，短期实用价值有限。",
+        "suggested_tags": [
+          "distributed-training",
+          "low-communication",
+          "research-paper",
+          "python",
+          "unmaintained"
+        ],
+        "audience": [
+          "researcher",
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": 6.55,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/AndreaVidali/Deep-QLearning-Agent-for-Traffic-Signal-Control",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 7,
+        "relevance": 5,
+        "originality": 4,
+        "formatting": 8
+      },
+      "issues": [
+        {
+          "field": "relevance",
+          "note": "交通信号控制强化学习，与 LLM/Agent 主题关联较弱"
+        },
+        {
+          "field": "originality",
+          "note": "标准 epsilon-greedy DQN 与固定单路口环境，缺乏独特方法"
+        }
+      ],
+      "overall_comment": "摘要准确，状态空间、动作空间与 DQN 配置等细节清晰；但仅限单路口固定场景、标准 DQN，创新性有限，与 LLM/Agent 关联弱。",
+      "raw": {
+        "name": "AndreaVidali/Deep-QLearning-Agent-for-Traffic-Signal-Control",
+        "url": "https://github.com/AndreaVidali/Deep-QLearning-Agent-for-Traffic-Signal-Control",
+        "summary": "A framework where a deep Q-Learning Reinforcement Learning agent tries to choose the correct traffic light phase at an intersection to maximize traffic efficiency.",
+        "stars": 509,
+        "language": "Python",
+        "topics": [
+          "deep-reinforcement-learning",
+          "q-learning",
+          "sumo",
+          "traffic",
+          "traffic-light-controller",
+          "traffic-signal"
+        ],
+        "readme_excerpt": "Deep Q-Learning Agent for Traffic Signal Control\nNote: this project was refactored in November 2025 to improve clarity and modernize the tooling. The previous version is available at this commit.\nA PyTorch-based Deep Q-Learning agent that learns to operate a single 4-way intersection in SUMO . The repo bundles a configurable training pipeline, a small CLI, and plotting utilities so you can focus on experimenting.\nAgent : epsilon-greedy DQN with experience replay and a configurable fully connected network.\nEnvironment : fixed SUMO intersection; state is 80 binary cells from discretized incoming lanes; 4 traffic-signal actions.\nOutputs : trained model, copied settings, and plots for rewards, delay, and queue lengths.\nPrerequisites\nuv installed.\nPython 3.13 (see pyproject.toml ; you can manage Python versions directly via uv, which can download it for you).\nSUMO installed and available via sumo / sumo-gui on your PATH. To do so, the environment variable SUMO HOME must be set. For specific instructions, check out the official installation page.\nGPU is optional; the default configuration trains on CPU.\nNote: as of November 2025, macOS Tahoe and SUMO-GUI have an issue that can crash the"
+      },
+      "analysis": {
+        "summary": "基于 PyTorch 的深度 Q 学习智能体，在 SUMO 中控制单路口四向交通信号灯，含训练管线、CLI 与绘图工具。",
+        "tech_highlights": [
+          "PyTorch 实现的 epsilon-greedy DQN，含经验回放与可配置全连接网络",
+          "SUMO 仿真环境：80 维二值车道状态、4 个信号相位动作",
+          "内置训练管线、命令行接口及奖励/延误/排队长度绘图",
+          "2025 年 11 月重构，使用 uv 与 Python 3.13 现代化工具链"
+        ],
+        "relevance_score": 6,
+        "reason": "项目结构清晰、可复现，适合作为强化学习交通信号控制的入门与实验基线；但仅限单路口固定场景，算法为标准 DQN，创新性与扩展性有限。",
+        "suggested_tags": [
+          "deep-reinforcement-learning",
+          "q-learning",
+          "sumo",
+          "traffic-signal-control",
+          "pytorch"
+        ],
+        "audience": [
+          "developer",
+          "researcher",
+          "student"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 6.75,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/Neuraxio/Neuraxle",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 6,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "relevance",
+              "note": "证据仅涉及通用 ML 流水线与 AutoML，未体现 LLM/Agent 相关能力"
+            },
+            {
+              "field": "originality",
+              "note": "组件化流水线与超参数调参在同类工具中较常见，证据未给出独特优势"
+            }
+          ],
+          "overall_comment": "摘要准确概括了组件化流水线、超参数空间与流式并行等特性；但证据未体现项目活跃度与生态影响力，且与 AI/LLM/Agent 的直接关联较弱。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 7.5,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/PrimeIntellect-ai/prime-diloco",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 7,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要未提及原名称 ZeroBand 与容错机制，信息略简"
+            },
+            {
+              "field": "relevance",
+              "note": "属于分布式训练基础设施，与 LLM/Agent 应用层关联为间接"
+            }
+          ],
+          "overall_comment": "摘要准确，ElasticDeviceMesh、心跳与 deathrattle、异步检查点等细节具体且有工程价值；但项目成熟度与生态未在证据中体现。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 6.55,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/awslabs/handwritten-text-recognition-for-apache-mxnet",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 5,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "relevance",
+              "note": "传统 OCR 项目，与 LLM/Agent 主题关联较弱"
+            },
+            {
+              "field": "technical_depth",
+              "note": "证据未给出模型结构、训练超参等更具体技术细节"
+            }
+          ],
+          "overall_comment": "摘要准确描述三步 OCR 流水线；技术细节有 WER 评估与预训练模型，但基于已停止维护的 MXNet，且与 AI/LLM/Agent 相关性有限。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 6.5,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/PrimeIntellect-ai/OpenDiloco",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 6,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据仅提及低通信训练与实验脚本，缺少算法与通信机制细节"
+            },
+            {
+              "field": "originality",
+              "note": "项目已停止维护，创新性主要来自原论文，证据未展开"
+            }
+          ],
+          "overall_comment": "摘要准确标注了停止维护与推荐替代项目；作为论文复现参考有价值，但技术细节在证据中较少，且已不再维护。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 6.55,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/AndreaVidali/Deep-QLearning-Agent-for-Traffic-Signal-Control",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 5,
+            "originality": 4,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "relevance",
+              "note": "交通信号控制强化学习，与 LLM/Agent 主题关联较弱"
+            },
+            {
+              "field": "originality",
+              "note": "标准 epsilon-greedy DQN 与固定单路口环境，缺乏独特方法"
+            }
+          ],
+          "overall_comment": "摘要准确，状态空间、动作空间与 DQN 配置等细节清晰；但仅限单路口固定场景、标准 DQN，创新性有限，与 LLM/Agent 关联弱。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 5,
+        "total_count": 5,
+        "passed_count": 1
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-05-08.json",
+    "knowledge/articles/2026-05-08-github-trending-primeintellect-ai-prime-diloco.json",
+    "knowledge/metrics/cost-2026-05-08.json"
+  ],
+  "flagged_at": "2026-12-28T17:01:32Z",
+  "iteration": 1,
+  "analyses_count": 4,
+  "analyses": [
+    {
+      "summary": "Neuraxle 是一个 Python 机器学习流水线库，提供组件化步骤、超参数空间与 AutoML 调参，兼容 Scikit-Learn、TensorFlow 等，并支持流式并行流水线。",
+      "tech_highlights": [
+        "组件化流水线抽象，每个步骤可自带超参数空间并参与 AutoML 调参",
+        "与 Scikit-Learn、TensorFlow 等主流框架兼容，可嵌入现有 MLOps 环境",
+        "支持基于多进程队列的流式并行流水线，可同时处理多个步骤",
+        "步骤可自行管理保存与生命周期，支持训练/测试模式"
+      ],
+      "relevance_score": 6,
+      "reason": "流水线抽象与超参数调参设计清晰，对构建可维护的 ML 生产流水线有参考价值；但项目活跃度与生态影响力未在给定信息中体现，且同类工具竞争激烈，短期直接价值有限。",
+      "suggested_tags": [
+        "machine-learning",
+        "pipeline",
+        "automl",
+        "hyperparameter-tuning",
+        "python"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "AWS Labs 基于 Apache MXNet Gluon 的手写文本识别项目，提供在 IAM 数据集上训练端到端整页手写识别模型的流程，包含区域检测、行检测和字符识别三步。",
+      "tech_highlights": [
+        "端到端整页手写识别流水线：手写区域检测、文本行检测、字符识别与语言模型纠错",
+        "提供 Jupyter Notebook 和 Python 脚本形式的各步骤实现及完整推理流程",
+        "支持在 IAM 数据集上训练，并提供预训练模型下载脚本",
+        "使用 SCLITE 进行词错误率（WER）评估"
+      ],
+      "relevance_score": 6,
+      "reason": "项目提供了完整的手写 OCR 训练与推理流程，对 OCR 开发者有参考价值；但基于已停止维护的 Apache MXNet，且依赖 IAM 数据集凭证，长期实用性和可迁移性有限。",
+      "suggested_tags": [
+        "ocr",
+        "handwriting-recognition",
+        "mxnet",
+        "deep-learning",
+        "jupyter-notebook"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "OpenDiLoCo 是论文配套的开源框架，用于全球分布式低通信量训练，含训练代码与实验配置；项目已停止维护，官方推荐改用 prime。",
+      "tech_highlights": [
+        "面向全球分布式场景的低通信量训练实现",
+        "提供论文实验脚本与可复现 Docker 镜像",
+        "支持 conda/virtualenv 环境与可选 Flash Attention 2"
+      ],
+      "relevance_score": 5,
+      "reason": "项目已明确停止维护，官方引导至 prime；作为论文复现与低通信分布式训练参考仍有价值，但不宜作为新项目基础，短期实用价值有限。",
+      "suggested_tags": [
+        "distributed-training",
+        "low-communication",
+        "research-paper",
+        "python",
+        "unmaintained"
+      ],
+      "audience": [
+        "researcher",
+        "developer"
+      ]
+    },
+    {
+      "summary": "基于 PyTorch 的深度 Q 学习智能体，在 SUMO 中控制单路口四向交通信号灯，含训练管线、CLI 与绘图工具。",
+      "tech_highlights": [
+        "PyTorch 实现的 epsilon-greedy DQN，含经验回放与可配置全连接网络",
+        "SUMO 仿真环境：80 维二值车道状态、4 个信号相位动作",
+        "内置训练管线、命令行接口及奖励/延误/排队长度绘图",
+        "2025 年 11 月重构，使用 uv 与 Python 3.13 现代化工具链"
+      ],
+      "relevance_score": 6,
+      "reason": "项目结构清晰、可复现，适合作为强化学习交通信号控制的入门与实验基线；但仅限单路口固定场景，算法为标准 DQN，创新性与扩展性有限。",
+      "suggested_tags": [
+        "deep-reinforcement-learning",
+        "q-learning",
+        "sumo",
+        "traffic-signal-control",
+        "pytorch"
+      ],
+      "audience": [
+        "developer",
+        "researcher",
+        "student"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 6.75,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/Neuraxio/Neuraxle",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 6,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "relevance",
+            "note": "证据仅涉及通用 ML 流水线与 AutoML，未体现 LLM/Agent 相关能力"
+          },
+          {
+            "field": "originality",
+            "note": "组件化流水线与超参数调参在同类工具中较常见，证据未给出独特优势"
+          }
+        ],
+        "overall_comment": "摘要准确概括了组件化流水线、超参数空间与流式并行等特性；但证据未体现项目活跃度与生态影响力，且与 AI/LLM/Agent 的直接关联较弱。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 7.5,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/PrimeIntellect-ai/prime-diloco",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 7,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要未提及原名称 ZeroBand 与容错机制，信息略简"
+          },
+          {
+            "field": "relevance",
+            "note": "属于分布式训练基础设施，与 LLM/Agent 应用层关联为间接"
+          }
+        ],
+        "overall_comment": "摘要准确，ElasticDeviceMesh、心跳与 deathrattle、异步检查点等细节具体且有工程价值；但项目成熟度与生态未在证据中体现。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 6.55,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/awslabs/handwritten-text-recognition-for-apache-mxnet",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 5,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "relevance",
+            "note": "传统 OCR 项目，与 LLM/Agent 主题关联较弱"
+          },
+          {
+            "field": "technical_depth",
+            "note": "证据未给出模型结构、训练超参等更具体技术细节"
+          }
+        ],
+        "overall_comment": "摘要准确描述三步 OCR 流水线；技术细节有 WER 评估与预训练模型，但基于已停止维护的 MXNet，且与 AI/LLM/Agent 相关性有限。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 6.5,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/PrimeIntellect-ai/OpenDiloco",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 6,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据仅提及低通信训练与实验脚本，缺少算法与通信机制细节"
+          },
+          {
+            "field": "originality",
+            "note": "项目已停止维护，创新性主要来自原论文，证据未展开"
+          }
+        ],
+        "overall_comment": "摘要准确标注了停止维护与推荐替代项目；作为论文复现参考有价值，但技术细节在证据中较少，且已不再维护。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 6.55,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/AndreaVidali/Deep-QLearning-Agent-for-Traffic-Signal-Control",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 5,
+          "originality": 4,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "relevance",
+            "note": "交通信号控制强化学习，与 LLM/Agent 主题关联较弱"
+          },
+          {
+            "field": "originality",
+            "note": "标准 epsilon-greedy DQN 与固定单路口环境，缺乏独特方法"
+          }
+        ],
+        "overall_comment": "摘要准确，状态空间、动作空间与 DQN 配置等细节清晰；但仅限单路口固定场景、标准 DQN，创新性有限，与 LLM/Agent 关联弱。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 5,
+      "total_count": 5,
+      "passed_count": 1
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,32 @@
+{
+  "id": "github-20261006-unitreerobotics-unitree-rl-mjlab",
+  "title": "unitreerobotics/unitree_rl_mjlab: 宇树机器人基于 MuJoCo/mjlab 的强化学习仓库，支持 GO2、G1、H1 2、H2X 等多款机型，含仿真与真机",
+  "source": "github-trending",
+  "source_url": "https://github.com/unitreerobotics/unitree_rl_mjlab",
+  "collected_at": "2026-10-06T00:00:00Z",
+  "summary": "宇树机器人基于 MuJoCo/mjlab 的强化学习仓库，支持 GO2、G1、H1 2、H2X 等多款机型，含仿真与真机部署及全身动作跟踪分支。",
+  "analysis": {
+    "tech_highlights": [
+      "基于 mjlab 与 MuJoCo/MuJoCo-Warp 的轻量模块化 RL 框架，兼容 Isaac Lab API",
+      "覆盖 GO2、A2、AS2、G1、R1、H1 2、H2、H2X 等多款宇树机器人",
+      "supermimic 分支提供 H2X 全身动作跟踪：单策略跟踪 100STYLE 动作片段并部署到真机",
+      "提供完整训练代码、动作数据、预训练模型与部署程序，支持 sim-to-real"
+    ],
+    "relevance_score": 8,
+    "reason": "面向具身智能与机器人 RL 的实用工程仓库，提供多机型仿真到真机部署链路和全身动作跟踪方案，对机器人 RL 开发者有直接帮助；但依赖特定硬件与 mjlab 版本，通用性受限。",
+    "risks": []
+  },
+  "tags": [
+    "reinforcement-learning",
+    "robotics",
+    "mujoco",
+    "sim-to-real",
+    "motion-tracking",
+    "unitree"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

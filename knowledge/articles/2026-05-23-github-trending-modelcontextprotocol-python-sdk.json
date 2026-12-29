@@ -1,0 +1,31 @@
+{
+  "id": "github-20260523-modelcontextprotocol-python-sdk",
+  "title": "modelcontextprotocol/python-sdk: MCP 官方 Python SDK，用于构建 MCP 服务器与客户端，支持工具、资源、提示暴露，兼容 stdio、Str",
+  "source": "github-trending",
+  "source_url": "https://github.com/modelcontextprotocol/python-sdk",
+  "collected_at": "2026-05-23T00:00:00Z",
+  "summary": "MCP 官方 Python SDK，用于构建 MCP 服务器与客户端，支持工具、资源、提示暴露，兼容 stdio、Streamable HTTP 与 SSE 传输。",
+  "analysis": {
+    "tech_highlights": [
+      "基于类型提示自动生成 schema 并校验参数",
+      "支持 stdio、Streamable HTTP、SSE 多种标准传输",
+      "可接入 Claude、Cursor、VS Code 等 MCP 宿主，并兼容当前及早期协议版本",
+      "MIT 许可，提供文档、API 参考与迁移指南"
+    ],
+    "relevance_score": 8,
+    "reason": "作为 MCP 官方 Python SDK，为 LLM 工具与上下文集成提供标准化实现，对开发 MCP 服务器/客户端有直接帮助；但属于生态基础设施，非颠覆性技术突破。",
+    "risks": []
+  },
+  "tags": [
+    "mcp",
+    "llm",
+    "python-sdk",
+    "ai-agents",
+    "protocol"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

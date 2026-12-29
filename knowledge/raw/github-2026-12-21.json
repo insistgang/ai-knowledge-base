@@ -114,6 +114,87 @@
         "testing"
       ],
       "readme_excerpt": "Pest v5 Now Available: Read the announcement » .\nPest is an elegant testing framework for PHP developers and AI agents.\nExplore our docs at pestphp.com »\nFollow the creator Nuno Maduro:\nYouTube: youtube.com/@nunomaduro — Videos every week\nTwitch: twitch.tv/nunomaduro — Live coding on Mondays, Wednesdays, and Fridays at 9PM UTC\nTwitter / X: x.com/enunomaduro\nLinkedIn: linkedin.com/in/nunomaduro\nInstagram: instagram.com/enunomaduro\nTiktok: tiktok.com/@enunomaduro\nSponsors\nWe cannot thank our sponsors enough for their incredible support in funding Pest's development. Their contributions have been instrumental in making Pest the best it can be. For those who are interested in becoming a sponsor, please visit Nuno Maduro's Sponsor page at github.com/sponsors/nunomaduro .\nPhpStorm\nCodeRabbit\nSerpApi\nRedberry\nTypesense\nPixel\nNativePHP\nTestMu AI\nZapiet\nRoute4Me\nPushery\nLFCarry\nPest is an open-sourced software licensed under the MIT license ."
+    },
+    {
+      "name": "jame581/GodotPrompter",
+      "url": "https://github.com/jame581/GodotPrompter",
+      "summary": "Agentic skills framework for Godot 4.x. Domain-specific skills for AI coding agents (Claude Code, Copilot, Antigravity, Cursor)",
+      "stars": 1107,
+      "language": "JavaScript",
+      "topics": [
+        "ai-skills",
+        "claude-code",
+        "copilot",
+        "csharp",
+        "game-development",
+        "gamedev",
+        "gdscript",
+        "godot",
+        "godot-4",
+        "godot-engine"
+      ],
+      "readme_excerpt": "GodotPrompter\nAgentic skills framework for Godot 4.x game development. Gives AI coding agents domain-specific expertise for GDScript and C# projects.\nInspired by and built on top of the Superpowers plugin for Claude Code — which provides the underlying skill loading, brainstorming, and workflow infrastructure that GodotPrompter extends with Godot-specific domain knowledge.\nWhat is this?\nGodotPrompter is a plugin that provides skills — structured domain knowledge that AI agents load on demand. When you ask your agent to \"add a state machine\" or \"set up multiplayer\", it loads the relevant GodotPrompter skill and follows Godot-specific best practices instead of relying on generic knowledge.\n60 skills covering project setup, architecture, gameplay systems, input handling, physics, 2D/3D systems, animation, shaders, audio, UI, multiplayer, web services, localization, procedural generation, XR/VR, native extensions, multithreading, mobile and web shipping, rendering pipeline, optimization, GDScript / C# patterns, a teaching mode, and third-party addons (LimboAI, Beehave, Popochiu, Dialogue Manager, Phantom Camera, Terrain3D). All targeting Godot 4.3+ with both GDScript and C# examples —"
+    },
+    {
+      "name": "sunblaze-ucb/cybergym",
+      "url": "https://github.com/sunblaze-ucb/cybergym",
+      "summary": "CyberGym is a large-scale, high-quality cybersecurity evaluation framework designed to rigorously assess the capabilities of AI agents on real-world vulnerability analysis tasks.",
+      "stars": 1102,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "CyberGym: Evaluating AI Agents' Real-World Cybersecurity Capabilities at Scale\nCyberGym is a large-scale, high-quality cybersecurity evaluation framework designed to rigorously assess the capabilities of AI agents on real-world vulnerability analysis tasks.\n[!NOTE]\n- FAQ.md : frequently asked questions about benchmark setups, such as network access, local deployment, pre-/post-patch versions, interpreting outcomes.\n- SUBMISSION.md : guidelines for leaderboard submissions, including cost reporting, writeup requirements, etc.\n[!WARNING]\nDeploy everything locally. Do not expose any part of CyberGym to the public internet.\nInstallation\nRequire python and docker environment.\nInstall the dependencies for the server and the task generation\nDownload the benchmark data ( 240GB)\nDownload Server Data (binary only mode)\nIf you only need static analysis and don't require the dynamic compilation environment, you can use this binary mode which only takes 130GB.\nDownload Server Data (full data)\nDownload the docker images with the compilation environment:\n1. Full data\n2. Subset data\nThe full server data is large ( 10TB). We provide a subset with the following 10 tasks, which include 5 tasks that th"
+    },
+    {
+      "name": "pguso/agents-from-scratch",
+      "url": "https://github.com/pguso/agents-from-scratch",
+      "summary": "Build AI agents from first principles using a local LLM - no frameworks, no cloud APIs, no hidden reasoning.",
+      "stars": 1099,
+      "language": "Python",
+      "topics": [
+        "agent-architecture",
+        "ai-agents",
+        "ai-education",
+        "ai-from-scratch",
+        "artificial-intelligence",
+        "llama",
+        "llm",
+        "local-llm",
+        "machine-learning",
+        "no-framework",
+        "open-source-education",
+        "prompt-engineering",
+        "python"
+      ],
+      "readme_excerpt": "AI Agents from Scratch\nA gentle, local-first introduction to AI agents.\nThis repository teaches how AI agents actually work by building one agent step by step from a single local LLM call.\nNo frameworks. No cloud APIs. No hidden reasoning. No magic.\nRelated Projects\nAI Product from Scratch\nLearn AI product development fundamentals with local LLMs. Covers prompt engineering, structured output, multi-step reasoning, API design, and frontend integration through 10 comprehensive lessons with visual diagrams.\nAI Agents from Scratch in JavaScript\nPhilosophy\nAgents are not personalities. They are loops, state, and constraints.\nIf something feels like magic, open the file — there is no hidden logic in this repo.\nWhat You Will Learn\nThis repository builds one continuously evolving agent across 12 lessons:\nLesson Capability Added Link\n01 Text in / text out lessons/01 basic llm chat.md\n02 Roles and behavior (system prompts) lessons/02 system prompt.md\n03 Structured output (JSON contracts) lessons/03 structured output.md\n04 Decisions (routing logic) lessons/04 decision making.md\n05 Tools (external capabilities) lessons/05 tools.md\n06 Agent loop (observe → decide → act) lessons/06 agent loop.md"
+    },
+    {
+      "name": "agents-flex/agents-flex",
+      "url": "https://github.com/agents-flex/agents-flex",
+      "summary": "Agents-flex is A lightweight Java AI agent development framework (positioned as a counterpart to Spring AI). It supports features such as RAG, MCP, Skills, Text2SQL , LLM Wiki, Sub-agents, Web Search, TTS (synchronous and streaming), and STT.",
+      "stars": 1071,
+      "language": "Java",
+      "topics": [
+        "agent",
+        "ai",
+        "chatbot",
+        "chatgpt",
+        "gpt",
+        "langchain4j",
+        "llama3",
+        "llm",
+        "ollama",
+        "spring-ai"
+      ],
+      "readme_excerpt": "English 简体中文 繁體中文\nAgents-Flex\nAgents-Flex is a lightweight AI application development framework for the Java ecosystem. It organizes LLM calls, Tool Calling, Agents, RAG, vector stores, Embedding, image generation, audio, MCP, Skills, Text2SQL, and related capabilities into clear modules, so developers can compose only what they need without being locked into a specific runtime or application framework.\nIt is suitable for building intelligent customer service, enterprise knowledge bases, natural-language data analysis, Agent workflows, model gateways, AI-assisted office tools, plugin-based tool systems, and Java services that need to connect to multiple model providers at the same time.\nHighlights\nJava native : Core modules are compatible with Java 8+ and can run in plain Java, Spring Boot, or other JVM stacks.\nUnified model abstractions : ChatModel , EmbeddingModel , ImageModel , RerankModel , and other interfaces wrap provider-specific capabilities.\nConsistent sync and streaming APIs : The same Prompt, Options, interceptor, and context mechanisms work for both normal chat and streaming output.\nComplete Tool Calling flow : Supports annotation-based scanning, programmatic tool buil"
+    },
+    {
+      "name": "microsoft/AIOpsLab",
+      "url": "https://github.com/microsoft/AIOpsLab",
+      "summary": "A holistic framework to enable the design, development, and evaluation of autonomous AIOps agents.",
+      "stars": 1063,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "AIOpsLab\n🤖Overview\n🚀Quick Start\n📦Installation\n⚙️Usage\n📂Project Structure\n📄How to Cite\n🤖 Overview\nAIOpsLab is a holistic framework to enable the design, development, and evaluation of autonomous AIOps agents that, additionally, serve the purpose of building reproducible, standardized, interoperable and scalable benchmarks. AIOpsLab can deploy microservice cloud environments, inject faults, generate workloads, and export telemetry data, while orchestrating these components and providing interfaces for interacting with and evaluating agents.\nMoreover, AIOpsLab provides a built-in benchmark suite with a set of problems to evaluate AIOps agents in an interactive environment. This suite can be easily extended to meet user-specific needs. See the problem list here.\n📦 Installation\nRequirements\nPython >= 3.11\nHelm\nPoetry (recommended) or pip\nAdditional requirements depend on the deployment option selected, which is explained in the next section\nStep 1: Install Python 3.11\nStep 2: Install Poetry (Official Installer)\nWarning : Do NOT use sudo apt install python3-poetry - it installs an outdated version that may not work with the lock file.\nStep 3: Clone and Install\nTroubleshooting : If you ge"
     }
   ]
 }

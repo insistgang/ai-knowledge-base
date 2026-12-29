@@ -1,0 +1,30 @@
+{
+  "id": "github-20261001-scottduncanai-pid-to-knowledge-graph",
+  "title": "ScottDuncanAI/PID-to-Knowledge-Graph: Claude skill 将 P&ID/PFD 图纸（数字或扫描 PDF）解析为流程知识图谱，覆盖流向、仪表与控制回路，",
+  "source": "github-trending",
+  "source_url": "https://github.com/ScottDuncanAI/PID-to-Knowledge-Graph",
+  "collected_at": "2026-10-01T00:00:00Z",
+  "summary": "Claude skill 将 P&ID/PFD 图纸（数字或扫描 PDF）解析为流程知识图谱，覆盖流向、仪表与控制回路，供 LLM 查询推理。",
+  "analysis": {
+    "tech_highlights": [
+      "支持数字 CAD 导出与扫描版 P&ID PDF 输入",
+      "抽取上下游流向、仪表测量点及控制回路（含级联、联锁、VFD）",
+      "以 Claude skill 形式交付，面向 LLM 上下文层查询"
+    ],
+    "relevance_score": 6,
+    "reason": "面向化工流程工程与 LLM 知识图谱结合的细分场景，思路有价值；但依赖 Claude Code 生态、适用面较窄，且 README 未提供精度或基准验证，短期通用价值有限。",
+    "risks": []
+  },
+  "tags": [
+    "knowledge-graph",
+    "claude-skills",
+    "chemical-engineering",
+    "pid",
+    "document-parsing"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

@@ -1,0 +1,1133 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-10-03T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": 6.45,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/ZeroTang05/cyber-doctor",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 5,
+        "relevance": 7,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "LangChain 工具调用、ASR/TTS 等细节未在 evidence 中出现，属推测"
+        },
+        {
+          "field": "relevance",
+          "note": "医疗初诊场景对准确性与合规性要求高，evidence 无性能或验证数据"
+        },
+        {
+          "field": "formatting",
+          "note": "risks 为空，未提示医疗场景的合规与准确性风险"
+        }
+      ],
+      "overall_comment": "摘要与项目定位一致，医疗智能体+RAG+知识图谱方向清晰；但 LangChain、ASR/TTS 等实现细节在 evidence 中无依据，医疗场景合规风险未在 risks 中体现。",
+      "raw": {
+        "name": "ZeroTang05/cyber-doctor",
+        "url": "https://github.com/ZeroTang05/cyber-doctor",
+        "summary": "赛博医生项目——”赛博华佗“，基于多模态大模型的多功能智能体，一键搭建本地多模态大模型。接入医疗健康相关的知识图谱和知识库后可以进行疾病初诊，病历分析，专业知识问答等功能，成为你的私人医生。赛博华佗项目能帮助实现医疗资源的跨地域传播，让更多人借助大模型改善健康水平。\"Cyber ​​Huatuo\" - Easy to build a personal doctor agent based on LLM and Knowledge Graph/Knowledge Database.",
+        "stars": 533,
+        "language": "Python",
+        "topics": [
+          "agent",
+          "ai",
+          "ai-agents",
+          "asr",
+          "chatbot",
+          "demo",
+          "kag",
+          "langchain",
+          "llm",
+          "medicine",
+          "multimodal",
+          "openai",
+          "rag",
+          "tools",
+          "tts"
+        ]
+      },
+      "analysis": {
+        "summary": "赛博华佗：基于多模态大模型与知识图谱/知识库的医疗智能体，支持本地一键部署，提供疾病初诊、病历分析与专业问答。",
+        "tech_highlights": [
+          "多模态大模型智能体，集成 ASR/TTS 语音交互",
+          "接入医疗知识图谱与知识库，支持 RAG 检索增强",
+          "基于 LangChain 的工具调用与 Agent 架构",
+          "支持本地一键搭建，降低部署门槛"
+        ],
+        "relevance_score": 6,
+        "reason": "项目定位清晰，整合了 LLM、RAG、知识图谱与多模态能力，对医疗 AI 应用开发有参考价值；但描述中未提供可核实的性能数据、模型细节或生产级验证，且医疗场景对准确性与合规性要求高，短期直接落地价值有限。",
+        "suggested_tags": [
+          "llm",
+          "rag",
+          "knowledge-graph",
+          "medical-ai",
+          "multimodal",
+          "agent"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": 5.45,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/zjukg/KG-MM-Survey",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 4,
+        "relevance": 6,
+        "originality": 4,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "evidence 仅含标题与 topics，具体研究方向分类无来源支持"
+        },
+        {
+          "field": "originality",
+          "note": "awesome-list 形式综述仓库，缺乏独特技术贡献证据"
+        },
+        {
+          "field": "formatting",
+          "note": "language 为 unknown，topics 含拼写错误 awsome，元数据质量一般"
+        }
+      ],
+      "overall_comment": "摘要基本准确，但 evidence 仅有标题与 topics，tech_highlights 中跨模态检索、实体对齐、视觉问答等分类缺乏来源支撑，属过度推断。",
+      "raw": {
+        "name": "zjukg/KG-MM-Survey",
+        "url": "https://github.com/zjukg/KG-MM-Survey",
+        "summary": "Knowledge Graphs Meet Multi-Modal Learning: A Comprehensive Survey",
+        "stars": 510,
+        "language": "unknown",
+        "topics": [
+          "awsome",
+          "awsome-list",
+          "cross-modal-retrieval",
+          "entity-alignment",
+          "entity-linking",
+          "image-classification",
+          "image-generation",
+          "information-extraction",
+          "knowledge-graph",
+          "knowledge-graph-embeddings",
+          "large-language-models",
+          "multi-modal-fusion",
+          "multi-modal-knowledge-graph",
+          "multi-modal-learning",
+          "paper-list",
+          "survey",
+          "surveys",
+          "visual-question-answering"
+        ]
+      },
+      "analysis": {
+        "summary": "知识图谱与多模态学习交叉领域的综述论文配套仓库，汇总相关论文列表与分类整理。",
+        "tech_highlights": [
+          "系统梳理知识图谱与多模态学习的交叉研究方向",
+          "覆盖跨模态检索、实体对齐、多模态知识图谱、视觉问答等主题",
+          "以 awesome-list 形式提供论文清单，便于检索与追踪"
+        ],
+        "relevance_score": 6,
+        "reason": "作为综述配套的论文列表仓库，对多模态知识图谱方向的研究者有参考价值，但本身不包含代码或工具，短期工程价值有限。",
+        "suggested_tags": [
+          "knowledge-graph",
+          "multi-modal-learning",
+          "survey",
+          "paper-list"
+        ],
+        "audience": [
+          "researcher",
+          "student"
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "source": "github",
+      "source_index": 5,
+      "alignment_valid": true,
+      "weighted_total": 6.7,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/blue-idea/linkit",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 7,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "证据未说明语义搜索的向量化方式、知识图谱构建方法或同步冲突处理机制，仅列出功能。"
+        },
+        {
+          "field": "originality",
+          "note": "功能组合与现有书签/PKM 工具高度重叠，缺乏差异化技术证据。"
+        }
+      ],
+      "overall_comment": "摘要准确概括了本地优先、AI 摘要、语义搜索与自托管同步等核心卖点；但属于成熟书签/PKM 品类的集成型应用，证据中缺少模型调用、索引与同步实现细节，技术深度与原创性有限。",
+      "raw": {
+        "name": "blue-idea/linkit",
+        "url": "https://github.com/blue-idea/linkit",
+        "summary": "AI bookmark manager for desktop — local-first, offline, read-it-later and PKM tool with AI summaries, semantic search, knowledge graph, and free self-hosted sync. 100% free, no paywalls, no ads.",
+        "stars": 444,
+        "language": "JavaScript",
+        "topics": [
+          "ai",
+          "bookmark-manager",
+          "bookmark-organizer",
+          "bookmarks",
+          "bookmarks-manager",
+          "desktop-app",
+          "golang",
+          "knowledge-management",
+          "local-first",
+          "offline-first",
+          "organizer",
+          "pkm",
+          "privacy",
+          "productivity",
+          "react",
+          "read-it-later",
+          "second-brain",
+          "self-hosted",
+          "semantic-search",
+          "wails"
+        ],
+        "readme_excerpt": "Linkit — Your Smart Knowledge Curation Space\nEnglish 简体中文\n🧩 From the same maker : LiorUI — a local, free, fast UI design tool. Describe an interface in one sentence and get an editable page with live preview. No sign-up, nothing leaves your machine, bring your own model key. Early release (v0.1); feedback welcome.\nYour bookmarks are a graveyard. You save a link, swear you'll read it later, and never find it again. Linkit fixes that — with AI that actually remembers for you.\nLinkit is a desktop bookmark manager built for knowledge workers. AI summaries, semantic search, and a knowledge graph turn saved links into real assets. Collections let you group ideas across categories; link health checks and duplicate detection keep your library clean; one-click import from Chrome, Firefox, Edge, Safari and other bookmark services gets you started in seconds. Twelve beautiful themes, dual-track local-first storage and cloud sync — completely free with no paywalls , your data is always yours. Connect any OpenAI-compatible API or a local model (Ollama, etc.) for full AI features. Available on macOS, Windows, and Linux.\n🔎 What is Linkit?\nLinkit is a free bookmark manager for desktop — a self-hos"
+      },
+      "analysis": {
+        "summary": "Linkit 是一款本地优先的桌面书签管理器，支持 AI 摘要、语义搜索、知识图谱与自托管同步，主打免费无广告。",
+        "tech_highlights": [
+          "本地优先/离线存储，支持自托管云同步",
+          "AI 摘要与语义搜索，可接入 OpenAI 兼容 API 或 Ollama 本地模型",
+          "知识图谱与集合分组，支持链接健康检查与重复检测",
+          "一键导入 Chrome、Firefox、Edge、Safari 等书签",
+          "跨平台桌面应用（macOS/Windows/Linux），基于 Wails 与 React"
+        ],
+        "relevance_score": 6,
+        "reason": "功能组合实用，本地优先与隐私设计有吸引力，但属于成熟品类（书签/PKM 工具）的集成型应用，技术突破有限，短期对开发与研究的直接帮助中等。",
+        "suggested_tags": [
+          "bookmark-manager",
+          "local-first",
+          "pkm",
+          "semantic-search",
+          "desktop-app",
+          "ai"
+        ],
+        "audience": [
+          "developer",
+          "end-user"
+        ]
+      }
+    },
+    {
+      "index": 7,
+      "source": "github",
+      "source_index": 6,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/Freaction/Aquilum",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 7,
+        "relevance": 7,
+        "originality": null,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "topics 含 crdt，但 README 摘录未体现 CRDT 实现或同步机制，无法据此判断。"
+        },
+        {
+          "field": "relevance",
+          "note": "与 AI/LLM 的直接关联仅体现在 MCP 集成，证据未展示具体 Agent 使用场景。"
+        }
+      ],
+      "issue": "Missing or invalid per-item dimension scores",
+      "overall_comment": "摘要覆盖平台、功能与 MCP 集成，信息完整；Rust 原生无 WebView 的技术栈是明确亮点，但 CRDT 等主题标签在摘录中无实现证据，AI 相关性主要来自 MCP 接入。",
+      "raw": {
+        "name": "Freaction/Aquilum",
+        "url": "https://github.com/Freaction/Aquilum",
+        "summary": "Fast local-first Markdown knowledge base for Windows with live preview, search, graph, Dataview, book reader, and MCP",
+        "stars": 438,
+        "language": "Rust",
+        "topics": [
+          "aquilum",
+          "crdt",
+          "knowledge-base",
+          "local-first",
+          "markdown",
+          "mcp",
+          "notes",
+          "rust"
+        ],
+        "readme_excerpt": "Aquilum\nA fast, local-first knowledge base for Windows, macOS, Linux and Android.\nPlain Markdown on your disk, a focused editor, instant search, links, queries and a built-in book reader.\nInstallation · · Русский\nIf Aquilum is useful to you, please ⭐ star the repository.\nDownload\nVersion 0.4.10. Pick x64 for most PCs and ARM64 for Snapdragon laptops, Apple Silicon for Macs with M1 or newer, armv7 only for old 32-bit phones.\nYour knowledge stays yours\nAquilum opens a folder you choose and works directly with the .md files inside it. There is no required account, proprietary note format, or cloud database. Notes and attachments remain usable in other tools, and you can back them up or synchronize them with any service you trust.\nThe desktop interface is native: it is written in Rust on Masonry, winit and vello cpu, without a WebView, and disk access, indexing, search, and queries run in Rust too. The result is a responsive workspace that keeps its source of truth on your computer.\nA tour of Aquilum\n1. Return to the same workspace\nAquilum restores the working context around your notes, not just the last open file. Reorderable tabs, back and forward navigation, and the document tree le"
+      },
+      "analysis": {
+        "summary": "Aquilum 是用 Rust 编写的本地优先 Markdown 知识库，支持 Windows、macOS、Linux 和 Android，提供实时预览、搜索、图谱、Dataview、书籍阅读器和 MCP 集成。",
+        "tech_highlights": [
+          "纯 Rust 原生桌面界面（Masonry、winit、vello cpu），不使用 WebView",
+          "本地优先：直接操作磁盘上的 .md 文件，无专有格式或云端数据库",
+          "索引、搜索和查询均在 Rust 中实现",
+          "支持 MCP 集成，便于与 AI 工具连接",
+          "跨平台支持 Windows、macOS、Linux 和 Android"
+        ],
+        "relevance_score": 7,
+        "reason": "项目以 Rust 原生实现本地优先知识库，技术栈清晰，对开发者有直接参考价值；但当前描述偏重产品功能，CRDT 等主题的实际实现细节在摘录中未体现，且项目成熟度与生态影响尚不明确。",
+        "suggested_tags": [
+          "rust",
+          "local-first",
+          "markdown",
+          "knowledge-base",
+          "mcp",
+          "crdt"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "source": "github",
+      "source_index": 9,
+      "alignment_valid": true,
+      "weighted_total": 6.45,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/robertrouse/theographic-bible-metadata",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 5,
+        "originality": 6,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "relevance",
+          "note": "证据未展示任何 LLM/Agent 集成或 AI 应用，AI 相关性较弱。"
+        },
+        {
+          "field": "technical_depth",
+          "note": "未说明实体链接的构建方法、数据质量或更新维护方式。"
+        }
+      ],
+      "overall_comment": "摘要准确说明圣经知识图谱及 JSON/GraphQL 接口；数据规模与实体链接细节具体，但领域高度垂直，与 AI/LLM 的关联仅停留在研究者用途层面。",
+      "raw": {
+        "name": "robertrouse/theographic-bible-metadata",
+        "url": "https://github.com/robertrouse/theographic-bible-metadata",
+        "summary": "A knowledge graph of biblical people, places, periods, and passages.",
+        "stars": 404,
+        "language": "JavaScript",
+        "topics": [
+          "bible",
+          "knowledge-graph"
+        ],
+        "readme_excerpt": "Theographic Bible Metadata\nTheographic is a knowledge graph of the Bible, weaving data about people, places, and periods of time into the tapestry of God's story. This data enables smarter search algorithms, new apps, and exciting research potential. It's an open-source project to share information about the scriptures in our digital world.\nWho It's For\nBible Students : Find related information on any passage or subject without expensive software or endless searching.\nVisual Storytellers: Images representing data capture attention and spark curiosity. See examples at Viz.Bible.\nDevelopers: Use the JSON files or the GraphQL API to power your Bible websites and mobile apps.\nMachine Learning & AI Researchers : Knowledge graphs provide critical context to train algorithms and interpret results.\nWhat's Inside\nEvery verse of the King James Version (1769) is linked to the people, places, events, and dictionary entries it mentions.\nTable Records\nBooks / Chapters / Verses 66 / 1,189 / 31,102 KJV text, authorship, and counts of people and places\nPeople 3,067 Names, family relationships, groups, birth and death places and years\nPlaces 1,298 Coordinates, feature types, gazetteer links, other n"
+      },
+      "analysis": {
+        "summary": "Theographic 是一个开源圣经知识图谱，将 KJV 每节经文与人物、地点、事件和词典条目关联，提供 JSON 与 GraphQL API。",
+        "tech_highlights": [
+          "覆盖 66 卷、1,189 章、31,102 节 KJV 经文的实体链接",
+          "含 3,067 个人物与 1,298 个地点的结构化数据（含坐标、族谱关系）",
+          "提供 JSON 文件与 GraphQL API 供应用和研究者使用"
+        ],
+        "relevance_score": 6,
+        "reason": "数据规模与结构化程度对圣经文本检索、可视化和知识图谱研究有实用价值，但领域高度垂直，对通用开发者的直接帮助有限。",
+        "suggested_tags": [
+          "knowledge-graph",
+          "bible",
+          "dataset",
+          "graphql",
+          "json"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.2,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/Muvon/octocode",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "tech_highlights 中的 tree-sitter 解析与 LanceDB 向量存储未见于 evidence，缺乏来源支持"
+            },
+            {
+              "field": "originality",
+              "note": "同类代码智能/MCP 工具较多，evidence 未提供差异化证据"
+            }
+          ],
+          "overall_comment": "摘要准确概括了 Rust 单二进制集成语义搜索、知识图谱与 MCP 服务器的定位；技术细节中 tree-sitter 与 LanceDB 未在 evidence 中出现，属分析推断，需核实。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 6.45,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/ZeroTang05/cyber-doctor",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 5,
+            "relevance": 7,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "LangChain 工具调用、ASR/TTS 等细节未在 evidence 中出现，属推测"
+            },
+            {
+              "field": "relevance",
+              "note": "医疗初诊场景对准确性与合规性要求高，evidence 无性能或验证数据"
+            },
+            {
+              "field": "formatting",
+              "note": "risks 为空，未提示医疗场景的合规与准确性风险"
+            }
+          ],
+          "overall_comment": "摘要与项目定位一致，医疗智能体+RAG+知识图谱方向清晰；但 LangChain、ASR/TTS 等实现细节在 evidence 中无依据，医疗场景合规风险未在 risks 中体现。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 7.6,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/haolpku/K12-KGraph",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 8,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "未提供图谱规模、学科覆盖数量、数据集大小等可核实指标"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 为空，标签体系不完整；受众未包含教育领域用户"
+            }
+          ],
+          "overall_comment": "摘要准确，README 摘录支持五维度概念对齐与三类资产的说法，教育 LLM 评测方向有特色；但数据规模、许可等关键信息缺失。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 5.45,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/zjukg/KG-MM-Survey",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 4,
+            "relevance": 6,
+            "originality": 4,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "evidence 仅含标题与 topics，具体研究方向分类无来源支持"
+            },
+            {
+              "field": "originality",
+              "note": "awesome-list 形式综述仓库，缺乏独特技术贡献证据"
+            },
+            {
+              "field": "formatting",
+              "note": "language 为 unknown，topics 含拼写错误 awsome，元数据质量一般"
+            }
+          ],
+          "overall_comment": "摘要基本准确，但 evidence 仅有标题与 topics，tech_highlights 中跨模态检索、实体对齐、视觉问答等分类缺乏来源支撑，属过度推断。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.2,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/LHRLAB/HyperGraphRAG",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "多实体高阶关系建模等描述为对超图概念的推断，README 未展开"
+            },
+            {
+              "field": "relevance",
+              "note": "未提供实验性能或复现结果，实际效果未核实"
+            }
+          ],
+          "overall_comment": "摘要准确反映 NeurIPS 2025 官方资源与超图 RAG 定位，README 支持超图构建与查询流程；但性能、代码完整度未核实，高阶关系建模细节属推断。"
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": 6.7,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/blue-idea/linkit",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据未说明语义搜索的向量化方式、知识图谱构建方法或同步冲突处理机制，仅列出功能。"
+            },
+            {
+              "field": "originality",
+              "note": "功能组合与现有书签/PKM 工具高度重叠，缺乏差异化技术证据。"
+            }
+          ],
+          "overall_comment": "摘要准确概括了本地优先、AI 摘要、语义搜索与自托管同步等核心卖点；但属于成熟书签/PKM 品类的集成型应用，证据中缺少模型调用、索引与同步实现细节，技术深度与原创性有限。"
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/Freaction/Aquilum",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 7,
+            "originality": null,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "topics 含 crdt，但 README 摘录未体现 CRDT 实现或同步机制，无法据此判断。"
+            },
+            {
+              "field": "relevance",
+              "note": "与 AI/LLM 的直接关联仅体现在 MCP 集成，证据未展示具体 Agent 使用场景。"
+            }
+          ],
+          "issue": "Missing or invalid per-item dimension scores",
+          "overall_comment": "摘要覆盖平台、功能与 MCP 集成，信息完整；Rust 原生无 WebView 的技术栈是明确亮点，但 CRDT 等主题标签在摘录中无实现证据，AI 相关性主要来自 MCP 接入。"
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": 7.15,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/usc-isi-i2/kgtk",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 6,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "relevance",
+              "note": "证据未体现与 LLM/Agent 的集成或应用，AI 相关性主要限于嵌入计算。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "缺少性能基准、数据规模或社区活跃度数据，可扩展性主张未量化。"
+            }
+          ],
+          "overall_comment": "摘要准确描述四列 TSV 表示与命令行流水线；导入、查询、图分析与嵌入计算等细节具体，技术深度较好，但属于传统 KG 工具，与 LLM/Agent 的直接关联较弱。"
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": 7.95,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/OpenRaiser/EduGraph",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 8,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "48 人模拟课堂与教学评测器的具体方法、指标和结果未在摘录中给出。"
+            },
+            {
+              "field": "summary_quality",
+              "note": "摘要未提及多版本教材对齐与离线 LaTeX 渲染等差异化能力，可更完整。"
+            }
+          ],
+          "overall_comment": "摘要准确概括教育知识图谱、模拟器、MCP Server 与评测器；MCP/Agent Skills 接入与 StudentWorld 闭环评测具有特色，与教学 Agent 高度相关，但证据多为功能宣传，缺少评测结果与方法细节。"
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": 6.45,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/robertrouse/theographic-bible-metadata",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 5,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "relevance",
+              "note": "证据未展示任何 LLM/Agent 集成或 AI 应用，AI 相关性较弱。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "未说明实体链接的构建方法、数据质量或更新维护方式。"
+            }
+          ],
+          "overall_comment": "摘要准确说明圣经知识图谱及 JSON/GraphQL 接口；数据规模与实体链接细节具体，但领域高度垂直，与 AI/LLM 的关联仅停留在研究者用途层面。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 9,
+        "total_count": 10,
+        "passed_count": 5
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-10-03.json",
+    "knowledge/articles/2026-10-03-github-trending-muvon-octocode.json",
+    "knowledge/articles/2026-10-03-github-trending-haolpku-k12-kgraph.json",
+    "knowledge/articles/2026-10-03-github-trending-lhrlab-hypergraphrag.json",
+    "knowledge/articles/2026-10-03-github-trending-usc-isi-i2-kgtk.json",
+    "knowledge/articles/2026-10-03-github-trending-openraiser-edugraph.json",
+    "knowledge/metrics/cost-2026-10-03.json"
+  ],
+  "flagged_at": "2026-12-29T01:06:46Z",
+  "iteration": 1,
+  "analyses_count": 5,
+  "analyses": [
+    {
+      "summary": "赛博华佗：基于多模态大模型与知识图谱/知识库的医疗智能体，支持本地一键部署，提供疾病初诊、病历分析与专业问答。",
+      "tech_highlights": [
+        "多模态大模型智能体，集成 ASR/TTS 语音交互",
+        "接入医疗知识图谱与知识库，支持 RAG 检索增强",
+        "基于 LangChain 的工具调用与 Agent 架构",
+        "支持本地一键搭建，降低部署门槛"
+      ],
+      "relevance_score": 6,
+      "reason": "项目定位清晰，整合了 LLM、RAG、知识图谱与多模态能力，对医疗 AI 应用开发有参考价值；但描述中未提供可核实的性能数据、模型细节或生产级验证，且医疗场景对准确性与合规性要求高，短期直接落地价值有限。",
+      "suggested_tags": [
+        "llm",
+        "rag",
+        "knowledge-graph",
+        "medical-ai",
+        "multimodal",
+        "agent"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "知识图谱与多模态学习交叉领域的综述论文配套仓库，汇总相关论文列表与分类整理。",
+      "tech_highlights": [
+        "系统梳理知识图谱与多模态学习的交叉研究方向",
+        "覆盖跨模态检索、实体对齐、多模态知识图谱、视觉问答等主题",
+        "以 awesome-list 形式提供论文清单，便于检索与追踪"
+      ],
+      "relevance_score": 6,
+      "reason": "作为综述配套的论文列表仓库，对多模态知识图谱方向的研究者有参考价值，但本身不包含代码或工具，短期工程价值有限。",
+      "suggested_tags": [
+        "knowledge-graph",
+        "multi-modal-learning",
+        "survey",
+        "paper-list"
+      ],
+      "audience": [
+        "researcher",
+        "student"
+      ]
+    },
+    {
+      "summary": "Linkit 是一款本地优先的桌面书签管理器，支持 AI 摘要、语义搜索、知识图谱与自托管同步，主打免费无广告。",
+      "tech_highlights": [
+        "本地优先/离线存储，支持自托管云同步",
+        "AI 摘要与语义搜索，可接入 OpenAI 兼容 API 或 Ollama 本地模型",
+        "知识图谱与集合分组，支持链接健康检查与重复检测",
+        "一键导入 Chrome、Firefox、Edge、Safari 等书签",
+        "跨平台桌面应用（macOS/Windows/Linux），基于 Wails 与 React"
+      ],
+      "relevance_score": 6,
+      "reason": "功能组合实用，本地优先与隐私设计有吸引力，但属于成熟品类（书签/PKM 工具）的集成型应用，技术突破有限，短期对开发与研究的直接帮助中等。",
+      "suggested_tags": [
+        "bookmark-manager",
+        "local-first",
+        "pkm",
+        "semantic-search",
+        "desktop-app",
+        "ai"
+      ],
+      "audience": [
+        "developer",
+        "end-user"
+      ]
+    },
+    {
+      "summary": "Aquilum 是用 Rust 编写的本地优先 Markdown 知识库，支持 Windows、macOS、Linux 和 Android，提供实时预览、搜索、图谱、Dataview、书籍阅读器和 MCP 集成。",
+      "tech_highlights": [
+        "纯 Rust 原生桌面界面（Masonry、winit、vello cpu），不使用 WebView",
+        "本地优先：直接操作磁盘上的 .md 文件，无专有格式或云端数据库",
+        "索引、搜索和查询均在 Rust 中实现",
+        "支持 MCP 集成，便于与 AI 工具连接",
+        "跨平台支持 Windows、macOS、Linux 和 Android"
+      ],
+      "relevance_score": 7,
+      "reason": "项目以 Rust 原生实现本地优先知识库，技术栈清晰，对开发者有直接参考价值；但当前描述偏重产品功能，CRDT 等主题的实际实现细节在摘录中未体现，且项目成熟度与生态影响尚不明确。",
+      "suggested_tags": [
+        "rust",
+        "local-first",
+        "markdown",
+        "knowledge-base",
+        "mcp",
+        "crdt"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "Theographic 是一个开源圣经知识图谱，将 KJV 每节经文与人物、地点、事件和词典条目关联，提供 JSON 与 GraphQL API。",
+      "tech_highlights": [
+        "覆盖 66 卷、1,189 章、31,102 节 KJV 经文的实体链接",
+        "含 3,067 个人物与 1,298 个地点的结构化数据（含坐标、族谱关系）",
+        "提供 JSON 文件与 GraphQL API 供应用和研究者使用"
+      ],
+      "relevance_score": 6,
+      "reason": "数据规模与结构化程度对圣经文本检索、可视化和知识图谱研究有实用价值，但领域高度垂直，对通用开发者的直接帮助有限。",
+      "suggested_tags": [
+        "knowledge-graph",
+        "bible",
+        "dataset",
+        "graphql",
+        "json"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.2,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/Muvon/octocode",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "tech_highlights 中的 tree-sitter 解析与 LanceDB 向量存储未见于 evidence，缺乏来源支持"
+          },
+          {
+            "field": "originality",
+            "note": "同类代码智能/MCP 工具较多，evidence 未提供差异化证据"
+          }
+        ],
+        "overall_comment": "摘要准确概括了 Rust 单二进制集成语义搜索、知识图谱与 MCP 服务器的定位；技术细节中 tree-sitter 与 LanceDB 未在 evidence 中出现，属分析推断，需核实。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 6.45,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/ZeroTang05/cyber-doctor",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 5,
+          "relevance": 7,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "LangChain 工具调用、ASR/TTS 等细节未在 evidence 中出现，属推测"
+          },
+          {
+            "field": "relevance",
+            "note": "医疗初诊场景对准确性与合规性要求高，evidence 无性能或验证数据"
+          },
+          {
+            "field": "formatting",
+            "note": "risks 为空，未提示医疗场景的合规与准确性风险"
+          }
+        ],
+        "overall_comment": "摘要与项目定位一致，医疗智能体+RAG+知识图谱方向清晰；但 LangChain、ASR/TTS 等实现细节在 evidence 中无依据，医疗场景合规风险未在 risks 中体现。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 7.6,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/haolpku/K12-KGraph",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 8,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "未提供图谱规模、学科覆盖数量、数据集大小等可核实指标"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 为空，标签体系不完整；受众未包含教育领域用户"
+          }
+        ],
+        "overall_comment": "摘要准确，README 摘录支持五维度概念对齐与三类资产的说法，教育 LLM 评测方向有特色；但数据规模、许可等关键信息缺失。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 5.45,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/zjukg/KG-MM-Survey",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 4,
+          "relevance": 6,
+          "originality": 4,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "evidence 仅含标题与 topics，具体研究方向分类无来源支持"
+          },
+          {
+            "field": "originality",
+            "note": "awesome-list 形式综述仓库，缺乏独特技术贡献证据"
+          },
+          {
+            "field": "formatting",
+            "note": "language 为 unknown，topics 含拼写错误 awsome，元数据质量一般"
+          }
+        ],
+        "overall_comment": "摘要基本准确，但 evidence 仅有标题与 topics，tech_highlights 中跨模态检索、实体对齐、视觉问答等分类缺乏来源支撑，属过度推断。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.2,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/LHRLAB/HyperGraphRAG",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "多实体高阶关系建模等描述为对超图概念的推断，README 未展开"
+          },
+          {
+            "field": "relevance",
+            "note": "未提供实验性能或复现结果，实际效果未核实"
+          }
+        ],
+        "overall_comment": "摘要准确反映 NeurIPS 2025 官方资源与超图 RAG 定位，README 支持超图构建与查询流程；但性能、代码完整度未核实，高阶关系建模细节属推断。"
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": 6.7,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/blue-idea/linkit",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据未说明语义搜索的向量化方式、知识图谱构建方法或同步冲突处理机制，仅列出功能。"
+          },
+          {
+            "field": "originality",
+            "note": "功能组合与现有书签/PKM 工具高度重叠，缺乏差异化技术证据。"
+          }
+        ],
+        "overall_comment": "摘要准确概括了本地优先、AI 摘要、语义搜索与自托管同步等核心卖点；但属于成熟书签/PKM 品类的集成型应用，证据中缺少模型调用、索引与同步实现细节，技术深度与原创性有限。"
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/Freaction/Aquilum",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 7,
+          "originality": null,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "topics 含 crdt，但 README 摘录未体现 CRDT 实现或同步机制，无法据此判断。"
+          },
+          {
+            "field": "relevance",
+            "note": "与 AI/LLM 的直接关联仅体现在 MCP 集成，证据未展示具体 Agent 使用场景。"
+          }
+        ],
+        "issue": "Missing or invalid per-item dimension scores",
+        "overall_comment": "摘要覆盖平台、功能与 MCP 集成，信息完整；Rust 原生无 WebView 的技术栈是明确亮点，但 CRDT 等主题标签在摘录中无实现证据，AI 相关性主要来自 MCP 接入。"
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": 7.15,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/usc-isi-i2/kgtk",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 6,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "relevance",
+            "note": "证据未体现与 LLM/Agent 的集成或应用，AI 相关性主要限于嵌入计算。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "缺少性能基准、数据规模或社区活跃度数据，可扩展性主张未量化。"
+          }
+        ],
+        "overall_comment": "摘要准确描述四列 TSV 表示与命令行流水线；导入、查询、图分析与嵌入计算等细节具体，技术深度较好，但属于传统 KG 工具，与 LLM/Agent 的直接关联较弱。"
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": 7.95,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/OpenRaiser/EduGraph",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 8,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "48 人模拟课堂与教学评测器的具体方法、指标和结果未在摘录中给出。"
+          },
+          {
+            "field": "summary_quality",
+            "note": "摘要未提及多版本教材对齐与离线 LaTeX 渲染等差异化能力，可更完整。"
+          }
+        ],
+        "overall_comment": "摘要准确概括教育知识图谱、模拟器、MCP Server 与评测器；MCP/Agent Skills 接入与 StudentWorld 闭环评测具有特色，与教学 Agent 高度相关，但证据多为功能宣传，缺少评测结果与方法细节。"
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": 6.45,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/robertrouse/theographic-bible-metadata",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 5,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "relevance",
+            "note": "证据未展示任何 LLM/Agent 集成或 AI 应用，AI 相关性较弱。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "未说明实体链接的构建方法、数据质量或更新维护方式。"
+          }
+        ],
+        "overall_comment": "摘要准确说明圣经知识图谱及 JSON/GraphQL 接口；数据规模与实体链接细节具体，但领域高度垂直，与 AI/LLM 的关联仅停留在研究者用途层面。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 9,
+      "total_count": 10,
+      "passed_count": 5
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,32 @@
+{
+  "id": "github-20261105-glitch-cat-club-graph-memory-starter",
+  "title": "Glitch-Cat-Club/graph-memory-starter: 基于 SQLite 三张表与递归查询的 AI 助手知识图谱记忆入门项目，含 RAG 与图谱两种方案，无需服务器或 API",
+  "source": "github-trending",
+  "source_url": "https://github.com/Glitch-Cat-Club/graph-memory-starter",
+  "collected_at": "2026-11-05T00:00:00Z",
+  "summary": "基于 SQLite 三张表与递归查询的 AI 助手知识图谱记忆入门项目，含 RAG 与图谱两种方案，无需服务器或 API Key。",
+  "analysis": {
+    "tech_highlights": [
+      "仅用三张 SQLite 表和一条递归查询实现多跳知识图谱检索",
+      "通过 Claude Code 的 prompt hook 在回答前自动读取记忆",
+      "提供 RAG 与图谱两套方案，并说明从 RAG 迁移到图谱的时机",
+      "使用本地 bge-small-en-v1.5 生成 384 维向量，无需 API Key"
+    ],
+    "relevance_score": 6,
+    "reason": "设计轻量、可复现，对想为 AI 助手加入持久记忆的开发者有参考价值；但定位为演示性 starter，依赖 Claude Code 特定 hook，通用性与成熟度有限。",
+    "risks": []
+  },
+  "tags": [
+    "knowledge-graph",
+    "ai-memory",
+    "sqlite",
+    "rag",
+    "claude-code",
+    "python"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

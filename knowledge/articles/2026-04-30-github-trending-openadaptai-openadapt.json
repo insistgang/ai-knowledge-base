@@ -1,0 +1,32 @@
+{
+  "id": "github-20260430-openadaptai-openadapt",
+  "title": "OpenAdaptAI/OpenAdapt: OpenAdapt 是面向受监管行业的开源计算机使用框架，可将人类或智能体演示编译为可确定性重放的本地工作流，并通过动作",
+  "source": "github-trending",
+  "source_url": "https://github.com/OpenAdaptAI/OpenAdapt",
+  "collected_at": "2026-04-30T00:00:00Z",
+  "summary": "OpenAdapt 是面向受监管行业的开源计算机使用框架，可将人类或智能体演示编译为可确定性重放的本地工作流，并通过动作后校验与 Ed25519 签名回执保证可审计性。",
+  "analysis": {
+    "tech_highlights": [
+      "将 GUI 演示编译为确定性重放工作流，重复运行无需 AI 成本",
+      "针对写入操作提供记录身份校验、防重复提交与显式动作后检查",
+      "使用磁盘预写日志（WAL）与 Ed25519 签名回执实现审计溯源",
+      "支持浏览器与桌面自动化，可包装 Python 工具和智能体，并提供离线验证器"
+    ],
+    "relevance_score": 7,
+    "reason": "项目聚焦 GUI 智能体可靠性、验证与审计，对构建受监管场景的自动化工作流有直接帮助；但 README 中的基准数据（如 17/24、44/44）为项目自述，未独立核实，且生态成熟度尚不确定。",
+    "risks": []
+  },
+  "tags": [
+    "computer-use",
+    "agent-harness",
+    "workflow-automation",
+    "verification",
+    "auditability",
+    "rpa"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

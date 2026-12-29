@@ -1,0 +1,889 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-10-08T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": 4.8,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/repodebughub84/pydantic-ai",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 3,
+        "relevance": 5,
+        "originality": 2,
+        "formatting": 5
+      },
+      "issues": [
+        {
+          "field": "evidence",
+          "note": "语言标为 Rust 而描述为 Python 框架，且含 Windows 下载链接，来源可信度低"
+        },
+        {
+          "field": "summary",
+          "note": "摘要中“疑似仿冒”属推断，证据仅能支持元数据矛盾与营销文本"
+        }
+      ],
+      "overall_comment": "正确识别了仓库的可疑性；语言字段与描述矛盾、营销式 README 均支持低可信度判断。",
+      "raw": {
+        "name": "repodebughub84/pydantic-ai",
+        "url": "https://github.com/repodebughub84/pydantic-ai",
+        "summary": "Pydantic AI is a Python agent framework that builds LLM-powered applications with type-safe, validated structured outputs.",
+        "stars": 475,
+        "language": "Rust",
+        "topics": [
+          "agent-framework",
+          "fastapi",
+          "gemini",
+          "harness-engineering",
+          "json-schema",
+          "langchain",
+          "pydantic",
+          "pydantic-ai",
+          "pydantic-ai-desktop",
+          "pydantic-ai-pc",
+          "pydantic-ai-plugin",
+          "pydantic-ai-pro",
+          "pydantic-ai-review",
+          "pydantic-ai-tutorial",
+          "pydantic-ai-windows",
+          "pydantic-ai-windows-11",
+          "pydantic-tutorial",
+          "pydantic-v2",
+          "rag",
+          "vstorm"
+        ],
+        "readme_excerpt": "Pydantic AI - Type-Safe Agent Framework for Windows 10/11\nPydantic AI, structured outputs, Python agent framework, type-safe LLM apps, Windows\n💻 Download for Windows 10/11\n<a href=\"\nThe user\nA backend engineer at a small logistics SaaS, building LLM agents for invoice parsing and dispatch triage. They have used Pydantic AI for about a year and a half, mostly for internal tooling where a wrong field type means a broken downstream job.\nOpening question\nQ: What does a normal day with Pydantic AI actually look like?\nMost mornings start with a failing validation run, not a prompt tweak. The user opens the agent's output model, adjusts a field constraint, and reruns. Pydantic AI's typed result objects mean the error shows up as a validation failure with a field path, not a vague chat reply, so fixing it usually takes one edit.\n​\nOn the workflow\nQ: How do you start a new agent project?\nA new agent starts as one file. The user defines a BaseModel for the output, instantiates Agent with that result type, and points it at a model. Running the module once is the test. If the model returns something off-schema, Pydantic AI's retry loop pushes the validation error back to the model automaticall"
+      },
+      "analysis": {
+        "summary": "疑似非官方镜像/仿冒仓库：描述称 Pydantic AI 是类型安全的 Python LLM 智能体框架，但语言标为 Rust，README 含 Windows 下载链接与问答式营销文本，可信度低。",
+        "tech_highlights": [
+          "描述宣称基于 Pydantic 模型实现类型安全的结构化输出与校验失败重试",
+          "README 摘录以问答形式描述 Agent 定义与输出模型校验流程，但无代码或可核实证据",
+          "仓库元数据存在矛盾：描述为 Python 框架而语言字段为 Rust，且 topics 含大量 SEO 式关键词"
+        ],
+        "relevance_score": 2,
+        "reason": "来源文本显示该仓库疑似非官方镜像或仿冒项目：语言字段与描述矛盾，README 含下载链接和营销式问答，缺少可核实的代码、文档或官方背书。无法确认其与官方 Pydantic AI 的关系，不建议作为技术参考。",
+        "suggested_tags": [
+          "pydantic",
+          "llm-agent",
+          "structured-output",
+          "suspicious-repo"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "source": "github",
+      "source_index": 5,
+      "alignment_valid": true,
+      "weighted_total": 6.9,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/mcp-use/mcp-use-ts",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 8,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "“DX 优势”等表述来自项目自述，证据中无具体可核实细节。"
+        },
+        {
+          "field": "technical_depth",
+          "note": "仅列出 SDK、React hooks、inspector 等组件名称，未说明具体能力或实现方式。"
+        }
+      ],
+      "overall_comment": "摘要准确概括了项目定位与迁移状态，但技术细节主要来自项目自述，缺乏可核实的实现信息。",
+      "raw": {
+        "name": "mcp-use/mcp-use-ts",
+        "url": "https://github.com/mcp-use/mcp-use-ts",
+        "summary": "mcp-use is the framework for MCP with the best DX - Build AI agents, create MCP   servers with UI widgets, and debug with built-in inspector. Includes client SDK, server SDK, React hooks, and powerful dev tools.",
+        "stars": 173,
+        "language": "TypeScript",
+        "topics": [
+          "agent",
+          "langchain",
+          "llm",
+          "mcp",
+          "mcp-client",
+          "mcp-server",
+          "modelcontextprotocol",
+          "typescript"
+        ],
+        "readme_excerpt": "Repository moved to monorepo"
+      },
+      "analysis": {
+        "summary": "TypeScript 版 MCP 开发框架，提供客户端/服务端 SDK、React hooks 与内置 inspector，用于构建 AI agent 和带 UI 组件的 MCP 服务；仓库已迁移至 monorepo。",
+        "tech_highlights": [
+          "同时提供 MCP 客户端 SDK 与服务端 SDK，覆盖 agent 构建全链路",
+          "支持带 UI widget 的 MCP 服务端，并内置 inspector 便于调试",
+          "提供 React hooks，降低前端集成 MCP 的门槛",
+          "TypeScript 实现，面向 MCP 生态的开发者体验优化"
+        ],
+        "relevance_score": 6,
+        "reason": "项目定位清晰、对 MCP 生态开发者有直接帮助，但 README 显示仓库已迁移至 monorepo，当前仓库可能不再活跃维护，且描述中的 DX 优势缺乏可核实的细节，因此短期价值有限。",
+        "suggested_tags": [
+          "mcp",
+          "typescript",
+          "ai-agent",
+          "sdk",
+          "react"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "source": "github",
+      "source_index": 7,
+      "alignment_valid": true,
+      "weighted_total": 3.9,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/AlbertoJiang/semantic-kernel",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 2,
+        "relevance": 3,
+        "originality": 2,
+        "formatting": 5
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "README 摘录为安装器引导和访谈文本，无代码、文档或构建说明可支撑技术细节。"
+        },
+        {
+          "field": "relevance",
+          "note": "虽提及 Semantic Kernel 概念，但仓库真实性与官方项目关系不明，AI 相关性难以确认。"
+        },
+        {
+          "field": "formatting",
+          "note": "标签含 unverified，但受众与风险说明不足。"
+        }
+      ],
+      "overall_comment": "摘要正确指出了仓库的可疑性，但证据本身缺乏可核实的技术内容，整体参考价值低。",
+      "raw": {
+        "name": "AlbertoJiang/semantic-kernel",
+        "url": "https://github.com/AlbertoJiang/semantic-kernel",
+        "summary": "Microsoft's Semantic Kernel is an open-source SDK for building AI agents and integrating large language models into applications, with plugin orchestration and memory support for Windows and cross-platform developers.",
+        "stars": 471,
+        "language": "Rust",
+        "topics": [
+          "agents",
+          "beginner-semantic-kernel",
+          "dotnet",
+          "kernel",
+          "knowledge-graph",
+          "metadata",
+          "pytorch",
+          "rag",
+          "sdk",
+          "semantic-kernel",
+          "semantic-kernel-advanced-tutorial",
+          "semantic-kernel-alternative",
+          "semantic-kernel-basics",
+          "semantic-kernel-installation-guide",
+          "semantic-kernel-system-requirements",
+          "semantic-kernel-tutorial",
+          "semantic-release",
+          "semantic-segmentation",
+          "semantic-web",
+          "transformer"
+        ],
+        "readme_excerpt": "Semantic Kernel - LLM Agent SDK on Windows 10/11\nSemantic Kernel - AI agents, plugin orchestration, cross platform SDK\n✅ Start the Installer\n<a href=\"\nThe user\nA solutions architect who has worked with Semantic Kernel for about two years, shipping internal chat assistants and automation tools that wire large language models into existing Windows line-of-business applications.\nOpening question\n​\nQ: What does a normal day with Semantic Kernel actually look like?\nMost mornings I am editing a kernel in C#, registering plugins and plugging in an Azure OpenAI or local connector. The rest of the day goes into testing function calling in the planner, watching token usage, and fixing the prompts that misbehave once real users start asking odd questions.\nOn the workflow\nQ: How do you start a new project in Semantic Kernel?\nI scaffold a console or minimal API project, add the Semantic Kernel NuGet package, then create a Kernel builder and register one chat completion service. Before writing any business logic I get a single plugin function callable through the kernel, because that proves the function calling loop works end to end.\nQ: What happens in the middle of a working session?\nI live in"
+      },
+      "analysis": {
+        "summary": "该仓库声称是微软 Semantic Kernel 的 Rust 版本，但 README 内容为 Windows 安装器引导和访谈式文本，与官方 .NET/Python SDK 描述不符，真实性存疑。",
+        "tech_highlights": [
+          "描述提及插件编排、记忆与 LLM 集成等 Semantic Kernel 概念",
+          "仓库语言标注为 Rust，与官方 Semantic Kernel 主要语言不一致"
+        ],
+        "relevance_score": 2,
+        "reason": "README 摘录包含安装器链接和访谈式内容，未提供可核实的代码、文档或构建说明；描述与官方项目不符，疑似非官方或低质量镜像，短期参考价值有限。",
+        "suggested_tags": [
+          "semantic-kernel",
+          "llm-agents",
+          "rust",
+          "unverified"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.85,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/CommandCodeAI/BaseAI",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "evidence",
+              "note": "README 摘录被截断，未提供具体 API 或架构细节，技术深度只能依据概述判断"
+            }
+          ],
+          "overall_comment": "摘要准确概括了框架定位、技术栈与归档状态；技术细节主要来自 README 描述，缺少实现层面的证据。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 7.5,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/aptdnfapt/qwen-code-oai-proxy",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 7,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "evidence",
+              "note": "未提供 OAuth 转换与工具调用的实现细节，仅能确认功能声明"
+            }
+          ],
+          "overall_comment": "准确说明了代理功能与已弃用状态；技术亮点有 README 支持，但项目已失效，实用价值有限。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 8.0,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/ZSeven-W/op-studio",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 8,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "evidence",
+              "note": "README 摘录未展示 MCP 服务器具体能力与 3D 编辑实现，技术深度受限"
+            }
+          ],
+          "overall_comment": "摘要与 README 一致，MCP 集成与可编辑 3D 是较有特色的组合；成熟度证据不足。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 4.8,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/repodebughub84/pydantic-ai",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 3,
+            "relevance": 5,
+            "originality": 2,
+            "formatting": 5
+          },
+          "issues": [
+            {
+              "field": "evidence",
+              "note": "语言标为 Rust 而描述为 Python 框架，且含 Windows 下载链接，来源可信度低"
+            },
+            {
+              "field": "summary",
+              "note": "摘要中“疑似仿冒”属推断，证据仅能支持元数据矛盾与营销文本"
+            }
+          ],
+          "overall_comment": "正确识别了仓库的可疑性；语言字段与描述矛盾、营销式 README 均支持低可信度判断。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.6,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/stackql/stackql",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "evidence",
+              "note": "README 摘录以链接和徽章为主，缺少 SQL 语法、MCP 实现等具体技术描述"
+            }
+          ],
+          "overall_comment": "摘要准确反映 SQL 统一接口与 MCP 支持；README 摘录多为链接，具体技术细节证据有限。"
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": 6.9,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/mcp-use/mcp-use-ts",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "“DX 优势”等表述来自项目自述，证据中无具体可核实细节。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "仅列出 SDK、React hooks、inspector 等组件名称，未说明具体能力或实现方式。"
+            }
+          ],
+          "overall_comment": "摘要准确概括了项目定位与迁移状态，但技术细节主要来自项目自述，缺乏可核实的实现信息。"
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": 7.3,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/webiny/webiny-js",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 6,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "relevance",
+              "note": "核心定位为无头 CMS，MCP 辅助开发只是附带能力，AI/LLM 相关性偏弱。"
+            },
+            {
+              "field": "summary",
+              "note": "摘要未提及网站构建器、文件管理器等主要模块，覆盖略不完整。"
+            }
+          ],
+          "overall_comment": "摘要与 README 一致，技术细节较充分；但项目主体是企业级 CMS，AI/MCP 仅为辅助特性，相关性有限。"
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": 3.9,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/AlbertoJiang/semantic-kernel",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 2,
+            "relevance": 3,
+            "originality": 2,
+            "formatting": 5
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "README 摘录为安装器引导和访谈文本，无代码、文档或构建说明可支撑技术细节。"
+            },
+            {
+              "field": "relevance",
+              "note": "虽提及 Semantic Kernel 概念，但仓库真实性与官方项目关系不明，AI 相关性难以确认。"
+            },
+            {
+              "field": "formatting",
+              "note": "标签含 unverified，但受众与风险说明不足。"
+            }
+          ],
+          "overall_comment": "摘要正确指出了仓库的可疑性，但证据本身缺乏可核实的技术内容，整体参考价值低。"
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": 7.45,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/mozilla-ai/any-agent",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "评估能力与 MCP/A2A 支持仅提及名称，缺少具体机制说明。"
+            },
+            {
+              "field": "originality",
+              "note": "核心思路已迁移至 tinyagent，本仓库创新性有限。"
+            }
+          ],
+          "overall_comment": "摘要准确反映了统一接口与软弃用状态，技术要点清晰；长期价值受弃用影响。"
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": 7.3,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/sammcj/mcp-devtools",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 5,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "内存占用、启动速度等性能优势仅为项目自述，无独立验证数据。"
+            },
+            {
+              "field": "originality",
+              "note": "主要为多 MCP 服务器整合，非技术范式突破。"
+            }
+          ],
+          "overall_comment": "摘要准确，技术亮点明确；属工具整合类项目，性能优势依赖 README 自述。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 10,
+        "total_count": 10,
+        "passed_count": 7
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-10-08.json",
+    "knowledge/articles/2026-10-08-github-trending-commandcodeai-baseai.json",
+    "knowledge/articles/2026-10-08-github-trending-aptdnfapt-qwen-code-oai-proxy.json",
+    "knowledge/articles/2026-10-08-github-trending-zseven-w-op-studio.json",
+    "knowledge/articles/2026-10-08-github-trending-stackql-stackql.json",
+    "knowledge/articles/2026-10-08-github-trending-webiny-webiny-js.json",
+    "knowledge/articles/2026-10-08-github-trending-mozilla-ai-any-agent.json",
+    "knowledge/articles/2026-10-08-github-trending-sammcj-mcp-devtools.json",
+    "knowledge/metrics/cost-2026-10-08.json"
+  ],
+  "flagged_at": "2026-12-29T01:08:14Z",
+  "iteration": 1,
+  "analyses_count": 3,
+  "analyses": [
+    {
+      "summary": "疑似非官方镜像/仿冒仓库：描述称 Pydantic AI 是类型安全的 Python LLM 智能体框架，但语言标为 Rust，README 含 Windows 下载链接与问答式营销文本，可信度低。",
+      "tech_highlights": [
+        "描述宣称基于 Pydantic 模型实现类型安全的结构化输出与校验失败重试",
+        "README 摘录以问答形式描述 Agent 定义与输出模型校验流程，但无代码或可核实证据",
+        "仓库元数据存在矛盾：描述为 Python 框架而语言字段为 Rust，且 topics 含大量 SEO 式关键词"
+      ],
+      "relevance_score": 2,
+      "reason": "来源文本显示该仓库疑似非官方镜像或仿冒项目：语言字段与描述矛盾，README 含下载链接和营销式问答，缺少可核实的代码、文档或官方背书。无法确认其与官方 Pydantic AI 的关系，不建议作为技术参考。",
+      "suggested_tags": [
+        "pydantic",
+        "llm-agent",
+        "structured-output",
+        "suspicious-repo"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "TypeScript 版 MCP 开发框架，提供客户端/服务端 SDK、React hooks 与内置 inspector，用于构建 AI agent 和带 UI 组件的 MCP 服务；仓库已迁移至 monorepo。",
+      "tech_highlights": [
+        "同时提供 MCP 客户端 SDK 与服务端 SDK，覆盖 agent 构建全链路",
+        "支持带 UI widget 的 MCP 服务端，并内置 inspector 便于调试",
+        "提供 React hooks，降低前端集成 MCP 的门槛",
+        "TypeScript 实现，面向 MCP 生态的开发者体验优化"
+      ],
+      "relevance_score": 6,
+      "reason": "项目定位清晰、对 MCP 生态开发者有直接帮助，但 README 显示仓库已迁移至 monorepo，当前仓库可能不再活跃维护，且描述中的 DX 优势缺乏可核实的细节，因此短期价值有限。",
+      "suggested_tags": [
+        "mcp",
+        "typescript",
+        "ai-agent",
+        "sdk",
+        "react"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "该仓库声称是微软 Semantic Kernel 的 Rust 版本，但 README 内容为 Windows 安装器引导和访谈式文本，与官方 .NET/Python SDK 描述不符，真实性存疑。",
+      "tech_highlights": [
+        "描述提及插件编排、记忆与 LLM 集成等 Semantic Kernel 概念",
+        "仓库语言标注为 Rust，与官方 Semantic Kernel 主要语言不一致"
+      ],
+      "relevance_score": 2,
+      "reason": "README 摘录包含安装器链接和访谈式内容，未提供可核实的代码、文档或构建说明；描述与官方项目不符，疑似非官方或低质量镜像，短期参考价值有限。",
+      "suggested_tags": [
+        "semantic-kernel",
+        "llm-agents",
+        "rust",
+        "unverified"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.85,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/CommandCodeAI/BaseAI",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "evidence",
+            "note": "README 摘录被截断，未提供具体 API 或架构细节，技术深度只能依据概述判断"
+          }
+        ],
+        "overall_comment": "摘要准确概括了框架定位、技术栈与归档状态；技术细节主要来自 README 描述，缺少实现层面的证据。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 7.5,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/aptdnfapt/qwen-code-oai-proxy",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 7,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "evidence",
+            "note": "未提供 OAuth 转换与工具调用的实现细节，仅能确认功能声明"
+          }
+        ],
+        "overall_comment": "准确说明了代理功能与已弃用状态；技术亮点有 README 支持，但项目已失效，实用价值有限。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 8.0,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/ZSeven-W/op-studio",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 8,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "evidence",
+            "note": "README 摘录未展示 MCP 服务器具体能力与 3D 编辑实现，技术深度受限"
+          }
+        ],
+        "overall_comment": "摘要与 README 一致，MCP 集成与可编辑 3D 是较有特色的组合；成熟度证据不足。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 4.8,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/repodebughub84/pydantic-ai",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 3,
+          "relevance": 5,
+          "originality": 2,
+          "formatting": 5
+        },
+        "issues": [
+          {
+            "field": "evidence",
+            "note": "语言标为 Rust 而描述为 Python 框架，且含 Windows 下载链接，来源可信度低"
+          },
+          {
+            "field": "summary",
+            "note": "摘要中“疑似仿冒”属推断，证据仅能支持元数据矛盾与营销文本"
+          }
+        ],
+        "overall_comment": "正确识别了仓库的可疑性；语言字段与描述矛盾、营销式 README 均支持低可信度判断。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.6,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/stackql/stackql",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "evidence",
+            "note": "README 摘录以链接和徽章为主，缺少 SQL 语法、MCP 实现等具体技术描述"
+          }
+        ],
+        "overall_comment": "摘要准确反映 SQL 统一接口与 MCP 支持；README 摘录多为链接，具体技术细节证据有限。"
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": 6.9,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/mcp-use/mcp-use-ts",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "“DX 优势”等表述来自项目自述，证据中无具体可核实细节。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "仅列出 SDK、React hooks、inspector 等组件名称，未说明具体能力或实现方式。"
+          }
+        ],
+        "overall_comment": "摘要准确概括了项目定位与迁移状态，但技术细节主要来自项目自述，缺乏可核实的实现信息。"
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": 7.3,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/webiny/webiny-js",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 6,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "relevance",
+            "note": "核心定位为无头 CMS，MCP 辅助开发只是附带能力，AI/LLM 相关性偏弱。"
+          },
+          {
+            "field": "summary",
+            "note": "摘要未提及网站构建器、文件管理器等主要模块，覆盖略不完整。"
+          }
+        ],
+        "overall_comment": "摘要与 README 一致，技术细节较充分；但项目主体是企业级 CMS，AI/MCP 仅为辅助特性，相关性有限。"
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": 3.9,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/AlbertoJiang/semantic-kernel",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 2,
+          "relevance": 3,
+          "originality": 2,
+          "formatting": 5
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "README 摘录为安装器引导和访谈文本，无代码、文档或构建说明可支撑技术细节。"
+          },
+          {
+            "field": "relevance",
+            "note": "虽提及 Semantic Kernel 概念，但仓库真实性与官方项目关系不明，AI 相关性难以确认。"
+          },
+          {
+            "field": "formatting",
+            "note": "标签含 unverified，但受众与风险说明不足。"
+          }
+        ],
+        "overall_comment": "摘要正确指出了仓库的可疑性，但证据本身缺乏可核实的技术内容，整体参考价值低。"
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": 7.45,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/mozilla-ai/any-agent",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "评估能力与 MCP/A2A 支持仅提及名称，缺少具体机制说明。"
+          },
+          {
+            "field": "originality",
+            "note": "核心思路已迁移至 tinyagent，本仓库创新性有限。"
+          }
+        ],
+        "overall_comment": "摘要准确反映了统一接口与软弃用状态，技术要点清晰；长期价值受弃用影响。"
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": 7.3,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/sammcj/mcp-devtools",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 5,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "内存占用、启动速度等性能优势仅为项目自述，无独立验证数据。"
+          },
+          {
+            "field": "originality",
+            "note": "主要为多 MCP 服务器整合，非技术范式突破。"
+          }
+        ],
+        "overall_comment": "摘要准确，技术亮点明确；属工具整合类项目，性能优势依赖 README 自述。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 10,
+      "total_count": 10,
+      "passed_count": 7
+    }
+  },
+  "errors": []
+}

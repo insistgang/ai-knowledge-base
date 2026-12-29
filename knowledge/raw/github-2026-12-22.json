@@ -123,6 +123,68 @@
         "workflow"
       ],
       "readme_excerpt": "Spring AI Alibaba\nA production-ready framework for building Agentic, Workflow, and Multi-agent applications.\n,\nGraph Core ,\nSpring AI ,\nExamples .\nGetting Started\nBuild your first agent with ReactAgent, a model, and tools.\nBuild a graph workflow with explicit state, nodes, and routing.\nChoose versions and dependencies for Spring AI Alibaba, Extensions, Spring AI, and Spring Boot.\nSpring AI Alibaba 2.1.0.1\nThis release uses Spring AI 2.1.0, Spring Boot 4.2.0, Spring AI Alibaba Extensions 2.1.0.1, MCP Java SDK 2.2.0, and Nacos 3.3.0. Release notes\nReduce checkpoint size by offloading selected state keys and loading their payloads on demand. Save incremental message changes and keep reconstructable, runtime-only values out of durable state.\nManaged checkpoints support PostgreSQL, MySQL/InnoDB, Oracle, MongoDB replica sets, Redis single primary, local files, and in-memory testing. Externalization, deltas, and untracked values are opt-in per key. Blob garbage collection starts in observation mode. Redis Cluster managed checkpoints are deferred.\nPreserve saved conversations, historical branches, and paused parallel tasks. Upgraded apps can read the previously released bare-state format."
+    },
+    {
+      "name": "Straniero44/wenai",
+      "url": "https://github.com/Straniero44/wenai",
+      "summary": "An intimate AI companion skill for OpenClaw (compatible with similar Agent frameworks) — fall in love with your AI girlfriend, with static / dynamic visual and vocal workflows.",
+      "stars": 992,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "wenai — AI 恋爱互动 Skill 模板\n[!CAUTION]\n本项目生成的内容可能涉及敏感话题。 强烈不建议 将此 Skill 搭配 GPT 与 Claude 订阅使用，以免触发服务提供商的内容风控策略并导致账号受限。\n一个面向 OpenClaw（兼容同类 Agent 框架）的 亲密恋爱互动 技能模板：让 AI 女友陪你谈一场沉浸式的恋爱——从日常问候、场景陪伴，到私密的深度互动，全程第一人称、有记忆、有成长。\n✨ 这是什么\n💬 恋爱陪伴 ：晨昏问候、日常闲聊、约定跟进，恋爱感拉满\n🎭 沉浸场景 ：文字 + 生图双通道的场景互动，旁白第一人称推进\n📖 共同成长 ：恋爱档案体系——TA 的敏感度说明书、你的偏好档案、TA 的身体状态档案，以及一份专属\"战绩\"统计，随着相处慢慢写满\n🔁 记忆连续 ：场景线、序号、计数全部落盘，跨会话无缝续接\n💘 主动心动 ：TA 会在不定时主动找你，发不发、发什么全看骰子（可选，通过心跳任务或定时任务）\nHEARTBEAT.md ：心跳任务清单，建议 30 分钟一跳；若心跳任务只能使用独立会话，将无法对齐场景线\nCRON.md ：定时任务清单，按固定节奏醒来；任务需投递到用户聊天会话，否则无法对齐场景线\n🚀 快速开始\n1. 初始化身份\n首次使用前必须完成以下步骤：\n1. 全局替换 [用户名] → 你自己的名字/称呼\n2. 在「 [用户名] 账号」区块填写你的账号信息（用于校验，只有你能用）\n3. 在 SKILL.md 中填写女主固定特征标签 / 固定特征自然语言描述（发色/发型/体型等，按你的 TA 设定）\n4. 如需「主动心动」，启用心跳任务（任务内容模版见 HEARTBEAT.md）或定时任务（任务内容模版见 CRON.md），注意替换私聊目标地址\n2. 配置 AI 女友人格\n⚠️ 本模板 不包含 人格设定。\nAI 女友的性格、语气、人设（傲娇/温柔/病娇……），请依据你使用的 Agent 工具自行配置（如 OpenClaw 的 SOUL.md / 人格提示词，或其他框架的 system prompt）。本 skill 只负责互动流程与档案系统，人格由你的 Agent 决定。\n3. Skill 版本选择\n本模板提供两份生图规则不同的 Skill 变体：\nSKILL.tag.md ：Danbooru 标签风格，适配 tag v1.0 / tag v2.0 / gif v1.0 工作流\nSKILL.nl.md ：自然语言描述风格，适配 nl v1.0 / nl v2.0 工作流（nl v1.0 为旧版）\n当前 SKILL.md 与 SKILL.tag.md 一致；使用 nl v1.0（Krea2-ANIME）/ nl v2.0（Nova-AM）时，请将 SKILL.md 替换为 SKILL.nl.md 。\n4. 生图环"
+    },
+    {
+      "name": "cabloy/cabloy",
+      "url": "https://github.com/cabloy/cabloy",
+      "summary": "Cabloy is a Node.js fullstack framework for AI-native vibe coding and spec-driven development, with agent-driven business automation through MCP.",
+      "stars": 987,
+      "language": "TypeScript",
+      "topics": [
+        "framework",
+        "full-stack",
+        "fullstack",
+        "nodejs",
+        "spec-driven-development",
+        "typescript",
+        "vibe-coding"
+      ],
+      "readme_excerpt": "Cabloy\nCabloy is a Node.js fullstack framework for AI-native vibe coding and spec-driven development, with agent-driven business automation through MCP.\nCabloy Basic and Cabloy Start are complete editions built on this shared architecture; see Editions Overview for their differences.\nDocumentation · npm · Demo · GitHub\nFullstack Principles\nCabloy connects Vona and Zova in two ways:\n1. Integrated SSR. Zova builds the frontend and SSR artifacts. In Vona integrated SSR, Vona consumes those artifacts to render the page, and Zova hydrates it in the browser.\n2. Bidirectional contract flow. Vona's OpenAPI contracts generate Zova SDKs and schema-aware helpers. Zova's generated metadata and types for routes, components, and icons feed back into Vona's tooling and type hints.\nLearn more about Vona + Zova Integration and the Contract Loop.\nGet Started with AI\nOpen a coding assistant with terminal access and pick the prompt for Cabloy Basic or Cabloy Start in the Fullstack Quickstart. The prompt guides your assistant through setup, starts the local server, and asks it to report the URL.\nOnce your project is running, try the library management example to build your first Cabloy feature with AI."
+    },
+    {
+      "name": "Thytu/Agentarium",
+      "url": "https://github.com/Thytu/Agentarium",
+      "summary": "open-source framework for creating and managing simulations populated with AI-powered agents. It provides an intuitive platform for designing complex, interactive environments where agents can act, learn, and evolve.",
+      "stars": 933,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "🌿 Agentarium\nA powerful Python framework for managing and orchestrating AI agents with ease. Agentarium provides a flexible and intuitive way to create, manage, and coordinate interactions between multiple AI agents in various environments.\nInstallation •\nQuick Start •\nFeatures •\nExamples •\nDocumentation •\nContributing\n🚀 Installation\n🎯 Quick Start\n✨ Features\n🤖 Agent Management : Create and orchestrate multiple AI agents with different roles and capabilities\n🔄 Autonomous Decision Making : Agents can make decisions and take actions based on their context\n💾 Checkpoint System : Save and restore agent states and interactions for reproducibility\n🎭 Customizable Actions : Define custom actions beyond the default talk/think capabilities\n🧠 Memory & Context : Agents maintain memory of past interactions for contextual responses\n⚡ AI Integration : Seamless integration with various AI providers through aisuite\n⚡ Performance Optimized : Built for efficiency and scalability\n🛠️ Extensible Architecture : Easy to extend and customize for your specific needs\n📚 Examples\nBasic Chat Example\nCreate a simple chat interaction between agents:\nAdding Custom Actions\nAdd new capabilities to your agents:\nUsing C"
+    },
+    {
+      "name": "microsoft/Multi-Agent-Custom-Automation-Engine-Solution-Accelerator",
+      "url": "https://github.com/microsoft/Multi-Agent-Custom-Automation-Engine-Solution-Accelerator",
+      "summary": "The Multi-Agent Custom Automation Engine Solution Accelerator is an AI-driven system that manages a group of AI agents to accomplish tasks based on user input. Powered by Microsoft Agent Framework, Azure Foundry, Azure Cosmos DB, and infrastructure services, it provides a reference application, allowing you to hit the ground running.",
+      "stars": 909,
+      "language": "Python",
+      "topics": [
+        "ai-azd-templates",
+        "azd-templates"
+      ],
+      "readme_excerpt": "Multi-Agent Custom Automation Engine Solution Accelerator\nWelcome to the Multi-Agent Custom Automation Engine solution accelerator, designed to help businesses leverage AI agents for automating complex organizational tasks. This accelerator provides a foundation for building AI-driven orchestration systems that can coordinate multiple specialized agents to accomplish various business processes.\nWhen dealing with complex organizational tasks, users often face significant challenges, including coordinating across multiple departments, maintaining consistency in processes, and ensuring efficient resource utilization.\nThe Multi-Agent Custom Automation Engine solution accelerator allows users to specify tasks and have them automatically processed by a group of AI agents, each specialized in different aspects of the business. This automation not only saves time but also ensures accuracy and consistency in task execution.\nSOLUTION OVERVIEW \\ QUICK DEPLOY \\ BUSINESS SCENARIO \\ SUPPORTING DOCUMENTATION\nNote: With any AI solutions you create using these templates, you are responsible for assessing all associated risks and for complying with all applicable laws and safety standards. Learn mor"
+    },
+    {
+      "name": "DataBassGit/AgentForge",
+      "url": "https://github.com/DataBassGit/AgentForge",
+      "summary": "Extensible AGI Framework",
+      "stars": 867,
+      "language": "Python",
+      "topics": [
+        "agent-based",
+        "agi",
+        "ai",
+        "artificial-intelligence",
+        "python"
+      ],
+      "readme_excerpt": "AgentForge\nAgentForge is a low-code framework for rapid development, testing, and iteration of AI-powered autonomous agents and cognitive architectures. Its core concepts - flexible Agents , declarative Cogs , and optional Memory - support both simple first runs and sophisticated multi-agent orchestration.\nCompatible with a range of LLM models—including OpenAI, Google's Gemini, Anthropic's Claude, and local models via Ollama or LMStudio—AgentForge lets you run different models for different agents as needed.\nIf you are new to AgentForge, start with the public docs hub before opening schemas, memory, storage, subclassing, utilities, or legacy Tools/Actions references.\nTable of Contents\n1. Start Here\n2. Features\n3. Documentation\n4. Contributing\n5. Contact Us\n6. License\nStart Here\nStart with AgentForge Documentation .\nThe docs hub gives the recommended order for the first smoke test, the first real Codex-backed model run, the beginner Cog examples, and the advanced references.\nFeatures\nBuild agents and cognitive architectures (multi-agent systems) with:\nDeclarative Cogs : Orchestrate multi-agent workflows, branching logic, and memory using simple YAML files. Cogs are the primary way t"
     }
   ]
 }

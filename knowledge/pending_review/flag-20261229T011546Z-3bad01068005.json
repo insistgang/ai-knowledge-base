@@ -1,0 +1,758 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-10-26T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": 6.4,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 5,
+        "relevance": 6,
+        "originality": 6,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "证据仅引用一项 NBER 数据，缺少方法论、样本与验证细节"
+        },
+        {
+          "field": "relevance",
+          "note": "聚焦 AI 辅助软件交付治理，与 LLM/Agent 技术本身关联间接"
+        }
+      ],
+      "overall_comment": "摘要准确反映研究论点；属治理观点类综述，引用数据有限，缺少可复用技术细节。",
+      "raw": {
+        "name": "UncertaintyArchitectureGroup/The-Subprime-Code-Crisis",
+        "url": "https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis",
+        "summary": "Independent research synthesis on AI-assisted software delivery risk: how local code-generation gains can shift cost into review, QA, security, architecture, and maintenance without proper engineering governance.",
+        "stars": 87,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "The Subprime Code Crisis\nAn independent research synthesis on AI-assisted software delivery risk\nPrimary author: Vitalii Oborskyi · Project: Uncertainty Architecture Group\nFor technical leaders responsible for a team's delivery: use this report to decide what AI-assisted work to accept, where to invest, and what the team must still be able to understand and support. Engineers can start with the individual practice guide; organization-wide decisions require accountable engineering, product and operating owners together with budget and policy owners.\nThe research thesis\nAI coding tools have increased our ability to produce software changes faster than teams have adapted the rest of the work needed to make those changes useful. Improving code generation alone is therefore not a sufficient delivery strategy. This is the report's research thesis, with separately tested parts—not a claim that every team is overloaded or every AI adoption is harmful.\nWhat makes this worth investigating\nIn the September 2026 NBER working paper, the pooled synchronous-agent estimates for weeks 21–30 are 153.2% more commits and 19.8% more repository releases . Releases increased; the smaller gain is not a me"
+      },
+      "analysis": {
+        "summary": "独立研究报告，分析 AI 辅助编码带来的交付风险：代码生成提速可能把成本转移到评审、QA、安全、架构与维护环节。",
+        "tech_highlights": [
+          "提出“次级代码危机”论点：仅提升代码生成速度不足以构成交付策略",
+          "引用 NBER 工作论文数据，讨论同步智能体在提交量与发布量上的增益差异",
+          "面向技术负责人给出采纳 AI 辅助工作的决策框架与实践指南"
+        ],
+        "relevance_score": 5,
+        "reason": "属于观点与治理框架类研究综述，对团队 AI 工程治理有参考价值，但非可直接复用的代码或工具，短期技术落地价值有限。",
+        "suggested_tags": [
+          "ai-assisted-development",
+          "software-engineering",
+          "research",
+          "governance",
+          "risk-analysis"
+        ],
+        "audience": [
+          "developer",
+          "manager",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "source": "github",
+      "source_index": 9,
+      "alignment_valid": true,
+      "weighted_total": 6.7,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/guinacio/claude-image-gen",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 7,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "gpt-image-2.6-sunburst、2026-07-28 等细节无法核实，摘要应避免强化可疑信息"
+        },
+        {
+          "field": "technical_depth",
+          "note": "核心为 API 封装，缺少模型调用与错误处理等实现细节"
+        }
+      ],
+      "overall_comment": "摘要准确描述 Claude Skill/MCP 接入图像生成及多提供商能力；本质是第三方 API 封装，技术深度有限，且部分模型名与日期细节可疑。",
+      "raw": {
+        "name": "guinacio/claude-image-gen",
+        "url": "https://github.com/guinacio/claude-image-gen",
+        "summary": "AI-powered image generation using Google Gemini or OpenAI (gpt-image-2), integrated with Claude Code via Skills or Claude.ai via MCP (Model Context Protocol).",
+        "stars": 84,
+        "language": "JavaScript",
+        "topics": [
+          "claude",
+          "claude-code",
+          "claude-extensions",
+          "claude-plugins",
+          "claude-skills",
+          "mcp-server"
+        ],
+        "readme_excerpt": "AI Image Generation - Claude Skill + MCP\nAI-powered image generation using Google Gemini or OpenAI (gpt-image-2.6-sunburst), integrated with Claude Code.\nFeatures\nGenerate images from text prompts using Google Gemini or OpenAI (gpt-image-2.6-sunburst by default)\nDual-provider support : model name routes the request automatically (gpt-image → OpenAI, everything else → Gemini; dall-e shut down on 2026-05-12)\nProactive Claude skill suggests images for websites, presentations, and more\nOpt-in specialized workflows for narrower production pipelines, without adding them to every installation\nTwo execution modes : CLI script (skill-only) or MCP server (protocol-based)\nConfigurable aspect ratios (1:1, 16:9, 9:16, etc.)\nMultiple model support (quality vs speed) across both providers\nOptional reference images to guide generation (up to 5, PNG/JPEG/WebP) on both providers\nInpainting with a PNG mask, plus background and outputFormat control (including animated GIF and SVG), on OpenAI models\nImages saved to disk within the configured output directory, with file paths returned\nMCP server speaks the MCP 2026-07-28 spec, with backward compatibility for older MCP clients\nPrerequisites\nGoogle Gemini"
+      },
+      "analysis": {
+        "summary": "通过 Claude Skill 或 MCP 服务器接入 Gemini/OpenAI 的图像生成工具，支持多模型、宽高比、参考图与局部重绘。",
+        "tech_highlights": [
+          "同时支持 Claude Code Skill 与 MCP 服务器两种集成方式",
+          "按模型名自动路由到 Gemini 或 OpenAI 双提供商",
+          "支持参考图、PNG 掩码局部重绘及 GIF/SVG 输出格式",
+          "MCP 服务器声明兼容 2026-07-28 规范并向后兼容旧客户端"
+        ],
+        "relevance_score": 6,
+        "reason": "对使用 Claude Code/Claude.ai 的开发者有直接实用价值，集成方式清晰；但本质是第三方图像 API 的封装，技术深度有限，且 README 中模型名与日期等细节无法核实。",
+        "suggested_tags": [
+          "mcp",
+          "claude-code",
+          "image-generation",
+          "gemini",
+          "openai",
+          "javascript"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.0,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/fleixweb/superleads",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据未说明技能包的具体实现方式、提示词结构或代码组织，技术深度有限"
+            },
+            {
+              "field": "formatting",
+              "note": "建议标签未包含 foreign-trade 等业务域标签，受众中 sales 与 developer 的区分可更明确"
+            }
+          ],
+          "overall_comment": "摘要准确概括了技能包定位与证据约束；技术细节以工作流规范为主，缺少实现层面信息，但证据标注机制有特色。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 7.1,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/mrXena/mrX",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 9,
+            "relevance": 3,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "relevance",
+              "note": "项目为嵌入式固件框架，与 AI/LLM/Agent 无直接关联"
+            },
+            {
+              "field": "originality",
+              "note": "类 DTS 硬件树编译器与统一设备模型有一定特色，但证据未提供与同类框架的对比"
+            }
+          ],
+          "overall_comment": "嵌入式 C 框架技术细节充分、架构描述清晰，但与 AI/LLM/Agent 主题基本无关，相关性低。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 8.15,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/algorithmicsuperintelligence/openevolve",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "originality",
+              "note": "明确为 AlphaEvolve 的开源实现，非全新范式"
+            },
+            {
+              "field": "technical_depth",
+              "note": "证据未说明变异提示、评分接口或种群配置等实现细节"
+            }
+          ],
+          "overall_comment": "摘要准确，LLM 进化搜索框架与 AI 高度相关，技术要点明确；属 AlphaEvolve 开源复现，原创性中等。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 6.4,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 5,
+            "relevance": 6,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据仅引用一项 NBER 数据，缺少方法论、样本与验证细节"
+            },
+            {
+              "field": "relevance",
+              "note": "聚焦 AI 辅助软件交付治理，与 LLM/Agent 技术本身关联间接"
+            }
+          ],
+          "overall_comment": "摘要准确反映研究论点；属治理观点类综述，引用数据有限，缺少可复用技术细节。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 8.1,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/chs20/RobustVLM",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据未提供对抗微调的超参数、攻击类型或鲁棒性评测数值"
+            },
+            {
+              "field": "originality",
+              "note": "无监督对抗微调 CLIP 有特色，但证据未说明与既有对抗微调方法的具体差异"
+            }
+          ],
+          "overall_comment": "摘要准确，方法要点清晰，与多模态 LLM 安全直接相关；证据未给出具体训练配置与评测数据。"
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": 8.2,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/n8n-io/nod",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 8,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "Electron、MCP、Telegram/WhatsApp 等细节未在给定 evidence 中出现，属于分析补充，需来源支持"
+            }
+          ],
+          "overall_comment": "摘要准确概括了本地个人代理、computer-use 与行动前确认等核心特性；技术细节主要来自 README 描述，缺少架构实现证据，但方向与 AI Agent 高度相关。"
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": 7.3,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/anis-marrouchi/shadxn",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "自动修复、agent 间通信等能力仅来自 README 概述，缺少实现或使用证据"
+            }
+          ],
+          "overall_comment": "摘要准确覆盖 agentx 与 shadxn 双包结构；agentic 代码生成、MCP 与 AST 转换有参考价值，但项目实验性强、成熟度证据不足。"
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": 7.65,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/jkrukowski/swift-embeddings",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 7,
+            "relevance": 7,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "CoreML 标签在 evidence 中未明确出现，需谨慎标注"
+            }
+          ],
+          "overall_comment": "摘要准确说明 Swift/MLTensor 本地嵌入推理及支持架构；对 Apple 平台开发者实用，但属于细分工具，AI 相关性中等。"
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": 8.3,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/NVIDIA-NeMo/Guardrails",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [],
+          "overall_comment": "摘要准确概括可编程安全控制、RAG 过滤与工具调用校验；来源支持较具体的技术细节，是 LLM/Agent 安全治理的重要开源库。"
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": 6.7,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/guinacio/claude-image-gen",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "gpt-image-2.6-sunburst、2026-07-28 等细节无法核实，摘要应避免强化可疑信息"
+            },
+            {
+              "field": "technical_depth",
+              "note": "核心为 API 封装，缺少模型调用与错误处理等实现细节"
+            }
+          ],
+          "overall_comment": "摘要准确描述 Claude Skill/MCP 接入图像生成及多提供商能力；本质是第三方 API 封装，技术深度有限，且部分模型名与日期细节可疑。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 10,
+        "total_count": 10,
+        "passed_count": 8
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-10-26.json",
+    "knowledge/articles/2026-10-26-github-trending-fleixweb-superleads.json",
+    "knowledge/articles/2026-10-26-github-trending-mrxena-mrx.json",
+    "knowledge/articles/2026-10-26-github-trending-algorithmicsuperintelligence-openevolve.json",
+    "knowledge/articles/2026-10-26-github-trending-chs20-robustvlm.json",
+    "knowledge/articles/2026-10-26-github-trending-n8n-io-nod.json",
+    "knowledge/articles/2026-10-26-github-trending-anis-marrouchi-shadxn.json",
+    "knowledge/articles/2026-10-26-github-trending-jkrukowski-swift-embeddings.json",
+    "knowledge/articles/2026-10-26-github-trending-nvidia-nemo-guardrails.json",
+    "knowledge/metrics/cost-2026-10-26.json"
+  ],
+  "flagged_at": "2026-12-29T01:15:46Z",
+  "iteration": 1,
+  "analyses_count": 2,
+  "analyses": [
+    {
+      "summary": "独立研究报告，分析 AI 辅助编码带来的交付风险：代码生成提速可能把成本转移到评审、QA、安全、架构与维护环节。",
+      "tech_highlights": [
+        "提出“次级代码危机”论点：仅提升代码生成速度不足以构成交付策略",
+        "引用 NBER 工作论文数据，讨论同步智能体在提交量与发布量上的增益差异",
+        "面向技术负责人给出采纳 AI 辅助工作的决策框架与实践指南"
+      ],
+      "relevance_score": 5,
+      "reason": "属于观点与治理框架类研究综述，对团队 AI 工程治理有参考价值，但非可直接复用的代码或工具，短期技术落地价值有限。",
+      "suggested_tags": [
+        "ai-assisted-development",
+        "software-engineering",
+        "research",
+        "governance",
+        "risk-analysis"
+      ],
+      "audience": [
+        "developer",
+        "manager",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "通过 Claude Skill 或 MCP 服务器接入 Gemini/OpenAI 的图像生成工具，支持多模型、宽高比、参考图与局部重绘。",
+      "tech_highlights": [
+        "同时支持 Claude Code Skill 与 MCP 服务器两种集成方式",
+        "按模型名自动路由到 Gemini 或 OpenAI 双提供商",
+        "支持参考图、PNG 掩码局部重绘及 GIF/SVG 输出格式",
+        "MCP 服务器声明兼容 2026-07-28 规范并向后兼容旧客户端"
+      ],
+      "relevance_score": 6,
+      "reason": "对使用 Claude Code/Claude.ai 的开发者有直接实用价值，集成方式清晰；但本质是第三方图像 API 的封装，技术深度有限，且 README 中模型名与日期等细节无法核实。",
+      "suggested_tags": [
+        "mcp",
+        "claude-code",
+        "image-generation",
+        "gemini",
+        "openai",
+        "javascript"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.0,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/fleixweb/superleads",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据未说明技能包的具体实现方式、提示词结构或代码组织，技术深度有限"
+          },
+          {
+            "field": "formatting",
+            "note": "建议标签未包含 foreign-trade 等业务域标签，受众中 sales 与 developer 的区分可更明确"
+          }
+        ],
+        "overall_comment": "摘要准确概括了技能包定位与证据约束；技术细节以工作流规范为主，缺少实现层面信息，但证据标注机制有特色。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 7.1,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/mrXena/mrX",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 9,
+          "relevance": 3,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "relevance",
+            "note": "项目为嵌入式固件框架，与 AI/LLM/Agent 无直接关联"
+          },
+          {
+            "field": "originality",
+            "note": "类 DTS 硬件树编译器与统一设备模型有一定特色，但证据未提供与同类框架的对比"
+          }
+        ],
+        "overall_comment": "嵌入式 C 框架技术细节充分、架构描述清晰，但与 AI/LLM/Agent 主题基本无关，相关性低。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 8.15,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/algorithmicsuperintelligence/openevolve",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "originality",
+            "note": "明确为 AlphaEvolve 的开源实现，非全新范式"
+          },
+          {
+            "field": "technical_depth",
+            "note": "证据未说明变异提示、评分接口或种群配置等实现细节"
+          }
+        ],
+        "overall_comment": "摘要准确，LLM 进化搜索框架与 AI 高度相关，技术要点明确；属 AlphaEvolve 开源复现，原创性中等。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 6.4,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 5,
+          "relevance": 6,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据仅引用一项 NBER 数据，缺少方法论、样本与验证细节"
+          },
+          {
+            "field": "relevance",
+            "note": "聚焦 AI 辅助软件交付治理，与 LLM/Agent 技术本身关联间接"
+          }
+        ],
+        "overall_comment": "摘要准确反映研究论点；属治理观点类综述，引用数据有限，缺少可复用技术细节。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 8.1,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/chs20/RobustVLM",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据未提供对抗微调的超参数、攻击类型或鲁棒性评测数值"
+          },
+          {
+            "field": "originality",
+            "note": "无监督对抗微调 CLIP 有特色，但证据未说明与既有对抗微调方法的具体差异"
+          }
+        ],
+        "overall_comment": "摘要准确，方法要点清晰，与多模态 LLM 安全直接相关；证据未给出具体训练配置与评测数据。"
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": 8.2,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/n8n-io/nod",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 8,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "Electron、MCP、Telegram/WhatsApp 等细节未在给定 evidence 中出现，属于分析补充，需来源支持"
+          }
+        ],
+        "overall_comment": "摘要准确概括了本地个人代理、computer-use 与行动前确认等核心特性；技术细节主要来自 README 描述，缺少架构实现证据，但方向与 AI Agent 高度相关。"
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": 7.3,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/anis-marrouchi/shadxn",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "自动修复、agent 间通信等能力仅来自 README 概述，缺少实现或使用证据"
+          }
+        ],
+        "overall_comment": "摘要准确覆盖 agentx 与 shadxn 双包结构；agentic 代码生成、MCP 与 AST 转换有参考价值，但项目实验性强、成熟度证据不足。"
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": 7.65,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/jkrukowski/swift-embeddings",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 7,
+          "relevance": 7,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "CoreML 标签在 evidence 中未明确出现，需谨慎标注"
+          }
+        ],
+        "overall_comment": "摘要准确说明 Swift/MLTensor 本地嵌入推理及支持架构；对 Apple 平台开发者实用，但属于细分工具，AI 相关性中等。"
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": 8.3,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/NVIDIA-NeMo/Guardrails",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [],
+        "overall_comment": "摘要准确概括可编程安全控制、RAG 过滤与工具调用校验；来源支持较具体的技术细节，是 LLM/Agent 安全治理的重要开源库。"
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": 6.7,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/guinacio/claude-image-gen",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "gpt-image-2.6-sunburst、2026-07-28 等细节无法核实，摘要应避免强化可疑信息"
+          },
+          {
+            "field": "technical_depth",
+            "note": "核心为 API 封装，缺少模型调用与错误处理等实现细节"
+          }
+        ],
+        "overall_comment": "摘要准确描述 Claude Skill/MCP 接入图像生成及多提供商能力；本质是第三方 API 封装，技术深度有限，且部分模型名与日期细节可疑。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 10,
+      "total_count": 10,
+      "passed_count": 8
+    }
+  },
+  "errors": []
+}

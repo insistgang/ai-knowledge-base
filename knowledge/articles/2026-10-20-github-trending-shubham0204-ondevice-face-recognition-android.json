@@ -1,0 +1,34 @@
+{
+  "id": "github-20261020-shubham0204-ondevice-face-recognition-android",
+  "title": "shubham0204/OnDevice-Face-Recognition-Android: Android 端离线人脸识别示例应用，用 FaceNet 提取特征向量并存入嵌入式向量库（ObjectBox）比对，支",
+  "source": "github-trending",
+  "source_url": "https://github.com/shubham0204/OnDevice-Face-Recognition-Android",
+  "collected_at": "2026-10-20T00:00:00Z",
+  "summary": "Android 端离线人脸识别示例应用，用 FaceNet 提取特征向量并存入嵌入式向量库（ObjectBox）比对，支持 MediaPipe/MLKit 检测与活体检测。",
+  "analysis": {
+    "tech_highlights": [
+      "TFLite 部署 FaceNet 模型，在设备端生成人脸 embedding 并做向量检索",
+      "使用 ObjectBox 嵌入式向量数据库存储用户人脸特征，支持精确最近邻搜索",
+      "可选 MediaPipe 或 MLKit 作为人脸检测后端，模块化替换",
+      "集成 FASNet（Silent-Face-Anti-Spoofing）实现人脸活体/防伪检测",
+      "主界面展示检测、embedding、向量搜索各阶段延迟指标"
+    ],
+    "relevance_score": 7,
+    "reason": "提供了完整的端侧人脸识别工程实现（模型、检测、向量库、活体检测、性能度量），对 Android 端 ML 应用开发有直接参考价值；但属于示例应用而非通用框架，创新性有限。",
+    "risks": []
+  },
+  "tags": [
+    "android",
+    "face-recognition",
+    "tensorflow-lite",
+    "facenet",
+    "on-device-ml",
+    "vector-database",
+    "kotlin"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

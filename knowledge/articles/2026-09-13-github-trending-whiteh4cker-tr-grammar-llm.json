@@ -1,0 +1,32 @@
+{
+  "id": "github-20260913-whiteh4cker-tr-grammar-llm",
+  "title": "whiteh4cker-tr/grammar-llm: 基于 Electron、React 和 TypeScript 的本地优先语法纠错桌面应用，使用微调 LLM（GRMR-V",
+  "source": "github-trending",
+  "source_url": "https://github.com/whiteh4cker-tr/grammar-llm",
+  "collected_at": "2026-09-13T00:00:00Z",
+  "summary": "基于 Electron、React 和 TypeScript 的本地优先语法纠错桌面应用，使用微调 LLM（GRMR-V3-G4B）离线检测并修正文本错误。",
+  "analysis": {
+    "tech_highlights": [
+      "本地运行量化 LLM（Q4_K_M/Q8_0），无需联网、服务器或 API Key，数据不出本机",
+      "句子级错误检测与词级高亮 diff，支持在编辑器中一键替换、插入或删除",
+      "应用修复后仅重新检查对应句子，减少重复推理开销",
+      "从 Python FastAPI + 原生 JS 迁移为 Electron 原生桌面应用"
+    ],
+    "relevance_score": 6,
+    "reason": "本地优先的 LLM 桌面应用架构和词级 diff 交互有参考价值，但属于特定场景的写作工具，对通用开发或研究的直接帮助有限；项目成熟度与社区影响尚不明确。",
+    "risks": []
+  },
+  "tags": [
+    "electron",
+    "typescript",
+    "llm",
+    "grammar-checker",
+    "local-first",
+    "desktop-app"
+  ],
+  "audience": [
+    "developer",
+    "end-user"
+  ],
+  "status": "reviewed"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "github-20260920-microsoft-hybrid-computer-use",
+  "title": "microsoft/Hybrid-Computer-Use: 微软研究院开源的 MCP 服务器，为编码代理提供程序化、语义（无障碍树）与视觉三通道桌面操作接口，支持 Linux/ma",
+  "source": "github-trending",
+  "source_url": "https://github.com/microsoft/Hybrid-Computer-Use",
+  "collected_at": "2026-09-20T00:00:00Z",
+  "summary": "微软研究院开源的 MCP 服务器，为编码代理提供程序化、语义（无障碍树）与视觉三通道桌面操作接口，支持 Linux/macOS/Windows。",
+  "analysis": {
+    "tech_highlights": [
+      "统一程序化、语义、视觉三通道，代理可按步骤选择合适通道",
+      "基于 AT-SPI2、AXUIElement、UI Automation 读取紧凑无障碍树，支持短引用与批量动作",
+      "以 MCP 服务器形式接入 Codex、Claude Code、Gemini CLI 等编码代理",
+      "跨 Linux、macOS、Windows 桌面自动化，含截图、缩放与指针键盘输入"
+    ],
+    "relevance_score": 8,
+    "reason": "为桌面/计算机使用代理提供可复用的标准化接口与 MCP 集成，对代理开发与 GUI 自动化研究有直接帮助；但项目较新，实际效果与生态成熟度尚待验证。",
+    "risks": []
+  },
+  "tags": [
+    "mcp",
+    "computer-use",
+    "gui-automation",
+    "accessibility-tree",
+    "ai-agents",
+    "desktop-automation"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

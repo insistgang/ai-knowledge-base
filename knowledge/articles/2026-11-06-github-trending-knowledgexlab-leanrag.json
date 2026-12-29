@@ -1,0 +1,31 @@
+{
+  "id": "github-20261106-knowledgexlab-leanrag",
+  "title": "KnowledgeXLab/LeanRAG: LeanRAG 是 AAAI-26 收录的开源 RAG 框架，用知识图谱语义聚合与分层检索提升生成质量并降低检索冗余。",
+  "source": "github-trending",
+  "source_url": "https://github.com/KnowledgeXLab/LeanRAG",
+  "collected_at": "2026-11-06T00:00:00Z",
+  "summary": "LeanRAG 是 AAAI-26 收录的开源 RAG 框架，用知识图谱语义聚合与分层检索提升生成质量并降低检索冗余。",
+  "analysis": {
+    "tech_highlights": [
+      "语义聚合：将实体聚类为语义连贯摘要并建立显式关系，构建可导航的聚合级知识网络",
+      "分层结构引导检索：从细粒度实体出发沿知识图谱向上遍历，高效收集高相关证据",
+      "据 README 基准评估，检索冗余较扁平检索基线降低约 46%",
+      "在多个 QA 基准上报告了更优的响应质量与检索效率"
+    ],
+    "relevance_score": 7,
+    "reason": "面向 RAG 的知识图谱分层检索方案，有论文与基准支撑，对 RAG 开发者与研究有直接参考价值；但项目较新、生态与工程成熟度尚待验证，且性能数据来自作者自述。",
+    "risks": []
+  },
+  "tags": [
+    "rag",
+    "knowledge-graph",
+    "retrieval",
+    "llm",
+    "python"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

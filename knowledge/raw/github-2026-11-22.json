@@ -125,6 +125,63 @@
         "machine-learning",
         "pipelines"
       ]
+    },
+    {
+      "name": "pdichone/vector-databases-course",
+      "url": "https://github.com/pdichone/vector-databases-course",
+      "summary": "",
+      "stars": 80,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Vector Database Masterclass\nComplete course on vector databases, embeddings, and RAG pipelines — from fundamentals to production.\nLast Updated: April 2026 - Full course revamp with new sections on chunking strategies, hybrid search, pgvector/Supabase, and updated APIs (ChromaDB 1.5+, LangChain 1.2+, Pinecone 7.x, OpenAI latest models).\nQuick Start\n1. Clone the repo\n2. Set up environment\nOption A: Using uv (Recommended - Faster)\nOption B: Using pip (Traditional)\n3. Set up environment variables\n4. Get your API keys\nOpenAI:\nPinecone:\nCourse Structure\nCore Files (Root)\nFile Section Description\nchroma emb.py ChromaDB Basic embedding functions with default embeddings\nchroma persist.py ChromaDB Persisting data to disk\nchroma openai emb.py ChromaDB OpenAI embeddings with Chroma\napp.py ChromaDB Quick-start demo with upsert and query\nraw emb.py Embeddings Raw OpenAI embeddings exploration\nvector db llm.py RAG Complete RAG pipeline (no LangChain)\nvector db llm lang chain.py LangChain RAG with LangChain + Chroma\nlang test.py LangChain LangChain init chat model and streaming demo\npinecone intro.py Pinecone Pinecone basics\npinecone db llm lang chain.py Pinecone RAG with LangChain + Pinecone\nChun"
+    },
+    {
+      "name": "Shadylukin/Neumann",
+      "url": "https://github.com/Shadylukin/Neumann",
+      "summary": "A Rust runtime that unifies relational tables, graph relationships, and vector embeddings in a single tensor-based storage layer with distributed consensus and semantic search",
+      "stars": 76,
+      "language": "Rust",
+      "topics": [
+        "ai",
+        "ai-infrastructure",
+        "database",
+        "infrastructure",
+        "unified-database"
+      ],
+      "readme_excerpt": "Neumann\nStop juggling five databases for one AI app.\nNeumann stores your tables, graphs, and vectors in one place.\nQuery across all three in a single statement.\nOne query. Relational filter + vector similarity + graph traversal.\nWhy Neumann\nThree engines, one system. Store a table, connect entities in a graph,\nand search by vector similarity -- without moving data between systems.\nNo ETL, no sync, no glue code.\nSemantic consensus. Concurrent writes to different fields auto-merge.\nThe consensus layer classifies conflicts geometrically rather than treating\nall concurrent writes as errors.\nAI-native by design. Built-in embedding storage, semantic caching for\nLLM responses, and encrypted vault for secrets. The query language\nunderstands similarity, not just equality.\nUse Cases\nRAG -- Store documents with embeddings and relationships. Semantic\nsearch follows graph links automatically.\nAgent memory -- Conversation history with vector recall across\nsessions. Cache repeated LLM calls to cut API costs.\nKnowledge graphs -- Combine structured data with semantic similarity.\nFind entities by what they mean , not just what they match.\nAccess control -- Graph-based permissions. Query results resp"
+    },
+    {
+      "name": "FabianRechsteiner/vector-tiles-benchmark",
+      "url": "https://github.com/FabianRechsteiner/vector-tiles-benchmark",
+      "summary": "Performance comparison of open source vector tiles server solutions for providing geodata from PostGIS databases",
+      "stars": 74,
+      "language": "JavaScript",
+      "topics": [],
+      "readme_excerpt": "Performance comparison of open source vector tiles server solutions for providing geodata from PostGIS databases\nThis GitHub repository contains the attachments of Fabian Rechsteiner's master's thesis from May 2024, written in German, titled: Performancevergleich von Open-Source-Vector-Tiles-Serverlösungen zur Bereitstellung von Geodaten aus PostGIS-Datenbanken\nThis repository can be used as a vector tiles benchmark to compare the performance of various vector tiles servers using Apache JMeter.\nThe following requirements must be met:\nA Linux server with Docker Compose is available.\nApache JMeter is installed on the local computer.\nA localhost connection can be established from the computer to the server.\n🎧 Podcast Summary\nTo make the main findings of the master's thesis more accessible, a short podcast version of the abstract was created — once in German and once in English.\nBoth audio summaries were generated using Gemini 2.5 Flash and its Audio Summary feature.\n🎧 German Version\n🎧 English Version\nInteractive Comparison Map\nExplore a live web map that contrasts the official Swisstopo vector-tiles with a new set of cadastral survey (AV) vector-tiles.\nFrom zoom levels 10 – 15 the AV"
+    },
+    {
+      "name": "robidev/open_scada_dms",
+      "url": "https://github.com/robidev/open_scada_dms",
+      "summary": "This is an open source project for a basic ems/dms scada system. It contains a HMI with vector graphics taylored towards power-scada, and supports an IEC60870-5-104 based IFS. The backend is powered by mongodb for persistence, influxdb for historic data, and redis for the real-time database",
+      "stars": 74,
+      "language": "JavaScript",
+      "topics": [
+        "dms",
+        "gis",
+        "iec60870",
+        "iec60870-5-104",
+        "scada"
+      ],
+      "readme_excerpt": "Open SCADA EMS/DMS\nThis is an open source project for a basic ems/dms scada system. It contains a HMI(human-machine-interface) with vector graphics tailored towards power-scada, and supports an IEC60870-5-104 based IFS (the connection between the field devices and the central scada).\nTL;DR; I just want to start it\nPrerequisites\nThe following version of docker and docker-compose were used and tested:\nDocker version 20.10.12, build 20.10.12-0ubuntu4\ndocker-compose version 1.29.2, build unknown\nPreparation\nA key needs to be generated before mongodb can start in replication mode. use generate key.sh for this, and ensure ownership and permissions are set. Else the mongodb replication set will not initialise. Replication is in turn needed for journaling so changes can be detected by the IFS. Secondly, generate new env secrets.sh should be run to generate fresh secrets for the databases.\nAfter that, the containers can be build and spun up using portainer or docker-compose.\nCommands to run\nbrowse to\nIt might be that due to initialisation of the databases, some containers fail due to connection timeouts. Have a look in portainer (username: admin, password: administrator), and restart the st"
+    },
+    {
+      "name": "RijinRaju/octanedb",
+      "url": "https://github.com/RijinRaju/octanedb",
+      "summary": "A high-performance, lightweight vector database library built in Python, designed to be faster than existing solutions like Pinecone, ChromaDB, and Qdrant",
+      "stars": 74,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "OctaneDB - Lightweight, Fully Local Vector Database\nOctaneDB is a vector database that runs entirely inside your Python process: built-in\nembedding models, HNSW search, metadata filters, keyword and hybrid search, and crash-safe\npersistence. There is no server and no network calls once your models are downloaded.\nWhy OctaneDB\nOctaneDB is designed around problems users commonly report with local vector databases:\nCommon pain point What OctaneDB does\nData silently kept only in memory storage path= makes a database persistent, existing data is loaded automatically, and asking for persistence without a path raises an error\nLost or corrupted data after a crash Every write goes to a checksummed write-ahead log before it returns. Snapshots are written atomically (temp file, fsync, rename) with per-dataset checksums\nNo way to close a client; files stay locked db.close() and with OctaneDB(...) as db: checkpoint, release the lock and free memory\nTwo processes corrupting one database An exclusive file lock for writers; read only=True for any number of readers\nFilters silently ignored, or fewer than k results Filters are applied during the search, so you always get k matches when they exist. T"
     }
   ]
 }

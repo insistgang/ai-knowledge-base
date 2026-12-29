@@ -1,0 +1,32 @@
+{
+  "id": "github-20261110-snowflake-labs-agent-world-model",
+  "title": "Snowflake-Labs/agent-world-model: Snowflake AI Research 与 UNC 提出的 AWM，用全合成流水线生成 1000 个 SQL 数据库",
+  "source": "github-trending",
+  "source_url": "https://github.com/Snowflake-Labs/agent-world-model",
+  "collected_at": "2026-11-10T00:00:00Z",
+  "summary": "Snowflake AI Research 与 UNC 提出的 AWM，用全合成流水线生成 1000 个 SQL 数据库驱动的可执行工具环境，经统一 MCP 接口支持大规模多轮智能体强化学习。",
+  "analysis": {
+    "tech_highlights": [
+      "全合成环境生成流水线，自动产出可执行 SQL 数据库环境与任务",
+      "统一 MCP 接口暴露工具，便于接入多轮智能体 RL 训练",
+      "开源 1000 个环境、数据库、验证与 RL 训练智能体（HuggingFace）",
+      "基础设施已合入 meta-pytorch/OpenEnv，支持大规模智能体 RL"
+    ],
+    "relevance_score": 8,
+    "reason": "面向智能体强化学习的环境合成与开源资源对 RL 训练研究有直接帮助，且已集成到 OpenEnv 生态；但项目较新、生态与复现细节需自行验证。",
+    "risks": []
+  },
+  "tags": [
+    "agentic-rl",
+    "synthetic-environments",
+    "mcp",
+    "tool-use",
+    "sql",
+    "reinforcement-learning"
+  ],
+  "audience": [
+    "researcher",
+    "developer"
+  ],
+  "status": "draft"
+}

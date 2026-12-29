@@ -1,0 +1,31 @@
+{
+  "id": "github-20261022-jeffrey-zang-opus",
+  "title": "jeffrey-zang/opus: Opus 是 macOS 端后台运行的本地计算机使用代理，通过 AppleScript、系统 API 与 Bash 等工",
+  "source": "github-trending",
+  "source_url": "https://github.com/jeffrey-zang/opus",
+  "collected_at": "2026-10-22T00:00:00Z",
+  "summary": "Opus 是 macOS 端后台运行的本地计算机使用代理，通过 AppleScript、系统 API 与 Bash 等工具驱动应用，基于 Electron/React 构建。",
+  "analysis": {
+    "tech_highlights": [
+      "以 AppleScript 字典、UI 元素、截图等作为上下文，由 LLM 选择工具调用",
+      "支持后台运行且不占用用户前台操作，区别于截图点击式方案",
+      "工具集包含 AppleScript、Bash、点击、按键、URI 访问等"
+    ],
+    "relevance_score": 7,
+    "reason": "对 macOS 自动化与 computer-use agent 开发有直接参考价值，工具编排思路清晰；但仅限 macOS、依赖 OpenAI API，且项目成熟度与效果未在材料中证实。",
+    "risks": []
+  },
+  "tags": [
+    "computer-use",
+    "agent",
+    "macos",
+    "applescript",
+    "electron",
+    "llm-tools"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

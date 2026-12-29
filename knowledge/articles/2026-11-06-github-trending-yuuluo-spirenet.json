@@ -1,0 +1,31 @@
+{
+  "id": "github-20261106-yuuluo-spirenet",
+  "title": "YuuLuo/spirenet: SpireNet 是《杀戮尖塔2》的强化学习智能体，含无头宿主、异步 PPO 训练与评估代码，发布六个角色的 19M 级",
+  "source": "github-trending",
+  "source_url": "https://github.com/YuuLuo/spirenet",
+  "collected_at": "2026-11-06T00:00:00Z",
+  "summary": "SpireNet 是《杀戮尖塔2》的强化学习智能体，含无头宿主、异步 PPO 训练与评估代码，发布六个角色的 19M 级 EMA 权重。",
+  "analysis": {
+    "tech_highlights": [
+      "基于实体 Transformer 的策略网络，异步 PPO 训练",
+      "无头宿主直接运行未修改的游戏代码，无需游戏文件",
+      "提供完整训练/评估代码、配置与种子面板，权重附于 Release",
+      "在 Ascension 10（含第三幕双 Boss）下评估，仅用人类可见信息"
+    ],
+    "relevance_score": 6,
+    "reason": "对游戏 AI 与 RL 工程实践有参考价值（无头宿主、异步 PPO、实体 Transformer），但依赖特定商业游戏副本，通用性有限，且 README 摘录中的胜率数据被截断无法核实。",
+    "risks": []
+  },
+  "tags": [
+    "reinforcement-learning",
+    "ppo",
+    "transformer",
+    "game-ai",
+    "python"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

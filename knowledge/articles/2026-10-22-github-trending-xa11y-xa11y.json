@@ -1,0 +1,32 @@
+{
+  "id": "github-20261022-xa11y-xa11y",
+  "title": "xa11y/xa11y: 跨平台桌面无障碍库，用 Playwright 风格 API 驱动 macOS/Windows/Linux 原生应用，支持",
+  "source": "github-trending",
+  "source_url": "https://github.com/xa11y/xa11y",
+  "collected_at": "2026-10-22T00:00:00Z",
+  "summary": "跨平台桌面无障碍库，用 Playwright 风格 API 驱动 macOS/Windows/Linux 原生应用，支持 Rust/Python/JS，面向端到端测试与 computer-use agent。",
+  "analysis": {
+    "tech_highlights": [
+      "统一抽象 macOS Accessibility、Windows UIA、Linux AT-SPI2 三套原生无障碍 API",
+      "提供 Rust、Python（含 pytest-xa11y 插件）和 JavaScript 多语言绑定与预编译二进制",
+      "Playwright 风格的选择器与无障碍树，失败时输出无障碍树便于调试",
+      "面向 computer-use agent 与 MCP 工具，可作为 agent 操作桌面应用的底层驱动"
+    ],
+    "relevance_score": 8,
+    "reason": "填补了桌面端 Playwright 式自动化与无障碍树访问的空白，对桌面 E2E 测试和 computer-use agent 开发有直接帮助；但项目较新，生态成熟度与跨平台稳定性尚待验证。",
+    "risks": []
+  },
+  "tags": [
+    "accessibility",
+    "desktop-automation",
+    "e2e-testing",
+    "computer-use-agent",
+    "rust",
+    "cross-platform"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

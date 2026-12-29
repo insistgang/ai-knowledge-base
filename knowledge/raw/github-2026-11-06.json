@@ -1,0 +1,171 @@
+{
+  "source": "github",
+  "collected_at": "2026-11-06T00:00:00Z",
+  "items": [
+    {
+      "name": "JuliaReinforcementLearning/ReinforcementLearning.jl",
+      "url": "https://github.com/JuliaReinforcementLearning/ReinforcementLearning.jl",
+      "summary": "A reinforcement learning package for Julia",
+      "stars": 656,
+      "language": "Julia",
+      "topics": [
+        "deep-q-network",
+        "deep-reinforcement-learning",
+        "julia",
+        "machine-learning",
+        "reinforcement-learning"
+      ],
+      "readme_excerpt": "ReinforcementLearning.jl ,\nas the name says, is a package for reinforcement learning research in Julia.\nOur design principles are:\nReusability and extensibility : Provide elaborately designed components and\ninterfaces to help users implement new algorithms.\nEasy experimentation : Make it easy for new users to run benchmark\nexperiments, compare different algorithms, evaluate and diagnose agents.\nReproducibility : Facilitate reproducibility from traditional tabular\nmethods to modern deep reinforcement learning algorithms.\n🏹 Get Started\nThe above simple example demonstrates four core components in a general\nreinforcement learning experiment:\nPolicy . The\nRandomPolicy\nis the simplest instance of\nAbstractPolicy .\nIt generates a random action at each step.\nEnvironment . The\nCartPoleEnv\nis a typical\nAbstractEnv\nto test reinforcement learning algorithms.\nStop Condition . The\nStopAfterNSteps(1 000)\nis to inform that our experiment should stop after\n1 000 steps.\nHook . The\nTotalRewardPerEpisode\nstructure is one of the most common\nAbstractHook s.\nIt is used to collect the total reward of each episode in an experiment.\nCheck out the tutorial page to learn how these four\ncomponents are assemble"
+    },
+    {
+      "name": "win4r/codebase-memory-mcp-pro",
+      "url": "https://github.com/win4r/codebase-memory-mcp-pro",
+      "summary": "Community fork of DeusData/codebase-memory-mcp (MIT) — incremental-reindex CALLS-edge fix + 9 integrated upstream PRs. Pure-C code knowledge-graph MCP server.",
+      "stars": 275,
+      "language": "C",
+      "topics": [],
+      "readme_excerpt": "[!IMPORTANT]\n🚀 我正在参加「B站AI创造公开赛」，会在 B 站持续更新自己的 Build in Public 过程，来 B 站看我的 AI 作品吧。\n🚀观看我的哔哩哔哩视频\ncodebase-memory-mcp-pro\n🔱 Fork notice — codebase-memory-mcp-pro is a community fork of DeusData/codebase-memory-mcp (MIT License, © 2025 DeusData), maintained by @win4r. It tracks upstream and integrates the following fixes ahead of their upstream merge:\n- Incremental-reindex correctness (#528) — preserve inbound cross-file CALLS edges on incremental re-index; editing a file no longer orphans calls into its symbols.\n- Cypher / query graph — populate node properties carried through WITH aggregation (#465); fix label-filtered traversal silently truncating at 10 rows (#412).\n- MCP tools — detect changes honors since (#464); definition-preferred name resolution with ambiguity reporting (#466); valid UTF-8 in get code snippet (#526).\n- Robustness / build — stack-buffer-overflow fix in append args json (#475); JSON control-character escaping (#527); preserve ADRs across a full re-index (#539); libgit2 ≥ 1.8 build fix (#512).\n- Agent-native enhancements (this fork) — a new explore MCP tool: one call returns the blast-radius (attributed callers + inline fan-in hotspot flags), nearby neighbors (1-h"
+    },
+    {
+      "name": "datamllab/HarborRL",
+      "url": "https://github.com/datamllab/HarborRL",
+      "summary": "An end-to-end framework for Agentic Reinforcement Learning.",
+      "stars": 648,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "agent-framework",
+        "agentic",
+        "agentic-ai",
+        "agentrl",
+        "coding-agent",
+        "coding-agents",
+        "dapo",
+        "grpo",
+        "harbor",
+        "harbor-framework",
+        "llm",
+        "llm-agents",
+        "llms",
+        "ppo",
+        "prm",
+        "reinforcement-learning",
+        "reinforcement-learning-agent",
+        "rl",
+        "slime"
+      ],
+      "readme_excerpt": "HarborRL: A lightweight agentic reinforcement learning framework for everyone\nEnglish · 简体中文\nNews\n2026-12-10 Added detailed profiling to pinpoint wait times. Native Claude rollouts skip cost recording to avoid pricing lookup timeouts.\n2026-12-07 Added continuous profiling for training and rollout: structured event streams, live per-rollout summaries, resource sampling, and optional PyTorch/SGLang traces and memory snapshots, configurable per training config.\n2026-11-24 Enabled Hub training with Docker and OpenSandbox workers.\n2026-11-24 Improved rollout recovery and cleanup, with checkpoint retention and resume support.\n2026-11-12 Updated the documentation with installation, configuration, training and deployment guides, tutorials, and API references.\n2026-11-12 Added elastic gateway scaling with static routing, remote-first auto-growth and automatic retirement.\n2026-11-12 Added Hub deployment mode for one-way-firewall clusters: nodes pull tasks over HTTP, no cross-machine SSH required.\n2026-11-12 Unified multiple training algorithms on the shared Slime pipeline, validated on mathematical reasoning tasks.\n2026-11-12 Improved the configuration wizard, web console and sandbox rollout"
+    },
+    {
+      "name": "KnowledgeXLab/LeanRAG",
+      "url": "https://github.com/KnowledgeXLab/LeanRAG",
+      "summary": "(AAAI 2026) Knowledge-Graph-Based Generation with Semantic Aggregation and Hierarchical Retrieval",
+      "stars": 267,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "LeanRAG: Knowledge-Graph-Based Generation with Semantic Aggregation and Hierarchical Retrieval\n🎉 This paper has been accepted by AAAI-26 ! 🎉\nLeanRAG is an efficient, open-source framework for Retrieval-Augmented Generation, leveraging knowledge graph structures with semantic aggregation and hierarchical retrieval to generate context-aware, concise, and high-fidelity responses.\n✨ Features\nSemantic Aggregation : Clusters entities into semantically coherent summaries and constructs explicit relations to form a navigable aggregation-level knowledge network.\nHierarchical, Structure-Guided Retrieval : Initiates retrieval from fine-grained entities and traverses up the knowledge graph to gather rich, highly relevant evidence efficiently.\nReduced Redundancy : Optimizes retrieval paths to significantly reduce redundant information—LeanRAG achieves 46% lower retrieval redundancy compared to flat retrieval baselines (based on benchmark evaluations).\nBenchmark Performance : Demonstrates superior performance across multiple QA benchmarks with improved response quality and retrieval efficiency.\n🏛️ Architecture Overview\nLeanRAG’s processing pipeline follows these core stages:\n1. Semantic Aggregat"
+    },
+    {
+      "name": "proroklab/VectorizedMultiAgentSimulator",
+      "url": "https://github.com/proroklab/VectorizedMultiAgentSimulator",
+      "summary": "VMAS is a vectorized differentiable simulator designed for efficient Multi-Agent Reinforcement Learning benchmarking. It is comprised of a vectorized 2D physics engine written in PyTorch and a set of challenging multi-robot scenarios. Additional scenarios can be implemented through a simple and modular interface.",
+      "stars": 647,
+      "language": "Python",
+      "topics": [
+        "gym",
+        "gym-environment",
+        "marl",
+        "multi-agent",
+        "multi-agent-learning",
+        "multi-agent-reinforcement-learning",
+        "multi-agent-simulation",
+        "multi-agent-systems",
+        "multi-robot",
+        "multi-robot-framework",
+        "multi-robot-sim",
+        "multi-robot-simulator",
+        "multi-robot-systems",
+        "pytorch",
+        "rllib",
+        "robotics",
+        "simulation",
+        "simulator",
+        "vectorization",
+        "vectorized"
+      ],
+      "readme_excerpt": "VectorizedMultiAgentSimulator (VMAS)\n[!NOTE]\nWe have released BenchMARL, a benchmarking library where you\ncan train VMAS tasks using TorchRL!\nCheck out how easy it is to use it.\nWelcome to VMAS!\nThis repository contains the code for the Vectorized Multi-Agent Simulator (VMAS).\nVMAS is a vectorized differentiable simulator designed for efficient MARL benchmarking.\nIt is comprised of a fully-differentiable vectorized 2D physics engine written in PyTorch and a set of challenging multi-robot scenarios.\nScenario creation is made simple and modular to incentivize contributions.\nVMAS simulates agents and landmarks of different shapes and supports rotations, elastic collisions, joints, and custom gravity.\nHolonomic motion models are used for the agents to simplify simulation. Custom sensors such as LIDARs are available and the simulator supports inter-agent communication.\nVectorization in PyTorch allows VMAS to perform simulations in a batch, seamlessly scaling to tens of thousands of parallel environments on accelerated hardware.\nVMAS has an interface compatible with OpenAI Gym, with Gymnasium, with RLlib, with torchrl and its MARL training library: BenchMARL,\nenabling out-of-the-box inte"
+    },
+    {
+      "name": "Lyra-stellAI/BYO-LLM-WIKI",
+      "url": "https://github.com/Lyra-stellAI/BYO-LLM-WIKI",
+      "summary": "Build your own LLM-native WIKI (knowledge library). Search, extract, summarize, Q&A with contextual RAG, layered knowledge graph, and reinforced memory. Importantly use selected context to automatically generate skills, empowered by Claude subagents + CodeAct pipeline and gated by human review. **Try Live Demo**:  https://byo-wiki-demo.vercel.app",
+      "stars": 265,
+      "language": "Python",
+      "topics": [
+        "agentic-ai",
+        "autonomous-agents",
+        "deep-agents",
+        "karpathy-llm-wiki",
+        "langchain",
+        "llm-wiki",
+        "mcp",
+        "rag"
+      ],
+      "readme_excerpt": "Build Your Own WIKI\nTurn the web, your files, and loose notes into a personal wiki that an LLM agent\nkeeps coherent: search and summarize pages, ingest them into a contextual vector\nindex for grounded, cited Q&A, and grow a layered knowledge graph that de-duplicates\nentities, builds topics, and writes synthesis pages. One Flask app — web UI, JSON API,\nand a runner.py CLI. Inspired by LangChain's llm-wiki deep-agents example, but it\nbuilds a private, on-disk library instead of syncing to a hub. Local-first : every\nstore is plain JSON/SQLite under data/ ; cloud is opt-in.\nFeatures\nAgentic knowledge graph — a deepagents\nagent (local filesystem backend, no cloud sandbox) saves passages, extracts entities\nand typed relations, canonicalizes duplicates, nests topics, and writes synthesis pages.\nContextual RAG — Anthropic-style contextual retrieval over a two-layer HNSW index\n(section summaries + chunks), with an LLM re-ranker (precision) or document-aware MMR\n(multi-doc recall). Answers are grounded and cited.\nMemory — a cross-session store recalled before every answer and written back\nafter (observations, 👍/👎, corrections that supersede stale notes); it improves from\nuse, not just ingest"
+    },
+    {
+      "name": "YuuLuo/spirenet",
+      "url": "https://github.com/YuuLuo/spirenet",
+      "summary": "Reinforcement-learning agent for Slay the Spire 2: headless host, training code, configs and evaluation",
+      "stars": 640,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "SpireNet\n中文\nSpireNet is a reinforcement-learning agent for Slay the Spire 2 . It plays Ascension 10, including the\nact-3 double boss, from the information a human player can see. The policy is an entity transformer trained\nwith asynchronous PPO on a headless host that runs the unmodified game code. v2.1 releases 19M-class EMA\nweights for all six characters.\nThis repository contains the host, the complete training and evaluation code, the configurations of the\ntraining lines and the seed panels used to measure them. Weights are attached to the GitHub\nrelease.\nSpireNet is an independent project. It is not affiliated with or endorsed by Mega Crit. The repository\ncontains no game files, game code or game text. Running it requires your own copy of the game.\nResults ( v2.1 on game v0.114.0 )\nRaw network, greedy, EMA weights, no search at play time, standard Ascension 10 ( free card choice).\nAll six checkpoints are 19M-class EMA models slimmed with py/scripts/slim checkpoint.py ; checksums are in\nmodels/SHA256SUMS and full metadata in models/manifest.json .\nCharacter Checkpoint Parameters Version Evaluation panel Win rate\nIronclad IRONCLAD-S49-v41954-ema.pt 19.4 M v41954 Dev + Blind (1,75"
+    },
+    {
+      "name": "The-Knowledge-Graph-Guys/vault-ld",
+      "url": "https://github.com/The-Knowledge-Graph-Guys/vault-ld",
+      "summary": "Vault-LD: an open spec for Markdown vaults as linked data. YAML-LD frontmatter + a shared `@context` = an RDF knowledge graph. Prose for humans and LLMs, triples for machines.",
+      "stars": 263,
+      "language": "Python",
+      "topics": [
+        "agent-memory",
+        "json-ld",
+        "knowledge-graph",
+        "linked-data",
+        "markdown",
+        "obsidian",
+        "ontology",
+        "rdf",
+        "specification",
+        "yaml-ld"
+      ],
+      "readme_excerpt": "Vault-LD\nAn open format for knowledge that two very different readers can share at once: a person editing notes, and a machine reasoning over a graph.\nSpecification · Docs site · Example vault · Contributing\nRDF in the Vault\nKarpathy's \"LLM wiki\" idea points at something real: a directory of plain Markdown notes is one of the most powerful ways to work with LLMs. It is readable by you, chunkable by a model, and diffable in git, with no database required. The YAML frontmatter at the centre of this approach carries a hidden pattern: it can map onto YAML-LD (JSON-LD with a YAML serialization). Resolve that frontmatter through one shared context and your notes stop being tagged text. They become linked data.\nThis matters for anyone already invested in RDF-based ontologies. Your business semantics (your classes, properties, and controlled vocabularies) drop straight into the wiki your team already uses, much as schema.org gave web pages a shared vocabulary without asking authors to leave HTML. The benefit runs both ways: business semantics arrive inside the wiki, and the ontology gains a human-friendly surface, where classes and properties can be read and edited as notes rather than as"
+    },
+    {
+      "name": "opendilab/awesome-multi-modal-reinforcement-learning",
+      "url": "https://github.com/opendilab/awesome-multi-modal-reinforcement-learning",
+      "summary": "A curated list of Multi-Modal Reinforcement Learning resources (continually updated)",
+      "stars": 622,
+      "language": "unknown",
+      "topics": [],
+      "readme_excerpt": "Awesome Multi-Modal Reinforcement Learning\nThis is a collection of research papers for Multi-Modal reinforcement learning (MMRL) .\nAnd the repository will be continuously updated to track the frontier of MMRL.\nSome papers may not be relevant to RL, but we include them anyway as they may be useful for the research of MMRL.\nWelcome to follow and star!\nIntroduction\nMulti-Modal RL agents focus on learning from video (images), language (text), or both, as humans do. We believe that it is important for intelligent agents to learn directly from images or text, since such data can be easily obtained from the Internet.\nTable of Contents\nAwesome Multi-Modal Reinforcement Learning\nIntroduction\nTable of Contents\nPapers\nICML 2026\nICLR 2026\nNeurIPS 2025\nICML 2025\nICLR 2025\nICLR 2024\nICLR 2023\nICLR 2022\nICLR 2021\nICLR 2019\nNeurIPS 2024\nNeurIPS 2023\nNeurIPS 2022\nNeurIPS 2021\nNeurIPS 2018\nICML 2024\nICML 2022\nICML 2019\nICML 2017\nCVPR 2024\nCVPR 2022\nCoRL 2022\nOther\nArXiv\nContributing\nLicense\nPapers\nICML 2026\nAIR-VLA: Vision-Language-Action Systems for Aerial Manipulation\nJianli Sun, Bin Tian, Qiyao Zhang, Chengxiang Li, Zihan Song, Zhiyong Cui, Yisheng Lv, Yonglin Tian\nKeywords: aerial manipulation b"
+    },
+    {
+      "name": "nowledge-co/hawdb",
+      "url": "https://github.com/nowledge-co/hawdb",
+      "summary": "the open-source Context/Knowledge Layer Database",
+      "stars": 255,
+      "language": "Rust",
+      "topics": [
+        "embodied-ai",
+        "embodied-context",
+        "graph",
+        "graph-algorithms",
+        "graph-database",
+        "memory-database"
+      ],
+      "readme_excerpt": "HawDB\nHawDB is an AI-native embedded database for agents. It keeps the facts an agent reasons over — entities, relationships, documents, and events — in one crash-safe process, returns them as bounded context, and gives each agent its own durable branch to work in.\nContext layer. Graph structure, relational rows, lexical search, and vector search share one engine. A retrieval request takes search candidates, filters them, walks the authorized graph, reranks with a typed score, and hydrates the result from the canonical snapshot. See Context, in one pipeline.\nBuilt for agent workloads. Agents talk to the database through parameterized Cypher and SQL. Every read has an explicit row and payload budget, and an over-budget request fails instead of returning a silently truncated answer. A read transaction pins one published snapshot, so a multi-step plan sees one consistent state.\nBranches for agents. A copy-on-write branch costs metadata and an empty WAL, not a copy of the data. An agent can try a plan, write intermediate facts, or run a long task on its own branch without disturbing main or other agents. See Branches for agents.\nHawDB is written in Rust and licensed under Apache-2.0. I"
+    }
+  ]
+}

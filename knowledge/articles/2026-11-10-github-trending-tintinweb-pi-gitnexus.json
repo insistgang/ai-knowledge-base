@@ -1,0 +1,29 @@
+{
+  "id": "github-20261110-tintinweb-pi-gitnexus",
+  "title": "tintinweb/pi-gitnexus: 为 Pi 编码代理集成 GitNexus 知识图谱的 TypeScript 扩展，在搜索和读文件时自动附加调用链与执行流",
+  "source": "github-trending",
+  "source_url": "https://github.com/tintinweb/pi-gitnexus",
+  "collected_at": "2026-11-10T00:00:00Z",
+  "summary": "为 Pi 编码代理集成 GitNexus 知识图谱的 TypeScript 扩展，在搜索和读文件时自动附加调用链与执行流上下文。",
+  "analysis": {
+    "tech_highlights": [
+      "在 grep、find、bash、read 等操作结果中内联注入知识图谱上下文，无需额外查询即可追踪调用链",
+      "直接向 Pi 注册七个工具，支持显式深度分析",
+      "依赖外部 gitnexus CLI（>=1.4.8）与项目索引，支持自定义命令配置"
+    ],
+    "relevance_score": 6,
+    "reason": "对使用 Pi 代理和 GitNexus 的开发者有直接帮助，但依赖特定工具链与索引，受众较窄，通用价值有限。",
+    "risks": []
+  },
+  "tags": [
+    "coding-agent",
+    "knowledge-graph",
+    "code-analysis",
+    "typescript",
+    "pi-extension"
+  ],
+  "audience": [
+    "developer"
+  ],
+  "status": "draft"
+}

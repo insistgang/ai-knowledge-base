@@ -1,0 +1,1222 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-09-10T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": 5.25,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/lumpenspace/raft",
+      "scores": {
+        "summary_quality": 4,
+        "technical_depth": 4,
+        "relevance": 8,
+        "originality": 6,
+        "formatting": 5
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "摘要句子在“is a method compri”处截断，未完整表达 RAFT 的微调与检索两阶段。"
+        },
+        {
+          "field": "technical_depth",
+          "note": "仅列出 Python、178 stars 和标签，未提取 README 中的自动抓取、分块、嵌入、存储、查询等具体能力。"
+        },
+        {
+          "field": "formatting",
+          "note": "tags 为空，未使用 suggested_tags；受众仅标 developer，未体现研究者。"
+        }
+      ],
+      "overall_comment": "摘要被截断且不完整，未体现 README 中的自动抓取、分块、嵌入、存储与查询流程；技术细节有限，但主题与 RAG/微调相关。",
+      "raw": {
+        "name": "lumpenspace/raft",
+        "url": "https://github.com/lumpenspace/raft",
+        "summary": "RAFT, or Retrieval-Augmented Fine-Tuning, is a method comprising of a fine-tuning and a RAG-based retrieval phase. It is particularly suited for the creation of agents that realistically emulate a specific human target.",
+        "stars": 178,
+        "language": "Python",
+        "topics": [
+          "embedding",
+          "fine",
+          "llm",
+          "rag"
+        ],
+        "readme_excerpt": "RAFT: Retrieval-Augmented Fine-Tuning\nNote from @lumpenspace:\nThis technique is something ive been working last summer/fall, originally planning to get a paper out of it. Then it seemed obvious so i didn't, and instead used\npieces of this repo for other projects and abandoned this repo.\nI discovered not without horror that some of the tech is still cutting edge, so i might as well share it.\nIn this old version, the main simulee was Gary Marcus; the idea was to make a model that could pass as him in a conversation and demonstrate how stochastic\nparrots are still plenty capable to mimic the deterministic ones, but there's a couple interesting tidbits that i've moved to more decent repos but, given my\npretty annoying habit of not sharing subpar code, you might as well start here.\nScroll to usage and functionality for cli options, what you can do (apart from what's described below) is automagically fetch, chunk, embed, story, and query a db starting from a substack url.\nNot guaranteeing anything works, but it's a good starting point for a lot of things and includes a couple of new ideas.\nOH GOSH\nok then, a friend asked so now it is more lenient with the version number and uses poetry f"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 lumpenspace/raft，RAFT, or Retrieval-Augmented Fine-Tuning, is a method compri",
+        "tech_highlights": [
+          "Python 项目, 178 stars",
+          "标签: embedding, fine, llm"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(178 stars)和标签(embedding, fine, llm)的启发式评分。",
+        "suggested_tags": [
+          "embedding",
+          "fine",
+          "llm",
+          "rag"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": 3.6,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/glazestarfishsever92/chatgpt-jailbreak",
+      "scores": {
+        "summary_quality": 4,
+        "technical_depth": 2,
+        "relevance": 6,
+        "originality": 2,
+        "formatting": 4
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "摘要截断于“optimized...”，且“advanced LLM prompt engineering”表述缺乏证据支持。"
+        },
+        {
+          "field": "technical_depth",
+          "note": "README 仅描述自定义提示词和界面，无模型、方法或实现细节。"
+        },
+        {
+          "field": "originality",
+          "note": "内容为通用 jailbreak 提示词集合，未见独特技术贡献。"
+        },
+        {
+          "field": "formatting",
+          "note": "tags 为空；受众仅 developer，未标注安全/合规风险。"
+        }
+      ],
+      "overall_comment": "摘要截断且偏营销化；证据主要是绕过限制的提示词工具，缺乏可验证技术细节，且存在滥用风险。",
+      "raw": {
+        "name": "glazestarfishsever92/chatgpt-jailbreak",
+        "url": "https://github.com/glazestarfishsever92/chatgpt-jailbreak",
+        "summary": "ChatGPT Jailbreak repository configuration folder for advanced LLM prompt engineering in isolated development environment, optimized...",
+        "stars": 603,
+        "language": "HTML",
+        "topics": [
+          "ai-jailbreak-prompts",
+          "chatgpt-alternative",
+          "chatgpt-jailbreak",
+          "chatgpt-jailbreak-2026",
+          "chatgpt-jailbreak-guide",
+          "chatgpt-jailbreak-install",
+          "chatgpt-jailbreak-setup",
+          "chatgpt-prompts",
+          "developer-mode",
+          "developer-tools",
+          "free-gpt-api",
+          "gpt-5-pro",
+          "guide-chatgpt-jailbreak",
+          "install-chatgpt-jailbreak",
+          "jailbreak-prompts",
+          "llm-jailbreaks",
+          "open-source",
+          "python",
+          "setup-chatgpt-jailbreak",
+          "software-engineering"
+        ],
+        "readme_excerpt": "Chatgpt Jailbreak - Windows 10 & 11\nIntroduction\nChatgpt Jailbreak is a software tool designed specifically for Windows users looking to enhance their experience with ChatGPT. It addresses the limitations imposed by standard usage, allowing users to access advanced functionalities and prompts that may not be available in the default settings. This is particularly beneficial for developers, researchers, and AI enthusiasts who want to explore the full potential of AI-driven conversations.\nWith Chatgpt Jailbreak, users can expect a more flexible interaction with the ChatGPT model, enabling them to input custom prompts that can bypass certain restrictions typically enforced by the platform. This functionality opens up a wider range of applications, from creative writing to complex problem-solving, making it a valuable tool for anyone looking to maximize their use of AI technology.\nSystem Requirements\nRequirement Details\nOperating System Windows 10, Windows 11\nArchitecture x64\nFeatures\nCustom Prompts : Allows users to input tailored prompts that can generate responses beyond the default capabilities of ChatGPT.\nUser-Friendly Interface : The software features an intuitive interface that"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 glazestarfishsever92/chatgpt-jailbreak，ChatGPT Jailbreak repository configuration folder for advanc",
+        "tech_highlights": [
+          "HTML 项目, 603 stars",
+          "标签: ai-jailbreak-prompts, chatgpt-alternative, chatgpt-jailbreak"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(603 stars)和标签(ai-jailbreak-prompts, chatgpt-alternative, chatgpt-jailbreak)的启发式评分。",
+        "suggested_tags": [
+          "ai-jailbreak-prompts",
+          "chatgpt-alternative",
+          "chatgpt-jailbreak",
+          "chatgpt-jailbreak-2026",
+          "chatgpt-jailbreak-guide"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "source": "github",
+      "source_index": 5,
+      "alignment_valid": true,
+      "weighted_total": 6.05,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/YouMind-OpenLab/awesome-gemini-3-prompts",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 4,
+        "relevance": 7,
+        "originality": 4,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "证据仅描述画廊布局、搜索、AI 一键生成等展示功能，未提供提示词设计方法或效果验证。"
+        },
+        {
+          "field": "originality",
+          "note": "属于常见 awesome-list 形态，特色主要来自网页画廊，创新性有限。"
+        }
+      ],
+      "overall_comment": "提示词合集类项目，摘要准确，但技术细节仅限画廊功能，缺乏提示词工程方法论或评测证据。",
+      "raw": {
+        "name": "YouMind-OpenLab/awesome-gemini-3-prompts",
+        "url": "https://github.com/YouMind-OpenLab/awesome-gemini-3-prompts",
+        "summary": "♊ 50+ selected Gemini prompts with images, multilingual support, and instant gallery preview. Open-source prompt engineering library",
+        "stars": 530,
+        "language": "TypeScript",
+        "topics": [
+          "ai",
+          "awesome-list",
+          "gemini-ai",
+          "prompts"
+        ],
+        "readme_excerpt": "🚀 Awesome Gemini 3 Prompts\n🎨 A curated collection of creative prompts for Google's Gemini 3\n💡 Note : If you're interested in Nano Banana Pro image prompts, feel free to check out our other repository with 500+ curated prompts:\n⚠️ Copyright Notice : All prompts are collected from the community for educational purposes. If you believe any content infringes on your rights, please open an issue and we will remove it promptly.\n🌐 View in Web Gallery\n👉 Browse on YouMind Gemini 3 Prompts Gallery\nWhy use our gallery?\nFeature GitHub README youmind.com Gallery\n🎨 Visual Layout Linear list Beautiful Masonry Grid\n🔍 Search Ctrl+F only Full-text search with filters\n🤖 AI One-Click Generation - AI one-click generation\n📱 Mobile Basic Fully responsive\n📖 Table of Contents\n🌐 View in Web Gallery\n🤔 What is Gemini 3?\n📊 Statistics\n🔥 Featured Prompts\n📋 All Prompts\n🤝 How to Contribute\n📄 License\n🙏 Acknowledgements\n⭐ Star History\n🤔 What is Gemini 3?\nGemini 3 is Google's latest multimodal AI model featuring:\n🎯 Massive Context Window - Up to 1 million tokens for comprehensive understanding\n🎨 Multimodal Intelligence - Understand and generate text, images, audio, video, and code\n⚡ Action-Oriented AI - Automate exec"
+      },
+      "analysis": {
+        "summary": "精选 50+ 条 Gemini 3 提示词的开源库，支持多语言、图片展示与网页画廊即时预览，含搜索筛选和 AI 一键生成。",
+        "tech_highlights": [
+          "50+ 条 Gemini 3 创意提示词，附图片示例与多语言支持",
+          "提供网页画廊，支持瀑布流布局、全文搜索与筛选",
+          "画廊支持 AI 一键生成提示词，移动端响应式适配",
+          "TypeScript 实现，开源可贡献"
+        ],
+        "relevance_score": 5,
+        "reason": "属于提示词合集与展示型项目，对 Gemini 3 使用者有参考价值，但技术深度有限，短期对开发/研究的直接帮助一般。",
+        "suggested_tags": [
+          "prompt-engineering",
+          "gemini",
+          "awesome-list",
+          "typescript"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 7,
+      "source": "github",
+      "source_index": 6,
+      "alignment_valid": true,
+      "weighted_total": 6.5,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/PavanMudigonda/zero-to-ai",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 5,
+        "relevance": 8,
+        "originality": 4,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "证据仅给出主题与 notebook 数量，未展示具体课程内容或实现细节。"
+        },
+        {
+          "field": "originality",
+          "note": "课程资源集合形态常见，缺乏独特技术贡献的证据。"
+        }
+      ],
+      "overall_comment": "覆盖面广的免费课程资源，摘要准确；但本质是教程集合，且自述部分阶段仍在填充，成熟度不一。",
+      "raw": {
+        "name": "PavanMudigonda/zero-to-ai",
+        "url": "https://github.com/PavanMudigonda/zero-to-ai",
+        "summary": "Free AI/ML course with 950+ Jupyter notebooks — Python, deep learning, LLMs, RAG, agents, prompt engineering, fine-tuning, MLOps",
+        "stars": 167,
+        "language": "Jupyter Notebook",
+        "topics": [
+          "ai-agents",
+          "artificial-intelligence",
+          "beginner-friendly",
+          "data-science",
+          "deep-learning",
+          "generative-ai",
+          "huggingface",
+          "jupyter-notebook",
+          "learning-resources",
+          "llm",
+          "machine-learning",
+          "mlops",
+          "natural-language-processing",
+          "neural-networks",
+          "prompt-engineering",
+          "python",
+          "rag",
+          "reinforcement-learning",
+          "transformers",
+          "tutorial"
+        ],
+        "readme_excerpt": "Zero to AI - Free AI/ML Course: Python, LLMs, RAG, Agents & Deep Learning\nZero to AI is a free, open-source AI course and machine learning curriculum for learning Python, data science, deep learning, large language models (LLMs), retrieval-augmented generation (RAG), AI agents, prompt engineering, fine-tuning, and MLOps through 950+ hands-on Jupyter notebooks.\nUse the live site for the guided learning experience at zero-to-ai.dev, and use this GitHub repo as the source curriculum, notebook library, and contribution hub.\nQuick links: Website • Course Setup • Glossary • GitHub Repo\nClick any badge above to start coding in seconds!\n📊 Course Overview\nFrom Zero to AI Mastery is still evolving. The core path is already usable, and feedback is welcome as later phases continue to grow.\nThis repository is best used as a guided curriculum, not as a directory to browse at random. Some phases are mature and portfolio-ready today, while a few later phases are still being filled in.\nWhat You'll Learn\nArea Topics Notebooks\nPython & Data Science NumPy, Pandas, Matplotlib, Scikit-learn 278+\nMathematics for ML Linear algebra, calculus, statistics, optimization 40+\nTokenization & Embeddings tiktoken,"
+      },
+      "analysis": {
+        "summary": "免费开源 AI/ML 课程仓库，含 950+ Jupyter notebook，覆盖 Python、深度学习、LLM、RAG、Agent、微调与 MLOps，配套网站提供引导式学习路径。",
+        "tech_highlights": [
+          "950+ 实操 Jupyter notebook 覆盖从 Python 基础到 LLM/Agent/MLOps 全链路",
+          "按阶段组织的引导式课程结构，而非零散文件目录",
+          "配套在线学习站点 zero-to-ai.dev 与贡献指南"
+        ],
+        "relevance_score": 6,
+        "reason": "内容覆盖面广、对入门与教学有参考价值，但本质是教程资源集合而非技术创新；仓库自述部分后期阶段仍在填充，成熟度不一，对开发/研究的直接技术帮助有限。",
+        "suggested_tags": [
+          "llm",
+          "rag",
+          "ai-agents",
+          "deep-learning",
+          "learning-resources",
+          "jupyter-notebook"
+        ],
+        "audience": [
+          "developer",
+          "student",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "source": "github",
+      "source_index": 8,
+      "alignment_valid": true,
+      "weighted_total": 6.45,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/riyanshibohra/TuneKit",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 5,
+        "relevance": 7,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "证据未说明模型推荐逻辑、超参数选择依据及 Unsloth 等具体集成方式。"
+        },
+        {
+          "field": "originality",
+          "note": "核心为 Colab 笔记本生成与流程封装，创新性证据不足。"
+        }
+      ],
+      "overall_comment": "微调流程封装工具，摘要准确，流程清晰；但证据未展示训练质量、可复现性或大规模验证，且依赖 Colab 免费 GPU。",
+      "raw": {
+        "name": "riyanshibohra/TuneKit",
+        "url": "https://github.com/riyanshibohra/TuneKit",
+        "summary": "Upload your data → Get a fine-tuned SLM. Free.",
+        "stars": 154,
+        "language": "Python",
+        "topics": [
+          "fine-tuning",
+          "llm",
+          "llms",
+          "machine-learning",
+          "open-source",
+          "slms",
+          "unsloth"
+        ],
+        "readme_excerpt": "TuneKit\nThe fine-tuning workflow you wish existed.\nTry it now · Report Bug · Request Feature\nP.S. TuneKit trending at #19 on Product Hunt (Day of Launch) with 88 followers & 50+ Upvotes - check it out!\nSee it in action\nThe Problem\nFine-tuning LLMs is powerful but painful. You need to:\nSet up CUDA, PyTorch, and a dozen dependencies\nRent expensive GPUs or wait hours on slow hardware\nWrite training scripts, manage hyperparameters, handle OOM errors\nFigure out how to export and deploy your model\nMost developers give up before they start.\nThe Solution\nTuneKit eliminates all of that. Upload your data, answer two questions, and get a ready-to-run Colab notebook. Click \"Run All\" and your fine-tuned model is ready in 15 minutes.\nNo local GPU. No dependencies. No cost (uses Google's free T4).\nHow It Works\nStep What You Do What TuneKit Does\n1 Upload JSONL file Validates format, analyzes patterns\n2 Answer 2 questions Recommends optimal model + hyperparameters\n3 Click \"Get Notebook\" Generates pre-configured Colab notebook\n4 Hit \"Run All\" in Colab Trains on free T4 GPU ( 15 min)\n5 Download your model Export as LoRA, GGUF, or merged weights\nWhy TuneKit?\nWithout TuneKit\nHours of environment setup"
+      },
+      "analysis": {
+        "summary": "TuneKit 是一个 Python 工具，用户上传 JSONL 数据并回答两个问题后，它会生成预配置的 Colab 微调笔记本，在免费 T4 GPU 上训练并导出 LoRA、GGUF 或合并权重。",
+        "tech_highlights": [
+          "上传 JSONL 数据后自动校验格式并分析数据模式",
+          "根据两个问题推荐模型与超参数，生成可直接运行的 Colab 笔记本",
+          "基于免费 T4 GPU 完成微调，支持导出 LoRA、GGUF 或合并权重",
+          "项目主题涉及 Unsloth，但 README 摘录未明确说明其具体集成方式"
+        ],
+        "relevance_score": 6,
+        "reason": "该项目降低了小模型微调的门槛，流程清晰，适合快速上手；但核心能力依赖 Colab 与免费 GPU，且 README 摘录未展示训练质量、可复现性或大规模验证，短期直接价值有限。",
+        "suggested_tags": [
+          "fine-tuning",
+          "slm",
+          "colab",
+          "lora",
+          "gguf",
+          "unsloth"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "source": "github",
+      "source_index": 9,
+      "alignment_valid": true,
+      "weighted_total": 5.2,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/Payne-ramon/prompthub-ai",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 3,
+        "relevance": 6,
+        "originality": 4,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "证据未提供版本控制实现、存储结构或导出模板格式等技术细节。"
+        },
+        {
+          "field": "formatting",
+          "note": "topics 含拼写异常标签（antropic、llma），标签质量不佳。"
+        }
+      ],
+      "overall_comment": "Windows 桌面提示词管理工具，摘要基本准确；但 README 摘录多为用户访谈式叙述，缺少架构与实现细节。",
+      "raw": {
+        "name": "Payne-ramon/prompthub-ai",
+        "url": "https://github.com/Payne-ramon/prompthub-ai",
+        "summary": "Prompthub AI; prompt management workspace for the Windows desktop; reusable prompt library, version history, tagged collections and export templates. AI product and engineering teams.",
+        "stars": 465,
+        "language": "Rust",
+        "topics": [
+          "antropic",
+          "cli-tool",
+          "llma",
+          "nlp",
+          "prompthub",
+          "prompthub-ai",
+          "prompthub-ai-desktop",
+          "prompthub-ai-pc",
+          "prompthub-ai-plugin",
+          "prompthub-ai-pro",
+          "prompthub-ai-review",
+          "prompthub-ai-tutorial",
+          "prompthub-ai-windows",
+          "prompthub-ai-windows-11",
+          "shadcn-ui",
+          "skills",
+          "sqlite3",
+          "stable-diffusion-webui-plugin",
+          "tailwindcss",
+          "tidb"
+        ],
+        "readme_excerpt": "Prompthub AI - Prompt Library and Version Control for Windows 10/11\n​\nprompt management workspace, reusable prompt library, version history, tagged collections, export templates\nInstall Wizard for Windows\n​\n<a href=\"\nThe user\n​\nA platform engineer at a mid sized SaaS company has used Prompthub AI for about a year, since it was a small internal tool. Working across three product teams, the engineer maintains shared prompt libraries, tracks revisions during model evaluations, and ships export packs for downstream applications.\nOpening question\nQ: What does Prompthub AI look like in a normal working day?\nThe library view is where the user lives. Collections are tagged by product line, so pulling up every prompt tied to the billing assistant takes seconds. The engineer keeps the workspace open beside a terminal and copies finalized prompts out of tagged collections instead of digging through chat logs and shared documents.\nOn the workflow\nQ: How do you start a new project or prompt effort in Prompthub AI?\nUsually with a duplicated collection. The engineer clones the closest existing set of prompts, renames the tags for the new project, and prunes what does not apply. Starting from a cl"
+      },
+      "analysis": {
+        "summary": "Prompthub AI 是面向 Windows 桌面的提示词管理工具，提供可复用提示词库、版本历史、标签集合与导出模板，主要面向 AI 产品与工程团队。",
+        "tech_highlights": [
+          "Rust 编写的 Windows 桌面提示词管理工作区",
+          "支持提示词版本历史与标签化集合管理",
+          "提供导出模板，便于向下游应用分发提示词",
+          "README 提及 SQLite3 等存储相关技术标签"
+        ],
+        "relevance_score": 5,
+        "reason": "项目定位为提示词管理桌面工具，对使用 LLM 的团队有一定实用价值，但功能相对常规，且 README 摘录多为用户访谈式叙述，缺少可验证的技术细节与架构说明，短期技术影响力有限。",
+        "suggested_tags": [
+          "prompt-management",
+          "rust",
+          "desktop-app",
+          "llm-tooling",
+          "windows"
+        ],
+        "audience": [
+          "developer",
+          "product-manager"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 5.25,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/lumpenspace/raft",
+          "scores": {
+            "summary_quality": 4,
+            "technical_depth": 4,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 5
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要句子在“is a method compri”处截断，未完整表达 RAFT 的微调与检索两阶段。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "仅列出 Python、178 stars 和标签，未提取 README 中的自动抓取、分块、嵌入、存储、查询等具体能力。"
+            },
+            {
+              "field": "formatting",
+              "note": "tags 为空，未使用 suggested_tags；受众仅标 developer，未体现研究者。"
+            }
+          ],
+          "overall_comment": "摘要被截断且不完整，未体现 README 中的自动抓取、分块、嵌入、存储与查询流程；技术细节有限，但主题与 RAG/微调相关。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 3.6,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/glazestarfishsever92/chatgpt-jailbreak",
+          "scores": {
+            "summary_quality": 4,
+            "technical_depth": 2,
+            "relevance": 6,
+            "originality": 2,
+            "formatting": 4
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要截断于“optimized...”，且“advanced LLM prompt engineering”表述缺乏证据支持。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "README 仅描述自定义提示词和界面，无模型、方法或实现细节。"
+            },
+            {
+              "field": "originality",
+              "note": "内容为通用 jailbreak 提示词集合，未见独特技术贡献。"
+            },
+            {
+              "field": "formatting",
+              "note": "tags 为空；受众仅 developer，未标注安全/合规风险。"
+            }
+          ],
+          "overall_comment": "摘要截断且偏营销化；证据主要是绕过限制的提示词工具，缺乏可验证技术细节，且存在滥用风险。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 7.0,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/Ssbullock/pcb-layout-llm",
+          "scores": {
+            "summary_quality": 5,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 8,
+            "formatting": 5
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要截断于“arch”，未完整说明 KiCad PCB 布局规划与基准测试。"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 为空且 tags 为空，仅给出泛化标签 open-source；受众仅 developer。"
+            }
+          ],
+          "overall_comment": "摘要截断但主题明确；README 提供了 QLoRA SFT、在线 GRPO、23 板盲测等具体技术细节，AI 相关性高。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 7.45,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/Rose22/openlumara",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "“代码硬限制 AI、提示词无法绕过”的安全主张在证据中无实现细节支撑。"
+            },
+            {
+              "field": "formatting",
+              "note": "tags 为空，未使用 suggested_tags；受众未包含本地模型用户。"
+            }
+          ],
+          "overall_comment": "摘要准确概括模块化本地优先 AI 框架；技术亮点具体，但“零信任”安全主张缺少可核实实现细节。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.45,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/Tzohar/PassLLM",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "+45% 等性能声明仅来自 README，缺少独立验证或基准细节。"
+            },
+            {
+              "field": "formatting",
+              "note": "tags 为空，未使用 suggested_tags；受众未包含安全从业者。"
+            }
+          ],
+          "overall_comment": "摘要准确概括 PassLLM 的 PII 与 LoRA 微调方法；性能提升数据来自 README 自述，需独立验证，且应用领域较窄。"
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": 6.05,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/YouMind-OpenLab/awesome-gemini-3-prompts",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 4,
+            "relevance": 7,
+            "originality": 4,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据仅描述画廊布局、搜索、AI 一键生成等展示功能，未提供提示词设计方法或效果验证。"
+            },
+            {
+              "field": "originality",
+              "note": "属于常见 awesome-list 形态，特色主要来自网页画廊，创新性有限。"
+            }
+          ],
+          "overall_comment": "提示词合集类项目，摘要准确，但技术细节仅限画廊功能，缺乏提示词工程方法论或评测证据。"
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": 6.5,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/PavanMudigonda/zero-to-ai",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 5,
+            "relevance": 8,
+            "originality": 4,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据仅给出主题与 notebook 数量，未展示具体课程内容或实现细节。"
+            },
+            {
+              "field": "originality",
+              "note": "课程资源集合形态常见，缺乏独特技术贡献的证据。"
+            }
+          ],
+          "overall_comment": "覆盖面广的免费课程资源，摘要准确；但本质是教程集合，且自述部分阶段仍在填充，成熟度不一。"
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": 7.75,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/preset-io/promptimize",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据未说明评估函数的具体实现、报告格式或支持的模型引擎范围。"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 为空，标签信息缺失。"
+            }
+          ],
+          "overall_comment": "提示词评测工具，摘要准确，技术要点具体（用例即代码、变体生成、跨模型排名、增量重评估），对 LLM 应用开发有直接价值。"
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": 6.45,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/riyanshibohra/TuneKit",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 5,
+            "relevance": 7,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据未说明模型推荐逻辑、超参数选择依据及 Unsloth 等具体集成方式。"
+            },
+            {
+              "field": "originality",
+              "note": "核心为 Colab 笔记本生成与流程封装，创新性证据不足。"
+            }
+          ],
+          "overall_comment": "微调流程封装工具，摘要准确，流程清晰；但证据未展示训练质量、可复现性或大规模验证，且依赖 Colab 免费 GPU。"
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": 5.2,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/Payne-ramon/prompthub-ai",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 3,
+            "relevance": 6,
+            "originality": 4,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据未提供版本控制实现、存储结构或导出模板格式等技术细节。"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 含拼写异常标签（antropic、llma），标签质量不佳。"
+            }
+          ],
+          "overall_comment": "Windows 桌面提示词管理工具，摘要基本准确；但 README 摘录多为用户访谈式叙述，缺少架构与实现细节。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 10,
+        "total_count": 10,
+        "passed_count": 4
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-09-10.json",
+    "knowledge/articles/2026-09-10-github-trending-ssbullock-pcb-layout-llm.json",
+    "knowledge/articles/2026-09-10-github-trending-rose22-openlumara.json",
+    "knowledge/articles/2026-09-10-github-trending-tzohar-passllm.json",
+    "knowledge/articles/2026-09-10-github-trending-preset-io-promptimize.json",
+    "knowledge/metrics/cost-2026-09-10.json"
+  ],
+  "flagged_at": "2026-12-28T22:27:12Z",
+  "iteration": 1,
+  "analyses_count": 6,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 lumpenspace/raft，RAFT, or Retrieval-Augmented Fine-Tuning, is a method compri",
+      "tech_highlights": [
+        "Python 项目, 178 stars",
+        "标签: embedding, fine, llm"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(178 stars)和标签(embedding, fine, llm)的启发式评分。",
+      "suggested_tags": [
+        "embedding",
+        "fine",
+        "llm",
+        "rag"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 glazestarfishsever92/chatgpt-jailbreak，ChatGPT Jailbreak repository configuration folder for advanc",
+      "tech_highlights": [
+        "HTML 项目, 603 stars",
+        "标签: ai-jailbreak-prompts, chatgpt-alternative, chatgpt-jailbreak"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(603 stars)和标签(ai-jailbreak-prompts, chatgpt-alternative, chatgpt-jailbreak)的启发式评分。",
+      "suggested_tags": [
+        "ai-jailbreak-prompts",
+        "chatgpt-alternative",
+        "chatgpt-jailbreak",
+        "chatgpt-jailbreak-2026",
+        "chatgpt-jailbreak-guide"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "精选 50+ 条 Gemini 3 提示词的开源库，支持多语言、图片展示与网页画廊即时预览，含搜索筛选和 AI 一键生成。",
+      "tech_highlights": [
+        "50+ 条 Gemini 3 创意提示词，附图片示例与多语言支持",
+        "提供网页画廊，支持瀑布流布局、全文搜索与筛选",
+        "画廊支持 AI 一键生成提示词，移动端响应式适配",
+        "TypeScript 实现，开源可贡献"
+      ],
+      "relevance_score": 5,
+      "reason": "属于提示词合集与展示型项目，对 Gemini 3 使用者有参考价值，但技术深度有限，短期对开发/研究的直接帮助一般。",
+      "suggested_tags": [
+        "prompt-engineering",
+        "gemini",
+        "awesome-list",
+        "typescript"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "免费开源 AI/ML 课程仓库，含 950+ Jupyter notebook，覆盖 Python、深度学习、LLM、RAG、Agent、微调与 MLOps，配套网站提供引导式学习路径。",
+      "tech_highlights": [
+        "950+ 实操 Jupyter notebook 覆盖从 Python 基础到 LLM/Agent/MLOps 全链路",
+        "按阶段组织的引导式课程结构，而非零散文件目录",
+        "配套在线学习站点 zero-to-ai.dev 与贡献指南"
+      ],
+      "relevance_score": 6,
+      "reason": "内容覆盖面广、对入门与教学有参考价值，但本质是教程资源集合而非技术创新；仓库自述部分后期阶段仍在填充，成熟度不一，对开发/研究的直接技术帮助有限。",
+      "suggested_tags": [
+        "llm",
+        "rag",
+        "ai-agents",
+        "deep-learning",
+        "learning-resources",
+        "jupyter-notebook"
+      ],
+      "audience": [
+        "developer",
+        "student",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "TuneKit 是一个 Python 工具，用户上传 JSONL 数据并回答两个问题后，它会生成预配置的 Colab 微调笔记本，在免费 T4 GPU 上训练并导出 LoRA、GGUF 或合并权重。",
+      "tech_highlights": [
+        "上传 JSONL 数据后自动校验格式并分析数据模式",
+        "根据两个问题推荐模型与超参数，生成可直接运行的 Colab 笔记本",
+        "基于免费 T4 GPU 完成微调，支持导出 LoRA、GGUF 或合并权重",
+        "项目主题涉及 Unsloth，但 README 摘录未明确说明其具体集成方式"
+      ],
+      "relevance_score": 6,
+      "reason": "该项目降低了小模型微调的门槛，流程清晰，适合快速上手；但核心能力依赖 Colab 与免费 GPU，且 README 摘录未展示训练质量、可复现性或大规模验证，短期直接价值有限。",
+      "suggested_tags": [
+        "fine-tuning",
+        "slm",
+        "colab",
+        "lora",
+        "gguf",
+        "unsloth"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "Prompthub AI 是面向 Windows 桌面的提示词管理工具，提供可复用提示词库、版本历史、标签集合与导出模板，主要面向 AI 产品与工程团队。",
+      "tech_highlights": [
+        "Rust 编写的 Windows 桌面提示词管理工作区",
+        "支持提示词版本历史与标签化集合管理",
+        "提供导出模板，便于向下游应用分发提示词",
+        "README 提及 SQLite3 等存储相关技术标签"
+      ],
+      "relevance_score": 5,
+      "reason": "项目定位为提示词管理桌面工具，对使用 LLM 的团队有一定实用价值，但功能相对常规，且 README 摘录多为用户访谈式叙述，缺少可验证的技术细节与架构说明，短期技术影响力有限。",
+      "suggested_tags": [
+        "prompt-management",
+        "rust",
+        "desktop-app",
+        "llm-tooling",
+        "windows"
+      ],
+      "audience": [
+        "developer",
+        "product-manager"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 5.25,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/lumpenspace/raft",
+        "scores": {
+          "summary_quality": 4,
+          "technical_depth": 4,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 5
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要句子在“is a method compri”处截断，未完整表达 RAFT 的微调与检索两阶段。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "仅列出 Python、178 stars 和标签，未提取 README 中的自动抓取、分块、嵌入、存储、查询等具体能力。"
+          },
+          {
+            "field": "formatting",
+            "note": "tags 为空，未使用 suggested_tags；受众仅标 developer，未体现研究者。"
+          }
+        ],
+        "overall_comment": "摘要被截断且不完整，未体现 README 中的自动抓取、分块、嵌入、存储与查询流程；技术细节有限，但主题与 RAG/微调相关。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 3.6,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/glazestarfishsever92/chatgpt-jailbreak",
+        "scores": {
+          "summary_quality": 4,
+          "technical_depth": 2,
+          "relevance": 6,
+          "originality": 2,
+          "formatting": 4
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要截断于“optimized...”，且“advanced LLM prompt engineering”表述缺乏证据支持。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "README 仅描述自定义提示词和界面，无模型、方法或实现细节。"
+          },
+          {
+            "field": "originality",
+            "note": "内容为通用 jailbreak 提示词集合，未见独特技术贡献。"
+          },
+          {
+            "field": "formatting",
+            "note": "tags 为空；受众仅 developer，未标注安全/合规风险。"
+          }
+        ],
+        "overall_comment": "摘要截断且偏营销化；证据主要是绕过限制的提示词工具，缺乏可验证技术细节，且存在滥用风险。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 7.0,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/Ssbullock/pcb-layout-llm",
+        "scores": {
+          "summary_quality": 5,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 8,
+          "formatting": 5
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要截断于“arch”，未完整说明 KiCad PCB 布局规划与基准测试。"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 为空且 tags 为空，仅给出泛化标签 open-source；受众仅 developer。"
+          }
+        ],
+        "overall_comment": "摘要截断但主题明确；README 提供了 QLoRA SFT、在线 GRPO、23 板盲测等具体技术细节，AI 相关性高。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 7.45,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/Rose22/openlumara",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "“代码硬限制 AI、提示词无法绕过”的安全主张在证据中无实现细节支撑。"
+          },
+          {
+            "field": "formatting",
+            "note": "tags 为空，未使用 suggested_tags；受众未包含本地模型用户。"
+          }
+        ],
+        "overall_comment": "摘要准确概括模块化本地优先 AI 框架；技术亮点具体，但“零信任”安全主张缺少可核实实现细节。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.45,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/Tzohar/PassLLM",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "+45% 等性能声明仅来自 README，缺少独立验证或基准细节。"
+          },
+          {
+            "field": "formatting",
+            "note": "tags 为空，未使用 suggested_tags；受众未包含安全从业者。"
+          }
+        ],
+        "overall_comment": "摘要准确概括 PassLLM 的 PII 与 LoRA 微调方法；性能提升数据来自 README 自述，需独立验证，且应用领域较窄。"
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": 6.05,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/YouMind-OpenLab/awesome-gemini-3-prompts",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 4,
+          "relevance": 7,
+          "originality": 4,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据仅描述画廊布局、搜索、AI 一键生成等展示功能，未提供提示词设计方法或效果验证。"
+          },
+          {
+            "field": "originality",
+            "note": "属于常见 awesome-list 形态，特色主要来自网页画廊，创新性有限。"
+          }
+        ],
+        "overall_comment": "提示词合集类项目，摘要准确，但技术细节仅限画廊功能，缺乏提示词工程方法论或评测证据。"
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": 6.5,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/PavanMudigonda/zero-to-ai",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 5,
+          "relevance": 8,
+          "originality": 4,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据仅给出主题与 notebook 数量，未展示具体课程内容或实现细节。"
+          },
+          {
+            "field": "originality",
+            "note": "课程资源集合形态常见，缺乏独特技术贡献的证据。"
+          }
+        ],
+        "overall_comment": "覆盖面广的免费课程资源，摘要准确；但本质是教程集合，且自述部分阶段仍在填充，成熟度不一。"
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": 7.75,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/preset-io/promptimize",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据未说明评估函数的具体实现、报告格式或支持的模型引擎范围。"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 为空，标签信息缺失。"
+          }
+        ],
+        "overall_comment": "提示词评测工具，摘要准确，技术要点具体（用例即代码、变体生成、跨模型排名、增量重评估），对 LLM 应用开发有直接价值。"
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": 6.45,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/riyanshibohra/TuneKit",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 5,
+          "relevance": 7,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据未说明模型推荐逻辑、超参数选择依据及 Unsloth 等具体集成方式。"
+          },
+          {
+            "field": "originality",
+            "note": "核心为 Colab 笔记本生成与流程封装，创新性证据不足。"
+          }
+        ],
+        "overall_comment": "微调流程封装工具，摘要准确，流程清晰；但证据未展示训练质量、可复现性或大规模验证，且依赖 Colab 免费 GPU。"
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": 5.2,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/Payne-ramon/prompthub-ai",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 3,
+          "relevance": 6,
+          "originality": 4,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据未提供版本控制实现、存储结构或导出模板格式等技术细节。"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 含拼写异常标签（antropic、llma），标签质量不佳。"
+          }
+        ],
+        "overall_comment": "Windows 桌面提示词管理工具，摘要基本准确；但 README 摘录多为用户访谈式叙述，缺少架构与实现细节。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 10,
+      "total_count": 10,
+      "passed_count": 4
+    }
+  },
+  "errors": []
+}

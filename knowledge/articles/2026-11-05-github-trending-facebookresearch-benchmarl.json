@@ -1,0 +1,31 @@
+{
+  "id": "github-20261105-facebookresearch-benchmarl",
+  "title": "facebookresearch/BenchMARL: BenchMARL 是 Meta 开源的 MARL 基准测试库，基于 TorchRL 与 Hydra，提供标准化接口以公",
+  "source": "github-trending",
+  "source_url": "https://github.com/facebookresearch/BenchMARL",
+  "collected_at": "2026-11-05T00:00:00Z",
+  "summary": "BenchMARL 是 Meta 开源的 MARL 基准测试库，基于 TorchRL 与 Hydra，提供标准化接口以公平比较多智能体强化学习算法、环境与模型，强调可复现性。",
+  "analysis": {
+    "tech_highlights": [
+      "以 TorchRL 为后端，提供高性能、先进的算法实现",
+      "使用 Hydra 实现灵活模块化配置，实验与算法/环境/模型解耦",
+      "数据报告兼容 marl-eval，支持标准化、统计严谨的评估与绘图",
+      "标准化接口便于接入新算法、环境与模型，覆盖 MARL 生态"
+    ],
+    "relevance_score": 7,
+    "reason": "对 MARL 研究与开发有直接帮助：提供可复现的基准框架和标准化评估流程，但属于特定领域工具，非通用基础设施。",
+    "risks": []
+  },
+  "tags": [
+    "multi-agent-reinforcement-learning",
+    "benchmark",
+    "pytorch",
+    "torchrl",
+    "reproducibility"
+  ],
+  "audience": [
+    "researcher",
+    "developer"
+  ],
+  "status": "reviewed"
+}

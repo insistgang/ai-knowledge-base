@@ -63,6 +63,65 @@
       "language": "Python",
       "topics": [],
       "readme_excerpt": "Strata\nCode for Scaling Storm-Resolving Atmospheric AI Simulation to the Entire\nPlanet (NeurIPS 2026, Main Track).\nStrata is a deep-learning weather emulator for the\nSCREAM global atmosphere model. It trains\ntransformer-based neural networks to emulate SCREAM atmospheric physics on\nthe cubed-sphere grid and supports multi-day global forecasting.\nThe Strata architecture (a two-stage 3D neighborhood-attention transformer\nwith stereographic rotary position embeddings) lives in\nNVIDIA PhysicsNeMo as\nphysicsnemo.experimental.models.strata . This repository adds the\nSCREAM-specific pieces around it: spherical tile geometry, tile-local wind\nrotation, data pipelines, training configs, rollout/inference tooling\n(see screamcast/strata wrappers.py ), and a pipeline that builds SCREAM\ninitial conditions from ERA5 or the ECMWF HRES analysis\n(see Initial conditions).\nThe public release is named Strata , but the Python package, command-line\nscripts, and environment variables keep the project's original name: you import\nscreamcast , run the screamcast -prefixed entry points, and configure\nSCREAM variables. Strata and screamcast refer to the same project.\nThis code is provided for research and deve"
+    },
+    {
+      "name": "HVision-NKU/OraRL",
+      "url": "https://github.com/HVision-NKU/OraRL",
+      "summary": "🎬 OraRL — Annotations as Rollouts for efficient, scalable reinforcement learning of unified video MLLMs.",
+      "stars": 153,
+      "language": "Python",
+      "topics": [
+        "multimodal-llm",
+        "reinforcement-learning",
+        "spatial-grounding",
+        "temporal-grounding",
+        "video-reasoning",
+        "video-segmentation",
+        "video-understanding",
+        "vision-language-model"
+      ],
+      "readme_excerpt": "简体中文\nOraRL\nAnnotations as Rollouts\nEfficient and scalable reinforcement learning for unified video MLLMs\nYunheng Li · Guohong Mu · Hao Li · Shengsheng Qian · Dingwen Zhang ·\nQibin Hou · Ming-Ming Cheng\n&nbsp;&nbsp;·&nbsp;&nbsp;\n&nbsp;&nbsp;·&nbsp;&nbsp;\n&nbsp;&nbsp;·&nbsp;&nbsp;\n🤗 Models (4B / 9B)\n⚙️ Environment\n&nbsp;&nbsp;·&nbsp;&nbsp;\n🚀 Training\n&nbsp;&nbsp;·&nbsp;&nbsp;\n📊 Evaluation\n&nbsp;&nbsp;·&nbsp;&nbsp;\n⚖️ License\n<a href=\"\n<img src=\"assets/orarl-hero.gif\"\nalt=\"Animated OraRL method preview\" width=\"92%\">\n▶ Click the image to watch the 1:38 project overview.\nWhy OraRL\nAnnotation-as-rollout: annotations become reliable positive rollouts while\npolicy samples retain an on-policy baseline.\nSeven task families: one update rule covers temporal and spatial grounding,\nsegmentation, tracking, spatial-temporal grounding, video QA, and spatial\nintelligence.\nEfficient training (4B): sign-balanced pruning delivers 1.48× faster\nupdates ( 92.5 → 62.4 s/step ) while reducing peak per-GPU memory from\n62.4 to 50.9 GB .\nEfficient inference: on one H20 with vLLM in BF16, weight loading occupies\n8.6 GiB (4B) and 17.6 GiB (9B) . On ten-minute, 2-fps videos,\nanswer-only decoding cuts median post-"
+    },
+    {
+      "name": "NVlabs/gbrl",
+      "url": "https://github.com/NVlabs/gbrl",
+      "summary": "Gradient Boosting Reinforcement Learning (GBRL)",
+      "stars": 151,
+      "language": "C++",
+      "topics": [],
+      "readme_excerpt": "Gradient Boosting Reinforcement Learning (GBRL)\nGBRL is a Python-based Gradient Boosting Trees (GBT) library, similar to popular packages such as XGBoost, CatBoost, but specifically designed and optimized for reinforcement learning (RL). GBRL is implemented in C++/CUDA aimed to seamlessly integrate within popular RL libraries.\nOverview\nGBRL adapts the power of Gradient Boosting Trees to the unique challenges of RL environments, including non-stationarity and the absence of predefined targets. The following diagram illustrates how GBRL uses gradient boosting trees in RL:\nGBRL features a shared tree-based structure for policy and value functions, significantly reducing memory and computational overhead, enabling it to tackle complex, high-dimensional RL problems.\nKey Features:\nGBT Tailored for RL: GBRL adapts the power of Gradient Boosting Trees to the unique challenges of RL environments, including non-stationarity and the absence of predefined targets.\nOptimized Actor-Critic Architecture: GBRL features a shared tree-based structure for policy and value functions. This significantly reduces memory and computational overhead, enabling it to tackle complex, high-dimensional RL problem"
+    },
+    {
+      "name": "perplexityai/hydra",
+      "url": "https://github.com/perplexityai/hydra",
+      "summary": "An asynchronous multi-agent reinforcement learning system for research.",
+      "stars": 150,
+      "language": "Rust",
+      "topics": [],
+      "readme_excerpt": "<a href=\"\nHydra\nFull Guide · Hugging Face · Full Paper\nHydra is a research system for one agent or a team of peers. Peers can exchange messages and share files.\nInstall\nRequires Rust (1.95+) on macOS or Linux.\nRun CLI\nGenerate a Perplexity API key to enable inference and web search. Note: API calls may incur charges.\nWe recommend running in a Docker sandbox or similar disposable environment.\nThe --allow-shell flag below lets agents run commands with your permissions.\nInteractive\nStart the Hydra CLI in interactive mode to chat.\nCommand\nOr, use run directly for a single command.\nFlag Meaning\n--model Model ID\n--peers Includes coordinator\n--light Use a light background in split view (default: dark)\n--plain Disable split view\n--allow-shell Allow local commands\n--steps Steps per peer\n--max-tokens Tokens per response\n--no-search Disable web search\nChat Commands · Other Providers · Full Guide\nCitation\nLicense\nHydra is licensed under the Apache License, Version 2.0.\nSee CONTRIBUTING.md to report issues or open a pull request."
+    },
+    {
+      "name": "Ice-mao/RL_AUV_tracking",
+      "url": "https://github.com/Ice-mao/RL_AUV_tracking",
+      "summary": "Deep Reinforcement Learning (RL) for target tracking with Autonomous Underwater Vehicles (AUV) using SB3 and HoloOcean simulator",
+      "stars": 150,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "RL AUV tracking\nUsing reinforcement learning(RL) to train an AUV agent to tracking the target in the unknown underwater scenario in HoloOcean (support for 2.2.2).\n📄 Paper\nUTracker: Learning Visuomotor Policies for Underwater Active Target Tracking via Imitation Learning and Diffusion Model\n🛠️ Installation\n1. Clone the repository:\n2. Create and activate the Conda environment:\nWe recommend using Ubuntu 20.04 with an Nvidia GPU (tested on 3060, 4090).\n3. Install bezier and inekf:\n4. Install HoloOcean\nFollow the official documentation to install HoloOcean 2.0.0 and download the Ocean packages:\nHoloOcean Installation Guide\n5. Set up HoloOcean Scenarios\nCopy the scenario configuration files from configs/holoocean to the HoloOcean worlds directory.\n🌊 Environments\nThis project provides three Gymnasium-compatible environments for AUV target tracking:\nEnvironment Overview\nEnvironment Observation Space Action Space (LQR) Action Space (PID)\nAUVTracking v0 Box(6) Box(3) Box(2)\nAUVTracking v1 Dict Box(3) Box(2)\nAUVTracking v2 Dict Box(3) Box(2)\nDetailed Observation Spaces\nAUVTracking v0\nObservation Type : Box(6, dtype=float32)\nComponents : State vector [target distance,target angle, 协方差行列式值, boo"
+    },
+    {
+      "name": "KangOxford/AlphaTrade",
+      "url": "https://github.com/KangOxford/AlphaTrade",
+      "summary": "JAX-LOB: A GPU-Accelerated limit order book simulator to unlock large scale reinforcement learning for trading",
+      "stars": 147,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "execution",
+        "jax",
+        "lob",
+        "rl"
+      ],
+      "readme_excerpt": "JAX-LOB\nJAX-LOB: A GPU-Accelerated limit order book simulator to unlock large scale reinforcement learning for trading\nArchitecture of the package:\ngymnax exchange : the GPU version of rl environment\njaxob : Jax limit order book\njaxen : Jax trading environment\njaxrl : Jax training loop\nDependencies\nInstallation\nTo install the latest version of Jaxlob, run:\nCitation\nIf you find this project useful, please cite:\nContribution\nAnyone who might contribute codes to this repository, please email me: kang@robots.ox.ac.uk"
     }
   ]
 }

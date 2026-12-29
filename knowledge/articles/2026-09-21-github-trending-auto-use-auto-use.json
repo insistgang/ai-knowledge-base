@@ -1,0 +1,33 @@
+{
+  "id": "github-20260921-auto-use-auto-use",
+  "title": "auto-use/Auto-Use: Auto-Use 是面向 macOS/Windows 的 Computer Use 框架，用视觉语言模型驱动操作系统、浏",
+  "source": "github-trending",
+  "source_url": "https://github.com/auto-use/Auto-Use",
+  "collected_at": "2026-09-21T00:00:00Z",
+  "summary": "Auto-Use 是面向 macOS/Windows 的 Computer Use 框架，用视觉语言模型驱动操作系统、浏览器与编码任务，支持多智能体层级与沙箱化子代理。",
+  "analysis": {
+    "tech_highlights": [
+      "混合 Accessibility 树与视觉截图的 GUI 自动化，而非纯像素猜测或纯 DOM 遍历",
+      "多智能体层级结构，支持并行 Minion 只读探索子代理与独立会话沙箱",
+      "原生 AppleScript/osascript 执行并自动处理 TCC 权限弹窗",
+      "沙箱化 Bash 子进程执行",
+      "单一仓库整合 macOS 与 Windows 构建"
+    ],
+    "relevance_score": 7,
+    "reason": "项目提供较完整的桌面/浏览器自动化 agent 框架，混合视觉与可访问性树、多代理并行与沙箱设计对构建 GUI agent 有直接参考价值；但 README 摘录未展示基准评测或生产验证，且生态中同类项目较多，故评为 7 分。",
+    "risks": []
+  },
+  "tags": [
+    "computer-use",
+    "ai-agents",
+    "gui-automation",
+    "desktop-automation",
+    "vision-language-model",
+    "python"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

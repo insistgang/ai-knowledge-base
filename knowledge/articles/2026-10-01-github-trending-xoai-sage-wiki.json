@@ -1,0 +1,33 @@
+{
+  "id": "github-20261001-xoai-sage-wiki",
+  "title": "xoai/sage-wiki: Go 编写的图记忆与知识库，LLM 将文档编译为互链 wiki 与知识图谱，支持 MCP 查询、引用溯源，单二进制可扩展",
+  "source": "github-trending",
+  "source_url": "https://github.com/xoai/sage-wiki",
+  "collected_at": "2026-10-01T00:00:00Z",
+  "summary": "Go 编写的图记忆与知识库，LLM 将文档编译为互链 wiki 与知识图谱，支持 MCP 查询、引用溯源，单二进制可扩展。",
+  "analysis": {
+    "tech_highlights": [
+      "LLM 编译器将文档转为互链 wiki 与知识图谱",
+      "通过 MCP 提供 19 个工具供 AI agent 查询与写入",
+      "可选 evidenced graph：类型化实体、带溯源关系、别名消解与逐事实引用",
+      "单一 Go 二进制，从个人库扩展到团队/企业知识图谱",
+      "人类侧支持 Obsidian 原生 Markdown、TUI 与 Web UI"
+    ],
+    "relevance_score": 7,
+    "reason": "面向 AI agent 的图记忆与知识库方案，MCP 集成与引用溯源设计对构建 agent 知识系统有直接参考价值；但项目较新，成熟度与生态需进一步验证。",
+    "risks": []
+  },
+  "tags": [
+    "knowledge-graph",
+    "mcp",
+    "llm",
+    "go",
+    "rag",
+    "agent-memory"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

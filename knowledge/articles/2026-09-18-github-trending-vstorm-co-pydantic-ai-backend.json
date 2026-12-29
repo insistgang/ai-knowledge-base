@@ -1,0 +1,31 @@
+{
+  "id": "github-20260918-vstorm-co-pydantic-ai-backend",
+  "title": "vstorm-co/pydantic-ai-backend: 为 Pydantic AI 代理提供沙箱、浏览器与桌面环境的后端库，支持隔离工作区、持久状态与生命周期管理。",
+  "source": "github-trending",
+  "source_url": "https://github.com/vstorm-co/pydantic-ai-backend",
+  "collected_at": "2026-09-18T00:00:00Z",
+  "summary": "为 Pydantic AI 代理提供沙箱、浏览器与桌面环境的后端库，支持隔离工作区、持久状态与生命周期管理。",
+  "analysis": {
+    "tech_highlights": [
+      "统一管理沙箱、浏览器会话与桌面环境，支持隔离工作区和持久状态",
+      "sandboxd 服务负责容器准入、资源限制与空闲回收，避免应用内 Docker-in-Docker",
+      "提供原生 Browser/Desktop API，无需模型调用即可使用",
+      "支持 Docker、Kubernetes、Daytona 等多种沙箱后端"
+    ],
+    "relevance_score": 7,
+    "reason": "面向 Pydantic AI 生态的实用基础设施，解决代理执行环境的隔离与生命周期管理问题，对构建代理应用的开发者有直接帮助，但属于特定框架的配套组件，影响范围有限。",
+    "risks": []
+  },
+  "tags": [
+    "pydantic-ai",
+    "ai-agent",
+    "sandbox",
+    "browser-automation",
+    "docker",
+    "python"
+  ],
+  "audience": [
+    "developer"
+  ],
+  "status": "reviewed"
+}

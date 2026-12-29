@@ -1,0 +1,32 @@
+{
+  "id": "github-20261002-hhy-huang-hirag",
+  "title": "hhy-huang/HiRAG: HiRAG 是 EMNLP 2025 Findings 收录的层次化知识图谱 RAG 系统，用聚类构建分层知识，支持 D",
+  "source": "github-trending",
+  "source_url": "https://github.com/hhy-huang/HiRAG",
+  "collected_at": "2026-10-02T00:00:00Z",
+  "summary": "HiRAG 是 EMNLP 2025 Findings 收录的层次化知识图谱 RAG 系统，用聚类构建分层知识，支持 DeepSeek、ChatGLM、OpenAI 等模型，提供安装、查询与评测脚本。",
+  "analysis": {
+    "tech_highlights": [
+      "基于层次化知识（聚类）构建 Graph RAG，提升检索增强生成效果",
+      "提供 DeepSeek、ChatGLM、OpenAI 等多 LLM 与第三方检索 API 的示例脚本",
+      "附带 Mix 数据集评测流程：上下文抽取、图数据库插入、多版本测试",
+      "论文已被 EMNLP 2025 Findings 接收，具备学术验证"
+    ],
+    "relevance_score": 7,
+    "reason": "面向 RAG 与 GraphRAG 的实用开源实现，有论文支撑且提供可复现评测流程，对开发者与研究者的检索增强研究有直接帮助；但属于已有 GraphRAG 方向的增量改进，非格局级变革。",
+    "risks": []
+  },
+  "tags": [
+    "rag",
+    "graphrag",
+    "knowledge-graph",
+    "llm",
+    "clustering",
+    "nlp"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

@@ -1,0 +1,842 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-10-02T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": 6.35,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/MazzaWill/neo4j-python-pandas-py2neo-v3",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 6,
+        "originality": 4,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "GraphRAG 与向量索引示例细节不足，缺少效果或性能证据"
+        },
+        {
+          "field": "relevance",
+          "note": "核心为 Excel 导入教学，AI/LLM 相关性主要来自新增 GraphRAG 示例"
+        }
+      ],
+      "overall_comment": "Excel 到 Neo4j 的教学示例，含旧版 py2neo v3 路径与新增 GraphRAG/向量检索示例；定位为遗留教学项目，规模小，现代环境需改代码。",
+      "raw": {
+        "name": "MazzaWill/neo4j-python-pandas-py2neo-v3",
+        "url": "https://github.com/MazzaWill/neo4j-python-pandas-py2neo-v3",
+        "summary": "Excel-to-Neo4j knowledge graph examples: legacy py2neo v3 plus modern Neo4j GraphRAG/vector search.",
+        "stars": 580,
+        "language": "Python",
+        "topics": [
+          "ai-agents",
+          "codex-skill",
+          "excel",
+          "graphrag",
+          "knowledge-graph",
+          "neo4j",
+          "pandas",
+          "py2neo",
+          "python"
+        ],
+        "readme_excerpt": "Excel to Neo4j Knowledge Graph\nEnglish Simplified Chinese\nExcel-to-Neo4j examples for building knowledge graphs: a legacy py2neo v3 path for the original educational project, plus a modern Neo4j GraphRAG/vector-search path for current applications.\nLegacy repository slug: neo4j-python-pandas-py2neo-v3 .\nMaintenance Status\nThis project is maintained again as of 2026-06. The current goal is to keep the original py2neo v3 / Neo4j 3.x example usable for learners, notebooks, and legacy projects while adding a current Neo4j driver, vector index, and GraphRAG example.\nThis repository is intentionally maintained as a legacy educational example. Modern Python, pandas, Neo4j, and py2neo versions may require code changes; modernization work is tracked separately so the legacy baseline remains clear.\nWhat This Project Does\nReads invoice-style Excel data with pandas.\nExtracts node data and relationship data from the spreadsheet.\nCreates Neo4j nodes and relationships through py2neo v3.\nConverts Neo4j graph data into matrices for downstream machine learning experiments.\nModern Neo4j Example\nThe repository now includes a modern, additive example at examples/modern invoice graphrag/ .\nIt keeps the"
+      },
+      "analysis": {
+        "summary": "Excel 发票数据经 pandas 解析后导入 Neo4j 构建知识图谱的示例仓库，含旧版 py2neo v3 教学路径与新版 GraphRAG/向量检索示例。",
+        "tech_highlights": [
+          "pandas 读取 Excel 并抽取节点与关系数据",
+          "py2neo v3 写入 Neo4j 节点/关系，并转为矩阵供机器学习使用",
+          "新增 Neo4j 现代驱动、向量索引与 GraphRAG 示例",
+          "保留旧版基线，现代化改造单独跟踪"
+        ],
+        "relevance_score": 5,
+        "reason": "定位为教学/遗留示例，py2neo v3 与 Neo4j 3.x 已过时，需改代码才能用于现代环境；新增 GraphRAG 示例有一定参考价值，但整体规模小、非通用工具，短期实用价值有限。",
+        "suggested_tags": [
+          "neo4j",
+          "knowledge-graph",
+          "graphrag",
+          "pandas",
+          "excel",
+          "py2neo",
+          "python"
+        ],
+        "audience": [
+          "developer",
+          "learner"
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "source": "github",
+      "source_index": 9,
+      "alignment_valid": true,
+      "weighted_total": 6.9,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/LeDat98/NexusRAG",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 7,
+        "relevance": 8,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "摘要未提示 README 中“Claude Sonnet 5.5/Opus 5.5/Fable”及“December 2026”等可疑表述"
+        },
+        {
+          "field": "technical_depth",
+          "note": "LightRAG 集成与重排序的具体配置、评测结果在摘录中缺失"
+        },
+        {
+          "field": "originality",
+          "note": "各组件均为已有开源方案组合，缺乏独特技术贡献证据"
+        }
+      ],
+      "overall_comment": "混合检索、Docling 解析、视觉理解与引用溯源组合完整，工程化程度较高；但属现有技术集成，创新性有限，且 README 中模型名称与时间描述存疑。",
+      "raw": {
+        "name": "LeDat98/NexusRAG",
+        "url": "https://github.com/LeDat98/NexusRAG",
+        "summary": "Hybrid RAG system combining vector search, knowledge graph (LightRAG), and cross-encoder reranking — with Docling document parsing, visual intelligence (image/table captioning), agentic streaming chat, and inline citations. Powered by Gemini or local Ollama models.",
+        "stars": 542,
+        "language": "Python",
+        "topics": [
+          "chromadb",
+          "citation",
+          "docling",
+          "document-parsing",
+          "fastapi",
+          "gemini",
+          "knowledge-base",
+          "knowledge-graph",
+          "lightrag",
+          "ollama",
+          "rag",
+          "react",
+          "reranking",
+          "retrieval-augmented-generation",
+          "streaming",
+          "vector-search"
+        ],
+        "readme_excerpt": "NexusRAG\nYour documents, an AI analyst, and answers you can verify.\nUpload reports, spreadsheets, e-mails and recordings. Ask a question or commission a research brief. Get a cited answer, with charts computed from your data, in seconds.\nNexusRAG combines hybrid retrieval (vectors + BM25 + reranking), a knowledge graph and Claude-Code-style file search with an agent that reads, calculates and writes. Strong models (Claude Sonnet 5.5, Opus 5.5, Fable) can orchestrate multi-agent Deep Research runs. Gemini and local Ollama models are supported too.\nNew in v2: a redesigned workspace with many chats, follow-up questions your documents can answer, saved prompts and ⌘K , reusable skills , connected tools (MCP) with approvals, an organisation marketplace , and costs you can see: a usage line under every answer, budgets with alerts, a context meter and a notification centre.\nDemo · What's new · Features · Quick Start · Deep Dive · Evaluation · API\nSee it in action\n▶ Watch the full 3½-minute demo (MP4) . Real run of the v2 interface, light mode, Claude Sonnet 5.5 for every step, recorded again in December 2026. No edits except time-lapse while the model works.\nOne workspace holds an annual"
+      },
+      "analysis": {
+        "summary": "NexusRAG 是混合 RAG 系统，结合向量检索、BM25、知识图谱与重排序，支持 Docling 解析、图像表格理解、流式对话与引用溯源，可接入 Gemini 或本地 Ollama。",
+        "tech_highlights": [
+          "混合检索：向量 + BM25 + cross-encoder 重排序",
+          "集成 LightRAG 知识图谱与 Docling 文档解析",
+          "视觉智能：图像/表格描述与数据图表生成",
+          "Agentic 流式对话，支持内联引用与 MCP 工具审批",
+          "支持 Gemini 与本地 Ollama，兼顾云端与私有部署"
+        ],
+        "relevance_score": 7,
+        "reason": "架构完整、工程化程度较高，对构建可溯源的企业知识库 RAG 应用有直接参考价值；但属于现有技术的组合集成，创新性有限，且 README 中部分模型名称与时间描述存疑，需核实。",
+        "suggested_tags": [
+          "rag",
+          "knowledge-graph",
+          "hybrid-search",
+          "reranking",
+          "document-parsing",
+          "fastapi",
+          "ollama"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.6,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/punnerud/Local_Knowledge_Graph",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 8,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要准确，但未提及 RDF 导出与 reason/explore/settle 模式等关键特性"
+            },
+            {
+              "field": "technical_depth",
+              "note": "仅有算术测试 82.5% vs 40% 一项测量，缺少图谱构建质量、延迟等证据"
+            }
+          ],
+          "overall_comment": "项目将逐步推理直接构建为可用知识图谱，支持 RDF 导出与多模式，并提供模型对比测量，思路有特色；但 README 摘录未给出图谱规模、性能或评测细节，生态规模有限。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 7.15,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/littlewwwhite/KnowledgeGraph-based-on-Raw-text-A27",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要未提及 UIE/SPN4RE 等具体技术组件，可更完整"
+            },
+            {
+              "field": "technical_depth",
+              "note": "缺少问答准确率、图谱补全效果等量化证据"
+            }
+          ],
+          "overall_comment": "ChatKG 展示了 UIE 抽取、SPN4RE 补全、ChatGLM-6B 问答与 Vue3 可视化的完整工程链路，结构清晰；但依赖重（双卡 3090），且无效果评测或可复现指标。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 7.55,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/caura-ai/caura",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "自改进检索、知识图谱与 pgvector 等能力缺少基准数据或实现细节证据"
+            },
+            {
+              "field": "summary",
+              "note": "摘要基本准确，但未说明项目较新、生态成熟度未知"
+            }
+          ],
+          "overall_comment": "定位为多智能体、多租户共享治理记忆层，MCP 原生、信任分级与审计追踪切中 Agent 基础设施热点；但自改进检索与性能仅见 README 宣称，缺乏可核实基准。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 7.65,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/catlog22/maestro-flow",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "40+ 命令链、四种编排模式等细节来自 README 宣称，缺少实测或基准证据"
+            },
+            {
+              "field": "formatting",
+              "note": "标签与受众未在输入中给出，需补充"
+            }
+          ],
+          "overall_comment": "意图驱动多智能体编排，跨后端调度与知识自增强设计对 Agent 工程有直接参考价值；但依赖特定宿主 CLI，项目较新，稳定性与生态待验证。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 6.35,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/MazzaWill/neo4j-python-pandas-py2neo-v3",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 6,
+            "originality": 4,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "GraphRAG 与向量索引示例细节不足，缺少效果或性能证据"
+            },
+            {
+              "field": "relevance",
+              "note": "核心为 Excel 导入教学，AI/LLM 相关性主要来自新增 GraphRAG 示例"
+            }
+          ],
+          "overall_comment": "Excel 到 Neo4j 的教学示例，含旧版 py2neo v3 路径与新增 GraphRAG/向量检索示例；定位为遗留教学项目，规模小，现代环境需改代码。"
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": 7.4,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/Lumen-Labs/brainapi2",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "“推荐”能力在证据中仅由项目简介提及，README 摘录未展开，属弱证据"
+            },
+            {
+              "field": "technical_depth",
+              "note": "多智能体抽取与图谱构建的具体机制、模型与评测数据在摘录中缺失"
+            }
+          ],
+          "overall_comment": "摘要准确概括了知识图谱记忆层与多智能体构建流程，事件中心建模和可追溯路径是亮点；但 README 摘录缺少具体实现细节，成熟度与性能无法核实。"
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": 7.95,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/liliang-cn/cortexdb",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 8,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "“本体约束、可追溯推理”来自项目简介，README 摘录未给出细节，摘要略显超出证据"
+            },
+            {
+              "field": "technical_depth",
+              "note": "GraphRAG/SPARQL 等能力在分析中提及，但证据摘录未直接支持"
+            }
+          ],
+          "overall_comment": "单 SQLite 文件承载图谱、向量与全文检索，并适配多个编码智能体，工程思路清晰且具特色；但本体约束与可追溯推理的具体实现未在摘录中体现。"
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": 7.65,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/hhy-huang/HiRAG",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "聚类构建分层知识的具体方法与效果指标未在摘录中给出"
+            },
+            {
+              "field": "originality",
+              "note": "与既有 GraphRAG 路线差异有限，创新点需依赖论文正文佐证"
+            }
+          ],
+          "overall_comment": "有 EMNLP 2025 Findings 论文支撑，提供多模型示例与评测流程，学术可信度较高；但属 GraphRAG 方向的增量改进，层次化知识的具体算法细节在摘录中有限。"
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": 7.45,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/automataIA/graphrag-rs",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "七层流水线仅列出部分层级，实体抽取与图谱构建细节不完整"
+            },
+            {
+              "field": "summary",
+              "note": "“本地 LLM 问答”需启用 llama.cpp，默认离线仅返回摘录，摘要表述可更精确"
+            }
+          ],
+          "overall_comment": "Rust 实现、CLI/库/REST 三种形态与离线默认运行是实用特色，BM25+稠密混合检索描述具体；但大规模效果与生态成熟度缺乏证据。"
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": 6.9,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/LeDat98/NexusRAG",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要未提示 README 中“Claude Sonnet 5.5/Opus 5.5/Fable”及“December 2026”等可疑表述"
+            },
+            {
+              "field": "technical_depth",
+              "note": "LightRAG 集成与重排序的具体配置、评测结果在摘录中缺失"
+            },
+            {
+              "field": "originality",
+              "note": "各组件均为已有开源方案组合，缺乏独特技术贡献证据"
+            }
+          ],
+          "overall_comment": "混合检索、Docling 解析、视觉理解与引用溯源组合完整，工程化程度较高；但属现有技术集成，创新性有限，且 README 中模型名称与时间描述存疑。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 10,
+        "total_count": 10,
+        "passed_count": 8
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-10-02.json",
+    "knowledge/articles/2026-10-02-github-trending-punnerud-local-knowledge-graph.json",
+    "knowledge/articles/2026-10-02-github-trending-littlewwwhite-knowledgegraph-based-on-raw-text-a27.json",
+    "knowledge/articles/2026-10-02-github-trending-caura-ai-caura.json",
+    "knowledge/articles/2026-10-02-github-trending-catlog22-maestro-flow.json",
+    "knowledge/articles/2026-10-02-github-trending-lumen-labs-brainapi2.json",
+    "knowledge/articles/2026-10-02-github-trending-liliang-cn-cortexdb.json",
+    "knowledge/articles/2026-10-02-github-trending-hhy-huang-hirag.json",
+    "knowledge/articles/2026-10-02-github-trending-automataia-graphrag-rs.json",
+    "knowledge/metrics/cost-2026-10-02.json"
+  ],
+  "flagged_at": "2026-12-29T01:05:25Z",
+  "iteration": 1,
+  "analyses_count": 2,
+  "analyses": [
+    {
+      "summary": "Excel 发票数据经 pandas 解析后导入 Neo4j 构建知识图谱的示例仓库，含旧版 py2neo v3 教学路径与新版 GraphRAG/向量检索示例。",
+      "tech_highlights": [
+        "pandas 读取 Excel 并抽取节点与关系数据",
+        "py2neo v3 写入 Neo4j 节点/关系，并转为矩阵供机器学习使用",
+        "新增 Neo4j 现代驱动、向量索引与 GraphRAG 示例",
+        "保留旧版基线，现代化改造单独跟踪"
+      ],
+      "relevance_score": 5,
+      "reason": "定位为教学/遗留示例，py2neo v3 与 Neo4j 3.x 已过时，需改代码才能用于现代环境；新增 GraphRAG 示例有一定参考价值，但整体规模小、非通用工具，短期实用价值有限。",
+      "suggested_tags": [
+        "neo4j",
+        "knowledge-graph",
+        "graphrag",
+        "pandas",
+        "excel",
+        "py2neo",
+        "python"
+      ],
+      "audience": [
+        "developer",
+        "learner"
+      ]
+    },
+    {
+      "summary": "NexusRAG 是混合 RAG 系统，结合向量检索、BM25、知识图谱与重排序，支持 Docling 解析、图像表格理解、流式对话与引用溯源，可接入 Gemini 或本地 Ollama。",
+      "tech_highlights": [
+        "混合检索：向量 + BM25 + cross-encoder 重排序",
+        "集成 LightRAG 知识图谱与 Docling 文档解析",
+        "视觉智能：图像/表格描述与数据图表生成",
+        "Agentic 流式对话，支持内联引用与 MCP 工具审批",
+        "支持 Gemini 与本地 Ollama，兼顾云端与私有部署"
+      ],
+      "relevance_score": 7,
+      "reason": "架构完整、工程化程度较高，对构建可溯源的企业知识库 RAG 应用有直接参考价值；但属于现有技术的组合集成，创新性有限，且 README 中部分模型名称与时间描述存疑，需核实。",
+      "suggested_tags": [
+        "rag",
+        "knowledge-graph",
+        "hybrid-search",
+        "reranking",
+        "document-parsing",
+        "fastapi",
+        "ollama"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.6,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/punnerud/Local_Knowledge_Graph",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 8,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要准确，但未提及 RDF 导出与 reason/explore/settle 模式等关键特性"
+          },
+          {
+            "field": "technical_depth",
+            "note": "仅有算术测试 82.5% vs 40% 一项测量，缺少图谱构建质量、延迟等证据"
+          }
+        ],
+        "overall_comment": "项目将逐步推理直接构建为可用知识图谱，支持 RDF 导出与多模式，并提供模型对比测量，思路有特色；但 README 摘录未给出图谱规模、性能或评测细节，生态规模有限。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 7.15,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/littlewwwhite/KnowledgeGraph-based-on-Raw-text-A27",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要未提及 UIE/SPN4RE 等具体技术组件，可更完整"
+          },
+          {
+            "field": "technical_depth",
+            "note": "缺少问答准确率、图谱补全效果等量化证据"
+          }
+        ],
+        "overall_comment": "ChatKG 展示了 UIE 抽取、SPN4RE 补全、ChatGLM-6B 问答与 Vue3 可视化的完整工程链路，结构清晰；但依赖重（双卡 3090），且无效果评测或可复现指标。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 7.55,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/caura-ai/caura",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "自改进检索、知识图谱与 pgvector 等能力缺少基准数据或实现细节证据"
+          },
+          {
+            "field": "summary",
+            "note": "摘要基本准确，但未说明项目较新、生态成熟度未知"
+          }
+        ],
+        "overall_comment": "定位为多智能体、多租户共享治理记忆层，MCP 原生、信任分级与审计追踪切中 Agent 基础设施热点；但自改进检索与性能仅见 README 宣称，缺乏可核实基准。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 7.65,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/catlog22/maestro-flow",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "40+ 命令链、四种编排模式等细节来自 README 宣称，缺少实测或基准证据"
+          },
+          {
+            "field": "formatting",
+            "note": "标签与受众未在输入中给出，需补充"
+          }
+        ],
+        "overall_comment": "意图驱动多智能体编排，跨后端调度与知识自增强设计对 Agent 工程有直接参考价值；但依赖特定宿主 CLI，项目较新，稳定性与生态待验证。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 6.35,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/MazzaWill/neo4j-python-pandas-py2neo-v3",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 6,
+          "originality": 4,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "GraphRAG 与向量索引示例细节不足，缺少效果或性能证据"
+          },
+          {
+            "field": "relevance",
+            "note": "核心为 Excel 导入教学，AI/LLM 相关性主要来自新增 GraphRAG 示例"
+          }
+        ],
+        "overall_comment": "Excel 到 Neo4j 的教学示例，含旧版 py2neo v3 路径与新增 GraphRAG/向量检索示例；定位为遗留教学项目，规模小，现代环境需改代码。"
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": 7.4,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/Lumen-Labs/brainapi2",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "“推荐”能力在证据中仅由项目简介提及，README 摘录未展开，属弱证据"
+          },
+          {
+            "field": "technical_depth",
+            "note": "多智能体抽取与图谱构建的具体机制、模型与评测数据在摘录中缺失"
+          }
+        ],
+        "overall_comment": "摘要准确概括了知识图谱记忆层与多智能体构建流程，事件中心建模和可追溯路径是亮点；但 README 摘录缺少具体实现细节，成熟度与性能无法核实。"
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": 7.95,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/liliang-cn/cortexdb",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 8,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "“本体约束、可追溯推理”来自项目简介，README 摘录未给出细节，摘要略显超出证据"
+          },
+          {
+            "field": "technical_depth",
+            "note": "GraphRAG/SPARQL 等能力在分析中提及，但证据摘录未直接支持"
+          }
+        ],
+        "overall_comment": "单 SQLite 文件承载图谱、向量与全文检索，并适配多个编码智能体，工程思路清晰且具特色；但本体约束与可追溯推理的具体实现未在摘录中体现。"
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": 7.65,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/hhy-huang/HiRAG",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "聚类构建分层知识的具体方法与效果指标未在摘录中给出"
+          },
+          {
+            "field": "originality",
+            "note": "与既有 GraphRAG 路线差异有限，创新点需依赖论文正文佐证"
+          }
+        ],
+        "overall_comment": "有 EMNLP 2025 Findings 论文支撑，提供多模型示例与评测流程，学术可信度较高；但属 GraphRAG 方向的增量改进，层次化知识的具体算法细节在摘录中有限。"
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": 7.45,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/automataIA/graphrag-rs",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "七层流水线仅列出部分层级，实体抽取与图谱构建细节不完整"
+          },
+          {
+            "field": "summary",
+            "note": "“本地 LLM 问答”需启用 llama.cpp，默认离线仅返回摘录，摘要表述可更精确"
+          }
+        ],
+        "overall_comment": "Rust 实现、CLI/库/REST 三种形态与离线默认运行是实用特色，BM25+稠密混合检索描述具体；但大规模效果与生态成熟度缺乏证据。"
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": 6.9,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/LeDat98/NexusRAG",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要未提示 README 中“Claude Sonnet 5.5/Opus 5.5/Fable”及“December 2026”等可疑表述"
+          },
+          {
+            "field": "technical_depth",
+            "note": "LightRAG 集成与重排序的具体配置、评测结果在摘录中缺失"
+          },
+          {
+            "field": "originality",
+            "note": "各组件均为已有开源方案组合，缺乏独特技术贡献证据"
+          }
+        ],
+        "overall_comment": "混合检索、Docling 解析、视觉理解与引用溯源组合完整，工程化程度较高；但属现有技术集成，创新性有限，且 README 中模型名称与时间描述存疑。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 10,
+      "total_count": 10,
+      "passed_count": 8
+    }
+  },
+  "errors": []
+}

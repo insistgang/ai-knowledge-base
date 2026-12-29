@@ -1,0 +1,35 @@
+{
+  "id": "github-20261026-mrxena-mrx",
+  "title": "mrXena/mrX: mrX 是面向嵌入式系统的模块化 C 框架与工具链，通过统一端口契约和设备模型屏蔽硬件与 SDK 差异，提供内核原语、独",
+  "source": "github-trending",
+  "source_url": "https://github.com/mrXena/mrX",
+  "collected_at": "2026-10-26T00:00:00Z",
+  "summary": "mrX 是面向嵌入式系统的模块化 C 框架与工具链，通过统一端口契约和设备模型屏蔽硬件与 SDK 差异，提供内核原语、独立 libc、外设驱动、VFS 及类 DTS 硬件树编译器。",
+  "analysis": {
+    "tech_highlights": [
+      "类 DTS 硬件树编译器 HTC，将板级 .hts/.htsi 编译为 C 宏头文件，实现硬件描述与驱动解耦",
+      "统一设备驱动框架覆盖 GPIO、UART、I2C、SPI、ADC、DMA、PWM、CAN 等 14 类标准外设模型",
+      "基于 mr_object_t 的统一对象模型，支持引用计数、类继承与链接器段自动注册",
+      "Kconfig 按需裁剪与低侵入接入，保留原有工程目录、SDK 与构建方式",
+      "内置轻量级 gtest 风格单元测试框架与 RamFS/RootFS 虚拟文件系统",
+      "平台适配以独立 Git 仓库发布，已支持 STM32、WCH CH32、Zynq-7000 及 Windows 宿主仿真"
+    ],
+    "relevance_score": 7,
+    "reason": "项目提供较完整的嵌入式抽象层、驱动框架与硬件描述编译工具，对裸机/RTOS 固件开发有直接帮助；但生态与社区成熟度、实际量产验证情况在给定材料中无法核实，故评为 7 分。",
+    "risks": []
+  },
+  "tags": [
+    "embedded",
+    "c",
+    "driver-framework",
+    "rtos",
+    "stm32",
+    "device-tree",
+    "bare-metal"
+  ],
+  "audience": [
+    "developer",
+    "embedded-engineer"
+  ],
+  "status": "reviewed"
+}

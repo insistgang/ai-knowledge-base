@@ -1,0 +1,670 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-08-10T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/AbhishekLabs6585/supabase-vector",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "AbhishekLabs6585/supabase-vector",
+        "url": "https://github.com/AbhishekLabs6585/supabase-vector",
+        "summary": "Supabase Vector; vector database toolkit for embedding storage and similarity search; pgvector indexing, metadata filtering and hybrid queries. AI application developers.",
+        "stars": 452,
+        "language": "Rust",
+        "topics": [
+          "auth",
+          "beginner-supabase-vector",
+          "community",
+          "embeddings",
+          "langchain",
+          "pgvector",
+          "postgresql",
+          "rag",
+          "realtime",
+          "supabase",
+          "supabase-tutorial",
+          "supabase-vector",
+          "supabase-vector-advanced-tutorial",
+          "supabase-vector-basics",
+          "supabase-vector-desktop",
+          "supabase-vector-installation-guide",
+          "supabase-vector-review",
+          "supabase-vector-system-requirements",
+          "supabase-vector-tutorial",
+          "tailwindcss"
+        ],
+        "readme_excerpt": "Supabase Vector - Vector Search Toolkit for Windows 10/11\nSupabase Vector, pgvector indexing, metadata filters, hybrid search, Windows AI apps\n⬇️ Install on Windows 10/11\n​\n<a href=\"\nThe user\nA backend engineer building retrieval features for a document Q&A product, using Supabase Vector for about two years. Most days involve embedding pipelines, similarity queries against Postgres, and tuning result quality for a small support team.\nOpening question\nQ: What does a normal day with Supabase Vector actually look like?\nMost mornings start with a batch of documents going through the embedding pipeline. The part I touch constantly is the match documents RPC, where the similarity query, metadata filter, and row limit live together. Tuning the match threshold there is usually the first thing I do when answers feel vague.\nOn the workflow\nQ: How do you start a new project with it?\nI create the vector extension, then define tables with an embedding vector(1536) column and a few metadata columns. The SQL editor in Supabase is where I iterate on the schema first. My rule: pick the embedding dimension before writing migration one, because changing it later means re-embedding everything.\nQ: What"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 AbhishekLabs6585/supabase-vector，Supabase Vector; vector database toolkit for embedding stora",
+        "tech_highlights": [
+          "Rust 项目, 452 stars",
+          "标签: auth, beginner-supabase-vector, community"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(452 stars)和标签(auth, beginner-supabase-vector, community)的启发式评分。",
+        "suggested_tags": [
+          "auth",
+          "beginner-supabase-vector",
+          "community",
+          "embeddings",
+          "langchain"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/kaixindelele/ChatOpenReview",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "kaixindelele/ChatOpenReview",
+        "url": "https://github.com/kaixindelele/ChatOpenReview",
+        "summary": "Crowdfunding open source projects: use OpenReview's high-quality review data to fine-tune a professional review and response LLM. 众筹开源项目：利用OpenReview的优质审稿数据，微调出一个专业的审稿和审稿回复GPT",
+        "stars": 207,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "ChatOpenReview\n众筹开源项目：利用OpenReview的优质审稿数据，微调出一个专业的审稿和审稿回复GPT\n进展\n4.26 First domain: Reinforcement Learning Domain Fineturned model have a good result\nwe decided to fineturn in difference domain, AI area first, expected will be:\n{1. Reinforcment Learning\n2. Computer Vision\n3. NLP\n4. Robotics\n5. AI4S}\nAny other suggestions please feel free to command in issue\n4.25 敬请期待第一个微调小模型的发布\n4.18 今天已经爬取了NIPS22的审稿数据，匹配好了审稿和审稿回复信息。下载链接如下：NeurIPS 2022 reviews.json 提取码: xp21\n如果大家有发现匹配不上的文章，欢迎及时报告！\n4.14 今天已经尝试爬取NIPS22的审稿数据\n爬取数据教程：\n1. 查阅官网文档：\n2. 安装python库：\n进入一个新的虚拟环境，比如chatreview, python3.8\n3. 不注册也行： 在openreview官网注册账号，报错用户邮箱和密码，填入get reviewers.py的对应位置\n4. 设置网络，如果在国内，需要魔法，且需要将网络设置为tun模式：参考这个链接：tun设置\n5. 注意，数据保存格式需要仔细查看，当前的txt格式可能后期不好提取；官方文档推荐的是csv：export to csv\n6. 目前的格式前几个审稿content是审稿的，后面几个是作者的回复，大家后期可以做数据清洗时注意下。\n数据来源\nopenreview官方提供数据批量下载：\n以及之前ACL的这篇杰出工作：A Meta-Review Dataset for Controllable Text Generation\n准备工作：\n0. 阅读meta-review的论文，梳理这篇工作解决的问题，借鉴他们的思路--需要一位同学看完，给大家做汇报；\n1. 下载和分析meta-review的数据，分析格式和效果；--需要一位会python的同学做梳理。\n2. OpenReview的其他会议的数据爬取和清洗；--需要一位会python或者jave的同学爬取，还需要一定的存储能力。我之前试过爬取简单的爬取，但是没有拿到审稿信息；\n3. 挑选一个文本输出长度不低于4K token的开源LLM模型--需要一位熟悉LLM的同学，最好是微调过LLM的同学。\n4. 设计一个方案，实现PDF论文的长文本+审稿prompt的压缩，或者滑"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 kaixindelele/ChatOpenReview，Crowdfunding open source projects: use OpenReview's high-qua",
+        "tech_highlights": [
+          "Python 项目, 207 stars"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(207 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/calmrocks/ai-engineer-notebooks",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "calmrocks/ai-engineer-notebooks",
+        "url": "https://github.com/calmrocks/ai-engineer-notebooks",
+        "summary": "Free, hands-on AI Engineering course in Python notebooks. Build RAG, AI agents, and LLM evals from scratch with raw APIs, without LangChain or agent frameworks. Covers tool calling, hybrid search, MCP, prompt injection, LLMOps, and model serving. Runs in Google Colab on a free API key.",
+        "stars": 802,
+        "language": "Jupyter Notebook",
+        "topics": [
+          "ai-agents",
+          "ai-engineer",
+          "ai-engineering",
+          "fine-tuning",
+          "forward-deployed-engineer",
+          "generative-ai",
+          "google-colab",
+          "groq",
+          "jupyter-notebook",
+          "llm",
+          "llm-as-judge",
+          "llm-evaluation",
+          "llmops",
+          "lora",
+          "mcp",
+          "prompt-engineering",
+          "python",
+          "rag",
+          "retrieval-augmented-generation",
+          "tool-calling"
+        ],
+        "readme_excerpt": "AI Engineer Notebooks\nEnglish 简体中文\nA free, hands-on AI Engineering course in Python notebooks. Build RAG, AI agents,\nand evals from scratch with raw LLM APIs, without LangChain or any agent framework.\nEvery notebook opens in Google Colab, and the core course runs on a free API key with\nno credit card. You write the retrieval, the agent loop, and the evals yourself, so you\nknow what a framework does before you decide to use one.\nStart now: run the setup notebook\n· quick start · pick a path by goal · see the roadmap\nFeatured in KDnuggets, 5 Free Courses to Learn AI Engineering,\nand AlphaSignal.\nWhat you'll build\nRAG from scratch: embeddings and vector search in NumPy, BM25 hybrid search,\nreranking, chunking, and a way to diagnose wrong answers.\nAI agents from scratch: the tool-calling loop, tool design, budgets, human\napproval, and an agent that issues refunds under a policy.\nEvals you can trust: golden sets, an LLM judge checked against human labels, and\nregression tests that block a bad change.\nThe production side: prompt-injection defenses, tracing, retries and fallbacks,\nand the arithmetic for serving a model on GPUs.\nFive case studies that combine these, then a\ncapstone you buil"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 calmrocks/ai-engineer-notebooks，Free, hands-on AI Engineering course in Python notebooks. Bu",
+        "tech_highlights": [
+          "Jupyter Notebook 项目, 802 stars",
+          "标签: ai-agents, ai-engineer, ai-engineering"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(802 stars)和标签(ai-agents, ai-engineer, ai-engineering)的启发式评分。",
+        "suggested_tags": [
+          "ai-agents",
+          "ai-engineer",
+          "ai-engineering",
+          "fine-tuning",
+          "forward-deployed-engineer"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/rush-db/rushdb",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "rush-db/rushdb",
+        "url": "https://github.com/rush-db/rushdb",
+        "summary": "The database for AI: graph, vector and analytics on the same records, with a live schema of labels, fields and values that agents read before they query. One Rust binary, Apache-2.0.",
+        "stars": 396,
+        "language": "Rust",
+        "topics": [
+          "ai",
+          "ai-agents",
+          "ai-memory",
+          "analytics",
+          "cloud",
+          "cypher",
+          "database",
+          "docker",
+          "embeddings",
+          "graph-database",
+          "gremlin",
+          "llm",
+          "mcp",
+          "property-graph",
+          "rag",
+          "rust",
+          "self-hosted",
+          "semantic-search",
+          "sql",
+          "vector-search"
+        ],
+        "readme_excerpt": "RushDB\nThe database for AI\nGraph, vector and analytics on the same records. Every write keeps a live schema of labels, fields and values, so agents query real fields instead of guessing.\nDocs • Quickstart • Discussions • X • RushDB Cloud\nEnglish • 中文 • 日本語 • 한국어 • Deutsch • Français • Português • Español • हिन्दी • العربية • Bahasa Indonesia • ไทย\nBring data in the way you have it: nested JSON, CSV, SQL INSERT , Cypher or\nMongo-style writes, or change streams from your databases. RushDB stores it as\ntyped records linked into a graph, and the same records answer relationship\nqueries, vector and full-text search, and aggregations, so there is no second\nstore to keep in sync. Every write also updates a catalog of the labels,\nfields, types and values that exist, so an agent queries real fields. Connect\nover HTTP, the PostgreSQL wire protocol, Bolt, gRPC or MCP, from the SDKs or\nany PostgreSQL client. One Rust binary, Apache-2.0.\nGraph Vector and full-text search Analytics\nNested JSON becomes linked records. Filter across relationships and follow typed, directed relationships in one query. Vector (exact and HNSW), BM25 full-text and hybrid search, filtered by the same graph predicates."
+      },
+      "analysis": {
+        "summary": "GitHub 项目 rush-db/rushdb，The database for AI: graph, vector and analytics on the same",
+        "tech_highlights": [
+          "Rust 项目, 396 stars",
+          "标签: ai, ai-agents, ai-memory"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(396 stars)和标签(ai, ai-agents, ai-memory)的启发式评分。",
+        "suggested_tags": [
+          "ai",
+          "ai-agents",
+          "ai-memory",
+          "analytics",
+          "cloud"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/justxor/deepseek-local-guide-ru",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "justxor/deepseek-local-guide-ru",
+        "url": "https://github.com/justxor/deepseek-local-guide-ru",
+        "summary": "🐋 Полный гайд на русском: как установить и запустить DeepSeek локально (V4, R1) на ПК, Mac и сервере — Ollama, llama.cpp, LM Studio, vLLM, Open WebUI, API, RAG, агенты, fine-tuning, лучшие фишки",
+        "stars": 206,
+        "language": "Shell",
+        "topics": [
+          "ai-agents",
+          "deepseek",
+          "deepseek-r1",
+          "deepseek-v4",
+          "gguf",
+          "guide",
+          "llama-cpp",
+          "llm",
+          "llm-inference",
+          "lm-studio",
+          "local-llm",
+          "ollama",
+          "open-webui",
+          "quantization",
+          "rag",
+          "russian",
+          "self-hosted",
+          "sglang",
+          "tutorial",
+          "vllm"
+        ],
+        "readme_excerpt": "🐋 DeepSeek локально — полный гайд и курс на русском (2026)\nКак установить, запустить и настроить DeepSeek V4, R1 и дистилляты на своём ПК, Mac и сервере — бесплатно, приватно и без интернета.\nБыстрый старт ·\nВыбор модели ·\nOllama ·\nllama.cpp ·\nAPI ·\nФишки ·\nFAQ\n⭐ Поставь звезду — так гайд найдут другие.\nTL;DR. DeepSeek — семейство открытых языковых моделей (open-weight, лицензия MIT) от китайской лаборатории DeepSeek-AI. На обычном компьютере проще всего запустить дистилляты DeepSeek-R1 (1.5B–70B) одной командой ollama run deepseek-r1:8b . Самая новая модель — DeepSeek-V4.1-Flash-1017 (17.10.2026, 552B + Engram, 8–16B активных, текст и картинки, контекст 1M). Её запускают на серверах через SGLang/vLLM. Для дома лучший флагман — V4-Flash-0731 (284B / 13B активных): с llama.cpp она влезает в 110 ГБ. Ниже полный пошаговый гайд: от первой команды до своего сервера с API, веб-поиском, RAG и агентами. 🧠 Machinelearning — разбор послжених моделей и их сравнение Экспертно в картинках, кладезь знаний для разработчков в 2026 году!\nА здесь выложены гайды по работе с откырытми моделями и уроки по работе с ними.\n🆕 Новое в октябре 2026: вышла DeepSeek-V4.1-Flash-1017 (DeepSWE 77.0, быстрее и кор"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 justxor/deepseek-local-guide-ru，🐋 Полный гайд на русском: как установить и запустить DeepSee",
+        "tech_highlights": [
+          "Shell 项目, 206 stars",
+          "标签: ai-agents, deepseek, deepseek-r1"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(206 stars)和标签(ai-agents, deepseek, deepseek-r1)的启发式评分。",
+        "suggested_tags": [
+          "ai-agents",
+          "deepseek",
+          "deepseek-r1",
+          "deepseek-v4",
+          "gguf"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/AbhishekLabs6585/supabase-vector",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/kaixindelele/ChatOpenReview",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/calmrocks/ai-engineer-notebooks",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/rush-db/rushdb",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/justxor/deepseek-local-guide-ru",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 5,
+        "passed_count": 0
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-08-10.json",
+    "knowledge/articles/2026-08-10-github-trending-abhisheklabs6585-supabase-vector.json",
+    "knowledge/articles/2026-08-10-github-trending-kaixindelele-chatopenreview.json",
+    "knowledge/articles/2026-08-10-github-trending-calmrocks-ai-engineer-notebooks.json",
+    "knowledge/articles/2026-08-10-github-trending-rush-db-rushdb.json",
+    "knowledge/articles/2026-08-10-github-trending-justxor-deepseek-local-guide-ru.json",
+    "knowledge/metrics/cost-2026-08-10.json"
+  ],
+  "flagged_at": "2026-12-28T17:05:49Z",
+  "iteration": 1,
+  "analyses_count": 5,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 AbhishekLabs6585/supabase-vector，Supabase Vector; vector database toolkit for embedding stora",
+      "tech_highlights": [
+        "Rust 项目, 452 stars",
+        "标签: auth, beginner-supabase-vector, community"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(452 stars)和标签(auth, beginner-supabase-vector, community)的启发式评分。",
+      "suggested_tags": [
+        "auth",
+        "beginner-supabase-vector",
+        "community",
+        "embeddings",
+        "langchain"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 kaixindelele/ChatOpenReview，Crowdfunding open source projects: use OpenReview's high-qua",
+      "tech_highlights": [
+        "Python 项目, 207 stars"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(207 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 calmrocks/ai-engineer-notebooks，Free, hands-on AI Engineering course in Python notebooks. Bu",
+      "tech_highlights": [
+        "Jupyter Notebook 项目, 802 stars",
+        "标签: ai-agents, ai-engineer, ai-engineering"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(802 stars)和标签(ai-agents, ai-engineer, ai-engineering)的启发式评分。",
+      "suggested_tags": [
+        "ai-agents",
+        "ai-engineer",
+        "ai-engineering",
+        "fine-tuning",
+        "forward-deployed-engineer"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 rush-db/rushdb，The database for AI: graph, vector and analytics on the same",
+      "tech_highlights": [
+        "Rust 项目, 396 stars",
+        "标签: ai, ai-agents, ai-memory"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(396 stars)和标签(ai, ai-agents, ai-memory)的启发式评分。",
+      "suggested_tags": [
+        "ai",
+        "ai-agents",
+        "ai-memory",
+        "analytics",
+        "cloud"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 justxor/deepseek-local-guide-ru，🐋 Полный гайд на русском: как установить и запустить DeepSee",
+      "tech_highlights": [
+        "Shell 项目, 206 stars",
+        "标签: ai-agents, deepseek, deepseek-r1"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(206 stars)和标签(ai-agents, deepseek, deepseek-r1)的启发式评分。",
+      "suggested_tags": [
+        "ai-agents",
+        "deepseek",
+        "deepseek-r1",
+        "deepseek-v4",
+        "gguf"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/AbhishekLabs6585/supabase-vector",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/kaixindelele/ChatOpenReview",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/calmrocks/ai-engineer-notebooks",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/rush-db/rushdb",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/justxor/deepseek-local-guide-ru",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 0,
+      "total_count": 5,
+      "passed_count": 0
+    }
+  },
+  "errors": []
+}

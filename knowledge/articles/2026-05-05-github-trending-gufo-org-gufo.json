@@ -1,0 +1,32 @@
+{
+  "id": "github-20260505-gufo-org-gufo",
+  "title": "gufo-org/gufo: 面向 AMD Ryzen AI 统一内存设备的开源推理引擎，单二进制支持文本、嵌入、语音、图像、视频、音乐模型，提供 O",
+  "source": "github-trending",
+  "source_url": "https://github.com/gufo-org/gufo",
+  "collected_at": "2026-05-05T00:00:00Z",
+  "summary": "面向 AMD Ryzen AI 统一内存设备的开源推理引擎，单二进制支持文本、嵌入、语音、图像、视频、音乐模型，提供 OpenAI 兼容 API 与编码代理缓存。",
+  "analysis": {
+    "tech_highlights": [
+      "针对 RDNA 3.5 调优内核，覆盖 Strix Halo/Point 等 Ryzen AI 平台",
+      "单二进制多模态推理，OpenAI 兼容 API",
+      "面向编码代理长对话的缓存机制",
+      "支持扩展自定义模型与 USB4 双机分布式推理"
+    ],
+    "relevance_score": 7,
+    "reason": "为 AMD Ryzen AI 硬件提供统一的多模态本地推理栈，对本地部署与边缘 AI 开发有直接帮助；但生态较新，成熟度与性能数据需自行验证。",
+    "risks": []
+  },
+  "tags": [
+    "amd",
+    "ryzen-ai",
+    "local-inference",
+    "multimodal",
+    "openai-api",
+    "cpp"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

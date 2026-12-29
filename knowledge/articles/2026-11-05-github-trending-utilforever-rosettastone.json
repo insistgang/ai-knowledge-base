@@ -1,0 +1,33 @@
+{
+  "id": "github-20261105-utilforever-rosettastone",
+  "title": "utilForever/RosettaStone: C++23 实现的炉石传说模拟器库，支持标准模式与酒馆战棋，提供 C++/Python 接口及可选 LibTorch 强",
+  "source": "github-trending",
+  "source_url": "https://github.com/utilForever/RosettaStone",
+  "collected_at": "2026-11-05T00:00:00Z",
+  "summary": "C++23 实现的炉石传说模拟器库，支持标准模式与酒馆战棋，提供 C++/Python 接口及可选 LibTorch 强化学习训练。",
+  "analysis": {
+    "tech_highlights": [
+      "C++23 核心模拟器，建模卡牌、实体、区域、任务、触发器、光环与游戏流程",
+      "通过 pybind11 暴露 Python API（pyRosetta），C++ 与 Python 共享同一核心",
+      "标准模式与酒馆战棋分树建模，结构清晰",
+      "可选 LibTorch 策略-价值模型训练（RosettaRL），支持 C++/Python 训练循环",
+      "包含控制台/工具可执行文件、卡牌数据及 C++/Python 测试"
+    ],
+    "relevance_score": 7,
+    "reason": "对游戏 AI 与强化学习环境构建有直接帮助，工程结构完整（CMake+vcpkg、双语言接口、RL 训练支持）；但领域较窄，且构建依赖 C++23 与 CMake 3.31.6+ 等较新工具链，通用性有限。",
+    "risks": []
+  },
+  "tags": [
+    "c++23",
+    "hearthstone",
+    "reinforcement-learning",
+    "game-simulator",
+    "pybind11",
+    "libtorch"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

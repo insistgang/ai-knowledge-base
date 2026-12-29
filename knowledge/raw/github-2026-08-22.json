@@ -101,6 +101,87 @@
         "tabular-data",
         "tabular-foundation-models"
       ]
+    },
+    {
+      "name": "nshen7/alpha-gfn",
+      "url": "https://github.com/nshen7/alpha-gfn",
+      "summary": "A deep reinforcement learning framework for generating formulaic alpha factors for quantitative investment, powered by GFlowNet, implemented in Python&PyTorch.",
+      "stars": 127,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "alpha-factors",
+        "deep-reinforcement-learning",
+        "gflownet",
+        "machine-learning",
+        "python",
+        "pytorch",
+        "quantitative-finance",
+        "quantitative-trading",
+        "reinforcement-learning"
+      ],
+      "readme_excerpt": "Alpha-gfn : Mining formulaic alpha factors with generative flow networks\nPlease check out our new paper that adopted the idea of this repo:\n:star2::star2::star2: Chen, B., Ding, H., Shen, N., Huang, J., Guo, T., Liu, L., & Zhang, M. (2025). AlphaSAGE: Structure-Aware Alpha Mining via GFlowNets for Robust Exploration.\nPlease cite this repository if you utilize any code provided herein.:\nAPA style: Shen, N. (2024). Alpha-gfn: Mining formulaic alpha factors with generative flow networks.\nBibTeX style:\nIn this repo, we build an application that leverages a deep reinforcement learning framework to mine formulaic alpha factors using generative flow network models (i.e., GFlowNet). Due to industrial NDA, this repo only serves for demonstration purposes; hence, it only includes a simple example using a small amount of training data.\nWe give a brief introduction on the fundamental components of the project by answering the following questions.\nWhat are formulaic alpha factors and why search for them?\nBasic components of reinforcement learning？\nWhat are GFlowNet models?\nWhy GFlowNet?\nWhat are formulaic alpha factors and why search for them?\nIn quantitative investment, formulaic alpha factors"
+    },
+    {
+      "name": "Qengineering/Radxa-Zero-3-NPU-Ubuntu22",
+      "url": "https://github.com/Qengineering/Radxa-Zero-3-NPU-Ubuntu22",
+      "summary": "Radxa Zero 3W/E image with Ubuntu 22, OpenCV, deep learning frameworks and NPU drivers",
+      "stars": 64,
+      "language": "unknown",
+      "topics": [
+        "ncnn",
+        "npu",
+        "opencv",
+        "radxa-zero-3e",
+        "radxa-zero-3w",
+        "radxa-zero3",
+        "radxa-zero3-npu",
+        "radxa-zero3w",
+        "rk3566",
+        "rknpu-model-zoo",
+        "rknpu2",
+        "ubuntu22"
+      ],
+      "readme_excerpt": "Radxa Zero 3 NPU with Ubuntu 22.04\nUbuntu 24.04\nBetter to use our latest version Ubuntu 24.04 .\nInstallation.\nGet a 16 GB (minimal) SD card holding the image.\nDownload the Radxa Zero3 NPU Ubuntu22.img.xz image (2.9 GByte) from our Sync site.\nFlash the image on the SD card with the Imager or balenaEtcher.\nInsert the SD card in your Rock 5 and enjoy.\nUsername: radxa\nno password: radxa\nNPU.\nTo get the NPU working, see How to Enable the NPU on the Radxa Zero 3.\nModel performance benchmark(FPS)\nAll models, with C++ examples, can be found on the SD image.\ndemo model name inputs shape dtype Radxa Zero3\nyolov5 yolov5s relu [1, 3, 640, 640] INT8 14.8\nyolov5n [1, 3, 640, 640] INT8 19.5\nyolov5s [1, 3, 640, 640] INT8 11.7\nyolov5m [1, 3, 640, 640] INT8 5.7\nyolov6 yolov6n [1, 3, 640, 640] INT8 18.0\nyolov6s [1, 3, 640, 640] INT8 8.1\nyolov6m [1, 3, 640, 640] INT8 4.5\nyolov7 yolov7-tiny [1, 3, 640, 640] INT8 16.1\nyolov7 [1, 3, 640, 640] INT8 3.4\nyolov8 yolov8n [1, 3, 640, 640] INT8 18.2\nyolov8s [1, 3, 640, 640] INT8 8.9\nyolov8m [1, 3, 640, 640] INT8 4.4\nyolox yolox s [1, 3, 640, 640] INT8 10.0\nyolox m [1, 3, 640, 640] INT8 4.8\nppyoloe ppyoloe s [1, 3, 640, 640] INT8 9.2\nppyoloe m [1, 3, 640, 640] I"
+    },
+    {
+      "name": "tensorflow/agents",
+      "url": "https://github.com/tensorflow/agents",
+      "summary": "TF-Agents: A reliable, scalable and easy to use TensorFlow library for Contextual Bandits and Reinforcement Learning.",
+      "stars": 3033,
+      "language": "Python",
+      "topics": [
+        "bandits",
+        "contextual-bandits",
+        "dqn",
+        "multi-armed-bandits",
+        "reinforcement-learning",
+        "rl-algorithms",
+        "tensorflow",
+        "tf-agents"
+      ],
+      "readme_excerpt": "TF-Agents: A reliable, scalable and easy to use TensorFlow library for Contextual Bandits and Reinforcement Learning.\nTF-Agents makes implementing, deploying,\nand testing new Bandits and RL algorithms easier. It provides well tested and\nmodular components that can be modified and extended. It enables fast code\niteration, with good test integration and benchmarking.\nTo get started, we recommend checking out one of our Colab tutorials. If you\nneed an intro to RL (or a quick recap),\nstart here. Otherwise, check out our\nDQN tutorial to get an agent up and\nrunning in the Cartpole environment. API documentation for the current stable\nrelease is on\ntensorflow.org.\nTF-Agents is under active development and interfaces may change at any time.\nFeedback and comments are welcome.\nTable of contents\nAgents\nTutorials\nMulti-Armed Bandits\nExamples\nInstallation\nContributing\nReleases\nPrinciples\nContributors\nCitation\nDisclaimer\nAgents\nIn TF-Agents, the core elements of RL algorithms are implemented as Agents . An\nagent encompasses two main responsibilities: defining a Policy to interact with\nthe Environment, and how to learn/train that Policy from collected experience.\nCurrently the following algorithm"
+    },
+    {
+      "name": "GreatScottyMac/context-portal",
+      "url": "https://github.com/GreatScottyMac/context-portal",
+      "summary": "Context Portal (ConPort): A memory bank MCP server building a project-specific knowledge graph to supercharge AI assistants. Enables powerful Retrieval Augmented Generation (RAG) for context-aware development in your IDE.",
+      "stars": 765,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Context Portal MCP (ConPort)\n(It's a memory bank!)\n&nbsp;&nbsp;&nbsp;\n&nbsp;&nbsp;&nbsp;\n&nbsp;&nbsp;&nbsp;\nA database-backed Model Context Protocol (MCP) server for managing structured project context, designed to be used by AI assistants and developer tools within IDEs and other interfaces.\nWhat is Context Portal MCP server (ConPort)?\nContext Portal (ConPort) is your project's memory bank . It's a tool that helps AI assistants understand your specific software project better by storing important information like decisions, tasks, and architectural patterns in a structured way. Think of it as building a project-specific knowledge base that the AI can easily access and use to give you more accurate and helpful responses.\nWhat it does:\nKeeps track of project decisions, progress, and system designs.\nStores custom project data (like glossaries or specs).\nHelps AI find relevant project information quickly (like a smart search).\nEnables AI to use project context for better responses (RAG).\nMore efficient for managing, searching, and updating context compared to simple text file-based memory banks.\nConPort provides a robust and structured way for AI assistants to store, retrieve, and man"
+    },
+    {
+      "name": "PRIME-RL/SimpleVLA-RL",
+      "url": "https://github.com/PRIME-RL/SimpleVLA-RL",
+      "summary": "[ICLR 2026] SimpleVLA-RL: Scaling VLA Training via Reinforcement Learning",
+      "stars": 1932,
+      "language": "Python",
+      "topics": [
+        "reasoning",
+        "rl",
+        "vla"
+      ],
+      "readme_excerpt": "SimpleVLA-RL: Open RL Framework for Vision–Language–Action Models\nSimpleVLA-RL is an efficient RL framework for VLA that improves long-horizon planning under data scarcity. It leverages reinforcement learning that can substantially outperforms SFT in simulation and real-world tasks, reveals a \"pushcut\" new-action phenomenon, and strengthens spatial/object/goal generalization.\n🎉News\n[2026-01-01] Building upon $${\\color{red}\\textbf{SimpleVLA-RL}}$$, we have implemented $${\\color{red}\\textbf{real-world RL }}$$ on long-horizon dexterous tasksand witnessed a $${\\color{red}\\textbf{non-trivial}}$$ ( relatively 300\\%) performance improvement over the SFT model, along with surprising capabilities on auto-recovery. Blog coming soon.\n[2025-10-01] SimpleVLA-RL now supports RoboTwin2.0 Benchmark. Feel free to experiment with it!\n[2025-09-12] Excited to release the SimpleVLA-RL paper! Check it out: Paper.\n[2025-05-27] We release the code of SimpleVLA-RL .\n📌Highlights\nEfficient and Effective VLA Reinforcement Learning Framework\nEnd-to-end VLA RL pipeline built on veRL with VLA-specific optimizations\nMulti-environment parallel rendering significantly accelerates VLA trajectory sampling\nLeverages v"
     }
   ]
 }

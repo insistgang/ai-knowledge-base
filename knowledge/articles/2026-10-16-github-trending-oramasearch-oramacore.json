@@ -1,0 +1,32 @@
+{
+  "id": "github-20261016-oramasearch-oramacore",
+  "title": "oramasearch/oramacore: OramaCore 是 Rust 编写的 AI 运行时，集成全文检索、向量数据库、LLM 接口与 JS 代理运行时，支持",
+  "source": "github-trending",
+  "source_url": "https://github.com/oramasearch/oramacore",
+  "collected_at": "2026-10-16T00:00:00Z",
+  "summary": "OramaCore 是 Rust 编写的 AI 运行时，集成全文检索、向量数据库、LLM 接口与 JS 代理运行时，支持低配置 RAG。",
+  "analysis": {
+    "tech_highlights": [
+      "全文搜索与向量数据库一体化",
+      "内置 LLM 接口，支持动作规划与推理",
+      "JavaScript 运行时，可编写自定义数据代理",
+      "提供 docker-compose 快速部署，面向高性能 RAG"
+    ],
+    "relevance_score": 7,
+    "reason": "将检索、向量库与 LLM 编排整合为单一运行时，对构建 RAG 与搜索应用有直接帮助；但生产环境建议 A100/H100 等高端 GPU，部署门槛较高，且项目成熟度与生态尚待验证。",
+    "risks": []
+  },
+  "tags": [
+    "rag",
+    "vector-database",
+    "fulltext-search",
+    "llm",
+    "rust",
+    "search-engine"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

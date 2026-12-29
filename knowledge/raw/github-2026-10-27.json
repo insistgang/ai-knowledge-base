@@ -1,0 +1,166 @@
+{
+  "source": "github",
+  "collected_at": "2026-10-27T00:00:00Z",
+  "items": [
+    {
+      "name": "remiphilippe/mcp-unreal",
+      "url": "https://github.com/remiphilippe/mcp-unreal",
+      "summary": "MCP server that gives AI coding agents (Claude Code, Cursor, etc.) full control over Unreal Engine 5.7 projects — headless builds & tests, Blueprint editing, actor manipulation, procedural mesh generation, and UE API documentation lookup.",
+      "stars": 83,
+      "language": "Go",
+      "topics": [
+        "mcp-server",
+        "unreal-engine",
+        "unreal-engine-5"
+      ],
+      "readme_excerpt": "mcp-unreal\nMCP (Model Context Protocol) server that gives AI coding agents complete autonomous control over an Unreal Engine 5.7 project. Single Go binary, zero external dependencies.\nBuild, test, manipulate the editor, edit Blueprints, generate procedural meshes, and look up UE API documentation — all through 49 MCP tools that any MCP-compatible agent can call directly.\nQuick Start\nPrerequisites\nGo 1.25+ — install\nUnreal Engine 5.7 — for build/test tools and editor interaction\nRemote Control API plugin — enabled in UE (see Enabling Remote Control API below)\nMCPUnreal editor plugin — for advanced editor tools (see plugin/README.md)\nInstallation\nFrom Source\nPre-built Binaries\nDownload from GitHub Releases — available for macOS, Linux, and Windows on both amd64 and arm64.\nEnabling Remote Control API\nThe Remote Control API is a built-in UE plugin that provides HTTP access to actor properties and function calls on port 30010. mcp-unreal uses it for get property , set property , call function , and move actor tools.\n1. Open your project in Unreal Editor\n2. Go to Edit > Plugins\n3. Search for \"Remote Control API\"\n4. Check the Enabled checkbox\n5. Restart the editor when prompted\nTo verify"
+    },
+    {
+      "name": "AIAnytime/Document-Buddy-App",
+      "url": "https://github.com/AIAnytime/Document-Buddy-App",
+      "summary": "Built using Open Source Stack (Llama 3.2 Model, BGE Embeddings, and Qdrant running locally within a Docker Container)",
+      "stars": 153,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "📄 Document Buddy App\nDocument Buddy App is a powerful Streamlit-based application designed to simplify document management. Upload your PDF documents, create embeddings for efficient retrieval, and interact with your documents through an intelligent chatbot interface. 🚀\n🛠️ Features\n📂 Upload Documents : Easily upload and preview your PDF documents within the app.\n🧠 Create Embeddings : Generate embeddings for your documents to enable efficient search and retrieval.\n🤖 Chatbot Interface : Interact with your documents using a smart chatbot that leverages the created embeddings.\n📧 Contact : Get in touch with the developer or contribute to the project on GitHub.\n🌟 User-Friendly Interface : Enjoy a sleek and intuitive UI with emojis and responsive design for enhanced user experience.\n🖥️ Tech Stack\nThe Document Buddy App leverages a combination of cutting-edge technologies to deliver a seamless and efficient user experience. Here's a breakdown of the technologies and tools used:\nLangChain : Utilized as the orchestration framework to manage the flow between different components, including embeddings creation, vector storage, and chatbot interactions.\nUnstructured : Employed for robust PDF pr"
+    },
+    {
+      "name": "deeplethe/utopia",
+      "url": "https://github.com/deeplethe/utopia",
+      "summary": "World's first open-source enterprise world model.",
+      "stars": 7794,
+      "language": "Rust",
+      "topics": [
+        "agent-memory",
+        "bitemporal",
+        "graphrag",
+        "knowledge-base",
+        "knowledge-graph",
+        "llm",
+        "ontology",
+        "pgvector",
+        "postgresql",
+        "rag",
+        "rust",
+        "self-hosted",
+        "semantic-search",
+        "temporal-knowledge-graph",
+        "world-model"
+      ],
+      "readme_excerpt": "Utopia\nPhilosophy · Quick start · Features · Roadmap\nThe enterprise world model built by DeepLethe. It is the first open substrate for knowledge engineering that learns passively and governs itself. Where a knowledge graph or a vector store works to hold present knowledge, Utopia puts time awareness and ontology in the base layer: the knowledge system evolves as material arrives, and conflict detection, reasoning and decision making all run against that ontology. It deploys offline, so a company can stand up a knowledge foundation, a decision core its agents can trust, and a compliance audit trail on hardware it controls.\nPlease note: we would rather this project were not framed as an open-source take on Palantir. It is a different route to enterprise intelligence, built bottom up from knowledge governance to trustworthy decisions and simulation .\nPhilosophy\nWe gave it a somewhat romantic name, Utopia . Ptolemy's geocentric model was taken for truth for a very long time, then falsified step by step by Copernicus, Kepler, Galileo and Newton. Looking back, what we keep is not only that heliocentrism turned out to be right; it is how that history unfolded.\nWhere existing vector stores"
+    },
+    {
+      "name": "ziho7/agnes-skills",
+      "url": "https://github.com/ziho7/agnes-skills",
+      "summary": "Claude Code skills for Agnes AI image and video generation APIs",
+      "stars": 78,
+      "language": "unknown",
+      "topics": [],
+      "readme_excerpt": "Agnes Skills\nClaude Code skills for the Agnes AI platform — image and video generation APIs.\nSkills\nSkill Description\nagnes-imagegen Text-to-image, image-to-image, multi-image composition using Agnes Image 2.0 Flash\nagnes-videogen Text-to-video, image-to-video, keyframe interpolation using Agnes Video V2.0\nInstallation\nCopy the skill folders into your Claude Code skills directory:\nOr symlink them:\nPrerequisites\n1. Get an API key from Agnes AI Platform\n2. Set your API key as an environment variable or replace YOUR API KEY in the skill files\nUsage\nOnce installed, Claude Code will automatically invoke the skills when you ask to generate images or videos with Agnes.\nExamples:\n\"Generate an image of a cat on a beach at sunset using agnes\"\n\"Create a video from this image using agnes\""
+    },
+    {
+      "name": "regolo-ai/brick-SR1",
+      "url": "https://github.com/regolo-ai/brick-SR1",
+      "summary": "brick is a smart AI Models router, based on complexity & capabilities extraction from the query to the models via proprietary spatial embedding algorythm",
+      "stars": 137,
+      "language": "Python",
+      "topics": [
+        "claude-code",
+        "codex",
+        "llm",
+        "open-models",
+        "routing",
+        "routing-algorithm",
+        "savings",
+        "token-optimization"
+      ],
+      "readme_excerpt": "Brick\nOne Query, One Endpoint, Every LLM on Earth\nRouting · Install · Codex · Configuration · Development\nBrick routes a query to a model using a local six-dimensional SystemOne capability\nvector. It provides OpenAI Chat Completions, Anthropic Messages, and native\nResponses gateways, with streaming, authentication, tools, and multimodal transport.\nThe routing flow is:\nquery → SystemOne sigmoid vector → linear knob → Euclidean distance → model\nSystemOne inference uses PyTorch and Hugging Face Transformers , following the\nmodel's reference implementation. It runs in FP32 on CPU or BF16 on CUDA, uses\nFlashAttention 2 when available on CUDA, and otherwise uses SDPA. A persistent\nlocal Python worker keeps the model loaded. The Go gateway embeds the worker\nsource and communicates with it over pipes.\nRouting\nThe pinned checkpoint is regolo/brick-sysone-V1 , revision\n9263a397a366ee22921214ddeebab1f5e4e8facd . It is public and Apache-2.0\nlicensed. Its output order is:\n1. instruction following\n2. coding\n3. math reasoning\n4. world knowledge\n5. planning agentic\n6. creative synthesis\nEach output is an independent sigmoid value in [0, 1] . The vector is neither\nrounded nor normalized to sum to o"
+    },
+    {
+      "name": "mnfst/llm-gateway",
+      "url": "https://github.com/mnfst/llm-gateway",
+      "summary": "Open Source LLM Gateway 🦚",
+      "stars": 7729,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "ai-gateway",
+        "ai-sdk",
+        "anthropic",
+        "byok",
+        "cost-tracking",
+        "gateway",
+        "hermes-agent",
+        "llm-gateway",
+        "llm-observability",
+        "llm-proxy",
+        "llm-router",
+        "open-source",
+        "openai-api",
+        "openai-compatible",
+        "openclaw",
+        "self-hosted",
+        "subscription",
+        "token-tracking"
+      ],
+      "readme_excerpt": "Take control of your AI infrastructure.\n&nbsp;\n&nbsp;\n&nbsp;\n&nbsp;\n&nbsp;\n&nbsp;\nWhat is Manifest LLM Gateway?\nManifest LLM Gateway is an open-source LLM gateway for AI agents and apps. Connect your API keys, subscriptions, and local models to one OpenAI-compatible endpoint, and each query goes to the right model. No single-provider lock-in.\n🔀 Custom Routing: API keys, Subscriptions, Local models, Custom providers\n💾 Full Body Logs for Success and Error Messages\n📊 Track every single dollar, setup notifications and limits\n🏷️ Tag your keys ( user , project , client …) to split spend and cap budgets per tag\n🚑 Fallback on different models when queries fail, Self-heals your bad requests\nQuick start\nCloud version\nGo to app.manifest.build. Manifest Cloud is $19/month; the self-hosted gateway below is free.\nSelf-hosted\nManifest ships as a Docker image. One command:\nOpen and sign up — the first account you create becomes the admin. Full self-hosting guide: docker/DOCKER README.md.\nDeploy with one click\nPlatform Notes\nRailway Best path. Template includes Manifest, PostgreSQL, and S3-compatible storage for request recordings.\nRender Blueprint includes Manifest, PostgreSQL, and a persistent re"
+    },
+    {
+      "name": "MrDoe/OpenCodeRAG",
+      "url": "https://github.com/MrDoe/OpenCodeRAG",
+      "summary": "OpenCodeRAG is a RAG (Retrieval-Augmented Generation) plugin for semantic code search powered by locally-hosted embedding models. It features a seamless integration with OpenCode and other AI tools via MCP and offers a CLI interface for external usage. It offers hybrid search, image description, persistent memory and local decision model usage.",
+      "stars": 78,
+      "language": "TypeScript",
+      "topics": [],
+      "readme_excerpt": "OpenCodeRAG\nA local-first toolkit that gives AI coding agents search, memory, judgment, and guardrails.\nAI coding agents are capable, but they have four recurring weaknesses: they read whole files to find one function, they forget everything between sessions, they interrupt you with questions they could settle themselves, and they may run risky shell commands without a second opinion.\nOpenCodeRAG addresses all these problems and more in one package:\nSemantic Search : retrieval tools that find relevant code parts by a rough description only\nPersistent Memory : vectorized memory, which keeps gotchas and decisions across sessions and automatically injects them into the context when necessary\nKnowledge Base : agents use and maintain a project wiki to understand the code base better\nBasic Judgment : a small local decision model that answers classification and routing questions\nGuardrails : shell guard, which evaluates shell commands for malignancy before they run\nImage Description : describes images with a local vision model for non-multimodal LLMs\nDocumentation Assistant : maintains and adds code documentation where it is still missing or unclear\nOpenCodeRAG is primarily built as an Op"
+    },
+    {
+      "name": "google-research/perch-hoplite",
+      "url": "https://github.com/google-research/perch-hoplite",
+      "summary": "Tooling for agile modeling on large machine perception embedding databases.",
+      "stars": 136,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Perch Hoplite\nHoplite is a system for storing large volumes of embeddings from machine\nperception models. We focus on combining vector search with active learning\nworkflows, aka agile modeling.\nIn brief, agile modeling is a process for rapidly developing classifiers using\nembeddings from a pre-trained 'foundation' model. For bioacoustics work, we\nfind that new classifiers can often be developed for new signals in under\nan hour.\nHow does it work?\nWe first use a bioacoustics model to convert your unlabeled audio data into\nembeddings - these are like semantic 'fingerprints' of 5-second audio clips.\nThen, you can search the embeddings of your data by providing an example of\nwhat you're looking for. You then give feedback on the results - which examples\nare and are not what you're looking for. From this feedback, we can quickly\ntrain a classifier. You can then improve on the classifier with\nactive learning : Examine the classifier outputs, provide more feedback, and\nre-train the classifier.\nA key feature of this workflow is that we pre-compute the embeddings. This\nmay take a while if you have a large amount of data, but the subsequent search\nand classifier training is very efficient.\nTo"
+    },
+    {
+      "name": "apache/hertzbeat",
+      "url": "https://github.com/apache/hertzbeat",
+      "summary": "An AI-powered next-generation open source real-time observability system.",
+      "stars": 7689,
+      "language": "Java",
+      "topics": [
+        "agent",
+        "ai",
+        "alerting",
+        "database",
+        "grafana",
+        "linux",
+        "llm",
+        "logs",
+        "metrics",
+        "monitor",
+        "monitoring",
+        "notifications",
+        "observability",
+        "prometheus",
+        "self-hosted",
+        "server",
+        "status",
+        "status-page",
+        "uptime",
+        "zabbix"
+      ],
+      "readme_excerpt": "<a href=\"\nReadme :\nEnglish 中文 日本語\nHome: hertzbeat.apache.org\nEmail: Mail to dev-subscribe@hertzbeat.apache.org to subscribe mailing lists\n🎡 Introduction\nApache HertzBeat™ is an AI-powered next-generation open source real-time observability system. Unified metrics and logs collection, centralized alerting distribution, intelligent management and analysis. No Agent required, high performance cluster, provides powerful custom monitoring and status page building capabilities.\nFeatures\nIntegrates collection + analysis + alerting + notification into one platform, with new AI-powered interactions and features under HertzBeat AI, and built-in MCP Server capabilities.\nUnified metrics platform, agentless, Prometheus-compatible, supports application services, programs, databases, caches, operating systems, big data, middleware, web servers, cloud-native, networks, custom monitoring and more.\nUnified logging platform, seamlessly integrates multiple log sources through OTLP protocol for reporting.\nUnified alerting platform, integrates internal alerts with various external alert sources, unified alert processing and analysis, flexible real-time and periodic threshold rules, grouping convergence,"
+    },
+    {
+      "name": "devill/refakts",
+      "url": "https://github.com/devill/refakts",
+      "summary": "RefakTS is a TypeScript refactoring tool built by AI coding agents for AI coding agents. It allows them to perform precise refactoring operations via command line instead of error prone text generation.",
+      "stars": 77,
+      "language": "TypeScript",
+      "topics": [],
+      "readme_excerpt": "RefakTS\nRefakTS lets AI agents make precise code changes without rewriting entire files, keeping codebases clean and AI performance high.\nThe Problem\nAI agents face the same cognitive limitations as humans - they perform best when focusing on fewer things at once. When maintaining code quality, agents often need to make changes that span multiple locations (like renaming variables or extracting functions).\nCurrent Approach Problems:\nAgents regenerate entire files to make small changes\nLimited effective context window gets filled with repetitive code\nHigh cognitive load from tracking multiple simultaneous changes\nError-prone manual edits across multiple locations\nToken waste on unchanged code\nThe RefakTS Solution\nRefakTS provides surgical refactoring operations via command line, allowing AI agents to:\nMake precise changes without code regeneration\nPreserve cognitive capacity for complex logic\nMaintain code quality with reliable transformations\nSave tokens by changing only what needs to change\nExample: Instead of regenerating 50 lines to rename one variable, RefakTS changes just the variable name and its references across the entire codebase.\nAvailable Commands\nInstallation\nUsage Exa"
+    }
+  ]
+}

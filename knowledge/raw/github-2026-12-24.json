@@ -122,6 +122,82 @@
         "symbolic-pipeline"
       ],
       "readme_excerpt": "AutoMLPipeline\nDocumentation Build Status Help\n[![][docs-dev-img]][docs-dev-url] [![][docs-stable-img]][docs-stable-url] [![][test-img]][test-url] [![][gha-img]][gha-url] [![][codecov-img]][codecov-url] [![][slack-img]][slack-url] [![][gitter-img]][gitter-url]\nStar History\nAutoMLPipeline (AMLP) is a package\nthat makes it trivial to create\ncomplex ML pipeline structures\nusing simple expressions. It leverages on\nthe built-in macro programming features of\nJulia to symbolically process, manipulate\npipeline expressions, and makes it easy to\ndiscover optimal structures for machine\nlearning regression and classification.\nTo illustrate, here is a pipeline expression\nand evaluation of a typical machine learning\nworkflow that extracts numerical features ( numf )\nfor ica (Independent Component Analysis)\nand pca (Principal Component Analysis)\ntransformations, respectively, concatenated with\nthe hot-bit encoding ( ohe ) of categorical\nfeatures ( catf ) of a given data for rf (Random Forest) modeling:\nJust take note that + has higher priority than > so if you\nare not sure, enclose the operations inside parentheses.\nPlease read this AutoMLPipeline Paper for benchmark comparisons.\nJuliaCon Proceed"
+    },
+    {
+      "name": "STEAM-DROPS/finetune-lab-notes",
+      "url": "https://github.com/STEAM-DROPS/finetune-lab-notes",
+      "summary": "Fine-Tuning Transformers in 2026: Hands-On LLM Training, LoRA, and PEFT Guide",
+      "stars": 54,
+      "language": "HTML",
+      "topics": [
+        "accelerate",
+        "ai",
+        "datasets",
+        "evaluate",
+        "fine-tuning",
+        "huggingface",
+        "jupyter-notebook",
+        "nlp",
+        "python",
+        "tqdm",
+        "trainer",
+        "transformers"
+      ],
+      "readme_excerpt": "🧪 Playing with Fine-Tuning — A Hands-On Laboratory for Pretrained Transformer Adaptation\n🚀 Overview\nWelcome to playing-with-finetuning , a curated workshop-in-a-repository where the art and science of adapting pretrained Transformer models meet curiosity, experimentation, and real-world engineering discipline. This project is a living playground for anyone who has ever wondered how a general-purpose language model becomes a specialist — a translator, a sentiment oracle, a summarizer, a domain expert, or a gentle conversational companion.\nInstead of treating fine-tuning as a single button labeled \"train,\" this repository treats it as a spectrum. On one end sits the comfortable abstraction of high-level trainers that let you move from idea to working model in minutes. On the other end sits the bare-metal reality of gradient accumulation, learning-rate schedulers, tokenizer quirks, and loss curves that refuse to cooperate. Somewhere in the middle, you'll find the sweet spot where most practitioners actually live.\nThis is not a product. It is a workshop , a notebook cabinet , and a philosophical statement that the best way to understand modern machine learning is to take it apart, put"
+    },
+    {
+      "name": "shiphrahx/AI-for-engineering-leaders",
+      "url": "https://github.com/shiphrahx/AI-for-engineering-leaders",
+      "summary": "Practical AI playbooks for engineering leaders to improve delivery, decision-making, and team productivity with real workflows, prompts, and systems.",
+      "stars": 80,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "ai-workflow",
+        "developer-productivity",
+        "engineering-leadership",
+        "engineering-management",
+        "prompt-engineering"
+      ],
+      "readme_excerpt": "AI for Engineering Leaders — Prompt Library\n100 situation-specific prompts and 84 agent-ready skills for engineering managers, directors, and VPs.\nPrompts — copy-paste-and-fill templates for recurring leadership tasks (status updates, roadmaps, reviews, incident comms), each with placeholders, an example, and tuning notes.\nSkills — the same expertise packaged so an agent (Claude Code, Copilot, Cursor, or any LLM) can act : gather inputs, apply structure, and produce the finished artifact. Portable plain-markdown files with a small YAML header.\nGetting Started\nReady-made instructions for common leadership tasks. Works with any AI — ChatGPT, Claude, Gemini, Copilot, Cursor. Two ways in:\nPrompt — copy, paste, fill the [BLANKS] . You drive.\nSkill — describe the task; the agent asks what it needs and builds it. The agent drives.\nOption 1 — Chat (no setup). Find your task in prompts/ → copy the text under \"The Prompt\" → paste into your AI → replace the [BLANKS] → send. Read the Tuning Notes at the bottom if you want to adjust.\nOption 2 — Coding agent. Clone the repo, point your agent at skills/ (see Installation for your tool), then ask in plain English — \"write my exec update from these"
+    },
+    {
+      "name": "Azure/LLM-Fine-Tuning-Azure",
+      "url": "https://github.com/Azure/LLM-Fine-Tuning-Azure",
+      "summary": "A modular, beginner-to-expert guide to fine-tuning both OpenAI GPT models and open-source LLMs/SLMs on Azure - designed for technical and non-technical users alike.",
+      "stars": 52,
+      "language": "Jupyter Notebook",
+      "topics": [],
+      "readme_excerpt": "LLM Fine-Tuning using Azure\nFine-Tuning LLMs on Azure is a modular, beginner-to-expert-friendly guide for customizing both OpenAI and open-source language models using Azure. Designed for Data Scientists, Machine Learning Engineers, and even those without a deep technical background, this repository offers a clear, scalable path to mastering LLM fine-tuning with practical, real-world examples on the Azure cloud platform.\nNew\n🔥 New (2026-03-16): SFT Fine-tuning GPT-4o for Chart Analysis (Pro-Code)\n[Jump to the demo]\n🔥 New (2026-03-16): DPO Fine-Tuning GPT-4o Model for Text Q&A - A Python SDK Experience (Pro-Code)\n[Jump to the demo]\n🔥 New (2026-03-16): Fine-Tuning GPT-4o-mini Model with RFT- An AI Foundry Dashboard Experience (No-Code)\n[Jump to the demo]\n🔥 New (2025-08-01): Phi-3-mini Fine-Tuning using LoRA from Hugging Face TRL Open Source Python SDK (Pro-Code)\n[Jump to the demo]\n🔥 New (2025-07-07): Phi-4-mini Fine-Tuning using Azure Python SDK (Low-Code)\n[Jump to the demo]\n🔥 New (2025-06-26): Phi-4-mini Fine-Tuning using Azure AI Foundry UI Dashboard (No-Code)\n[Jump to the demo]\n🔥 Updated (2025-06-22): Llama3.2-11B Vision Fine-Tuning using Unsloth AI Open Source (Pro-Code) Python S"
+    },
+    {
+      "name": "krafton-ai/Prompt2Policy",
+      "url": "https://github.com/krafton-ai/Prompt2Policy",
+      "summary": "Agentic Engineering for Reinforcement Learning",
+      "stars": 78,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Prompt-to-Policy\nDescribe a behavior in a prompt. Get a trained policy.\nLLM-powered reward engineering that writes, trains, judges, and iterates — until your RL agent does what you asked.\nWhat It Does\nFeature Description\n🎯 Intent to Reward Describe behavior in natural language — LLM writes the reward function\n🏋️ Parallel Training PPO with multiple seeds and configs via Stable-Baselines3\n👁️ Dual Judgment Code-based judge + VLM video judge evaluate trained policies\n🔄 Auto-Revision LLM diagnoses failures and rewrites reward + tunes hyperparameters\n🤖 Multi-LLM Claude, Gemini, GPT — any model with tool use support\n🦾 MuJoCo + IsaacLab 10 MuJoCo envs built-in, 90 IsaacLab envs optional\n📊 Dashboard Real-time web UI for sessions, training curves, rollout videos\nQuick Start\nInstall\nNote: Python 3.11 is required when using IsaacLab (Isaac Sim only ships cp311 wheels).\nMuJoCo-only users can use Python 3.12+, but 3.11 is recommended for compatibility.\nDon't have uv?\nSee uv installation guide for other platforms.\nHeadless Linux server? (AWS, cloud VMs)\nInstall system packages for rendering:\nSet MUJOCO GL=egl in your .env file. See the User Guide for details.\nRunning parallel training on a GPU?\nE"
+    },
+    {
+      "name": "zhuchichi56/ASFT",
+      "url": "https://github.com/zhuchichi56/ASFT",
+      "summary": "[ICLR 2026] The official implementation of the paper “Anchored Supervised Fine-Tuning”",
+      "stars": 51,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "continual-learning",
+        "iclr-2026",
+        "kl-regularization",
+        "llama-factory",
+        "llm",
+        "post-training",
+        "reinforcement-learning",
+        "sft",
+        "supervised-fine-tuning",
+        "verl"
+      ],
+      "readme_excerpt": "Anchored Supervised Fine-Tuning (ASFT)\nA principled and efficient post-training method for large language models (ICLR 2026)\n👥 Authors\nHe Zhu ¹ , Junyou Su ¹ , Peng Lai ², Ren Ma ³, Wenjia Zhang ¹, Linyi Yang ², Guanhua Chen ²†\n¹Peking University\n²Southern University of Science and Technology\n³Shanghai Artificial Intelligence Laboratory\nEqual Contribution\n†Corresponding Author\n🚀 Introduction\nPost-training large language models (LLMs) faces a trade-off:\nSupervised Fine-Tuning (SFT) is efficient but prone to memorization.\nReinforcement Learning (RL) improves generalization but is costly and unstable.\nDynamic Fine-Tuning (DFT) tightens the learning bound but suffers from distributional drift and instability.\n👉 We propose Anchored Supervised Fine-Tuning (ASFT) — a lightweight extension of DFT that adds KL anchoring .\nThis ensures tightness + stability , combining the best of SFT and RL while keeping efficiency.\n📰 News\n📝 2026-12-16 : Published an interactive mechanics explainer: Why Smaller Gradients Drift Faster: Understanding DFT and ASFT (2D/3D simplex trajectories, closed-form equilibrium derivations, and controlled Qwen3-0.6B/4B experiments).\n🚀 2026-08 : ASFT was adopted at scale t"
     }
   ]
 }

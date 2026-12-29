@@ -1,0 +1,31 @@
+{
+  "id": "github-20261106-datamllab-harborrl",
+  "title": "datamllab/HarborRL: HarborRL 是面向 Agentic 强化学习的轻量端到端框架，支持 GRPO/PPO/DAPO 等算法、沙箱 ro",
+  "source": "github-trending",
+  "source_url": "https://github.com/datamllab/HarborRL",
+  "collected_at": "2026-11-06T00:00:00Z",
+  "summary": "HarborRL 是面向 Agentic 强化学习的轻量端到端框架，支持 GRPO/PPO/DAPO 等算法、沙箱 rollout 与分布式训练部署。",
+  "analysis": {
+    "tech_highlights": [
+      "统一 Slime 训练管线，支持 GRPO、PPO、DAPO 等多种强化学习算法",
+      "支持 Docker 与 OpenSandbox 沙箱 rollout，适配编码智能体训练",
+      "提供 Hub 部署模式与弹性网关扩缩容，支持单向防火墙集群",
+      "内置训练与 rollout 持续性能分析、资源采样及 PyTorch/SGLang 追踪"
+    ],
+    "relevance_score": 7,
+    "reason": "项目聚焦 Agentic RL 训练基础设施，覆盖算法、沙箱执行、分布式部署与性能分析，对从事 LLM 智能体强化学习的研究者和开发者有直接帮助；但公开信息有限，成熟度与社区采用情况尚不确定。",
+    "risks": []
+  },
+  "tags": [
+    "agentic-rl",
+    "reinforcement-learning",
+    "llm-agents",
+    "grpo",
+    "distributed-training"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

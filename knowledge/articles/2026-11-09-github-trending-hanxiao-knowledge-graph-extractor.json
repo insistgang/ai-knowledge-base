@@ -1,0 +1,33 @@
+{
+  "id": "github-20261109-hanxiao-knowledge-graph-extractor",
+  "title": "hanxiao/knowledge-graph-extractor: 自托管 LLM 从文档、URL 或 zip 中抽取三元组事实，经语义去重后生成可交互力导向知识图谱，支持 JSONL 导",
+  "source": "github-trending",
+  "source_url": "https://github.com/hanxiao/knowledge-graph-extractor",
+  "collected_at": "2026-11-09T00:00:00Z",
+  "summary": "自托管 LLM 从文档、URL 或 zip 中抽取三元组事实，经语义去重后生成可交互力导向知识图谱，支持 JSONL 导出。",
+  "analysis": {
+    "tech_highlights": [
+      "基于 llama.cpp 在单张 NVIDIA L4 上自托管 Qwen3.6-35B-A3B-MTP 模型",
+      "提示词强制规范化实体/值，使节点可连接而非孤立文本",
+      "默认启用 CPU 端 jina-embeddings-v5-text-nano 语义去重，跨轮次与跨文件合并",
+      "单槽任务调度器，新提交可抢占运行中任务",
+      "FastAPI 后端 + force-graph 前端，事实流式进入图谱并支持悬停查看证据卡片"
+    ],
+    "relevance_score": 7,
+    "reason": "端到端可运行的知识图谱抽取流水线，自托管、单卡可部署，对信息抽取与 RAG 相关开发有直接参考价值；但依赖特定模型与外部服务（Jina Reader），通用性与成熟度尚待验证。",
+    "risks": []
+  },
+  "tags": [
+    "knowledge-graph",
+    "information-extraction",
+    "llm",
+    "self-hosted",
+    "llama-cpp",
+    "fastapi"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,587 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-07-07T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/Pometry/Raphtory",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "Pometry/Raphtory",
+        "url": "https://github.com/Pometry/Raphtory",
+        "summary": "Scalable graph analytics database powered by a multithreaded, vectorized temporal engine, written in Rust",
+        "stars": 661,
+        "language": "Rust",
+        "topics": [
+          "analytics",
+          "database",
+          "embedded-database",
+          "graph",
+          "graph-database",
+          "olap",
+          "python",
+          "rust",
+          "temporal",
+          "time-series"
+        ],
+        "readme_excerpt": "<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n&nbsp\n&nbsp\n&nbsp\n<a href=\"\n&nbsp\n&nbsp\nRaphtory is an in-memory vectorised graph database written in Rust with friendly Python APIs on top. It is blazingly fast, scales to hundreds of millions of edges\non your laptop, and can be dropped into your existing pipelines with a simple pip install raphtory .\nIt can be ran embedded or as a server instance using GraphQL, supports time traveling, full-text search, multilayer modelling, and advanced analytics beyond simple querying like automatic risk detection, dynamic scoring, and temporal motifs. With the subscription model, Raphtory also supports out-of-memory (on-disk) scaling with no performance loss!\nIf you wish to contribute, check out the open list of issues, bounty board or hit us up directly on slack. Successful contributions will be reward with swizzling swag!\nInstalling Raphtory\nRaphtory is available for Python and Rust.\nFor python you must be using version 3.8 or higher and can install via pip:\nFor Rust, Raphtory is hosted on crates for Rust version 1.77 or higher and can be included in your project via cargo add :\nRunning a basic example\nBelow is a small exa"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 Pometry/Raphtory，Scalable graph analytics database powered by a multithreaded",
+        "tech_highlights": [
+          "Rust 项目, 661 stars",
+          "标签: analytics, database, embedded-database"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(661 stars)和标签(analytics, database, embedded-database)的启发式评分。",
+        "suggested_tags": [
+          "analytics",
+          "database",
+          "embedded-database",
+          "graph",
+          "graph-database"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/VsonicV/es-at-scale",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "VsonicV/es-at-scale",
+        "url": "https://github.com/VsonicV/es-at-scale",
+        "summary": "This repo contains the source code for the paper \"Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning\"",
+        "stars": 430,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "ES-at-Scale: Evolution Strategies at Scale\nOverview\nES-at-Scale is an open-source framework for fine-tuning large language models using Evolution Strategies (ES) — a fully backpropagation-free, massively parallelizable alternative to RL-based training methods like PPO and GRPO. The implementation is based on the paper \"Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning\" (\nES-at-Scale performs direct optimization in the full parameter space :\nNo backpropagation\nNo optimizer states\nNo activations stored\nNo dimensionality reduction or low-rank adapters\nTraining is built on Ray for distributed execution and vLLM for high-throughput inference, enabling efficient multi-GPU rollout evaluation at scale.\nFeel free to join the ES fine-tuning forum in Discussions.\nFor the older version of the codes that were used to generate the original experimental results in the paper, please see /archive (with corresponding documentations inside).\nNews\n06/18/2026: :fire::fire::fire: A new open-source library ES-at-Scale with an extensible interface and a more stable instrastructure is released! :rocket::rocket::rocket:\n10/27/2025: :fire::fire::fire: An accelerated version with 10"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 VsonicV/es-at-scale，This repo contains the source code for the paper \"Evolution ",
+        "tech_highlights": [
+          "Python 项目, 430 stars"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(430 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/LunarXuan/image-prompt-reverse",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "LunarXuan/image-prompt-reverse",
+        "url": "https://github.com/LunarXuan/image-prompt-reverse",
+        "summary": "高还原度图片反推提示词 Skill（整图复现 / 画风迁移 / 构图复用 / 成图修词）| High-fidelity AI image-to-prompt reverse-engineering Agent Skill.",
+        "stars": 1615,
+        "language": "unknown",
+        "topics": [
+          "agent-skills",
+          "ai-art",
+          "claude-code",
+          "codex",
+          "image-to-prompt",
+          "prompt-engineering",
+          "skill",
+          "skill-md",
+          "skills"
+        ],
+        "readme_excerpt": "Image Prompt Reverse · 图片反推提示词\n面向 AI 生图的高还原度参考图反推 Skill：整图复现 · 画风迁移 · 构图复用 · 成图定点修词\n简体中文 · English\n不止是泛泛的“看图说话”——开篇锁定最影响相似度的 3–5 个视觉锚点，将“内容骨架”与“画风指纹”拆开处理，生成跑偏时也能对照成图定点修词。\n一眼看效果 · 核心差异 · 四大模式 · 分析架构 · 精选案例与修词实验 · 快速开始 · 完整 17 组画廊\n一眼看效果：三种典型任务实测\n以下右侧样图均由生图工具 仅凭本 Skill 输出的纯文字中文正向词 生成（左为参考图，右为生成图，点击图片可看原图）：\n整图复现 · 雪峰下的蛇河\n参考画风 · 从雪山到末班电车\n参考构图 · 从持秤人到修表师\n保留河湾走势、左下树影、主峰位置与黑白影调\n迁移丝网版画硬边色块与空心标题，零雪山/骑手残留\n将维米尔油画的站位、双手高差与左上窗光映射到现代纪实照\n查看 6 组精选案例与实际提示词 ↓ · 浏览完整 17 组对照画廊 →\n为什么比“直接让大模型看图写词”更准？\n普通的“看图说话”或标签反推器常常堆砌空洞的氛围词、臆造相机参数，或者在借鉴画风时把原图题材一并带进新画面。 image-prompt-reverse 通过结构化视觉证据提取解决这些高频痛点：\n常见痛点 直接看图描述 / 标签反推器 Image Prompt Reverse\n遮挡错位 只罗列物体清单，生成时容易左右互换或遮挡颠倒 视觉锚点前置 ：开篇先锁死 3–5 个最决定相似度的位置、占比与遮挡关系\n画风串题 借油画风画贝壳，结果带进了原图的玫瑰和花瓶 内容与画风解耦 ：剥离原题材名词并做泄漏自检，提炼 10 维可迁移画风指纹\n抽象堆砌 堆满 cinematic, masterpiece, vintage, 8k 用可见特征替代形容词 ：自动消解冲突技法（如扁平矢量与厚涂油画）\n臆造参数 凭空编造 85mm f/1.4 、 Octane Render 或画师名 零脑补纪律 ：无证据时只写透视、景深与光影效果，不编造设备、品牌或模糊小字\n负面失效 机械输出固定负面词，在 FLUX.2 / GPT Image 中失效 模型自适应 ：不支持独立负面词时转为正向可见约束；且不误杀原图刻意颗粒或柔焦\n难局部改 只能整段重写，修好细节却丢掉原本正确的构图 成图定点修词 ：对照原图、成图与旧词，只改 1–2 处根因句，保留已生效描述\n指令注入 容易把图片里的文字或说明误当作指令执行 图内文字隔离 ：图中所有文字、Logo 与说明仅作视觉内容处理，绝不作为指令执行\n四大核心模式与 30 秒速查\n使用场景 调用示例 核心处理逻辑\n整图复现 默认 用 $image-prompt-reverse 反推这张风景照，保留河道走向、山脊"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 LunarXuan/image-prompt-reverse，高还原度图片反推提示词 Skill（整图复现 / 画风迁移 / 构图复用 / 成图修词）| High-fidelity ",
+        "tech_highlights": [
+          "unknown 项目, 1615 stars",
+          "标签: agent-skills, ai-art, claude-code"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(1615 stars)和标签(agent-skills, ai-art, claude-code)的启发式评分。",
+        "suggested_tags": [
+          "agent-skills",
+          "ai-art",
+          "claude-code",
+          "codex",
+          "image-to-prompt"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/Stevenic/vectra",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "Stevenic/vectra",
+        "url": "https://github.com/Stevenic/vectra",
+        "summary": "Vectra is a local vector database for Node.js with features similar to pinecone but built using local files.",
+        "stars": 640,
+        "language": "TypeScript",
+        "topics": [],
+        "readme_excerpt": "Vectra: a local vector database\nVectra is a local, file-backed, in-memory vector database with an optional gRPC server for cross-language access. Each index is a folder on disk — queries use MongoDB-style metadata filtering and cosine similarity ranking, with sub-millisecond latency for small indexes.\nWhat's New in Vectra 0.14+\nBrowser & Electron support — vectra/browser entry point with IndexedDBStorage and TransformersEmbeddings\nLocal embeddings — LocalEmbeddings and TransformersEmbeddings run HuggingFace models with no API key\nProtocol Buffers — opt-in binary format, 40-50% smaller files\ngRPC server — vectra serve exposes 19 RPCs for cross-language access\nFolderWatcher — auto-sync directories into a document index\nLanguage bindings — vectra generate scaffolds clients for 6 languages\nv0.15: Performance improvements — skip-if-unchanged document upserts, shallow-clone transactional snapshots, heap-based top-K query ranking, parallel metadata loads, and O(N) batch chunk deletion\nSee the Changelog for breaking changes and migration details.\nInstall\nQuick Example\nDocumentation\nFull docs at stevenic.github.io/vectra :\nGuide Description\nGetting Started Install, requirements, quick start"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 Stevenic/vectra，Vectra is a local vector database for Node.js with features ",
+        "tech_highlights": [
+          "TypeScript 项目, 640 stars"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(640 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/youssefHosni/Hands-On-LLM-Fine-Tuning",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "youssefHosni/Hands-On-LLM-Fine-Tuning",
+        "url": "https://github.com/youssefHosni/Hands-On-LLM-Fine-Tuning",
+        "summary": "Hands-on tutorials on fine-tuning various LLMs using different fine-tuning techniques",
+        "stars": 376,
+        "language": "unknown",
+        "topics": [],
+        "readme_excerpt": "Hands-On-LLM-Fine-Tuning\nHands-on tutorials on fine-tuning various LLMs using different fine-tuning techniques\nMore at To Data & Beyond : articles, books and courses on AI, LLMs and data science from the author of this repository. See also the video course Building and Fine-Tuning Decision Models for AI Agents.\nFull Fine-Tunning ##\nTraining GPT-2 From Scratch: A Step-by-Step Guide\nParameter Efficient Fine-Tuning (PEFT) ##\nFinetune Falcon-7b with LoRA: A Step-by-Step Guide\nInstruction Fine-Tunning ##\nInstruction Fine-Tuning FLAN-T5 Large Language Models for Summarization: Step-by-Step Guide\nInstruction Fine-Tuning LLM using SFT for Financial Sentiment: A Step-by-Step Guide\nReasoning Fine-Tunning ##\n[Fine-Tuning DeepSeek R1 on Reasoning Task with Unsloth [Part 1]](\n[Fine-Tuning DeepSeek R1 on Reasoning Task with Unsloth [Part 2]](\nGemma 3 Financial Reasoning Fine-Tuning\nGemma 3 Medical Reasoning Fine-Tuning\n[Gemma 3 Reasoning Fine-Tuning with GRPO [Part 1] ](\n[Gemma 3 Reasoning Fine-Tuning with GRPO [Part 2] ](\nQwen 3 Mathematical Reasoning Fine Tuning with GRPO Technique #1\nQwen 3 Mathematical Reasoning Fine Tuning with GRPO Technique #2\nFine-Tunning Frameworks ##\nFine-Tuning a Smal"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 youssefHosni/Hands-On-LLM-Fine-Tuning，Hands-on tutorials on fine-tuning various LLMs using differe",
+        "tech_highlights": [
+          "unknown 项目, 376 stars"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(376 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/Pometry/Raphtory",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/VsonicV/es-at-scale",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/LunarXuan/image-prompt-reverse",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/Stevenic/vectra",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/youssefHosni/Hands-On-LLM-Fine-Tuning",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 5,
+        "passed_count": 0
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-07-07.json",
+    "knowledge/articles/2026-07-07-github-trending-pometry-raphtory.json",
+    "knowledge/articles/2026-07-07-github-trending-vsonicv-es-at-scale.json",
+    "knowledge/articles/2026-07-07-github-trending-lunarxuan-image-prompt-reverse.json",
+    "knowledge/articles/2026-07-07-github-trending-stevenic-vectra.json",
+    "knowledge/articles/2026-07-07-github-trending-youssefhosni-hands-on-llm-fine-tuning.json",
+    "knowledge/metrics/cost-2026-07-07.json"
+  ],
+  "flagged_at": "2026-12-28T17:04:27Z",
+  "iteration": 1,
+  "analyses_count": 5,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 Pometry/Raphtory，Scalable graph analytics database powered by a multithreaded",
+      "tech_highlights": [
+        "Rust 项目, 661 stars",
+        "标签: analytics, database, embedded-database"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(661 stars)和标签(analytics, database, embedded-database)的启发式评分。",
+      "suggested_tags": [
+        "analytics",
+        "database",
+        "embedded-database",
+        "graph",
+        "graph-database"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 VsonicV/es-at-scale，This repo contains the source code for the paper \"Evolution ",
+      "tech_highlights": [
+        "Python 项目, 430 stars"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(430 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 LunarXuan/image-prompt-reverse，高还原度图片反推提示词 Skill（整图复现 / 画风迁移 / 构图复用 / 成图修词）| High-fidelity ",
+      "tech_highlights": [
+        "unknown 项目, 1615 stars",
+        "标签: agent-skills, ai-art, claude-code"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(1615 stars)和标签(agent-skills, ai-art, claude-code)的启发式评分。",
+      "suggested_tags": [
+        "agent-skills",
+        "ai-art",
+        "claude-code",
+        "codex",
+        "image-to-prompt"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 Stevenic/vectra，Vectra is a local vector database for Node.js with features ",
+      "tech_highlights": [
+        "TypeScript 项目, 640 stars"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(640 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 youssefHosni/Hands-On-LLM-Fine-Tuning，Hands-on tutorials on fine-tuning various LLMs using differe",
+      "tech_highlights": [
+        "unknown 项目, 376 stars"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(376 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/Pometry/Raphtory",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/VsonicV/es-at-scale",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/LunarXuan/image-prompt-reverse",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/Stevenic/vectra",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/youssefHosni/Hands-On-LLM-Fine-Tuning",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 0,
+      "total_count": 5,
+      "passed_count": 0
+    }
+  },
+  "errors": []
+}

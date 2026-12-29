@@ -1,0 +1,1253 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-09-03T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/hexo-ai/sia",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "hexo-ai/sia",
+        "url": "https://github.com/hexo-ai/sia",
+        "summary": "SIA is a Self Improving AI framework to autonomously improve the performance of any AI system (Model / Agent) on a benchmark task.",
+        "stars": 2185,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "SIA (Self-Improving AI)\nOfficial implementation of SIA: Self Improving AI with Harness & Weight Updates (Hebbar et al., 2026) — a self-improving loop where a language-model agent updates both the harness and the weights of a task-specific agent. The paper reports a 56.6% gain on LawBench, 91.9% runtime reduction on GPU kernels, and 502% improvement on single-cell RNA denoising over baseline.\nSIA is a Self Improving AI framework to autonomously improve the performance of any AI system (Model / Agent) on a benchmark task.\nJust want to try it? Skip to Run SIA locally.\nIntroduction Videos\nSIA setup\nSIA Runs Visualizer\nArchitecture\nControl flow between Meta, Target, and Feedback agents over successive generations.\nSIA operates by coordinating three main types of AI agents that work together to continuously improve task performance:\nGlossary\n1. Meta-Agent : Reads the task description and generates an initial Target Agent tailored to the task.\n2. Target / Task Specific Agent : Attempts to complete the task and records its actions and results.\n3. Feedback/Improvement Agent : Reviews the Target Agent's performance logs, identifies improvements, and updates the Target Agent accordingly.\nThis"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 hexo-ai/sia，SIA is a Self Improving AI framework to autonomously improve",
+        "tech_highlights": [
+          "Python 项目, 2185 stars"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(2185 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/opgginc/laravel-mcp-server",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "opgginc/laravel-mcp-server",
+        "url": "https://github.com/opgginc/laravel-mcp-server",
+        "summary": "A Laravel package for implementing secure Model Context Protocol servers using Streamable HTTP and SSE transport, providing real-time communication and a scalable tool system for enterprise environments.",
+        "stars": 331,
+        "language": "PHP",
+        "topics": [
+          "ai",
+          "laravel",
+          "laravel-package",
+          "llm",
+          "mcp",
+          "php",
+          "sse"
+        ],
+        "readme_excerpt": "Laravel MCP Server by OP.GG\nBuild a route-first MCP server in Laravel and Lumen\nEnglish\nPortuguês do Brasil\n한국어\nРусский\n简体中文\n繁體中文\nPolski\nEspañol\nBreaking Changes 2.0.0\nEndpoint setup moved from config-driven registration to route-driven registration.\nStreamable HTTP is the only supported transport.\nServer metadata mutators are consolidated into setServerInfo(...) .\nLegacy tool transport methods were removed from runtime ( messageType() , ProcessMessageType::SSE ).\nFull migration guide: docs/migrations/v2.0.0-migration.md\nOverview\nLaravel MCP Server provides route-based MCP endpoint registration for Laravel and Lumen.\nKey points:\nStreamable HTTP transport\nRoute-first configuration ( Route::mcp(...) / McpRoute::register(...) )\nTool, resource, resource template, and prompt registration per endpoint\nRoute cache compatible endpoint metadata\nRequirements\nPHP >= 8.2\nLaravel (Illuminate) >= 9.x\nLumen >= 9.x (optional)\nQuick Start\n1) Install\n2) Register an endpoint (Laravel)\nIf you need compatibility with clients that do not support 2025-11-25 , set:\n3) Verify\nQuick JSON-RPC check:\nDynamic Tool Filtering by Query String\nIf one endpoint needs to expose different tool sets based on the incomi"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 opgginc/laravel-mcp-server，A Laravel package for implementing secure Model Context Prot",
+        "tech_highlights": [
+          "PHP 项目, 331 stars",
+          "标签: ai, laravel, laravel-package"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(331 stars)和标签(ai, laravel, laravel-package)的启发式评分。",
+        "suggested_tags": [
+          "ai",
+          "laravel",
+          "laravel-package",
+          "llm",
+          "mcp"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/mutonby/openshorts",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "mutonby/openshorts",
+        "url": "https://github.com/mutonby/openshorts",
+        "summary": "Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU speed from $12/mo. MCP server and API for AI agents.",
+        "stars": 10929,
+        "language": "Python",
+        "topics": [
+          "agent-skills",
+          "ai-clip-generator",
+          "ai-clipping",
+          "ai-video-editor",
+          "auto-reframe",
+          "clip-generator",
+          "mcp-server",
+          "open-source",
+          "opus-clip-alternative",
+          "podcast-clips",
+          "reels",
+          "self-hosted",
+          "shorts",
+          "tiktok",
+          "ugc-platform",
+          "video-clipping",
+          "video-editing",
+          "video-generation",
+          "video-to-shorts",
+          "youtube-shorts"
+        ],
+        "readme_excerpt": "OpenShorts.app\nThe open-source OpusClip alternative. Turn long videos into viral 9:16 Shorts, TikToks and Reels. Self-host free (MIT) or use the hosted cloud.\nOpenShorts OpusClip Vizard Klap\nOpen source Yes (MIT) No No No\nSelf-hostable Yes (Docker) No No No\nFree without watermark Yes, self-hosted No No No\nAPI + MCP server Yes API API API\nOpen source AI video platform with 3 tools in one: Clip Generator , AI Shorts (UGC videos with AI actors) , and YouTube Studio .\nReal OpenShorts output, not a mock-up. Source: Turn the Tables with Dan and Shoshana Jordan, Heritage of Faith, licensed CC BY.\nTwo people on camera? OpenShorts stacks them instead of shrinking the wide shot, puts the captions on the seam where they cover nobody, and switches back to a face-tracked crop when the cut goes to one person. The AI picks the layout per video; nothing to configure.\nCloud version: don't want to run it yourself? OpenShorts Cloud is the same software on a GPU. Free plan: your first video is clipped whole up to 60 minutes, then 20 minutes a month, with a watermark and no credit card. Paid plans from $12/mo remove the watermark and add auto-posting and Autopilot (below).\nTwo ways to run it, same soft"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 mutonby/openshorts，Open source AI clip generator: turns long videos into viral ",
+        "tech_highlights": [
+          "Python 项目, 10929 stars",
+          "标签: agent-skills, ai-clip-generator, ai-clipping"
+        ],
+        "relevance_score": 7,
+        "reason": "基于热度(10929 stars)和标签(agent-skills, ai-clip-generator, ai-clipping)的启发式评分。",
+        "suggested_tags": [
+          "agent-skills",
+          "ai-clip-generator",
+          "ai-clipping",
+          "ai-video-editor",
+          "auto-reframe"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/dynamiq-ai/dynamiq",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "dynamiq-ai/dynamiq",
+        "url": "https://github.com/dynamiq-ai/dynamiq",
+        "summary": "Dynamiq is an orchestration framework for agentic AI and LLM applications",
+        "stars": 1074,
+        "language": "Python",
+        "topics": [
+          "agents",
+          "ai",
+          "generative-ai",
+          "gpt",
+          "llm",
+          "llmops",
+          "rag"
+        ],
+        "readme_excerpt": "Dynamiq is an orchestration framework for agentic AI and LLM applications\n<a href=\"\nWelcome to Dynamiq! 🤖\nDynamiq is your all-in-one Gen AI framework, designed to streamline the development of AI-powered applications. Dynamiq specializes in orchestrating retrieval-augmented generation (RAG) and large language model (LLM) agents.\nGetting Started\nReady to dive in? Here's how you can get started with Dynamiq:\nInstallation\nFirst, let's get Dynamiq installed. You'll need Python 3.11 to 3.14, so make sure that's set up on your machine. Then run:\nThis installs agents, workflows, every LLM provider, the built-in tools and memory, and reading of PDF, Word, PowerPoint and Excel files. Integrations that need a larger SDK come as extras. Using one without its extra raises an error that names the missing package:\nExtra For\nvectorstores Chroma, Elasticsearch, Milvus, OpenSearch, pgvector, Pinecone, Qdrant, Turbopuffer and Weaviate writers, retrievers and memory backends\nfiles HTML and Markdown transformers, Markdown to PDF, PDF page images, the HTML header splitter and the Unstructured converter, plus pdfplumber in the Python tools\ndata matplotlib and seaborn for charts in the Python tools\nsql M"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 dynamiq-ai/dynamiq，Dynamiq is an orchestration framework for agentic AI and LLM",
+        "tech_highlights": [
+          "Python 项目, 1074 stars",
+          "标签: agents, ai, generative-ai"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(1074 stars)和标签(agents, ai, generative-ai)的启发式评分。",
+        "suggested_tags": [
+          "agents",
+          "ai",
+          "generative-ai",
+          "gpt",
+          "llm"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/caramaschiHG/awesome-ai-agents-2026",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "caramaschiHG/awesome-ai-agents-2026",
+        "url": "https://github.com/caramaschiHG/awesome-ai-agents-2026",
+        "summary": "🤖 The most comprehensive list of AI agents, frameworks & tools in 2026. 300+ resources · 20+ categories · Updated monthly.",
+        "stars": 2123,
+        "language": "unknown",
+        "topics": [
+          "2026",
+          "ai-agents",
+          "artificial-intelligence",
+          "awesome-list",
+          "chatgpt",
+          "langchain",
+          "llm",
+          "machine-learning"
+        ],
+        "readme_excerpt": "The most comprehensive list of AI agents, frameworks, and tools in 2026.\n340+ resources across 20+ categories. Updated monthly.\nCoding · Frameworks · Browser · Voice · Creative · Workflow · CRM · Research · Self-Hosted · Protocols\n340+ tools. 20+ categories. Updated monthly. Star to stay updated. Contributions welcome!\nContents\nGNAP — Git-Native Agent Protocol: coordinate AI agent teams with 4 JSON files in a git repo. No server, no database. Any agent that can git push can participate. MIT licensed.\nCoding Agents — IDE, Terminal, Autonomous, Code Review, App Builders\nAgent Frameworks — General, Multi-Agent, Lightweight\nBrowser and Desktop Agents — Consumer, Infrastructure\nVoice Agents — Platforms, Open-Source\nCreative AI — Image, Video, Music, 3D\nTask and Workflow Agents — Automation, No-Code Builders\nCustomer Support and CRM Agents\nData and Research Agents — Deep Research, Data Analysis, RAG\nLocal and Self-Hosted AI — LLM Runners, Self-Hosted UIs\nMulti-Agent Platforms\nProtocols and Standards\nObservability and Evaluation\nOpen-Source Models for Agents\nAI Safety and Guardrails\nAI Governance and Compliance ⭐ NEW\nCybersecurity Agents\nHealthcare and Therapy Agents\nLearning Resources\nNe"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 caramaschiHG/awesome-ai-agents-2026，🤖 The most comprehensive list of AI agents, frameworks & too",
+        "tech_highlights": [
+          "unknown 项目, 2123 stars",
+          "标签: 2026, ai-agents, artificial-intelligence"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(2123 stars)和标签(2026, ai-agents, artificial-intelligence)的启发式评分。",
+        "suggested_tags": [
+          "2026",
+          "ai-agents",
+          "artificial-intelligence",
+          "awesome-list",
+          "chatgpt"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "source": "github",
+      "source_index": 5,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/yxf203/Awesome-Efficient-Agents",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "yxf203/Awesome-Efficient-Agents",
+        "url": "https://github.com/yxf203/Awesome-Efficient-Agents",
+        "summary": "Survey and paper list on efficiency-guided LLM agents (memory, tool use, planning).",
+        "stars": 326,
+        "language": "unknown",
+        "topics": [
+          "agent-memory",
+          "awesome",
+          "efficiency",
+          "planning",
+          "survey",
+          "tool-learning"
+        ],
+        "readme_excerpt": "Awesome Efficient Agents: A Survey of Memory, Tool Use, and Planning\n🤝 Contributions welcome! This repository is actively maintained and continuously updated. Feel free to open an issue or submit a pull request to add papers, fix links, or improve categorization.\n⚡Introduction\nRecent years have seen growing interest in extending large language models into agentic systems. While agent capabilities have advanced rapidly, efficiency has received comparatively less attention despite being crucial for real-world deployment. This repository studies efficiency-guided agent design from three core components: memory, tool use, and planning.\nWe provide a curated paper list to help readers quickly locate representative work, along with lightweight notes on how each topic connects to efficiency.\nEfficient Memory. We organize memory-related papers into three processes: construction, management, and access.\nEfficient Tool Use. We group papers into tool selection, tool calling, and tool-integrated reasoning.\nEfficient Planning. We collect work on planning that improves overall agent efficiency by reducing unnecessary actions and shortening trajectories.\n🧾Paper List\n📂 Table of Contents (click to e"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 yxf203/Awesome-Efficient-Agents，Survey and paper list on efficiency-guided LLM agents (memor",
+        "tech_highlights": [
+          "unknown 项目, 326 stars",
+          "标签: agent-memory, awesome, efficiency"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(326 stars)和标签(agent-memory, awesome, efficiency)的启发式评分。",
+        "suggested_tags": [
+          "agent-memory",
+          "awesome",
+          "efficiency",
+          "planning",
+          "survey"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 7,
+      "source": "github",
+      "source_index": 6,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/wonderwhy-er/DesktopCommanderMCP",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "wonderwhy-er/DesktopCommanderMCP",
+        "url": "https://github.com/wonderwhy-er/DesktopCommanderMCP",
+        "summary": "This is MCP server for Claude that gives it terminal control, file system search and diff file editing capabilities",
+        "stars": 10713,
+        "language": "JavaScript",
+        "topics": [
+          "agent",
+          "ai",
+          "code-analysis",
+          "code-generation",
+          "gemini-cli-extension",
+          "mcp",
+          "terminal-ai",
+          "terminal-automation",
+          "vibe-coding"
+        ],
+        "readme_excerpt": "Desktop Commander MCP\nSearch, update, manage files and run terminal commands with AI\nWork with code and text, run processes, and automate tasks, going far beyond other AI editors - while using host client subscriptions instead of API token costs.\n<a href=\"\nTable of Contents\nFeatures\nHow to install\nGetting Started\nUsage\nFile Preview UI & Markdown Editor\nHandling Long-Running Commands\nWork in Progress and TODOs\nSponsors and Supporters\nWebsite\nMedia\nTestimonials\nFrequently Asked Questions\nContributing\nLicense\nAll of your AI development tools in one place.\nDesktop Commander puts all dev tools in one chat.\nExecute long-running terminal commands on your computer and manage processes through Model Context Protocol (MCP). Built on top of MCP Filesystem Server to provide additional search and replace file editing capabilities.\nFeatures\nRemote AI Control - Use Desktop Commander from ChatGPT, Claude web, and other AI services via Remote MCP\nFile Preview UI - Visual file previews in Claude Desktop with rendered markdown, inline images, expandable content, built-in markdown editor, and quick \"Open in folder\" access\nEnhanced terminal commands with interactive process control\nExecute code in memo"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 wonderwhy-er/DesktopCommanderMCP，This is MCP server for Claude that gives it terminal control",
+        "tech_highlights": [
+          "JavaScript 项目, 10713 stars",
+          "标签: agent, ai, code-analysis"
+        ],
+        "relevance_score": 7,
+        "reason": "基于热度(10713 stars)和标签(agent, ai, code-analysis)的启发式评分。",
+        "suggested_tags": [
+          "agent",
+          "ai",
+          "code-analysis",
+          "code-generation",
+          "gemini-cli-extension"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "source": "github",
+      "source_index": 7,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/derisk-ai/OpenDerisk",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "derisk-ai/OpenDerisk",
+        "url": "https://github.com/derisk-ai/OpenDerisk",
+        "summary": "AI-Native Risk Intelligence Systems, OpenDeRisk——Your application system risk intelligent manager provides 7* 24-hour comprehensive and in-depth protection.",
+        "stars": 987,
+        "language": "Python",
+        "topics": [
+          "agent",
+          "ai-sre",
+          "aigc",
+          "devops",
+          "mcp",
+          "multi-agent-systems",
+          "multi-agents-orchestration",
+          "rag",
+          "risk",
+          "rl",
+          "sre"
+        ],
+        "readme_excerpt": "OpenDeRisk\nOpenDeRisk is an AI-Native Risk Intelligence System designed as your application system's intelligent manager, providing 7×24 hour comprehensive and in-depth protection.\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\nEnglish 简体中文 日本語 Video Tutorial\nFeatures\n1. DeepResearch RCA: Quickly locate root causes through in-depth analysis of logs, traces, and code.\n2. Visualized Evidence Chain: Fully visualize diagnostic processes and evidence chains for clear, accurate judgment.\n3. Multi-Agent Collaboration: SRE-Agent, Code-Agent, ReportAgent, Vis-Agent, and Data-Agent working in coordination.\n4. Open-Source Architecture: Built with a completely open architecture, enabling framework and code reuse in open-source projects.\nArchitecture\nIntroduction\nThe system employs a multi-agent architecture. Currently, the code primarily implements the highlighted components. Alert awareness is based on Microsoft's open-source OpenRCA dataset. The decompressed dataset is approximately 26GB. On this dataset, we achieve root cause analysis through multi-agent collaboration, with Code-Agent dynamically writing code for final analysis.\nTechnical Implementation\nData Layer: Pu"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 derisk-ai/OpenDerisk，AI-Native Risk Intelligence Systems, OpenDeRisk——Your applic",
+        "tech_highlights": [
+          "Python 项目, 987 stars",
+          "标签: agent, ai-sre, aigc"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(987 stars)和标签(agent, ai-sre, aigc)的启发式评分。",
+        "suggested_tags": [
+          "agent",
+          "ai-sre",
+          "aigc",
+          "devops",
+          "mcp"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "source": "github",
+      "source_index": 8,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/0sec-labs/0security",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "0sec-labs/0security",
+        "url": "https://github.com/0sec-labs/0security",
+        "summary": "The open-source framework to test, improve and secure code, AI applications and agents.",
+        "stars": 2058,
+        "language": "TypeScript",
+        "topics": [
+          "agent-security",
+          "ai-agents",
+          "ai-security",
+          "ai-testing",
+          "application-security",
+          "binary-analysis",
+          "code-review",
+          "developer-tools",
+          "llm-evaluation",
+          "llm-security",
+          "llm-testing",
+          "mcp",
+          "penetration-testing",
+          "prompt-injection",
+          "prompt-optimization",
+          "regression-testing",
+          "sbom",
+          "security-research",
+          "vulnerability-detection",
+          "vulnerability-scanner"
+        ],
+        "readme_excerpt": "<a href=\"\nBuild better AI agents and ship safer code\nBy the Swiss Applied AI &amp; Cybersecurity Research Lab\nBacked by\nOpen-source testing, prompt optimization and security for code, AI applications and agents. Give developers and coding agents a way to verify changes before they merge.\nChoose a workspace\nRun 0security and use the switcher at the top left. Each workspace opens its own tools and reports.\nWorkspace What you can test\nCode Security Review code changes from developers and coding agents. Inspect evidence, propose fixes on a branch and run your project’s tests.\nAI Testing Compare prompts and models on the same cases. See which answers got worse, track cost and latency when available, and generate prompt variants with your model.\nAI Security Red team a model, app or agent. Inspect model files before loading them and review agent permissions.\nQuick start\nThe installer needs Node.js 24 or newer. It installs the 0security npm package (verified against the release checksums) with its short alias 0 , plus the foxguard scanner. Windows, npm, Docker and source installs\nAuto-improve a prompt · Test AI behavior without an API key · Compare prompts in the console\nUse the CLI\nWithou"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 0sec-labs/0security，The open-source framework to test, improve and secure code, ",
+        "tech_highlights": [
+          "TypeScript 项目, 2058 stars",
+          "标签: agent-security, ai-agents, ai-security"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(2058 stars)和标签(agent-security, ai-agents, ai-security)的启发式评分。",
+        "suggested_tags": [
+          "agent-security",
+          "ai-agents",
+          "ai-security",
+          "ai-testing",
+          "application-security"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "source": "github",
+      "source_index": 9,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/microsoft/rag-experiment-accelerator",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "microsoft/rag-experiment-accelerator",
+        "url": "https://github.com/microsoft/rag-experiment-accelerator",
+        "summary": "The RAG Experiment Accelerator is a versatile tool designed to expedite and facilitate the process of conducting experiments and evaluations using Azure Cognitive Search and RAG pattern. ",
+        "stars": 322,
+        "language": "Python",
+        "topics": [
+          "acs",
+          "azure",
+          "chunking",
+          "dense",
+          "embedding",
+          "evaluation",
+          "experiment",
+          "genai",
+          "indexing",
+          "information-retrieval",
+          "llm",
+          "openai",
+          "rag",
+          "sparse",
+          "vectors"
+        ],
+        "readme_excerpt": "RAG Experiment Accelerator\nOverview\nThe RAG Experiment Accelerator is a versatile tool that helps you conduct experiments and evaluations using Azure AI Search and RAG pattern. This document provides a comprehensive guide that covers everything you need to know about this tool, such as its purpose, features, installation, usage, and more.\nPurpose\nThe main goal of the RAG Experiment Accelerator is to make it easier and faster to run experiments and evaluations of search queries and quality of response from OpenAI. This tool is useful for researchers, data scientists, and developers who want to:\nTest the performance of different Search and OpenAI related hyperparameters.\nCompare the effectiveness of various search strategies.\nFine-tune and optimize parameters.\nFind the best combination of hyperparameters.\nGenerate detailed reports and visualizations from experiment results.\nLatest changes\n18 March 2024: Content sampling has been added. This functionality will allow the dataset to be sampled by a specified percentage. The data is clustered by content and then the sample percentage is taken across each cluster to attempt even distribution of the sampled data.\nThis is done to ensure rep"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 microsoft/rag-experiment-accelerator，The RAG Experiment Accelerator is a versatile tool designed ",
+        "tech_highlights": [
+          "Python 项目, 322 stars",
+          "标签: acs, azure, chunking"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(322 stars)和标签(acs, azure, chunking)的启发式评分。",
+        "suggested_tags": [
+          "acs",
+          "azure",
+          "chunking",
+          "dense",
+          "embedding"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/hexo-ai/sia",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/opgginc/laravel-mcp-server",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/mutonby/openshorts",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/dynamiq-ai/dynamiq",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/caramaschiHG/awesome-ai-agents-2026",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/yxf203/Awesome-Efficient-Agents",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/wonderwhy-er/DesktopCommanderMCP",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/derisk-ai/OpenDerisk",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/0sec-labs/0security",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/microsoft/rag-experiment-accelerator",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 10,
+        "passed_count": 0
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-09-03.json",
+    "knowledge/articles/2026-09-03-github-trending-hexo-ai-sia.json",
+    "knowledge/articles/2026-09-03-github-trending-opgginc-laravel-mcp-server.json",
+    "knowledge/articles/2026-09-03-github-trending-mutonby-openshorts.json",
+    "knowledge/articles/2026-09-03-github-trending-dynamiq-ai-dynamiq.json",
+    "knowledge/articles/2026-09-03-github-trending-caramaschihg-awesome-ai-agents-2026.json",
+    "knowledge/articles/2026-09-03-github-trending-yxf203-awesome-efficient-agents.json",
+    "knowledge/articles/2026-09-03-github-trending-wonderwhy-er-desktopcommandermcp.json",
+    "knowledge/articles/2026-09-03-github-trending-derisk-ai-openderisk.json",
+    "knowledge/articles/2026-09-03-github-trending-0sec-labs-0security.json",
+    "knowledge/articles/2026-09-03-github-trending-microsoft-rag-experiment-accelerator.json",
+    "knowledge/metrics/cost-2026-09-03.json"
+  ],
+  "flagged_at": "2026-12-28T18:41:58Z",
+  "iteration": 1,
+  "analyses_count": 10,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 hexo-ai/sia，SIA is a Self Improving AI framework to autonomously improve",
+      "tech_highlights": [
+        "Python 项目, 2185 stars"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(2185 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 opgginc/laravel-mcp-server，A Laravel package for implementing secure Model Context Prot",
+      "tech_highlights": [
+        "PHP 项目, 331 stars",
+        "标签: ai, laravel, laravel-package"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(331 stars)和标签(ai, laravel, laravel-package)的启发式评分。",
+      "suggested_tags": [
+        "ai",
+        "laravel",
+        "laravel-package",
+        "llm",
+        "mcp"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 mutonby/openshorts，Open source AI clip generator: turns long videos into viral ",
+      "tech_highlights": [
+        "Python 项目, 10929 stars",
+        "标签: agent-skills, ai-clip-generator, ai-clipping"
+      ],
+      "relevance_score": 7,
+      "reason": "基于热度(10929 stars)和标签(agent-skills, ai-clip-generator, ai-clipping)的启发式评分。",
+      "suggested_tags": [
+        "agent-skills",
+        "ai-clip-generator",
+        "ai-clipping",
+        "ai-video-editor",
+        "auto-reframe"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 dynamiq-ai/dynamiq，Dynamiq is an orchestration framework for agentic AI and LLM",
+      "tech_highlights": [
+        "Python 项目, 1074 stars",
+        "标签: agents, ai, generative-ai"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(1074 stars)和标签(agents, ai, generative-ai)的启发式评分。",
+      "suggested_tags": [
+        "agents",
+        "ai",
+        "generative-ai",
+        "gpt",
+        "llm"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 caramaschiHG/awesome-ai-agents-2026，🤖 The most comprehensive list of AI agents, frameworks & too",
+      "tech_highlights": [
+        "unknown 项目, 2123 stars",
+        "标签: 2026, ai-agents, artificial-intelligence"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(2123 stars)和标签(2026, ai-agents, artificial-intelligence)的启发式评分。",
+      "suggested_tags": [
+        "2026",
+        "ai-agents",
+        "artificial-intelligence",
+        "awesome-list",
+        "chatgpt"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 yxf203/Awesome-Efficient-Agents，Survey and paper list on efficiency-guided LLM agents (memor",
+      "tech_highlights": [
+        "unknown 项目, 326 stars",
+        "标签: agent-memory, awesome, efficiency"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(326 stars)和标签(agent-memory, awesome, efficiency)的启发式评分。",
+      "suggested_tags": [
+        "agent-memory",
+        "awesome",
+        "efficiency",
+        "planning",
+        "survey"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 wonderwhy-er/DesktopCommanderMCP，This is MCP server for Claude that gives it terminal control",
+      "tech_highlights": [
+        "JavaScript 项目, 10713 stars",
+        "标签: agent, ai, code-analysis"
+      ],
+      "relevance_score": 7,
+      "reason": "基于热度(10713 stars)和标签(agent, ai, code-analysis)的启发式评分。",
+      "suggested_tags": [
+        "agent",
+        "ai",
+        "code-analysis",
+        "code-generation",
+        "gemini-cli-extension"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 derisk-ai/OpenDerisk，AI-Native Risk Intelligence Systems, OpenDeRisk——Your applic",
+      "tech_highlights": [
+        "Python 项目, 987 stars",
+        "标签: agent, ai-sre, aigc"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(987 stars)和标签(agent, ai-sre, aigc)的启发式评分。",
+      "suggested_tags": [
+        "agent",
+        "ai-sre",
+        "aigc",
+        "devops",
+        "mcp"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 0sec-labs/0security，The open-source framework to test, improve and secure code, ",
+      "tech_highlights": [
+        "TypeScript 项目, 2058 stars",
+        "标签: agent-security, ai-agents, ai-security"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(2058 stars)和标签(agent-security, ai-agents, ai-security)的启发式评分。",
+      "suggested_tags": [
+        "agent-security",
+        "ai-agents",
+        "ai-security",
+        "ai-testing",
+        "application-security"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 microsoft/rag-experiment-accelerator，The RAG Experiment Accelerator is a versatile tool designed ",
+      "tech_highlights": [
+        "Python 项目, 322 stars",
+        "标签: acs, azure, chunking"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(322 stars)和标签(acs, azure, chunking)的启发式评分。",
+      "suggested_tags": [
+        "acs",
+        "azure",
+        "chunking",
+        "dense",
+        "embedding"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/hexo-ai/sia",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/opgginc/laravel-mcp-server",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/mutonby/openshorts",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/dynamiq-ai/dynamiq",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/caramaschiHG/awesome-ai-agents-2026",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/yxf203/Awesome-Efficient-Agents",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/wonderwhy-er/DesktopCommanderMCP",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/derisk-ai/OpenDerisk",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/0sec-labs/0security",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/microsoft/rag-experiment-accelerator",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 0,
+      "total_count": 10,
+      "passed_count": 0
+    }
+  },
+  "errors": []
+}

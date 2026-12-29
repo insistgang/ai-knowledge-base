@@ -1,0 +1,523 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-09-19T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": 6.6,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/machina-exm/film-studio-skills",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 6,
+        "relevance": 7,
+        "originality": 7,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "“$2M AI video productions”为营销性表述，证据未提供可核实依据。"
+        },
+        {
+          "field": "technical_depth",
+          "note": "缺少 skills 内部实现、关卡机制与效果数据的具体说明。"
+        },
+        {
+          "field": "formatting",
+          "note": "tags 为空，受众标注为 creator 但证据未明确支持。"
+        }
+      ],
+      "overall_comment": "清晰描述了 7 个 agent skills 的视频制作流水线与一致性约束思路，有特色；但语言未知、缺少实现细节与效果数据。",
+      "raw": {
+        "name": "machina-exm/film-studio-skills",
+        "url": "https://github.com/machina-exm/film-studio-skills",
+        "summary": "7 installable agent skills that run the pipeline behind $2M AI video productions — script to locked, generation-ready shot prompts. Claude Code · Codex · Hermes · OpenCode",
+        "stars": 211,
+        "language": "unknown",
+        "topics": [
+          "agent-skills",
+          "ai-video",
+          "claude-code",
+          "higgsfield",
+          "seedance"
+        ],
+        "readme_excerpt": "Film Studio Skills\nThe working pipeline behind multi-million dollar AI film production, condensed into 7 installable skills.\nA video model has no memory between generations. Left undescribed, a character's face, jacket and age drift between neighbouring shots — invisible on a 10-second clip, fatal across 90 minutes. Real AI film productions solve this with discipline, not luck: locked references, asset passports copied verbatim into every prompt, written gates in front of generation, and a file system that does the remembering.\nThese 7 skills turn that discipline into tools your agent runs. Together they take a script (or a one-paragraph idea) to generation-ready shot prompts, with every consistency gate enforced along the way.\nInstall\nCopy the seven folders from skills/ into your harness's skills directory, or install from this repo:\nHarness Install\nClaude Code npx skills add — or copy the folders into /.claude/skills/ (user) or .claude/skills/ (project)\nCodex npx skills add and select all seven\nHermes hermes skills tap add , or the one-paste installer with this repo's URL\nOpenCode npx skills add and select all seven\nVerify after installing — installers can fail silently. List you"
+      },
+      "analysis": {
+        "summary": "提供 7 个可安装的 agent skills，将 AI 视频制作流程从剧本推进到可直接生成的镜头提示词，强调角色与资产一致性。",
+        "tech_highlights": [
+          "以 7 个可安装 skills 封装从剧本到镜头提示词的制作流水线",
+          "通过锁定参考、资产护照逐字复制和生成前书面关卡来约束跨镜头一致性",
+          "用文件系统保存记忆，弥补视频模型在多次生成之间没有记忆的问题",
+          "声明支持 Claude Code、Codex、Hermes、OpenCode 等 agent 运行环境"
+        ],
+        "relevance_score": 6,
+        "reason": "项目聚焦 AI 视频制作中的一致性与流程编排，对使用 agent 做视频生成的工作流有参考价值；但仓库语言未知、缺少可核实的实现细节与效果数据，短期直接帮助有限。",
+        "suggested_tags": [
+          "agent-skills",
+          "ai-video",
+          "prompt-engineering",
+          "workflow-automation",
+          "claude-code"
+        ],
+        "audience": [
+          "developer",
+          "creator"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": 5.8,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/jiegzhan/multi-class-text-classification-cnn",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 4,
+        "originality": 3,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "relevance",
+          "note": "传统 CNN 文本分类，与 AI/LLM/Agent 主题关联有限。"
+        },
+        {
+          "field": "technical_depth",
+          "note": "未提供模型结构、超参数或准确率等具体细节。"
+        }
+      ],
+      "overall_comment": "准确概括了 CNN+词嵌入的多类文本分类示例及训练/预测流程；方法常规、与 LLM/Agent 关联弱，属教学型项目。",
+      "raw": {
+        "name": "jiegzhan/multi-class-text-classification-cnn",
+        "url": "https://github.com/jiegzhan/multi-class-text-classification-cnn",
+        "summary": "Classify Kaggle Consumer Finance Complaints into 11 classes. Build the model with CNN (Convolutional Neural Network) and Word Embeddings on Tensorflow.",
+        "stars": 423,
+        "language": "Python",
+        "topics": [
+          "cnn",
+          "convolutional-neural-networks",
+          "embeddings",
+          "keras",
+          "multi",
+          "sentence-classification",
+          "tensorflow",
+          "text-classification"
+        ],
+        "readme_excerpt": "Project: Classify Kaggle Consumer Finance Complaints\nHighlights:\nThis is a multi-class text classification (sentence classification) problem.\nThe purpose of this project is to classify Kaggle Consumer Finance Complaints into 11 classes .\nThe model was built with Convolutional Neural Network (CNN) and Word Embeddings on TensorFlow 2 / Keras .\nData: Kaggle Consumer Finance Complaints\nInput: consumer complaint narrative\nExample: \"someone in north Carolina has stolen my identity information and has purchased items including XXXX cell phones thru XXXX on XXXX/XXXX/2015. A police report was filed as soon as I found out about it on XXXX/XXXX/2015. A investigation from XXXX is under way thru there fraud department and our local police department.\\n\"\nOutput: product\nExample: Credit reporting\nSetup:\nTrain:\nCommand: python3 train.py\nExample: python3 train.py ./data/consumer complaints.csv.zip ./parameters.json\nA directory ( trained model / ) will be created during training:\nbest model.keras — model with best validation accuracy\ntrain config.json — training metadata, label mapping, and vocabulary\nPredict:\nProvide the model directory (created when running train.py ) and new data to predict.py ."
+      },
+      "analysis": {
+        "summary": "基于 TensorFlow 2/Keras 的 CNN 与词嵌入多类文本分类示例，将 Kaggle 消费者金融投诉分为 11 类，含训练与预测脚本。",
+        "tech_highlights": [
+          "使用 CNN + Word Embeddings 进行多类句子分类",
+          "基于 TensorFlow 2 / Keras 实现，提供 train.py 与 predict.py 流程",
+          "训练时保存最佳模型、训练配置、标签映射与词表"
+        ],
+        "relevance_score": 5,
+        "reason": "项目是结构清晰的教学型文本分类示例，适合入门参考；但方法较常规、数据集固定，对开发或研究的直接帮助有限。",
+        "suggested_tags": [
+          "text-classification",
+          "cnn",
+          "tensorflow",
+          "keras",
+          "word-embeddings"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.65,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/OS-Copilot/OS-Omni",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "“NeurIPS 2026”仅见于来源摘要，证据未进一步佐证，建议标注为来源声明。"
+            },
+            {
+              "field": "formatting",
+              "note": "tags 为空，未体现建议标签。"
+            }
+          ],
+          "overall_comment": "准确概括了跨平台 GUI 智能体基准与运行时栈，技术要点有 README 支撑；但任务质量与运行时成熟度缺乏证据，需核实。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 6.6,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/machina-exm/film-studio-skills",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 7,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "“$2M AI video productions”为营销性表述，证据未提供可核实依据。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "缺少 skills 内部实现、关卡机制与效果数据的具体说明。"
+            },
+            {
+              "field": "formatting",
+              "note": "tags 为空，受众标注为 creator 但证据未明确支持。"
+            }
+          ],
+          "overall_comment": "清晰描述了 7 个 agent skills 的视频制作流水线与一致性约束思路，有特色；但语言未知、缺少实现细节与效果数据。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 5.8,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/jiegzhan/multi-class-text-classification-cnn",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 4,
+            "originality": 3,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "relevance",
+              "note": "传统 CNN 文本分类，与 AI/LLM/Agent 主题关联有限。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "未提供模型结构、超参数或准确率等具体细节。"
+            }
+          ],
+          "overall_comment": "准确概括了 CNN+词嵌入的多类文本分类示例及训练/预测流程；方法常规、与 LLM/Agent 关联弱，属教学型项目。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 7.65,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/e2b-dev/E2B",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "未说明沙箱隔离机制、资源限制或性能指标。"
+            },
+            {
+              "field": "summary",
+              "note": "“enterprise-grade”为来源宣传语，证据未提供企业级特性细节。"
+            }
+          ],
+          "overall_comment": "准确概括了 E2B 的云沙箱、双 SDK、代码解释器与桌面控制能力，对 Agent 开发者价值高；自托管门槛与外部 API 依赖需注意。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.8,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/QwenLM/RecreationWorld",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 8,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "未提供评测结果、平台列表细节或开源许可信息。"
+            },
+            {
+              "field": "formatting",
+              "note": "tags 为空，未体现建议标签。"
+            }
+          ],
+          "overall_comment": "准确概括了以运行中参考应用为可执行预言机的混合计算机使用智能体框架与 RecreationBench；探索—实现—验证循环有特色，但缺少性能数据与许可信息。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 5,
+        "total_count": 5,
+        "passed_count": 3
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-09-19.json",
+    "knowledge/articles/2026-09-19-github-trending-os-copilot-os-omni.json",
+    "knowledge/articles/2026-09-19-github-trending-e2b-dev-e2b.json",
+    "knowledge/articles/2026-09-19-github-trending-qwenlm-recreationworld.json",
+    "knowledge/metrics/cost-2026-09-19.json"
+  ],
+  "flagged_at": "2026-12-29T01:02:45Z",
+  "iteration": 1,
+  "analyses_count": 2,
+  "analyses": [
+    {
+      "summary": "提供 7 个可安装的 agent skills，将 AI 视频制作流程从剧本推进到可直接生成的镜头提示词，强调角色与资产一致性。",
+      "tech_highlights": [
+        "以 7 个可安装 skills 封装从剧本到镜头提示词的制作流水线",
+        "通过锁定参考、资产护照逐字复制和生成前书面关卡来约束跨镜头一致性",
+        "用文件系统保存记忆，弥补视频模型在多次生成之间没有记忆的问题",
+        "声明支持 Claude Code、Codex、Hermes、OpenCode 等 agent 运行环境"
+      ],
+      "relevance_score": 6,
+      "reason": "项目聚焦 AI 视频制作中的一致性与流程编排，对使用 agent 做视频生成的工作流有参考价值；但仓库语言未知、缺少可核实的实现细节与效果数据，短期直接帮助有限。",
+      "suggested_tags": [
+        "agent-skills",
+        "ai-video",
+        "prompt-engineering",
+        "workflow-automation",
+        "claude-code"
+      ],
+      "audience": [
+        "developer",
+        "creator"
+      ]
+    },
+    {
+      "summary": "基于 TensorFlow 2/Keras 的 CNN 与词嵌入多类文本分类示例，将 Kaggle 消费者金融投诉分为 11 类，含训练与预测脚本。",
+      "tech_highlights": [
+        "使用 CNN + Word Embeddings 进行多类句子分类",
+        "基于 TensorFlow 2 / Keras 实现，提供 train.py 与 predict.py 流程",
+        "训练时保存最佳模型、训练配置、标签映射与词表"
+      ],
+      "relevance_score": 5,
+      "reason": "项目是结构清晰的教学型文本分类示例，适合入门参考；但方法较常规、数据集固定，对开发或研究的直接帮助有限。",
+      "suggested_tags": [
+        "text-classification",
+        "cnn",
+        "tensorflow",
+        "keras",
+        "word-embeddings"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.65,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/OS-Copilot/OS-Omni",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "“NeurIPS 2026”仅见于来源摘要，证据未进一步佐证，建议标注为来源声明。"
+          },
+          {
+            "field": "formatting",
+            "note": "tags 为空，未体现建议标签。"
+          }
+        ],
+        "overall_comment": "准确概括了跨平台 GUI 智能体基准与运行时栈，技术要点有 README 支撑；但任务质量与运行时成熟度缺乏证据，需核实。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 6.6,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/machina-exm/film-studio-skills",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 7,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "“$2M AI video productions”为营销性表述，证据未提供可核实依据。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "缺少 skills 内部实现、关卡机制与效果数据的具体说明。"
+          },
+          {
+            "field": "formatting",
+            "note": "tags 为空，受众标注为 creator 但证据未明确支持。"
+          }
+        ],
+        "overall_comment": "清晰描述了 7 个 agent skills 的视频制作流水线与一致性约束思路，有特色；但语言未知、缺少实现细节与效果数据。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 5.8,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/jiegzhan/multi-class-text-classification-cnn",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 4,
+          "originality": 3,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "relevance",
+            "note": "传统 CNN 文本分类，与 AI/LLM/Agent 主题关联有限。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "未提供模型结构、超参数或准确率等具体细节。"
+          }
+        ],
+        "overall_comment": "准确概括了 CNN+词嵌入的多类文本分类示例及训练/预测流程；方法常规、与 LLM/Agent 关联弱，属教学型项目。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 7.65,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/e2b-dev/E2B",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "未说明沙箱隔离机制、资源限制或性能指标。"
+          },
+          {
+            "field": "summary",
+            "note": "“enterprise-grade”为来源宣传语，证据未提供企业级特性细节。"
+          }
+        ],
+        "overall_comment": "准确概括了 E2B 的云沙箱、双 SDK、代码解释器与桌面控制能力，对 Agent 开发者价值高；自托管门槛与外部 API 依赖需注意。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.8,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/QwenLM/RecreationWorld",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 8,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "未提供评测结果、平台列表细节或开源许可信息。"
+          },
+          {
+            "field": "formatting",
+            "note": "tags 为空，未体现建议标签。"
+          }
+        ],
+        "overall_comment": "准确概括了以运行中参考应用为可执行预言机的混合计算机使用智能体框架与 RecreationBench；探索—实现—验证循环有特色，但缺少性能数据与许可信息。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 5,
+      "total_count": 5,
+      "passed_count": 3
+    }
+  },
+  "errors": []
+}

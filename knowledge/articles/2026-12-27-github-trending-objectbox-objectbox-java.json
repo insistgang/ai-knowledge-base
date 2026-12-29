@@ -1,0 +1,31 @@
+{
+  "id": "github-20261227-objectbox-objectbox-java",
+  "title": "objectbox/objectbox-java: ObjectBox Java 是面向 Android 与 JVM 的轻量级嵌入式 NoSQL 数据库，支持对象存储与设备",
+  "source": "github-trending",
+  "source_url": "https://github.com/objectbox/objectbox-java",
+  "collected_at": "2026-12-27T00:00:00Z",
+  "summary": "ObjectBox Java 是面向 Android 与 JVM 的轻量级嵌入式 NoSQL 数据库，支持对象存储与设备端向量检索，可用于 RAG 与相似度搜索。",
+  "analysis": {
+    "tech_highlights": [
+      "嵌入式对象数据库，提供 Box 式 API，支持 Java/Kotlin 与 Android/JVM",
+      "内置设备端向量存储与向量搜索，可用于 RAG、生成式 AI 和相似度检索",
+      "README 宣称 CRUD 性能优于 SQLite 与 Realm，并强调低 CPU 与低功耗（未独立验证）"
+    ],
+    "relevance_score": 7,
+    "reason": "对需要在移动端或 JVM 本地存储并做向量检索的开发者有直接帮助；但项目为商业公司主导的开源产品，性能对比数据来自自述，需自行验证。",
+    "risks": []
+  },
+  "tags": [
+    "embedded-database",
+    "vector-search",
+    "android",
+    "jvm",
+    "nosql",
+    "on-device-ai"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

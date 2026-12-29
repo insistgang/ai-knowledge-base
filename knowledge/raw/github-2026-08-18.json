@@ -100,6 +100,121 @@
         "wayland",
         "ydotool"
       ]
+    },
+    {
+      "name": "shayann07/antigravity-computer-use",
+      "url": "https://github.com/shayann07/antigravity-computer-use",
+      "summary": "Computer Use Skill for Google Antigravity on Windows and macOS. The agent sees your screen, reads accessibility trees and drives real apps with your mouse and keyboard, and Esc stops it at once. Signed updates, no extra LLM, no MCP required.",
+      "stars": 168,
+      "language": "JavaScript",
+      "topics": [
+        "accessibility",
+        "agent-skills",
+        "agentic-ai",
+        "ai-agents",
+        "ai-assistant",
+        "antigravity",
+        "automation",
+        "computer-use",
+        "desktop-agent",
+        "desktop-automation",
+        "gemini",
+        "google-antigravity",
+        "llm-tools",
+        "macos",
+        "macos-automation",
+        "rpa",
+        "swift",
+        "ui-automation",
+        "windows",
+        "windows-automation"
+      ],
+      "readme_excerpt": "Antigravity Computer Use\nDesktop computer use for agents on Windows and macOS. Your agent sees the screen and drives real apps on Windows and macOS: desktop automation with your real mouse and keyboard.\nWorks with Antigravity , Claude Code and Codex .\n/computer-use let Gemini 4 Hydrogen paint this in Microsoft Paint.\nOne prompt in Antigravity. The agent drove Paint through a stroke plan scripted from the photo: 2,553 strokes in 40 exact colours, about an hour of real painting, shown 200× faster.\nThe bar and glow are drawn in, since they're hidden from screen recordings by default. How it was painted\nInstall : ask your agent, or run one line.\nType /computer-use in Antigravity and say what you want done. The agent reads\nthe app, then clicks, types, drags and fills in dialogs with your real mouse and\nkeyboard. It uses the model you already have: no API key, no second LLM, no MCP\nserver.\nCoding agents can write and run code, but they can't use the apps on your desktop. They\ncan't click through a settings dialog, test the UI they just built, or fill in a form in a\nprogram with no API. This skill lets them.\nDrives real apps. It reads the accessibility tree and a screenshot, then clicks,"
+    },
+    {
+      "name": "openqa-cn/codexqa",
+      "url": "https://github.com/openqa-cn/codexqa",
+      "summary": "codexqa: 11 local-first Agent Skills for Cursor, Claude Code, Codex & OpenClaw — change impact analysis, AI code review, defect scan, testcase generation, browser replay & RCA.",
+      "stars": 309,
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "agentskills",
+        "ai-code-review",
+        "ai-testing",
+        "browser-automation",
+        "change-impact-analysis",
+        "claude-code",
+        "code-analysis",
+        "code-review",
+        "coding-agent",
+        "cursor",
+        "manual-testing",
+        "openai-codex",
+        "quality-assurance",
+        "requirements-analysis",
+        "root-cause-analysis-skill",
+        "sast",
+        "software-testing",
+        "static-analysis",
+        "test-case-generation"
+      ],
+      "readme_excerpt": "CodexQA\nShipping fast is table stakes. CodexQA runs fully local, installs ready to use, and tells you if the code is good.\nCodexQA is an open-source Agent Skills pack for Cursor, Claude Code, Codex, and OpenClaw. It provides 10 local-first verification skills and 1 auto-router to verify code quality, trace change blast radius, detect logic defects, audit PRD requirements, generate manual test cases, construct test data, replay browser UI workflows, and diagnose root causes before merging AI-generated code.\nAfter AI coding, the hard part is verifying quality before you merge : bugs in what just landed, blast radius on old features, complete test cases, the change knowledge graph (which APIs, methods, and call chains moved), whether architecture broke, security risk, requirement fit, test data you can actually run, and whether a browser flow shows the evidence it claims. CodexQA is built for that test-and-verify stage — 10 specialized Agent Skills + 1 router, 360° coverage, so you not only write fast, you see fast whether it is good , and the development loop actually closes.\nCursor · Claude Code · Codex · OpenClaw. Fully local. Install and use — no account, no gateway, no QA-platfor"
+    },
+    {
+      "name": "QuantumLeaps/qpcpp",
+      "url": "https://github.com/QuantumLeaps/qpcpp",
+      "summary": "QP/C++ Real-Time Event Framework/RTOS implements event-driven Active Object (Actor) model combined with Hierarchical State Machines. Specifically designed for embedded systems (e.g., ARM Cortex-M MCUs).",
+      "stars": 489,
+      "language": "C++",
+      "topics": [
+        "active-object",
+        "actor",
+        "actor-model",
+        "arm",
+        "arm-cortex-m0",
+        "arm-cortex-m3",
+        "arm-cortex-m4f",
+        "arm-cortex-m7",
+        "embedded-c",
+        "embedded-systems",
+        "event-driven",
+        "framework",
+        "fsm",
+        "hierarchical-state-machine",
+        "qp",
+        "rtos",
+        "samek",
+        "state-machine",
+        "statechart",
+        "uml-state-machine"
+      ],
+      "readme_excerpt": "What's New?\nView QP/C++ Revision History at:\nIf you're interested in the latest QP/C++ version from GitHub, it is recommended that you clone this repo like that:\nHowever, the easiest and most recommended way of\ngetting started with QP/C++ is to download\nthe QP-bundle, as described below.\nIssue Tacking and Support\n[!IMPORTANT]\nThis repository does NOT use GitHub Issues for technical support.\nPlease use the following official support channels hosted on SourceForge:\nBug Reports: Bug Tracker database\nFeature Requests: Feature Requests database\nQuestions & Discussion: Free Support Forum\n[!NOTE]\nThe QP/QM Free Support Forum has been active for decades &mdash; predating GitHub &mdash; and provides a searchable archive of answers, troubleshooting guidance, and resolved issues. Posts to this forum benefit the entire community and are typically answered the same day.\nAbout QP/C++ Real-Time Event Framework\nQP/C++ real-time event framework (RTEF) is a lightweight implementation of\nthe asynchronous, event-driven [Active Object (a.k.a. Actor) model of computation][AOmod]\nspecifically designed for real-time embedded systems, such as microcontrollers (MCUs).\nQP/C++ is both a software infrastructur"
+    },
+    {
+      "name": "openai/evals",
+      "url": "https://github.com/openai/evals",
+      "summary": "Evals is a framework for evaluating LLMs and LLM systems, and an open-source registry of benchmarks.",
+      "stars": 20019,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "OpenAI Evals\nYou can now configure and run Evals directly in the OpenAI Dashboard. Get started →\nEvals provide a framework for evaluating large language models (LLMs) or systems built using LLMs. We offer an existing registry of evals to test different dimensions of OpenAI models and the ability to write your own custom evals for use cases you care about. You can also use your data to build private evals which represent the common LLMs patterns in your workflow without exposing any of that data publicly.\nIf you are building with LLMs, creating high quality evals is one of the most impactful things you can do. Without evals, it can be very difficult and time intensive to understand how different model versions might affect your use case. In the words of OpenAI's President Greg Brockman:\nSetup\nTo run evals, you will need to set up and specify your OpenAI API key. After you obtain an API key, specify it using the OPENAI API KEY environment variable. Please be aware of the costs associated with using the API when running evals. You can also run and create evals using Weights & Biases.\nMinimum Required Version: Python 3.9\nDownloading evals\nOur evals registry is stored using Git-LFS. Onc"
+    },
+    {
+      "name": "weavebench/WeaveBench",
+      "url": "https://github.com/weavebench/WeaveBench",
+      "summary": "[EMNLP 2026] WeaveBench: A Long-Horizon, Real-World Benchmark for Computer-Use Agents with Hybrid Interfaces",
+      "stars": 167,
+      "language": "Python",
+      "topics": [
+        "agent-as-judge",
+        "benchmark",
+        "computer-use-agent",
+        "gui-agent",
+        "hybrid-interface",
+        "llm-evaluation"
+      ],
+      "readme_excerpt": "WeaveBench\nWeaveBench: A Long-Horizon, Real-World Benchmark for Computer-Use Agents with Hybrid Interfaces\nA benchmark for computer-use agents that weave GUI and CLI/code together in real deployed runtimes. 114 long-horizon, real-world tasks across 8 work domains, each requiring the agent to interleave GUI observation with CLI/code execution in one trajectory , scored by a trajectory-aware Agent-as-Judge that reads the full chat trace + deliverables and zeroes fabricated evidence. The best frontier pairing clears just 41.2% — far from saturation.\n📰 News\n2026-08-22 🎊 Accepted to EMNLP 2026 Main Conference! See you in Budapest 🇭🇺\n2026-07-08 🧵 Per-case agent trajectories released — browse the best hybrid GUI+CLI rollout for every one of the 114 tasks (thinking · actions · screenshots · deliverables · judge scores), bilingual viewer. Trajectory gallery\n2026-06-30 🚀 OSWorld-V2 hybrid GUI+CLI harness — GPT-5.5 gains +5.5 pt Binary (13.0→18.5%) at 2× tool-call efficiency. experiments/osworld v2 hybrid/\n2026-06-12 🎉 Ranked #4 on HF Daily Papers with 104 upvotes .\n2026-06-08 Initial preprint + project website live.\n2026-06-06 🔬 OSWorld CLI-agent re-judge — an in-VM agent-as-judge recovers C"
     }
   ]
 }

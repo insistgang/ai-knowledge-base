@@ -1,0 +1,219 @@
+{
+  "source": "github",
+  "collected_at": "2026-11-23T00:00:00Z",
+  "items": [
+    {
+      "name": "oracle/vecdb-python-sdk",
+      "url": "https://github.com/oracle/vecdb-python-sdk",
+      "summary": "Python SDK for vector search, semantic search, RAG, embeddings, and AI agents on Oracle AI Database",
+      "stars": 73,
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "autonomous-database",
+        "embeddings",
+        "generative-ai",
+        "hnsw",
+        "oracle",
+        "oracle-ai-database",
+        "oracle-ai-vector-search",
+        "oracle-database",
+        "python",
+        "python-sdk",
+        "rag",
+        "retrieval-augmented-generation",
+        "semantic-search",
+        "similarity-search",
+        "vector-database",
+        "vector-db",
+        "vector-search",
+        "vector-store",
+        "vectors"
+      ],
+      "readme_excerpt": "Oracle VecDB Python SDK\nBuild vector search, RAG, and AI applications on Oracle AI Database - from Python.\nKeep vectors alongside your operational data, combine semantic similarity with relational and spatial filtering, and build retrieval applications without introducing a separate vector database.\n⭐ Star oracle/vecdb-python-sdk to follow the project and help more developers discover it.\nQuickstart · Sample Apps · Notebooks · Docs · Releases\n🚀 Quickstart\nRequirements\nPython: 3.10+\nOracle AI Database: 23.26.3+\nORDS: 26.2.2+\nInstallation\nInstall with pip or uv :\nConnect\nRun a semantic search with metadata filtering\nThis example assumes a vector table named demo already exists and contains data. See the full quickstart for create vector table() and upsert().\n⚡ Integrated embeddings. Automatic vector indexing. Semantic search + structured filtering. One Python SDK.\nRead the full quickstart →\n🧪 See what you can build\nComplete applications built with oracle-vecdb are available in the Oracle AI Developer Hub.\n🌲 Semantic + Geospatial Search\nCombine vector similarity with spatial filtering in one application.\nSemantic search plus geographic and structured constraints, powered by Oracle AI"
+    },
+    {
+      "name": "addlayer-io/dbine",
+      "url": "https://github.com/addlayer-io/dbine",
+      "summary": "DBine database manager: a free desktop app for 140+ SQL, NoSQL and vector databases and cloud services, with notebooks, schema & data compare, cross-engine migration, a local AI assistant, an MCP server and encrypted cloud sync. Rust + Tauri.",
+      "stars": 72,
+      "language": "Rust",
+      "topics": [
+        "cassandra",
+        "clickhouse",
+        "database-client",
+        "database-gui",
+        "database-manager",
+        "databricks",
+        "duckdb",
+        "kdb",
+        "mcp-server",
+        "mongodb",
+        "mysql",
+        "oracle",
+        "postgresql",
+        "redis",
+        "rust",
+        "snowflake",
+        "sql-client",
+        "sql-server",
+        "sqlite",
+        "tauri"
+      ],
+      "readme_excerpt": "DBine\nDBine is a desktop multi-engine database manager from AddLayer. One app\nworks with 140+ databases and cloud services : relational, analytical,\ndocument, key-value, graph, time-series, search and vector databases. It runs\non Windows, macOS and Linux.\nInstall\nmacOS (Homebrew): brew install --cask addlayer-io/tap/dbine\nWindows (winget): winget install AddLayer.DBine (it installs the\nversion published in winget; DBine then updates itself to the latest).\nLinux: .flatpak , .AppImage , .deb and .rpm packages in\nReleases.\nAll platforms: installers on dbine.com.\nMore options in Download.\nIt is built with Tauri 2 , a Rust core and a Vue 3 + Element Plus\nUI. The interface is a VS Code-style workbench. Each engine is its own crate\nand queries are organized inside each database.\nWhat it does\nExplorer and connections\nTree per connection and per database. The first node of each database is\nQueries , with that database's saved queries. This way loose tabs don't\npile up. Below come the engine's own objects: tables, views, routines,\ncollections, indexes, keys, nodes…\nExplorer cache. When a connection opens, databases, objects and columns\nappear instantly with what was there last time, and the"
+    },
+    {
+      "name": "bhensley5/overgraph",
+      "url": "https://github.com/bhensley5/overgraph",
+      "summary": "Absurdly fast embedded graph database with built-in vector search. Rust core, Node.js and Python connectors, GQL, graph algorithms, all in-process with no server.",
+      "stars": 67,
+      "language": "Rust",
+      "topics": [
+        "agent-memory",
+        "ai-agent",
+        "database",
+        "embedded-database",
+        "gql",
+        "graph",
+        "graph-algorithms",
+        "graph-database",
+        "graph-rag",
+        "hybrid-search",
+        "knowledge-graph",
+        "nodejs",
+        "open-source",
+        "property-graph",
+        "python",
+        "rag",
+        "rust",
+        "semantic-search",
+        "vector-database",
+        "vector-search"
+      ],
+      "readme_excerpt": "OverGraph\nAn absurdly fast embedded graph database with built-in vector search.\nPure Rust. Sub-microsecond reads. Native connectors for Node.js and Python.\nBuilt for AI agent memory, knowledge graphs, RAG pipelines, and semantic search.\n<a href=\"\nOverGraph is a graph database that runs inside your process. No server, no network calls, no Docker containers. You open a directory, and you have a full graph database with temporal edges, weighted relationships, sub-microsecond lookups, and built-in vector search.\nIt's built to feel like a library, not a service you have to operate. Drive it with function calls when you're building in code, or with GQL if you want a familiar query language. Both are first-class and run on the same engine, so you're picking syntax, not implementations. And it's genuinely fast. Not \"fast for a database,\" but fast enough that you forget it's there. Node lookups land in tens of nanoseconds and batch writes push past a million nodes per second, so the engine stays out of the way of the rest of your stack.\nGraph structure and vector similarity can live in the same engine, so you can ask things like \"find similar nodes within 2 hops of X\" without bolting a seco"
+    },
+    {
+      "name": "brainfish-ai/ReasonDB",
+      "url": "https://github.com/brainfish-ai/ReasonDB",
+      "summary": "The first database built to let AI agents think their way to the right answer using structural reasoning, rather than guessing based on vector similarity.",
+      "stars": 66,
+      "language": "Rust",
+      "topics": [
+        "agent-database",
+        "document-database",
+        "document-retrieval",
+        "open-source",
+        "rag-pipeline",
+        "rust"
+      ],
+      "readme_excerpt": "AI-Native Document Intelligence\nThe database that understands your documents.\nBuilt for AI agents that need to reason, not just retrieve.\n&nbsp;\n&nbsp;\n&nbsp;\n&nbsp;\n&nbsp;\n<a href=\"\n&nbsp;&bull;&nbsp;\n&nbsp;&bull;&nbsp;\nSimilarity is not relevance. ReasonDB replaces vector-similarity RAG with hierarchical reasoning retrieval:\ndocuments become trees, and questions walk the branches.\nWhat is ReasonDB?\nReasonDB is an AI-native document database built in Rust, designed to go beyond simple retrieval. While traditional databases and vector stores treat documents as data to be indexed, ReasonDB treats them as knowledge to be understood - preserving document structure, enabling LLM-guided traversal, and extracting precise answers with full context.\nReasonDB introduces Hierarchical Reasoning Retrieval (HRR) , a fundamentally new architecture where the LLM doesn't just consume retrieved content - it actively navigates your document structure to find exactly what it needs, like a human expert scanning summaries, drilling into relevant sections, and synthesizing answers.\nReasonDB is not another vector database. It's a reasoning engine that preserves document hierarchy, enabling AI to traverse"
+    },
+    {
+      "name": "AIAnytime/Medical-RAG-using-Meditron-7B-LLM",
+      "url": "https://github.com/AIAnytime/Medical-RAG-using-Meditron-7B-LLM",
+      "summary": "Medical RAG QA App using Meditron 7B LLM, Qdrant Vector Database, and PubMedBERT Embedding Model.",
+      "stars": 64,
+      "language": "HTML",
+      "topics": [
+        "chatbot",
+        "ctransformers",
+        "embeddings",
+        "langchain",
+        "llm",
+        "llms",
+        "meditron",
+        "qdrant",
+        "rag"
+      ],
+      "readme_excerpt": "Medical RAG-using-Meditron-7B-LLM\nMedical RAG QA App using Meditron 7B LLM, Qdrant Vector Database, and PubMedBERT Embedding Model.\nAbout AI Anytime\nThis project is by AI Anytime. Tutorials are on YouTube.\nRelated reading: Is RAG still relevant?"
+    },
+    {
+      "name": "milvus-io/milvus-model",
+      "url": "https://github.com/milvus-io/milvus-model",
+      "summary": "A library integrating embedding and reranker models from OpenAI, SentenceTransformers etc for semantic search in vector database.",
+      "stars": 64,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "embedding",
+        "nlp",
+        "rag",
+        "reranker"
+      ],
+      "readme_excerpt": "Milvus Model Lib\nThe milvus-model library provides the integration with common embedding and reranker models for Milvus, a high performance open-source vector database built for AI applications. milvus-model lib is included as a dependency in pymilvus , the Python SDK of Milvus.\nmilvus-model supports embedding and reranker models from service providers like OpenAI, Voyage AI, Cohere, Jina AI, and TypeSafe (Jev), and open-source models through SentenceTransformers or Hugging Face Text Embeddings Inference (TEI) .\nmilvus-model supports Python 3.8 and above.\nInstallation\nIf you use pymilvus , you can install milvus-model through its alias pymilvus[model] :\nYou can also install it directly:\nTo upgrade milvus-model to the latest version, use:\nIf milvus-model was initially installed as part of the PyMilvus optional components, you should also upgrade PyMilvus to ensure compatibility. This can be done with:\nIf you need to install a specific version of milvus-model, specify the version number:\nThis command installs version 0.3.0 of milvus-model."
+    },
+    {
+      "name": "vintagedon/steam-dataset-2025",
+      "url": "https://github.com/vintagedon/steam-dataset-2025",
+      "summary": "A modernized version of the 2019 Kaggle Steam Store Games dataset, built using current Steam APIs and multi-modal database architecture. Features complete catalog collection, vector embeddings for semantic search, and graph analysis of gaming industry relationships.",
+      "stars": 64,
+      "language": "Jupyter Notebook",
+      "topics": [],
+      "readme_excerpt": "Steam Dataset 2025: Multi-Modal Gaming Analytics Platform\nArchived, December 2026. This repository is read-only and no longer maintained. Version 1.0.0 stays available on Zenodo and Kaggle. Corrections to the published documentation are in docs/release-1.0.1/. A successor dataset, Steam Dataset 2026, is in development.\nThe first analytically-native Steam dataset employing multi-modal database architecture for advanced data science workflows. 239,664 applications with semantic search, graph analysis, and comprehensive metadata.\nSteam Dataset 2025 moves beyond traditional CSV exports to enable semantic search, graph analysis, and machine learning applications impossible with flat-file datasets. Built exclusively from official Steam Web APIs using systematic RAVGV methodology with complete transparency and reproducibility.\n🎯 Quick Start\nFor Researchers\n📥 Download Dataset (Zenodo) - Version 1.0.0 release packages with DOI citation\n📊 Explore on Kaggle - Published mirror with interactive notebooks\n📖 Dataset Card - Complete methodology and academic documentation\n📚 Data Dictionary - Comprehensive field specifications\nFor Data Scientists\n🚀 Jupyter Notebooks - 3 analysis examples with PDF ex"
+    },
+    {
+      "name": "patterns-ai-core/qdrant-ruby",
+      "url": "https://github.com/patterns-ai-core/qdrant-ruby",
+      "summary": "Ruby wrapper for the Qdrant vector search database API",
+      "stars": 62,
+      "language": "Ruby",
+      "topics": [
+        "api-client",
+        "embedding-vectors",
+        "machine-learning",
+        "ml",
+        "qdrant",
+        "ruby",
+        "rubyml",
+        "vector-search",
+        "vector-search-engine"
+      ],
+      "readme_excerpt": "Qdrant\n&nbsp;&nbsp;+&nbsp;&nbsp;\nRuby wrapper for the Qdrant vector search database API.\nPart of the Langchain.rb stack.\nInstallation\nInstall the gem and add to the application's Gemfile by executing:\n$ bundle add qdrant-ruby\nIf bundler is not being used to manage dependencies, install the gem by executing:\n$ gem install qdrant-ruby\nUsage\nInstantiating API client\nCollections\nPoints\nSnapshots\nCluster\nService\nDevelopment\nAfter checking out the repo, run bin/setup to install dependencies. Then, run rake spec to run the tests. You can also run bin/console for an interactive prompt that will allow you to experiment.\nThe default bundle exec rake task runs lint (standardrb auto-format), spec , and e2e (a hosted end-to-end smoke test against a real Qdrant deployment) in sequence. Because the E2E step needs real credentials, run it with your hosted endpoint and API key exported:\nThe individual steps are also available as bundle exec rake lint , bundle exec rake spec , and bundle exec rake e2e . Run the hosted check against an isolated or disposable project, since it creates and deletes a temporary collection.\nTo install this gem onto your local machine, run bundle exec rake install . To rel"
+    },
+    {
+      "name": "oceanbase/pyseekdb",
+      "url": "https://github.com/oceanbase/pyseekdb",
+      "summary": "A unified python SDK supports OceanBase or OceanBase seekdb, more efficient and easy-to-use.",
+      "stars": 62,
+      "language": "Python",
+      "topics": [
+        "agentic-ai",
+        "ai-search",
+        "database",
+        "fulltext-search",
+        "python3",
+        "sdk",
+        "sdk-python",
+        "vector",
+        "vector-database",
+        "vector-sdk"
+      ],
+      "readme_excerpt": "pyseekdb\npyseekdb is a Python SDK for seekdb and OceanBase AI search. It supports embedded and server deployments with vector, full-text, and hybrid retrieval, and exposes a collection-first API for application workflows. For advanced database operations, you can use MySQL-compatible drivers to run SQL against seekdb and OceanBase.\nKey features:\nUnified API : Single interface for embedded and remote server modes\nVector Operations : Efficient vector similarity search\nHybrid Search : Combine vector and full-text search\nEmbedding Functions : Built-in support for various embedding models\nCollection Management : Easy collection (table) creation and management\nDatabase Management : Admin operations for database management\nDocumentation\nDocs home:\nSDK guide:\nUser guide:\nAPI reference:\nRAG demo: English / 中文\nContributing: CONTRIBUTING.md\nInstallation\nQuick Start\nWe recommend embedded mode ( pyseekdb.Client(path=...) ) for local database\naccess from a single Python process. For concurrent access to the same database\nfrom multiple processes, we recommend server mode ( pyseekdb.Client(host=..., port=...) ).\nClient connects to an existing database; it does not create one. A fresh\nembedded inst"
+    },
+    {
+      "name": "oracle-samples/oracle-graph",
+      "url": "https://github.com/oracle-samples/oracle-graph",
+      "summary": "Graph demos, AI notebooks (GraphRAG, vector+graph, knowledge graphs), and 80+ algorithm samples for Oracle Graph — native inside Oracle AI Database ",
+      "stars": 62,
+      "language": "PLSQL",
+      "topics": [
+        "graph",
+        "graph-algorithms",
+        "graph-analytics",
+        "graph-database",
+        "graph-machine-learning",
+        "graphrag",
+        "knowledge-graph",
+        "machine-learning",
+        "ontologies",
+        "oracle-database",
+        "pgql",
+        "property-graphs",
+        "rdf",
+        "sparql",
+        "sql"
+      ],
+      "readme_excerpt": "Oracle Graph\nProperty graphs, RDF graphs, Knowledge graphs, AI-ready analytics, and 80+ built-in algorithms - all native inside Oracle Database. No separate graph engine. No data movement.\n[!NOTE]\nOracle Graph is a native feature of Oracle AI Database 26ai and Oracle Database 19c+. If you already run Oracle Database, you already have Oracle Graph. No extra graph engine is required.\nStart Here\nNew to Oracle Graph? Follow the Oracle Graph Learning Path for a guided sequence from graph fundamentals to hands-on examples. If you already know graph concepts, jump straight to property-graph/26ai/get-started/ . Use the 19c path only when you are specifically working with Oracle Database 19c.\nOr choose the path that matches what you want to do:\nI want to... Go to Best for\nStart with the current property graph experience property-graph/26ai/get-started/ New users and anyone using Oracle AI Database 26ai\nUse property graphs with Oracle Database 19c property-graph/19c/get-started/ Existing 19c users and PGQL-based workflows\nTry property graph demos for 26ai property-graph/26ai/demos/ 26ai SQL property graph demos\nVisualize SQL graph query results in VS Code Oracle SQL Developer Graph Visualiza"
+    }
+  ]
+}

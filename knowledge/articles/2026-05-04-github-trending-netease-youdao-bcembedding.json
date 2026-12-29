@@ -1,0 +1,33 @@
+{
+  "id": "github-20260504-netease-youdao-bcembedding",
+  "title": "netease-youdao/BCEmbedding: 网易有道开源的中英双语/跨语言嵌入与重排模型库，含 EmbeddingModel 和 RerankerModel，面向 ",
+  "source": "github-trending",
+  "source_url": "https://github.com/netease-youdao/BCEmbedding",
+  "collected_at": "2026-05-04T00:00:00Z",
+  "summary": "网易有道开源的中英双语/跨语言嵌入与重排模型库，含 EmbeddingModel 和 RerankerModel，面向 RAG 检索增强场景，提供 MTEB 与 LlamaIndex 评测及 LangChain 集成。",
+  "analysis": {
+    "tech_highlights": [
+      "同时提供 EmbeddingModel 与 RerankerModel，覆盖向量检索与结果重排两阶段",
+      "强调中英双语与跨语言能力，适配中英文 RAG 场景",
+      "提供 MTEB 语义表示评测与 LlamaIndex RAG 评测榜单",
+      "支持 transformers、sentence-transformers 及 LangChain、LlamaIndex 集成",
+      "为有道 QAnything 等 RAG 产品的底层组件"
+    ],
+    "relevance_score": 8,
+    "reason": "面向 RAG 的成熟开源嵌入/重排模型，含评测与主流框架集成，对中文及跨语言检索开发有直接帮助；但属于模型库而非框架级创新。",
+    "risks": []
+  },
+  "tags": [
+    "embedding",
+    "reranker",
+    "RAG",
+    "bilingual",
+    "crosslingual",
+    "retrieval"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

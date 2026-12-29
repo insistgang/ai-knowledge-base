@@ -1,0 +1,30 @@
+{
+  "id": "github-20261010-dh1011-llm-term",
+  "title": "dh1011/llm-term: LLM-Term 是一个 CLI 工具，可将自然语言提示转为 shell 命令，展示后需用户确认才执行；含 Rust 主",
+  "source": "github-trending",
+  "source_url": "https://github.com/dh1011/llm-term",
+  "collected_at": "2026-10-10T00:00:00Z",
+  "summary": "LLM-Term 是一个 CLI 工具，可将自然语言提示转为 shell 命令，展示后需用户确认才执行；含 Rust 主实现与 C/Cosmopolitan 便携移植版。",
+  "analysis": {
+    "tech_highlights": [
+      "自然语言转 shell 命令，执行前展示并需显式 y 确认，具备基本安全护栏",
+      "Rust 主实现 + C/Cosmopolitan 便携二进制移植，支持跨平台自包含分发",
+      "配置与缓存（config.json/cache.json）默认置于可执行文件旁，便于便携使用"
+    ],
+    "relevance_score": 6,
+    "reason": "功能实用、安全设计合理，但属于对现有 LLM 能力的轻量封装，技术门槛与创新性有限；对日常终端效率有一定帮助，短期价值中等。",
+    "risks": []
+  },
+  "tags": [
+    "cli",
+    "llm",
+    "shell",
+    "rust",
+    "cosmopolitan",
+    "openai"
+  ],
+  "audience": [
+    "developer"
+  ],
+  "status": "reviewed"
+}

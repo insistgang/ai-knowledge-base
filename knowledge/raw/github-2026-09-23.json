@@ -1,0 +1,142 @@
+{
+  "source": "github",
+  "collected_at": "2026-09-23T00:00:00Z",
+  "items": [
+    {
+      "name": "TextArena/TextArena",
+      "url": "https://github.com/TextArena/TextArena",
+      "summary": "A Collection of Competitive Text-Based Games for Language Model Evaluation and Reinforcement Learning",
+      "stars": 447,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "A suite of 100+ single-, two-, and multi-player text-based games for benchmarking and training LLMs.\nPlay Leaderboard Games Examples\nIntroduction\nTextArena is an open-source framework for evaluating and training language-model agents through competitive and cooperative text-based games.\nIt provides 100+ single-, two-, and multi-player environments through an interface styled after OpenAI Gym, ranging from classic board and card games to negotiation, social deduction, and multi-agent reasoning tasks. TextArena makes it easy to plug in language-model agents, run self-play or model-vs-model evaluations, and build training pipelines around interactive environments. It also supports 192 languages, enabling the same environments to be presented to agents through different language interfaces.\nUpdates\n14/08/2026 TextArena goes multilingual: 192 languages are now supported.\n28/05/2026 We released the findings of MindGames .\n31/03/2026 We released the MindGames NeurIPS 2025 game trajectories .\n26/11/2025 We added negotiation games.\n31/07/2025 We added SettlersOfCatan to TextArena.\n14/07/2025 We announced MindGames , a NeurIPS 2025 competition for training LLMs on TextArena games that requir"
+    },
+    {
+      "name": "Eclectic-Sheep/sheeprl",
+      "url": "https://github.com/Eclectic-Sheep/sheeprl",
+      "summary": "Distributed Reinforcement Learning accelerated by Lightning Fabric",
+      "stars": 443,
+      "language": "Python",
+      "topics": [
+        "distributed",
+        "lightning",
+        "pytorch",
+        "reinforcement-learning"
+      ],
+      "readme_excerpt": "⚡ SheepRL 🐑\nEnvironment\nTotal frames\nTraining time\nTest reward\nPaper reward\nGPUs\nCrafter\n1M\n1d 3h\n12.1\n11.7\n1-V100\nAtari-MsPacman\n100K\n14h\n1542\n1327\n1-3080\nAtari-Boxing\n100K\n14h\n84\n78\n1-3080\nDOA++(w/o optimizations) 1\n7M\n18d 22h\n2726/3328 2\nN.A.\n1-3080\nMinecraft-Nav(w/o optimizations)\n8M\n16d 4h\n27% &gt;= 70 14% &gt;= 100\nN.A.\n1-V100\n1. For comparison: 1M in 2d 7h vs 1M in 1d 5h (before and after optimizations resp.)\n2. Best leaderboard score in DIAMBRA (11/7/2023)\nBenchmarks\nThe training times of our implementations compared to the ones of Stable Baselines3 are shown below:\nSheepRL v0.4.0\nSheepRL v0.4.9\nSheepRL v0.5.2 (Numpy Buffers)\nSheepRL v0.5.5 (Numpy Buffers)\nStableBaselines3 1\nPPO\n1 device\n192.31s &plusmn; 1.11\n138.3s &plusmn; 0.16\n80.81s &plusmn; 0.68\n81.27s &plusmn; 0.47\n77.21s &plusmn; 0.36\n2 devices\n85.42s &plusmn; 2.27\n59.53s &plusmn; 0.78\n46.09s &plusmn; 0.59\n36.88s &plusmn; 0.30\nN.D.\nA2C\n1 device\nN.D.\nN.D.\nN.D.\n84.76s &plusmn; 0.37\n84.22s &plusmn; 0.99\n2 devices\nN.D.\nN.D.\nN.D.\n28.95s &plusmn; 0.75\nN.D.\nSAC\n1 device\n421.37s &plusmn; 5.27\n363.74s &plusmn; 3.44\n318.06s &plusmn; 4.46\n320.21 &plusmn; 6.29\n336.06s &plusmn; 12.26\n2 devices\n264.29s &plusmn; 1.81\n238.88s &plusm"
+    },
+    {
+      "name": "ServiceNow/PipelineRL",
+      "url": "https://github.com/ServiceNow/PipelineRL",
+      "summary": "A scalable asynchronous reinforcement learning implementation with in-flight weight updates.",
+      "stars": 443,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "PipelineRL: Fast LLM Agent Training\nTable of Contents\nOverview\nGet Started\nSetup\nRun Experiments\nArchitecture and Pipeline Stages\n1. Orchestrator\n2. Inference Servers\n3. Actor Processes\n4. Preprocessor\n5. Trainer (Fine-tuner)\n6. Verifier\nStreams Backend\nStreams & Queues\nOverview\nA scalable asynchronous reinforcement learning implementation with in-flight weight updates. Designed to maximize GPU utilization while staying as on-policy as possible.\nPipelineRL tackles the classic trade-off between inference throughput (large batches on many GPUs) and on-policy data freshness by performing inflight weight updates . After each optimizer step, updated weights are broadcast to the inference servers without halting sampling. This keeps batch sizes optimal and data near on-policy, yielding fast, stable RL for large language models.\nIn experiments on 7B and 32B models (batch size 4096, lr=1e-6, max tokens=8192), PipelineRL matches or exceeds Open-Reasoner-Zero on AIME-2024 and MATH-500.\nUses a simplified GRPO algorithm: no value network, no trust-region clamping, no KL or entropy bonuses by default (though KL support is available).\nGet started\nPipelineRL is agent framework agnostic, meaning y"
+    },
+    {
+      "name": "TimeBreaker/MARL-papers-with-code",
+      "url": "https://github.com/TimeBreaker/MARL-papers-with-code",
+      "summary": "Multi-Agent Reinforcement Learning (MARL) papers with code",
+      "stars": 439,
+      "language": "unknown",
+      "topics": [
+        "marl",
+        "marl-papers",
+        "marl-resources",
+        "multiagent-reinforcement-learning"
+      ],
+      "readme_excerpt": "MARL Papers with Code\nThis is a collection of Multi-Agent Reinforcement Learning (MARL) papers with code. I have selected some relatively important papers with open source code and categorized them by time and method.\nFor MARL papers and MARL resources, please refer to Multi Agent Reinforcement Learning papers and MARL Resources Collection.\nI will continually update this repository and I welcome suggestions. (missing important papers, missing categories, invalid links, etc.) This is only a first draft so far and I'll add more resources in the next few months.\nUpdate (2026): Added a Recent Papers with Code (2022–2026) section covering recent open-source work (value factorization, policy gradient, offline MARL, sequence/diffusion models, communication & coordination graphs, roles, ad hoc / zero-shot coordination, LLM-based multi-agent, adversarial/robust). Only papers with an official / well-known open-source repository are listed.\nThis repository is not for commercial purposes.\nMy email: chenhao915@mails.ucas.ac.cn\nOverview\nClassic Papers\nOther Papers\nRecent Papers with Code (2022–2026)\nTODO\nClassic Papers\nAlgorithms\nCategory Paper Code Accepted at Year\nIndependent Learning IQL：Mult"
+    },
+    {
+      "name": "tongjingqi/AI-Can-Learn-Scientific-Taste",
+      "url": "https://github.com/tongjingqi/AI-Can-Learn-Scientific-Taste",
+      "summary": "We propose Reinforcement Learning from Community Feedback (RLCF), a training paradigm that uses large-scale community signals as supervision, and formulate scientific taste learning as a preference modeling and alignment problem.",
+      "stars": 436,
+      "language": "unknown",
+      "topics": [
+        "agent",
+        "ai-innovator",
+        "ai-scientists",
+        "rl"
+      ],
+      "readme_excerpt": "AI Can Learn Scientific Taste\nEnglish 中文\nFirst affiliation: Shanghai Innovation Institute.\n<a href=\"\n🎊 News\n[2026.07] 📊 The 2025 Future-Year benchmark and evaluation results have been refreshed (904 pairs).\n[2026.07] 🤗 The SciJudge-2506 series has been updated on Hugging Face. [Collection]\n[2026.03] 🎮 Online Demo is now available! [Demo]\n[2026.03] 📄 Paper available on arXiv. [arXiv]\n[2026.03] 🤗 Models released on Hugging Face. [Collection]\n📌 Table of Contents\nAbstract\nOverview of RLCF\nCore Components\nKey Results\nCitation\nLicense\n📜 Abstract\nScientific discovery depends on expert judgement and foresight, which we call scientific taste: the ability to judge and propose research ideas with potential for long-term scientific impact.\nWhether AI can learn this ability remains an open question. Here we provide evidence that artificial intelligence can learn judgement and ideation.\nWe introduce Reinforcement Learning from Community Feedback (RLCF), a training paradigm that uses large-scale signals from the scientific community as supervision. We first train Scientific Judge on field- and time-matched pairs of high- vs. low-citation papers to judge ideas. We then train a Scientific Thinker t"
+    },
+    {
+      "name": "TorchTrade/torchtrade",
+      "url": "https://github.com/TorchTrade/torchtrade",
+      "summary": "Modular reinforcement learning framework for algorithmic trading",
+      "stars": 432,
+      "language": "Python",
+      "topics": [
+        "algorithmic-trading",
+        "crypto-trading-system",
+        "llm",
+        "pytorch",
+        "quantitative-finance",
+        "reinforcement-learning",
+        "rl",
+        "torchrl",
+        "trading-bot-"
+      ],
+      "readme_excerpt": "<a href=\"\n<a href=\"\n<a href=\"\nTorchTrade\nA machine learning framework for algorithmic trading built on TorchRL.\nTorchTrade's goal is to provide accessible deployment of RL methods to trading. The framework supports various RL methodologies including online RL , offline RL , model-based RL , contrastive learning , and many more areas of reinforcement learning research. Beyond RL, TorchTrade integrates traditional trading methods such as rule-based strategies , as well as modern approaches including LLMs (both local models and frontier model integrations) as trading actors.\nTorchTrade may receive a share of OKX's net trading fee when an order carries a builder code. You pay OKX's normal fee. The built-in code is a placeholder and is not sent. Opt out with fee share=False or TORCHTRADE OKX FEE SHARE=0 . An explicit fee share=True overrides an opt-out environment variable. An unrecognized value, including a blank TORCHTRADE OKX FEE SHARE= , raises rather than leaving fee-share on. Details are under Exchange fee share.\nTorchTrade provides modular environments for both live trading with major exchanges and offline backtesting. The framework supports:\n🎯 Multi-Timeframe Observations - Trai"
+    },
+    {
+      "name": "RUC-NLPIR/Tool-Star",
+      "url": "https://github.com/RUC-NLPIR/Tool-Star",
+      "summary": "🔧Tool-Star: Empowering LLM-brained Multi-Tool Reasoner via Reinforcement Learning",
+      "stars": 428,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "🔧✨Tool-Star: Empowering Multi-Tool Collaborative Web Agent via Reinforcement Learning\n🤗 Tool-Star-Qwen-0.5B ｜\n🤗 Tool-Star-Qwen-1.5B ｜\n🤗 Tool-Star-Qwen-3B ｜\n🤗 Tool-Star-Qwen-7B ｜\n🤗 Tool-Star-SFT-54K ｜\n🤗 Multi-Tool-RL-10K\nIf you like our project, please give us a star ⭐ on GitHub for the latest update.\n📣 Latest News\n[Apr 02, 2026] : 🎉 Our paper [Tool-Star: Empowering Multi-Tool Collaborative Web Agent via\nReinforcement Learning]( has been accepted at SIGIR 2026!\n[Oct 16, 2025] : 🚀🚀🚀 We propose a new algorithm AEPO , which focused on entropy-balanced agentic RL and consistently outperforms ARPO on datasets like GAIA, HLE, and AIME. Full codebase and 🤗 HF-Models of AEPO released.\n[July 25, 2025] : 🚀🚀🚀 We have released a new project ARPO , which significantly accelerates the training process for Tool-star ( 4 times faster ) and supports training for the Qwen2.5, Qwen3, and Llama3 series models! We welcome everyone to try and star it!!\n[June 30, 2025] : 🔥 We have updated our 🤗Tool-Star-Qwen-7B and refreshed the Performance of Tool-Star Series Models in the README. We welcome everyone to reproduce and cite it!\n[June 6, 2025] : We released more lightweight checkpoints of Tool-Star . Checko"
+    },
+    {
+      "name": "EdanToledo/Stoix",
+      "url": "https://github.com/EdanToledo/Stoix",
+      "summary": "🏛️A research-friendly codebase for fast experimentation of single-agent reinforcement learning in JAX • End-to-End JAX RL",
+      "stars": 428,
+      "language": "Python",
+      "topics": [
+        "anakin",
+        "deep-reinforcement-learning",
+        "distributed-reinforcement-learning",
+        "end-to-end",
+        "jax",
+        "pure-jax",
+        "reinforcement-learning",
+        "reinforcement-learning-algorithms",
+        "research",
+        "sarl",
+        "sebulba",
+        "single-agent",
+        "single-agent-reinforcement-learning",
+        "single-agent-systems"
+      ],
+      "readme_excerpt": "<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\nDistributed Single-Agent Reinforcement Learning End-to-End in JAX\nstoic - a person who can endure pain or hardship without showing their feelings or complaining.\nWelcome to Stoix! 🏛️\nStoix provides simplified code for quickly iterating on ideas in single-agent reinforcement learning with useful implementations of popular single-agent RL algorithms in JAX allowing for easy parallelisation across devices with JAX's pmap . All implementations are fully compiled with JAX's jit thus making training and environment execution very fast. However, this does require environments written in JAX. For environments not written in JAX, Stoix offers Sebulba systems (see below). Algorithms and their default hyperparameters have not been optimised for any specific environment and are useful as a starting point for research and/or for initial baselines before hyperparameter tuning.\nTo join us in these efforts, please feel free to reach out, raise issues or read our contribution guidelines (or just star 🌟 to stay up to date with the latest developments)!\nStoix is fully in JAX with substantial speed improvement compared to other popular libraries. We currently pr"
+    },
+    {
+      "name": "JenniceXie/sota-options-rl",
+      "url": "https://github.com/JenniceXie/sota-options-rl",
+      "summary": "SOTA: strategy-level reinforcement learning for options portfolio management — code release for the paper",
+      "stars": 424,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "SOTA: Stock Options Trading Agents Guided by Option-Implied Return Distributions\nYizhen Xie · Mengyang Liu\nCarnegie Mellon University · Amazon\nPaper (PDF) · Detailed documentation · Citation\nAbstract\nAs option markets grow and AI advances, agentic systems for option trading are gaining increasing attention. Language-model-based agents can reason over contextual information such as news, but option trading presents a particularly challenging decision problem: a single stock can have thousands of contracts, and the agent must decide both which contracts to trade and how to combine them. Existing approaches often sidestep this complexity by restricting the policy to a fixed strategy structure, such as a straddle, limiting their ability to switch strategies as market conditions change. We present SOTA (Stock Options Trading Agents), an agentic trading framework for structured option-strategy selection. SOTA abstracts the large option universe into strategy-level decisions while deterministic resolvers handle portfolio implementation. We develop SOTA by post-training Qwen3.8-27B with supervised fine-tuning followed by reinforcement learning. SOTA is evaluated on options on nine large-ca"
+    },
+    {
+      "name": "AMAP-ML/Tree-GRPO",
+      "url": "https://github.com/AMAP-ML/Tree-GRPO",
+      "summary": "[ICLR 2026] Tree Search for LLM Agent Reinforcement Learning",
+      "stars": 420,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "large-language-model",
+        "llm",
+        "reinforcement-learning",
+        "tree"
+      ],
+      "readme_excerpt": "Tree Search for LLM Agent Reinforcement Learning\n1,2 ,\nZiyu Ma 2 ,\nYong Wang 2† ,\nGuanhua Chen 3 ,\nXiangxiang Chu 2 ,\nLiaoni Wu 1\n1 Xiamen University &nbsp;&nbsp;\n2 AMAP, Alibaba Group &nbsp;&nbsp;\n3 Southern University of Science and Technology\n† Project leader. &nbsp;&nbsp;&nbsp;\nNews\n[Jan 27, 2026]: 🌲🌲 Our paper is accepted by ICLR 2026.\n[Sep 25, 2025]: Codebase released. (work in progress)\nTable of contents\nOverview\nQuick start\nPreliminary results\nAcknowledgement\nCitation\nOverview\nWe propose Tree-GRPO, adopting a tree-search rollout strategy in place of independent chain-based rollouts for LLM agent RL. Based on ReAct step-level nodes, Tree-GRPO carries out rollout sampling over a semantically well-defined search tree. The Tree-GRPO brings two major advantages: (i) Less rollout budget , (ii) Tree-based process supervion signal .\nThe overview of Tree-GRPO training pipeline.\nBased on Qwen2.5-3b, our Tree-GRPO achieves superior performance over the chain-based method while using only a quarter of the rollout budget.\nQuick Start\nInstallation\nRL Environment\nRetriever Environment\nDataset\nDownload the wiki dump indexing and corpus.\nProcess the single-hop QA and multi-hop QA datasets i"
+    }
+  ]
+}

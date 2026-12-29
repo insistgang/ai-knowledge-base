@@ -117,6 +117,98 @@
         "machine-learning-internships"
       ],
       "readme_excerpt": "AI & Machine Learning Internships 2027\n🚀 Live AI, machine learning, and data science internships for students, refreshed through the Zapply job pipeline.\nWebsite & Autofill Extension\nExplore Zapply's website and check out:\nOur Chrome extension, which autofills job applications in seconds.\nA dedicated job board featuring the latest openings across various roles.\nUser accounts with multiple profiles for different resume types and roles.\nJob application tracking with streaks and commitment awards.\nExperience an advanced career journey with us! 🚀\nExplore Around\nConnect and seek advice from a growing network of fellow students and new grads.\n&nbsp;&nbsp;\n🤖 Machine Learning & AI Engineering\nCompany Role Location Posted Visa Apply\nQuEra Computing Applied AI Engineer-Intern Boston, MA, USA 2h ✅ Sponsor\nTesla Internship, Machine Learning Software Engineer, Information Security (Summer 2027) Bellevue, WA, United States First seen 16h ✅ Sponsor\nTesla Internship, Computer Vision Engineer, Cell Qualification (Summer 2027) Palo Alto, CA, United States First seen 16h ✅ Sponsor\nWaymo 2027 Summer Intern, MS/PhD, Machine Learning Intern Mountain View, California 19h ✅ Sponsor\nIntuitive Computer Visi"
+    },
+    {
+      "name": "milvus-io/milvus.io",
+      "url": "https://github.com/milvus-io/milvus.io",
+      "summary": "Milvus  official website.",
+      "stars": 52,
+      "language": "TypeScript",
+      "topics": [
+        "anns",
+        "database",
+        "milvus",
+        "vector"
+      ],
+      "readme_excerpt": "Milvus.io Official website\nInit Submodule\nInstall Dependency\nGenerate .env.development file\nRun the development server\nAdd shadcn ui components\nHow to contribute\n1. fork the repo\n2. checkout the preview branch\n3. create a new feature branch based on the preview branch\n4. pull request to the preview branch\nLearn More\nNext.js\nTailwindcss\nShadcn UI"
+    },
+    {
+      "name": "zilliztech/milvus-skill",
+      "url": "https://github.com/zilliztech/milvus-skill",
+      "summary": "Agent skill that teaches LLMs to operate Milvus vector database using pymilvus — connection,     collections, vector CRUD, search, hybrid search, full-text search, indexing, RBAC, and common    patterns like RAG",
+      "stars": 52,
+      "language": "unknown",
+      "topics": [
+        "agent-skill",
+        "claude-code",
+        "llm",
+        "milvus",
+        "pymilvus",
+        "vector-database",
+        "zilliz"
+      ],
+      "readme_excerpt": "milvus-skill\nAn agent skill that teaches LLMs how to use pymilvus to operate Milvus vector database.\nWhat's Included\nSKILL.md — Main skill definition with connection, collection management, vector operations, and index management\nreferences/ — Detailed reference docs for each feature area:\ncollection.md — Data types, schema fields, collection operations\nvector.md — Insert, search, hybrid search, full-text search, iterators, filters\nindex.md — Index types, metric types, create/manage indexes\npartition.md — Partition CRUD\ndatabase.md — Database management\nuser-role.md — RBAC: users, roles, privileges\npatterns.md — Common patterns (RAG, semantic search, hybrid search, full-text search)\nInstall as Claude Code Skill\nCapabilities\nConnect to Milvus Lite, Standalone, Cluster, or Zilliz Cloud\nCreate collections with quick or custom schemas\nInsert, upsert, search, query, get, delete vectors\nHybrid search with RRF/Weighted reranking\nFull-text search with BM25\nPaginated iteration over large result sets\nIndex management (AUTOINDEX, HNSW, IVF FLAT, etc.)\nPartition, database, and RBAC management\nRequirements\nPython 3.8+\npymilvus ( pip install pymilvus )"
+    },
+    {
+      "name": "pinecone-io/pinecone-java-client",
+      "url": "https://github.com/pinecone-io/pinecone-java-client",
+      "summary": "The official Java client for the Pinecone vector database",
+      "stars": 51,
+      "language": "Java",
+      "topics": [
+        "embeddings",
+        "java",
+        "pinecone",
+        "rag",
+        "sdk",
+        "vector-database",
+        "vector-search"
+      ],
+      "readme_excerpt": "Pinecone Java SDK\nThe Pinecone Java SDK lets JVM applications interact with Pinecone services.\nRequirements\npinecone-client requires at least Java 1.8.\nInstallation\npinecone-client can be installed from Maven Central for use as a maven dependency in the following ways:\nMaven:\n[comment]: <> (^ [pc:VERSION LATEST RELEASE])\nGradle:\n[comment]: <> (^ [pc:VERSION LATEST RELEASE])\nAlternatively, you can use our standalone uberjar pinecone-client-6.3.1-all.jar, which bundles the Pinecone\nSDK and all dependencies together. You can include this in your classpath like you do with any 3rd party JAR without\nhaving to obtain the pinecone-client dependencies separately.\n[comment]: <> (^ [pc:VERSION LATEST RELEASE])\nUsage\nInitializing the client\nBefore you can use the Pinecone Java SDK, you must sign up for a Pinecone account and find your API key in the Pinecone\nconsole dashboard at\nUsing apiKey\nThe Pinecone class is your main entry point into the Pinecone Java SDK. Build it with your API key. The client does\nnot read the PINECONE API KEY environment variable on its own, so pass the value in yourself. Create one Pinecone\ninstance and reuse it, because each instance holds its own HTTP connection p"
+    },
+    {
+      "name": "zepdb/zeppelin",
+      "url": "https://github.com/zepdb/zeppelin",
+      "summary": "Open-source, S3-native vector and full-text search engine. Fast, cheap, self-hostable.",
+      "stars": 51,
+      "language": "Rust",
+      "topics": [
+        "bm25",
+        "database",
+        "fulltextsearch",
+        "objectstorage",
+        "s3",
+        "vector-database",
+        "vector-search"
+      ],
+      "readme_excerpt": "Zeppelin\nAn S3-native vector search engine. Object storage is the source of truth. Nodes are stateless.\nWhy Zeppelin\nMost vector databases replicate your data across SSD-backed nodes and keep\nindexes memory-resident — you pay for that fleet whether you query it or\nnot. Zeppelin stores everything (vectors, indexes, WAL, manifest) in object\nstorage and keeps nodes stateless. A warm dense query is one conditional\nmanifest GET plus two bounded waves of parallel range reads — a quantized\ncoarse scan, then an exact rerank — so compute scales with query volume,\nstorage scales at object-store prices, and any node, including one that\njust booted, can serve any namespace. There is no rebalancing, no replica\nfleet, and nothing to lose when a node dies. The design target is recall\nparity with memory-resident engines at structurally lower cost, not peak\nQPS.\nFeatures\nS3-native -- Object storage is the single source of truth\nStateless nodes -- Any node can serve any query\nIVF indexing -- Scale-aware IVF-Flat partitioning and Hierarchical ANN\nQuantization -- 2-bit Extended-RaBitQ with exact f32 rerank (production default), SQ8 (4x), PQ (16-32x), and f16 storage\nBM25 full-text search -- Inverted i"
+    },
+    {
+      "name": "ayoubnabil/aiondb",
+      "url": "https://github.com/ayoubnabil/aiondb",
+      "summary": "PostgreSQL-compatible SQL, graph, and vector database built from scratch in Rust.",
+      "stars": 51,
+      "language": "Rust",
+      "topics": [
+        "aiondb",
+        "database",
+        "database-engine",
+        "distributed-systems",
+        "embedded-database",
+        "graph-database",
+        "graph-rag",
+        "hnsw",
+        "pgwire",
+        "postgresql",
+        "postgresql-compatible",
+        "rag",
+        "rust",
+        "rust-database",
+        "sql",
+        "vector-database",
+        "vector-search"
+      ],
+      "readme_excerpt": "AionDB\n======\nAionDB is a Rust database. It speaks the PostgreSQL wire protocol, stores\nrows on disk through its own storage engine, and adds vector and graph\naccess paths on top of the same catalog.\nStatus: v0.5. Alpha. Not for production data.\nThe v0.5 line covers installation, configuration, planner performance\nand release packaging.\nQuick start\nPrebuilt images:\ngit clone\ncd aiondb\ncp quickstart.env .env\ndocker compose --profile studio up\nStudio:\npsql:\nsource .env\nPGPASSWORD=\"$AIONDB BOOTSTRAP PASSWORD\" \\\npsql \"host=127.0.0.1 port=${AIONDB PGWIRE PORT:-5432} \\\ndbname=default user=$AIONDB BOOTSTRAP USER sslmode=disable\"\nRelease binary (downloads start working with the first v0.5 release):\ncurl -fsSL sh\naiondb init --data-dir ./data/aiondb\naiondb serve --config ./data/aiondb/aiondb.conf\naiondb init creates the data directory and writes an aiondb.conf with\ngenerated bootstrap credentials, printed once. If the data directory is not\non an encrypted filesystem, uncomment AIONDB ALLOW UNENCRYPTED STORAGE=true\nin the generated file (development only). See packaging/INSTALL.md .\nFrom source:\ncargo build --release -p aiondb-server --bin aiondb\ntarget/release/aiondb --version\nWhat works to"
     }
   ]
 }

@@ -1,0 +1,117 @@
+{
+  "source": "github",
+  "collected_at": "2026-12-14T00:00:00Z",
+  "items": [
+    {
+      "name": "Tinaliu0123/PolicyIK",
+      "url": "https://github.com/Tinaliu0123/PolicyIK",
+      "summary": "PolicyIK: High-Precision Inverse Kinematics for Robot Arms with Reinforcement Learning (ICLR 2027)",
+      "stars": 122,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "PolicyIK: High-Precision Inverse Kinematics for Robot Arms with Reinforcement Learning\nYuhan Liu 1 , Xinqi Liu 1 , Zixuan Dong 1 , Keith W. Ross 2 , Shenji Wan 1\n1 New York University &nbsp; 2 New York University Abu Dhabi &nbsp; Equal contribution\nPolicyIK is a goal-conditioned reinforcement learning policy for high-precision inverse kinematics (IK) of robot arms. In simulation and when trained directly on a physical OpenArm, it reaches and holds full end-effector poses within 1 mm and 0.2° on more tasks than classic IK controllers.\n📝 Table of Contents\nProject Structure\nSimulation\nInstallation\nData and Checkpoints\nQuick Start\nTraining\nEvaluation\nReal Robot\nCitation\nProject Structure\nSimulation\nIn simulation, we train PolicyIK with PPO in Isaac Lab and evaluate it on 4,120 held-out tasks. The commands in this section run from simulation/ .\nInstallation\n[!NOTE]\nThe scripts set OMNI KIT ACCEPT EULA=YES , which accepts the NVIDIA Omniverse license of Isaac Sim.\nData and Checkpoints\nThe data and the checkpoints are part of the repository. All poses are end-effector poses of openarm hand in the robot base frame, with quaternions in (w, x, y, z) order.\nFile Content\ndata/source set.npz 20"
+    },
+    {
+      "name": "THU-BPM/RLCSD",
+      "url": "https://github.com/THU-BPM/RLCSD",
+      "summary": "[ICLR 2027] Source code of paper \"RLCSD: Reinforcement Learning with Contrastive On-Policy Self-Distillation\"",
+      "stars": 121,
+      "language": "Python",
+      "topics": [
+        "large-language-models",
+        "llm",
+        "on-policy-distillation",
+        "opd",
+        "opsd",
+        "reinforcement-learning",
+        "self-distillation"
+      ],
+      "readme_excerpt": "RLCSD: Reinforcement Learning with Contrastive On-Policy Self-Distillation\nIntroduction\nOn-policy self-distillation (OPSD) gives reasoning models dense, token-level\nsupervision by aligning the student's distribution with a teacher distribution\nconditioned on privileged context, typically a verified solution. This context\ncan also favor shorter, more assertive phrasing and suppress exploratory\nreasoning. We call this privilege-induced style drift : the resulting\nsignal concentrates on style tokens and dilutes supervision on\ntask-bearing tokens , contributing to premature response-length shrinkage\nand, in some methods, training instability.\nRLCSD contrasts the teacher–student gaps under a correct and an incorrect\nreference solution, presented with the same prompt template. This suppresses\nshared stylistic shifts and makes the remaining token-level signal more\nfocused on task correctness. RLCSD uses that signal to modulate the\nverifier-derived GRPO advantage while preserving its update direction.\nAcross Qwen3 (1.7B / 4B / 8B) and Olmo-3-7B-Think, RLCSD achieves the highest\nmath and logic averages among the evaluated methods. Math training uses\nDeepMath, with evaluation on AMC23, AIME2"
+    },
+    {
+      "name": "conglu1997/v-d4rl",
+      "url": "https://github.com/conglu1997/v-d4rl",
+      "summary": "Challenges and Opportunities in Offline Reinforcement Learning from Visual Observations",
+      "stars": 118,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "V-D4RL\nV-D4RL provides pixel-based analogues of the popular D4RL benchmarking tasks, derived from the dm control suite, along with natural extensions of two state-of-the-art online pixel-based continuous control algorithms, DrQ-v2 and DreamerV2, to the offline setting. For further details, please see the paper:\nChallenges and Opportunities in Offline Reinforcement Learning from Visual Observations ; Cong Lu , Philip J. Ball , Tim G. J. Rudner, Jack Parker-Holder, Michael A. Osborne, Yee Whye Teh. Published at TMLR, 2023.\nBenchmarks\nThe V-D4RL datasets can be found on Google Drive[^1]. These must be downloaded before running the code. Assuming the data is stored under vd4rl data , the file structure is:\nA complete listing of the datasets in main is given in Table 5, Appendix A.\n(Update, Dec 2023): Our datasets are now compatible with torch/rl!\nBaselines\nEnvironment Setup\nRequirements are presented in conda environment files named conda env.yml within each folder. The command to create the environment is:\nAlternatively, dockerfiles are located under dockerfiles , replace > in the files with your own user ID from the command id -u .\nV-D4RL Main Evaluation\nExample run commands are give"
+    },
+    {
+      "name": "shapsider/PertMind",
+      "url": "https://github.com/shapsider/PertMind",
+      "summary": "PertMind: perturbation-derived reinforcement learning for emergent biological reasoning",
+      "stars": 118,
+      "language": "unknown",
+      "topics": [],
+      "readme_excerpt": "PertMind\nPertMind is a biological language model built around a central discovery: cellular perturbation atlases can be turned into reinforcement-learning environments, where measured gene responses act as computable reward signals for biological reasoning. Rather than relying on manually curated reasoning traces, PertMind combines trusted-trajectory supervised initialization with perturbation-derived reinforcement signals to train a model for perturbation-centered inference and representation learning.\nThis GitHub repository is the project landing page. The model weights, tokenizer, and runnable inference scripts are available at Hugging Face: tzcfly/PertMind .\nFigure 1. Schematic scope of the capabilities enabled by PertMind. Reasoning-based applications use natural-language inference for perturbation-response prediction, perturbation prioritization, mechanism reasoning, and proposal planning. Embedding-based applications encode PertMind-generated biological profiles into reusable molecular, cellular, and donor representations for reference mapping, cellular perturbation-response prediction, and donor-level tumor-state reference mapping. The figure summarizes the intended capabil"
+    },
+    {
+      "name": "Necolizer/awesome-rl-for-agents",
+      "url": "https://github.com/Necolizer/awesome-rl-for-agents",
+      "summary": "A curated list of reinforcement learning (RL) for agents.",
+      "stars": 117,
+      "language": "unknown",
+      "topics": [
+        "agents",
+        "ai-agent",
+        "awesome",
+        "awesome-list",
+        "reinforcement-learning"
+      ],
+      "readme_excerpt": "Awesome RL for Agents\nA curated list of reinforcement learning (RL) for agents.\nThis list collects papers, tools, and demos that demonstrate how reinforcement learning can be applied to train or tune LLM/MLLM agents, with a focus on research-driven, computer-using, and tool-integrated agent behaviors. It is not associated with any survey or review — just a personal, living collection of resources on RL for agents. I’ll keep updating it as long as I’m still working in this area.\nTable of Contents\n📚 Papers & Research\n🕹️ Benchmarks\n🧪 Demos & Projects\n🧰 Toolkits & Frameworks\n📄 Tutorials & Blog Posts\n🔗 Related Awesome Lists\n🤝 Contributing\n📚 Papers & Research\nSurvey & Review\nThe Landscape of Agentic Reinforcement Learning for LLMs: A Survey [[Preprint'25]]( [[AwesomeList]](\nA Survey of LLM-based Deep Search Agents: Paradigm, Optimization, Evaluation, and Challenges [[Preprint'25]]( [[AwesomeList]](\nDeep Research Agents : A Systematic Examination And Roadmap [[Preprint'25]]( [[AwesomeList]](\nRL for Computer-using Agents\nA³ : Learning CLI Agents with Structured Action Credit under Selective Observation [[NeurIPS'26]]( [[Code]]( [[Model]](\nTMax : A Simple Recipe for Terminal Agents [[Prepri"
+    },
+    {
+      "name": "tudelft/optimal_quad_control_RL",
+      "url": "https://github.com/tudelft/optimal_quad_control_RL",
+      "summary": "End-to-end optimal quadcopter control through Reinforcement Learning",
+      "stars": 115,
+      "language": "C",
+      "topics": [],
+      "readme_excerpt": "optimal quad control RL\nTraining code for the G&CNet neural controller from MonoRace — our\nmonocular-vision drone racing system that won the 2025 Abu Dhabi\nAutonomous Drone Racing Championship.\nThis repo covers the controller only: an MLP policy trained with\nStable-Baselines3 PPO in a vectorized quadcopter racing environment.\nThe full perception + planning + control stack, and the rest of the\nexperimental results, are described in the paper.\nFor the gate-detection dataset see\ntudelft/MonoRaceGate.\nCitation\nFree to use. Please refer to the corresponding paper:\nPreprint: arXiv:2601.15222\nInstall\nUsage\nTrain from an options file (defaults to options.json ):\nSimulate a trained model (opens an OpenCV window; key bindings print\non launch):\ne.g. to fly M16, the fastest policy from the paper:\nFind the best checkpoint of a training run by tensorboard reward:\nPrints the path of the .zip with the highest rollout/ep rew mean .\nExport a trained policy to a C source file for onboard deployment:\nBy default this reads options.json alongside the model for the flight\nplan and writes / .c . Override with\n--name , --output , --options as needed.\nbest models/\nContains every controller discussed in the"
+    },
+    {
+      "name": "Infini-AI-Lab/astraflow",
+      "url": "https://github.com/Infini-AI-Lab/astraflow",
+      "summary": "Dataflow-Oriented Reinforcement Learning for (Multi-)Agentic LLMs",
+      "stars": 115,
+      "language": "Python",
+      "topics": [
+        "agentic-ai",
+        "llm",
+        "llm-rl",
+        "mlsys",
+        "reinforcement-learning",
+        "rl"
+      ],
+      "readme_excerpt": "AstraFlow is a dataflow-oriented reinforcement learning system designed for better flexibility and scalability.\nAstraFlow natively supports the following for LLM RL training without any feature-specific system engineering :\nFully Async Multi-policy collaborative RL\nElastic heterogeneous cross-region rollouts\nSubstitutable rollout and trainer service\nComposable data algorithms\nFully Async Multi-policy Collaborative RL Training : multiple policies train together, each as an independent trainer with its own data and weight stream.\nNews\n[2026/07] AstraFlow v0.1.2 images released — transformers 5.8 / SGLang 0.5.13 stack, new Qwen3.5-4B (Gated-DeltaNet) math recipes, Megatron-image build fix. Both images validated end-to-end on 8×H100 (400-step math-RL runs incl. eval). See docker/README.md .\n[2026/06] New recipe: dynamic recursive agent on TextCraft — a multi-turn agent that recursively spawns sub-agents sharing inventory under a team reward. See the recipe docs.\n[2026/06] AstraFlow v0.1.1 released — CUDA 13 image, SGLang 0.5.12, Megatron weight-sync training backend, and transformers 5 support. See the project website.\n[2026/05] AstraFlow v0.1.0 released — first public release of the f"
+    },
+    {
+      "name": "AquaHorseM/Awesome-Diffusion-Flow-RL",
+      "url": "https://github.com/AquaHorseM/Awesome-Diffusion-Flow-RL",
+      "summary": "A curated list of papers and tools for reinforcement learning and reward optimization with diffusion and flow models — from image generation and language reasoning to robot control and scientific discovery.",
+      "stars": 115,
+      "language": "unknown",
+      "topics": [],
+      "readme_excerpt": "Awesome Diffusion & Flow RL\nA curated list of papers and tools for reinforcement learning and reward optimization with diffusion and flow models — from image generation and language reasoning to robot control and scientific discovery.\nWe focus on algorithms : how rewards improve a generative policy, how different updates connect, and where to start implementing them. Each paper has a concise, one-sentence summary.\nLast updated: Oct. 31, 2026\nOverview\nAim & Scope\nThis repository offers an algorithm-focused map of reward-driven learning for diffusion and flow models. It covers policy gradients, value-based methods, preference optimization, reward gradients, reward-weighted matching, stochastic control, world-model RL, and closely related inference or distillation methods when they help explain the field.\nMethod Family and Domain / Task are the two main ways to browse the collection. Rather than cataloging every relevant paper, we curate work that we believe matters to the field and can offer useful ideas or new perspectives to readers exploring it.\nWe organize papers by their main contribution: Core Methods emphasizes broadly applicable algorithmic ideas, while domain-specific sectio"
+    },
+    {
+      "name": "FinStep-AI/Alpha-R1",
+      "url": "https://github.com/FinStep-AI/Alpha-R1",
+      "summary": "Alpha Screening with LLM Reasoning via Reinforcement Learning",
+      "stars": 114,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "English 中文\nAlpha-R1: Alpha Screening with LLM Reasoning via Reinforcement Learning\nAlpha-R1 是一个面向量化 Alpha 筛选的推理增强型 LLM，基于 Qwen3-8B 通过 GRPO 强化学习训练。本仓库是论文\nAlpha-R1: Alpha Screening with LLM Reasoning via Reinforcement Learning\n的配套实现。\nOverview (项目概览)\nAlpha-R1 从 Alpha101 候选因子池中筛选因子。它不把 alpha 当作裸的时间序列，而是基于 语义化的因子描述 进行推理——每个因子如何起作用、何时有效、何时失效——并激活与当前市场环境相匹配的因子：\n1. 单因子回测 （论文 §3.1.3）：每个 Alpha101 因子在 qlib 上评估——因子值、IC/RankIC 与 top-k 组合——并保存为绩效向量 P i 。\n2. 因子描述生成 （§3.1.2/§3.2.1）：LLM（经由 OpenRouter）将每日行情/新闻文本迭代聚合为全局市场记忆 M global ，再将 M global + P i 映射为每个因子的结构化描述 α des 。\n3. Alpha-R1 推理 （§3.3）：因子描述拼接为决策上下文 prompt，模型以 ... 输出所选因子。\n4. 输出解析 ：对响应进行校验，并解析为 selections.json / summary.csv 。\n5. 策略回测 （§3.3，附录 F）：用固定的线性模型按所选因子为股票打分，按论文的执行协议（槽位轮换、VWAP 成交、手续费）产出净值曲线与指标。\nInstallation (安装)\nAPI 密钥（见 .env.example ）：\nUsage (使用方法)\n所有步骤的默认参数均从 configs/ 读取。\n1. Single-factor backtests (单因子回测)\n每个因子输出 result/alpha backtest/alphaNNN.json 。数据目录结构约定见 data/README.md 。\n2. Factor descriptions (因子描述生成)\nconfigs/generation.yaml 中的 OpenRouter 模型 id 特意留空——请在配置中填写，或通过 --model 传入。输出 data/market memory/M global.txt 与 result/alpha des/alphaNNN.txt 。\n3. Alpha-R1 inference (Alpha-R1 推理)\n通过 from pretrained 加载 FinStep/Alpha-R1 （默认 hf 后端；在 con"
+    },
+    {
+      "name": "VIPTankz/Wii-RL",
+      "url": "https://github.com/VIPTankz/Wii-RL",
+      "summary": "AI-Tango's Official Wii Reinforcement Learning Repository",
+      "stars": 114,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "AI-Tango's Official Wii Reinforcement Learning Repository\nPlease watch the video which explains how to use this repository in detail!\n(Video)\nOverview\nThis repository contains code to allow Reinforcement Learning agents to play Wii games.\nIn this repo, we provide an example of:\nA Mario Kart Wii environment, using Luigi Circuit against Hard CPUs on 150cc.\nA Reinforcement Learning algorithm (Beyond The Rainbow), which is setup and ready to interact with the environment.\nThis algorithm is able to get first place in approximately one day of training using an RTX4090.\nThe algorithm can still be run on lighter hardware, but may take slightly longer.\nBeyond The Rainbow (BTR) algorithm, accepted at ICML 2025 (Poster):\nPaper!\nInstallation Instructions\n1. Prerequisites\nWindows:\nDownload Python 3.12\n(It needs to be this version as the Dolphin Scripting Fork relies on it)\nDownload Visual Studio's C++ build tools package\nthen install Desktop development with C++\nLinux:\nYou need to have Python 3.12 or higher installed system-wide using your package manager. If you're using a virtual environment, the version should match the system Python version.\nMac OS:\nYou need to have Python 3.12 or higher in"
+    }
+  ]
+}

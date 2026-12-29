@@ -1,0 +1,162 @@
+{
+  "source": "github",
+  "collected_at": "2026-11-11T00:00:00Z",
+  "items": [
+    {
+      "name": "Chen-zexi/vllm-cli",
+      "url": "https://github.com/Chen-zexi/vllm-cli",
+      "summary": "A command-line interface tool for serving LLM using vLLM.",
+      "stars": 507,
+      "language": "Python",
+      "topics": [
+        "llm",
+        "llm-inference",
+        "llm-tools",
+        "vllm"
+      ],
+      "readme_excerpt": "vLLM CLI\nA command-line interface tool for serving Large Language Models using vLLM. Provides both interactive and command-line modes with features for configuration profiles, model management, and server monitoring.\nInteractive terminal interface with GPU status and system overview\nTip: You can customize the GPU stats bar in settings\nFeatures\n🎯 Interactive Mode - Rich terminal interface with menu-driven navigation\n⚡ Command-Line Mode - Direct CLI commands for automation and scripting\n🤖 Model Management - Automatic discovery of local models with HuggingFace and Ollama support\n🔧 Configuration Profiles - Pre-configured and custom server profiles for different use cases\n📊 Server Monitoring - Real-time monitoring of active vLLM servers\n🖥️ System Information - GPU, memory, and CUDA compatibility checking\n📝 Advanced Configuration - Full control over vLLM parameters with validation\nQuick Links: 📖 Docs 🚀 Quick Start 📸 Screenshots 📘 Usage Guide ❓ Troubleshooting 🗺️ Roadmap\nWhat's New in v0.2.5\nMulti-Model Proxy Server (Experimental)\nThe Multi-Model Proxy is a new experimental feature that enables serving multiple LLMs through a single unified API endpoint. This feature is currently under ac"
+    },
+    {
+      "name": "hangwin/mcp-chrome",
+      "url": "https://github.com/hangwin/mcp-chrome",
+      "summary": "Chrome MCP Server is a Chrome extension-based Model Context Protocol (MCP) server that exposes your Chrome browser functionality to AI assistants like Claude, enabling complex browser automation, content analysis, and semantic search.",
+      "stars": 12598,
+      "language": "TypeScript",
+      "topics": [],
+      "readme_excerpt": "Chrome MCP Server 🚀\n🌟 Turn your Chrome browser into your intelligent assistant - Let AI take control of your browser, transforming it into a powerful AI-controlled automation tool.\n📖 Documentation : English 中文\nThe project is still in its early stages and is under intensive development. More features, stability improvements, and other enhancements will follow.\n🎯 What is Chrome MCP Server?\nChrome MCP Server is a Chrome extension-based Model Context Protocol (MCP) server that exposes your Chrome browser functionality to AI assistants like Claude, enabling complex browser automation, content analysis, and semantic search. Unlike traditional browser automation tools (like Playwright), Chrome MCP Server directly uses your daily Chrome browser, leveraging existing user habits, configurations, and login states, allowing various large models or chatbots to take control of your browser and truly become your everyday assistant.\n✨ New Features(2025/12/30)\nA New Visual Editor for Claude Code & Codex , for more detail here: VisualEditor\n✨ Core Features\n😁 Chatbot/Model Agnostic : Let any LLM or chatbot client or agent you prefer automate your browser\n⭐️ Use Your Original Browser : Seamlessly inte"
+    },
+    {
+      "name": "memodb-io/memobase",
+      "url": "https://github.com/memodb-io/memobase",
+      "summary": "User Profile-Based Long-Term Memory for AI Chatbot Applications. ",
+      "stars": 2991,
+      "language": "Python",
+      "topics": [
+        "ai-companion",
+        "ai-memory",
+        "chatgpt",
+        "llm-application",
+        "llm-memory",
+        "long-term-memory",
+        "memory",
+        "rag",
+        "retrieval",
+        "user-memory"
+      ],
+      "readme_excerpt": "<a href=\"\nMemobase\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\nNews\n🚀 Meet Acontext, Context Data Platform that Improves your Agent with Experiences.\nMemobase is a user profile-based memory system designed to bring long-term user memory to your LLM applications. Whether you're building virtual companions, educational tools, or personalized assistants, Memobase empowers your AI to remember , understand , and evolve with your users.\nMemobase offers the perfect balance for your product among various memory solutions. At Memobase, we focus on three key metrics simultaneously:\nPerformance : Although Memobase is not specifically designed for RAG/search tasks, it still achieves top-tier search performance in the LOCOMO benchmark.\nLLM Cost : Memobase includes a built-in buffer for each user to batch-process their chats, allowing the overhead to be distributed efficiently. Additionally, we carefully design our prompts and workflows, ensuring there are no \"agents\" in the system that could lead to excessive costs.\nLatency : Memobase works similarly to the memory system behind ChatGPT: for each user, there is always a user profile and event timeline availabl"
+    },
+    {
+      "name": "smallnest/goskills",
+      "url": "https://github.com/smallnest/goskills",
+      "summary": "A tool supports OPENAI and other LLMs with Claude Skills, you can also use it as a subagent",
+      "stars": 193,
+      "language": "Go",
+      "topics": [],
+      "readme_excerpt": "GoSkills - Claude Skills Management Tool\nEnglish 简体中文\nA powerful command-line tool to parse, manage, and execute Claude Skill packages. GoSkills is designed according to the specifications found in the official Claude documentation.\nFeatures\nSkill Management : List, search, parse, and inspect Claude skills from local directories\nRuntime Execution : Execute skills with LLM integration (OpenAI, Claude, and compatible APIs)\nWeb Interface : Interactive chat UI with real-time updates, session replay, and rich artifact rendering (PPT, Podcasts)\nRich Content Generation : Generate PowerPoint presentations (via Slidev) and Podcast audio\nDeep Research : Recursive analysis and self-correction capabilities for in-depth investigation\nBuilt-in Tools : Shell commands, Python execution, file operations, web fetching, and search\nMCP Support : Model Context Protocol (MCP) server integration\nInternationalization : Full support for English and Chinese languages\nComprehensive Testing : Full test suite with coverage reports\nInstallation\nFrom Source\nUsing Homebrew\nOr:\nQuick Start\nBuilt-in Tools\nGoSkills includes a comprehensive set of built-in tools for skill execution:\nShell Tools : Execute shell comman"
+    },
+    {
+      "name": "epiral/bb-browser",
+      "url": "https://github.com/epiral/bb-browser",
+      "summary": "Your browser is the API. CLI + MCP server for AI agents to control Chrome with your login state.",
+      "stars": 6267,
+      "language": "TypeScript",
+      "topics": [],
+      "readme_excerpt": "bb-browser\nBadBoy Browser\nYour browser is the API. No keys. No bots. No scrapers.\nEnglish · 中文\nYou're already logged into Twitter, Reddit, YouTube, Zhihu, Bilibili, LinkedIn, GitHub — bb-browser lets AI agents use that directly .\n103 commands across 36 platforms. All using your real browser's login state. Full list →\nThe idea\nThe internet was built for browsers. AI agents have been trying to access it through APIs — but 99% of websites don't offer one.\nbb-browser flips this: instead of forcing websites to provide machine interfaces, let machines use the human interface directly. The adapter runs eval inside your browser tab, calls fetch() with your cookies, or invokes the page's own webpack modules. The website thinks it's you. Because it is you.\nPlaywright / Selenium Scraping libs bb-browser\nBrowser Headless, isolated No browser Your real Chrome\nLogin state None, must re-login Cookie extraction Already there\nAnti-bot Detected easily Cat-and-mouse Invisible — it IS the user\nComplex auth Can't replicate Reverse engineer Page handles it itself\nQuick Start\nInstall\nUse\nOpenClaw (no extension needed)\nIf you use OpenClaw, bb-browser runs directly through OpenClaw's built-in browser — no"
+    },
+    {
+      "name": "firecrawl/firecrawl-app-examples",
+      "url": "https://github.com/firecrawl/firecrawl-app-examples",
+      "summary": "🔥 This repository contains complete application examples, including websites and other projects, developed using Firecrawl.",
+      "stars": 879,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "ai",
+        "ai-scraping",
+        "data",
+        "examples",
+        "html-to-markdown",
+        "llm",
+        "markdown",
+        "rag",
+        "scrapers",
+        "templates",
+        "web-crawler"
+      ],
+      "readme_excerpt": "Firecrawl App Examples Repository\nThis repository contains example applications developed using Firecrawl. These examples demonstrate various implementations and use cases for Firecrawl.\nGetting Started\nTo explore these examples:\n1. Clone this repository to your local machine.\n2. Navigate to the specific example directory you're interested in.\n3. Follow the README instructions within each project directory for setup and running the application."
+    },
+    {
+      "name": "danilop/MCP2Lambda",
+      "url": "https://github.com/danilop/MCP2Lambda",
+      "summary": "Run any AWS Lambda function as a Large Language Model (LLM) tool without code changes using Anthropic's Model Context Protocol (MCP).",
+      "stars": 110,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "aws",
+        "aws-lambda",
+        "generative-ai",
+        "mcp",
+        "serverless"
+      ],
+      "readme_excerpt": "MCP2Lambda\n<a href=\"\nRun any AWS Lambda function as a Large Language Model (LLM) tool without code changes using Anthropic's Model Context Protocol (MCP).\nThis MCP server acts as a bridge between MCP clients and AWS Lambda functions, allowing generative AI models to access and run Lambda functions as tools. This is useful, for example, to access private resources such as internal applications and databases without the need to provide public network access. This approach allows the model to use other AWS services, private networks, and the public internet.\nFrom a security perspective, this approach implements segregation of duties by allowing the model to invoke the Lambda functions but not to access the other AWS services directly. The client only needs AWS credentials to invoke the Lambda functions. The Lambda functions can then interact with other AWS services (using the function role) and access public or private networks.\nThe MCP server gives access to two tools:\n1. The first tool can autodiscover all Lambda functions in your account that match a prefix or an allowed list of names. This tool shares the names of the functions and their descriptions with the model.\n2. The second"
+    },
+    {
+      "name": "sooperset/mcp-atlassian",
+      "url": "https://github.com/sooperset/mcp-atlassian",
+      "summary": "MCP server for Atlassian tools (Confluence, Jira)",
+      "stars": 6252,
+      "language": "Python",
+      "topics": [
+        "atlassian",
+        "confluence",
+        "jira",
+        "mcp"
+      ],
+      "readme_excerpt": "MCP Atlassian\nLet your AI assistant search, read and update Jira and Confluence . Works with Atlassian Cloud and with Server/Data Center, in any client that supports the Model Context Protocol.\nSet up\nPaste this into Claude Code, Codex, Cursor or another agent that can run commands on your computer:\nThe agent installs the server, adds it to your client and checks the connection. You tell it your site address and paste an API token into a file on your computer. The token does not go into the chat.\nSet up by hand\n1. Install uv.\n2. Create an API token.\n3. Add this to your client's MCP configuration and restart the client:\nFor Server/Data Center, replace the username and API token with JIRA PERSONAL TOKEN and CONFLUENCE PERSONAL TOKEN .\nInstallation covers each client, Docker and pip. Authentication covers OAuth 2.0.\nTry it\n\"Which issues assigned to me are due this week?\"\n\"Read the meeting notes under this Confluence page and create a Jira story for each action item.\"\n\"Move PROJ-123 to In Review and add a comment that says what changed.\"\n\"Write a Confluence page that summarizes what we finished this sprint.\"\nWhat it can do\nJira Confluence\nFind Search with JQL, boards, sprints, worklogs"
+    },
+    {
+      "name": "juspay/neurolink",
+      "url": "https://github.com/juspay/neurolink",
+      "summary": "The pipe layer of an AI nervous system — one interface connecting provider neurons to your application, across three inference types: generate, stream, and a calibrated decide (via TypeSafe Jev). MCP-native, voice (TTS/STT/realtime), RAG, memory, file processors. Powers Tara, Yama and Clairvoyance at Juspay.",
+      "stars": 183,
+      "language": "TypeScript",
+      "topics": [
+        "agents",
+        "ai",
+        "ai-sdk",
+        "anthropic",
+        "automation",
+        "decision-model",
+        "developer-tools",
+        "jev",
+        "llm",
+        "local-first",
+        "mcp",
+        "model-context-protocol",
+        "neurolink",
+        "openai",
+        "rag",
+        "stt",
+        "tts",
+        "typesafe-ai",
+        "typescript",
+        "voice-ai"
+      ],
+      "readme_excerpt": "NeuroLink\nThe stream runtime for AI applications.\nAI is a stream, not a request. Tokens, tool calls, memory, voice and documents all travel on it.\nModels, tools and memory join the stream, do their work, put the result back, and leave.\nNeuroLink is the runtime that keeps that stream running.\nThink of a nervous system: LLM providers are the neurons, and connectors are the organs.\n→ Docs · → Quick Start · → npm · → Blog\n🧠 What is NeuroLink?\nNeuroLink is the stream runtime for AI applications. Providers — OpenAI, Anthropic, Google, AWS, Azure, Mistral, local runtimes like Ollama, and dozens more — are the neurons: each generates a different kind of intelligence, at a different cost and latency. NeuroLink is the runtime that carries that intelligence, as a stream, to the applications — the organs — that consume it, across three inference types: generate and stream produce text, decide produces a calibrated boolean / choice / score judgment instead. A curated model registry (64 models, 132 aliases) backs metadata, routing, and context-window checks out of the box, and hundreds more models are reachable through aggregator providers — 100+ via LiteLLM, 300+ via OpenRouter.\nExtracted from"
+    },
+    {
+      "name": "yibo365/agent-camp",
+      "url": "https://github.com/yibo365/agent-camp",
+      "summary": "AI Agent 面试知识库：覆盖 LLM、Prompt、RAG、MCP、Tool Use、Agent 架构、Multi-Agent、LangGraph、Claude Code、Codex CLI、工程化评估、安全与源码解析。",
+      "stars": 106,
+      "language": "CSS",
+      "topics": [
+        "agent",
+        "agent-engineering",
+        "agent-framework",
+        "prompt-engineering"
+      ],
+      "readme_excerpt": "agent-camp\n面向 AI Agent 工程师面试的系统化知识库：从 LLM、Prompt、RAG、工具调用，到 Agent 架构、多 Agent 协作、主流框架源码和生产工程化。\n这个仓库不是零散的文章合集，而是一套按“面试会怎么问、工程上怎么做”组织的 Agent 学习路线。内容覆盖从底层模型原理到真实系统落地的完整链路，适合准备 Agent 工程师、LLM 应用工程师、AI Infra / AI 应用后端、RAG 工程、Coding Agent 相关岗位面试。\n知识库覆盖什么\n1. 基础能力\n大模型基础 LLM ：Transformer、Tokenization、Embedding、预训练 / SFT / RLHF / DPO、推理参数、推理优化、模型选型、开源与闭源模型取舍。\n提示词工程 Prompt Engineering ：Few-shot、CoT / ToT / GoT、Self-Consistency、ReAct、系统提示词、模板工程、Prompt Injection 与压缩。\n上下文工程 Context Engineering ：上下文窗口、Lost in the Middle、长上下文模型、上下文压缩、会话历史、记忆系统、Context Caching、上下文污染。\n工具调用 Tool Use ：Function Calling、Schema 设计、并行工具调用、错误处理、MCP、MCP Server 生产化、权限与沙箱、自定义工具开发。\n2. RAG 与 Agent 架构\nRAG 检索增强 ：Naive RAG、Chunking、Embedding 模型、向量数据库、Hybrid Search、Reranking、HyDE / Step-back / Self-RAG、GraphRAG、Agentic RAG、RAG 评估。\nAgent 核心理论 ：Agent 定义、ReAct、Plan-and-Execute、Reflexion、Agent Loop、规划算法、记忆架构、Agent Skills、自我纠错。\nWorkflow 编排 ：LangGraph、LlamaIndex Workflows、Dify / Coze / FastGPT、顺序 / 并行 / 条件 / 循环编排、Workflow 与 Agent 的边界。\n多 Agent 协作 ：Supervisor、Swarm、Hierarchical、Network、A2A / ACP / AGNTCY 通信协议、Orchestrator-Worker、协作 / 辩论 / 投票、MetaGPT / ChatDev 案例。\n3. 框架、源码与真实工程\n主流 Agent 框架 ：LangChain / LangGraph、LlamaIndex、Claude Agent SDK、Op"
+    }
+  ]
+}

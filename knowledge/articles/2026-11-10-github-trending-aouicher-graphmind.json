@@ -1,0 +1,34 @@
+{
+  "id": "github-20261110-aouicher-graphmind",
+  "title": "aouicher/graphmind: GraphMind 是 Rust 编写的本地优先代码智能工具，用 tree-sitter 构建函数级知识图谱，结合向量检",
+  "source": "github-trending",
+  "source_url": "https://github.com/aouicher/graphmind",
+  "collected_at": "2026-11-10T00:00:00Z",
+  "summary": "GraphMind 是 Rust 编写的本地优先代码智能工具，用 tree-sitter 构建函数级知识图谱，结合向量检索与持久记忆，通过 25 个 MCP 工具供 AI 助手查询代码架构。",
+  "analysis": {
+    "tech_highlights": [
+      "基于 tree-sitter 的 AST 函数级知识图谱，声称支持 30+ 语言",
+      "本地 ONNX/OpenAI/Voyage AI 语义向量检索，支持跨会话持久记忆",
+      "25 个 MCP 工具，兼容 Claude Code、Cursor、Windsurf 等 MCP 客户端",
+      "跨仓库依赖链接，支持多项目共享依赖分析",
+      "声称相比原始搜索最多减少 5,700 倍 token 消耗（项目自述，未独立验证）"
+    ],
+    "relevance_score": 7,
+    "reason": "面向 AI 编码助手的代码图谱与记忆层，MCP 生态集成度高，对开发者有直接实用价值；但项目较新、社区验证与性能数据主要来自自述，尚不足以评为改变格局。",
+    "risks": []
+  },
+  "tags": [
+    "mcp",
+    "code-intelligence",
+    "knowledge-graph",
+    "rust",
+    "tree-sitter",
+    "ai-agent",
+    "embeddings"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "draft"
+}

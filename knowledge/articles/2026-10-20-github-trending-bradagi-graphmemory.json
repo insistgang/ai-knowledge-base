@@ -1,0 +1,35 @@
+{
+  "id": "github-20261020-bradagi-graphmemory",
+  "title": "bradAGI/GraphMemory: 基于 DuckDB 的嵌入式图数据库，集成向量、全文与混合检索及 GraphRAG 检索管线，支持图遍历、合并去重与可视",
+  "source": "github-trending",
+  "source_url": "https://github.com/bradAGI/GraphMemory",
+  "collected_at": "2026-10-20T00:00:00Z",
+  "summary": "基于 DuckDB 的嵌入式图数据库，集成向量、全文与混合检索及 GraphRAG 检索管线，支持图遍历、合并去重与可视化。",
+  "analysis": {
+    "tech_highlights": [
+      "基于 DuckDB 的嵌入式图数据库，单 Python 包部署",
+      "HNSW 向量检索、BM25 全文检索与可调权重的混合检索",
+      "GraphRAG 管线：混合检索→图扩展→上下文组装→LLM 问答",
+      "按属性键与关系去重的 Merge/Upsert，支持多跳遍历查询构建器",
+      "可选 DSPy 实体关系抽取与 NetworkX 图算法（PageRank、中心性、连通分量）",
+      "JSON/CSV/GraphML 导入导出与 D3.js 交互式可视化"
+    ],
+    "relevance_score": 7,
+    "reason": "将向量、全文、图遍历与 GraphRAG 管线整合进单一嵌入式 Python 包，对构建 RAG/知识图谱应用的开发者有直接帮助；但项目较新、社区与生产验证情况未知，且部分能力依赖可选组件，故未给更高分。",
+    "risks": []
+  },
+  "tags": [
+    "graphrag",
+    "graph-database",
+    "vector-search",
+    "duckdb",
+    "rag",
+    "knowledge-graph",
+    "python"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

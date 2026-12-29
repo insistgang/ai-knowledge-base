@@ -1,0 +1,931 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-10-11T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": 6.65,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/massCodeIO/massCode",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 6,
+        "originality": 5,
+        "formatting": 8
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "“数学笔记”等表述略模糊，README 中为 Math & Dev Tools 自然语言计算"
+        },
+        {
+          "field": "relevance",
+          "note": "AI/LLM 相关性偏弱，核心价值在开发者工作台整合而非 AI 能力"
+        }
+      ],
+      "overall_comment": "摘要准确，标签与受众清晰；但项目本质是工具整合型应用，AI 相关性主要来自本地 MCP 服务器与 BYOK，技术深度有限。",
+      "raw": {
+        "name": "massCodeIO/massCode",
+        "url": "https://github.com/massCodeIO/massCode",
+        "summary": "Local-first Markdown developer workspace: code snippets, linked notes, HTTP/GraphQL/WS client, Excalidraw drawings, math notebook, dev tools, BYOK/local AI, and a local MCP server for Claude Code & Cursor.",
+        "stars": 7145,
+        "language": "TypeScript",
+        "topics": [
+          "ai-assistant",
+          "api-client",
+          "bruno-alternative",
+          "claude-code",
+          "code-snippets",
+          "cursor",
+          "developer-tools",
+          "developer-workspace",
+          "excalidraw",
+          "graphql",
+          "http-client",
+          "knowledge-base",
+          "local-first",
+          "markdown",
+          "math-notebook",
+          "mcp",
+          "mcp-server",
+          "notes",
+          "open-source",
+          "postman-alternative"
+        ],
+        "readme_excerpt": "massCode\nLocal-first developer workspace — code snippets, notes, HTTP client, math, drawings, and dev tools in one app.\nFree, open-source, and stored locally as plain .md files you own — with a built-in local MCP server for Antigravity, Claude Code, Codex, Cursor, VS Code Copilot, and any other MCP-compatible client.\n<a href=\" &nbsp; &nbsp;\n<a href=\" &nbsp; &nbsp;\n&nbsp; &nbsp;\n<a href=\" &nbsp; &nbsp;\n<a href=\"\nExtensions:\n·\n<a href=\" ·\nAvailable for macOS, Windows, and Linux\n<a href=\"\nCompanion app for iPhone &amp; iPad (syncs via iCloud Drive or Files)\nOne local .md app instead of tool sprawl\nInstead of juggling... Use in massCode Highlights\nStandalone snippet apps & Gists Code Multi-fragment snippets, Global Picker, 160+ languages, Prettier, JSON Visualizer, image export\nLightweight dev docs & wikis Notes & Tasks Live Preview, [[wiki-links]] , Today/Upcoming tasks, graph, Mermaid\nEveryday API collections HTTP Client REST, GraphQL, SSE & WebSocket, envs, OS-keychain secrets, assertions, JS tests, Folder Runner\nAd-hoc architecture sketches Drawings Built-in Excalidraw canvas embedded directly in notes\nScratchpad math & converters Math & Dev Tools Natural-language calculations, liv"
+      },
+      "analysis": {
+        "summary": "massCode 是本地优先的开发者工作台，整合代码片段、Markdown 笔记、HTTP/GraphQL/WS 客户端、Excalidraw 绘图、数学笔记与本地 MCP 服务器，数据以纯 .md 文件存储。",
+        "tech_highlights": [
+          "本地优先架构，数据以纯 Markdown 文件存储，用户完全掌控",
+          "内置本地 MCP 服务器，可接入 Claude Code、Cursor、VS Code Copilot 等 MCP 客户端",
+          "多工具合一：代码片段、笔记、API 客户端、绘图、数学计算与开发工具",
+          "支持 BYOK/本地 AI，跨 macOS/Windows/Linux，并有 iOS/iPad 配套应用"
+        ],
+        "relevance_score": 7,
+        "reason": "对开发者日常效率有直接帮助，本地优先与 MCP 集成契合当前 AI 辅助开发趋势；但属于工具整合型应用，技术突破性有限，且部分功能描述来自 README 未完全核实。",
+        "suggested_tags": [
+          "local-first",
+          "mcp",
+          "developer-tools",
+          "markdown",
+          "api-client",
+          "ai-assistant"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 7,
+      "source": "github",
+      "source_index": 6,
+      "alignment_valid": true,
+      "weighted_total": 6.55,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/js-lee-AI/awesome-llm-agent-papers",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 4,
+        "relevance": 8,
+        "originality": 5,
+        "formatting": 8
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "证据仅说明清单结构与条目格式，未提供任何论文内容或技术细节，深度评分受限"
+        },
+        {
+          "field": "originality",
+          "note": "awesome 列表形式常见，特色仅体现在 10 章节分类与入门 10 篇 Starter Kit"
+        }
+      ],
+      "overall_comment": "摘要准确描述了论文清单的范围与注释形式，与 LLM Agent 研究直接相关；但本质是资料汇编，无代码或实验，技术深度有限，特色主要在于按综述结构组织与 Starter Kit。",
+      "raw": {
+        "name": "js-lee-AI/awesome-llm-agent-papers",
+        "url": "https://github.com/js-lee-AI/awesome-llm-agent-papers",
+        "summary": "LLM agents: curated papers on planning, memory, tool use, multi-agent systems, evaluation, and safety.",
+        "stars": 127,
+        "language": "Python",
+        "topics": [
+          "agent-benchmark",
+          "agent-survey",
+          "agents",
+          "ai-agents",
+          "ai-safety",
+          "autonomous-agents",
+          "awesome",
+          "awesome-list",
+          "large-language-models",
+          "llm",
+          "llm-agents",
+          "llm-safety",
+          "memory",
+          "multi-agent-systems",
+          "paper-list",
+          "planning",
+          "prompt-injection",
+          "survey",
+          "tool-use"
+        ],
+        "readme_excerpt": "🤖 Awesome LLM Agent Papers\nEnglish · 한국어 · 简体中文 · 日本語 · Português · Español\n200+ must-read papers, updated regularly : the annotated reading list for building\nLLM agents that plan, remember, use tools, and cooperate. Companion to the survey “LLM Agents: A Survey.”\n📄 &nbsp;·&nbsp; PDF in this repo 📖 &nbsp;·&nbsp; ⭐ Start with the Starter Kit\nLLM agents · LLM agent papers · autonomous agents · agentic AI · multi-agent systems · tool use · ReAct · planning · memory · agent benchmarks · agent safety &amp; prompt injection\n✨ Highlights\nWhat's here\n📚 A superset of the survey The 228 references behind “LLM Agents: A Survey,” plus papers that came out after the paper was written. New papers are still being added.\n🧭 Organized by function 10 sections following the survey's structure: Surveys, Architectures, Planning, Memory, Tool Use, Multi-Agent, Environments, Applications, Evaluation, Safety.\n✍️ Annotated Each entry has a one-line note on what it contributes, its venue and year, and a [code] link where an official implementation exists.\n⭐ Starter Kit A 10-paper list for getting oriented, with a note on why each one is worth reading first.\n🔎 Navigable A Contents index with per-section count"
+      },
+      "analysis": {
+        "summary": "LLM Agent 论文精选清单，收录 200+ 篇规划、记忆、工具使用、多智能体、评测与安全方向论文，附一句话注释与代码链接。",
+        "tech_highlights": [
+          "按综述结构分 10 个主题章节，含 Starter Kit 入门 10 篇",
+          "每条含贡献注释、发表年份与官方代码链接",
+          "覆盖 prompt injection 等 agent 安全议题，多语言 README"
+        ],
+        "relevance_score": 6,
+        "reason": "作为 awesome 列表，对 LLM Agent 方向的研究与开发有检索价值，但本身不含代码或实验，属资料汇编，短期直接技术帮助有限。",
+        "suggested_tags": [
+          "awesome-list",
+          "llm-agents",
+          "papers",
+          "multi-agent",
+          "ai-safety"
+        ],
+        "audience": [
+          "researcher",
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "source": "github",
+      "source_index": 7,
+      "alignment_valid": true,
+      "weighted_total": 6.05,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/punkpeye/awesome-remote-mcp-servers",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 5,
+        "relevance": 7,
+        "originality": 4,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary_quality",
+          "note": "摘要未体现“条目需通过 MCP initialize 握手才收录”这一质量门槛，可补充"
+        },
+        {
+          "field": "technical_depth",
+          "note": "evidence 仅给出传输方式与认证类型概述，无具体服务器实现或协议细节"
+        },
+        {
+          "field": "formatting",
+          "note": "language 为 unknown，受众仅标 developer，可补充 MCP 客户端使用者视角"
+        }
+      ],
+      "overall_comment": "摘要简洁准确，点明远程 MCP 服务器与连接认证机制；与 MCP 生态相关但属资源清单，技术深度主要来自本地/远程对比与握手收录门槛，原创性有限。",
+      "raw": {
+        "name": "punkpeye/awesome-remote-mcp-servers",
+        "url": "https://github.com/punkpeye/awesome-remote-mcp-servers",
+        "summary": "A collection of remote MCP servers.",
+        "stars": 7001,
+        "language": "unknown",
+        "topics": [
+          "mcp"
+        ],
+        "readme_excerpt": "Awesome Remote MCP Servers\n[!IMPORTANT]\nray.run – from idea to a production-grade MCP server in under a minute! 🦜\n<a href=\"\nA curated list of remote Model Context Protocol (MCP) servers — hosted endpoints you connect to over a URL. No install, no runtime, no local process.h\nLooking for servers you run yourself? See awesome-mcp-servers.\nWhat is a remote MCP server?\nHow to connect\nLegend\nServers\nCommunity\nContributing\nWhat is a remote MCP server?\nA remote MCP server is an MCP server someone else operates for you. Instead of installing a package and spawning a local process over stdio, you point your client at a URL and authenticate — usually with OAuth.\nLocal server Remote server\nDistribution npm, PyPI, Docker, a binary a URL\nTransport stdio Streamable HTTP (or legacy SSE)\nRuns on your machine the provider's infrastructure\nAuth env vars, config files OAuth, or an API key\nUpdates you upgrade the provider ships\nEverything listed here is a remote server. Entries are only listed after the endpoint answers an MCP initialize handshake.\nHow to connect\nMost clients accept a bare URL. A few examples:\nClaude Code\nmcp.json (Cursor, VS Code, and other clients that read this format)\nClaude.ai / C"
+      },
+      "analysis": {
+        "summary": "远程 MCP 服务器精选列表，收录通过 URL 连接、无需本地安装的托管 MCP 端点，并说明连接方式与认证机制。",
+        "tech_highlights": [
+          "聚焦远程 MCP 服务器：通过 URL 连接，使用 Streamable HTTP 或旧版 SSE 传输",
+          "区分本地与远程服务器的分发、运行位置、认证和更新方式",
+          "条目需通过 MCP initialize 握手后才收录，提供一定质量门槛",
+          "给出 Claude Code、mcp.json 等客户端的连接示例"
+        ],
+        "relevance_score": 6,
+        "reason": "对使用 MCP 生态的开发者有实用参考价值，但本质是资源清单而非代码项目，不涉及新技术实现，短期直接帮助有限。",
+        "suggested_tags": [
+          "mcp",
+          "awesome-list",
+          "remote-servers",
+          "ai-tools"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.65,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/esinecan/skynet-agent",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及项目自述“未完成但可用”的状态，读者可能高估成熟度"
+            },
+            {
+              "field": "evidence",
+              "note": "stars 仅 136 且无 topics，社区验证有限，分析中已提及但摘要未体现"
+            }
+          ],
+          "overall_comment": "摘要准确概括了项目定位与核心组件，技术细节有 README 支撑；但项目自述未完成，缺乏基准与社区验证，适合作为架构参考。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 6.65,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/massCodeIO/massCode",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 6,
+            "originality": 5,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "“数学笔记”等表述略模糊，README 中为 Math & Dev Tools 自然语言计算"
+            },
+            {
+              "field": "relevance",
+              "note": "AI/LLM 相关性偏弱，核心价值在开发者工作台整合而非 AI 能力"
+            }
+          ],
+          "overall_comment": "摘要准确，标签与受众清晰；但项目本质是工具整合型应用，AI 相关性主要来自本地 MCP 服务器与 BYOK，技术深度有限。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 7.05,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/llm4s/llm4s",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据中缺少 Agent、RAG、MCP 的具体实现细节，技术深度难以充分支撑"
+            },
+            {
+              "field": "summary",
+              "note": "“含 Java/Kotlin 可用性”在证据中未直接出现，属推断"
+            }
+          ],
+          "overall_comment": "摘要准确覆盖多模型接入、Agent、RAG、MCP 等能力；但 README 摘录多为项目宣传与 LFX 跟踪说明，具体技术实现细节证据不足。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 7.2,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/zetaalphavector/RAGElo",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "缺少 Elo 计算细节、评判提示设计或评估规模等具体信息"
+            },
+            {
+              "field": "evidence",
+              "note": "stars 133 且无 topics，社区影响有限，摘要未体现"
+            }
+          ],
+          "overall_comment": "摘要准确描述 Elo 锦标赛式 RAG 评估方法，切中评估痛点；但证据未提供规模、可靠性或基准数据，成熟度待验证。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 8.05,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/agentgateway/agentgateway",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及 Rust 实现与 Kubernetes 推理路由扩展，摘要略简"
+            },
+            {
+              "field": "evidence",
+              "note": "README 摘录在 Guardrails 处截断，部分功能描述不完整"
+            }
+          ],
+          "overall_comment": "摘要准确，技术细节丰富且有 README 支撑，覆盖 LLM/MCP/A2A 三类网关与推理路由；成熟度与生态采用情况仍需核实。"
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": 7.25,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/403errors/repomind",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 9,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "“Agentic CAG 选取完整相关文件而非向量分块”仅为 README 宣称，缺少实现机制、对比数据或评测证据"
+            },
+            {
+              "field": "technical_depth",
+              "note": "分析中提及 Mermaid 架构图与 Next.js 技术栈，但 evidence 未明确出现，属推断内容"
+            },
+            {
+              "field": "formatting",
+              "note": "suggested_tags 含 rag、nextjs 等未在 evidence 中直接出现的标签，建议以 topics 为准"
+            }
+          ],
+          "overall_comment": "摘要准确概括了 RepoMind 的定位与核心功能，与 LLM/Agent 代码分析高度相关；但证据仅来自 README 宣传性描述，Agentic CAG 的具体机制、安全扫描实现与架构图生成方式缺乏技术细节支撑，创新性待验证。"
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": 6.55,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/js-lee-AI/awesome-llm-agent-papers",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 4,
+            "relevance": 8,
+            "originality": 5,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据仅说明清单结构与条目格式，未提供任何论文内容或技术细节，深度评分受限"
+            },
+            {
+              "field": "originality",
+              "note": "awesome 列表形式常见，特色仅体现在 10 章节分类与入门 10 篇 Starter Kit"
+            }
+          ],
+          "overall_comment": "摘要准确描述了论文清单的范围与注释形式，与 LLM Agent 研究直接相关；但本质是资料汇编，无代码或实验，技术深度有限，特色主要在于按综述结构组织与 Starter Kit。"
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": 6.05,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/punkpeye/awesome-remote-mcp-servers",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 5,
+            "relevance": 7,
+            "originality": 4,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary_quality",
+              "note": "摘要未体现“条目需通过 MCP initialize 握手才收录”这一质量门槛，可补充"
+            },
+            {
+              "field": "technical_depth",
+              "note": "evidence 仅给出传输方式与认证类型概述，无具体服务器实现或协议细节"
+            },
+            {
+              "field": "formatting",
+              "note": "language 为 unknown，受众仅标 developer，可补充 MCP 客户端使用者视角"
+            }
+          ],
+          "overall_comment": "摘要简洁准确，点明远程 MCP 服务器与连接认证机制；与 MCP 生态相关但属资源清单，技术深度主要来自本地/远程对比与握手收录门槛，原创性有限。"
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": 7.5,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/JetXu-LLM/llama-github",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "缺少检索准确率、延迟或与基线对比等量化证据，Agentic RAG 流程细节有限"
+            },
+            {
+              "field": "formatting",
+              "note": "suggested_tags 中 github-api 为推断，evidence topics 为 github，建议对齐"
+            }
+          ],
+          "overall_comment": "摘要准确概括 llama-github 的 Agentic RAG 定位与适用场景，与 AI Agent 编码应用高度相关；README 提供了版本演进、依赖解耦、模型版本固定与 PR 检索等较具体细节，但检索效果与评测数据缺失。"
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": 7.7,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/block/codecrucible",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "未提供漏洞检出率、误报率或成本数据，LLM 安全扫描有效性无法从证据判断"
+            },
+            {
+              "field": "formatting",
+              "note": "evidence 中 topics 为空，suggested_tags 属推断；受众含 security-engineer 合理但需与标签体系一致"
+            }
+          ],
+          "overall_comment": "摘要准确描述 CodeCrucible 的 CLI 定位、LLM 漏洞分析、审计验证与 SARIF 输出；README 提供了分块、结构化输出、多模型配置、SSE 流式与重试等具体工程细节，技术深度较高，但漏洞检测准确率与成本效益缺乏证据。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 10,
+        "total_count": 10,
+        "passed_count": 7
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-10-11.json",
+    "knowledge/articles/2026-10-11-github-trending-esinecan-skynet-agent.json",
+    "knowledge/articles/2026-10-11-github-trending-llm4s-llm4s.json",
+    "knowledge/articles/2026-10-11-github-trending-zetaalphavector-ragelo.json",
+    "knowledge/articles/2026-10-11-github-trending-agentgateway-agentgateway.json",
+    "knowledge/articles/2026-10-11-github-trending-403errors-repomind.json",
+    "knowledge/articles/2026-10-11-github-trending-jetxu-llm-llama-github.json",
+    "knowledge/articles/2026-10-11-github-trending-block-codecrucible.json",
+    "knowledge/metrics/cost-2026-10-11.json"
+  ],
+  "flagged_at": "2026-12-29T01:09:31Z",
+  "iteration": 1,
+  "analyses_count": 3,
+  "analyses": [
+    {
+      "summary": "massCode 是本地优先的开发者工作台，整合代码片段、Markdown 笔记、HTTP/GraphQL/WS 客户端、Excalidraw 绘图、数学笔记与本地 MCP 服务器，数据以纯 .md 文件存储。",
+      "tech_highlights": [
+        "本地优先架构，数据以纯 Markdown 文件存储，用户完全掌控",
+        "内置本地 MCP 服务器，可接入 Claude Code、Cursor、VS Code Copilot 等 MCP 客户端",
+        "多工具合一：代码片段、笔记、API 客户端、绘图、数学计算与开发工具",
+        "支持 BYOK/本地 AI，跨 macOS/Windows/Linux，并有 iOS/iPad 配套应用"
+      ],
+      "relevance_score": 7,
+      "reason": "对开发者日常效率有直接帮助，本地优先与 MCP 集成契合当前 AI 辅助开发趋势；但属于工具整合型应用，技术突破性有限，且部分功能描述来自 README 未完全核实。",
+      "suggested_tags": [
+        "local-first",
+        "mcp",
+        "developer-tools",
+        "markdown",
+        "api-client",
+        "ai-assistant"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "LLM Agent 论文精选清单，收录 200+ 篇规划、记忆、工具使用、多智能体、评测与安全方向论文，附一句话注释与代码链接。",
+      "tech_highlights": [
+        "按综述结构分 10 个主题章节，含 Starter Kit 入门 10 篇",
+        "每条含贡献注释、发表年份与官方代码链接",
+        "覆盖 prompt injection 等 agent 安全议题，多语言 README"
+      ],
+      "relevance_score": 6,
+      "reason": "作为 awesome 列表，对 LLM Agent 方向的研究与开发有检索价值，但本身不含代码或实验，属资料汇编，短期直接技术帮助有限。",
+      "suggested_tags": [
+        "awesome-list",
+        "llm-agents",
+        "papers",
+        "multi-agent",
+        "ai-safety"
+      ],
+      "audience": [
+        "researcher",
+        "developer"
+      ]
+    },
+    {
+      "summary": "远程 MCP 服务器精选列表，收录通过 URL 连接、无需本地安装的托管 MCP 端点，并说明连接方式与认证机制。",
+      "tech_highlights": [
+        "聚焦远程 MCP 服务器：通过 URL 连接，使用 Streamable HTTP 或旧版 SSE 传输",
+        "区分本地与远程服务器的分发、运行位置、认证和更新方式",
+        "条目需通过 MCP initialize 握手后才收录，提供一定质量门槛",
+        "给出 Claude Code、mcp.json 等客户端的连接示例"
+      ],
+      "relevance_score": 6,
+      "reason": "对使用 MCP 生态的开发者有实用参考价值，但本质是资源清单而非代码项目，不涉及新技术实现，短期直接帮助有限。",
+      "suggested_tags": [
+        "mcp",
+        "awesome-list",
+        "remote-servers",
+        "ai-tools"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.65,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/esinecan/skynet-agent",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及项目自述“未完成但可用”的状态，读者可能高估成熟度"
+          },
+          {
+            "field": "evidence",
+            "note": "stars 仅 136 且无 topics，社区验证有限，分析中已提及但摘要未体现"
+          }
+        ],
+        "overall_comment": "摘要准确概括了项目定位与核心组件，技术细节有 README 支撑；但项目自述未完成，缺乏基准与社区验证，适合作为架构参考。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 6.65,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/massCodeIO/massCode",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 6,
+          "originality": 5,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "“数学笔记”等表述略模糊，README 中为 Math & Dev Tools 自然语言计算"
+          },
+          {
+            "field": "relevance",
+            "note": "AI/LLM 相关性偏弱，核心价值在开发者工作台整合而非 AI 能力"
+          }
+        ],
+        "overall_comment": "摘要准确，标签与受众清晰；但项目本质是工具整合型应用，AI 相关性主要来自本地 MCP 服务器与 BYOK，技术深度有限。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 7.05,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/llm4s/llm4s",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据中缺少 Agent、RAG、MCP 的具体实现细节，技术深度难以充分支撑"
+          },
+          {
+            "field": "summary",
+            "note": "“含 Java/Kotlin 可用性”在证据中未直接出现，属推断"
+          }
+        ],
+        "overall_comment": "摘要准确覆盖多模型接入、Agent、RAG、MCP 等能力；但 README 摘录多为项目宣传与 LFX 跟踪说明，具体技术实现细节证据不足。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 7.2,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/zetaalphavector/RAGElo",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "缺少 Elo 计算细节、评判提示设计或评估规模等具体信息"
+          },
+          {
+            "field": "evidence",
+            "note": "stars 133 且无 topics，社区影响有限，摘要未体现"
+          }
+        ],
+        "overall_comment": "摘要准确描述 Elo 锦标赛式 RAG 评估方法，切中评估痛点；但证据未提供规模、可靠性或基准数据，成熟度待验证。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 8.05,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/agentgateway/agentgateway",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及 Rust 实现与 Kubernetes 推理路由扩展，摘要略简"
+          },
+          {
+            "field": "evidence",
+            "note": "README 摘录在 Guardrails 处截断，部分功能描述不完整"
+          }
+        ],
+        "overall_comment": "摘要准确，技术细节丰富且有 README 支撑，覆盖 LLM/MCP/A2A 三类网关与推理路由；成熟度与生态采用情况仍需核实。"
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": 7.25,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/403errors/repomind",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 9,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "“Agentic CAG 选取完整相关文件而非向量分块”仅为 README 宣称，缺少实现机制、对比数据或评测证据"
+          },
+          {
+            "field": "technical_depth",
+            "note": "分析中提及 Mermaid 架构图与 Next.js 技术栈，但 evidence 未明确出现，属推断内容"
+          },
+          {
+            "field": "formatting",
+            "note": "suggested_tags 含 rag、nextjs 等未在 evidence 中直接出现的标签，建议以 topics 为准"
+          }
+        ],
+        "overall_comment": "摘要准确概括了 RepoMind 的定位与核心功能，与 LLM/Agent 代码分析高度相关；但证据仅来自 README 宣传性描述，Agentic CAG 的具体机制、安全扫描实现与架构图生成方式缺乏技术细节支撑，创新性待验证。"
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": 6.55,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/js-lee-AI/awesome-llm-agent-papers",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 4,
+          "relevance": 8,
+          "originality": 5,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据仅说明清单结构与条目格式，未提供任何论文内容或技术细节，深度评分受限"
+          },
+          {
+            "field": "originality",
+            "note": "awesome 列表形式常见，特色仅体现在 10 章节分类与入门 10 篇 Starter Kit"
+          }
+        ],
+        "overall_comment": "摘要准确描述了论文清单的范围与注释形式，与 LLM Agent 研究直接相关；但本质是资料汇编，无代码或实验，技术深度有限，特色主要在于按综述结构组织与 Starter Kit。"
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": 6.05,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/punkpeye/awesome-remote-mcp-servers",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 5,
+          "relevance": 7,
+          "originality": 4,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary_quality",
+            "note": "摘要未体现“条目需通过 MCP initialize 握手才收录”这一质量门槛，可补充"
+          },
+          {
+            "field": "technical_depth",
+            "note": "evidence 仅给出传输方式与认证类型概述，无具体服务器实现或协议细节"
+          },
+          {
+            "field": "formatting",
+            "note": "language 为 unknown，受众仅标 developer，可补充 MCP 客户端使用者视角"
+          }
+        ],
+        "overall_comment": "摘要简洁准确，点明远程 MCP 服务器与连接认证机制；与 MCP 生态相关但属资源清单，技术深度主要来自本地/远程对比与握手收录门槛，原创性有限。"
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": 7.5,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/JetXu-LLM/llama-github",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "缺少检索准确率、延迟或与基线对比等量化证据，Agentic RAG 流程细节有限"
+          },
+          {
+            "field": "formatting",
+            "note": "suggested_tags 中 github-api 为推断，evidence topics 为 github，建议对齐"
+          }
+        ],
+        "overall_comment": "摘要准确概括 llama-github 的 Agentic RAG 定位与适用场景，与 AI Agent 编码应用高度相关；README 提供了版本演进、依赖解耦、模型版本固定与 PR 检索等较具体细节，但检索效果与评测数据缺失。"
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": 7.7,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/block/codecrucible",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "未提供漏洞检出率、误报率或成本数据，LLM 安全扫描有效性无法从证据判断"
+          },
+          {
+            "field": "formatting",
+            "note": "evidence 中 topics 为空，suggested_tags 属推断；受众含 security-engineer 合理但需与标签体系一致"
+          }
+        ],
+        "overall_comment": "摘要准确描述 CodeCrucible 的 CLI 定位、LLM 漏洞分析、审计验证与 SARIF 输出；README 提供了分块、结构化输出、多模型配置、SSE 流式与重试等具体工程细节，技术深度较高，但漏洞检测准确率与成本效益缺乏证据。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 10,
+      "total_count": 10,
+      "passed_count": 7
+    }
+  },
+  "errors": []
+}

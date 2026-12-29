@@ -1,0 +1,32 @@
+{
+  "id": "github-20260918-deskmind-ai-deskmind",
+  "title": "deskmind-ai/deskmind: DeskMind 是 macOS 开源计算机使用代理，用本地 MLX 小模型（0.8B/4B）读屏、决策并操作，不确定时",
+  "source": "github-trending",
+  "source_url": "https://github.com/deskmind-ai/deskmind",
+  "collected_at": "2026-09-18T00:00:00Z",
+  "summary": "DeskMind 是 macOS 开源计算机使用代理，用本地 MLX 小模型（0.8B/4B）读屏、决策并操作，不确定时向用户提问。",
+  "analysis": {
+    "tech_highlights": [
+      "0.8B 模型做每步决策，不确定时升级到 4B，均本地运行",
+      "以多选题打分而非自由生成文本，输出选项概率",
+      "不确定步骤可转交用户确认，减少误操作",
+      "Swift 实现，面向 Apple Silicon 与 MLX 生态"
+    ],
+    "relevance_score": 7,
+    "reason": "本地 GUI 代理与分层小模型决策思路对开发者有直接参考价值，但项目较新、生态与成熟度尚待验证。",
+    "risks": []
+  },
+  "tags": [
+    "macos",
+    "computer-use-agent",
+    "local-llm",
+    "mlx",
+    "swift",
+    "gui-agent"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

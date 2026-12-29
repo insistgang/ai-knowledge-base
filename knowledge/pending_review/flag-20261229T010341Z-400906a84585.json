@@ -1,0 +1,1016 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-09-17T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": 6.85,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/eigenweltlabs/legalwork",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 7,
+        "originality": 6,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "README 摘录未提供核心架构、模型调用方式或评测数据，技术细节有限"
+        },
+        {
+          "field": "originality",
+          "note": "computer-use 代理与 BYOM 属常见组合，差异化主要来自法律垂直场景"
+        }
+      ],
+      "overall_comment": "定位清晰，本地化与 BYOM 对法律隐私场景有实际价值；但证据未展示架构、评测或开源程度，垂直领域较窄。",
+      "raw": {
+        "name": "eigenweltlabs/legalwork",
+        "url": "https://github.com/eigenweltlabs/legalwork",
+        "summary": "LegalWork, a local computer-use agent for law firms, by Eigenwelt Labs. Review, redline, and draft documents on your own machine with the model you choose.",
+        "stars": 145,
+        "language": "TypeScript",
+        "topics": [],
+        "readme_excerpt": "LegalWork\nA local computer-use agent for law firms, from Eigenwelt Labs. Point it at a folder of documents and ask in plain English — it reads, drafts, and redlines them on your own machine, using the model you connect. Everything stays owned by the firm.\nUser documentation: LegalWork guide, including settings, integrations, email, calendar and recorder help. The bundled legalwork-help skill makes this guide available to the agent.\nDownload\nmacOS (Apple Silicon) · macOS (Intel) · Windows · Linux x64 · Linux arm64\nVerify downloads using the release's SHA256SUMS file.\nCode signing policy: Windows production signing is\nbeing set up with free code signing provided by SignPath.io,\ncertificate by SignPath Foundation.\nWhat it does\nReview & redline contracts as tracked changes, right in Word.\nTabular review — extract terms across many documents into a sourced grid.\nDraft briefs, memos, contracts, and engagement letters.\nBring your own model — AWS Bedrock, Azure OpenAI, or any provider. Your data is only ever shared with the model you choose.\nEigenwelt models — sign in with an Eigenwelt Plus subscription. EU or US data residency, no data retention.\nVoice mode and recording — the recorder an"
+      },
+      "analysis": {
+        "summary": "LegalWork 是 Eigenwelt Labs 推出的本地计算机操作代理，面向律所，可在本机用自选模型审阅、批注和起草法律文档。",
+        "tech_highlights": [
+          "本地运行的 computer-use 代理，文档处理在用户机器上完成",
+          "支持在 Word 中以修订模式审阅和批注合同",
+          "跨多文档的表格化条款提取，并保留来源",
+          "自带模型（BYOM）：可接入 AWS Bedrock、Azure OpenAI 等任意提供商",
+          "提供 macOS、Windows、Linux 多平台下载及 SHA256 校验"
+        ],
+        "relevance_score": 6,
+        "reason": "项目定位清晰，本地化与自带模型设计对法律行业隐私需求有实际价值，但 README 摘录未展示核心架构、评测或开源程度，且垂直领域较窄，对通用开发/研究的直接帮助有限。",
+        "suggested_tags": [
+          "legal-tech",
+          "computer-use-agent",
+          "local-first",
+          "typescript",
+          "byom",
+          "document-automation"
+        ],
+        "audience": [
+          "developer",
+          "legal-professional"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": 4.9,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/hucollins48/localai",
+      "scores": {
+        "summary_quality": 6,
+        "technical_depth": 4,
+        "relevance": 6,
+        "originality": 3,
+        "formatting": 5
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "摘要称 Rust 编写，但证据未明确说明实现语言，仅 language 字段为 Rust"
+        },
+        {
+          "field": "technical_depth",
+          "note": "README 摘录为访谈内容，缺少架构、性能与许可证等可核实细节"
+        },
+        {
+          "field": "originality",
+          "note": "与知名项目 LocalAI 同名，topics 含大量 localai-* 标签，疑似 SEO 堆砌，原创性存疑"
+        },
+        {
+          "field": "formatting",
+          "note": "topics 标签堆砌且与内容不完全对应"
+        }
+      ],
+      "overall_comment": "本地离线推理方向相关，但证据以用户访谈式叙述为主，缺少可核实的架构、性能与许可证信息，且与知名 LocalAI 同名易混淆。",
+      "raw": {
+        "name": "hucollins48/localai",
+        "url": "https://github.com/hucollins48/localai",
+        "summary": "Localai gives developers and researchers an offline runtime for running language models on their own hardware, with a bundled model loader and a simple API for chat and embeddings, available on Windows.",
+        "stars": 462,
+        "language": "Rust",
+        "topics": [
+          "api",
+          "gguf",
+          "gpt",
+          "image-generation",
+          "linux",
+          "llama",
+          "localai",
+          "localai-agents",
+          "localai-complete",
+          "localai-desktop",
+          "localai-features",
+          "localai-pc",
+          "localai-portable",
+          "localai-premium",
+          "localai-review",
+          "localai-tutorial",
+          "localai-ultimate",
+          "mlx",
+          "self-hosted",
+          "tauri"
+        ],
+        "readme_excerpt": "Localai - Offline LLM Runtime on Windows 10/11\nLocalai, offline language models, local inference, chat and embeddings API, Windows\n​\n✅ Download for Windows 10/11\n<a href=\"\nThe user\nA systems engineer at a small research lab who has run Localai for about fourteen months on a Windows workstation. Daily work is classification, retrieval experiments, and throwing quick prompts at local models without shipping data to a hosted endpoint.\nOpening question\n​\nQ: What does a normal day with Localai actually look like for you?\nMost mornings start with a single localai serve process in a terminal, then a script that calls the chat endpoint. I keep two models loaded, a small one for fast classification and a larger one for the real questions. The bundled loader handles the memory limits, so I don't babysit VRAM.\nOn the workflow\nQ: How do you start a new project in Localai?\nI copy the sample config and set the model directory in localai.yaml , then start the runtime against that file. The model loader panel in the tray app tells me whether a checkpoint fits in available memory before I commit. That check saves me from loading a model that would spill to shared memory halfway through.\nQ: What doe"
+      },
+      "analysis": {
+        "summary": "Rust 编写的本地离线 LLM 运行时，提供模型加载器与聊天/嵌入 API，宣称支持 Windows 10/11。",
+        "tech_highlights": [
+          "Rust 实现，面向本地离线推理，支持 GGUF 模型",
+          "内置模型加载器，提供 chat 与 embeddings 的简单 API",
+          "README 提及托盘应用可预估 checkpoint 是否适配显存"
+        ],
+        "relevance_score": 4,
+        "reason": "项目定位与本地推理工具链相关，但 README 摘录以用户访谈式内容为主，缺少可核实的架构、性能与许可证信息；topics 中大量 localai-* 标签疑似 SEO 堆砌，且与知名项目 LocalAI 同名易混淆，短期参考价值有限。",
+        "suggested_tags": [
+          "local-inference",
+          "llm",
+          "rust",
+          "gguf",
+          "windows"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "source": "github",
+      "source_index": 5,
+      "alignment_valid": true,
+      "weighted_total": 6.6,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/Khalidabdi1/design-ai",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 5,
+        "relevance": 7,
+        "originality": 6,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "仅描述 DESIGN.md 包含的字段（色彩、字体、组件模式等），无实现细节或效果验证"
+        },
+        {
+          "field": "originality",
+          "note": "以收集公开网站设计文档为主，创新性有限，但覆盖品牌较广"
+        }
+      ],
+      "overall_comment": "准确概括了 DESIGN.md 素材库的定位与用途，但证据仅展示文档结构与品牌列表，缺少可验证的工程机制或生成效果数据。",
+      "raw": {
+        "name": "Khalidabdi1/design-ai",
+        "url": "https://github.com/Khalidabdi1/design-ai",
+        "summary": "DESIGN.md examples for AI coding agents, AI design tools, and website-inspired UI generation.",
+        "stars": 257,
+        "language": "unknown",
+        "topics": [
+          "agent",
+          "ai",
+          "design"
+        ],
+        "readme_excerpt": "Design AI Systems\nDESIGN.md examples for AI coding agents, AI design tools, and website-inspired UI generation.\nThis repository is a curated library of DESIGN.md files extracted from real public websites so AI agents can generate UI that matches a known visual style, design system, and interaction language.\nIf you are looking for:\nDESIGN.md examples\ndesign system prompts for AI\nAI coding agent UI prompts\nwebsite design system markdown files\nStitch DESIGN.md examples\nthis repo is built for exactly that workflow.\nWhat This Repository Is\nDesign AI Systems is a searchable collection of reusable DESIGN.md files for popular websites and product brands including Apple, Stripe, Figma, Slack, Netflix, Uber, PayPal, Zoom, Airbnb, GitHub, Shopify, Discord, TikTok, and more.\nEach file is written so an AI model can understand:\nvisual theme and atmosphere\ncolors and semantic roles\ntypography and spacing rules\ncomponent patterns\nresponsive behavior\nprompt-ready style guidance\nThe goal is simple: drop a DESIGN.md into your project and let an AI agent build UI that feels much closer to the target design system.\nWhat Is DESIGN.md ?\nDESIGN.md is a plain-text design system document that AI agents can"
+      },
+      "analysis": {
+        "summary": "收集真实网站的设计系统 DESIGN.md 示例，供 AI 编码代理生成风格一致的 UI。",
+        "tech_highlights": [
+          "以纯文本 DESIGN.md 描述视觉主题、色彩语义、字体间距、组件模式与响应式行为",
+          "覆盖 Apple、Stripe、Figma、GitHub 等知名品牌的设计系统文档",
+          "可直接放入项目作为 AI 代理的 UI 生成提示素材"
+        ],
+        "relevance_score": 5,
+        "reason": "属于提示词/设计文档素材库，对 AI 辅助 UI 生成有参考价值，但缺乏代码实现与可验证的工程机制，短期直接帮助有限。",
+        "suggested_tags": [
+          "ai-agent",
+          "design-system",
+          "prompt-engineering",
+          "ui-generation",
+          "markdown"
+        ],
+        "audience": [
+          "developer",
+          "designer"
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "source": "github",
+      "source_index": 9,
+      "alignment_valid": true,
+      "weighted_total": 6.35,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/kyaukyuai/gpt-all-star",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 5,
+        "relevance": 7,
+        "originality": 6,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "LangChain/LangGraph、GPT-4/GPT-4o 等表述在 README 摘录中无直接证据"
+        },
+        {
+          "field": "technical_depth",
+          "note": "多智能体协作流程仅概念性描述，缺少具体编排与实现细节"
+        }
+      ],
+      "overall_comment": "摘要基本准确，但 LangChain/LangGraph 与 GPT-4o 等细节在证据摘录中未直接出现，属推断；项目自述为研究性质，实用成熟度有限。",
+      "raw": {
+        "name": "kyaukyuai/gpt-all-star",
+        "url": "https://github.com/kyaukyuai/gpt-all-star",
+        "summary": "🤖 AI-powered code generation tool for scratch development of web applications with a team collaboration of autonomous AI agents.",
+        "stars": 239,
+        "language": "Python",
+        "topics": [
+          "ai",
+          "autonomous-agent",
+          "codebase-generation",
+          "codegen",
+          "coding-assistant",
+          "developer-tools",
+          "gpt-4",
+          "gpt-4o",
+          "langchain",
+          "langgraph",
+          "research-project"
+        ],
+        "readme_excerpt": "AI-powered code generation tool for scratch development of web applications with a team collaboration of autonomous AI agents.\nThis is a research-project, and its primary value is to explore the possibility of autonomous AI agents.\nTable of contents\n🏛 Concept\n🐳 Getting Started\nFor User\nFor Developer\n🕴 Current Situation\n🧑‍💻️ UI Project\n🔎 Examples\n⏱️ Pomodoro Timer\n🍻 Contribution\n🏛 Concept\nBuild Team, Build App : Simply organize your team and decide on what to build.\nAI Agent Collaboration : Assemble a group of AI agents and work together to carry out the steps.\n1. Choose the right ｌeader for each step.\n2. Leaders create a plan of action for each step.\n3. Work with team members to complete every task in the action plan.\n🐳 Getting Started\nFor User\n1. Installation\n2. Set the GPT ALL STAR environment variables\n3. Fun GPT ALL STAR\nFor Developer\n:bulb: While it's entirely feasible to launch the application on your local machine directly, we strongly recommend using Docker for starting up the application.\n1. Clone the repository\n2. Edit the .env file\n3. Run docker compose build and docker compose up\n4. Open the web terminal port 7681\nOpen:\n5. Install dependencies\n6. Start GPT ALL STAR\n7. E"
+      },
+      "analysis": {
+        "summary": "基于 LangChain/LangGraph 的多智能体协作代码生成研究项目，通过组建 AI 团队从零开发 Web 应用，含 Docker 部署与 Web 终端。",
+        "tech_highlights": [
+          "多智能体团队协作：按步骤选择 leader、制定行动计划并分工完成任务",
+          "基于 LangChain/LangGraph 构建自主 Agent 工作流",
+          "支持 GPT-4/GPT-4o，提供 Docker Compose 一键启动与 Web 终端界面",
+          "定位为研究项目，探索自主 AI Agent 的可行性"
+        ],
+        "relevance_score": 6,
+        "reason": "项目展示了多智能体协作代码生成的有趣架构，对 Agent 编排研究有参考价值；但 README 自述为研究项目，主要价值在于探索可能性，成熟度与短期实用价值有限。",
+        "suggested_tags": [
+          "ai-agents",
+          "code-generation",
+          "langgraph",
+          "multi-agent",
+          "research-project"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 6.85,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/eigenweltlabs/legalwork",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "README 摘录未提供核心架构、模型调用方式或评测数据，技术细节有限"
+            },
+            {
+              "field": "originality",
+              "note": "computer-use 代理与 BYOM 属常见组合，差异化主要来自法律垂直场景"
+            }
+          ],
+          "overall_comment": "定位清晰，本地化与 BYOM 对法律隐私场景有实际价值；但证据未展示架构、评测或开源程度，垂直领域较窄。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 7.5,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/williamzujkowski/live-coding-music-mcp",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 7,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "relevance",
+              "note": "实时编码音乐属小众垂直场景，对通用 AI 开发帮助有限"
+            },
+            {
+              "field": "originality",
+              "note": "核心为 MCP 适配器，创新性偏集成"
+            }
+          ],
+          "overall_comment": "MCP 与实时编码音乐结合有探索价值，工程化与测试数据较具体；但场景小众、Beta 且非官方项目。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 4.9,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/hucollins48/localai",
+          "scores": {
+            "summary_quality": 6,
+            "technical_depth": 4,
+            "relevance": 6,
+            "originality": 3,
+            "formatting": 5
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要称 Rust 编写，但证据未明确说明实现语言，仅 language 字段为 Rust"
+            },
+            {
+              "field": "technical_depth",
+              "note": "README 摘录为访谈内容，缺少架构、性能与许可证等可核实细节"
+            },
+            {
+              "field": "originality",
+              "note": "与知名项目 LocalAI 同名，topics 含大量 localai-* 标签，疑似 SEO 堆砌，原创性存疑"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 标签堆砌且与内容不完全对应"
+            }
+          ],
+          "overall_comment": "本地离线推理方向相关，但证据以用户访谈式叙述为主，缺少可核实的架构、性能与许可证信息，且与知名 LocalAI 同名易混淆。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 7.45,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/xming521/WeClone",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "微调流程、数据过滤与记忆更新机制仅有概述，缺少具体实现细节"
+            },
+            {
+              "field": "originality",
+              "note": "核心能力依赖第三方模型与聊天平台，属集成型创新"
+            }
+          ],
+          "overall_comment": "从微调到免训练 API 部署的个人 AI 分身方案较完整，接入多聊天平台，对开发者有直接帮助；创新偏集成。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.45,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/skydivelight/SkydiveLight",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "性能数据（如 278ms、<100ms）与完整实现细节缺乏可核实来源"
+            },
+            {
+              "field": "formatting",
+              "note": "README 摘录含截断与 HTML 实体，信息不完整"
+            }
+          ],
+          "overall_comment": "实时全双工 GUI 智能体的流式动作、异步记忆压缩与缓存复用设计有参考价值；但证据为片段，性能数据与成熟度无法核实。"
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": 6.6,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/Khalidabdi1/design-ai",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 5,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "仅描述 DESIGN.md 包含的字段（色彩、字体、组件模式等），无实现细节或效果验证"
+            },
+            {
+              "field": "originality",
+              "note": "以收集公开网站设计文档为主，创新性有限，但覆盖品牌较广"
+            }
+          ],
+          "overall_comment": "准确概括了 DESIGN.md 素材库的定位与用途，但证据仅展示文档结构与品牌列表，缺少可验证的工程机制或生成效果数据。"
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": 7.7,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/Blaizzy/mlx-embeddings",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及 GPLv3 许可与仅限 Apple 硬件这一重要使用约束"
+            },
+            {
+              "field": "originality",
+              "note": "本质为 MLX 生态的模型封装，特色主要来自架构覆盖广度"
+            }
+          ],
+          "overall_comment": "摘要准确，架构覆盖列表具体且来源支持充分，对 Mac 本地嵌入与 RAG 有直接价值；受 MLX 生态限制。"
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": 7.2,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/Tracer-Cloud/opensre",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "README 摘录中安装步骤与集成细节被截断，根因追踪机制缺乏具体说明"
+            },
+            {
+              "field": "formatting",
+              "note": "证据中 topics 与受众信息有限，标签需推断"
+            }
+          ],
+          "overall_comment": "摘要准确反映 CLI 智能体定位与自托管特性，CI/CD 根因分析场景明确；但证据中集成列表与工作流程细节不完整，且处于 Alpha 阶段。"
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": 8.05,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/cua-lite/cua-lite",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 8,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "formatting",
+              "note": "topics 为空，标签与受众需从 README 推断"
+            },
+            {
+              "field": "technical_depth",
+              "note": "沙箱实现方式与评测指标细节在摘录中未展开"
+            }
+          ],
+          "overall_comment": "摘要准确，统一动作/观测空间、无 VM 沙箱、LiteSample 数据格式等细节具体，对 CUA 研究价值高；项目较新，成熟度待验证。"
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": 6.35,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/kyaukyuai/gpt-all-star",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 5,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "LangChain/LangGraph、GPT-4/GPT-4o 等表述在 README 摘录中无直接证据"
+            },
+            {
+              "field": "technical_depth",
+              "note": "多智能体协作流程仅概念性描述，缺少具体编排与实现细节"
+            }
+          ],
+          "overall_comment": "摘要基本准确，但 LangChain/LangGraph 与 GPT-4o 等细节在证据摘录中未直接出现，属推断；项目自述为研究性质，实用成熟度有限。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 10,
+        "total_count": 10,
+        "passed_count": 6
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-09-17.json",
+    "knowledge/articles/2026-09-17-github-trending-williamzujkowski-live-coding-music-mcp.json",
+    "knowledge/articles/2026-09-17-github-trending-xming521-weclone.json",
+    "knowledge/articles/2026-09-17-github-trending-skydivelight-skydivelight.json",
+    "knowledge/articles/2026-09-17-github-trending-blaizzy-mlx-embeddings.json",
+    "knowledge/articles/2026-09-17-github-trending-tracer-cloud-opensre.json",
+    "knowledge/articles/2026-09-17-github-trending-cua-lite-cua-lite.json",
+    "knowledge/metrics/cost-2026-09-17.json"
+  ],
+  "flagged_at": "2026-12-29T01:03:41Z",
+  "iteration": 1,
+  "analyses_count": 4,
+  "analyses": [
+    {
+      "summary": "LegalWork 是 Eigenwelt Labs 推出的本地计算机操作代理，面向律所，可在本机用自选模型审阅、批注和起草法律文档。",
+      "tech_highlights": [
+        "本地运行的 computer-use 代理，文档处理在用户机器上完成",
+        "支持在 Word 中以修订模式审阅和批注合同",
+        "跨多文档的表格化条款提取，并保留来源",
+        "自带模型（BYOM）：可接入 AWS Bedrock、Azure OpenAI 等任意提供商",
+        "提供 macOS、Windows、Linux 多平台下载及 SHA256 校验"
+      ],
+      "relevance_score": 6,
+      "reason": "项目定位清晰，本地化与自带模型设计对法律行业隐私需求有实际价值，但 README 摘录未展示核心架构、评测或开源程度，且垂直领域较窄，对通用开发/研究的直接帮助有限。",
+      "suggested_tags": [
+        "legal-tech",
+        "computer-use-agent",
+        "local-first",
+        "typescript",
+        "byom",
+        "document-automation"
+      ],
+      "audience": [
+        "developer",
+        "legal-professional"
+      ]
+    },
+    {
+      "summary": "Rust 编写的本地离线 LLM 运行时，提供模型加载器与聊天/嵌入 API，宣称支持 Windows 10/11。",
+      "tech_highlights": [
+        "Rust 实现，面向本地离线推理，支持 GGUF 模型",
+        "内置模型加载器，提供 chat 与 embeddings 的简单 API",
+        "README 提及托盘应用可预估 checkpoint 是否适配显存"
+      ],
+      "relevance_score": 4,
+      "reason": "项目定位与本地推理工具链相关，但 README 摘录以用户访谈式内容为主，缺少可核实的架构、性能与许可证信息；topics 中大量 localai-* 标签疑似 SEO 堆砌，且与知名项目 LocalAI 同名易混淆，短期参考价值有限。",
+      "suggested_tags": [
+        "local-inference",
+        "llm",
+        "rust",
+        "gguf",
+        "windows"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "收集真实网站的设计系统 DESIGN.md 示例，供 AI 编码代理生成风格一致的 UI。",
+      "tech_highlights": [
+        "以纯文本 DESIGN.md 描述视觉主题、色彩语义、字体间距、组件模式与响应式行为",
+        "覆盖 Apple、Stripe、Figma、GitHub 等知名品牌的设计系统文档",
+        "可直接放入项目作为 AI 代理的 UI 生成提示素材"
+      ],
+      "relevance_score": 5,
+      "reason": "属于提示词/设计文档素材库，对 AI 辅助 UI 生成有参考价值，但缺乏代码实现与可验证的工程机制，短期直接帮助有限。",
+      "suggested_tags": [
+        "ai-agent",
+        "design-system",
+        "prompt-engineering",
+        "ui-generation",
+        "markdown"
+      ],
+      "audience": [
+        "developer",
+        "designer"
+      ]
+    },
+    {
+      "summary": "基于 LangChain/LangGraph 的多智能体协作代码生成研究项目，通过组建 AI 团队从零开发 Web 应用，含 Docker 部署与 Web 终端。",
+      "tech_highlights": [
+        "多智能体团队协作：按步骤选择 leader、制定行动计划并分工完成任务",
+        "基于 LangChain/LangGraph 构建自主 Agent 工作流",
+        "支持 GPT-4/GPT-4o，提供 Docker Compose 一键启动与 Web 终端界面",
+        "定位为研究项目，探索自主 AI Agent 的可行性"
+      ],
+      "relevance_score": 6,
+      "reason": "项目展示了多智能体协作代码生成的有趣架构，对 Agent 编排研究有参考价值；但 README 自述为研究项目，主要价值在于探索可能性，成熟度与短期实用价值有限。",
+      "suggested_tags": [
+        "ai-agents",
+        "code-generation",
+        "langgraph",
+        "multi-agent",
+        "research-project"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 6.85,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/eigenweltlabs/legalwork",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "README 摘录未提供核心架构、模型调用方式或评测数据，技术细节有限"
+          },
+          {
+            "field": "originality",
+            "note": "computer-use 代理与 BYOM 属常见组合，差异化主要来自法律垂直场景"
+          }
+        ],
+        "overall_comment": "定位清晰，本地化与 BYOM 对法律隐私场景有实际价值；但证据未展示架构、评测或开源程度，垂直领域较窄。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 7.5,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/williamzujkowski/live-coding-music-mcp",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 7,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "relevance",
+            "note": "实时编码音乐属小众垂直场景，对通用 AI 开发帮助有限"
+          },
+          {
+            "field": "originality",
+            "note": "核心为 MCP 适配器，创新性偏集成"
+          }
+        ],
+        "overall_comment": "MCP 与实时编码音乐结合有探索价值，工程化与测试数据较具体；但场景小众、Beta 且非官方项目。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 4.9,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/hucollins48/localai",
+        "scores": {
+          "summary_quality": 6,
+          "technical_depth": 4,
+          "relevance": 6,
+          "originality": 3,
+          "formatting": 5
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要称 Rust 编写，但证据未明确说明实现语言，仅 language 字段为 Rust"
+          },
+          {
+            "field": "technical_depth",
+            "note": "README 摘录为访谈内容，缺少架构、性能与许可证等可核实细节"
+          },
+          {
+            "field": "originality",
+            "note": "与知名项目 LocalAI 同名，topics 含大量 localai-* 标签，疑似 SEO 堆砌，原创性存疑"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 标签堆砌且与内容不完全对应"
+          }
+        ],
+        "overall_comment": "本地离线推理方向相关，但证据以用户访谈式叙述为主，缺少可核实的架构、性能与许可证信息，且与知名 LocalAI 同名易混淆。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 7.45,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/xming521/WeClone",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "微调流程、数据过滤与记忆更新机制仅有概述，缺少具体实现细节"
+          },
+          {
+            "field": "originality",
+            "note": "核心能力依赖第三方模型与聊天平台，属集成型创新"
+          }
+        ],
+        "overall_comment": "从微调到免训练 API 部署的个人 AI 分身方案较完整，接入多聊天平台，对开发者有直接帮助；创新偏集成。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.45,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/skydivelight/SkydiveLight",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "性能数据（如 278ms、<100ms）与完整实现细节缺乏可核实来源"
+          },
+          {
+            "field": "formatting",
+            "note": "README 摘录含截断与 HTML 实体，信息不完整"
+          }
+        ],
+        "overall_comment": "实时全双工 GUI 智能体的流式动作、异步记忆压缩与缓存复用设计有参考价值；但证据为片段，性能数据与成熟度无法核实。"
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": 6.6,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/Khalidabdi1/design-ai",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 5,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "仅描述 DESIGN.md 包含的字段（色彩、字体、组件模式等），无实现细节或效果验证"
+          },
+          {
+            "field": "originality",
+            "note": "以收集公开网站设计文档为主，创新性有限，但覆盖品牌较广"
+          }
+        ],
+        "overall_comment": "准确概括了 DESIGN.md 素材库的定位与用途，但证据仅展示文档结构与品牌列表，缺少可验证的工程机制或生成效果数据。"
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": 7.7,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/Blaizzy/mlx-embeddings",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及 GPLv3 许可与仅限 Apple 硬件这一重要使用约束"
+          },
+          {
+            "field": "originality",
+            "note": "本质为 MLX 生态的模型封装，特色主要来自架构覆盖广度"
+          }
+        ],
+        "overall_comment": "摘要准确，架构覆盖列表具体且来源支持充分，对 Mac 本地嵌入与 RAG 有直接价值；受 MLX 生态限制。"
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": 7.2,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/Tracer-Cloud/opensre",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "README 摘录中安装步骤与集成细节被截断，根因追踪机制缺乏具体说明"
+          },
+          {
+            "field": "formatting",
+            "note": "证据中 topics 与受众信息有限，标签需推断"
+          }
+        ],
+        "overall_comment": "摘要准确反映 CLI 智能体定位与自托管特性，CI/CD 根因分析场景明确；但证据中集成列表与工作流程细节不完整，且处于 Alpha 阶段。"
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": 8.05,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/cua-lite/cua-lite",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 8,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "formatting",
+            "note": "topics 为空，标签与受众需从 README 推断"
+          },
+          {
+            "field": "technical_depth",
+            "note": "沙箱实现方式与评测指标细节在摘录中未展开"
+          }
+        ],
+        "overall_comment": "摘要准确，统一动作/观测空间、无 VM 沙箱、LiteSample 数据格式等细节具体，对 CUA 研究价值高；项目较新，成熟度待验证。"
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": 6.35,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/kyaukyuai/gpt-all-star",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 5,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "LangChain/LangGraph、GPT-4/GPT-4o 等表述在 README 摘录中无直接证据"
+          },
+          {
+            "field": "technical_depth",
+            "note": "多智能体协作流程仅概念性描述，缺少具体编排与实现细节"
+          }
+        ],
+        "overall_comment": "摘要基本准确，但 LangChain/LangGraph 与 GPT-4o 等细节在证据摘录中未直接出现，属推断；项目自述为研究性质，实用成熟度有限。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 10,
+      "total_count": 10,
+      "passed_count": 6
+    }
+  },
+  "errors": []
+}

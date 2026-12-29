@@ -1,0 +1,29 @@
+{
+  "id": "github-20260511-tensorflow-cloud",
+  "title": "tensorflow/cloud: TensorFlow Cloud 提供 API，将本地 Keras/TensorFlow 调试训练代码迁移到 GCP 分",
+  "source": "github-trending",
+  "source_url": "https://github.com/tensorflow/cloud",
+  "collected_at": "2026-05-11T00:00:00Z",
+  "summary": "TensorFlow Cloud 提供 API，将本地 Keras/TensorFlow 调试训练代码迁移到 GCP 分布式训练与调参，但仓库已标记为 DEPRECATED。",
+  "analysis": {
+    "tech_highlights": [
+      "run API 支持从本地代码直接提交 GCP 分布式训练",
+      "Tuner 支持云端超参数调优",
+      "依赖 Google AI Platform 与 Docker/Cloud Build 构建镜像"
+    ],
+    "relevance_score": 3,
+    "reason": "项目已明确弃用（DEPRECATED），且强绑定 GCP AI Platform 与 Docker 构建流程，对新项目无直接采用价值，仅对维护旧代码或了解历史方案有参考意义。",
+    "risks": []
+  },
+  "tags": [
+    "tensorflow",
+    "keras",
+    "gcp",
+    "distributed-training",
+    "deprecated"
+  ],
+  "audience": [
+    "developer"
+  ],
+  "status": "draft"
+}

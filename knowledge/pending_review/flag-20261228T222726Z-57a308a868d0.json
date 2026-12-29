@@ -1,0 +1,1153 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-09-15T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": 6.05,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/treylom/prompt-engineering-skills",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 5,
+        "relevance": 7,
+        "originality": 5,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "提及的模型版本号无法核实，存在虚构或占位命名风险"
+        },
+        {
+          "field": "technical_depth",
+          "note": "缺乏可验证的实现细节与基准评测，技术深度证据不足"
+        },
+        {
+          "field": "tags",
+          "note": "tags 为空，未补充 prompt-engineering、agent-skills 等标签"
+        },
+        {
+          "field": "audience",
+          "note": "audience 为空，未标注受众"
+        }
+      ],
+      "overall_comment": "摘要基本准确，但内容以文档/技能包为主，缺少可验证的工程实现与评测；文中模型版本号（Opus 5.5、GPT-6.3 等）无法核实，可能为占位或虚构命名。",
+      "raw": {
+        "name": "treylom/prompt-engineering-skills",
+        "url": "https://github.com/treylom/prompt-engineering-skills",
+        "summary": "Turn ideas into ready-to-run prompts with /prompt v3.7.0 — per-model strategy skills for Claude (Opus 5.5, Fable 5.2, Sonnet/Haiku 5.5), GPT (6.2 Sol, 6.3 Astra), Gemini 4, and Nano Banana 3, plus the bundled Gongnyang prompt kit v4.",
+        "stars": 196,
+        "language": "JavaScript",
+        "topics": [
+          "ai",
+          "claude-code",
+          "gemini",
+          "gpt",
+          "prompt-engineering",
+          "prompts"
+        ],
+        "readme_excerpt": "프롬프트 엔지니어링 통합 스킬\nClaude Code, ChatGPT GPTs, Gemini Gems에서 함께 쓰는 프롬프트 엔지니어링 스킬 저장소입니다. 모델별 전략, 이미지/동영상, 리서치/팩트체크, 슬라이드, 전문가 도메인 프라이밍, Context Engineering 원칙을 모두 다룹니다.\n운영 구조 : 단일 권원 통합본( skills/prompt-engineering-guide/references/full.md ) + 영역별 분할 가이드( skills/ .md ) + Skills 2.0 분할 모듈( skills/ / ) + 플랫폼별 헬퍼 커맨드를 모두 동봉합니다. 사용자 환경에 맞춰 필요한 자산만 선택해 설치하세요.\n바로 사용하기\n플랫폼 링크\nChatGPT GPTs 두부경 종합 프롬프트 생성기\nGemini Gems 프롬프트 생성기 Gem\nClaude Code / ChatGPT (Codex CLI) 플러그인 설치\n스킬이 Agent Skills 오픈 표준을 따르므로 두 플랫폼에서 같은 저장소를 그대로 씁니다.\nClaude Code 대화창에 한 줄씩 입력하세요.\nChatGPT (Codex CLI) 는 터미널에서 입력합니다.\nClaude Code 는 외부 마켓의 자동 업데이트가 처음에는 꺼져 있습니다. 켜 두시길 권합니다: /plugin → Marketplaces → tofukyung-plugins → Turn on auto-update. 이 마켓에서 설치한 플러그인에 모두 적용됩니다.\n커버리지\n영역 통합본 위치 분할본 파일\nGPT 5.x 6.3 ( GPT-6.2 Sol = 기본 · GPT-6.3 Astra = 어려운 작업 · 6.1 Terra · 6 Luna 포함) skills/prompt-engineering-guide/references/full.md 모델별 섹션 skills/gpt-5.6-prompt-enhancement/references/full.md (GPT-6.3 절 + GPT-6.2 절 + GPT-6.1 Terra + GPT-6 절 + GPT-5.6 본문, 5.5/5.4 legacy 포함, 구 gpt-5.5-… 는 stub)\nClaude Opus 5.5 (디폴트) / Fable 5.2 (어려운 추론·장기 에이전트) / Sonnet 5.5 / Haiku 5.5 / Fable 5.1 / Opus 5 / Fable 5 / Opus 4.8 skills/prompt-engineering-guide/ref"
+      },
+      "analysis": {
+        "summary": "面向 Claude Code、ChatGPT、Gemini 的提示词工程技能库，含按模型划分的策略指南、分领域参考文档与插件安装方式。",
+        "tech_highlights": [
+          "按模型（Claude/GPT/Gemini）划分的提示词策略技能",
+          "遵循 Agent Skills 开放标准，可在 Claude Code 与 Codex CLI 复用",
+          "单一权威整合文档 + 分领域拆分指南 + Skills 2.0 模块化结构",
+          "覆盖图像/视频、研究事实核查、幻灯片、领域专家预热与 Context Engineering"
+        ],
+        "relevance_score": 6,
+        "reason": "对使用 Claude Code 等工具做提示词工程有直接参考价值，但内容以文档/技能包为主，缺乏可验证的工程实现与基准评测；描述中提及的模型版本号（如 Opus 5.5、GPT-6.3）无法核实，可能为占位或虚构命名，因此短期价值有限。",
+        "suggested_tags": [
+          "prompt-engineering",
+          "claude-code",
+          "agent-skills",
+          "llm",
+          "documentation"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": 6.4,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/hemekci/AIE640",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 7,
+        "originality": 4,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "仅列出课程主题，未提供具体 Notebook 实现或实验细节证据"
+        },
+        {
+          "field": "tags",
+          "note": "tags 为空，未补充 llm、course、jupyter-notebook 等标签"
+        },
+        {
+          "field": "audience",
+          "note": "audience 为空，未标注 student/developer 受众"
+        }
+      ],
+      "overall_comment": "摘要准确描述课程仓库定位与主题覆盖；属教学材料而非工具框架，原创性有限，缺少可复用工程产出。",
+      "raw": {
+        "name": "hemekci/AIE640",
+        "url": "https://github.com/hemekci/AIE640",
+        "summary": "AIE640 – Artificial Intelligence Applications | Hacettepe University, Institute of Informatics | Assoc. Prof. Dr. Hakan Emekci. Hands-on graduate course on Large Language Models (LLMs): transformers, prompt engineering, RAG, fine-tuning & multimodal AI.",
+        "stars": 98,
+        "language": "Jupyter Notebook",
+        "topics": [
+          "artificial-intelligence",
+          "course",
+          "deep-learning",
+          "fine-tuning",
+          "generative-ai",
+          "hacettepe-university",
+          "huggingface",
+          "large-language-models",
+          "llm",
+          "machine-learning",
+          "multimodal",
+          "nlp",
+          "prompt-engineering",
+          "rag",
+          "transformers"
+        ],
+        "readme_excerpt": "AIE640 – Artificial Intelligence Applications\nInstitution: Hacettepe University – Institute of Informatics\nCourse Code: AIE640\nCourse Title: Artificial Intelligence Applications (Yapay Zekâ Uygulamaları)\nInstructor: Assoc. Prof. Dr. Hakan Emekci · yunus.hacettepe.edu.tr/ hakanemekci\nCourse Duration: 14 Weeks\nCredits: 3\nPrerequisites: Python programming, basic machine learning concepts, linear algebra\nCourse Description\nThis graduate course provides a comprehensive and practical introduction to modern\nArtificial Intelligence applications built on Large Language Models (LLMs). Through\nhands-on implementation and experimentation, students learn the fundamental concepts,\npractical applications, and advanced techniques for working with LLMs — from\nunderstanding their inner workings to fine-tuning and deployment. The course follows\nthe O'Reilly book \"Hands-On Large Language Models\" by Jay Alammar and Maarten\nGrootendorst, emphasizing visual learning and practical implementation.\nLearning Objectives\nBy the end of this course, students will be able to:\nUnderstand the fundamental architecture and mechanisms of transformer-based LLMs\nImplement text classification, clustering, and semantic se"
+      },
+      "analysis": {
+        "summary": "哈塞特佩大学研究生课程 AIE640 的公开仓库，以 Jupyter Notebook 形式提供 LLM 实践材料，涵盖 Transformer、提示工程、RAG、微调与多模态 AI。",
+        "tech_highlights": [
+          "围绕 O'Reilly《Hands-On Large Language Models》组织的课程 Notebook",
+          "覆盖 Transformer 原理、提示工程、RAG、微调与多模态等 LLM 全链路主题",
+          "面向 Hugging Face 生态的动手实验式教学材料"
+        ],
+        "relevance_score": 6,
+        "reason": "作为高校课程仓库，内容主题贴合当前 LLM 开发实践，对学习路径有参考价值；但属于教学材料而非工具或框架，缺少可复用的工程产出，短期直接帮助有限。",
+        "suggested_tags": [
+          "llm",
+          "course",
+          "jupyter-notebook",
+          "rag",
+          "fine-tuning",
+          "transformers"
+        ],
+        "audience": [
+          "developer",
+          "researcher",
+          "student"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": 6.6,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/FilippoMB/Diffusion_models_tutorial",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 7,
+        "relevance": 6,
+        "originality": 5,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "relevance",
+          "note": "主题为扩散模型图像生成，与 AI/LLM/Agent 核心相关性较弱"
+        },
+        {
+          "field": "tags",
+          "note": "tags 为空，未补充 diffusion-models、tutorial 等标签"
+        },
+        {
+          "field": "audience",
+          "note": "audience 为空，未标注受众"
+        },
+        {
+          "field": "summary",
+          "note": "未提及 Notebook 可能因依赖库更新而失效的风险"
+        }
+      ],
+      "overall_comment": "摘要准确覆盖理论、从零实现与 Stable Diffusion Notebook；与 LLM/Agent 相关性偏弱，属生成模型教学资源，且 README 提示依赖更新可能导致 Notebook 失效。",
+      "raw": {
+        "name": "FilippoMB/Diffusion_models_tutorial",
+        "url": "https://github.com/FilippoMB/Diffusion_models_tutorial",
+        "summary": "Collection of tutorials on diffusion models, step-by-step implementation guide, scripts for generating images with AI, prompt engineering guide, and resources for further learning.",
+        "stars": 189,
+        "language": "Jupyter Notebook",
+        "topics": [
+          "denoising-diffusion-probabilistic-models",
+          "diffusers",
+          "diffusion-models",
+          "examples",
+          "generative-ai",
+          "image-generation",
+          "score-based-generative-models",
+          "tutorial",
+          "tutorial-code"
+        ],
+        "readme_excerpt": "Diffusion models tutorial\nA while ago Stable Diffusion Public Release made available to everyone one of the most powerful deep learning models for image generation.\nThis repository contains:\nTutorials on the theory behind diffusion models and the software libraries used to implement them.\nA step-by-step guide on how to implement a diffusion model from scratch.\nA collection of scripts and notebooks that can be used to generate images with Stable Diffusion.\nA basic guide to prompt engineering.\nA list of resources to dig deeper into the world of diffusion models.\n1. 🚀 Quick start\n🧱 Learn the basics\nCheck these slides for a short introduction about the basic idea behind diffusion models and stable diffusion.\n💻 Play with notebooks\n[!WARNING]\nSince the libraries used in the notebooks below are often updated, the notebooks might stop working at some point. Please, open an issue if you encounter problems and bugs.\nTry out Stable Diffusion XL by running one of the Colab notebooks below.\nText to image\nImpainting\nSuper-resolution\nDepth-to-image\n🤓 Understand the theory and learn to build pipelines\nUnderstand the theory behind stable diffusion models and learn how to code a simple diffusion mod"
+      },
+      "analysis": {
+        "summary": "扩散模型教程合集，含理论讲解、从零实现扩散模型的逐步指南、Stable Diffusion 图像生成脚本与 Notebook，以及提示词工程入门和延伸学习资源。",
+        "tech_highlights": [
+          "从零实现扩散模型的逐步教程，覆盖 DDPM 与 score-based 生成模型",
+          "提供 Stable Diffusion XL 的 Colab Notebook，涵盖文生图、图像修复、超分辨率、深度图生图",
+          "包含提示词工程基础指南与延伸学习资源清单"
+        ],
+        "relevance_score": 7,
+        "reason": "面向扩散模型学习者的系统化教程与可运行 Notebook，对理解生成模型原理和上手 Stable Diffusion 有直接帮助；但内容以教学为主，非框架或工具库，且 README 提示依赖库更新可能导致 Notebook 失效。",
+        "suggested_tags": [
+          "diffusion-models",
+          "tutorial",
+          "stable-diffusion",
+          "generative-ai",
+          "jupyter-notebook"
+        ],
+        "audience": [
+          "developer",
+          "researcher",
+          "student"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "source": "github",
+      "source_index": 8,
+      "alignment_valid": true,
+      "weighted_total": 6.7,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/AI-Maker-Space/LLM-Engineering-Foundations-to-SLMs-Open-Source",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 7,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "证据仅列出课程模块标题，未展示具体实验、代码或结果细节。"
+        },
+        {
+          "field": "formatting",
+          "note": "证据未提供 topics 与受众字段，受众为推断。"
+        }
+      ],
+      "overall_comment": "摘要准确描述开源 LLM 工程课程，涵盖 Transformer 基础、预训练、微调、对齐、蒸馏与量化；属教学课程而非可复用工具，技术深度与原创性有限。",
+      "raw": {
+        "name": "AI-Maker-Space/LLM-Engineering-Foundations-to-SLMs-Open-Source",
+        "url": "https://github.com/AI-Maker-Space/LLM-Engineering-Foundations-to-SLMs-Open-Source",
+        "summary": "Large Language Model Engineering (LLM Engineering) refers to the emerging best-practices and tools for pretraining, post-training, and optimizing LLMs prior to production deployment.  Pre- and post-training techniques include unsupervised pretraining, supervised fine-tuning, alignment, model merging, distillation, quantization. and others.",
+        "stars": 86,
+        "language": "Jupyter Notebook",
+        "topics": [],
+        "readme_excerpt": "<img src=\"\nwidth=\"200px\"\nheight=\"auto\"/>\n:wave: Welcome to LLM Engineering - Foundations to SLMs!\nLarge Language Model Engineering (LLM Engineering) refers to the emerging best-practices and tools for pretraining, post-training, and optimizing LLMs prior to production deployment.\nPre- and post-training techniques include unsupervised pretraining, supervised fine-tuning, alignment, model merging, distillation, quantization. and others.\nLLM Engineering today is done with the GPT-style transformer architecture.\nSmall Language Models (SLMs) of today (Dec '24) can be as large as 70B parameters.\nCourse Modules\nThis course teaches you the fundamentals of LLMs, and will quickly onramp you up to the practical LLM Engineering edge. When you complete this course, you will understand how the latest Large and Small Language Models are built, and you'll be ready to build, ship, and share your very own.\nModule 1: Transformer: Attention Is All You Need\n🤖 The Transformer\n🧐 Attention\n🔠 Embeddings\nModule 2: Practical LLM Mechanics\n🪙 Next-Token Prediction\n🔡 Embedding Models\nModule 3: LLM Training, Fine-Tuning, and Alignment\n🚇 Pretraining\n🚉 Fine-Tuning\n🛤️ Alignment\nModule 4: LLM Engineering Frontiers\n🥪"
+      },
+      "analysis": {
+        "summary": "开源 LLM 工程课程，涵盖 Transformer 基础、预训练、微调、对齐、蒸馏与量化，面向从零构建和优化语言模型的学习者。",
+        "tech_highlights": [
+          "覆盖预训练、SFT、对齐、模型合并、蒸馏、量化等完整 LLM 工程链路",
+          "以 Jupyter Notebook 形式组织，包含 Transformer、注意力、嵌入等基础模块",
+          "课程定位从 LLM 基础延伸到小型语言模型（SLM）实践"
+        ],
+        "relevance_score": 6,
+        "reason": "内容体系完整，适合系统学习 LLM 工程流程，但属于教学课程而非可直接复用的工具或框架，短期工程价值有限。",
+        "suggested_tags": [
+          "llm",
+          "fine-tuning",
+          "quantization",
+          "distillation",
+          "education"
+        ],
+        "audience": [
+          "developer",
+          "researcher",
+          "student"
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "source": "github",
+      "source_index": 9,
+      "alignment_valid": true,
+      "weighted_total": 6.05,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/yunwei37/Awesome-Prompt-Engineering-ZH-CN",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 4,
+        "relevance": 7,
+        "originality": 4,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "仅罗列论文与资源条目，未提供技术细节或实现说明。"
+        },
+        {
+          "field": "originality",
+          "note": "为手工整理的链接清单，原创性主要限于中文导航与分类。"
+        },
+        {
+          "field": "formatting",
+          "note": "证据未提供受众字段，受众为推断。"
+        }
+      ],
+      "overall_comment": "准确概括中文 Prompt 工程资源清单，按论文、工具、API、数据集等分类汇总；属链接导航清单，缺少原创技术实现与深度分析。",
+      "raw": {
+        "name": "yunwei37/Awesome-Prompt-Engineering-ZH-CN",
+        "url": "https://github.com/yunwei37/Awesome-Prompt-Engineering-ZH-CN",
+        "summary": "这个资源库包含了为 Prompt 工程手工整理的资源中文清单，重点是GPT、ChatGPT、PaLM 等（自动持续更新）",
+        "stars": 174,
+        "language": "Python",
+        "topics": [
+          "chatgpt",
+          "gpt",
+          "prompts"
+        ],
+        "readme_excerpt": "神奇的Prompt工程 🧙‍♂️\n该存储库包含一个手动筛选的Prompt工程资源，重点关注于生成式预训练变压器（GPT）、ChatGPT、PaLM等。\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n目录\n论文\n工具和代码\nAPI\n数据集\n模型\nAI内容检测器\n教育\n教程\n视频\n图书\n社群\n如何贡献\n论文\n📄\nPrompt工程技术 ：\n使用Prompt Pattern目录增强ChatGPT Prompt工程的方法 [2023] (Arxiv)\n基于梯度的离散优化用于Prompt微调和发现 [2023] (Arxiv)。- 综合提示：为大型语言模型生成思维链演示 [2023]（Arxiv）\n渐进提示：语言模型的连续学习 [2023]（Arxiv）\n批处理提示：带有LLM API的高效推断 [2023]（Arxiv）\n连续提示以解决复杂问题 [2022]（Arxiv）\n结构提示：将上下文学习扩展到1,000个示例 [2022]（Arxiv）\n大型语言模型是人类水平的提示工程师 [2022]（Arxiv）\n问我任何事：提示语言模型的简单策略 [2022]（Arxiv）\n提示GPT-3要可靠 [2022]（Arxiv）\n分解提示：解决复杂任务的模块化方法 [2022]（Arxiv）\nPromptChainer：通过视觉编程链接大型语言模型提示 [2022]（Arxiv）\n调查扩散模型中的提示工程 [2022]（Arxiv）\n展示您的工作：使用语言模型进行中间计算的草稿本 [2021]（Arxiv）\n重新构思GPTk的教学提示 [2021]（Arxiv）\n奇妙有序的提示及其发现：克服小样本提示顺序敏感性 [2021]（Arxiv）\n规模的力量用于参数高效提示调整 [2021]（Arxiv）\n为大型语言模型编程：超越小样本范例 [2021]（Arxiv）- Prefix-Tuning: 优化连续提示以进行生成 [2021] (Arxiv)\n推理和上下文学习 ：\n语言模型中的多模态思维链推理 [2023] (Arxiv)\n转念一想，我们不走单步思考的路！零-shot推理中的偏见和有害性 [2022] (Arxiv)\nReAct：语言模型中推理和行动的协同作用 [2022] (Arxiv)\n语言模型是贪婪的推理者：对思维链的系统形式分析 [2022] (Arxiv)\n关于使语言模型变得更好的推理的进展 [2022] (Arxiv)\n大型语言模型是零-shot推理者 [2022] (Arxiv)\n像程序执行器一样推理 [2022] (Arxiv)\n自洽性提高了语言模型中的思维链推理 [2022] (Arxiv)\n重新思考演示的作用：什么使上下文学习起作用？ [2022] (Arxiv)\n学会解释：通过思维链进行科学问答的多模"
+      },
+      "analysis": {
+        "summary": "中文 Prompt 工程资源清单，手工整理 GPT、ChatGPT、PaLM 等相关的论文、工具、API、数据集、教程与社群链接，并声称持续更新。",
+        "tech_highlights": [
+          "按论文、工具代码、API、数据集、模型、教程等分类汇总 Prompt 工程资源",
+          "聚焦 GPT、ChatGPT、PaLM 等生成式模型，提供中文导航清单",
+          "收录思维链、ReAct、Prefix-Tuning 等代表性论文条目"
+        ],
+        "relevance_score": 5,
+        "reason": "属于精选链接清单而非可运行代码或框架，对快速检索 Prompt 工程资料有一定参考价值，但缺少原创技术实现，短期直接开发价值有限。",
+        "suggested_tags": [
+          "prompt-engineering",
+          "awesome-list",
+          "llm",
+          "chatgpt",
+          "chinese-resources"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.15,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/multimindlab/multimind-sdk",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "tags",
+              "note": "tags 为空，未按建议补充 llm、ai-agents、compliance 等标签"
+            },
+            {
+              "field": "audience",
+              "note": "audience 为空，未标注 developer/researcher 受众"
+            },
+            {
+              "field": "summary",
+              "note": "“300+ 模型”与合规能力均来自 README 自述，缺乏独立验证或基准数据"
+            }
+          ],
+          "overall_comment": "摘要准确概括了多模型统一接口与合规治理定位，技术细节有 README 支撑；但项目较新、成熟度与社区验证不足，标签与受众字段为空。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 6.05,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/treylom/prompt-engineering-skills",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 5,
+            "relevance": 7,
+            "originality": 5,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "提及的模型版本号无法核实，存在虚构或占位命名风险"
+            },
+            {
+              "field": "technical_depth",
+              "note": "缺乏可验证的实现细节与基准评测，技术深度证据不足"
+            },
+            {
+              "field": "tags",
+              "note": "tags 为空，未补充 prompt-engineering、agent-skills 等标签"
+            },
+            {
+              "field": "audience",
+              "note": "audience 为空，未标注受众"
+            }
+          ],
+          "overall_comment": "摘要基本准确，但内容以文档/技能包为主，缺少可验证的工程实现与评测；文中模型版本号（Opus 5.5、GPT-6.3 等）无法核实，可能为占位或虚构命名。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 6.4,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/hemekci/AIE640",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 4,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "仅列出课程主题，未提供具体 Notebook 实现或实验细节证据"
+            },
+            {
+              "field": "tags",
+              "note": "tags 为空，未补充 llm、course、jupyter-notebook 等标签"
+            },
+            {
+              "field": "audience",
+              "note": "audience 为空，未标注 student/developer 受众"
+            }
+          ],
+          "overall_comment": "摘要准确描述课程仓库定位与主题覆盖；属教学材料而非工具框架，原创性有限，缺少可复用工程产出。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 6.6,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/FilippoMB/Diffusion_models_tutorial",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 6,
+            "originality": 5,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "relevance",
+              "note": "主题为扩散模型图像生成，与 AI/LLM/Agent 核心相关性较弱"
+            },
+            {
+              "field": "tags",
+              "note": "tags 为空，未补充 diffusion-models、tutorial 等标签"
+            },
+            {
+              "field": "audience",
+              "note": "audience 为空，未标注受众"
+            },
+            {
+              "field": "summary",
+              "note": "未提及 Notebook 可能因依赖库更新而失效的风险"
+            }
+          ],
+          "overall_comment": "摘要准确覆盖理论、从零实现与 Stable Diffusion Notebook；与 LLM/Agent 相关性偏弱，属生成模型教学资源，且 README 提示依赖更新可能导致 Notebook 失效。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.7,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/zz1358m/Agentic-ESOpt",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 8,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "“支持 30B MoE”与 ICLR2027 标注均为自述，缺乏独立复现或评测证据"
+            },
+            {
+              "field": "tags",
+              "note": "tags 为空，未补充 llm-agents、evolution-strategies 等标签"
+            },
+            {
+              "field": "audience",
+              "note": "audience 为空，未标注 researcher/developer 受众"
+            }
+          ],
+          "overall_comment": "摘要准确概括无反向传播、仅前向的进化策略微调方案，技术细节（种子可重放扰动、奖励加权更新、checkpoint）有 README 支撑；但项目较新，独立复现与效果验证未知。"
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": 7.25,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/Austin1serb/agents-md",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 9,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "字节上限替代行数限制等做法仅被提及，未给出具体实现或量化效果证据。"
+            },
+            {
+              "field": "formatting",
+              "note": "证据未提供标签与受众字段，受众判断依赖 README 描述。"
+            }
+          ],
+          "overall_comment": "准确概括了 AGENTS.md 与 Codex 提示词模式集合，聚焦上下文纪律、字节上限命令输出与提示注入防护；但证据仅为 README 摘录，缺少可验证实现或基准数据，技术深度有限。"
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": 7.5,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/ymoslem/Adaptive-MT-LLM-Fine-tuning",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 7,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "formatting",
+              "note": "证据未提供受众与标签字段，受众为推断。"
+            }
+          ],
+          "overall_comment": "摘要准确反映论文配套代码与数据：用约2万条医疗领域零样本/单样本提示微调 Mistral 7B 以提升实时自适应翻译；技术细节有来源支持，但应用范围聚焦机器翻译。"
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": 7.65,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/vasilyevdm/ai-agent-handbook",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "具体压缩阈值等细节仅见于 README 宣传性描述，缺少可验证证据。"
+            },
+            {
+              "field": "formatting",
+              "note": "证据未提供 topics 与受众字段，标签与受众为推断。"
+            }
+          ],
+          "overall_comment": "准确概括从30+ Agent 框架源码提炼的工程手册，覆盖上下文压缩、提示词组装、记忆与多智能体编排；属文档型项目，缺少可运行代码与量化验证，部分细节需自行核实。"
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": 6.7,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/AI-Maker-Space/LLM-Engineering-Foundations-to-SLMs-Open-Source",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据仅列出课程模块标题，未展示具体实验、代码或结果细节。"
+            },
+            {
+              "field": "formatting",
+              "note": "证据未提供 topics 与受众字段，受众为推断。"
+            }
+          ],
+          "overall_comment": "摘要准确描述开源 LLM 工程课程，涵盖 Transformer 基础、预训练、微调、对齐、蒸馏与量化；属教学课程而非可复用工具，技术深度与原创性有限。"
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": 6.05,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/yunwei37/Awesome-Prompt-Engineering-ZH-CN",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 4,
+            "relevance": 7,
+            "originality": 4,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "仅罗列论文与资源条目，未提供技术细节或实现说明。"
+            },
+            {
+              "field": "originality",
+              "note": "为手工整理的链接清单，原创性主要限于中文导航与分类。"
+            },
+            {
+              "field": "formatting",
+              "note": "证据未提供受众字段，受众为推断。"
+            }
+          ],
+          "overall_comment": "准确概括中文 Prompt 工程资源清单，按论文、工具、API、数据集等分类汇总；属链接导航清单，缺少原创技术实现与深度分析。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 10,
+        "total_count": 10,
+        "passed_count": 5
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-09-15.json",
+    "knowledge/articles/2026-09-15-github-trending-multimindlab-multimind-sdk.json",
+    "knowledge/articles/2026-09-15-github-trending-zz1358m-agentic-esopt.json",
+    "knowledge/articles/2026-09-15-github-trending-austin1serb-agents-md.json",
+    "knowledge/articles/2026-09-15-github-trending-ymoslem-adaptive-mt-llm-fine-tuning.json",
+    "knowledge/articles/2026-09-15-github-trending-vasilyevdm-ai-agent-handbook.json",
+    "knowledge/metrics/cost-2026-09-15.json"
+  ],
+  "flagged_at": "2026-12-28T22:27:26Z",
+  "iteration": 1,
+  "analyses_count": 5,
+  "analyses": [
+    {
+      "summary": "面向 Claude Code、ChatGPT、Gemini 的提示词工程技能库，含按模型划分的策略指南、分领域参考文档与插件安装方式。",
+      "tech_highlights": [
+        "按模型（Claude/GPT/Gemini）划分的提示词策略技能",
+        "遵循 Agent Skills 开放标准，可在 Claude Code 与 Codex CLI 复用",
+        "单一权威整合文档 + 分领域拆分指南 + Skills 2.0 模块化结构",
+        "覆盖图像/视频、研究事实核查、幻灯片、领域专家预热与 Context Engineering"
+      ],
+      "relevance_score": 6,
+      "reason": "对使用 Claude Code 等工具做提示词工程有直接参考价值，但内容以文档/技能包为主，缺乏可验证的工程实现与基准评测；描述中提及的模型版本号（如 Opus 5.5、GPT-6.3）无法核实，可能为占位或虚构命名，因此短期价值有限。",
+      "suggested_tags": [
+        "prompt-engineering",
+        "claude-code",
+        "agent-skills",
+        "llm",
+        "documentation"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "哈塞特佩大学研究生课程 AIE640 的公开仓库，以 Jupyter Notebook 形式提供 LLM 实践材料，涵盖 Transformer、提示工程、RAG、微调与多模态 AI。",
+      "tech_highlights": [
+        "围绕 O'Reilly《Hands-On Large Language Models》组织的课程 Notebook",
+        "覆盖 Transformer 原理、提示工程、RAG、微调与多模态等 LLM 全链路主题",
+        "面向 Hugging Face 生态的动手实验式教学材料"
+      ],
+      "relevance_score": 6,
+      "reason": "作为高校课程仓库，内容主题贴合当前 LLM 开发实践，对学习路径有参考价值；但属于教学材料而非工具或框架，缺少可复用的工程产出，短期直接帮助有限。",
+      "suggested_tags": [
+        "llm",
+        "course",
+        "jupyter-notebook",
+        "rag",
+        "fine-tuning",
+        "transformers"
+      ],
+      "audience": [
+        "developer",
+        "researcher",
+        "student"
+      ]
+    },
+    {
+      "summary": "扩散模型教程合集，含理论讲解、从零实现扩散模型的逐步指南、Stable Diffusion 图像生成脚本与 Notebook，以及提示词工程入门和延伸学习资源。",
+      "tech_highlights": [
+        "从零实现扩散模型的逐步教程，覆盖 DDPM 与 score-based 生成模型",
+        "提供 Stable Diffusion XL 的 Colab Notebook，涵盖文生图、图像修复、超分辨率、深度图生图",
+        "包含提示词工程基础指南与延伸学习资源清单"
+      ],
+      "relevance_score": 7,
+      "reason": "面向扩散模型学习者的系统化教程与可运行 Notebook，对理解生成模型原理和上手 Stable Diffusion 有直接帮助；但内容以教学为主，非框架或工具库，且 README 提示依赖库更新可能导致 Notebook 失效。",
+      "suggested_tags": [
+        "diffusion-models",
+        "tutorial",
+        "stable-diffusion",
+        "generative-ai",
+        "jupyter-notebook"
+      ],
+      "audience": [
+        "developer",
+        "researcher",
+        "student"
+      ]
+    },
+    {
+      "summary": "开源 LLM 工程课程，涵盖 Transformer 基础、预训练、微调、对齐、蒸馏与量化，面向从零构建和优化语言模型的学习者。",
+      "tech_highlights": [
+        "覆盖预训练、SFT、对齐、模型合并、蒸馏、量化等完整 LLM 工程链路",
+        "以 Jupyter Notebook 形式组织，包含 Transformer、注意力、嵌入等基础模块",
+        "课程定位从 LLM 基础延伸到小型语言模型（SLM）实践"
+      ],
+      "relevance_score": 6,
+      "reason": "内容体系完整，适合系统学习 LLM 工程流程，但属于教学课程而非可直接复用的工具或框架，短期工程价值有限。",
+      "suggested_tags": [
+        "llm",
+        "fine-tuning",
+        "quantization",
+        "distillation",
+        "education"
+      ],
+      "audience": [
+        "developer",
+        "researcher",
+        "student"
+      ]
+    },
+    {
+      "summary": "中文 Prompt 工程资源清单，手工整理 GPT、ChatGPT、PaLM 等相关的论文、工具、API、数据集、教程与社群链接，并声称持续更新。",
+      "tech_highlights": [
+        "按论文、工具代码、API、数据集、模型、教程等分类汇总 Prompt 工程资源",
+        "聚焦 GPT、ChatGPT、PaLM 等生成式模型，提供中文导航清单",
+        "收录思维链、ReAct、Prefix-Tuning 等代表性论文条目"
+      ],
+      "relevance_score": 5,
+      "reason": "属于精选链接清单而非可运行代码或框架，对快速检索 Prompt 工程资料有一定参考价值，但缺少原创技术实现，短期直接开发价值有限。",
+      "suggested_tags": [
+        "prompt-engineering",
+        "awesome-list",
+        "llm",
+        "chatgpt",
+        "chinese-resources"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.15,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/multimindlab/multimind-sdk",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "tags",
+            "note": "tags 为空，未按建议补充 llm、ai-agents、compliance 等标签"
+          },
+          {
+            "field": "audience",
+            "note": "audience 为空，未标注 developer/researcher 受众"
+          },
+          {
+            "field": "summary",
+            "note": "“300+ 模型”与合规能力均来自 README 自述，缺乏独立验证或基准数据"
+          }
+        ],
+        "overall_comment": "摘要准确概括了多模型统一接口与合规治理定位，技术细节有 README 支撑；但项目较新、成熟度与社区验证不足，标签与受众字段为空。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 6.05,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/treylom/prompt-engineering-skills",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 5,
+          "relevance": 7,
+          "originality": 5,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "提及的模型版本号无法核实，存在虚构或占位命名风险"
+          },
+          {
+            "field": "technical_depth",
+            "note": "缺乏可验证的实现细节与基准评测，技术深度证据不足"
+          },
+          {
+            "field": "tags",
+            "note": "tags 为空，未补充 prompt-engineering、agent-skills 等标签"
+          },
+          {
+            "field": "audience",
+            "note": "audience 为空，未标注受众"
+          }
+        ],
+        "overall_comment": "摘要基本准确，但内容以文档/技能包为主，缺少可验证的工程实现与评测；文中模型版本号（Opus 5.5、GPT-6.3 等）无法核实，可能为占位或虚构命名。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 6.4,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/hemekci/AIE640",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 4,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "仅列出课程主题，未提供具体 Notebook 实现或实验细节证据"
+          },
+          {
+            "field": "tags",
+            "note": "tags 为空，未补充 llm、course、jupyter-notebook 等标签"
+          },
+          {
+            "field": "audience",
+            "note": "audience 为空，未标注 student/developer 受众"
+          }
+        ],
+        "overall_comment": "摘要准确描述课程仓库定位与主题覆盖；属教学材料而非工具框架，原创性有限，缺少可复用工程产出。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 6.6,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/FilippoMB/Diffusion_models_tutorial",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 6,
+          "originality": 5,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "relevance",
+            "note": "主题为扩散模型图像生成，与 AI/LLM/Agent 核心相关性较弱"
+          },
+          {
+            "field": "tags",
+            "note": "tags 为空，未补充 diffusion-models、tutorial 等标签"
+          },
+          {
+            "field": "audience",
+            "note": "audience 为空，未标注受众"
+          },
+          {
+            "field": "summary",
+            "note": "未提及 Notebook 可能因依赖库更新而失效的风险"
+          }
+        ],
+        "overall_comment": "摘要准确覆盖理论、从零实现与 Stable Diffusion Notebook；与 LLM/Agent 相关性偏弱，属生成模型教学资源，且 README 提示依赖更新可能导致 Notebook 失效。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.7,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/zz1358m/Agentic-ESOpt",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 8,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "“支持 30B MoE”与 ICLR2027 标注均为自述，缺乏独立复现或评测证据"
+          },
+          {
+            "field": "tags",
+            "note": "tags 为空，未补充 llm-agents、evolution-strategies 等标签"
+          },
+          {
+            "field": "audience",
+            "note": "audience 为空，未标注 researcher/developer 受众"
+          }
+        ],
+        "overall_comment": "摘要准确概括无反向传播、仅前向的进化策略微调方案，技术细节（种子可重放扰动、奖励加权更新、checkpoint）有 README 支撑；但项目较新，独立复现与效果验证未知。"
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": 7.25,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/Austin1serb/agents-md",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 9,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "字节上限替代行数限制等做法仅被提及，未给出具体实现或量化效果证据。"
+          },
+          {
+            "field": "formatting",
+            "note": "证据未提供标签与受众字段，受众判断依赖 README 描述。"
+          }
+        ],
+        "overall_comment": "准确概括了 AGENTS.md 与 Codex 提示词模式集合，聚焦上下文纪律、字节上限命令输出与提示注入防护；但证据仅为 README 摘录，缺少可验证实现或基准数据，技术深度有限。"
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": 7.5,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/ymoslem/Adaptive-MT-LLM-Fine-tuning",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 7,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "formatting",
+            "note": "证据未提供受众与标签字段，受众为推断。"
+          }
+        ],
+        "overall_comment": "摘要准确反映论文配套代码与数据：用约2万条医疗领域零样本/单样本提示微调 Mistral 7B 以提升实时自适应翻译；技术细节有来源支持，但应用范围聚焦机器翻译。"
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": 7.65,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/vasilyevdm/ai-agent-handbook",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "具体压缩阈值等细节仅见于 README 宣传性描述，缺少可验证证据。"
+          },
+          {
+            "field": "formatting",
+            "note": "证据未提供 topics 与受众字段，标签与受众为推断。"
+          }
+        ],
+        "overall_comment": "准确概括从30+ Agent 框架源码提炼的工程手册，覆盖上下文压缩、提示词组装、记忆与多智能体编排；属文档型项目，缺少可运行代码与量化验证，部分细节需自行核实。"
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": 6.7,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/AI-Maker-Space/LLM-Engineering-Foundations-to-SLMs-Open-Source",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据仅列出课程模块标题，未展示具体实验、代码或结果细节。"
+          },
+          {
+            "field": "formatting",
+            "note": "证据未提供 topics 与受众字段，受众为推断。"
+          }
+        ],
+        "overall_comment": "摘要准确描述开源 LLM 工程课程，涵盖 Transformer 基础、预训练、微调、对齐、蒸馏与量化；属教学课程而非可复用工具，技术深度与原创性有限。"
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": 6.05,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/yunwei37/Awesome-Prompt-Engineering-ZH-CN",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 4,
+          "relevance": 7,
+          "originality": 4,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "仅罗列论文与资源条目，未提供技术细节或实现说明。"
+          },
+          {
+            "field": "originality",
+            "note": "为手工整理的链接清单，原创性主要限于中文导航与分类。"
+          },
+          {
+            "field": "formatting",
+            "note": "证据未提供受众字段，受众为推断。"
+          }
+        ],
+        "overall_comment": "准确概括中文 Prompt 工程资源清单，按论文、工具、API、数据集等分类汇总；属链接导航清单，缺少原创技术实现与深度分析。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 10,
+      "total_count": 10,
+      "passed_count": 5
+    }
+  },
+  "errors": []
+}

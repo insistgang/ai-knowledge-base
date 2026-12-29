@@ -1,0 +1,32 @@
+{
+  "id": "github-20261002-liliang-cn-cortexdb",
+  "title": "liliang-cn/cortexdb: CortexDB 是 Go 编写的本地优先 AI 智能体记忆库，用单个 SQLite 文件整合知识图谱、本体约束、向量与",
+  "source": "github-trending",
+  "source_url": "https://github.com/liliang-cn/cortexdb",
+  "collected_at": "2026-10-02T00:00:00Z",
+  "summary": "CortexDB 是 Go 编写的本地优先 AI 智能体记忆库，用单个 SQLite 文件整合知识图谱、本体约束、向量与全文检索，并通过 MCP 等适配器供 Claude Code、Codex 等共享记忆。",
+  "analysis": {
+    "tech_highlights": [
+      "单 SQLite 文件承载知识图谱、向量检索与全文搜索，部署简单",
+      "本体约束与可追溯推理，支持 GraphRAG/SPARQL 相关能力",
+      "提供 CLI、MCP stdio、gRPC 服务及多语言客户端",
+      "为 Claude Code、Codex、Cursor 等提供插件与钩子，实现跨会话记忆共享"
+    ],
+    "relevance_score": 7,
+    "reason": "面向 AI 编码智能体的持久记忆与知识图谱方案，架构清晰且多客户端适配，对开发智能体应用有直接参考价值；但项目成熟度、性能与生态采用情况无法从给定信息核实。",
+    "risks": []
+  },
+  "tags": [
+    "agent-memory",
+    "knowledge-graph",
+    "sqlite",
+    "mcp",
+    "rag",
+    "golang"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

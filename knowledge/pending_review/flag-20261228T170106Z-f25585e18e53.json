@@ -1,0 +1,531 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-05-01T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": 6.9,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/CherryHQ/cherry-studio",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 8,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "证据仅列出功能（多模型、知识库、MCP、Skills），未提供实现机制、性能或架构细节，深度评分受限。"
+        },
+        {
+          "field": "originality",
+          "note": "同类多模型客户端较多，证据未体现独特技术差异。"
+        }
+      ],
+      "overall_comment": "摘要准确概括了跨平台 AI 工作台与 Skills/MCP 智能体能力，但技术细节多停留在功能罗列，缺少架构或实现层面的证据。",
+      "raw": {
+        "name": "CherryHQ/cherry-studio",
+        "url": "https://github.com/CherryHQ/cherry-studio",
+        "summary": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
+        "stars": 54899,
+        "language": "TypeScript",
+        "topics": [
+          "agent-skills",
+          "agent-workspace",
+          "ai-assistant",
+          "ai-automation",
+          "ai-chat",
+          "ai-workspace",
+          "browser-use",
+          "computer-use",
+          "llm-client",
+          "local-ai",
+          "mcp",
+          "mcp-client",
+          "workflow-automation"
+        ],
+        "readme_excerpt": "<a href=\"\nEnglish Development <a href=\"\n[![][deepwiki-shield]][deepwiki-link]\n[![][twitter-shield]][twitter-link]\n[![][discord-shield]][discord-link]\n[![][telegram-shield]][telegram-link]\n[![][github-release-shield]][github-release-link]\n[![][github-nightly-shield]][github-nightly-link]\n[![][github-contributors-shield]][github-contributors-link]\n[![][license-shield]][license-link]\n[![][commercial-shield]][commercial-link]\n[![][sponsor-shield]][sponsor-link]\n🍒 Cherry Studio\nCherry Studio is an AI workstation for Windows, macOS, and Linux. Chat with multiple models, work with agents, build knowledge bases, create images, and automate everyday tasks in one place.\nDownload Desktop · Getting Started\n📱 Cherry Studio Mobile is now available for iOS and Android! Download · GitHub repository.\n👏 Join Telegram Group｜Discord QQ Group(575014769)\n❤️ Like Cherry Studio? Give it a star 🌟 or Sponsor to support the development!\n🌠 Screenshots\nAgents — work with files, tools, and multi-step tasks.\nConversations — explore ideas with your models and assistants.\nModel providers — configure services, API keys, and models in one place.\nKnowledge bases — organize sources for retrieval and agent workflows.\nI"
+      },
+      "analysis": {
+        "summary": "Cherry Studio 是跨平台开源 AI 工作台，支持多模型对话、知识库、图像生成与基于 Skills/MCP 的智能体工作流自动化。",
+        "tech_highlights": [
+          "支持多模型对话与统一 API 密钥/模型配置管理",
+          "集成 MCP 客户端与 Skills，可构建多步骤智能体任务",
+          "内置知识库检索、图像生成与工作流自动化",
+          "覆盖 Windows/macOS/Linux 桌面端及 iOS/Android 移动端",
+          "TypeScript 实现，开源并含商业授权选项"
+        ],
+        "relevance_score": 7,
+        "reason": "面向开发者的多模型 AI 工作台，MCP 与智能体工作流集成实用，但属于应用层工具，对底层技术格局影响有限。",
+        "suggested_tags": [
+          "ai-workspace",
+          "mcp",
+          "agent",
+          "llm-client",
+          "workflow-automation"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": 6.95,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/paperclipai/paperclip",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 6,
+        "relevance": 8,
+        "originality": 7,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "摘要未提及项目较新、成熟度未验证，且 stars 数异常高需谨慎看待。"
+        },
+        {
+          "field": "technical_depth",
+          "note": "证据仅描述概念性编排模型，缺少调度、通信协议等实现细节。"
+        }
+      ],
+      "overall_comment": "摘要抓住了多 Agent 编排与治理定位，组织架构/预算/权限视角有一定特色，但技术实现细节较少。",
+      "raw": {
+        "name": "paperclipai/paperclip",
+        "url": "https://github.com/paperclipai/paperclip",
+        "summary": "The open-source app everyone uses to manage agents at work",
+        "stars": 124965,
+        "language": "TypeScript",
+        "topics": [
+          "acpx",
+          "agent-orchestration",
+          "agent-skills",
+          "agentic-ai",
+          "ai-agents",
+          "ai-engineering",
+          "ai-governance",
+          "ai-tools",
+          "autonomous-agents",
+          "claude",
+          "claude-code",
+          "claude-skills",
+          "codex",
+          "hermes",
+          "llm",
+          "mcp",
+          "multi-agent",
+          "openclaw",
+          "project-management",
+          "workflow-automation"
+        ],
+        "readme_excerpt": "Quickstart &middot;\n<a href=\" &middot;\n<a href=\" &middot;\n<a href=\" &middot;\n<a href=\" &middot;\n<a href=\"\nPaperclip is the app people use to manage AI agents for work.\nOpen-source orchestration for teams of AI agents.\nIf OpenClaw is an employee , Paperclip is the company .\nPaperclip is a Node.js server and React UI that orchestrates a team of AI agents to run a business. Bring your own agents, assign goals, and track work and costs from one dashboard. Choose models and harnesses per agent while keeping your team's tasks, skills, permissions, and history in one place.\nIt looks like a task manager. Under the hood: org charts, budgets, governance, goal alignment, and agent coordination.\nManage business goals, not pull requests.\nStep Example\n01 Define the goal \"Build the #1 AI note-taking app to $1M MRR.\"\n02 Hire the team CEO, CTO, engineers, designers, marketers — any bot, any provider.\n03 Approve and run Review strategy. Set budgets. Hit go. Monitor from the dashboard.\nWorks with\nOpenClaw\nClaude Code\nCodex\nCursor + Cloud\nGemini CLI\nOpenCode\nPi\nHermes + Gateway\nGrok Build\nKimi Code\nGitHub Copilot\nGoogle Antigravity\nIf it can receive a heartbeat, it's hired.\nCustom processes, HTTP endp"
+      },
+      "analysis": {
+        "summary": "Paperclip 是开源的多 AI Agent 编排平台，Node.js 服务端加 React 仪表盘，支持接入 Claude Code、Codex、Gemini CLI 等多种 Agent，统一管理目标、预算、权限与任务历史。",
+        "tech_highlights": [
+          "以组织架构、预算与治理为核心的多 Agent 编排模型",
+          "可插拔接入多种 Agent 运行时与模型（Claude Code、Codex、Gemini CLI 等）",
+          "任务、技能、权限与成本集中在一个仪表盘追踪",
+          "TypeScript 全栈（Node.js + React），面向团队协作场景"
+        ],
+        "relevance_score": 7,
+        "reason": "面向多 Agent 编排与治理的实用开源应用，对构建 Agent 工作流和团队级 AI 管理有直接参考价值；但项目较新，成熟度与生态验证尚不确定，未达改变格局级别。",
+        "suggested_tags": [
+          "ai-agents",
+          "agent-orchestration",
+          "multi-agent",
+          "typescript",
+          "workflow-automation",
+          "ai-governance"
+        ],
+        "audience": [
+          "developer",
+          "researcher",
+          "team-lead"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 6.9,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/CherryHQ/cherry-studio",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据仅列出功能（多模型、知识库、MCP、Skills），未提供实现机制、性能或架构细节，深度评分受限。"
+            },
+            {
+              "field": "originality",
+              "note": "同类多模型客户端较多，证据未体现独特技术差异。"
+            }
+          ],
+          "overall_comment": "摘要准确概括了跨平台 AI 工作台与 Skills/MCP 智能体能力，但技术细节多停留在功能罗列，缺少架构或实现层面的证据。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 7.65,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/LibreChat-AI/LibreChat",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要未标注 Slack 集成、Artifacts 等为 beta 或实验性，可能高估成熟度。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "缺少部署架构、权限模型等实现细节，仅有功能清单。"
+            }
+          ],
+          "overall_comment": "摘要覆盖多模型接入与 Agent 特性，与 AI/LLM 平台高度相关；技术细节来自 README 新版本说明，但部分特性为 beta/实验性。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 8.1,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/michaelfeil/infinity",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "未给出吞吐/延迟基准数据，性能主张缺乏量化证据。"
+            }
+          ],
+          "overall_comment": "摘要准确，Rust/LibTorch v3 服务、多模态模型与 GPU 部署细节具体，对 RAG/检索场景有明确价值。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 6.95,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/paperclipai/paperclip",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要未提及项目较新、成熟度未验证，且 stars 数异常高需谨慎看待。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "证据仅描述概念性编排模型，缺少调度、通信协议等实现细节。"
+            }
+          ],
+          "overall_comment": "摘要抓住了多 Agent 编排与治理定位，组织架构/预算/权限视角有一定特色，但技术实现细节较少。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.85,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/NVIDIA/NOCA",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 8,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "formatting",
+              "note": "topics 为空，缺少标签信息，影响分类与检索。"
+            },
+            {
+              "field": "summary",
+              "note": "摘要未强调项目为实验性工具包，可能误导使用者对稳定性的预期。"
+            }
+          ],
+          "overall_comment": "摘要准确，沙箱隔离、目标机分离、多 VM 并行与审计记录等安全研究细节具体，特色明显。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 5,
+        "total_count": 5,
+        "passed_count": 3
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-05-01.json",
+    "knowledge/articles/2026-05-01-github-trending-librechat-ai-librechat.json",
+    "knowledge/articles/2026-05-01-github-trending-michaelfeil-infinity.json",
+    "knowledge/articles/2026-05-01-github-trending-nvidia-noca.json",
+    "knowledge/metrics/cost-2026-05-01.json"
+  ],
+  "flagged_at": "2026-12-28T17:01:06Z",
+  "iteration": 1,
+  "analyses_count": 2,
+  "analyses": [
+    {
+      "summary": "Cherry Studio 是跨平台开源 AI 工作台，支持多模型对话、知识库、图像生成与基于 Skills/MCP 的智能体工作流自动化。",
+      "tech_highlights": [
+        "支持多模型对话与统一 API 密钥/模型配置管理",
+        "集成 MCP 客户端与 Skills，可构建多步骤智能体任务",
+        "内置知识库检索、图像生成与工作流自动化",
+        "覆盖 Windows/macOS/Linux 桌面端及 iOS/Android 移动端",
+        "TypeScript 实现，开源并含商业授权选项"
+      ],
+      "relevance_score": 7,
+      "reason": "面向开发者的多模型 AI 工作台，MCP 与智能体工作流集成实用，但属于应用层工具，对底层技术格局影响有限。",
+      "suggested_tags": [
+        "ai-workspace",
+        "mcp",
+        "agent",
+        "llm-client",
+        "workflow-automation"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "Paperclip 是开源的多 AI Agent 编排平台，Node.js 服务端加 React 仪表盘，支持接入 Claude Code、Codex、Gemini CLI 等多种 Agent，统一管理目标、预算、权限与任务历史。",
+      "tech_highlights": [
+        "以组织架构、预算与治理为核心的多 Agent 编排模型",
+        "可插拔接入多种 Agent 运行时与模型（Claude Code、Codex、Gemini CLI 等）",
+        "任务、技能、权限与成本集中在一个仪表盘追踪",
+        "TypeScript 全栈（Node.js + React），面向团队协作场景"
+      ],
+      "relevance_score": 7,
+      "reason": "面向多 Agent 编排与治理的实用开源应用，对构建 Agent 工作流和团队级 AI 管理有直接参考价值；但项目较新，成熟度与生态验证尚不确定，未达改变格局级别。",
+      "suggested_tags": [
+        "ai-agents",
+        "agent-orchestration",
+        "multi-agent",
+        "typescript",
+        "workflow-automation",
+        "ai-governance"
+      ],
+      "audience": [
+        "developer",
+        "researcher",
+        "team-lead"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 6.9,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/CherryHQ/cherry-studio",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据仅列出功能（多模型、知识库、MCP、Skills），未提供实现机制、性能或架构细节，深度评分受限。"
+          },
+          {
+            "field": "originality",
+            "note": "同类多模型客户端较多，证据未体现独特技术差异。"
+          }
+        ],
+        "overall_comment": "摘要准确概括了跨平台 AI 工作台与 Skills/MCP 智能体能力，但技术细节多停留在功能罗列，缺少架构或实现层面的证据。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 7.65,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/LibreChat-AI/LibreChat",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要未标注 Slack 集成、Artifacts 等为 beta 或实验性，可能高估成熟度。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "缺少部署架构、权限模型等实现细节，仅有功能清单。"
+          }
+        ],
+        "overall_comment": "摘要覆盖多模型接入与 Agent 特性，与 AI/LLM 平台高度相关；技术细节来自 README 新版本说明，但部分特性为 beta/实验性。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 8.1,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/michaelfeil/infinity",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "未给出吞吐/延迟基准数据，性能主张缺乏量化证据。"
+          }
+        ],
+        "overall_comment": "摘要准确，Rust/LibTorch v3 服务、多模态模型与 GPU 部署细节具体，对 RAG/检索场景有明确价值。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 6.95,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/paperclipai/paperclip",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要未提及项目较新、成熟度未验证，且 stars 数异常高需谨慎看待。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "证据仅描述概念性编排模型，缺少调度、通信协议等实现细节。"
+          }
+        ],
+        "overall_comment": "摘要抓住了多 Agent 编排与治理定位，组织架构/预算/权限视角有一定特色，但技术实现细节较少。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.85,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/NVIDIA/NOCA",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 8,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "formatting",
+            "note": "topics 为空，缺少标签信息，影响分类与检索。"
+          },
+          {
+            "field": "summary",
+            "note": "摘要未强调项目为实验性工具包，可能误导使用者对稳定性的预期。"
+          }
+        ],
+        "overall_comment": "摘要准确，沙箱隔离、目标机分离、多 VM 并行与审计记录等安全研究细节具体，特色明显。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 5,
+      "total_count": 5,
+      "passed_count": 3
+    }
+  },
+  "errors": []
+}

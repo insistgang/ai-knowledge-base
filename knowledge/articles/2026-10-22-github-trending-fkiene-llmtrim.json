@@ -1,0 +1,32 @@
+{
+  "id": "github-20261022-fkiene-llmtrim",
+  "title": "fkiene/llmtrim: 本地 LLM API 代理，在请求发送前裁剪提示词、历史、工具输出和代码中的冗余 token，宣称输入降 31%、输出降",
+  "source": "github-trending",
+  "source_url": "https://github.com/fkiene/llmtrim",
+  "collected_at": "2026-10-22T00:00:00Z",
+  "summary": "本地 LLM API 代理，在请求发送前裁剪提示词、历史、工具输出和代码中的冗余 token，宣称输入降 31%、输出降 74%，支持多语言库与 MCP。",
+  "analysis": {
+    "tech_highlights": [
+      "本地 MITM 代理方式压缩请求，无需额外模型调用，宣称约 5ms/次",
+      "覆盖提示词、对话历史、工具输出与代码等多类冗余 token",
+      "提供 CLI、MCP server 及 Rust/Python/Ruby/Kotlin/Swift/JS 嵌入库",
+      "兼容 Claude Code、Codex、Cursor 等工具及多家 LLM 提供商"
+    ],
+    "relevance_score": 7,
+    "reason": "直接降低 LLM API 成本且无需改动调用方，工程实用性强；但压缩收益数据来自项目自述的 112 个 A/B 案例，缺乏独立验证，且压缩可能影响回答质量需自行评估。",
+    "risks": []
+  },
+  "tags": [
+    "llm",
+    "proxy",
+    "token-optimization",
+    "mcp",
+    "rust",
+    "cost-reduction"
+  ],
+  "audience": [
+    "developer",
+    "llmops"
+  ],
+  "status": "reviewed"
+}

@@ -102,6 +102,94 @@
         "qqbot",
         "telegram"
       ]
+    },
+    {
+      "name": "zai-org/Open-AutoGLM",
+      "url": "https://github.com/zai-org/Open-AutoGLM",
+      "summary": "An Open Phone Agent Model & Framework. Unlocking the AI Phone for Everyone",
+      "stars": 26863,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "phone-use-agent"
+      ],
+      "readme_excerpt": "Open-AutoGLM\nReadme in English\n👋 加入我们的 微信 社区\n👋 关注智谱 AI 输入法 X 账号\n🎤 进一步在我们的产品 智谱 AI 输入法 体验“用嘴发指令”\nAutoGLM 实战派 开发者激励活动火热进行中，跑通、二创即可瓜分数万元现金奖池！成果提交 👉 入口\n懒人版快速安装\n你可以使用Claude Code，配置 GLM Coding Plan 后，输入以下提示词，快速部署本项目。\n项目介绍\nPhone Agent 是一个基于 AutoGLM 构建的手机端智能助理框架，它能够以多模态方式理解手机屏幕内容，并通过自动化操作帮助用户完成任务。系统通过\nADB(Android Debug Bridge)来控制设备，以视觉语言模型进行屏幕感知，再结合智能规划能力生成并执行操作流程。用户只需用自然语言描述需求，如“打开小红书搜索美食”，Phone\nAgent 即可自动解析意图、理解当前界面、规划下一步动作并完成整个流程。系统还内置敏感操作确认机制，并支持在登录或验证码场景下进行人工接管。同时，它提供远程\nADB 调试能力，可通过 WiFi 或网络连接设备，实现灵活的远程控制与开发。\n⚠️\n本项目仅供研究和学习使用。严禁用于非法获取信息、干扰系统或任何违法活动。请仔细审阅 使用条款。\n与其他自动化工具集成\nMidscene.js\nMidscene.js 是一款由视觉模型驱动的开源 UI 自动化 SDK，支持通过 JavaScript 或 Yaml 格式的流程语法，实现多平台的自动化。\n目前 Midscene.js 已完成对 AutoGLM 模型的适配，你可以通过 Midscene.js 接入指南 快速体验 AutoGLM 在 iOS 和 Android 设备上的自动化效果。\n模型下载地址\nModel Download Links\nAutoGLM-Phone-9B 🤗 Hugging Face 🤖 ModelScope\nAutoGLM-Phone-9B-Multilingual 🤗 Hugging Face 🤖 ModelScope\n其中， AutoGLM-Phone-9B 是针对中文手机应用优化的模型，而 AutoGLM-Phone-9B-Multilingual 支持英语场景，适用于包含英文等其他语言内容的应用。\nAndroid 环境准备\n1. Python 环境\n建议使用 Python 3.10 及以上版本。\n2. 手机调试命令行工具\n根据你的设备类型选择相应的工具：\n对于 Android 设备 - 使用 ADB\n1. 下载官方 ADB 安装包，并解压到自定义路径\n2. 配置环境变量\nMacOS 配置方法：在 Terminal 或者任何命令行工具里\nWindows 配置方法：可参考 第三方教程 进行配置。\n对于鸿蒙设备 (Harm"
+    },
+    {
+      "name": "SwanHubX/SwanLab",
+      "url": "https://github.com/SwanHubX/SwanLab",
+      "summary": "⚡️SwanLab - an open-source, modern-design AI training tracking and visualization tool. Supports Cloud / Self-hosted use. Integrated with PyTorch / Transformers / verl / LLaMA Factory / ms-swift / Ultralytics / MMEngine / Keras etc.",
+      "stars": 4487,
+      "language": "Python",
+      "topics": [
+        "ai-infra",
+        "data-science",
+        "deep-learning",
+        "llm",
+        "logging",
+        "machine-learning",
+        "mlops",
+        "model-versioning",
+        "python",
+        "pytorch",
+        "tensorboard",
+        "tensorflow",
+        "tracking",
+        "training",
+        "transformers",
+        "visualization"
+      ],
+      "readme_excerpt": "一个专业、现代化设计的AI训练分析平台\n面向模型训练团队，与50+主流框架集成，与你的实验代码轻松结合\n· · <a href=\" · <a href=\" · <a href=\" · <a href=\" · <a href=\"\n[![][release-shield]][release-link]\n[![][dockerhub-shield]][dockerhub-link]\n[![][github-stars-shield]][github-stars-link]\n[![][github-issues-shield]][github-issues-shield-link]\n[![][github-contributors-shield]][github-contributors-link]\n[![][license-shield]][license-shield-link]\n[![][tracking-swanlab-shield]][tracking-swanlab-shield-link]\n[![][last-commit-shield]][last-commit-shield-link]\n[![][pypi-version-shield]][pypi-version-shield-link]\n[![][wechat-shield]][wechat-shield-link]\n[![][pypi-downloads-shield]][pypi-downloads-shield-link]\n[![][colab-shield]][colab-shield-link]\n中文 / English / 日本語 / Русский\n👋 加入我们的微信群\n目录\n👋🏻 什么是SwanLab\n📃 在线演示\n🏁 快速开始\n💻 自托管\n🔥 实战案例\n🎮 硬件记录\n🚗 框架集成\n🔌 插件与API\n🆚 与熟悉的工具的比较\n👥 社区\n📃 协议\n👋🏻 什么是SwanLab\nSwanLab 是一款 AI训练分析与指标观测平台 ，面向模型训练团队，提供训练可视化、自动日志记录、超参数记录、实验对比、多人协同等功能，帮助团队快速发现训练问题，加速模型迭代。\n在SwanLab上，研究者能基于直观的可视化图表发现训练问题，对比多个实验找到研究灵感，并通过 在线网页 的分享与基于组织的 多人协同训练 ，打破团队沟通的壁垒，提高组织训练效率。\n以下是其核心特性列表：\n1. 📊 实验指标与超参数跟踪 : 极简的代码嵌入您的机器学习 pipeline，跟踪记录训练关键指标\n☁️ 支持 云端 使用（类似Weights & Biases），随时随地查看训练进展。手机看实验的方法\n📝 支持 超参数记录 、 指标总结 、 表格分析\n🌸 可视化训练过程 : 通过UI界面对实验跟踪数据进行可视化，可以让训练师直"
+    },
+    {
+      "name": "PrefectHQ/fastmcp",
+      "url": "https://github.com/PrefectHQ/fastmcp",
+      "summary": "🚀 The fast, Pythonic way to build MCP servers and clients.",
+      "stars": 29160,
+      "language": "Python",
+      "topics": [
+        "agents",
+        "fastmcp",
+        "llms",
+        "mcp",
+        "mcp-clients",
+        "mcp-servers",
+        "mcp-tools",
+        "model-context-protocol",
+        "python"
+      ],
+      "readme_excerpt": "<source width=\"550\" media=\"(prefers-color-scheme: dark)\" srcset=\"\n<source width=\"550\" media=\"(prefers-color-scheme: light)\" srcset=\"\nFastMCP 🚀\nMove fast and make things.\nMade with 💙 by Prefect\nThe Model Context Protocol (MCP) connects LLMs to tools and data. FastMCP is a full MCP application framework for servers, clients, and interactive apps. A server starts with ordinary Python:\nWhy FastMCP\nBuilding an effective MCP application is harder than it looks. FastMCP handles all of it. Declare a tool with a Python function, and the schema, validation, and documentation are generated automatically. Connect to a server with a URL, and transport negotiation, authentication, and protocol lifecycle are managed for you. You focus on your logic, and the MCP part just works: with FastMCP, best practices are built in.\nThat's why FastMCP is the standard framework for working with MCP. FastMCP 1.0 was incorporated into the official MCP Python SDK in 2024. Today, the actively maintained standalone project is downloaded a million times a day, and some version of FastMCP powers 70% of MCP servers across all languages.\nFastMCP has three pillars:\n<a href=\"\nServers\nExpose tools, resources, and prompts"
+    },
+    {
+      "name": "QwenLM/Qwen-Agent",
+      "url": "https://github.com/QwenLM/Qwen-Agent",
+      "summary": "Agent framework and applications built upon Qwen>=3.0, featuring Function Calling, MCP, Code Interpreter, RAG, Chrome extension, etc.",
+      "stars": 17357,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "中文 ｜ English\n💜 &nbsp&nbsp &nbsp&nbsp🤗 &nbsp&nbsp &nbsp&nbsp🤖 <a href=\" &nbsp&nbsp 📑 <a href=\" &nbsp&nbsp ｜ &nbsp&nbsp📖 <a href=\"\n📊 &nbsp&nbsp &nbsp&nbsp🫨 <a href=\"\nQwen-Agent is a framework for developing LLM applications based on the instruction following, tool usage, planning, and\nmemory capabilities of Qwen.\nIt also comes with example applications such as Browser Assistant, Code Interpreter, and Custom Assistant.\nNow Qwen-Agent plays as the backend of Qwen Chat.\nNews\n🔥🔥🔥Feb 16, 2026: Open-sourced Qwen3.5. For usage examples, refer to Qwen3.5 Agent Demo.\nJan 27, 2026: Open-sourced agent evaluation benchmark DeepPlanning and added Qwen-Agent documentation.\nSep 23, 2025: Added Qwen3-VL Tool-call Demo, supporting tools such as zoom in, image search, and web search.\nJul 23, 2025: Add Qwen3-Coder Tool-call Demo; Added native API tool call interface support, such as using vLLM's built-in tool call parsing.\nMay 1, 2025: Add Qwen3 Tool-call Demo, and add MCP Cookbooks.\nMar 18, 2025: Support for the reasoning content field; adjust the default Function Call template, which is applicable to the Qwen2.5 series general models and QwQ-32B. If you need to use the old version of the template, pl"
+    },
+    {
+      "name": "raga-ai-hub/RagaAI-Catalyst",
+      "url": "https://github.com/raga-ai-hub/RagaAI-Catalyst",
+      "summary": "Python SDK for Agent AI Observability, Monitoring and Evaluation Framework. Includes features like agent, llm and tools tracing, debugging multi-agentic system, self-hosted dashboard and advanced analytics with timeline and execution graph view ",
+      "stars": 16197,
+      "language": "Python",
+      "topics": [
+        "agentic-ai",
+        "agentic-ai-development",
+        "agentneo",
+        "agents",
+        "ai-agent-monitoring",
+        "ai-application-debugging",
+        "ai-evaluation-tools",
+        "ai-performance-optimization",
+        "ai-tool-interaction-monitoring",
+        "llm-testing",
+        "llm-tracing",
+        "llmops"
+      ],
+      "readme_excerpt": "RagaAI Catalyst is a comprehensive platform designed to enhance the management and optimization of LLM projects. It offers a wide range of features, including project management, dataset management, evaluation management, trace management, prompt management, synthetic data generation, and guardrail management. These functionalities enable you to efficiently evaluate, and safeguard your LLM applications.\nTable of Contents\nRagaAI Catalyst\nInstallation\nConfiguration\nUsage\nProject Management\nDataset Management\nEvaluation Management\nTrace Management\nAgentic Tracing\nPrompt Management\nSynthetic Data Generation\nGuardrail Management\nRed-teaming\nInstallation\nTo install RagaAI Catalyst, you can use pip:\nConfiguration\nBefore using RagaAI Catalyst, you need to set up your credentials. You can do this by setting environment variables or passing them directly to the RagaAICatalyst class:\nyou'll need to generate authentication credentials:\n1. Navigate to your profile settings\n2. Select \"Authenticate\"\n3. Click \"Generate New Key\" to create your access and secret keys\nNote : Authetication to RagaAICatalyst is necessary to perform any operations below.\nUsage\nProject Management\nCreate and manage projec"
     }
   ]
 }

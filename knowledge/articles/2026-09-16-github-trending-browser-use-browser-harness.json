@@ -1,0 +1,32 @@
+{
+  "id": "github-20260916-browser-use-browser-harness",
+  "title": "browser-use/browser-harness: Browser Harness 让 Claude Code、Codex、Cursor 等编码代理通过 CDP 操控用户真",
+  "source": "github-trending",
+  "source_url": "https://github.com/browser-use/browser-harness",
+  "collected_at": "2026-09-16T00:00:00Z",
+  "summary": "Browser Harness 让 Claude Code、Codex、Cursor 等编码代理通过 CDP 操控用户真实 Chrome（已登录状态），支持点击、输入、读取与下载，MIT 开源，现为 Browser Use 内部引擎。",
+  "analysis": {
+    "tech_highlights": [
+      "通过 Chrome DevTools Protocol (CDP) 直接驱动真实浏览器，复用用户登录态，无需重新认证",
+      "代理可在执行任务时自行编写缺失的 helper，使 harness 随任务逐步增强",
+      "一条提示词即可完成配置，并提供 MCP 服务器与 CLI 集成（browser-use CLI）",
+      "README 声称在 Stealth Bench V2 上以 90.5% 通过率位列 7 个云浏览器之首（该数据来自项目自述，未经独立核实）"
+    ],
+    "relevance_score": 7,
+    "reason": "对构建浏览器自动化 AI 代理的开发者有直接实用价值：真实浏览器登录态复用、CDP 驱动、MCP/CLI 集成与自扩展 helper 机制都较有针对性。但项目定位为 Browser Use 的引擎组件，且性能数据为自述，未达改变格局级别。",
+    "risks": []
+  },
+  "tags": [
+    "ai-agent",
+    "browser-automation",
+    "cdp",
+    "mcp",
+    "chrome",
+    "python"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

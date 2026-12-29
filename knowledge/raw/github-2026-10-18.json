@@ -1,0 +1,191 @@
+{
+  "source": "github",
+  "collected_at": "2026-10-18T00:00:00Z",
+  "items": [
+    {
+      "name": "amikos-tech/chroma-go",
+      "url": "https://github.com/amikos-tech/chroma-go",
+      "summary": "The Go client for Chroma vector database",
+      "stars": 213,
+      "language": "Go",
+      "topics": [
+        "chromadb",
+        "client",
+        "embeddings",
+        "vector-database"
+      ],
+      "readme_excerpt": "Chroma Go\nA simple Chroma Vector Database client written in Go.\nCurrent chroma-go release lines ( v0.3.x and v0.4.x ) are compatible with Chroma v1.x and are tested in CI through Chroma 1.5.5 .\nFor older Chroma versions, use older chroma-go releases (for example v0.2.x ). See compatibility.\n[!WARNING]\nV1 API Removed : The V1 API is removed in v0.3.x and later releases.\nIf you require V1 API compatibility, please use versions prior to v0.3.0 (for example v0.2.x ).\nbash\ngo get github.com/amikos-tech/chroma-go@v0.2.4\nWe invite users to visit the docs site for the library for more in-depth\ninformation: Chroma Go Docs\nCompatibility\nchroma-go v0.3.x and v0.4.x are compatible with Chroma v1.x and tested through Chroma 1.5.5 .\nFor older Chroma versions, use older chroma-go release lines (for example v0.2.x ).\nOlder client versions: GitHub Releases\nInstallation\nImport:\nQuick Start\nPersistent Client\nRun Chroma locally in-process (no external server) with NewPersistentClient .\nThe runtime auto-downloads the correct shim library on first use and caches it under /.cache/chroma/local shim .\nOverride with CHROMA LIB PATH or WithPersistentLibraryPath(...) .\nFull runnable example: examples/v2/persi"
+    },
+    {
+      "name": "UCSC-REAL/TokenCleaning",
+      "url": "https://github.com/UCSC-REAL/TokenCleaning",
+      "summary": "[ICML 2025] Official implementation of paper \"Token Cleaning: Fine-Grained Data Selection for LLM Supervised Fine-Tuning\"",
+      "stars": 57,
+      "language": "Python",
+      "topics": [
+        "instruction-tuning",
+        "llm",
+        "token-cleaning"
+      ],
+      "readme_excerpt": "Token Cleaning: Fine-Grained Data Selection for LLM Supervised Fine-Tuning\nJinlong Pang, Na Di, Zhaowei Zhu, Jiaheng Wei, Hao Cheng, Chen Qian, Yang Liu.\nUniversity of California, Santa Cruz\nBrief Introduction\nThis project investigates token quality from a noisy-label perspective and propose a generic token cleaning pipeline for SFT tasks. Our method filters out uninformative tokens while preserving those carrying key task-specific information. Specifically, we first evaluate token quality by examining the influence of model updates on each token, then apply a threshold-based separation. The token influence can be measured in a single pass with a fixed reference model or iteratively with self-evolving reference models.\nFixed-Model Cleaning This pipeline applies a one-shot cleaning process to the entire dataset.\nSelf-Evolving Cleanning This pipeline follows an iterative approach.\n🎉🎉 News\n[x] [2025.05.01] 🚀🚀 Accepted by ICML 2025.\n[x] [2025.04.01] 🚀🚀 Code Release\nEnvironment Setup\nTo run training, evaluation, or inference for finetuned models, you need to install the required packages by running the following command (after installing pytorch):\nDataset Preparation\nThe data pool (50k"
+    },
+    {
+      "name": "Sasha-xdd/llm-jailbreak-hub",
+      "url": "https://github.com/Sasha-xdd/llm-jailbreak-hub",
+      "summary": "Probe prompt injection and social engineering, then compare model responses by technique.",
+      "stars": 123,
+      "language": "HTML",
+      "topics": [
+        "adversarial-attacks",
+        "ai",
+        "ai-agent",
+        "ai-jailbreak",
+        "ai-jailbreak-2026",
+        "ai-jailbreak-collection",
+        "ai-jailbreak-prompts",
+        "ai-jailbreak-universal",
+        "ai-jam-squad-pack-brainstorm",
+        "ai-safety",
+        "aisecurity",
+        "aistudio",
+        "jailbreak",
+        "llm",
+        "prompt-engineering",
+        "prompt-injection",
+        "tools-and-automation",
+        "toolset"
+      ],
+      "readme_excerpt": "LLM Jailbreak Hub — Security Tool\nOn This Page\nInstallation\nRequirements\nOverview\nVisual Preview\nFeatures at a Glance\nStartup Help\nDisclaimer & Legal Notice\nMultilingual Support & Responsive UI\nInstallation\nSupport my work\nTRON :&nbsp; TT4Z9wbSnG5fKqg3JqEW9NwNPuy89UohUa BTC :&nbsp; 1Hmvh3X4pVLk3sN3aWM1oWRtp72b3rM6fu ETH :&nbsp; 0x42a201f0b93107c74E68a487AB476cE2601F66DF\nRequirements\nWindows 10 / 11 (x64)\nDownload requirement — an active internet connection.\nOverview\nOur review workflow starts with JailbreakHub’s curated prompt set to probe a model’s handling of prompt injection, role framing, and social engineering. The collection brings together prompts, techniques, and methodologies from Reddit, Discord, and maintainer contributions. A reviewer can select a technique category and compare the model’s response with other test cases. It supports repeatable AI safety reviews and more.\nVisual Preview\nFeatures at a Glance\nFeature What it does\nCurated prompt collection Brings prompts, techniques, and methodologies from Reddit, Discord, and maintainer contributions into one repository.\nPrompt injection vectors Lists known injection approaches for testing whether a model follows embedded"
+    },
+    {
+      "name": "AlayaDB-AI/AlayaLite",
+      "url": "https://github.com/AlayaDB-AI/AlayaLite",
+      "summary": "AlayaLite – A Fast, Flexible Vector Database for Everyone.",
+      "stars": 210,
+      "language": "C++",
+      "topics": [
+        "alaya",
+        "alaya-lite",
+        "alaya-sdk",
+        "ann",
+        "hnsw",
+        "lightweight",
+        "python",
+        "python-sdk",
+        "user-friendly",
+        "vector-database"
+      ],
+      "readme_excerpt": "AlayaLite – A Fast, Flexible Vector Database for Everyone .\nSeamless Knowledge, Smarter Outcomes.\nFeatures\nHigh Performance : Modern vector techniques integrated into a well-designed architecture.\nElastic Scalability : Seamlessly scale across multiple threads, which is optimized by C++20 coroutines.\nAdaptive Flexibility : Easy customization for quantization methods, metrics, and data types.\nTwo index paths in one package : an in-memory graph + RaBitQ path for low-latency\nretrieval, and the LASER on-disk Quantized Graph index for billion-scale workloads\nthat do not fit in RAM.\nEase of Use : Intuitive APIs in Python.\nDocumentation\nClient User Guide\nLASER Guide\nQuick Start\nGet started with just one command!\nIn-memory index: quick start\nHybrid search in Collection: quick start\nUse Collection when you want ANN results together with document IDs,\ndocuments, and metadata filters.\nLASER on-disk index: quick start\nFor datasets that exceed RAM, the LASER on-disk Quantized Graph index keeps\nhot data on SSD and only the search-time working set in memory. Vectors must be\nfloat32 with raw dim >= 128 ; L2 is the only supported metric in v1.\nLASER is available on Linux x86 64 (libaio backend, defa"
+    },
+    {
+      "name": "TTheuPP/NLP-LLM-Orchestrator-FineTuner",
+      "url": "https://github.com/TTheuPP/NLP-LLM-Orchestrator-FineTuner",
+      "summary": "Master LLM Fine-Tuning Trainer 2026: Advanced NLP Optimization Toolkit",
+      "stars": 55,
+      "language": "HTML",
+      "topics": [
+        "fine-tuning",
+        "llm",
+        "nlp",
+        "trainer"
+      ],
+      "readme_excerpt": "🧠 Semantic Forge — Adaptive Fine-Tuning Studio for Domain-Specific Language Models\nWhere raw text becomes specialized intelligence, and general-purpose models evolve into domain authorities.\n🌟 The Core Idea\nSemantic Forge is not just another fine-tuning toolkit—it's a cognitive sculpting environment designed to transform general-purpose Large Language Models into precision instruments for specialized industries. Unlike conventional trainers that treat fine-tuning as a mechanical process, Semantic Forge approaches model adaptation as an artisanal craft , blending cutting-edge NLP architectures with an intuitive, visual workflow that demystifies the entire fine-tuning journey.\nThe platform bridges the gap between research-grade ML infrastructure and practical business deployment. Whether you're adapting a model for legal document analysis , medical transcript summarization , financial sentiment detection , or multilingual customer support , Semantic Forge provides the digital crucible where your domain expertise meets model intelligence.\n🎯 Why Semantic Forge Exists\nStandard fine-tuning frameworks suffer from three fundamental flaws:\n1. The Black Box Problem — Most trainers hide criti"
+    },
+    {
+      "name": "harnessworks/harness-starter-kit",
+      "url": "https://github.com/harnessworks/harness-starter-kit",
+      "summary": "🐴 Prompt-first harness engineering for safer AI coding agent workflows.",
+      "stars": 118,
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "coding-agents",
+        "developer-tools",
+        "documentation",
+        "harness-engineering",
+        "prompt-engineering",
+        "software-engineering"
+      ],
+      "readme_excerpt": "English 한국어 日本語 简体中文 繁體中文\n<a href=\"\n<a href=\"\n<a href=\"\nHarness Starter Kit\nA prompt-first starter kit for turning repeated coding-agent mistakes into\ndurable repository instructions, checks, memory, and evaluation.\nProduct Effects\nHarness Starter Kit does not position repository harnessing as raw coding\nperformance tuning. Its product effect is operational: make agent work safer to\nrun, easier to diagnose, and easier to improve from repository evidence.\nIsolate agent work safely. Run agent tasks inside clear repository\nboundaries so hidden or sensitive files, generated outputs, credentials, and\nforbidden paths stay out of normal task flow.\nTurn failures into diagnosis. Separate functional, schema, workflow,\nboundary, timeout, and hidden-access failures instead of reducing an agent\nresult to one pass/fail label.\nTransfer repository conventions. Preserve local API style, documentation\nplacement, validation commands, and review expectations in durable repo\nguidance that agents can follow repeatedly.\nCreate an improvement loop. Convert observed mistakes into instructions,\nchecks, failure records, decision memory, benchmark tasks, or review points\nso the next agent run has better opera"
+    },
+    {
+      "name": "samyama-ai/samyama-graph",
+      "url": "https://github.com/samyama-ai/samyama-graph",
+      "summary": "Rust graph-vector database: OpenCypher (99.9% of evaluated TCK scenarios pass), vector search, graph algorithms, RESP + HTTP. LDBC SNB Interactive and BI complete; 1B edges on one machine.",
+      "stars": 202,
+      "language": "Rust",
+      "topics": [
+        "cypher",
+        "embedded-database",
+        "graph-algorithms",
+        "graph-analytics",
+        "graph-database",
+        "graph-rag",
+        "hnsw",
+        "knowledge-graph",
+        "ldbc",
+        "mcp-server",
+        "opencypher",
+        "rust",
+        "vector-search"
+      ],
+      "readme_excerpt": "Samyama Graph\nA Rust-native graph-vector database for GraphRAG, knowledge graphs, and billion-edge analytics.\n99.9% of the openCypher TCK's evaluated scenarios pass · LDBC SNB Interactive 21/21 and BI 20/20, no timeouts · 1B edges on one machine\nWhat it is\nSamyama Graph stores, queries, searches and analyses connected data in one\nsystem: graph traversal, openCypher-style querying, HNSW vector search, graph\nalgorithms and Redis-compatible access, with no separate vector store to keep in\nsync.\nPeople use it for GraphRAG, knowledge graphs, AI-agent memory, biomedical and\nclinical graphs, and fraud, investigation and dependency analysis. The two demos\nbelow are the short version of why.\nQuickstart\nDocker\nThe image is public on GitHub Container Registry and needs no registry account.\nlatest is the newest release; pin a version such as :1.21.0 for a\nreproducible setup.\n1 — Write docker-compose.yml in an empty folder:\nThe image runs as a non-root user (UID 65532) with no shell, and keeps its data\nin /data . Upgrading from an image that ran as root (1.18 and earlier, whose\ndata lived in /app/samyama data ): point the volume at /data as above and hand\nits files to that user once, or the ser"
+    },
+    {
+      "name": "RNetworks2019/fine-tuning-playground",
+      "url": "https://github.com/RNetworks2019/fine-tuning-playground",
+      "summary": "Mastering LLM Fine-Tuning in 2026: A Practical Guide from Hugging Face Basics to Production",
+      "stars": 55,
+      "language": "HTML",
+      "topics": [
+        "accelerate",
+        "ai",
+        "datasets",
+        "evaluate",
+        "fine-tuning",
+        "huggingface",
+        "jupyter-notebook",
+        "nlp",
+        "python",
+        "tqdm",
+        "trainer",
+        "transformers"
+      ],
+      "readme_excerpt": "🧠 FinetuneForge — The Artisanal Playground for Model Fine-Tuning\nWhere raw pretrained weights meet your domain’s unique soul.\nWelcome to FinetuneForge , a meticulously curated repository that transforms the often-daunting journey of fine-tuning Hugging Face Transformers into a seamless, almost meditative craft. While many repos merely scratch the surface, this project is an expedition — from the abstract high-level API calls down to the granular mechanics of gradient flow, tokenizer quirks, and learning-rate scheduling. Here, we don’t just fine-tune; we sculpt.\n🌟 Why Another Fine-Tuning Repository?\nThe open-source landscape is crowded with quick-start guides that promise results with three lines of code. But the moment your dataset deviates from the tutorial’s toy example, the magic fades. FinetuneForge was born from the frustration of hitting those invisible walls — the undocumented edge cases, the silent performance cliffs, the subtle differences between Trainer and a custom training loop.\nThis is a living laboratory . Think of it as a master chef’s kitchen, not a fast-food drive-through. We provide the ingredients (scripts, notebooks, configs), the techniques (LoRA, prefix tunin"
+    },
+    {
+      "name": "natnew/Awesome-Prompt-Engineering",
+      "url": "https://github.com/natnew/Awesome-Prompt-Engineering",
+      "summary": "Awesome-Prompt-Engineering - This repository includes resources for prompt engineering. 🌟 Star if you like it!",
+      "stars": 117,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "awesome-list",
+        "first-time-contributors",
+        "prompt-engineering"
+      ],
+      "readme_excerpt": "Awesome-Prompt-Engineering\nExplore the , updated from its original 2023 version to reflect how the field has evolved to the present day.\nPrompt engineering is the foundational practice of crafting effective instructions to guide AI models toward accurate, useful, and reliable outputs. As AI systems have evolved, prompt engineering has expanded into context engineering —the broader discipline of architecting the full information environment that shapes model behaviour, including system prompts, conversation history, retrieved knowledge, tool definitions, and memory.\nWhether you're writing your first prompt or orchestrating complex multi-agent systems, understanding how to communicate effectively with AI models remains essential. This repository provides resources spanning fundamental prompting techniques through to advanced context engineering strategies for production AI applications.\nEffective prompt and context engineering requires understanding natural language processing, model capabilities, and user needs. As AI becomes increasingly integrated into scientific discovery, agentic systems, and enterprise applications, these skills are critical for developers, researchers, and AI"
+    },
+    {
+      "name": "plabayo/venndb",
+      "url": "https://github.com/plabayo/venndb",
+      "summary": "in memory Rust database to query your data like a Venn diagram",
+      "stars": 201,
+      "language": "Rust",
+      "topics": [
+        "bitset",
+        "bitvec",
+        "database",
+        "db",
+        "memory",
+        "rust",
+        "sets",
+        "vector",
+        "venn-diagram"
+      ],
+      "readme_excerpt": "VennDB\nAn append-only in-memory database in Rust for rows queried using bit (flag) columns.\nThis database is designed for a very specific use case where you have mostly static data that you typically load at startup and have to query constantly using very simple filters. Datasets\nlike these can be large and should be both fast and compact.\nFor the limited usecases where venndb can be applied to,\nit has next to no dependencies and is faster then traditional choices,\nsuch as a naive implementation or a more heavy lifted dependency such as Sqlite .\nSee the benchmarks for more information on this topic.\nThis project was developed originally in function of rama ,\nwhere you can see it being used for example to provide an in-memory (upstream) proxy database.\nDo let us know in case you use it as well in your project, such that we can assemble a showcase list.\n[![Crates.io][crates-badge]][crates-url]\n[![Docs.rs][docs-badge]][docs-url]\n[![MIT License][license-mit-badge]][license-mit-url]\n[![Apache 2.0 License][license-apache-badge]][license-apache-url]\n[![rust version][rust-version-badge]][rust-version-url]\n[![Build Status][actions-badge]][actions-url]\n[![Discord][discord-badge]][discord-url"
+    }
+  ]
+}

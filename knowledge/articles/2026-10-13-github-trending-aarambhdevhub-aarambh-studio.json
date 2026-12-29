@@ -1,0 +1,33 @@
+{
+  "id": "github-20261013-aarambhdevhub-aarambh-studio",
+  "title": "AarambhDevHub/aarambh-studio: 纯 Rust + Candle 从零实现的 decoder-only LLM 工程栈，覆盖分词、训练、推理、量化、MoE",
+  "source": "github-trending",
+  "source_url": "https://github.com/AarambhDevHub/aarambh-studio",
+  "collected_at": "2026-10-13T00:00:00Z",
+  "summary": "纯 Rust + Candle 从零实现的 decoder-only LLM 工程栈，覆盖分词、训练、推理、量化、MoE、多模态与 OpenAI 兼容服务，但无预训练权重发布。",
+  "analysis": {
+    "tech_highlights": [
+      "纯 Rust/Candle 实现，不依赖 Python 与 PyTorch",
+      "覆盖完整工程链路：分词、训练、推理、量化、LoRA/DoRA 适配、对齐与评估",
+      "包含 MLA、稀疏注意力、细粒度 MoE、多模态（视频/文档/音频）与工具智能体等组件",
+      "提供 OpenAI 兼容服务端，支持 GGUF 与量化感知训练"
+    ],
+    "relevance_score": 6,
+    "reason": "作为从零构建 LLM 的 Rust 参考实现，架构与工程链路完整，对学习 Rust 深度学习栈有参考价值；但 README 明确说明无预训练权重、无 crates.io 发布且项目已声明终止，短期直接复用价值有限。",
+    "risks": []
+  },
+  "tags": [
+    "rust",
+    "llm",
+    "candle",
+    "from-scratch",
+    "mixture-of-experts",
+    "quantization",
+    "multimodal"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

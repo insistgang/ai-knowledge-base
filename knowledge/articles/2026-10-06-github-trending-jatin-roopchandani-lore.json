@@ -1,0 +1,32 @@
+{
+  "id": "github-20261006-jatin-roopchandani-lore",
+  "title": "Jatin-Roopchandani/LORE: LORE 是开源电子书阅读器，将 EPUB/PDF 转为知识图谱，基于 GraphRAG 与 MCP 回答书中问题，逐句",
+  "source": "github-trending",
+  "source_url": "https://github.com/Jatin-Roopchandani/LORE",
+  "collected_at": "2026-10-06T00:00:00Z",
+  "summary": "LORE 是开源电子书阅读器，将 EPUB/PDF 转为知识图谱，基于 GraphRAG 与 MCP 回答书中问题，逐句引用且不剧透当前章节之后内容。",
+  "analysis": {
+    "tech_highlights": [
+      "GraphRAG 结合知识图谱（角色、地点、群体、事件）实现可追溯的逐句引用问答",
+      "按阅读进度限制检索范围，避免剧透",
+      "提供 MCP server，可接入 Claude 等 LLM 客户端",
+      "技术栈涵盖 FastAPI、Kuzu、LanceDB、React，支持 EPUB/PDF 与 KOReader 同步"
+    ],
+    "relevance_score": 7,
+    "reason": "对 RAG/GraphRAG 与 MCP 集成有直接参考价值，且是完整可用的开源应用；但领域偏阅读场景，通用性有限，且 README 未提供性能与准确率基准。",
+    "risks": []
+  },
+  "tags": [
+    "graphrag",
+    "knowledge-graph",
+    "mcp",
+    "rag",
+    "ebook",
+    "python"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

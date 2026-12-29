@@ -1,0 +1,31 @@
+{
+  "id": "github-20260914-e2sy-jailbreak-archives",
+  "title": "e2sy/jailbreak-archives: 面向 LLM 越狱提示词的结构化版本化归档，含 YAML 元数据与披露流程，用于 AI 安全研究与红队测试。",
+  "source": "github-trending",
+  "source_url": "https://github.com/e2sy/jailbreak-archives",
+  "collected_at": "2026-09-14T00:00:00Z",
+  "summary": "面向 LLM 越狱提示词的结构化版本化归档，含 YAML 元数据与披露流程，用于 AI 安全研究与红队测试。",
+  "analysis": {
+    "tech_highlights": [
+      "每条记录绑定具体模型版本，并附 YAML 元数据（模型家族、技术、状态、机制、缓解措施）",
+      "声明采用厂商协调的负责任披露流程（SECURITY.md），仅收录已披露或可安全公开的技术",
+      "覆盖 ChatGPT、Claude、DeepSeek、Grok、Qwen、GLM 等多个主流模型",
+      "可作为检测规则、系统提示加固与评测框架的稳定基准参考集"
+    ],
+    "relevance_score": 6,
+    "reason": "对 AI 安全与红队研究有参考价值，结构化元数据设计便于基准评测；但本质是提示词数据集而非工具或框架，且仓库语言标注为 Roff、内容以文档为主，短期工程价值有限，实际质量与维护活跃度需进一步核实。",
+    "risks": []
+  },
+  "tags": [
+    "llm-security",
+    "red-teaming",
+    "ai-safety",
+    "prompt-injection",
+    "dataset"
+  ],
+  "audience": [
+    "researcher",
+    "security-engineer"
+  ],
+  "status": "reviewed"
+}

@@ -112,6 +112,93 @@
         "response",
         "rpa"
       ]
+    },
+    {
+      "name": "Tongyi-MAI/OpenGCUA",
+      "url": "https://github.com/Tongyi-MAI/OpenGCUA",
+      "summary": "An open-source stack for generalist computer-use agents, combining code execution, GUI interaction, and cross-device control.",
+      "stars": 646,
+      "language": "HTML",
+      "topics": [],
+      "readme_excerpt": "GPT-6 made computer use the frontier. We make it open.\nNews · Results · Demos · Quick start · SDK · Open stack · How it works · Contributing · Contact\nComputer use has reached a turning point. GPT-6 Astra's demos offered an exciting vision of what\ncomputer-use agents could make possible, and the focus is expanding from GUI-only interaction to both visual\nand programmatic interfaces. The question has changed, from how well a model operates a GUI to how well a\nsystem completes work on a real computer by whatever means works.\nWe call such a system a generalist computer-use agent (GCUA). It uses a computer in more ways than you do.\nIt reads the accessibility tree and calls app APIs, runs shell commands, and operates the GUI when it needs to.\nWith code execution , it writes GUI operations as code and combines them with all of these in one program,\nwith loops and conditions. It can also share the computer with you, working in background windows without\ninterrupting what you are doing.\nYet frontier systems remain largely closed. We therefore introduce Open Generalist CUA (OpenGCUA) , an\nongoing project to develop and open the full stack for GCUAs with the community, including model, syste"
+    },
+    {
+      "name": "facebookresearch/CodeGen",
+      "url": "https://github.com/facebookresearch/CodeGen",
+      "summary": "Reference implementation of code generation projects from Facebook AI Research. General toolkit to apply machine learning to code, from dataset creation to model training and evaluation. Comes with pretrained models.",
+      "stars": 778,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "This repository is a toolkit to do machine learning for programming languages. It implements tokenization, dataset preprocessing, model training and model evaluation.\nWe provide reference implementations of the following papers:\nTransCoder: Unsupervised Translation of Programming Languages (2020)\nDOBF: A Deobfuscation Pre-Training Objective for Programming Languages (2021)\nTransCoder-ST: Leveraging Automated Unit Tests for Unsupervised Code Translation (2021)\nTransCoder-IR: Code Translation with Compiler Representations (2022)\nWe also provide pre-trained models for language modeling, translation and deobfuscation.\nYou can find some documentation for each projects in the docs folder:\nTransCoder.\nDOBF\nTransCoder-ST\nTransCoder-IR\nDependencies\nRun install env.sh.\nWe use black code formatter.\nData\nSource code processors\nThis repository contains programming languages processors for C++, Java and Python. These processors include:\ntokenization and detokenization\nobfuscation\nfunction extractions\nThese processors are based on TreeSitter parsers. As these parsers are available in more than 30 programming languages, one can easily create a new programming language processor.\nExample of code to"
+    },
+    {
+      "name": "tjmlabs/ColiVara",
+      "url": "https://github.com/tjmlabs/ColiVara",
+      "summary": "Colivara is a suite of services that allows you to store, search, and retrieve documents based on their visual embedding. ColiVara has state of the art retrieval performance on both text and visual documents. using vision models instead of chunking and text-processing for documents. No OCR, no text extraction, no broken tables, or missing images.",
+      "stars": 1484,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "ColiVara\nState of the Art Retrieval - with a delightful developer experience\nQuickstart:\n1. Get a free API Key from the ColiVara Website.\n2. Install our Python/Typescript SDK and use it to interact with the API.\nor\n3. Index a document (a file url, base64 encoded file, or path). It supports over 100 file formats including PDF, DOCX, PPTX, and more.\nor\n4. Search for a document. You can filter by collection name, collection metadata, and document metadata. You can also specify the number of results you want.\nIn Typescript:\nDocumentation:\nOur documentation is available at docs.colivara.com.\n[!NOTE]\nIf you prefer Swagger, you can try our endpoints at ColiVara API Swagger. You can also import an openAPI spec (for example for Postman) from the swagger documentation endpoint at v1/docs/openapi.json\nWhy?\nRAG (Retrieval Augmented Generation) is a powerful technique that allows us to enhance LLMs (Language Models) output with private documents and proprietary knowledge that is not available elsewhere. (For example, a company's internal documents or a researcher's notes).\nHowever, it is limited by the quality of the text extraction pipeline. With limited ability to extract visual cues and othe"
+    },
+    {
+      "name": "iOfficeAI/AionUi",
+      "url": "https://github.com/iOfficeAI/AionUi",
+      "summary": "Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI Agent | Customize your assistants | Team them up｜Star if you like it!",
+      "stars": 35064,
+      "language": "TypeScript",
+      "topics": [
+        "acp",
+        "agent-team",
+        "ai",
+        "ai-agent",
+        "chat",
+        "chatbot",
+        "claude-code",
+        "clawdbot",
+        "codex",
+        "cowork",
+        "gemini",
+        "gemini-cli",
+        "hermes",
+        "llm",
+        "nano-banana",
+        "office",
+        "openclaw",
+        "opencode",
+        "skills",
+        "webui"
+      ],
+      "readme_excerpt": "&nbsp;\n&nbsp;\nA free, open-source, Cowork app with AI Agents\nBuilt-in Agent Zero Setup Any API Key Multi-Agents Remote Access Cross-Platform 24/7 Automation\n<a href=\"\nEnglish 简体中文 繁體中文 日本語 한국어 Español Português Türkçe Русский Українська Official Website\n💬 Community: Discord (English) 微信 (中文群) Twitter\n🎁 AionUi × Kimi Partnership : Free premium Kimi \"Allegretto\" plans ($39/mo · ¥199/mo value) for our contributors!\nView Campaign Details & How to Claim →\nKimi K3 is here and works out of the box in AionUi — get a Kimi For Coding plan or an API key ( Global / China ) · ready to claim?\n📋 Quick Navigation\nCowork in Action ·\nWhy Choose AionUi? ·\nQuick Start ·\nCommunity\nCowork — AI Agents That Work Alongside You\nAionUi is more than a chat client. It's a Cowork platform where AI agents work alongside you on your computer — reading files, writing code, browsing the web, and automating tasks. You see everything the agent does, and you're always in control.\nTraditional AI Chat Clients AionUi (Cowork)\nAI can operate on your files Limited or No Yes — built-in agent with full file access\nAI can execute multi-step tasks Limited Yes — autonomous with your approval\nRemote access from phone Rarely WebU"
+    },
+    {
+      "name": "icodehq/icode-dive",
+      "url": "https://github.com/icodehq/icode-dive",
+      "summary": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi.",
+      "stars": 617,
+      "language": "Go",
+      "topics": [
+        "chatgpt",
+        "claude-code",
+        "codex",
+        "computer-use",
+        "desktop-agent",
+        "desktop-automation",
+        "electron",
+        "gemini-live",
+        "hyprland",
+        "linux",
+        "macos",
+        "ollama",
+        "omarchy",
+        "openai-skydive",
+        "openrouter",
+        "skydive",
+        "skydive-alternative",
+        "voice-assistant",
+        "voice-control",
+        "windows"
+      ],
+      "readme_excerpt": "English · 简体中文\nSay it. Dive does it.\nVoice control for your desktop and your coding agents — with approvals, an audit journal, and replay.\niCode Dive is an open-source alternative to OpenAI Skydive: a voice-first computer-use harness that transcribes your voice, asks a turn-based planning model what to do, checks every action against your policy, speaks the result, and hands confirmed prompts plus visuals to Claude Code, Codex, Gemini CLI, Cursor, and other coding agents.\nDirect downloads: Windows x64 (NSIS), macOS arm64 (DMG; ), Linux x64 (AppImage). Unsigned builds warn on first launch — see Install ; if a direct link fails, use .\nAlso from iCode: iCode Workbench\n<a href=\"\niCode Workbench — Run a fleet of agents. Keep the judgment.\nThe open-source, cross-platform agent development environment for Claude Code, Codex, OpenCode and Pi.\nReal terminals, Git worktrees, in-place review, local/WSL/remote hosts and a preview mobile companion.\n&nbsp;·&nbsp;\n&nbsp;·&nbsp;\n<a href=\"\nDive is the voice-first front door: speak to your screen, get a grounded prompt with\ncaptured visuals, approve by voice, and hand off to your coding agent. Workbench is\nthe control room where that fleet runs and"
     }
   ]
 }

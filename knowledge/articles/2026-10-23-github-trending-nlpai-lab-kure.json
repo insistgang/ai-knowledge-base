@@ -1,0 +1,31 @@
+{
+  "id": "github-20261023-nlpai-lab-kure",
+  "title": "nlpai-lab/KURE: 高丽大学 NLP&AI 实验室发布的韩英检索嵌入模型家族，涵盖稠密、稀疏、多向量与重排序模型，并提供 API 与 MTE",
+  "source": "github-trending",
+  "source_url": "https://github.com/nlpai-lab/KURE",
+  "collected_at": "2026-10-23T00:00:00Z",
+  "summary": "高丽大学 NLP&AI 实验室发布的韩英检索嵌入模型家族，涵盖稠密、稀疏、多向量与重排序模型，并提供 API 与 MTEB-ko 榜单。",
+  "analysis": {
+    "tech_highlights": [
+      "覆盖稠密单向量、学习型稀疏检索（LSR）、晚期交互多向量和 cross-encoder 重排序四类检索模型",
+      "提供从 149M 到 1.7B 的多档参数规模，便于按算力选择",
+      "发布 MTEB-ko-retrieval 韩语检索评测榜单，并持续迭代至 KURE-v3"
+    ],
+    "relevance_score": 7,
+    "reason": "对韩语/韩英检索与 RAG 场景有直接可用价值，模型类型齐全且持续更新；但主要面向特定语言，通用性有限，且 README 摘录未给出基准分数等可核实效果数据。",
+    "risks": []
+  },
+  "tags": [
+    "retrieval",
+    "embeddings",
+    "korean-nlp",
+    "rag",
+    "reranker",
+    "sparse-retrieval"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

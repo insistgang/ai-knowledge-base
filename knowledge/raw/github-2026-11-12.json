@@ -1,0 +1,198 @@
+{
+  "source": "github",
+  "collected_at": "2026-11-12T00:00:00Z",
+  "items": [
+    {
+      "name": "pmacro/AITranslate",
+      "url": "https://github.com/pmacro/AITranslate",
+      "summary": "A tool to translate Xcode xcstrings files using ChatGPT AI/LLM",
+      "stars": 100,
+      "language": "Swift",
+      "topics": [],
+      "readme_excerpt": "AI Translate\nThis is a small, simple, utility that parses an Xcode .xcstrings file, asks ChatGPT to translate each entry, and then saves the results back in the xcstrings JSON format.\nThis tool is hardcoded to use GPT-5 mini. Selecting a model via a command-line flag has been deliberately omitted to ensure this tool does not contribute to a proliferation of poor translations in apps on Apple platforms.\nPlease note that is very strongly recommended to have translations tested by a qualified human as even frontier models will almost certainly not produce perfect results.\nMissing Features\nThis tool supports all the features that I currently use personally, which are not all of the features supported by xcstrings (for example, I have not tested plural strings, or strings that vary by device). Pull requests are welcome to add those missing features.\nUsage\nSimply pull this repo, then run the following command from the repo root folder:\nHelp output:"
+    },
+    {
+      "name": "alpkeskin/mosint",
+      "url": "https://github.com/alpkeskin/mosint",
+      "summary": "Evidence-graph email OSINT for investigators and AI agents: cited findings from 14 sources, breach and infostealer exposure, CLI, REST API, MCP server and Maltego.",
+      "stars": 6141,
+      "language": "Go",
+      "topics": [
+        "ai-agents",
+        "cybersecurity",
+        "data-breach",
+        "email",
+        "email-osint",
+        "evidence-graph",
+        "go",
+        "information-gathering",
+        "infostealers",
+        "knowledge-graph",
+        "mcp",
+        "mcp-server",
+        "osint",
+        "osint-tool",
+        "socmint",
+        "threat-intelligence"
+      ],
+      "readme_excerpt": "mosint · Email OSINT, as an evidence graph\n<source media=\"(prefers-color-scheme: dark)\" srcset=\"\nQuick start ·\nHow it works ·\nProviders ·\nAPI and MCP ·\nResponsible use\n💎 Sponsors\nLeakCheck is a data breach search engine with over 10 billion leaked records from 1,400+ sources. Look up an e-mail, username, phone number or domain in the browser or through the API. Built into mosint as the leakcheck provider. Use code MOSINT: 20% off your first payment.\nNetlas is a technical atlas of the internet, purpose-built for security professionals. The platform delivers up-to-date scan data across the entire IPv4 address space and billions of domain names, enriched with vulnerability data, geolocation, registration records, and specialized security indicators. Built into mosint as the netlas provider.\nRapidProxy offers 90M+ residential IPs across 195+ countries, starting at $0.55/GB. Enjoy rotating & sticky sessions, HTTP(S)/SOCKS5, flexible geo-targeting, and non-expiring traffic. Use code RAPID10: 10% off.\nDo you want to show your ad here? Become a sponsor here.\n🎯 Overview\nmosint takes one email address, asks a set of public sources what they\nknow, and builds a graph where every relationship c"
+    },
+    {
+      "name": "GroundedCoreAI/nexusdesk",
+      "url": "https://github.com/GroundedCoreAI/nexusdesk",
+      "summary": "Open-source, self-hosted, extensible Agent platform built around ReAct and Harness engineering, with AI customer support as its first complete reference application.",
+      "stars": 181,
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "customer-service",
+        "customer-support",
+        "fastapi",
+        "helpdesk",
+        "knowledge-base",
+        "langgraph",
+        "live-chat",
+        "llm",
+        "rag",
+        "self-hosted",
+        "ticketing-system"
+      ],
+      "readme_excerpt": "NexusDesk\nEnglish · 简体中文 · Documentation · Website\nBuild your AI workforce. Get work done.\nNexusDesk is an open-source, self-hostable, and extensible enterprise AI operations platform.\nAI should do more than answer questions or run isolated tool calls. It should take part in real\nbusiness tasks continuously, within the permissions, responsibilities, and execution boundaries an\nenterprise defines.\nNexusDesk treats the AI employee as its unit of execution, business processes as its organizational\nbackbone, and permissions and responsibility as its governance boundary. On that basis it builds the\nfoundational capabilities for managing, coordinating, and operating AI employees.\n\"Kill the Staff\" here is not about replacing people with AI. It is about rethinking how enterprise\nwork is organized: let AI carry more of the work that can be automated, and let people concentrate\non judgment, creation, decision-making, and oversight.\nAI customer service is NexusDesk's first complete open-source reference application. It\nvalidates agent knowledge retrieval, tool calls, task handling, human collaboration, and execution\ngovernance in real business scenarios. These capabilities will gradually exte"
+    },
+    {
+      "name": "StoKou/repo-asynctool",
+      "url": "https://github.com/StoKou/repo-asynctool",
+      "summary": "「EMNLP2026 Findings」AsyncTool is a benchmark for evaluating the asynchronous function-calling capability of LLM-based agents in multi-task tool-use scenarios.",
+      "stars": 96,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "AsyncTool\nEnglish 中文\nAsyncTool is a benchmark for evaluating the asynchronous function-calling capability of LLM-based agents in multi-task tool-use scenarios.\nUnlike conventional tool-use benchmarks that assume immediate tool responses or single-task execution, AsyncTool simulates delayed tool feedback and requires agents to coordinate multiple tasks concurrently. The benchmark evaluates whether agents can call the correct tools, track task state, respect dependencies, switch between tasks, and finish tasks efficiently under tool latency.\nPaper Overview\nThe paper introduces asynchronous tool calling as the ability of an agent to continue making progress on other tasks while waiting for delayed tool responses. AsyncTool evaluates this capability in interactive multi-task environments where each task may have intra-task dependencies and tool results can arrive later than the model's next decision point.\nAsyncTool is built from validated single-task tool-use trajectories. The construction pipeline collects and validates raw tool-use data, reinforces step dependencies, reconstructs ground-truth execution paths, manually verifies trajectories, and combines single-task data into multi-t"
+    },
+    {
+      "name": "btraceio/btrace",
+      "url": "https://github.com/btraceio/btrace",
+      "summary": "Trace a running JVM in one line: no restart, nothing left behind. Production-safe dynamic tracing for Java 8–27, with an MCP server for coding agents.",
+      "stars": 6001,
+      "language": "Java",
+      "topics": [
+        "btrace",
+        "bytecode-instrumentation",
+        "diagnostics",
+        "dtrace",
+        "java",
+        "java-agent",
+        "jvm",
+        "observability",
+        "profiling",
+        "runtime-instrumentation",
+        "tracing"
+      ],
+      "readme_excerpt": "BTrace\nTrace a running JVM in one line. No restart, nothing left behind.\nThat attaches to the live JVM and prints every method in com.myapp slower than 100 ms. Press Ctrl-C and\nthe probe is removed and the original bytecode restored. No script file, no restart. (On JDK 21+, start\nproduction JVMs with -XX:+EnableDynamicAgentLoading or in prepared mode so attaching keeps working once\nthe JDK disallows it by default; see the FAQ.)\nQuick links: Project site · Quick Reference · Step-by-Step Tutorial\nWhy BTrace?\nOne line answers a live question - Which methods are slow, who throws this exception, how often is this called: a one-liner attaches to a running JVM, prints the answer, and detaches. When one line is not enough, a probe is one annotated class with no imports.\nSafe to point at production - Probes are verified against a restricted subset (no loops, no new threads, no external calls) before they load. Prepared mode accepts only authenticated local clients. Whoever launches the JVM can cap probe rate and lifetime, and a client cannot raise either. On exit the probe is removed and the original bytecode restored. Verification does not bound overhead: cost scales with how often the pro"
+    },
+    {
+      "name": "Denis2054/Building-Business-Ready-Generative-AI-Systems",
+      "url": "https://github.com/Denis2054/Building-Business-Ready-Generative-AI-Systems",
+      "summary": "This GitHub repository contains the complete code for building Business-Ready Generative AI Systems (GenAISys) from scratch. It guides you through architecting and implementing advanced AI controllers, intelligent agents, and dynamic RAG frameworks. The projects demonstrate practical applications across various domains.",
+      "stars": 178,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "ai-architecture",
+        "chain-of-thought",
+        "context-engineering",
+        "deepseek-r1",
+        "enterprise-ai",
+        "generative-ai-systems",
+        "human-centered-ai",
+        "llms",
+        "multi-agent-systems",
+        "multimodal-ai",
+        "rag"
+      ],
+      "readme_excerpt": "This is the code repository for , published by Packt.\nBuild Human-Centered Generative AI Systems with Agents, Memory, and LLMs for Enterprise\nDenis Rothman\n&#8287;&#8287;&#8287;&#8287;&#8287;\n&#8287;&#8287;&#8287;&#8287;&#8287;\n&#8287;&#8287;&#8287;&#8287;&#8287;\n&#8287;&#8287;&#8287;&#8287;&#8287;\nAbout the book\n<a href=\"\nIn the rapidly evolving AI landscape, standalone LLMs alone don’t deliver business value. This comprehensive guide enables you to become a generative AI architect, building powerful ChatGPT-grade systems from scratch that are adaptable to any platform. You'll go beyond basic chatbots, developing systems capable of semantic and sentiment analysis—with context-aware AI controllers at their core.\nYou'll walk through the complete journey of designing an AI controller architecture with multi-user memory retention, enabling the system to adapt to diverse user and system inputs. Building on this foundation, you'll architect a dynamic Retrieval Augmented Generation (RAG) system using Pinecone, designed to intelligently combine instruction scenarios.\nWith powerful multimodal capabilities—including image generation, voice interactions, and machine-driven reasoning—you'll e"
+    },
+    {
+      "name": "secondpathstudio/privatescribe",
+      "url": "https://github.com/secondpathstudio/privatescribe",
+      "summary": "100% private AI transcription using local LLMs, fully encrypted database, and extensive administrative tools",
+      "stars": 94,
+      "language": "TypeScript",
+      "topics": [],
+      "readme_excerpt": "PrivateScribe\nAn open-source AI scribe that never sends your conversations anywhere.\nTranscription and structured note generation built for clinicians, attorneys, therapists, and anyone whose conversations are too sensitive for the cloud. Audio is captured, transcribed, and formatted into the documents you actually need — SOAP notes, intake summaries, session notes, interview records — entirely on your own machine.\nNo API keys. No accounts. No telemetry. No cloud round-trips. The only network connection PrivateScribe ever needs is the one-time download of your local AI models.\nWhy this exists\nMost AI scribes send your audio and notes to someone else's servers. That's a problem if you're a physician, therapist, or attorney handling things that shouldn't leak.\nPrivateScribe runs everything on your own machine. Speech-to-text, language model, and storage all stay local. Pull the network cable and it keeps working.\nTemplates turn raw transcripts into the documents you actually need — SOAP notes, intake summaries, session notes, whatever shape your work requires. Define the structure once, apply it to any conversation.\nOne recording can produce many documents. Apply several templates to"
+    },
+    {
+      "name": "callstack/agent-device",
+      "url": "https://github.com/callstack/agent-device",
+      "summary": "Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, wearables, and desktop apps on devices and simulators, locally or in the cloud.",
+      "stars": 5914,
+      "language": "TypeScript",
+      "topics": [
+        "adb",
+        "agentic-ai",
+        "agents",
+        "ai-agents",
+        "android-emulator",
+        "automation",
+        "e2e-testing",
+        "expo",
+        "flutter",
+        "ios-simulator",
+        "mcp",
+        "mobile",
+        "mobile-testing",
+        "performance-optimization",
+        "react-native",
+        "testing",
+        "xcuitest"
+      ],
+      "readme_excerpt": "agent-device\nOpen source device layer for AI coding agents. Let coding agents control mobile, web, TV, and desktop apps on devices and simulators, locally or in the cloud, through a CLI, built-in MCP server, or typed Node.js API.\nLet your coding agent verify its changes in the running app. agent-device lets agents inspect, control, debug, and verify apps on iOS, Android, and HarmonyOS (simulators, emulators, and physical devices), plus tvOS, Android TV, Fire TV (Fire OS), Amazon Vega OS TV (Vega Virtual Device), web, macOS, and Linux. Agents read token-efficient accessibility snapshots instead of reasoning over screenshots alone, act through refs and selectors, and save evidence for review. It also coordinates device access across parallel agent worktrees and connects to remote device clouds.\nWorks with Claude Code, Codex, Cursor, Windsurf, Cline, Goose, and any agent that can run a CLI or connect over MCP, or as the runtime under agents you build with the Node.js API or Eve. Developers at Expensify, Shopify, and others use it to verify their apps.\nagent-device powers mobile automation in\n<a href=\"\ne2e\nand\n<a href=\"\nT3 Code .\nQuick start\nInstall the CLI and check setup. It requires"
+    },
+    {
+      "name": "Azure-Samples/eShopLite",
+      "url": "https://github.com/Azure-Samples/eShopLite",
+      "summary": "eShopLite is a set of reference .NET applications implementing an eCommerce site with features like Semantic Search, MCP, Reasoning models and more.",
+      "stars": 172,
+      "language": "C#",
+      "topics": [
+        "aspire",
+        "awesome-azd",
+        "awesome-mcp",
+        "azd",
+        "azd-templates",
+        "azure-openai",
+        "chromadb",
+        "deepseek-r1",
+        "embeddings",
+        "eshoplite",
+        "managed-identity",
+        "mcp",
+        "mcp-client",
+        "mcp-server",
+        "rag",
+        "semantic-search"
+      ],
+      "readme_excerpt": "eShopLite\neShopLite is a set of reference .NET applications implementing an eCommerce site with features like Semantic Search, Model Context Protocol (MCP), Reasoning models, vector databases, and more.\n- ☁️ Scenarios use .NET and Aspire, with a stable .NET 10 baseline and an isolated .NET 11 RC2 scenario for experimental Blazor AI components. See the dependency baseline below for compatibility exceptions.\n- 🌟 Don't forget to star (🌟) this repo to find it easier later.\n- ➡️ Get your own copy by Forking this repo and find it next in your own repositories.\n- ❓ Have a question? Besides creating issues or pull requests, the best option for questions is to join the Azure AI Discord channel, where a team of AI experts can help you.\nFeatures\nThis project framework provides the following features:\nModern .NET application architecture with Aspire\nVarious search capabilities (keyword search, semantic search)\nIntegration with multiple AI models (GPT-4o, DeepSeek-R1, etc.)\nVector database implementations (In Memory, Azure AI Search, Chroma DB and others)\nReal-time audio capabilities\nModel Context Protocol (MCP) server and client implementation\neShopLite Scenarios\nThe project includes several s"
+    },
+    {
+      "name": "0x45dd/pwner",
+      "url": "https://github.com/0x45dd/pwner",
+      "summary": "Autonomous agentic network penetration-testing tool (authorized use only)",
+      "stars": 93,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "ai-agent",
+        "cli",
+        "infosec",
+        "llm",
+        "nmap",
+        "offensive-security",
+        "pentest",
+        "python",
+        "security"
+      ],
+      "readme_excerpt": "An agentic network pentest tool you talk to.\n<a href=\"\nsrc=\"\nalt=\"CI status\">\n<a href=\"\nalt=\"pwner on PyPI\">\n<a href=\"\nalt=\"License: AGPL-3.0-or-later\">\nEnglish &nbsp;·&nbsp;\n<a href=\" &nbsp;·&nbsp;\n<a href=\" &nbsp;·&nbsp;\n<a href=\" &nbsp;·&nbsp;\n<a href=\"\nSafety model &nbsp;·&nbsp;\nInstall &nbsp;·&nbsp;\nFirst run &nbsp;·&nbsp;\nYour model &nbsp;·&nbsp;\nPCI DSS &nbsp;·&nbsp;\nDocumentation\n<img src=\" width=\"860\"\nalt=\"A pwner session: the operator sets a target and asks for a full scan. The agent port-scans, fingerprints services, checks for known issues, reports two findings, then stops and asks permission before brute-forcing SSH. The operator answers n and it skips.\">\nExample session against a fictional lab host. The agent's wording and the counts\nare illustrative, not a recording of a live run. Note the last four lines: it asks before\nanything intrusive, and a refusal stops it.\npwner is an LLM-driven agent that plans and runs a network penetration test from your\nterminal. It discovers hosts, fingerprints services, checks them against known issues, and —\nwhen the target warrants it and you approve — exploits them to prove impact. It drives\nreal tools (nmap, nuclei, netexec, impacke"
+    }
+  ]
+}

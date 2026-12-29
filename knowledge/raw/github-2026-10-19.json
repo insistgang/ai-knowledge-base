@@ -1,0 +1,232 @@
+{
+  "source": "github",
+  "collected_at": "2026-10-19T00:00:00Z",
+  "items": [
+    {
+      "name": "Sibyl-Labs/Sibyl-Memory",
+      "url": "https://github.com/Sibyl-Labs/Sibyl-Memory",
+      "summary": "Durable, file-based long-term memory for AI agents. Five-package plugin family: SDK, CLI, MCP server, Hermes adapter, and a LangGraph BaseStore. No vector database, no embeddings.",
+      "stars": 201,
+      "language": "Python",
+      "topics": [
+        "agent-memory",
+        "agentic-ai",
+        "ai-agents",
+        "ai-memory",
+        "claude",
+        "claude-code",
+        "codex",
+        "context-engineering",
+        "langgraph",
+        "llm",
+        "long-term-memory",
+        "mcp",
+        "mcp-server",
+        "persistent-memory",
+        "rag",
+        "retrieval",
+        "sqlite"
+      ],
+      "readme_excerpt": "agentic memory infrastructure · file-based · zero embeddings\nsibyl labs, llc\nWhat this is\nFive PyPI packages, one schema family, one architecture.\nRuns on Linux, macOS (Apple Silicon and Intel), and Windows through WSL2. Native Windows is not supported.\nsibyl-memory-client is a local-first agentic memory SDK. SQLite-backed, five-tier hierarchical schema, FTS5 search, multi-tenant by design. No vector database. No embedding model. No external retrieval service. The memory lives on the agent's machine; the substrate is a single file on disk.\nPrivacy disclosure. Your memory content never leaves the machine. The plugin talks to api.sibyllabs.org for these things only: activation ( sibyl init ); an account check-in that renews this computer's access (about once an hour on Free, about once a day on Pro) (account id, this computer's sign-in token, plugin version, OS family; no memory content); a size check when a free account nears its cap (account id, sign-in token, the byte size of the stored content and the proposed delta); and an aggregate count of memory operations (the MCP server and CLI send it unless you opt out with SIBYL MEMORY TELEMETRY=0 ; Hermes, since 0.6.0, only if you opt"
+    },
+    {
+      "name": "raamonp/rl-gym-orchestrator",
+      "url": "https://github.com/raamonp/rl-gym-orchestrator",
+      "summary": "Ultimate LLM Gym Trainer Guide 2026: Reinforcement Learning Fine-Tuning Framework",
+      "stars": 55,
+      "language": "HTML",
+      "topics": [
+        "ai",
+        "framework",
+        "gym",
+        "llm",
+        "trainer"
+      ],
+      "readme_excerpt": "🧠 ReasonForge — The Cognitive Gym for Language Models\nVersion 2.6.2 Release Year: 2026 MIT Licensed\n🌟 What Is ReasonForge?\nImagine a personal trainer who doesn't just count your reps but redesigns your entire muscle-fiber recruitment pattern. That's what ReasonForge does for large language models. Instead of merely pushing tokens through gradient updates, this framework creates adaptive reasoning circuits — environments where models practice complex problem-solving, receive structured feedback, and gradually reshape their internal decision-making pathways.\nThink of it as an Olympic training facility for neural networks. Your model doesn't just read textbooks; it enters simulated arenas, faces novel challenges, and learns to think under pressure .\n🏗️ Core Architecture — The Three-Phase Cognitive Loop\nPhase 1: Environment Synthesis (The Arena Builder)\nReasonForge constructs dynamic challenge ecosystems where each interaction is a unique puzzle. Unlike static datasets, these environments adapt to the model's current capability level — creating a progressive overload effect that pushes reasoning boundaries without causing collapse.\nPhase 2: Reward Shaping (The Coaching Layer)\nTradition"
+    },
+    {
+      "name": "cohen-liel/hivemind",
+      "url": "https://github.com/cohen-liel/hivemind",
+      "summary": "One prompt. A full AI engineering team. Go lie on the couch. 🧠",
+      "stars": 114,
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "ai-coding",
+        "ai-engineering-team",
+        "claude-code",
+        "code-review",
+        "dag",
+        "dag-execution",
+        "dashboard",
+        "developer-tools",
+        "multi-agent",
+        "multi-agent-orchestration",
+        "openclaw",
+        "orchestration",
+        "parallel-agents",
+        "parallel-execution",
+        "python",
+        "self-healing",
+        "typescript"
+      ],
+      "readme_excerpt": "🧠 Hivemind\nOne prompt. A full AI engineering team. Go lie on the couch.\nDescribe a feature in plain English. Hivemind deploys a PM, developers, reviewer, and QA — all working in parallel — and delivers tested, committed code. No babysitting. No copy-pasting. No \"continue\".\nWebsite · Quick Start · How It Works · Architecture · Features · Dashboard · Agent Roster · Contributing\nWhat is Hivemind?\nOpen-source AI engineering team that builds production code while you sleep\nIf Claude Code is a developer , Hivemind is the engineering team .\nHivemind is a Python orchestrator and React dashboard that turns AI coding agents into a full software engineering team. Give it one prompt — it plans the work, spins up specialist agents in parallel, passes artifacts between them, reviews the output, and commits tested code.\nUnder the hood: a LangGraph-based DAG executor, adaptive complexity triage, read-only code review, self-healing retry logic, and a single living DAG that grows dynamically as you send new messages.\nShip features, not prompts.\nStep Example\n01 Describe the feature \"Add JWT authentication with a login page and protected routes\"\n02 Watch the team work Triage → Architect → PM plans → F"
+    },
+    {
+      "name": "7WaySecurity/ai_osint",
+      "url": "https://github.com/7WaySecurity/ai_osint",
+      "summary": "🤖 Curated AI OSINT resources — Google dorks, Shodan queries, GitHub dorks, and techniques to discover exposed LLM endpoints, leaked AI API keys, misconfigured vector databases, and unprotected AI agents",
+      "stars": 200,
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "ai-osint",
+        "ai-security",
+        "bug-bounty",
+        "clawhavoc",
+        "cybersecurity",
+        "google-dorks",
+        "hacking",
+        "llm-security",
+        "mcp-scanner",
+        "mcp-security",
+        "ollama",
+        "openclaw-security",
+        "osint",
+        "owasp",
+        "pentesting",
+        "prompt-injection",
+        "reconnaissance",
+        "red-team",
+        "shodan"
+      ],
+      "readme_excerpt": "AI OSINT\nCurated OSINT resources for discovering exposed AI infrastructure — dorks, queries, tools, and techniques for LLM, AI agent, and ML pipeline reconnaissance.\n187,000+ Ollama servers exposed · 370,000+ Grok conversations indexed · AI credential leaks up 81% YoY · 150M+ MCP downloads affected by systemic RCE · 300K+ ChatGPT creds on dark web\nAI OSINT is a curated collection of Google dorks, Shodan queries, GitHub dorks, Censys queries, Sigma detection rules, threat intelligence, and security tools for finding exposed artificial intelligence infrastructure on the internet. It covers LLM endpoints (Ollama, vLLM, LM Studio), AI chatbot conversation leaks (ChatGPT, Grok, Perplexity), vector databases (Qdrant, Weaviate, ChromaDB, Milvus, Pinecone), AI agent gateways (OpenClaw, MCP servers), MLOps platforms (MLflow, Jupyter, Kubeflow), leaked AI API keys (OpenAI, Anthropic, Google Gemini, HuggingFace, Groq, Replicate, Cohere, Mistral, DeepSeek, ElevenLabs), and AI image generation services (Stable Diffusion, ComfyUI). Designed for Red Team operators, penetration testers, bug bounty hunters, and OSINT researchers working in AI/ML security.\nIt now also covers MCP supply chain attacks"
+    },
+    {
+      "name": "3DCF-Labs/doc2dataset",
+      "url": "https://github.com/3DCF-Labs/doc2dataset",
+      "summary": "3DCF / doc2dataset: token-efficient document layer with NumGuard numeric integrity and multi-framework exports for RAG & fine-tuning.",
+      "stars": 54,
+      "language": "Rust",
+      "topics": [
+        "3dcf",
+        "cli",
+        "data-pipeline",
+        "dataset-generation",
+        "doc2dataset",
+        "document-processing",
+        "document-understanding",
+        "evaluation",
+        "fine-tuning",
+        "llm",
+        "machine-learning",
+        "nlp",
+        "numguard",
+        "ocr",
+        "rag",
+        "rust"
+      ],
+      "readme_excerpt": "3DCF / doc2dataset\nOpen document layer and doc→dataset pipeline for LLMs, with NumGuard numeric integrity and multi-framework exports.\n3DCF/doc2dataset ingests PDFs, Markdown, plain text and other text-like formats into a normalized index ( documents.jsonl , pages.jsonl , cells.jsonl ), extracts NumGuard hashes for numeric cells, and generates QA/Summary/RAG datasets plus exports for HuggingFace, LLaMA-Factory, Axolotl, OpenAI, and custom RAG stacks. The workspace bundles the Rust core, CLI, doc2dataset pipeline, HTTP service + UI, and Python/Node bindings.\nDocumentation\nResearch paper (PDF)\nTechnical Report / Spec\nCLI guide\nConfiguration guide\nData format reference\nInstallation notes\nEvaluation data (GitHub Releases) – evaluation corpora and metrics are distributed as a GitHub Release asset (see the latest release for a 3dcf-eval- .tar. archive). Download the archive, unpack it at the repo root (it recreates the eval/ tree), and then follow eval/README.md .\nFeatures\nDocument layer standard – deterministic macro-cells with kind / bbox / importance stored in three JSONL files: documents.jsonl , pages.jsonl , and cells.jsonl .\nNumGuard numeric integrity – per-cell number hashes with"
+    },
+    {
+      "name": "Mai-xiyu/Codex-Prompt",
+      "url": "https://github.com/Mai-xiyu/Codex-Prompt",
+      "summary": "Rational engineering system prompt for Codex and LLMs — focused on accuracy, software engineering, AI, security research, bug bounty, and reverse engineering. | 面向 Codex 与 LLM 的理性工程系统提示词：强调准确性、软件工程、AI、网络安全、漏洞研究与逆向工程。",
+      "stars": 106,
+      "language": "unknown",
+      "topics": [
+        "ai-agents",
+        "bug-bounty",
+        "codex",
+        "codex-prompts",
+        "cybersecurity",
+        "gpt",
+        "prompt",
+        "prompt-engineering",
+        "prompts",
+        "reverse-engineering",
+        "software-engineering",
+        "system-prompt"
+      ],
+      "readme_excerpt": "Rational Engineering Prompt\n简体中文 English\n一个面向工程、技术分析、AI 使用、网络安全研究与高准确性回答场景的通用系统提示词。\n该 Prompt 的目标不是让模型显得更“会聊天”，而是让模型在回答时更理性、克制、准确，并尽量减少情绪化迎合、空洞表达和低信息密度内容；同时针对漏洞挖掘、Bug Bounty、二进制安全与逆向工程补充攻击链、利用条件、风险评估、修复与检测视角。\n推荐搭配： 建议与 Wide-Lens Engineering Skill 配合使用，用于需要更系统化任务拆解、Agent 协作与工程执行的场景。\n真实项目使用\nCodex-Prompt 不只用于问答或孤立的 Prompt Demo。它已经作为 LLM 的工程指令层用于多个公开项目；其中 Wide-Lens Engineering 也是在 Codex-Prompt 约束下由 LLM 开发出来的 Codex Skill，之后再与 Codex-Prompt 组合用于更复杂的软件工程任务。\n项目 公开定位 在该工作流中的使用方式\nwide-lens-engineering 面向真实代码仓库工作的 Codex Skill / plugin，强调失败恢复、动态任务 DAG、弹性 Agent 协作、单一 canonical writer 与可验证交付 由 LLM 在 Codex-Prompt 约束下开发 ，并作为第二层工程执行方法继续使用\nPaste-Tool Go 编写的粘贴模拟输入工具 Codex-Prompt\nYAQMC 非官方 QQ 音乐 Electron 桌面客户端，包含 Rust 原生播放等工程模块 Codex-Prompt + Wide-Lens Engineering\nGithub-direct Android Root / LSPosed 网络模块，涉及 DNS/TLS 路由、IPv4/IPv6 与安全边界 Codex-Prompt + Wide-Lens Engineering\n这些仓库提供的是 可直接检查源码、Git 历史、测试、Issue 与 Release 的工程产物 ，而不是仅展示几轮对话截图的合成示例。\n同时需要明确：这些案例不是控制变量 Benchmark，不能单独证明 Codex-Prompt 对软件质量存在因果增益。实际结果还取决于基础模型、Agent Runtime、工具权限、任务定义、项目上下文、人工决策、测试与反馈。\nPrompt 与 Skill 的分工\n层级 组件 主要职责\n行为 / 推理层 Codex-Prompt 约束事实核验、技术表达、工程权衡、不确定性处理、安全研究视角和完成标准\n执行 / 编排层 Wide-Lens Engineering 面向仓库级任务进行任务拆解、动态 DAG、Agent 协作、失败恢复、"
+    },
+    {
+      "name": "Astrmira/TriviumDB",
+      "url": "https://github.com/Astrmira/TriviumDB",
+      "summary": "A lightweight embedded database engine that natively fuses vector search, graph, and document-oriented metadata within a single storage kernel — ready to use the moment data is written.",
+      "stars": 197,
+      "language": "Rust",
+      "topics": [
+        "agent",
+        "agent-memory",
+        "ai-agents",
+        "ann",
+        "database",
+        "embedded-database",
+        "graph",
+        "knowledge-graph",
+        "long-term-memory",
+        "memory",
+        "nosql",
+        "rag",
+        "rust",
+        "serverless",
+        "vector-database"
+      ],
+      "readme_excerpt": "<a href=\"\nTriviumDB\n向量 × 图谱 × 文档 —— 三位一体的 AI 原生嵌入式数据库\nBattle-tested in mission-critical, air-gapped environments.\nTrivium ：拉丁语，意为\"三条道路的交汇\"。\nTriviumDB 为 Agent、RAG 和知识图谱应用提供进程内的向量、图与文档存储。宿主应用通过 Rust、Python 或 Node.js API 管理数据库实例、查询和持久化。\n中文 English\n0.9.6-beta.1 预发布版 新增指定候选精确检索。应用可按记忆或文档分组，先选出每组的最佳片段，再取前 K 组。本版还修复了 TQL 多阶段排名、文档上传恢复和 FFI 回调中的 Payload 关联问题。详见双语发布说明。\nSDK 的支持范围见 SDK 正式接口清单。 使用 0.8.9 数据卷的部署须在更换镜像前完成一次性迁移。\n向量检索的数据选型与精确检索入口见 QuIVer 适用范围。\n一句话介绍\nTriviumDB 是一个用纯 Rust 编写的 嵌入式三模数据库引擎 ，将 向量检索（Vector） 、 属性图谱（Graph） 和 文档型元数据（Document） 原生融合在同一个存储内核中。Rom 将向量与 Payload 内嵌于主文件；默认 Mmap 模式分离向量与 Payload。内核将索引和登记文本集中在 .idx ，文件组通过统一发布协议保持一致。\n我们的目标是成为 AI 应用领域的 SQLite ：\n🧪 自由 DIY 混合查询管线 —— TQL 把向量召回、属性索引、图扩展、图算法、路径、集合代数、迭代、聚合与重排变成可自由编排的算子，由确定性 Cascades 优化器统一规划\n📊 四类持久化属性索引 —— Hash / Ordered ART / Composite ART / Roaring Bitmap，等值、范围、前缀、复合条件与低基数集合运算全部索引加速\n🧮 内嵌图算法库 —— PageRank / WCC / SCC / K-Core / Articulation Points / Triangle Count / Local Clustering Coefficient / HITS / Harmonic Centrality / Node Similarity / Leiden / Betweenness / Degree / Label Propagation / SA-PPR 可在查询内直接调用，并支持 Weighted Dijkstra、Yen K-Shortest Paths、PairSet 与有界路径/集合算子\n🗃️ Rom/Mmap 双模式切换 —— Rom 内嵌向量与 Payload；Mmap 将其分离到 .vec 与 g"
+    },
+    {
+      "name": "timothywarner-org/claude-architect",
+      "url": "https://github.com/timothywarner-org/claude-architect",
+      "summary": "Study materials, code examples, and practice scenarios for Anthropic's Claude Certified Architect: Foundations (CCA-F) certification exam. Covers all five exam domains: agentic architecture, MCP integration, Claude Code workflows, prompt engineering, and context management.",
+      "stars": 106,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "agent-sdk",
+        "agentic-ai",
+        "anthropic",
+        "certification",
+        "claude",
+        "claude-api",
+        "claude-code",
+        "exam-prep",
+        "mcp",
+        "model-context-protocol",
+        "prompt-engineering",
+        "study-guide"
+      ],
+      "readme_excerpt": "Claude Architect Foundations - O'Reilly Live Training\nContact: Website LinkedIn GitHub O'Reilly YouTube\nReference architectures, code examples, and practice scenarios for the Claude Architect role. This 4-hour O'Reilly Media live training is skills-first for Segments 1-3, then closes with a CCA-F certification capstone in Segment 4 (cert briefing + weighted practice questions). It teaches the production patterns that define a Claude Architect (agentic orchestration, tool design with MCP, Claude Code workflows, prompt engineering, context management) and gives you a runway to Anthropic's CCA-F exam.\nAnthropic's Claude Certified Architect: Foundations (CCA-F) exam is currently restricted to Anthropic partners. The five reference files in this repo map to the published 5-domain exam blueprint, and CERT-PROGRAM-BRIEFING.md walks through exam mechanics, prep stack, and a week-before punchlist.\nNew: EXAM-STUDY-PATH.md is the learner-facing bridge from this workshop's notebooks to CCA-F domains and scenario families. Read it after the course-at-a-glance table below if you are aiming at the exam.\nWhat is a Claude Architect?\nThe Claude Architect is an emerging job role focused on designing"
+    },
+    {
+      "name": "objectbox/objectbox-python",
+      "url": "https://github.com/objectbox/objectbox-python",
+      "summary": "Superfast on-device object & vector database for Python",
+      "stars": 192,
+      "language": "Python",
+      "topics": [
+        "cross-platform",
+        "database",
+        "python"
+      ],
+      "readme_excerpt": "ObjectBox Python\n================\nObjectBox Python is a lightweight yet powerful on-device object and vector database.\nStore Python objects and vectors directly with an easy-to-use CRUD API while enjoying exceptional speed and efficiency.\nAnd because it's an embedded database, there's no setup required.\nIts advanced vector search empowers on-device AI applications including RAG, generative AI, and similarity searches.\nThe ObjectBox database delivers high-performance on commodity hardware - locally, on-device.\nOn top, as an offline-first solution, ObjectBox makes sure your app reliably works offline as well as online\n(via Sync).\nUpgrading from ObjectBox 4.x (or earlier) with pip? Uninstall objectbox first , then install the new version;\nan in-place pip install --upgrade objectbox breaks the installation. See Updating from 4.x.\nTable of Contents\nFeature Highlights\nCoding with AI agents\nCode Example (CRUD - Create, Read, Update, Delete)\nGetting Started\nHelp wanted\nFeedback\nLicense\nFeature Highlights\n🏁 On-device vector database - for AI apps that work any place.\\\n🏁 High performance - superfast response rates enabling real-time applications.\nFaster than any ORM.\\\n🪂 ACID compliant - Atom"
+    },
+    {
+      "name": "8hjkkwikl8/ai-portfolio",
+      "url": "https://github.com/8hjkkwikl8/ai-portfolio",
+      "summary": "Three runnable AI engineering projects: traceable RAG, prompt evaluation, guarded NL2SQL. 三个可运行的 AI 工程项目：可追溯 RAG、提示词评测与受守护的 NL2SQL。",
+      "stars": 106,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "fastapi",
+        "llm",
+        "nl2sql",
+        "portfolio",
+        "prompt-engineering",
+        "rag",
+        "sqlite"
+      ],
+      "readme_excerpt": "AI Portfolio · 三个可运行的 AI 工程项目\n中文 English\n面向 AI 应用工程师求职的作品集： 1 个检索增强生成旗舰项目 + 2 个轻量工程切面项目 。每个项目都有完整源码、确定性演示数据、自动化测试和可查看产物；默认不需要 API Key，也不把规则模拟包装成“智能”。\n不是截图或概念稿。仓库里的指标都能用下面的命令复现，限制也会在文档和界面里明确写出来。\nFeatures · 功能特性\nThree runnable projects, each focused on one engineering concern: traceable RAG, reproducible prompt evaluation, and guarded NL2SQL analytics. Every demo runs offline by default.\n项目 定位 核心工程问题 测试 可查看产物\nInsightRAG 旗舰 · RAG 混合检索、可插拔嵌入适配器、证据回放、逐句引用校验、人工忠实度与金标评测 30 评测 JSON\nPromptLens 轻量 · LLM 评测 不可变提示词版本、可复现实验、失败隔离与重试、成本估算、重复运行稳定性 39 对比报告\nDataChat BI 轻量 · AI + 数据安全 自然语言到只读 SQL 的完整安全边界，含受控多表 JOIN 58 图表报告\nInstallation · 安装\nRequires Python 3.13. Install the dependencies with pip:\nFastAPI + uvicorn：两个 Web 服务。\nhttpx：仅 API 测试使用。\nPromptLens 与三个项目的核心演示均零第三方依赖。\nUsage · 使用\nStart both web services and open the dashboard:\n也可以单独运行任一项目：\nstart all.py 只监听 127.0.0.1 ，启动前检查端口与依赖，退出时只清理自己拉起的进程。\nDemo · 演示\n本地打开作品集展示页 index.html，或访问 GitHub Pages 部署版： 。\n运行 python start all.py 后访问两个本地 Web 演示：InsightRAG 的知识库问答界面与 DataChat BI 的中文分析界面。\n运行 python verify all.py 会重新生成评测 JSON、PromptLens 对比报告和 DataChat 图表报告，产物均可用浏览器或编辑器离线查看。\n全部演示默认离线运行，不需要账号或 API Key。\nProject Details · 项目详情\nInsightRAG · 可追溯的中文知识库问答\n企业知识库问答最常见的问题"
+    }
+  ]
+}

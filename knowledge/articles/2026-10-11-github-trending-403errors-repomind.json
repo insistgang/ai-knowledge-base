@@ -1,0 +1,33 @@
+{
+  "id": "github-20261011-403errors-repomind",
+  "title": "403errors/repomind: RepoMind 是开源 AI 平台，用 Agentic CAG 对话分析公开 GitHub 仓库与开发者主页，提供代码",
+  "source": "github-trending",
+  "source_url": "https://github.com/403errors/repomind",
+  "collected_at": "2026-10-11T00:00:00Z",
+  "summary": "RepoMind 是开源 AI 平台，用 Agentic CAG 对话分析公开 GitHub 仓库与开发者主页，提供代码推理、架构图和安全扫描。",
+  "analysis": {
+    "tech_highlights": [
+      "Agentic CAG 按上下文选取完整相关文件，而非碎片化向量分块",
+      "自动生成架构图与流程图（Mermaid），辅助快速理解代码库",
+      "内置快速/深度安全扫描，并强调验证式报告",
+      "聊天中实时展示处理阶段（选文件、读文件、生成答案）",
+      "基于 Next.js + TypeScript，模块化服务与测试，便于贡献"
+    ],
+    "relevance_score": 7,
+    "reason": "面向开发者的仓库理解与安全审计工具，功能组合实用且开源可扩展；但同类 AI 代码分析产品较多，创新性与长期影响尚待验证，故给 7 分。",
+    "risks": []
+  },
+  "tags": [
+    "ai",
+    "code-analysis",
+    "rag",
+    "security-scanner",
+    "nextjs",
+    "typescript"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "github-20261019-astrmira-triviumdb",
+  "title": "Astrmira/TriviumDB: TriviumDB 是纯 Rust 编写的嵌入式三模数据库，将向量检索、属性图谱与文档元数据融合于单一存储内核，面向 A",
+  "source": "github-trending",
+  "source_url": "https://github.com/Astrmira/TriviumDB",
+  "collected_at": "2026-10-19T00:00:00Z",
+  "summary": "TriviumDB 是纯 Rust 编写的嵌入式三模数据库，将向量检索、属性图谱与文档元数据融合于单一存储内核，面向 Agent、RAG 与知识图谱场景。",
+  "analysis": {
+    "tech_highlights": [
+      "向量、图、文档三模原生融合于同一存储内核，提供进程内嵌入式部署",
+      "TQL 混合查询管线，可编排向量召回、属性索引、图扩展、图算法与重排，并由 Cascades 优化器规划",
+      "四类持久化属性索引（Hash、Ordered ART、Composite ART、Roaring Bitmap）支持等值、范围、前缀与复合条件",
+      "内嵌多种图算法（PageRank、WCC、SCC、K-Core、Leiden、Betweenness、SA-PPR 等）及加权 Dijkstra、Yen K-Shortest Paths",
+      "Rom/Mmap 双存储模式，提供 Rust、Python、Node.js API 与 FFI 支持"
+    ],
+    "relevance_score": 7,
+    "reason": "项目定位清晰，三模融合与可编排查询管线对 Agent 记忆、RAG 和知识图谱开发有直接参考价值；但当前为 0.9.6-beta.1 预发布版，且 README 中“mission-critical、air-gapped 环境实战验证”等表述缺乏可核实证据，成熟度与生态尚待观察。",
+    "risks": []
+  },
+  "tags": [
+    "rust",
+    "embedded-database",
+    "vector-database",
+    "knowledge-graph",
+    "rag",
+    "agent-memory"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "github-20261012-verlintas-betteraichat",
+  "title": "Verlintas/BetterAIChat: 原生 Android AI 助手，支持自带 API Key 接入 OpenAI/Anthropic/Gemini，通过函",
+  "source": "github-trending",
+  "source_url": "https://github.com/Verlintas/BetterAIChat",
+  "collected_at": "2026-10-12T00:00:00Z",
+  "summary": "原生 Android AI 助手，支持自带 API Key 接入 OpenAI/Anthropic/Gemini，通过函数调用操作设备、Shizuku Shell、屏幕分析与自定义 Skills。",
+  "analysis": {
+    "tech_highlights": [
+      "本地优先：API Key 设备端加密，无云端中转",
+      "函数调用驱动的设备工具：打开应用、截图、Shell、网页搜索",
+      "多模型提供商兼容（OpenAI 兼容网关、Claude、Gemini）",
+      "Agent 配置打包与按会话选择，支持上下文压缩与用量追踪",
+      "Shizuku 集成实现高权限 Shell 操作"
+    ],
+    "relevance_score": 7,
+    "reason": "对 Android 端 AI Agent 开发有直接参考价值，展示了本地优先架构、函数调用与 Shizuku 权限方案的组合；但属于应用层实现，通用技术影响力有限。",
+    "risks": []
+  },
+  "tags": [
+    "android",
+    "ai-agent",
+    "kotlin",
+    "function-calling",
+    "llm",
+    "shizuku"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

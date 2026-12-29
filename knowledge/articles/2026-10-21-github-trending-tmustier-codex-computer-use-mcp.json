@@ -1,0 +1,30 @@
+{
+  "id": "github-20261021-tmustier-codex-computer-use-mcp",
+  "title": "tmustier/codex-computer-use-mcp: macOS 上为 Codex Computer Use 提供后台安全的 MCP 服务器，让各类编码代理调用 OpenAI",
+  "source": "github-trending",
+  "source_url": "https://github.com/tmustier/codex-computer-use-mcp",
+  "collected_at": "2026-10-21T00:00:00Z",
+  "summary": "macOS 上为 Codex Computer Use 提供后台安全的 MCP 服务器，让各类编码代理调用 OpenAI 官方签名的 Computer Use 运行时，可选适配 Pi。",
+  "analysis": {
+    "tech_highlights": [
+      "将 OpenAI 官方签名的 macOS Computer Use 运行时封装为 MCP 服务器，供任意 MCP 客户端调用",
+      "由调用方代理自行编写脚本，包内不运行嵌套模型、不生成动作计划",
+      "依赖实验性 app-server API 与已安装的 ChatGPT 组件，需 macOS 解锁会话、Node.js 22+ 及屏幕录制/辅助功能权限"
+    ],
+    "relevance_score": 6,
+    "reason": "对 macOS 上做代理自动化、希望复用官方 Computer Use 运行时的开发者有直接价值，但依赖实验性 API、特定 ChatGPT 版本与系统权限，且项目独立于 OpenAI、非官方支持，通用性和稳定性有限。",
+    "risks": []
+  },
+  "tags": [
+    "mcp",
+    "computer-use",
+    "macos",
+    "automation",
+    "typescript",
+    "ai-agent"
+  ],
+  "audience": [
+    "developer"
+  ],
+  "status": "reviewed"
+}

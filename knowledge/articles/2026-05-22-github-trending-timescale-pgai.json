@@ -1,0 +1,33 @@
+{
+  "id": "github-20260522-timescale-pgai",
+  "title": "timescale/pgai: Timescale 的 pgai 工具套件，用 Python 将 PostgreSQL 变为 RAG/语义检索引擎，支持",
+  "source": "github-trending",
+  "source_url": "https://github.com/timescale/pgai",
+  "collected_at": "2026-05-22T00:00:00Z",
+  "summary": "Timescale 的 pgai 工具套件，用 Python 将 PostgreSQL 变为 RAG/语义检索引擎，支持自动向量化、语义目录与 text-to-SQL；但 README 声明自 2026 年 2 月起停止维护。",
+  "analysis": {
+    "tech_highlights": [
+      "自动从 PostgreSQL 数据与 S3 文档生成并同步向量嵌入，数据变更时自动更新",
+      "语义目录（Semantic Catalog）支持自然语言转 SQL，为 Agent 应用提供数据库描述",
+      "基于 pgvector 与 pgvectorscale 的向量/语义检索",
+      "无状态 vectorizer worker 架构，内置批处理、模型失败与限流处理",
+      "兼容任意 PostgreSQL（Timescale Cloud、RDS、Supabase 等）"
+    ],
+    "relevance_score": 6,
+    "reason": "架构与功能对 RAG/向量检索开发有直接参考价值，但项目已声明停止维护与支持，长期采用风险高，短期仅值得了解或借鉴设计。",
+    "risks": []
+  },
+  "tags": [
+    "postgresql",
+    "rag",
+    "vector-search",
+    "llm",
+    "pgvector",
+    "text-to-sql"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

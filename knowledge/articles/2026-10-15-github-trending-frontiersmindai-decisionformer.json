@@ -1,0 +1,32 @@
+{
+  "id": "github-20261015-frontiersmindai-decisionformer",
+  "title": "FrontiersMindAI/decisionformer: DecisionFormer 是一个基于 Hugging Face 模型的决策模型微调与部署框架，输入状态和带类型的问题",
+  "source": "github-trending",
+  "source_url": "https://github.com/FrontiersMindAI/decisionformer",
+  "collected_at": "2026-10-15T00:00:00Z",
+  "summary": "DecisionFormer 是一个基于 Hugging Face 模型的决策模型微调与部署框架，输入状态和带类型的问题，单次前向传播输出各选项的校准概率，无需文本生成。",
+  "analysis": {
+    "tech_highlights": [
+      "单次前向传播直接输出各选项概率，避免文本生成，支持 choice/noul/score 等带类型问题",
+      "提供 confidence 指标（1 减归一化熵）用于概率校准评估",
+      "支持 QLoRA 微调、FastAPI 服务与 vLLM 后端，可适配任意 Hugging Face 模型",
+      "依赖较新（Python 3.10+、PyTorch 2.6+、transformers 5.20+），部分特性需 nightly 构建"
+    ],
+    "relevance_score": 6,
+    "reason": "将 LLM 用于结构化决策并输出校准概率的思路有实用价值，但项目较新、依赖版本激进且文档信息有限，短期直接落地价值中等。",
+    "risks": []
+  },
+  "tags": [
+    "decision-model",
+    "llm",
+    "pytorch",
+    "huggingface",
+    "calibration",
+    "qlora"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

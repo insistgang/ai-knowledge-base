@@ -90,6 +90,60 @@
         "tutorial"
       ],
       "readme_excerpt": "<a href=\"\nLearn modern LLMs from scratch, one detailed example and experiment at a time.\nTrain a BPE tokenizer, prepare real data, and pretrain a 64M-class model.\nContinue with SFT, then explore MoE, tool calling, post-training, and inference.\nEnglish\n·\n中文文档\n·\n·\n·\n<a href=\"\n·\n·\n<a href=\"\n<a href=\"\n<a href=\"\nPreview ·\nApproach ·\nTraining Path ·\nModels &amp; Benchmarks ·\nData Pipeline ·\nRoadmap ·\nCurriculum ·\nQuick Start ·\nPartners ·\nStatus ·\nContributing\nNews\n2026-09 : Added from-scratch training labs covering BPE tokenization, data cleaning, 64M-class DotLM pretraining, SFT, and evaluation, with reproduction scripts and experiment reports.\n2026-08 : Reorganized the course into four parts, rebuilt the inference labs on decoding, acceleration, quantization, and deployment, and expanded post-training and diffusion LM topics.\n2026-06 : Expanded MLA, distributed training, quantization, tool calling, and systems appendices, with runnable exercises and saved experiment outputs.\n2026-05 : Launched bilingual notebooks and the online reader, covering the foundations from tokenization and Transformers to Mini-GPT.\nQuick Start\nRead Online\nThe easiest way to explore the course is through the pu"
+    },
+    {
+      "name": "facebookresearch/MRQ",
+      "url": "https://github.com/facebookresearch/MRQ",
+      "summary": "MR.Q is a general-purpose model-free reinforcement learning algorithm. ",
+      "stars": 162,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "MR.Q: Towards General-Purpose Model-Free Reinforcement Learning\nPyTorch implementation of the MR.Q algorithm from Towards General-Purpose Model-Free Reinforcement Learning by Scott Fujimoto, Pierluca D'Oro, Amy Zhang, Yuandong Tian, and Michael Rabbat.\nInstalling\nExperiments were originally run with Python 3.11, but Python 3.10-3.12 is supported.\nUsage\nBenchmark is designated by a prefix (Gym-, Dmc-, Dmc-visual-, Atari-) followed by the original environment name. A complete list of environments are contained in MRQ/utils.py.\nExample usage:\nCode Structure\nAgent and hyperparameters: MRQ/MRQ.py.\nArchitecture: MRQ/models.py.\nReplay buffer: MRQ/buffer.py.\nEnvironment preprocesing: MRQ/env preprocessing.py.\nResults\nResults are formatted in human-readable .txt files under /results. There is a code snippet in MRQ/utils.py to process the .txt files into a dictionary of arrays.\nLicense\nMRQ is licensed under the CC BY-NC 4.0 license, as found in the LICENSE file."
+    },
+    {
+      "name": "ulab-uiuc/Router-R1",
+      "url": "https://github.com/ulab-uiuc/Router-R1",
+      "summary": "[NeurIPS'25] Router-R1: Teaching LLMs Multi-Round Routing and Aggregation via Reinforcement Learning",
+      "stars": 160,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Router-R1\nOfficial implementation of NeurIPS'25 Poster: Router-R1: Teaching LLMs Multi-Round Routing and Aggregation via Reinforcement Learning\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\nNews\n[2026.12] 🎉 RouteWeaver , our latest follow-up to Router-R1 , has been accepted at ICLR 2027 ! 🚀 Building on Router-R1's multi-round routing, RouteWeaver takes a step further toward unified LLM routing , enabling a single router to adaptively choose and execute single-round, multi-round, or agentic routing for each query. The router now learns both which models to call and how to organize their collaboration .\n👉 Check out RouteWeaver for our latest advances in LLM routing! ⭐\n[2025.12] 🚀 We open-sourced LLMRouter , a unified and extensible framework for training and evaluating single-round / multi-round / agentic / personalized LLM routers . LLMRouter aims to reduce duplicated engineering effort and enable fair comparison across different routing methods. We warmly welcome the community to integrate and benchmark their own routers!\n[2025.09] 🎉 Router-R1 was accepted by NeurIPS'25!\n[2025.06] 📢 We’ve open-sourced the Router-R1 model weights along with the data"
+    },
+    {
+      "name": "kaixindelele/RHER",
+      "url": "https://github.com/kaixindelele/RHER",
+      "summary": "The Code for Paper “Relay Hindsight Experience Replay: Self-Guided Continual Reinforcement Learning for Sequential Object Manipulation Tasks with Sparse Rewards”",
+      "stars": 159,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "RHER: (Ralay-HER)--A Powerful Variant of HER\nThe official code for the paper “Relay Hindsight Experience Replay: Self-guided continual reinforcement learning for sequential object manipulation tasks with sparse rewards”\n论文最新版在仓库的RHER git.pdf中可以查看。\n中文版可以在RHER-中文版查看。\n欢迎 引用 和讨论细节。\n24.07.10. 拖更一年多的torch版RHER上线了：\n代码没有做过多的清洗，花了一个小时做了一下注释。\n但我也没有再验证测试，供大家作为一个参考。\n感谢大家的理解。\n24.04.14. 一段话介绍RHER算法：\n查看比较长的一段话\n经典HER算法在处理物体操作任务的过程中，会遭遇隐藏的“一致非负奖励（INNR）”问题。该问题是由于在探索开始时，机器人无法改变物体坐标（即Achieved-Goal），因而在目标重标记后，所有的扩增样本都是非负奖励，这样的一致非负样本无法给智能体提供有效指导。针对INNR问题，RHER将操作任务分解成多个子任务，从能改变对应Achieved-Goal的子任务开始学习，因此，第一个子任务可以学的非常快（几个Epoch就能学会接近物体）。然后，我们提出一个多目标、多任务网络结构，使得智能体可以同时容纳多个子任务的策略。并且，我们提出自我引导探索策略（SGES），在第一个子任务学会之后，让该策略成为引导策略，在探索第一个阶段时，引导智能体第二个子任务快速接近物体，从而可以快速改变第二个子任务的Achieved-Goal。当第二个子任务的AG可以被智能体改变后，所采集到的样本，就可以通过HER的目标重标记，产生可供策略有效学习的样本，因而第二个子任务也可以快速学会。该方法同样可以拓展到多个物体的序列物操作任务，RHER算法如同接力一样，利用目标重标记学会当前任务，利用SGES的引导让智能体迅速改变下个子任务的AG，直到快速学会完整的任务。RHER算法在数据利用上，通过目标重标记技术，可以做到多个子任务的样本共享，并且由于SGES的引导，避免了INNR问题，因此重标记后的数据可以有效提升策略性能，反过来，好的策略也可以用于后面SGES的引导。在数据采集上，SGES避免了随机探索，保证了交互的有效性，也为数据利用提供了保障。RHER算法由于不涉及动力学模型，不会引入新的偏差，只通过数据采集和数据利用的协同改进，样本效率甚至可以超过当时同期的Model-based算法。当然，RHER算法和MBRL并不冲突，如果精心调整的话，也可以获得更好的样本效率。\n关于目标和结果的讨论\n在HER算法中"
+    },
+    {
+      "name": "openai/gym3",
+      "url": "https://github.com/openai/gym3",
+      "summary": "Vectorized interface for reinforcement learning environments",
+      "stars": 158,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Status: Maintenance (expect bug fixes and minor updates)\ngym3\ngym3 provides a unified interface for reinforcement learning environments that improves upon the gym interface and includes vectorization, which is invaluable for performance. gym3 is just the interface and associated tools, and includes no environments beyond some simple testing environments.\ngym3 is used internally inside OpenAI and is released here primarily for use by OpenAI environments. External users should likely use gym .\nSupported platforms:\nWindows\nmacOS\nLinux\nSupported Pythons:\n>=3.6\nInstallation:\npip install gym3\nOverview\ngym3.Env is similar to combining multiple gym.Env environments into a single environment, with automatic reset when episodes are complete.\nA gym3 random agent looks like this (run pip install --upgrade procgen to get the environment):\nTo visualize what the agent is doing:\nA command line example is included under scripts :\nThe observations and actions can be either arrays, or \"trees\" of arrays, where a tree is a (potentially nested) dictionary with string keys. gym3 includes a handy function, gym3.types.multimap for mapping functions over trees, as well as a number of utilities in gym3.types"
+    },
+    {
+      "name": "ROBOTIS-GIT/cyclo_lab",
+      "url": "https://github.com/ROBOTIS-GIT/cyclo_lab",
+      "summary": "This repository provides tutorials for reinforcement learning and imitation learning using ROBOTIS robots, and supports Sim2Real functionality for deploying the learned policies on real robots.",
+      "stars": 157,
+      "language": "Python",
+      "topics": [
+        "imitation-learning",
+        "isaaclab",
+        "isaacsim",
+        "reinforcement-learning",
+        "robotics",
+        "robotis",
+        "robots",
+        "sim2real"
+      ],
+      "readme_excerpt": "cyclo lab\nOverview\ncyclo lab is a research-oriented repository based on Isaac Lab, designed to enable reinforcement learning (RL) and imitation learning (IL) experiments using Robotis robots in simulation.\nThis project provides simulation environments, configuration tools, and task definitions tailored for Robotis hardware, leveraging NVIDIA Isaac Sim’s powerful GPU-accelerated physics engine and Isaac Lab’s modular RL pipeline.\n[!IMPORTANT]\nRequires Isaac Sim 6.2.0 / Python 3.12 and the pinned Isaac Lab 3.0.0 submodule.\nSee environment setup.\nInstallation (Docker)\nDocker installation provides a consistent environment with all dependencies pre-installed.\nPrerequisites:\nDocker and Docker Compose installed\nNVIDIA Container Toolkit installed\nNVIDIA GPU with appropriate drivers\nSteps:\n1. Clone cyclo lab and initialize its direct submodules:\n2. Build and start the Docker container:\n3. Enter the container:\nDocker Commands:\n./docker/container.sh build - Build the image for the pinned environment\n./docker/container.sh start - Start the container (builds if no image exists)\n./docker/container.sh recreate - Recreate the container from the current image\n./docker/container.sh enter - Enter the"
     }
   ]
 }

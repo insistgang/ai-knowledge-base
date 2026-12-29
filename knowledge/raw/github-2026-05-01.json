@@ -103,6 +103,111 @@
         "python",
         "rag"
       ]
+    },
+    {
+      "name": "CherryHQ/cherry-studio",
+      "url": "https://github.com/CherryHQ/cherry-studio",
+      "summary": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
+      "stars": 54899,
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "agent-workspace",
+        "ai-assistant",
+        "ai-automation",
+        "ai-chat",
+        "ai-workspace",
+        "browser-use",
+        "computer-use",
+        "llm-client",
+        "local-ai",
+        "mcp",
+        "mcp-client",
+        "workflow-automation"
+      ],
+      "readme_excerpt": "<a href=\"\nEnglish Development <a href=\"\n[![][deepwiki-shield]][deepwiki-link]\n[![][twitter-shield]][twitter-link]\n[![][discord-shield]][discord-link]\n[![][telegram-shield]][telegram-link]\n[![][github-release-shield]][github-release-link]\n[![][github-nightly-shield]][github-nightly-link]\n[![][github-contributors-shield]][github-contributors-link]\n[![][license-shield]][license-link]\n[![][commercial-shield]][commercial-link]\n[![][sponsor-shield]][sponsor-link]\n🍒 Cherry Studio\nCherry Studio is an AI workstation for Windows, macOS, and Linux. Chat with multiple models, work with agents, build knowledge bases, create images, and automate everyday tasks in one place.\nDownload Desktop · Getting Started\n📱 Cherry Studio Mobile is now available for iOS and Android! Download · GitHub repository.\n👏 Join Telegram Group｜Discord QQ Group(575014769)\n❤️ Like Cherry Studio? Give it a star 🌟 or Sponsor to support the development!\n🌠 Screenshots\nAgents — work with files, tools, and multi-step tasks.\nConversations — explore ideas with your models and assistants.\nModel providers — configure services, API keys, and models in one place.\nKnowledge bases — organize sources for retrieval and agent workflows.\nI"
+    },
+    {
+      "name": "LibreChat-AI/LibreChat",
+      "url": "https://github.com/LibreChat-AI/LibreChat",
+      "summary": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
+      "stars": 48691,
+      "language": "TypeScript",
+      "topics": [
+        "agentic-ai",
+        "ai",
+        "ai-agents",
+        "anthropic",
+        "artificial-intelligence",
+        "claude",
+        "deepseek",
+        "gemini",
+        "generative-ai",
+        "librechat",
+        "llm",
+        "llm-ui",
+        "mcp",
+        "mcp-client",
+        "multi-agent",
+        "ollama",
+        "openai",
+        "rag",
+        "self-hosted",
+        "skills"
+      ],
+      "readme_excerpt": "<a href=\"\n<a href=\"\nEnglish ·\n中文 ·\nРусский\n<a href=\"\n<img\n<a href=\"\n<img\n<a href=\"\n<img\n<a aria-label=\"Sponsors\" href=\"\n<img\n<a href=\"\n<a href=\"\n<a href=\"\n<img\nalt=\"Translation Progress\">\n🚀 What's New in v0.9.0-rc1\nShared projects: Share a project with people or groups. Members use its instructions and files, and chats stay private until their author shares them.\nSlack (beta): Mention an agent in a channel or message it directly. It answers in the thread, reads files, and asks for approvals in Slack.\nAutomations: Run an agent on a schedule, or when something happens in GitHub or Linear. More integrations are coming soon.\nArtifacts: Agents save pages, documents and diagrams to their own page, with versions, sharing, public links and live data from MCP servers. Artifacts in chats stay as they are.\nSkills: Install skills from GitHub, and let agents suggest improvements that you approve.\nSide chats: Open a second chat beside the one you are in, and quote, ask or dictate from selected text.\nYour own computer (experimental): Run lc-code setup from @librechat/code , and agents can work in a folder on your machine, with the access you choose.\nModels: Claude Opus 5.6 and Sonnet 5.6, GPT-6.3"
+    },
+    {
+      "name": "michaelfeil/infinity",
+      "url": "https://github.com/michaelfeil/infinity",
+      "summary": "Infinity is a high-throughput, low-latency serving engine for text-embeddings, reranking models, clip, clap and colpali",
+      "stars": 3009,
+      "language": "C++",
+      "topics": [
+        "bert-embeddings",
+        "llm",
+        "text-embeddings"
+      ],
+      "readme_excerpt": "Infinity v3 ♾️\nInfinity serves embeddings, reranking, classification, and typed decision models\nthrough a REST API. The native v3 server is written in Rust and uses LibTorch,\nthe C++ interface of PyTorch, for model inference.\nLooking for Python / v2? See the Python server README\nand v2 documentation.\nThe infinity-emb Python package and infinity emb v2 command belong to that server.\nHistory\n2026/10: Native Rust/LibTorch v3 server for embeddings, reranking, classification and typed decisions.\n2025/07: Blackwell support in the Python server.\n2024: Python / v2 gained multi-model and multimodal serving, Python clients, and broader GPU, CPU, ONNX and TensorRT deployment options.\n2023/10: Initial Infinity release.\nSee the Python / v2 README for the full earlier updates.\nRun with Docker\nUse an NVIDIA GPU with compute capability SM80 (Ampere) or newer and NVIDIA\nContainer Toolkit:\nThe image starts infinity v3 directly. All visible CUDA GPUs are used by\ndefault, with a complete model replica on each GPU. Pooling is selected from the\ncheckpoint metadata. Pin a published version or image digest from the\ncontainer registry\nfor reproducible deployments.\nSend an embedding request:\nOpen localhost:"
+    },
+    {
+      "name": "paperclipai/paperclip",
+      "url": "https://github.com/paperclipai/paperclip",
+      "summary": "The open-source app everyone uses to manage agents at work",
+      "stars": 124965,
+      "language": "TypeScript",
+      "topics": [
+        "acpx",
+        "agent-orchestration",
+        "agent-skills",
+        "agentic-ai",
+        "ai-agents",
+        "ai-engineering",
+        "ai-governance",
+        "ai-tools",
+        "autonomous-agents",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "hermes",
+        "llm",
+        "mcp",
+        "multi-agent",
+        "openclaw",
+        "project-management",
+        "workflow-automation"
+      ],
+      "readme_excerpt": "Quickstart &middot;\n<a href=\" &middot;\n<a href=\" &middot;\n<a href=\" &middot;\n<a href=\" &middot;\n<a href=\"\nPaperclip is the app people use to manage AI agents for work.\nOpen-source orchestration for teams of AI agents.\nIf OpenClaw is an employee , Paperclip is the company .\nPaperclip is a Node.js server and React UI that orchestrates a team of AI agents to run a business. Bring your own agents, assign goals, and track work and costs from one dashboard. Choose models and harnesses per agent while keeping your team's tasks, skills, permissions, and history in one place.\nIt looks like a task manager. Under the hood: org charts, budgets, governance, goal alignment, and agent coordination.\nManage business goals, not pull requests.\nStep Example\n01 Define the goal \"Build the #1 AI note-taking app to $1M MRR.\"\n02 Hire the team CEO, CTO, engineers, designers, marketers — any bot, any provider.\n03 Approve and run Review strategy. Set budgets. Hit go. Monitor from the dashboard.\nWorks with\nOpenClaw\nClaude Code\nCodex\nCursor + Cloud\nGemini CLI\nOpenCode\nPi\nHermes + Gateway\nGrok Build\nKimi Code\nGitHub Copilot\nGoogle Antigravity\nIf it can receive a heartbeat, it's hired.\nCustom processes, HTTP endp"
+    },
+    {
+      "name": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "summary": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "stars": 13944,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Run AI agents across multiple desktops from one terminal.\n<a href=\" &nbsp;·&nbsp;\n&nbsp;·&nbsp;\nCLI Reference &nbsp;·&nbsp;\nExamples &nbsp;·&nbsp;\n<a href=\" &nbsp;·&nbsp;\n<a href=\" &nbsp;·&nbsp;\nSecurity\nNOCA is an experimental toolkit for researchers studying secure computer use by AI agents across desktop applications, browsers and terminals. Use it to run a task on an isolated target machine, vary the models used for planning and execution, and inspect tool approvals, recorded actions and outcomes.\nNOCA provides the agent and tools to configure, run, and inspect experiments. NVIDIA OpenShell provides the sandbox the agent runs in, with runtime controls for filesystem and network access. The target machine is separate from the agent sandbox; its controllers act through the target user's session.\nAn example experiment with eight VMs, eight sandboxes and eight tasks running in parallel, scripted from one terminal.\nStart with the quickstart to set up NOCA, run your first task, and inspect its answer and recorded actions. Then choose a task from the repeatable examples.\nResearch focus\nSecurity controls: study how sandbox policies, credential separation and tool approvals constrain ag"
     }
   ]
 }

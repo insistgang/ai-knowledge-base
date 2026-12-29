@@ -1,0 +1,34 @@
+{
+  "id": "github-20261016-nodedb-lab-nodedb",
+  "title": "NodeDB-Lab/nodedb: NodeDB 是面向 AI Agent 的 Rust 多模型数据库引擎，支持图、向量、时序、KV 等模型，可嵌入式离线运",
+  "source": "github-trending",
+  "source_url": "https://github.com/NodeDB-Lab/nodedb",
+  "collected_at": "2026-10-16T00:00:00Z",
+  "summary": "NodeDB 是面向 AI Agent 的 Rust 多模型数据库引擎，支持图、向量、时序、KV 等模型，可嵌入式离线运行并 CRDT 同步到分布式集群。",
+  "analysis": {
+    "tech_highlights": [
+      "单一引擎融合图、向量、数组、时序、KV 等多种数据模型，减少跨系统网络跳转",
+      "边缘到云统一架构：嵌入式（NodeDB-Lite）与分布式集群（NodeDB Origin）之间支持 CRDT 同步",
+      "面向 AI Agent 记忆场景，提供语义、关系、情景与时序记忆的持久化与查询能力",
+      "Rust 实现，强调本地优先、离线可用与嵌入式部署"
+    ],
+    "relevance_score": 7,
+    "reason": "项目定位清晰，多模型与边缘-云同步架构对 AI Agent 记忆层开发有直接参考价值；但 README 摘录中未提供可核实的基准数据或成熟度证据，生态与生产可用性尚不确定，故评为 7 分。",
+    "risks": []
+  },
+  "tags": [
+    "database",
+    "ai-agents",
+    "rust",
+    "vector-database",
+    "graph-database",
+    "crdt",
+    "embedded",
+    "local-first"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

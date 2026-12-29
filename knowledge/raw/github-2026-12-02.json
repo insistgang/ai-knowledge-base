@@ -84,6 +84,70 @@
         "openvino"
       ],
       "readme_excerpt": "[!NOTE]\nThe main branch is under active development and may be unstable. For production use, please pick a stable version from the Releases page.\nDeep Learning Streamer (DL Streamer)\nHardware-accelerated video analytics pipelines — CPU, GPU and NPU, from a single line of code to production-grade edge AI\nGet Started • Run Your Pipeline • Samples • Elements • Documentation • Contributing\nWhat is DL Streamer?\nDL Streamer is an open-source media analytics framework built on GStreamer. It lets you build video and audio intelligence pipelines — from a simple object detection command line to a multi-stream, multi-sensor production deployment, all with minimal code.\nPowered by OpenVINO™ for optimized inference on Intel CPU, GPU, and NPU.\nPipelines are described as simple strings (or Python/C++ code) and executed with full hardware acceleration.\nShips with 30+ ready-to-run samples covering detection, classification, tracking, VLMs, LiDAR and more.\nPart of the Intel Open Edge Platform .\nWhy DL Streamer?\nBenefit Details\nOne-line pipelines Build a working detection pipeline in a single gst-launch-1.0 command\nHardware acceleration Targets CPU, GPU, and NPU on Intel platforms from a single codeb"
+    },
+    {
+      "name": "IDSIA/hhmarl_2D",
+      "url": "https://github.com/IDSIA/hhmarl_2D",
+      "summary": "Heterogeneous Hierarchical Multi Agent Reinforcement Learning for Air Combat",
+      "stars": 166,
+      "language": "Python",
+      "topics": [
+        "air-combat",
+        "heterogeneous-agents",
+        "hierarchical-reinforcement-learning",
+        "multi-agent-reinforcement-learning"
+      ],
+      "readme_excerpt": "HHMARL 2D\nHeterogeneous Hierarchical Multi-Agent Reinforcement Learning for Air Combat Maneuvering, the implementation of the method proposed in this paper.\nNOTE: Check out our NEW and more realistic 3D Hierarchical MARL Air Combat model here. It also features our own implementation of MAPPO and also includes the more recent algorithms MASPO and MARS.\nOverview\nWe use low-level policies for either fight or escape maneuvers. These will be first trained, then employed in the high-level hierarchy as part of environment.\nRequiered Packages\nray[\"rllib\"] == 2.4.0\ntorch >= 2.0.0\nnumpy == 1.24.3\ngymnasium == 0.26.3\ntensorboard == 2.13.0\npycairo == 1.23.0\ncartopy >= 0.21.0\ngeographiclib == 2.0\ntqdm\nTraining\nRun train hetero.py for heterogeneous agents training in low-level mode and train hier.py to train the high-level policy (commander). The low-level policies must be pre-trained and stored in order to start training of the commander policy. At this stage, low-level policy training is configured for 2vs2 and high-level policy training for 3vs3 . The reason for this is the structure of Ray for setting up Centralized Critics. But evaluations can be done in any combat configuration.\nProcedure"
+    },
+    {
+      "name": "caiyuchen-ustc/Alpha-RL",
+      "url": "https://github.com/caiyuchen-ustc/Alpha-RL",
+      "summary": "On Predictability of Reinforcement Learning Dynamics for Large Language Models (ICLR 2026)",
+      "stars": 166,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "On Predictability of Reinforcement Learning Dynamics for Large Language Models (ICLR 2026)\nThis repository corresponds to the paper:\nOn Predictability of Reinforcement Learning Dynamics for Large Language Models\nInstallation\nDownload Model\nYou can access the checkpoint at the following link: Hugging Face - caiyuchen\nModel Evaluation\nSingular Value Decomposition\nObtain a Rank-k Model\nt-SNE Visualization of Training Trajectories\nPLS (Partial Least Squares) Trajectory Fitting\nAlphaRL Predict\nThis repository provides an evaluation framework inspired by LIMO , which can be found here.\nIf you find this project interesting, feel free to ⭐ star the repository or open an issue for discussion!\nIf you use this code in your research, please cite:"
+    },
+    {
+      "name": "yxc20089/OpenRA-RL",
+      "url": "https://github.com/yxc20089/OpenRA-RL",
+      "summary": "Open Framework for AI Agents to play Red Alert through Reinforcement Learning",
+      "stars": 165,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "<a href=\"\nPlay with AI agents. LLMs, scripted bots, or RL — your agent commands armies in the classic RTS through a Python API.\n<a href=\" &bull;\n<a href=\" &bull;\n<a href=\" &bull;\n<a href=\" &bull;\n<a href=\"\nQuick Start\nOn first run, an interactive wizard helps you configure your LLM provider (OpenRouter, Ollama, or LM Studio). The CLI pulls the game server Docker image and starts everything automatically.\nSkip the wizard\nPrerequisites\nDocker — the game server runs in a container\nPython 3.10+\nAn LLM endpoint (cloud API key or local model server)\nCLI Reference\nMCP Server (OpenClaw / Claude Desktop)\nOpenRA-RL exposes all 48 game tools as a standard MCP server:\nAdd to your MCP client config (e.g. /.openclaw/openclaw.json ):\nThen chat: \"Start a game of Red Alert on easy difficulty, build a base, and defeat the enemy.\"\nArchitecture\nComponent Language Role\nOpenRA-RL Python Environment wrapper, agents, HTTP/WebSocket API\nOpenRA (submodule) C# Modified game engine with embedded gRPC server\nOpenEnv (pip dep) Python Standardized Gymnasium-style environment interface\nData flow: Agent FastAPI (port 8000) gRPC bridge (port 9999) OpenRA game engine\nThe game runs at 25 ticks/sec independent of agen"
+    },
+    {
+      "name": "SatCom-TELMA/MA-DRL_Routing_Simulator",
+      "url": "https://github.com/SatCom-TELMA/MA-DRL_Routing_Simulator",
+      "summary": "Multi-Agent Deep Reinforcement Learning (MA-DRL) Routing Simulator for satellite networks",
+      "stars": 163,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "machine-learning",
+        "reinforcement-learning",
+        "satellite",
+        "space",
+        "space-communications"
+      ],
+      "readme_excerpt": "Multi-Agent Deep Reinforcement Learning (MA-DRL) Routing Simulator for satellite networks\nContained in this repository is the code used for simulating data transmissions through satellite constellations and evaluating the latency results through post-processing of the data generated in the simulations.\nMA-DRL routing demonstration in a moving Kepler constellation from Malaga, Spain to Los Angeles, USA\nClick the gif above to see the full demo video.\nThe simulations are built using the event based discrete time simulation framework Simpy.\nRequirements\nIn order to run the simulators and the post-processing script, certain non-standard python libraries are required. For a full list of the necessary libraries, see \"requirements.txt\".\nInstallation\nTo set up the environment and install all required packages, follow these steps:\n1. Clone the repository (Last 20 commits, since .git directory is big) :\n2. Create a virtual environment (optional but recommended):\n3. Install the required packages :\nMake sure you have Python 3.9 installed. It is recommended to use version 3.9.12.\nDescription\nThe simulator simulates individual data blocks propagating through a satellite constellation from a sourc"
+    },
+    {
+      "name": "Kim-Hammar/csle",
+      "url": "https://github.com/Kim-Hammar/csle",
+      "summary": "A research platform to develop automated security policies using quantitative methods, e.g., optimal control, computational game theory, reinforcement learning, optimization, evolutionary methods, and causal inference.",
+      "stars": 163,
+      "language": "Python",
+      "topics": [
+        "cybersecurity",
+        "deep-learning",
+        "game-theory",
+        "markov-decision-processes",
+        "markov-games",
+        "reinforcement-learning",
+        "self-learning"
+      ],
+      "readme_excerpt": "<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\nThe Cyber Security Learning Environment (CSLE)\nCSLE is a platform for evaluating and developing reinforcement learning agents for control problems in cybersecurity.\nIt can be considered as a cyber range specifically designed for reinforcement learning agents. Everything from network\nemulation, to simulation and implementation of network commands have been co-designed to provide an environment where it\nis possible to train and evaluate reinforcement learning agents on practical problems in cybersecurity. The platform\ncan also be used to combine reinforcement learning with other quantitative methods, e.g., dynamic programming,\ncomputational game theory, evolutionary methods, causal inference, and general optimization.\nCitation\nTo cite this software package, please use the following BibTeX entry:\nMain Features\n🖥️ Emulation System\nCSLE includes a system for emulating large scale IT infrastructures, cyber attacks, and client populations. It is based\non Linux containers and can be used to collect traces and to evaluate security policies.\nNote\nThe emulation system is mainly designed to run on a distributed system, e.g., a compute cluster."
     }
   ]
 }

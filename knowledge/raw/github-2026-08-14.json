@@ -101,6 +101,101 @@
         "vercel",
         "vercel-ai-sdk"
       ]
+    },
+    {
+      "name": "vercel-labs/ai-sdk-computer-use",
+      "url": "https://github.com/vercel-labs/ai-sdk-computer-use",
+      "summary": "Computer-using agent built with Next.js and the AI SDK by Vercel.",
+      "stars": 226,
+      "language": "TypeScript",
+      "topics": [],
+      "readme_excerpt": "<a href=\"\nAI SDK Computer Use Demo\nAn open-source AI chatbot demonstrating computer use capabilities with Anthropic Claude Sonnet 4.5, Vercel Sandboxes, and the AI SDK by Vercel.\nFeatures ·\nHow It Works ·\nDeploy Your Own ·\nRunning Locally\nFeatures\nStreaming text responses powered by the AI SDK.\nAnthropic Claude Sonnet 4.5 with computer use and bash tool capabilities.\nRemote desktop environment running in a Vercel Sandbox with Chrome, a window manager, and VNC streaming.\nshadcn/ui components for a modern, responsive UI powered by Tailwind CSS.\nBuilt with the latest Next.js App Router.\nHow It Works\nThe app spins up a Vercel Sandbox from a pre-built snapshot that includes:\nXvnc — a virtual X11 display server\nopenbox — a lightweight window manager\nnoVNC + websockify — streams the desktop to the browser via WebSocket\nGoogle Chrome — auto-launched so the AI agent has a browser ready\nxdotool + ImageMagick — for mouse/keyboard control and screenshots\nWhen a user sends a message, Claude uses the computer tool (screenshot, click, type, scroll) and the bash tool (run shell commands) to interact with the sandbox desktop. The noVNC stream is displayed in a resizable iframe alongside the chat.\nA"
+    },
+    {
+      "name": "guaardvark/guaardvark",
+      "url": "https://github.com/guaardvark/guaardvark",
+      "summary": "Self-hosted AI studio on your own GPU: chat with your files (RAG), screen and browser agents, coding swarms, LoRA training, an MCP server for Claude Code and Cursor, and local video, image, music and voice generation. No telemetry.",
+      "stars": 440,
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "claude-code-plugin",
+        "comfyui",
+        "computer-use",
+        "image-generation",
+        "local-ai",
+        "local-first",
+        "lora-training",
+        "mcp",
+        "mcp-server",
+        "multi-agent",
+        "music-generation",
+        "ollama",
+        "rag",
+        "self-hosted",
+        "text-to-speech",
+        "text-to-video",
+        "video-generation",
+        "voice-cloning"
+      ],
+      "readme_excerpt": "Guaardvark\nThe self-hosted AI studio. Make video, pictures, songs and voices, chat with your own files, and put agents to work on a real desktop, all on the graphics card you already own. The Android app runs it from your phone.\nInstall · What fits your card · What it does · Android · Help build it · Full guide · 中文\nOn your phone right now? Join the Discord and type a picture idea in #imagine . Guaardvark draws it.\nQuick start\nOn Linux with an NVIDIA card, paste this in a terminal:\nWhen it finishes, open The installer fetches a chat model that suits your machine, so you can start typing straight away. For pictures and video, pick a model and press Install; it downloads once and stays on your disk.\nA brand-new Ubuntu needs sudo apt install -y curl git before that line. If you'd like to read the script first, it's install.sh in this repository.\nOn something else? There are steps for Windows 11, Docker, Macs with Apple Silicon and AMD Radeon.\nWill it run on my machine?\nYour machine What you get\n16 GB NVIDIA The whole studio on one card: pictures, video, songs, voices, LoRA training, Film Crew, chat and agents\n8 to 12 GB NVIDIA Chat with your files, screen agents, SDXL pictures, upscal"
+    },
+    {
+      "name": "SearchSavior/OpenArc",
+      "url": "https://github.com/SearchSavior/OpenArc",
+      "summary": "Inference engine for Intel devices. Serve LLMs, VLMs, Whisper, Kokoro-TTS, Embedding and Rerank models over OpenAI endpoints.",
+      "stars": 556,
+      "language": "Python",
+      "topics": [
+        "agentic-ai",
+        "fastapi",
+        "inference-engine",
+        "openvino-genai",
+        "openvino-toolkit",
+        "optimum-intel",
+        "transformers"
+      ],
+      "readme_excerpt": "[!NOTE]\nOpenArc is under active development.\n[!NOTE]\nOpenArc currently requires nightly wheels to run the latest models.\nuv pip install --pre -U openvino-genai --extra-index-url\nOpenArc is an inference engine for Intel devices.\nServe LLMs, VLMs, Whisper, Kokoro-TTS, Qwen-TTS, Qwen-ASR, embedding, reranker, and image generation models over OpenAI-compatible endpoints, powered by OpenVINO on your device. Local, private, open source AI. OpenArc enables you to host speech to text, text to speech and an LLM on the same server, at the same time.\nOpenArc is a community-driven effort to make acceleration from OpenVINO easier to access, deploy and leverage for our usecases.\nIf you are interested in using Intel devices for AI and machine learning, feel free to stop by our Discord, where we are tracking almost the whole stack, including development of llama.cpp SYCL backend.\nThanks to everyone on Discord for their continued support!\n[!NOTE]\nDocumentation lives here\nQuickstart\nLinux\nWindows\nDocker\nFeatures\nFully async multi-engine, multi-task architecture\nModel concurrency: load and infer multiple models at once\nSpeculative decoding support for LLMs #57 by @meatposes\nSpeculative decoding suppo"
+    },
+    {
+      "name": "kortix-ai/CompanyOS",
+      "url": "https://github.com/kortix-ai/CompanyOS",
+      "summary": "Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep their skills, memory and connectors in one git repo you own. Any model, in our cloud or yours.",
+      "stars": 20985,
+      "language": "TypeScript",
+      "topics": [
+        "agent-orchestration",
+        "agent-platform",
+        "agentic-ai",
+        "ai",
+        "ai-agents",
+        "ai-assistant",
+        "ai-workspace",
+        "claude-cowork-alternative",
+        "company-as-code",
+        "company-operating-system",
+        "company-os",
+        "companyos",
+        "enterprise-ai",
+        "llm",
+        "mcp",
+        "multi-agent",
+        "open-source",
+        "open-source-alternative",
+        "self-hosted",
+        "self-hosted-ai"
+      ],
+      "readme_excerpt": "Kortix CompanyOS\nThe open-source CompanyOS: the operating system for the AI-native company.\nOpen Source &nbsp;·&nbsp; Extensible &nbsp;·&nbsp; Multiplayer &nbsp;·&nbsp; Sovereign\nWebsite · Guide · Manifesto\nConnect your data and orchestrate agents across your team. Share agent skills, company memory and\nconnectors in one place.\nBuild custom agents on pi and ship them from your workspace's Git repo. Schedules, webhooks, your tools' events\nand your team's messages start them. My Kortix routes the work, and swarms of agents run it in\nparallel, each on its own cloud computer with state that persists.\nAgents connect to 3,000+ apps, build and host the apps your company needs, and land every change\nthrough a review your team approves. Open source, any model (BYOK), managed in our cloud or\nself-hosted on your infra.\nA new kind of system\nAn agent today is one chat session on one machine. It waits for a person to type. It blocks while a\nlong job runs. Every task it takes on shares one context. It stops when the laptop sleeps. A person\ncan follow only a few such sessions at once, so human attention runs out long before the model does.\nKortix CompanyOS takes the session out of the person's han"
+    },
+    {
+      "name": "langchain-ai/langgraph-cua-py",
+      "url": "https://github.com/langchain-ai/langgraph-cua-py",
+      "summary": "An implementation of a computer use agent (CUA) using LangGraph",
+      "stars": 219,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "🤖 LangGraph Computer Use Agent (CUA)\n[!TIP]\nLooking for the TypeScript version? Check out the repo here.\nA Python library for creating computer use agent (CUA) systems using LangGraph. A CUA is a type of agent which has the ability to interact with a computer to preform tasks.\nShort demo video:\n[!TIP]\nThis demo used the following prompt:\nI want to contribute to the LangGraph.js project. Please find the GitHub repository, and inspect the read me,\nalong with some of the issues and open pull requests. Then, report back with a plan of action to contribute.\nThis library is built on top of LangGraph, a powerful framework for building agent applications, and comes with out-of-box support for streaming, short-term and long-term memory and human-in-the-loop.\nInstallation\nQuickstart\nThis project by default uses Scrapybara for accessing a virtual machine to run the agent. To use LangGraph CUA, you'll need both OpenAI and Scrapybara API keys.\nThen, create the graph by importing the create cua function from the langgraph cua module.\nThe above example will invoke the graph, passing in a request for it to do some research into LangGraph.js from the standpoint of a new contributor. The code will l"
     }
   ]
 }

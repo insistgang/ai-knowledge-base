@@ -1,0 +1,31 @@
+{
+  "id": "github-20261005-lecar-lab-bfm-zero",
+  "title": "LeCAR-Lab/BFM-Zero: BFM-Zero 是面向人形机器人控制的可提示行为基础模型，基于无监督强化学习，提供预训练权重、仿真到现实部署及训练管线",
+  "source": "github-trending",
+  "source_url": "https://github.com/LeCAR-Lab/BFM-Zero",
+  "collected_at": "2026-10-05T00:00:00Z",
+  "summary": "BFM-Zero 是面向人形机器人控制的可提示行为基础模型，基于无监督强化学习，提供预训练权重、仿真到现实部署及训练管线。",
+  "analysis": {
+    "tech_highlights": [
+      "无监督强化学习训练可提示的行为基础模型，用于人形机器人控制",
+      "提供预训练检查点及 sim-to-sim / sim-to-real 部署分支",
+      "支持 Isaac Sim 与 MuJoCo 仿真训练，含 MJLab 分布式训练与遥操作实现",
+      "开源最小推理代码、教程及完整训练评估管线"
+    ],
+    "relevance_score": 8,
+    "reason": "项目面向人形机器人控制与 sim2real，提供预训练模型、部署代码和训练管线，对具身智能与强化学习研究有直接帮助；但最小训练代码（RTX 4090 支持）尚未发布，且依赖 Isaac Sim 等较重环境。",
+    "risks": []
+  },
+  "tags": [
+    "humanoid",
+    "reinforcement-learning",
+    "sim2real",
+    "unsupervised-learning",
+    "behavior-foundation-model"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

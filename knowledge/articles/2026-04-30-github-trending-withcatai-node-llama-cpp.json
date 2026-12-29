@@ -1,0 +1,31 @@
+{
+  "id": "github-20260430-withcatai-node-llama-cpp",
+  "title": "withcatai/node-llama-cpp: node-llama-cpp 是 llama.cpp 的 Node.js 绑定，支持本地运行 LLM、GPU 加速、JS",
+  "source": "github-trending",
+  "source_url": "https://github.com/withcatai/node-llama-cpp",
+  "collected_at": "2026-04-30T00:00:00Z",
+  "summary": "node-llama-cpp 是 llama.cpp 的 Node.js 绑定，支持本地运行 LLM、GPU 加速、JSON Schema 约束输出与函数调用。",
+  "analysis": {
+    "tech_highlights": [
+      "提供预编译二进制，并支持用 cmake 从源码回退构建",
+      "支持 Metal、CUDA、Vulkan 等 GPU 加速",
+      "可在生成层面强制模型输出符合 JSON Schema",
+      "支持函数调用、嵌入与重排序",
+      "完整 TypeScript 支持与 CLI 工具"
+    ],
+    "relevance_score": 8,
+    "reason": "为 Node.js 开发者提供本地 LLM 推理、结构化输出与 GPU 加速的完整方案，工程实用性强；但属于 llama.cpp 的绑定封装，并非底层技术突破。",
+    "risks": []
+  },
+  "tags": [
+    "llama.cpp",
+    "nodejs",
+    "local-llm",
+    "json-schema",
+    "gpu-inference"
+  ],
+  "audience": [
+    "developer"
+  ],
+  "status": "reviewed"
+}

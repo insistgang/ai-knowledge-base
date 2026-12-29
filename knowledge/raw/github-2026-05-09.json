@@ -95,6 +95,88 @@
         "deep-learning",
         "graph-neural-networks"
       ]
+    },
+    {
+      "name": "VinF/deer",
+      "url": "https://github.com/VinF/deer",
+      "summary": "DEEp Reinforcement learning framework",
+      "stars": 489,
+      "language": "Python",
+      "topics": [
+        "deep-reinforcement-learning",
+        "policy-gradient",
+        "q-learning"
+      ],
+      "readme_excerpt": ".. - - mode: rst - -\nPython27 Python36 PyPi License\n.. Python27:\n.. Python36:\n.. PyPi image::\n.. PyPi:\n.. License:\nDeeR\n====\nDeeR is a python library for Deep Reinforcement. It is build with modularity in mind so that it can easily be adapted to any need. It provides many possibilities out of the box such as Double Q-learning, prioritized Experience Replay, Deep deterministic policy gradient (DDPG), Combined Reinforcement via Abstract Representations (CRAR). Many different environment examples are also provided (some of them using OpenAI gym).\nDependencies\n============\nThis framework is tested to work under Python 3.6.\nThe required dependencies are NumPy >= 1.10, joblib >= 0.9. You also need Keras>=2.6.\nFor running the examples, Matplotlib >= 1.1.1 is required.\nFor running the atari games environment, you need to install ALE >= 0.4.\nFull Documentation\n==================\nThe documentation is available at :"
+    },
+    {
+      "name": "kubeflow/mpi-operator",
+      "url": "https://github.com/kubeflow/mpi-operator",
+      "summary": "Kubernetes Operator for MPI-based applications (distributed training, HPC, etc.)",
+      "stars": 543,
+      "language": "Go",
+      "topics": [
+        "apache-mxnet",
+        "distributed-computing",
+        "horovod",
+        "kubeflow",
+        "kubernetes",
+        "mpi",
+        "pytorch",
+        "tensorflow"
+      ],
+      "readme_excerpt": "MPI Operator\nThe MPI Operator makes it easy to run allreduce-style distributed training on Kubernetes. Please check out this blog post for an introduction to MPI Operator and its industry adoption.\nInstallation\nYou can deploy the operator with default settings by running the following commands:\nLatest Development Version\nRelease Version\nAlternatively, follow the getting started guide to deploy Kubeflow.\nAn alpha version of MPI support was introduced with Kubeflow 0.2.0. You must be using a version of Kubeflow newer than 0.2.0.\nYou can check whether the MPI Job custom resource is installed via:\nThe output should include mpijobs.kubeflow.org like the following:\nIf it is not included, you can add it as follows using kustomize:\nNote that since Kubernetes v1.14, kustomize became a subcommand in kubectl .\nSince Kubernetes v1.21, you can also use:\nCreating an MPI Job\nYou can create an MPI job by defining an MPIJob config file. See TensorFlow benchmark example config file for launching a multi-node TensorFlow benchmark training job. You may change the config file based on your requirements.\nDeploy the MPIJob resource to start training:\nMonitoring an MPI Job\nOnce the MPIJob resource is crea"
+    },
+    {
+      "name": "luohongk/SuperVINS",
+      "url": "https://github.com/luohongk/SuperVINS",
+      "summary": "📖[IEEE Sensors Journal (JSEN) ] SuperVINS: A Real-Time Visual-Inertial SLAM Framework for Challenging Imaging Conditions (integrated deep learning features)",
+      "stars": 476,
+      "language": "C++",
+      "topics": [
+        "deeplearning",
+        "robotics",
+        "slam"
+      ],
+      "readme_excerpt": "SuperVINS: A Real-Time Visual-Inertial SLAM Framework for Challenging Imaging Conditions\n, , , ,\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n📢 News\n2026.05 : Released SuperVINS 2.0 — Fixed memory leak bugs, added LightGlue-based loop closure verification (SuperPoint+LightGlue PnP), dense loop-corrected trajectory output (TUM format), and enhanced RViz visualization.\n2025.03 : Published in IEEE Sensors Journal .\n2025.03.07 : Released SuperVINS 1.0 with SuperPoint+LightGlue front-end.\n2024.10.06 : Released base code.\n2024.08.07 : Added demo.\n2024.07.31 : Published preprint. arXiv\n🎬 Demo\nFull demo video: resources/video.mp4\n🔍 Overview\nSuperVINS is a real-time Visual-Inertial SLAM system built upon VINS-Fusion, replacing traditional handcrafted features with deep-learning-based feature extraction and matching throughout the entire pipeline:\nModule VINS-Fusion (Original) SuperVINS\nFeature Extraction Shi-Tomasi corners SuperPoint (learned keypoints + descriptors)\nFeature Matching Optical flow (KLT) LightGlue (learned matcher via ONNX Runtime GPU)\nLoop Detection DBoW2 + BRIEF DBoW3 + SuperPoint descriptors\nLoop Verification BRIEF descriptor matching Sup"
+    },
+    {
+      "name": "awslabs/awsome-distributed-ai",
+      "url": "https://github.com/awslabs/awsome-distributed-ai",
+      "summary": "Best practices, reference architectures, and examples for distributed AI training and inference on AWS.",
+      "stars": 508,
+      "language": "Shell",
+      "topics": [
+        "aws",
+        "distributed-inference",
+        "distributed-training",
+        "efa",
+        "eks",
+        "generative-ai",
+        "gpu",
+        "hyperpod",
+        "kubernetes",
+        "parallelcluster",
+        "physical-ai",
+        "slurm"
+      ],
+      "readme_excerpt": "Distributed AI on AWS: Reference Architectures & Examples\nThis repository contains reference architectures and examples for distributed AI training and inference on Amazon SageMaker HyperPod, AWS ParallelCluster, AWS Parallel Computing Service (AWS PCS), and Amazon Elastic Kubernetes Service (Amazon EKS). The examples cover different model families and sizes, training frameworks and parallel optimizations (PyTorch DDP/FSDP, Megatron-LM, NeMo), and serving engines (vLLM, SGLang, NVIDIA Dynamo).\nThe major components of this repository are:\nWorkshops\nYou can follow the workshops below to train models on AWS. Each walks through several examples and shares practical guidance on operating a cluster for LLM training.\nName Comments\nAI on SageMaker HyperPod Deploying, operating, and monitoring SageMaker HyperPod clusters\nAWS ParallelCluster The same journey on AWS ParallelCluster\nAWS Parallel Computing Service The same journey on AWS Parallel Computing Service\nBlog\nPosts about distributed AI on AWS are published at . The Hugo source lives on the content branch.\nBlog content is editorially curated by AWS authors. Code samples in this repo ( architectures/ , examples/ , etc.) accept external"
+    },
+    {
+      "name": "grobidOrg/delft",
+      "url": "https://github.com/grobidOrg/delft",
+      "summary": "a Deep Learning Framework for Text https://delft.readthedocs.io/",
+      "stars": 419,
+      "language": "Python",
+      "topics": [
+        "deep-learning",
+        "keras",
+        "ner",
+        "nlp",
+        "sequence-labeling",
+        "text-classification"
+      ],
+      "readme_excerpt": "DeLFT\nDeLFT ( De ep L earning F ramework for T ext) is a Keras and TensorFlow framework for text processing, focusing on sequence labeling (e.g. named entity tagging, information extraction) and text classification (e.g. comment classification). This library re-implements standard state-of-the-art Deep Learning architectures relevant to text processing tasks.\nDeLFT has three main purposes:\n1. Covering text and rich texts : most of the existing Deep Learning works in NLP only consider simple texts as input. In addition to simple texts, we also target rich text where tokens are associated to layout information (font. style, etc.), positions in structured documents, and possibly other lexical or symbolic contextual information. Text is usually coming from large documents like PDF or HTML, and not just from segments like sentences or paragraphs, and contextual features appear very useful. Rich text is the most common textual content used by humans to communicate and work.\n2. Reproducibility and benchmarking : by implementing several references/state-of-the-art models for both sequence labeling and text classification tasks, we want to offer the capacity to easily validate reported resu"
     }
   ]
 }

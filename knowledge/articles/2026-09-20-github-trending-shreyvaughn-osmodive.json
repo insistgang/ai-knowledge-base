@@ -1,0 +1,32 @@
+{
+  "id": "github-20260920-shreyvaughn-osmodive",
+  "title": "shreyvaughn/osmodive: OsmoDive 是 macOS 上的开源语音控制计算机使用代理，通过语音指令让 AI 点击、输入和滚动，支持 Clau",
+  "source": "github-trending",
+  "source_url": "https://github.com/shreyvaughn/osmodive",
+  "collected_at": "2026-09-20T00:00:00Z",
+  "summary": "OsmoDive 是 macOS 上的开源语音控制计算机使用代理，通过语音指令让 AI 点击、输入和滚动，支持 Claude/ChatGPT 订阅、本地模型或 API 密钥。",
+  "analysis": {
+    "tech_highlights": [
+      "基于 macOS Accessibility API 读取按钮、字段和行名称，仅在必要时请求截图，减少视觉模型调用",
+      "支持多种 AI 后端：Claude 计划、ChatGPT 计划、Ollama/LM Studio 本地模型或 API 密钥",
+      "简单命令无需调用 AI 即可执行，语音默认在本地处理",
+      "Swift/SwiftUI 原生 macOS 应用，提供按住右 Option 键或免提两种交互方式"
+    ],
+    "relevance_score": 7,
+    "reason": "作为 OpenAI Skydive 的开源替代品，提供了可复用的桌面代理架构思路（Accessibility 优先、按需视觉、多模型后端），对开发桌面自动化代理有直接参考价值；但项目处于早期版本，且 README 自述可能出错，成熟度有限。",
+    "risks": []
+  },
+  "tags": [
+    "macos",
+    "computer-use-agent",
+    "voice-control",
+    "swift",
+    "desktop-automation",
+    "accessibility"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

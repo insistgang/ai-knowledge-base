@@ -1,0 +1,32 @@
+{
+  "id": "github-20261008-mozilla-ai-any-agent",
+  "title": "mozilla-ai/any-agent: Mozilla AI 推出的统一接口库，用同一套 API 运行和评估 Agno、LangChain、LlamaIndex",
+  "source": "github-trending",
+  "source_url": "https://github.com/mozilla-ai/any-agent",
+  "collected_at": "2026-10-08T00:00:00Z",
+  "summary": "Mozilla AI 推出的统一接口库，用同一套 API 运行和评估 Agno、LangChain、LlamaIndex、OpenAI Agents SDK 等多种 agent 框架，目前处于软弃用状态。",
+  "analysis": {
+    "tech_highlights": [
+      "统一抽象层：用同一套 API 对接 Agno、Google ADK、LangChain、LlamaIndex、OpenAI Agents SDK、smolagents 等框架",
+      "内置 agent 评估能力，便于跨框架横向对比",
+      "支持 MCP 与 A2A 协议相关主题",
+      "核心思路已提炼为更精简的 mozilla-ai-tinyagent 包"
+    ],
+    "relevance_score": 6,
+    "reason": "跨框架统一接口与评估能力对 agent 开发有实用价值，但项目已进入软弃用阶段、不再规划新功能，官方推荐新项目改用 tinyagent，因此长期价值受限，适合需要多框架对比评估的场景。",
+    "risks": []
+  },
+  "tags": [
+    "agents",
+    "agent-evaluation",
+    "multi-framework",
+    "mcp",
+    "a2a",
+    "python"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

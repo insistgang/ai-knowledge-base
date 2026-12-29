@@ -1,0 +1,32 @@
+{
+  "id": "github-20261109-liberai-nspm",
+  "title": "LiberAI/NSpM: NSpM 将知识图谱问答建模为机器翻译任务，用 seq2seq/LSTM 把自然语言问题翻译成 SPARQL 查询，包含",
+  "source": "github-trending",
+  "source_url": "https://github.com/LiberAI/NSpM",
+  "collected_at": "2026-11-09T00:00:00Z",
+  "summary": "NSpM 将知识图谱问答建模为机器翻译任务，用 seq2seq/LSTM 把自然语言问题翻译成 SPARQL 查询，包含数据生成、训练与推理模块。",
+  "analysis": {
+    "tech_highlights": [
+      "以神经机器翻译（seq2seq/LSTM）方式实现自然语言到 SPARQL 的转换",
+      "提供 Generator、Learner、Interpreter 三段式流程，覆盖数据生成、模型训练与查询预测",
+      "面向 QALD 等 KBQA 基准，支持基于模板的合成训练数据生成",
+      "提供预生成数据与模型检查点（约 1.1 GB）以便复现"
+    ],
+    "relevance_score": 6,
+    "reason": "项目思路清晰、流程完整，对 KBQA/SPARQL 生成方向有参考价值；但属于较早的神经翻译式方案，依赖模板数据，且 README 显示论文代码需切换到旧 tag/branch，维护活跃度与通用性有限，短期直接复用价值中等。",
+    "risks": []
+  },
+  "tags": [
+    "kbqa",
+    "sparql",
+    "seq2seq",
+    "knowledge-graph",
+    "neural-machine-translation",
+    "python"
+  ],
+  "audience": [
+    "researcher",
+    "developer"
+  ],
+  "status": "draft"
+}

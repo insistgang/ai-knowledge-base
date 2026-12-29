@@ -1,0 +1,33 @@
+{
+  "id": "github-20260429-pyckamil-skyfall",
+  "title": "PycKamil/skyfall: Skyfall 是 macOS 本地优先的计算机使用代理，基于 Gemma 与 Apple Core AI，在 Appl",
+  "source": "github-trending",
+  "source_url": "https://github.com/PycKamil/skyfall",
+  "collected_at": "2026-04-29T00:00:00Z",
+  "summary": "Skyfall 是 macOS 本地优先的计算机使用代理，基于 Gemma 与 Apple Core AI，在 Apple Neural Engine 上理解屏幕并提议操作，数据不上云。",
+  "analysis": {
+    "tech_highlights": [
+      "本地推理：通过 LiteRT-LM 与 Gemma 4 E2B 在 Apple Neural Engine 上完成规划与屏幕理解",
+      "隐私优先：屏幕帧、提示词、转录与日志均保留在本机",
+      "人机确认：执行前展示拟议操作，支持语音或文本输入",
+      "语音栈：Parakeet TDT + Silero VAD 或 Apple SpeechAnalyzer",
+      "视觉定位补充无障碍树无法暴露的控件"
+    ],
+    "relevance_score": 6,
+    "reason": "本地优先的桌面代理方向有价值，但项目处于 alpha，依赖 nightly 版 LiteRT-LM 与 macOS 27+，需下载 3.2GB 模型，且会真实点击输入，短期稳定性和适用范围有限。",
+    "risks": []
+  },
+  "tags": [
+    "macos",
+    "local-ai",
+    "computer-use",
+    "apple-silicon",
+    "desktop-automation",
+    "swift"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

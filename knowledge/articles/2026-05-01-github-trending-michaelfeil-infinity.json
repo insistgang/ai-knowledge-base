@@ -1,0 +1,35 @@
+{
+  "id": "github-20260501-michaelfeil-infinity",
+  "title": "michaelfeil/infinity: Infinity 是面向文本嵌入、重排序、CLIP/CLAP/ColPali 等模型的高吞吐低延迟推理服务引擎，v3 原",
+  "source": "github-trending",
+  "source_url": "https://github.com/michaelfeil/infinity",
+  "collected_at": "2026-05-01T00:00:00Z",
+  "summary": "Infinity 是面向文本嵌入、重排序、CLIP/CLAP/ColPali 等模型的高吞吐低延迟推理服务引擎，v3 原生服务用 Rust 编写并基于 LibTorch 推理，提供 REST API。",
+  "analysis": {
+    "tech_highlights": [
+      "v3 原生服务采用 Rust + LibTorch（PyTorch C++ 接口）实现推理",
+      "统一支持 embeddings、reranking、classification 与 typed decision 模型",
+      "支持多模态模型（CLIP、CLAP、ColPali）",
+      "Docker 部署，默认使用全部可见 CUDA GPU 并在每卡部署完整模型副本",
+      "历史版本提供多模型、ONNX/TensorRT、CPU/GPU 多种部署选项"
+    ],
+    "relevance_score": 8,
+    "reason": "面向嵌入与重排序模型的高性能推理服务，Rust/LibTorch 实现与多模态支持对构建 RAG 和检索类应用有直接帮助；但项目定位为特定模型族的服务引擎，影响范围不及通用推理框架。",
+    "risks": []
+  },
+  "tags": [
+    "embeddings",
+    "reranking",
+    "inference-server",
+    "rust",
+    "libtorch",
+    "multimodal",
+    "rag"
+  ],
+  "audience": [
+    "developer",
+    "ml-engineer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

@@ -1,0 +1,160 @@
+{
+  "source": "github",
+  "collected_at": "2026-11-18T00:00:00Z",
+  "items": [
+    {
+      "name": "nubskr/satoriDB",
+      "url": "https://github.com/nubskr/satoriDB",
+      "summary": "High performance embedded vector database",
+      "stars": 246,
+      "language": "Rust",
+      "topics": [
+        "ai",
+        "database",
+        "document-retrieval",
+        "embeddings",
+        "fuzzy-search",
+        "llm",
+        "nearest-neighbor-search",
+        "rag",
+        "rust",
+        "vector-database",
+        "vector-search",
+        "vectors"
+      ],
+      "readme_excerpt": "<img src=\"\nalt=\"octopii\"\nwidth=\"8%\">\nSatoriDB: Billion scale embedded vector database\nSatoriDB is an embedded vector database built for bigger than memory workloads for ANN search and handles billion scale datasets with 95%+ recall and predictable latencies.\nArchitecture\nSatoriDB is a two-tier search system: a small \"hot\" index in RAM routes queries to \"cold\" vector data on disk. This lets us handle billion-scale datasets without holding everything in memory.\nRouting (Hot Tier)\nQuantized HNSW index over bucket centroids. Centroids are scalar-quantized (f32 → u8) so the whole routing index fits in RAM even at 500k+ buckets. When a query comes in, HNSW finds the top-K most relevant buckets in O(log N). We only search those, not the entire dataset.\nScanning (Cold Tier)\nCPU-pinned Glommio workers scan selected buckets in parallel. Shared-nothing: each worker has its own io uring ring, LRU cache, and pre-allocated heap. No cross-core synchronization on the query path. SIMD everywhere: L2 distance, dot products, quantization, k-means assignments all have AVX2/AVX-512 paths. Cache misses stream from disk without blocking.\nClustering & Rebalancing\nVectors are grouped into buckets (clusters"
+    },
+    {
+      "name": "Bolin97/GongBU",
+      "url": "https://github.com/Bolin97/GongBU",
+      "summary": "Paper accepted by CIKM 2024. Codes of GongBU, a LLM fine-tuning platform for domain-specific adaptation.",
+      "stars": 1224,
+      "language": "Svelte",
+      "topics": [],
+      "readme_excerpt": "天功/GongBU\n🚀 GongBU is a comprehensive, all-in-one, no-code, local finetuning platform for large language models. Once deployed, there is no need to write any code to finetune a model, and the platform can be used by anyone with a web browser. The platform is built on top of the Transformers, Peft, etc. and is designed to be easy to use for non-technical users.\n📈 You can easily finetune, evaluate, and deploy models with the platform.\n📦 Currently, by default, the platform should be started with docker-compose in a linux system with nvidia-docker. However, by installing the required dependencies, with correct configurations, the platform can be run natively.\n📦 Recommended Way of Installation\nThe recommended installation is to use the docker-compose file provided in the repository on a linux system with nvidia-docker. This is the easiest way to install the platform.\nIt's simple, clone the repository, then run the download.py (inquirer and rich libraries are required) to download necessary files that are not included in the repository, micromamba and a bert model to be exact.\nYou need to install docker and nvidia-docker.\nThen run the following command:\nThe platform should be running on"
+    },
+    {
+      "name": "Apoo711/Context-Engineering",
+      "url": "https://github.com/Apoo711/Context-Engineering",
+      "summary": "🚀 A framework for Context Engineering using Google Gemini. Move beyond simple prompting and learn to systematically provide context to your AI coding assistant for more reliable, consistent, and complex software development.",
+      "stars": 90,
+      "language": "unknown",
+      "topics": [
+        "ai-assisted-development",
+        "cli",
+        "context-engineering",
+        "gemini",
+        "generative-ai",
+        "prompt-engineering",
+        "software-development",
+        "template"
+      ],
+      "readme_excerpt": "🚀 Context Engineering Suite (Antigravity CLI Edition)\nA spec-driven development toolkit to eliminate AI code bloat and automate software lifecycle tasks.\n💡 Foundational Philosophy: Read about our philosophy in the blog post: Beyond the Prompt: A Practical Guide to Context Engineering with Gemini .\n⚡ Why Context Engineering 2.0?\nContext Engineering 2.0 represents a complete paradigm shift from raw, conversational prompts to structured software engineering workflows. Instead of \"vibe-coding\" and hoping the LLM gets it right, Context Engineering structures the context, templates, rules, and commands natively within the Antigravity CLI (agy) to ensure consistent, reliable, and production-grade code generation.\nComparison: Vibe Coding vs. Context Engineering 2.0\nFeature Vibe Coding (Prompt Engineering 1.0) Context Engineering 2.0 (Antigravity Edition)\nWorkflow Sending raw, unstructured prompts in chat. Executing compiled, structured specifications (PRPs).\nCode Quality Prone to over-engineered blocks and dependency bloat. Minimalist, spec-driven code restricted by toggleable guidelines (Ponytail mode).\nInteraction Constant conversational fluff and back-and-forth. Native, non-interactive"
+    },
+    {
+      "name": "gusye1234/nano-vectordb",
+      "url": "https://github.com/gusye1234/nano-vectordb",
+      "summary": "A simple, easy-to-hack Vector Database",
+      "stars": 210,
+      "language": "Python",
+      "topics": [
+        "embedding",
+        "rag",
+        "vector",
+        "vector-database"
+      ],
+      "readme_excerpt": "nano-VectorDB\nA simple, easy-to-hack Vector Database\n<a href=\"\n🌬️ A vector database implementation with single-dependency ( numpy ).\n🎁 It can handle a query from 100,000 vectors and return in 100 milliseconds.\n🏃 It's okay for your prototypes, maybe even more.\n🏃 Support naive multi-tenancy.\nInstall\nInstall from PyPi\nInstall from source\nQuick Start\nFaking your data :\nYou can add any fields to a data. But there are two keywords:\nid : If passed, NanoVectorDB will use your id, otherwise a generated id will be used.\nvector : must pass, your embedding np.ndarray .\nInit a DB\nNext time you init vdb from fool.json , NanoVectorDB will load the index automatically.\nUpsert\nQuery\nConditional filter\nSave\nGet, Delete\nAdditional Data\nMulti-Tenancy\nIf you have multiple vectorDB to use, you can use MultiTenantNanoVDB to manage:\nMultiTenantNanoVDB use a queue to manage the total vector dbs in memory, you can adjust the parameter:\nBenchmark\nEmbedding Dim: 1024. Device: MacBook M3 Pro\nSave a index with 100,000 vectors will generate a roughly 520M json file.\nInsert 100,000 vectors will cost roughly 2 s\nQuery from 100,000 vectors will cost roughly 0.1 s"
+    },
+    {
+      "name": "rileycleavenger/Silicon-Studio",
+      "url": "https://github.com/rileycleavenger/Silicon-Studio",
+      "summary": "Fine-tune and run LLMs locally on your M-series Mac. A powerful desktop interface built on Apple's MLX framework for zero-setup AI.",
+      "stars": 299,
+      "language": "TypeScript",
+      "topics": [],
+      "readme_excerpt": "Silicon Studio\nThe All-in-One Local AI Workbench for Apple Silicon\nSilicon Studio is a powerful, open-source desktop application designed to make local LLM fine-tuning and inference accessible to everyone on Apple Silicon Macs. Built on top of Apple's MLX framework, it provides a unified interface for data preparation, model management, fine-tuning, and evaluation.\n✨ Features\n🍎 Native Apple Silicon Performance\nLeverage the full power of your M1/M2/M3/M4 chips. Silicon Studio uses the MLX framework for efficient, hardware-accelerated fine-tuning (LoRA/QLoRA) and inference directly on your Mac.\n📊 Data Preparation Studio\nA built-in studio to clean, format, and prepare your training datasets.\nPreview & Edit : Visualize JSONL and CSV datasets instantly.\nPrivacy Shield : Automatically strip PII (Personally Identifiable Information) from your datasets using local NLP models.\nFormat Conversion : Convert between common formats (CSV -> JSONL) compatible with Llama, Mistral, and other chat templates.\n🤖 Model Management\nBrowse, download, and manage open-source models directly from Hugging Face.\nOne-Click Downloads : Supports popular architectures like Llama 3, Mistral, Qwen 2.5, Gemma, and Phi"
+    },
+    {
+      "name": "punal100/get-stuff-done-for-github-copilot",
+      "url": "https://github.com/punal100/get-stuff-done-for-github-copilot",
+      "summary": "A light-weight and powerful meta-prompting, context engineering and spec-driven development system for Github Copilot",
+      "stars": 88,
+      "language": "unknown",
+      "topics": [],
+      "readme_excerpt": "GSD for GitHub Copilot\nA GitHub Copilot port of the incredible Get Shit Done system by glittercowboy, based on the Kilo Code fork by punal100.\nThis project adapts GSD's powerful context engineering and spec-driven development workflow to work natively with GitHub Copilot using Custom Agents, Prompt Files, and Agent Skills.\n🙏 Credits & Attribution\nThis is a port of a port, not an original work.\nAll credit for the GSD system, methodology, and workflow design goes to:\nGet Shit Done by glittercowboy (TÂCHES)\nThe original GSD is a brilliant meta-prompting and context engineering system for Claude Code. Everything good about this port comes from that project:\nThe phase-based workflow (discuss → plan → execute → verify)\nContext engineering architecture (PROJECT.md, STATE.md, ROADMAP.md, etc.)\nMulti-agent orchestration patterns\nGoal-backward verification methodology\nAtomic commit strategies\nIf you're using Claude Code, use the original:\nGSD for Kilo Code by punal100\nThis GitHub Copilot port is based on the Kilo Code adaptation of GSD. The Kilo Code fork adapted GSD from Claude Code to Kilo Code, providing:\nCustom Modes and Skills structure\nTool name conversions for Kilo Code\nMCP server int"
+    },
+    {
+      "name": "likeslines-maker/VectorRAG.Net",
+      "url": "https://github.com/likeslines-maker/VectorRAG.Net",
+      "summary": "VectorRAG.Net is a .NET-native high-performance vector database library for semantic search and RAG (Retrieval-Augmented Generation). Core search is based on Random Hyperplane LSH candidate generation with exact rerank by dot/cosine.",
+      "stars": 149,
+      "language": "C#",
+      "topics": [
+        "ann-search",
+        "approximate-nearest-neighbor",
+        "artificial-intelligence",
+        "bm25",
+        "document-search",
+        "embedded-database",
+        "embeddings",
+        "high-performance",
+        "hybrid-search",
+        "in-memory-database",
+        "knowledge-base",
+        "llm",
+        "low-latency",
+        "rag",
+        "retrieval-augmented-generation",
+        "search-engine",
+        "semantic-search",
+        "simd",
+        "vector-database",
+        "vector-search"
+      ],
+      "readme_excerpt": "VectorRAG.Net\nHigh-performance embedded vector database for .NET 8.\nVectorRAG.Net is an in-process vector database designed for Retrieval-Augmented Generation (RAG), semantic search, local AI assistants and low-latency applications.\nUnlike external vector databases, VectorRAG.Net runs directly inside your application process.\nNo HTTP.\nNo Docker.\nNo external services.\nNo network latency.\nFeatures\nSIMD-optimized vector search\nLSH-based ANN indexing\nHybrid Search (Vector + BM25)\nAutomatic document chunking\nMetadata filtering\nSnapshot save/load\nRuntime metrics\nFully embedded architecture\n.NET 8 native implementation\nInstallation\nQuick Start\nAdd Documents\nVector Search\nHybrid Search\nMetadata Filtering\nSave Snapshot\nLoad Snapshot\nTypical Use Cases\nRAG Systems\nStore embeddings locally and retrieve context without external vector services.\nInternal Knowledge Bases\nLow-latency semantic search for documentation and support portals.\nDesktop AI Applications\nRun completely offline without Docker, cloud services or internet access.\nEdge Computing\nVector search on embedded devices, industrial controllers and local servers.\nCorporate Offline Systems\nSuitable for environments where external network"
+    },
+    {
+      "name": "IGlab-VUMC/MAGE_ab_generation",
+      "url": "https://github.com/IGlab-VUMC/MAGE_ab_generation",
+      "summary": "Monoclonal Antibody GEnerator (MAGE) - a fine-tuned LLM for generating paired heavy-light antibody variable sequences with predicted binding specificity to an input antigen prompt sequence",
+      "stars": 91,
+      "language": "Jupyter Notebook",
+      "topics": [],
+      "readme_excerpt": "MAGE\nGeneration of novel paired heavy-light chain antibodies using large language models\nMonoclonal Antibody GEnerator (MAGE) - a fine-tuned LLM for generating paired heavy-light antibody variable sequences with predicted binding specificity to antigen prompt.\nThis repository contains Python scripts to accompany Wasdin et al., including antibody generation and follow-up analyses presented in the manuscript. All analyses were initially ran in Linux Red Hat 8.4, but have also been tested in Ubuntu 22.04. For training, 4 V100s were used and for antibody generation, an Nvidia A6000 was used. The model weights are hosted on HuggingFace at\nThe following libraries are needed, we recommened installing these within a Conda environment with Python 3.11. Note that other versions are likely compatible, but we used the following.\nNumpy 1.26\nPandas 2.1.1\nScikit-learn 1.3.0\nMatplotlib 3.8.1\nSeaborn 0.13.1\nJupterlab 3.6.3\nModel training and generation require the following libraries:\nPyTorch 2.1.0 with pytorch-cuda 11.8\nTransformers 4.32.1\nThe Progen2 repository must cloned from:\nOnce downloaded, move to the 'progen' directory here in order to import within the training/generation scripts.\nFollow-"
+    },
+    {
+      "name": "Drobiazkin/ai-agent-architecture",
+      "url": "https://github.com/Drobiazkin/ai-agent-architecture",
+      "summary": "Build LLM systems you actually control. A free, open engineering book + course — from tokenization to serving your own models. Mechanisms, trade-offs, and numbers, not prompt tips",
+      "stars": 85,
+      "language": "HTML",
+      "topics": [
+        "a2a-protocol",
+        "ai",
+        "ai-agents",
+        "context-engineering",
+        "distributed-systems",
+        "harness-engineering",
+        "llm",
+        "loop-engineering",
+        "machine-learning",
+        "mcp",
+        "opensource",
+        "prompt-engineering",
+        "rag",
+        "self-hosted",
+        "transformers"
+      ],
+      "readme_excerpt": "The Architecture of AI Agents and LLM Systems\nAn engineering book on building LLM systems you actually control — free, open, and written for engineers who ship.\nby Aleksandr Drobiazkin · English and Russian editions\nContact: aleksandr.drobiazkin@gmail.com · LinkedIn\nPatterns, approaches, and engineering for enterprise automation — 8 parts, 26 chapters, 5 appendices, 258 pages in print, plus a hands-on companion course. No hype, no \"prompt tips,\" no vendor marketing. Mechanisms, trade-offs, and numbers.\nWhy this book exists\nThere is a version of the next decade where building anything intelligent means renting it, one API call at a time, from three companies — and where the engineers who build on top of that stack cannot explain what happens between their JSON request and the answer that comes back.\nThat is not a licensing problem. It is a competence problem, and it is the only one you can actually solve.\nDigital independence is not about refusing to use hosted models. It is about never being unable to leave. An engineer who knows how attention scales, what a KV-cache costs, when a retrieval pattern beats fine-tuning, how to serve an open model on their own hardware, and what an eva"
+    },
+    {
+      "name": "predictable-labs/ryugraph",
+      "url": "https://github.com/predictable-labs/ryugraph",
+      "summary": "Ryu, a fork of Kuzu, is an Embedded Property Graph Database built for speed with vector search and full-text search built in. Implements Cypher.",
+      "stars": 149,
+      "language": "C++",
+      "topics": [],
+      "readme_excerpt": "RyuGraph\nRyuGraph, a fork of Kuzu, is an embedded graph database built for query speed and scalability. RyuGraph is optimized for handling complex analytical workloads\non very large databases and provides a set of retrieval features, such as a full text search and vector indices. Our core feature set includes:\nFlexible Property Graph Data Model and Cypher query language\nEmbeddable, serverless integration into applications\nNative full text search and vector index\nColumnar disk-based storage\nColumnar sparse row-based (CSR) adjacency list/join indices\nVectorized and factorized query processor\nNovel and very fast join algorithms\nMulti-core query parallelism\nSerializable ACID transactions\nWasm (WebAssembly) bindings for fast, secure execution in the browser\nRyuGraph is a fork of Kuzu, which was originally developed by Kuzu Inc. Following Kuzu's archival in October 2025, RyuGraph continues the development and evolution of this embedded graph database technology. RyuGraph is maintained by Predictable Labs, Inc. and is available under a permissible license, ensuring the continued advancement of this innovative graph database solution.\nDocs and Blog\nTo learn more about RyuGraph, see our Doc"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "source": "github",
+  "collected_at": "2026-10-31T00:00:00Z",
+  "items": [
+    {
+      "name": "Time-Search/TimeSearch-R",
+      "url": "https://github.com/Time-Search/TimeSearch-R",
+      "summary": "[ICLR 2026] Official code for paper: TimeSearch-R: Adaptive Temporal Search for Long-Form Video Understanding via Self-Verification Reinforcement Learning.",
+      "stars": 219,
+      "language": "Python",
+      "topics": [
+        "reinforcement-learning",
+        "self-verification",
+        "temporal-search",
+        "video-understanding"
+      ],
+      "readme_excerpt": "⏱️ TimeSearch-R: Adaptive Temporal Search for Long-Form Video Understanding via Self-Verification Reinforcement Learning\nA model that learns to actively search for relevant temporal clips through end-to-end reinforcement learning.\n📄 [Paper] 🤗 [Model]\n📰 News\n🔥 [2026/01/26] Our TimeSearch-R is accepted by ICLR 2026! 🎉\n🔥 [2025/11/13] Our Model Checkpoint is uploaded!\n👁️ Overview\nTimeSearch-R reformulates temporal search as interleaved text–video thinking, seamlessly integrating searching video clips into the reasoning process through reinforcement learning (RL).\nWe introduce GRPO with Completeness Self-Verification (GRPO-CSV), which gathers searched video frames from the interleaved reasoning process and utilizes the same policy model to verify the adequacy of searched frames, thereby improving the completeness of video reasoning.\n🚀 Quick Start\n🏝️ Environmental Setup\nStep 1: Prepare the running environment.\nPrepare the environment with CUDA and PyTorch (CUDA 12.4 and PyTorch 2.6.0 in our experiments), and install the dependencies with pip .\nStep 2: Run the clip server for video frame retrieval.\nDownload the pre-trained SigLIP model.\nModify the clip as service/server/clip server/torch-"
+    },
+    {
+      "name": "Keen-Technologies/physical_atari",
+      "url": "https://github.com/Keen-Technologies/physical_atari",
+      "summary": "Platform for evaluating reinforcement learning (RL) algorithms on a physical Atari system.",
+      "stars": 218,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Physical Atari\nPhysical Atari is a platform for evaluating reinforcement learning (RL) algorithms.\nMany RL algorithms are evaluated primarily with simulations, driven by the ease of running experiments that can be replicated by other researchers. Although this is a successful research approach, it is widely recognized in science and engineering that a simulation can only capture part of the complexity of the real system. With so much RL research using simulators, there is the danger that improvements observed in a simulator does not translate to their real-world counterparts. This is especially true for RL research developed with the Atari Learning Environment (ALE), as the corresponding physical systems were not easily accessible. Some of algorithms developed with the ALE have been deployed to other real-world settings, but many RL algorithms have only been tested in the ALE.\nThe Physical Atari platform provides a software and hardware interface between reinforcement learning agents and a modern version of a physical Atari. This interface enables the evaluation of RL algorithms developed for the ALE with a real-world instantiation. The physical platform exposes several timing conc"
+    },
+    {
+      "name": "PacktPublishing/Deep-Reinforcement-Learning-with-Python",
+      "url": "https://github.com/PacktPublishing/Deep-Reinforcement-Learning-with-Python",
+      "summary": "Deep Reinforcement Learning with Python, Second Edition, published by Packt",
+      "stars": 214,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "reinforcement-learning"
+      ],
+      "readme_excerpt": "Deep Reinforcement Learning With Python\nMaster classic RL, deep RL, distributional RL, inverse RL, and more using OpenAI Gym and TensorFlow with extensive Math\nAbout the book\n<a target=\" blank\" href=\"\nWith significant enhancement in the quality and quantity of algorithms in recent\nyears, this second edition of Hands-On Reinforcement Learning with Python has been completely\nrevamped into an example-rich guide to learning state-of-the-art reinforcement\nlearning (RL) and deep RL algorithms with TensorFlow and the OpenAI Gym\ntoolkit.\nIn addition to exploring RL basics and foundational concepts such as the Bellman\nequation, Markov decision processes, and dynamic programming, this second\nedition dives deep into the full spectrum of value-based, policy-based, and actor-\ncritic RL methods with detailed math. It explores state-of-the-art algorithms such as DQN, TRPO, PPO\nand ACKTR, DDPG, TD3, and SAC in depth, demystifying the underlying math and\ndemonstrating implementations through simple code examples.\nThe book has several new chapters dedicated to new RL techniques including\ndistributional RL, imitation learning, inverse RL, and meta RL. You will learn\nto leverage Stable Baselines, an i"
+    },
+    {
+      "name": "alibaba/identity-grpo",
+      "url": "https://github.com/alibaba/identity-grpo",
+      "summary": "Identity-GRPO: Optimizing Multi-Human Identity-preserving Video Generation via Reinforcement Learning",
+      "stars": 213,
+      "language": "Python",
+      "topics": [
+        "identity-preserving-video-generation",
+        "reinforcement-learning"
+      ],
+      "readme_excerpt": "Identity-GRPO: Optimizing Multi-Human\nIdentity-preserving Video Generation via\nReinforcement Learning\nXiangyu Meng , Zixian Zhang , Zhenghao Zhang†, Junchao Liao, Long Qin, Weizhi Wang\n\\ equal contribution\n💡 Abstract\nWhile advanced methods like VACE and Phantom have advanced video generation for specific subjects in diverse scenarios, they struggle with multi-human identity preservation in dynamic interactions, where consistent identities acrossmultiple characters are critical. To address this, we propose a human feedback-driven optimization pipeline for refining multi-human identity-preserving videogeneration. First, we construct a video reward model trained on a large-scale preference dataset containing human-annotated and synthetic distortion data, with pairwise annotations focused on maintaining human consistency throughout the video. We then introduce Identity-GRPO, a GRPO variant tailored for multi-human consistency, which greatly enhances both VACE and Phantom. Through extensive ablation studies, we evaluate the impact of annotation quality and design choiceson policy optimization. Experiments show that Identity-GRPO achieves up to 18.9% improvement in human consistency metr"
+    },
+    {
+      "name": "spiral-rl/spiral",
+      "url": "https://github.com/spiral-rl/spiral",
+      "summary": "SPIRAL: Self-Play on Zero-Sum Games Incentivizes Reasoning via Multi-Agent Multi-Turn Reinforcement Learning",
+      "stars": 211,
+      "language": "Python",
+      "topics": [
+        "large-language-models",
+        "multi-agent-reinforcement-learning",
+        "reinforcement-learning",
+        "self-play"
+      ],
+      "readme_excerpt": "Self-Play on Zero-Sum Games Incentivizes Reasoning via Multi-Agent Multi-Turn Reinforcement Learning\n<img alt=\"GitHub\"\n<img alt=\"Hugging Face\"\nUpdates\n30/06/2025: 🎉 We release our paper, models, game-play dataset and self-play codebase.\nIntroduction\nRecent advances in reinforcement learning have shown that language models can develop sophisticated reasoning through training on tasks with verifiable rewards, but these approaches depend on expert-curated problem-answer pairs and domain-specific reward engineering.\nWe introduce SPIRAL, a self-play framework where models learn\nby playing multi-turn, zero-sum games against continuously improving versions of themselves , eliminating the need for human supervision. Through zero-sum self-play, SPIRAL generates an infinite curriculum of progressively challenging problems as models must constantly adapt to stronger opponents.\nApplying SPIRAL to Qwen3 base models in two-player zero-sum text games, we observe the agents develop advanced reasoning strategies to win the competitive game. Furthermore, the trained models show substantial gains on a range of math and general reasoning benchmarks.\nThese results suggest that self-play in zero-sum gam"
+    },
+    {
+      "name": "mengdi-li/awesome-RLAIF",
+      "url": "https://github.com/mengdi-li/awesome-RLAIF",
+      "summary": "A continually updated list of literature on Reinforcement Learning from AI Feedback (RLAIF) ",
+      "stars": 211,
+      "language": "unknown",
+      "topics": [
+        "alignment",
+        "llms",
+        "rl",
+        "rlaif",
+        "rlhf"
+      ],
+      "readme_excerpt": "Awesome RLAIF\nAn actively updated list of literature on R einforcement L earning from AI F eedback (RLAIF) .\nWhat is RLAIF? ChatGPT:\nReinforcement Learning from AI Feedback (RLAIF) is a concept that describes a type of machine learning approach where an AI agent learns by receiving feedback or guidance from another AI system . This concept is closely related to the field of Reinforcement Learning (RL), which is a type of machine learning where an agent learns to make a sequence of decisions in an environment to maximize a cumulative reward.\nIn traditional RL, an agent interacts with an environment and receives feedback in the form of rewards or penalties based on the actions it takes. It learns to improve its decision-making over time to achieve its goals. In the context of Reinforcement Learning from AI Feedback, the AI agent still aims to learn optimal behavior through interactions, but the feedback comes from another AI system rather than from the environment or human evaluators . This can be particularly useful in situations where it may be challenging to define clear reward functions or when it is more efficient to use another AI system to provide guidance . The feedback from"
+    },
+    {
+      "name": "rai-opensource/exploy",
+      "url": "https://github.com/rai-opensource/exploy",
+      "summary": "Exploy: EXport and dePLOY Reinforcement Learning policies",
+      "stars": 210,
+      "language": "C++",
+      "topics": [],
+      "readme_excerpt": "Exploy\nEX port and de PLOY reinforcement learning policies.\nExploy is a library that packages complex reinforcement learning environment logic and policies into a single,\ndeployable computational graph.\nMotivation\nA common approach in robotics reinforcement learning is training policies in simulation and deploying\nthem on physical hardware.\nThese two domains are typically quite different, since simulation environments are defined in Python\nwhile real robots operate using C++ / ROS.\nTo bridge this gap, a standard method for exchanging policies is exporting them as ONNX files.\nThis provides a language-agnostic format that can be loaded and executed across different software stacks.\nHowever, this is only part of the story.\nMost policy exchange solutions only include the structure and weights of the neural network within the ONNX file.\nThey map raw observations to raw actions but ignore the complex surrounding logic required for observation\ngeneration and action processing.\nExploy solves this by embedding the exact computational layers required to execute the entire environment logic.\nIt captures the complete pipeline that maps high-level robot states into policy observations and post-"
+    },
+    {
+      "name": "MemTensor/MemRL",
+      "url": "https://github.com/MemTensor/MemRL",
+      "summary": "Paper: “MEMRL: SELF-EVOLVING AGENTS VIA RUNTIME REINFORCEMENT LEARNING ON EPISODIC MEMORY” Open-Source Code",
+      "stars": 210,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "MemRL: Self-Evolving Agents via Runtime Reinforcement Learning on Episodic Memory\nOfficial code release for the paper:\nMemRL: Self-Evolving Agents via Runtime Reinforcement Learning on Episodic Memory\nAbstract\nThe hallmark of human intelligence is the self-evolving ability to master new skills by learning from past experiences. However, current AI agents struggle to emulate this self-evolution: fine-tuning is computationally expensive and prone to catastrophic forgetting, while existing memory-based methods rely on passive semantic matching that often retrieves noise. To address these challenges, we propose MemRL , a non-parametric approach that evolves via reinforcement learning on episodic memory. By decoupling stable reasoning from plastic memory, MemRL employs a Two-Phase Retrieval mechanism to filter noise and identify high-utility strategies through environmental feedback. Extensive experiments on HLE , BigCodeBench , ALFWorld , and Lifelong Agent Bench demonstrate that MemRL significantly outperforms state-of-the-art baselines, confirming that MemRL effectively reconciles the stability-plasticity dilemma, enabling continuous runtime improvement without weight updates.\nFramew"
+    },
+    {
+      "name": "amazon-science/auction-gym",
+      "url": "https://github.com/amazon-science/auction-gym",
+      "summary": "AuctionGym is a simulation environment that enables reproducible evaluation of bandit and reinforcement learning methods for online advertising auctions.",
+      "stars": 207,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "advertising",
+        "machine-learning",
+        "real-time-bidding",
+        "reinforcement-learning"
+      ],
+      "readme_excerpt": "AuctionGym: Simulating Online Advertising Auctions\nThis repository contains the source code for AuctionGym: a simulation environment that enables reproducible offline evaluation of bandit and reinforcement learning approaches to ad allocation and bidding in online advertising auctions.\nAuctionGym was released in the context of our \"Off-Policy Learning to Bid with AuctionGym\" publication in the Applied Data Science Track of the 2023 ACM SIGKDD Conference.\nAn earlier version of our work was presented at the AdKDD '22 workshop, where it received a Best Paper Award.\nOffline evaluation of \"learning to bid\" approaches is not straightforward, because of multiple reasons:\n(1) observational data suffers from unobserved confounding and experimental data with broad interventions is costly to obtain,\n(2) offline experiments suffer from Goodhart's Law: \" when a measure becomes a target, it ceases to be a good measure \", and\n(3) at the time of writing and to the best of our knowledge -- there are no publicly available datasets to researchers that can be used for this purpose.\nAs a result, reliable and reproducible validation of novel \"learning to bid\" methods is hindered, and so is open scientif"
+    },
+    {
+      "name": "ToolBrain/ToolBrain",
+      "url": "https://github.com/ToolBrain/ToolBrain",
+      "summary": "A framework for agentic tool use training with reinforcement learning",
+      "stars": 206,
+      "language": "Python",
+      "topics": [
+        "agentic-ai",
+        "dpo",
+        "fine-tuning",
+        "grpo",
+        "langchain",
+        "llm-agents",
+        "reinforcement-learning",
+        "smolagents",
+        "tool-use",
+        "unsloth"
+      ],
+      "readme_excerpt": "<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\nToolBrain 🧠\nRL Framework for Agentic Tools\nToolBrain is a lightweight open-source Python library for training agentic systems with effective tool usage and built-in reinforcement learning.\n📚 Website: toolbrain.org\n📖 Documentation: Read the Docs\nSupport us by giving ToolBrain a ⭐ on GitHub.\n✨ Key Features\n🤖 Learning algorithms : Supports GRPO, DPO, and supervised learning.\n🎯 Flexible rewards : Define your own reward functions or use LLM-as-judge.\n🔧 Tool management : Scalable retrieval for managing large tool collections.\n📊 Knowledge distillation : Distill large teacher models into smaller student models for efficiency.\n🚀 Zero-learn : Automatically generate training tasks.\n⚡ Efficient training : Supports FP16 finetuning, LoRA, Unsloth, and BitsAndBytes for resource-efficient training.\n🧠 Multiple agent frameworks : Supports SmolAgent and LangChain, with more coming soon.\n🚀 Getting Started\nPrerequisites\nPython 3.10+\nInstallation\nCreate conda env (optional)\nfrom PyPi:\nOr from the source code:\nEnter the cloned folder and type:\nRun the Example\nRun the complete example to see ToolBrain in action (please see under examples folder for more advanced usa"
+    }
+  ]
+}

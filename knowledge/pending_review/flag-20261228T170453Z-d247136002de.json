@@ -1,0 +1,578 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-07-17T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/SOHAM-THUMMAR/Brain-Tumor-Detection-Model-using-Keras",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "SOHAM-THUMMAR/Brain-Tumor-Detection-Model-using-Keras",
+        "url": "https://github.com/SOHAM-THUMMAR/Brain-Tumor-Detection-Model-using-Keras",
+        "summary": "Brain-Tumor-Detection-Model-using-Keras is a Python-based deep learning project that uses the Keras (TensorFlow) framework to detect brain tumors from MRI images. It provides a complete workflow including data preprocessing, dataset splitting, model training, and saving trained models for inference or further experimentation.",
+        "stars": 77,
+        "language": "Jupyter Notebook",
+        "topics": [],
+        "readme_excerpt": "🧠 Brain Tumor Detection using CNN (TensorFlow / Keras)\nA deep learning project for detecting the presence of brain tumors from MRI images using a Convolutional Neural Network (CNN) built with TensorFlow and Keras.\nThis project implements a complete deep learning pipeline including data preparation, model training, evaluation, performance visualization, and a web deployment interface with Grad-CAM heatmaps.\n🌐 Web App\nThe project includes an interactive web interface powered by Flask that allows users to upload brain MRI scans, perform real-time CNN inference, and visualize model attention using Grad-CAM heatmaps .\nWeb App Features\nMRI Classification: Fast inference yielding prediction label (\"Tumor\" or \"No Tumor\") and confidence score.\nTumor Region Localization: Highlights the exact tumor region with an explicit red bounding box and yellow contour boundary.\nGrad-CAM Visualization: Displays spatial feature activation map driving model predictions.\nPDF Patient Diagnostic Report: Generates a downloadable PDF report containing scan details, diagnosis badge, confidence %, embedded images, and model metrics.\nPerformance Dashboard: Displays key test evaluation metrics and graphs directly i"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 SOHAM-THUMMAR/Brain-Tumor-Detection-Model-using-Keras，Brain-Tumor-Detection-Model-using-Keras is a Python-based de",
+        "tech_highlights": [
+          "Jupyter Notebook 项目, 77 stars"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(77 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/SymbioticLab/Oobleck",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "SymbioticLab/Oobleck",
+        "url": "https://github.com/SymbioticLab/Oobleck",
+        "summary": "A resilient distributed training framework",
+        "stars": 102,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "Oobleck\nResilient Distributed Training Framework\nOobleck is a large-model training framework with fast fault recovery support utilizing the concept of pipeline templates .\nIt is the first training framework that realizes:\nDynamic reconfiguration : Oobleck can reconfigure distributed training configurtation without restart after failures.\nPipeline template instantiation : Oobleck pre-generates a set of pipeline templates, and then combine their instantiated pipelines to form a distributed execution plan. The same set of pipeline templates is reused and different pipelines are instantiated after failures.\nGetting Started\nInstall\nUse pip to install Oobleck:\nOobleck relies on cornstarch for pipeline template and Colossal-AI for training backend.\nOptionally, install apex , xformers and flash-attn to boost throughput (follow instructions in each README).\nRun\nPlease refer to this README.\nCluster Management\nOobleck provides a command line interface (CLI) that manages the cluster. Use oobleck to access the master agent:\nwhere master port can be found in stdout of running:\nCurrently you can see the list of agents and send a request to gracefully terminate an agent:\nCitation"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 SymbioticLab/Oobleck，A resilient distributed training framework",
+        "tech_highlights": [
+          "Python 项目, 102 stars"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(102 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/heid-lab/chemtorch",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "heid-lab/chemtorch",
+        "url": "https://github.com/heid-lab/chemtorch",
+        "summary": "Modular deep learning framework for chemical reactions :test_tube::fire:",
+        "stars": 75,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "<source media=\"(prefers-color-scheme: dark)\" srcset=\"\n<source media=\"(prefers-color-scheme: light)\" srcset=\"\nA Modular Deep Learning Framework for Reactive Chemistry\nQuick Start\nDocumentation\nContributing\nWhite Paper\nCitation\nChemTorch is a modular research framework for deep learning of chemical reactions.\n🚀 Streamline your research workflow : seamlessly assemble modular deep learning pipelines, track experiments, conduct hyperparameter sweeps, and run benchmarks.\n💡 Multiple reaction representations with baseline implementations including SMILES tokenizations, molecular graphs, 3D geometries, and fingerprint descriptors.\n⚙️ Preconfigured data pipelines for common benchmark datasets including RDB7, cycloadditions, USPTO-1k, and more.\n🔬 OOD evaluation via chemically informed data splitters (size, target, scaffold, reaction core, ...).\n🗂️ Extensible component library (growing) for all parts of the ChemTorch pipeline.\n🔄 Reproducibility by design with Weights & Biases experiment tracking and a guide for setting up reproducibility tests.\n🐎 Quick Start\nFollow the Quick Start guide to install all dependencies, download some data, and run your first experiment!\nFor more, checkout the offic"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 heid-lab/chemtorch，Modular deep learning framework for chemical reactions :test",
+        "tech_highlights": [
+          "Python 项目, 75 stars"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(75 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/OpenSQZ/MegatronApp",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "OpenSQZ/MegatronApp",
+        "url": "https://github.com/OpenSQZ/MegatronApp",
+        "summary": "Toolchain built around the Megatron-LM for Distributed Training",
+        "stars": 101,
+        "language": "Python",
+        "topics": [
+          "llm",
+          "llm-framework",
+          "llm-tools",
+          "llm-training"
+        ],
+        "readme_excerpt": "MegatronApp: Toolchain built around Megatron-LM for Distributed Training\nAn extension for performance tuning, slow-node detection, and training-process visualization.\nNews\n📌 Pinned\n[2025.10.17] 🔥🔥🔥 We provide user-friendly docker guidance for all four features of MegatronApp. Please try it out!\n[2025.07.27] 📢📢📢 The MegatronApp technical report has been released! See here.\n[2025.07.04] 🔥🔥🔥 MegatronApp is officially launched at WAIC 2025! Our code is available here. Come and try it out!\n🔥 Demo\nMegaScan\nMegaScope\n🌟 Overview\nMegatronApp is a toolchain built around the Megatron-LM training framework, designed to give practitioners a suite of value-added capabilities such as performance tuning, slow-node detection, and training-process visualization.\nThe project currently offers four core modules:\nMegaScan is a low-overhead tracing and anomaly detection system designed on Megatron-LM for large-scale distributed training. Detecting and locating hardware performance anomalies, such as GPU downclocking, is extremely challenging in large distributed environments. A single slow GPU can cause a cascading delay, degrading the performance of the entire cluster and making it difficult to pinpoint"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 OpenSQZ/MegatronApp，Toolchain built around the Megatron-LM for Distributed Train",
+        "tech_highlights": [
+          "Python 项目, 101 stars",
+          "标签: llm, llm-framework, llm-tools"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(101 stars)和标签(llm, llm-framework, llm-tools)的启发式评分。",
+        "suggested_tags": [
+          "llm",
+          "llm-framework",
+          "llm-tools",
+          "llm-training"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/XieResearchGroup/Physics-aware-Multiplex-GNN",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "XieResearchGroup/Physics-aware-Multiplex-GNN",
+        "url": "https://github.com/XieResearchGroup/Physics-aware-Multiplex-GNN",
+        "summary": "Source code for \"A universal framework for accurate and efficient geometric deep learning of molecular systems\" (Nature Scientific Reports)",
+        "stars": 74,
+        "language": "Python",
+        "topics": [
+          "computational-biology",
+          "computational-chemistry",
+          "docking",
+          "geometric-deep-learning",
+          "graph-neural-networks",
+          "machine-learning",
+          "protein-ligand-interactions",
+          "rna-structure-prediction"
+        ],
+        "readme_excerpt": "PAMNet: A Universal Framework for Accurate and Efficient Geometric Deep Learning of Molecular Systems\nOfficial implementation of PAMNet (Physics-aware Multiplex Graph Neural Network) , as presented in our paper A universal framework for accurate and efficient geometric deep learning of molecular systems accepted by Nature Scientific Reports .\nPAMNet builds upon our previous MXMNet model, achieving higher accuracy and efficiency than state-of-the-art baselines in diverse tasks such as:\nSmall molecule property prediction\nRNA 3D structure prediction\nProtein-ligand binding affinity prediction\nThis implementation is also applicable to our following works:\n1. Efficient and Accurate Physics-aware Multiplex Graph Neural Networks for 3D Small Molecules and Macromolecule Complexes (preprint).\n2. Physics-aware Graph Neural Network for Accurate RNA 3D Structure Prediction (Machine Learning for Structural Biology Workshop at NeurIPS 2022 ).\nIf you have any questions, feel free to open an issue or reach out to: szhang4@gradcenter.cuny.edu.\nOverall Architecture\nUpdates\n2024-10 We provide the saved checkpoint of PAMNet ( ./save/pamnet rna.pt ) and code ( inference rna puzzles.py ) that can be used"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 XieResearchGroup/Physics-aware-Multiplex-GNN，Source code for \"A universal framework for accurate and effi",
+        "tech_highlights": [
+          "Python 项目, 74 stars",
+          "标签: computational-biology, computational-chemistry, docking"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(74 stars)和标签(computational-biology, computational-chemistry, docking)的启发式评分。",
+        "suggested_tags": [
+          "computational-biology",
+          "computational-chemistry",
+          "docking",
+          "geometric-deep-learning",
+          "graph-neural-networks"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/SOHAM-THUMMAR/Brain-Tumor-Detection-Model-using-Keras",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/SymbioticLab/Oobleck",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/heid-lab/chemtorch",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/OpenSQZ/MegatronApp",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/XieResearchGroup/Physics-aware-Multiplex-GNN",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 5,
+        "passed_count": 0
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-07-17.json",
+    "knowledge/articles/2026-07-17-github-trending-soham-thummar-brain-tumor-detection-model-using-keras.json",
+    "knowledge/articles/2026-07-17-github-trending-symbioticlab-oobleck.json",
+    "knowledge/articles/2026-07-17-github-trending-heid-lab-chemtorch.json",
+    "knowledge/articles/2026-07-17-github-trending-opensqz-megatronapp.json",
+    "knowledge/articles/2026-07-17-github-trending-xieresearchgroup-physics-aware-multiplex-gnn.json",
+    "knowledge/metrics/cost-2026-07-17.json"
+  ],
+  "flagged_at": "2026-12-28T17:04:53Z",
+  "iteration": 1,
+  "analyses_count": 5,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 SOHAM-THUMMAR/Brain-Tumor-Detection-Model-using-Keras，Brain-Tumor-Detection-Model-using-Keras is a Python-based de",
+      "tech_highlights": [
+        "Jupyter Notebook 项目, 77 stars"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(77 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 SymbioticLab/Oobleck，A resilient distributed training framework",
+      "tech_highlights": [
+        "Python 项目, 102 stars"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(102 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 heid-lab/chemtorch，Modular deep learning framework for chemical reactions :test",
+      "tech_highlights": [
+        "Python 项目, 75 stars"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(75 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 OpenSQZ/MegatronApp，Toolchain built around the Megatron-LM for Distributed Train",
+      "tech_highlights": [
+        "Python 项目, 101 stars",
+        "标签: llm, llm-framework, llm-tools"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(101 stars)和标签(llm, llm-framework, llm-tools)的启发式评分。",
+      "suggested_tags": [
+        "llm",
+        "llm-framework",
+        "llm-tools",
+        "llm-training"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 XieResearchGroup/Physics-aware-Multiplex-GNN，Source code for \"A universal framework for accurate and effi",
+      "tech_highlights": [
+        "Python 项目, 74 stars",
+        "标签: computational-biology, computational-chemistry, docking"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(74 stars)和标签(computational-biology, computational-chemistry, docking)的启发式评分。",
+      "suggested_tags": [
+        "computational-biology",
+        "computational-chemistry",
+        "docking",
+        "geometric-deep-learning",
+        "graph-neural-networks"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/SOHAM-THUMMAR/Brain-Tumor-Detection-Model-using-Keras",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/SymbioticLab/Oobleck",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/heid-lab/chemtorch",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/OpenSQZ/MegatronApp",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/XieResearchGroup/Physics-aware-Multiplex-GNN",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 0,
+      "total_count": 5,
+      "passed_count": 0
+    }
+  },
+  "errors": []
+}

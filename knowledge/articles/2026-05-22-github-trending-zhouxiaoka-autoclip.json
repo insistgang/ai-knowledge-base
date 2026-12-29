@@ -1,0 +1,32 @@
+{
+  "id": "github-20260522-zhouxiaoka-autoclip",
+  "title": "zhouxiaoka/autoclip: AutoClip 是本地优先的开源 AI 视频剪辑桌面工具，可将长视频自动剪成短视频，生成字幕、封面和文案，并内置 MC",
+  "source": "github-trending",
+  "source_url": "https://github.com/zhouxiaoka/autoclip",
+  "collected_at": "2026-05-22T00:00:00Z",
+  "summary": "AutoClip 是本地优先的开源 AI 视频剪辑桌面工具，可将长视频自动剪成短视频，生成字幕、封面和文案，并内置 MCP 服务供 AI 代理调用。",
+  "analysis": {
+    "tech_highlights": [
+      "本地优先：剪辑与渲染在本地完成，支持自带 API Key 或 Ollama/LM Studio + Whisper/SenseVoice 离线运行",
+      "内置 MCP server，可被 Claude Code 等 AI 代理调用",
+      "自动识别高光片段、说话人跟踪、字幕烧录、封面与标题生成，适配抖音、小红书、TikTok、Reels、Shorts 等平台",
+      "提供 macOS Homebrew 安装方式，定位为 OpusClip 的开源替代"
+    ],
+    "relevance_score": 7,
+    "reason": "面向内容创作者的实用工具，本地优先与 MCP 集成对开发者和 AI 代理工作流有直接帮助；但属于应用层工具，技术突破性有限，且 README 未提供性能或质量基准数据。",
+    "risks": []
+  },
+  "tags": [
+    "ai-video-editing",
+    "local-first",
+    "mcp-server",
+    "video-clipping",
+    "whisper",
+    "content-repurposing"
+  ],
+  "audience": [
+    "developer",
+    "content-creator"
+  ],
+  "status": "reviewed"
+}

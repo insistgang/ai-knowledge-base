@@ -1,0 +1,193 @@
+{
+  "source": "github",
+  "collected_at": "2026-10-12T00:00:00Z",
+  "items": [
+    {
+      "name": "auth0/auth0-mcp-server",
+      "url": "https://github.com/auth0/auth0-mcp-server",
+      "summary": "Connect LLMs and AI agents to Auth0 Management APIs via an MCP server. Use natural-language commands to create apps, deploy Actions, and query logs—runs locally and supports interactive tenant authentication for secure Auth0 administration from AI tools/CLIs.",
+      "stars": 126,
+      "language": "TypeScript",
+      "topics": [
+        "auth0",
+        "dx-sdk"
+      ],
+      "readme_excerpt": "📚 Documentation • 🚀 Getting Started • 💻 Supported Tools • 💬 Feedback\nMCP (Model Context Protocol) is an open protocol introduced by Anthropic that standardizes how large language models communicate with external tools, resources or remote services.\nConnect Claude, Cursor, Windsurf, or Devin to your Auth0 tenant to create apps and APIs, deploy Actions, edit Forms, and debug logs — all without touching the dashboard.\n[!TIP]\nAuth0 offers two MCP servers. The Auth0 MCP Server runs on Auth0 infrastructure, needs no installation, and your client never receives a Management API token. This repository is the Self-Hosted Auth0 MCP Server . It runs on your own machine. Use it for local development, if your client is not supported by the Auth0 MCP Server, or if you use Auth0 Private Cloud. Please do not use it with production tenants. See Choose Your Auth0 MCP Server to decide which one fits your use case.\n[!CAUTION]\nBeta Software Notice: This software is currently in beta and is provided AS IS without any warranties.\n- Features, APIs, and functionality may change at any time without notice\n- Not recommended for production use or critical workloads\n- Support during the beta period is limited"
+    },
+    {
+      "name": "jacob-bd/gemini-notebook-mcp-cli",
+      "url": "https://github.com/jacob-bd/gemini-notebook-mcp-cli",
+      "summary": "Programmatic access to Gemini Notebook - via command-line interface (CLI), Model Context Protocol (MCP) server, and AI agent skills.",
+      "stars": 6801,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Gemini Notebook (formerly Google NotebookLM) CLI & MCP Server\nA CLI ( nlm ), MCP server ( notebooklm-mcp ), and bundled AI skill for Google's Gemini Notebook (formerly NotebookLM).\nUse it from your terminal or plug it into Claude, Codex, Antigravity, Gemini desktop app, Cursor, Windsurf, and other AI tools. You can create and manage notebooks, add sources (URLs, YouTube, files, Google Drive), run Web and Drive research, chat with cited answers, and share notebooks or individual artifacts. It also generates and downloads every Studio format: Audio and Immersive Audio Overviews ( .m4a and visualizer .mp4 ), Video Overviews, Slide Decks, Infographics, Reports, Interactive Reports, Interactive Sites, Comics, Mind Maps, Data Tables, Quizzes, and Flashcards.\nNote: Personal/consumer accounts are tested regularly. Gemini Notebook Enterprise support is experimental. The documented notebook.cloud.google.com host has been live-verified with a project-qualified global deployment; other Enterprise host variants may need extra validation.\n☕ If you find notebooklm-mcp-cli useful, consider buying me a coffee.\nIt's free and built in my spare time, and testing every Gemini Notebook feature takes rea"
+    },
+    {
+      "name": "vectordbz/vectordbz",
+      "url": "https://github.com/vectordbz/vectordbz",
+      "summary": "A modern desktop application for exploring, managing, and analyzing vector databases",
+      "stars": 278,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "aitools",
+        "chroma",
+        "database-management",
+        "embeddings",
+        "milvus",
+        "pgvector",
+        "pinecone",
+        "qdrant",
+        "rag",
+        "semantic-search",
+        "vector-data-management",
+        "vector-database",
+        "vector-database-embedding",
+        "vector-search",
+        "vector-store",
+        "vectordatabase",
+        "vectordb",
+        "vectorspace",
+        "weaviate"
+      ],
+      "readme_excerpt": "VectorDBZ\nOpen-source desktop client for vector databases\nVectorDBZ lets you connect to local or cloud vector database instances, explore collections, run vector and hybrid searches, and visualize embeddings in 2D/3D — all from a native desktop app, no infrastructure required.\nSupported Databases\nDatabase Minimum Version\nQdrant v1.7+\nWeaviate v1.19+\nMilvus v2.3+\nChromaDB v0.4+\nPinecone Latest\npgvector (PostgreSQL) PostgreSQL 11+ with pgvector extension\nElasticsearch v8.x\nRedisSearch (Redis Stack) v2.0+\nAhnlich Latest\nInstallation\nHomebrew (macOS)\nDirect Download\nDownload the latest release →\nPlatform Package\nWindows .exe installer (Windows 10+)\nmacOS Intel darwin-x64 zip (macOS 10.15+)\nmacOS Apple Silicon darwin-arm64 zip (macOS 10.15+)\nLinux .deb or .rpm (Ubuntu 18.04+, Fedora 32+)\nmacOS Note\nThe app is not code-signed. On first launch, right-click → Open → click Open in the dialog.\nIf you see \"VectorDBZ is damaged\" , run:\nBecause the app is not Developer ID signed, macOS in-app updates cannot use Squirrel.Mac (it rejects unsigned bundles). The updater therefore replaces the app bundle itself after you click Restart App . If an in-app update still fails, upgrade manually with brew"
+    },
+    {
+      "name": "techmitten/Tips-Tricks-for-Agentic-Coder",
+      "url": "https://github.com/techmitten/Tips-Tricks-for-Agentic-Coder",
+      "summary": "A comprehensive resource designed to help developers effectively use AI tools to develop websites, apps, and other projects. ",
+      "stars": 126,
+      "language": "unknown",
+      "topics": [
+        "agentic-ai",
+        "agents",
+        "ai",
+        "aicodeassistant",
+        "beginner-friendly",
+        "debugging",
+        "guide",
+        "ide",
+        "llm",
+        "prompt-engineering"
+      ],
+      "readme_excerpt": "The Ultimate Agentic Coding Guide for Beginners\n📝 Content Update Notice (July 2025): This guide was originally written when AI development tools were in their earlier stages. While the fundamental principles and strategies remain valuable, some specific technical limitations mentioned throughout this guide (such as agentic AI-assisted IDEs having much tighter limits when it comes to context) have been significantly improved. Modern AI coding assistants can now handle much larger codebases and offer enhanced capabilities. Please consider the publication context when reading specific technical constraints, and verify current tool capabilities for the most up-to-date information.\nWelcome to the Ultimate Agentic Coding Guide for Beginners , a comprehensive resource designed to help developers effectively use AI tools for building websites, applications, and other projects. This guide combines practical advice with hands-on examples to help absolute beginners navigate the exciting world of AI-assisted development.\n📖 Table of Contents\n🚀 Getting Started\n📌 Introduction\n🔰 Setting Up Your AI Coding Environment\n🎯 Mastering AI-Assisted Coding\n🧠 Chapter 1: Getting the AI to Do What You Want – T"
+    },
+    {
+      "name": "kucherenko/jscpd",
+      "url": "https://github.com/kucherenko/jscpd",
+      "summary": "Copy/paste detector for source code. 220+ languages, Rust engine, SARIF/HTML/badge reporters, GitHub Action, MCP server for AI agents.",
+      "stars": 6761,
+      "language": "Rust",
+      "topics": [
+        "ai",
+        "cli",
+        "clones-detection",
+        "code-duplication",
+        "code-quality",
+        "coding-agents",
+        "copy-paste",
+        "copy-paste-detection",
+        "cpd",
+        "developer-tools",
+        "dry",
+        "duplicates",
+        "github-action",
+        "linter",
+        "mcp",
+        "rust",
+        "sarif",
+        "skills",
+        "static-analysis",
+        "typescript"
+      ],
+      "readme_excerpt": "jscpd\nDuplicate code detector for 220+ languages — plus dead code, complexity hotspots, duplication and health trends over git history, and one health score for the whole codebase. Rust engine, self-contained binary, AI-ready with an MCP server and a token-efficient reporter.\nDocumentation:\njscpd tokenizes each of its 224 supported formats the way that language defines it — its own comment and string rules, not generic text — then finds duplicated token sequences across files with a rolling Rabin-Karp hash. Opt-in passes catch copies that differ only in names or values (Type-2) or that have a few edited lines (Type-3), and an experimental one uses a code embedding model for functions that do the same thing written differently (Type-4). See How detection works for the full mechanism, and Supported formats for the full list.\nBeyond duplicates, jscpd also finds dead code ( --dead-code ), ranks files by complexity ( --complexity ), tracks duplication and health over git history ( --history ), and rolls it all into one health score ( --health ) — see Features below.\nQuick Start\nThen scan a project:\nOther install methods\nMethod Command Notes\nnpm npm install -g jscpd Installs the jscpd co"
+    },
+    {
+      "name": "linagora/openrag",
+      "url": "https://github.com/linagora/openrag",
+      "summary": "An open source, modular, lightweight, and extensible RAG application stack, designed for anyone and everyone.",
+      "stars": 274,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "🦫 OpenRag — Sovereign, Open Source RAG\nOpenRag is a modular, production-grade Retrieval-Augmented Generation (RAG) framework. It runs entirely on your own infrastructure, with every parser, chunking strategy and retrieval method configurable — 100% open source, no black boxes, no lock-in.\nBuilt by Linagora, OpenRag is a sovereign-by-design alternative to mainstream RAG stacks.\nIt is the RAG engine behind Twake.ai.\nTable of Contents\n🦫 OpenRag — Sovereign, Open Source RAG\nTable of Contents\n🎯 Goals\n✨ Key Features\n🚧 Coming Soon\n🚀 Installation\nPrerequisites\nInstallation and Configuration\n🔧 Troubleshooting\n🤝 Support and Contributing\n📜 License\n🎯 Goals\nRun state-of-the-art RAG in production, on infrastructure you control\nKeep every component swappable — parsers, chunkers, retrievers, models\nMake answers verifiable, with citations back to the source document and page\nBuild in the open, with the community\n✨ Key Features\n📁 Rich File Format Support\nOpenRag supports a comprehensive range of file formats for seamless document ingestion:\nText Files : txt , md\nTabular Data : csv , xlsx , xlsm - Row-preserving batch ingestion with independent table extraction, worksheet context, and formula metadat"
+    },
+    {
+      "name": "Verlintas/BetterAIChat",
+      "url": "https://github.com/Verlintas/BetterAIChat",
+      "summary": "Native Android AI agent: use your own API keys (OpenAI/Anthropic/Gemini), opencode-style modes, device tools, Shizuku shell, screen analysis, web search, custom Skills, voice assistant",
+      "stars": 125,
+      "language": "Kotlin",
+      "topics": [
+        "agent",
+        "ai",
+        "android",
+        "chatbot",
+        "compose",
+        "function-calling",
+        "kotlin",
+        "llm",
+        "opencode",
+        "shizuku"
+      ],
+      "readme_excerpt": "BetterAIChat\n简体中文 · English\nA native Android AI assistant that uses your own API keys . Chat with leading LLMs, and let the AI operate your phone — open apps, take screenshots, search the web, run shell commands, and follow reusable Skills.\nUnlike mainstream AI apps, BetterAIChat is a local-first agent : your API keys are encrypted on-device, there is no cloud, and the AI can actually do things on your device through function calling.\nScreenshots\nConversations Chat Settings\nFeatures\nChat & models\nMultiple providers : OpenAI-compatible (OpenAI, DeepSeek, Moonshot, Qwen, Ollama, any gateway), Anthropic Claude, Google Gemini\nStreaming replies with Markdown rendering, thinking-process display (reasoning stream), blinking cursor\nAgent picker : per-conversation Agent selection; built-in model catalog + server model fetch ( /v1/models )\nContext usage tracking in the header ( 117.3K (12%) )\nContext compression : summarize long conversations to free the window\nAI auto-titles for conversations; prompt templates (translate / summarize / polish / write / explain code / brainstorm)\nAgents — one-tap setup, one per conversation\nAn Agent bundles a full configuration: provider + API key + model + t"
+    },
+    {
+      "name": "getsentry/MobileBuildMCP",
+      "url": "https://github.com/getsentry/MobileBuildMCP",
+      "summary": "A Model Context Protocol (MCP) server and CLI that provides tools for agent use when working on iOS and macOS projects.",
+      "stars": 6696,
+      "language": "TypeScript",
+      "topics": [
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "model-context-protocol-servers",
+        "tag-non-production",
+        "xcode",
+        "xcodebuild"
+      ],
+      "readme_excerpt": "A Model Context Protocol (MCP) server and CLI that provides tools for agent use when working on iOS and macOS projects.\nInstallation\nMobileBuildMCP ships as a single package with two modes: a CLI for direct terminal use and an MCP server for AI coding agents. Either install method gives you both.\nOption A — Homebrew\nOption B — npm (Node.js 18+)\nVerify either install:\nConnect your MCP client\nDrop-in config snippets for Cursor, Claude Code, Codex, can be found in the official docs page MCP Clients. Most clients can also run the MCP server on demand via npx -y mobilebuildmcp@latest mcp without a global install.\nRequirements\nmacOS 14.5 or later\nXcode 16.x or later\nNode.js 18.x or later (not required for Homebrew installation)\nSkills\nMobileBuildMCP now includes two optional agent skills:\nMCP Skill : Primes the agent with instructions on how to use the MCP server's tools (optional when using the MCP server).\nCLI Skill : Primes the agent with instructions on how to navigate the CLI (recommended when using the CLI).\nTo install with a global binary:\nOr install directly via npx without a global install:\nFor further information on installing skills, see Agent Skills.\nNotes\nMobileBuildMCP requ"
+    },
+    {
+      "name": "drmingler/smart-llm-loader",
+      "url": "https://github.com/drmingler/smart-llm-loader",
+      "summary": "smart-llm-loader is a lightweight yet powerful Python package that transforms any document into LLM-ready chunks. Spend less time on preprocessing headaches and more time building what matters. From RAG systems to chatbots to document Q&A, SmartLLMLoader handles the heavy lifting so you can focus on creating exceptional AI applications.",
+      "stars": 237,
+      "language": "Python",
+      "topics": [
+        "chatbot",
+        "chunking",
+        "claude",
+        "gemini",
+        "langchain",
+        "llama-index",
+        "markdown",
+        "openai",
+        "pdf-converter",
+        "pdf-parser",
+        "pdf-to-markdown",
+        "rag"
+      ],
+      "readme_excerpt": "SmartLLMLoader\nsmart-llm-loader is a lightweight yet powerful Python package that transforms any document into LLM-ready chunks. It handles the entire document processing pipeline:\n📄 Converts documents to clean markdown\n🔍 Built-in OCR for scanned documents and images\n✂️ Smart, context-aware text chunking\n🔌 Seamless integration with LangChain and LlamaIndex\n📦 Ready for vector stores and LLM ingestion\nSpend less time on preprocessing headaches and more time building what matters. From RAG systems to chatbots to document Q&A,\nSmartLLMLoader handles the heavy lifting so you can focus on creating exceptional AI applications.\nSmartLLMLoader's chunking approach has been benchmarked against traditional methods, showing superior performance particularly when paired with Google's Gemini Flash model. This combination offers an efficient and cost-effective solution for document chunking in RAG systems. View the detailed performance comparison here.\nFeatures\nSupport for multiple LLM providers\nIn-built OCR for scanned documents and images\nFlexible document type support\nSupports different chunking strategies such as: context-aware chunking and page-based chunking\nSupports custom prompts and custo"
+    },
+    {
+      "name": "ryanhex53/gpt-po",
+      "url": "https://github.com/ryanhex53/gpt-po",
+      "summary": "command tool for translate po files by using LLM api, support openai/anthropic/google models",
+      "stars": 118,
+      "language": "TypeScript",
+      "topics": [
+        "anthropic",
+        "chatgpt",
+        "claude",
+        "gemini",
+        "gettext",
+        "google",
+        "openai",
+        "translation"
+      ],
+      "readme_excerpt": "PO File Translation Tool for ChatGPT\nTranslation tool for gettext (po) files that supports custom system prompts and user dictionaries. It also supports translating specified po files to a designated target language and updating po files based on pot files.\nSupported LLM Providers: OpenAI (GPT), Anthropic (Claude), and Google (Gemini)\nRead in other languages: English 简体中文\nInstallation\nSet API KEY before using this tool. Depending on the provider, use OPENAI API KEY , ANTHROPIC API KEY , or GEMINI API KEY .\nIt is recommended to use paid APIs to improve translation speed, as free tiers are often slower and have usage restrictions.\nEnvironment Variables\nOPENAI API KEY : OpenAI API key.\nOPENAI API HOST : OpenAI API host (default:\nANTHROPIC API KEY : Anthropic API key.\nANTHROPIC API HOST : Anthropic API host.\nGEMINI API KEY : Google Gemini API key.\nGEMINI API HOST : Google Gemini API host.\nMODEL TMP : Model temperature (default: 0.1). This will override provider-specific temperature settings.\nUsage Scenarios\ngpt-po sync --po --pot Update the po file based on the pot file, while preserving the original translations.\ngpt-po --po Translate specified po files to a designated target language"
+    }
+  ]
+}

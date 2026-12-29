@@ -1,0 +1,611 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-07-10T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/mediar-ai/mcp-server-macos-use",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "mediar-ai/mcp-server-macos-use",
+        "url": "https://github.com/mediar-ai/mcp-server-macos-use",
+        "summary": "AI agent that controls computer with OS-level tools, MCP compatible, works with any model",
+        "stars": 366,
+        "language": "Swift",
+        "topics": [],
+        "readme_excerpt": "mcp-server-macos-use\nOfficial website:\nModel Context Protocol (MCP) server in Swift. It allows controlling macOS applications by leveraging the accessibility APIs, primarily through the MacosUseSDK .\nYou can use it in Claude Desktop or other compatible MCP-client.\nThe server listens for MCP commands over standard input/output ( stdio ) and exposes several tools to interact with applications.\nAvailable Tools\nThe server exposes the following tools via the CallTool MCP method:\n1. macos-use open application and traverse\nDescription: Opens or activates a specified application and then traverses its accessibility tree.\nParameters:\nidentifier (String, Required): The application's name, bundle ID, or file path.\n2. macos-use click and traverse\nDescription: Simulates a mouse click at specific coordinates within the window of the target application (identified by PID) and then traverses its accessibility tree.\nParameters:\npid (Number, Required): The Process ID (PID) of the target application.\nx (Number, Required): The X-coordinate for the click (relative to the window/screen, depending on SDK behavior).\ny (Number, Required): The Y-coordinate for the click.\n3. macos-use type and traverse\nDescr"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 mediar-ai/mcp-server-macos-use，AI agent that controls computer with OS-level tools, MCP com",
+        "tech_highlights": [
+          "Swift 项目, 366 stars"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(366 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/sunchaokun/PPT-Design-Skill",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "sunchaokun/PPT-Design-Skill",
+        "url": "https://github.com/sunchaokun/PPT-Design-Skill",
+        "summary": "Precision PPT design skill for OpenCode/Claude Code/Codex, with 40,000+ styles, pixel-perfect Build Mode control, AI image generation, and fully editable PPTX. 面向专业演示设计场景，帮助用户从需求分析、视觉方向选择到原生可编辑 PPTX 交付，打造高质量、可持续修改的演示文稿。",
+        "stars": 568,
+        "language": "Python",
+        "topics": [
+          "ai-coding-tools",
+          "claude-code-skills",
+          "codex",
+          "codex-skill",
+          "codex-skills",
+          "dsh-plugin",
+          "opencode-skills",
+          "ppt",
+          "pptx",
+          "pptx-generator",
+          "presentation-design",
+          "skill"
+        ],
+        "readme_excerpt": "PPT Design Skill\n原生可编辑 · 视觉设计驱动\n一个以设计决策和交付质量为核心的 PowerPoint skill。PPTX 的实际生成由已发布的\npptx-designer Python 标准库\n负责；本 Skill 负责需求确认、结构设计、视觉方案、生成编排、PNG 视觉验收\n以及返工交付。\nEnglish README · 中文使用手册 ·\n真实案例 · 安装说明\n先选对生成模式\n交付级任务，默认选择 Build Mode\n如果你的 PPT 要交给客户、管理层、投资人或正式会议使用，优先使用\nBuild Mode 。它允许 LLM 逐页规划结构、锁定视觉方向、精确控制布局，\n并在 PPTX → PDF → PNG 后进行视觉复核和返工，是三种模式中视觉控制力和\n交付确定性最高的路径。\n模式 最适合 布局控制 速度 推荐度\nBuild Mode ⭐ 客户交付、提案、战略、路演、 editorial、正式汇报 最高：逐页、逐元素控制 中等 首选\nFreeStyle Mode 快速探索、方向草稿、内容已经明确的轻量 PPT 中等：由 generate ppt() 自动编排 最快 探索优先\nVI Build Mode 已有企业模板、母版或品牌规范的 PPT 受模板约束：提取并保持品牌 DNA 中等 模板优先\n如何判断\n你关心“最终看起来是否专业”，而不是只要一个草稿： Build Mode ；\n你想快速验证主题、内容或风格方向： FreeStyle Mode ；\n你必须沿用企业模板、Logo、字体和版式： VI Build Mode 。\nFreeStyle 的 generate ppt(query=...) 和\ngenerate ppt(content=...) 是同一个模式的两种输入方式，不是两条独立\n的生成引擎。无论选择哪种模式，正式交付都必须经过 PNG 视觉检查。\n推荐决策： 不确定时使用 Build Mode；只有在明确追求速度或\n必须服从现有模板时，才选择 FreeStyle 或 VI Build Mode。\nSkill 的核心价值：保证设计决策与交付质量\npptx-designer 负责把设计决策生成成可编辑 PPTX；本 Skill 负责保证设计\n决策和交付过程的质量：\n技术上“运行成功”不等于设计完成。Skill 会直接检查导出的 PNG，判断页面\n是否有视觉重心、合理密度、清晰层级、完整构图，以及是否真正符合用户需求。\n只有通过两道门并完成必要返工，才进入用户确认与交付：第一门检查整体视觉\n效果与客户级完成度；第二门检查严重缺陷、需求覆盖和可编辑性。\n生成前，LLM 会把用户需求整理成可追踪的视觉验收合同；生成 PNG 后，逐项\n对照需求和页面证据，记录 PASS 、 NEEDS REVISION 或 BLOCKED 。因此"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 sunchaokun/PPT-Design-Skill，Precision PPT design skill for OpenCode/Claude Code/Codex, w",
+        "tech_highlights": [
+          "Python 项目, 568 stars",
+          "标签: ai-coding-tools, claude-code-skills, codex"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(568 stars)和标签(ai-coding-tools, claude-code-skills, codex)的启发式评分。",
+        "suggested_tags": [
+          "ai-coding-tools",
+          "claude-code-skills",
+          "codex",
+          "codex-skill",
+          "codex-skills"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/joaoh82/rust_sqlite",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "joaoh82/rust_sqlite",
+        "url": "https://github.com/joaoh82/rust_sqlite",
+        "summary": "SQLRite - Simple embedded database modeled off SQLite in Rust",
+        "stars": 1092,
+        "language": "Rust",
+        "topics": [
+          "computer-science",
+          "database-design",
+          "databases",
+          "rust-lang",
+          "sqlite-architecture"
+        ],
+        "readme_excerpt": "Rust-SQLite (SQLRite)\n===\nRust-SQLite , aka SQLRite , is a simple embedded database modeled off SQLite , but developed with Rust . The goal is get a better understanding of database internals by building one.\nWhat I cannot create, I do not understand.\n— Richard Feynman\n📖 Project website + docs: the marketing + getting-started site is in web/ (Next.js 15 + Tailwind v4). Run cd web && npm install && npm run dev to preview locally; deploys to Vercel out of the box.\nkey\nvalue\nof the project going on over here.\nso we can keep building cool stuff. (coming soon)\n<a href=\"\nRead the series of posts about it:\nWhat would SQLite look like if written in Rust?\nPart 0 - Overview\nPart 1 - Understanding SQLite and Setting up CLI Application and REPL\nPart 2 - SQL Statement and Meta Commands Parser + Error Handling\nPart 3 - Understanding the B-Tree and its role on database design\nCREATE TABLE and INSERT Statements\nDesktop app\nA cross-platform Tauri 2.0 + Svelte 5 desktop GUI ships alongside the REPL (see desktop/ and docs/desktop.md for details).\nPrebuilt installers — download from the latest desktop release:\nPlatform Files\nLinux x86 64 .AppImage , .deb (Debian/Ubuntu), .rpm (Fedora/RHEL)\nmacOS Apple"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 joaoh82/rust_sqlite，SQLRite - Simple embedded database modeled off SQLite in Rus",
+        "tech_highlights": [
+          "Rust 项目, 1092 stars",
+          "标签: computer-science, database-design, databases"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(1092 stars)和标签(computer-science, database-design, databases)的启发式评分。",
+        "suggested_tags": [
+          "computer-science",
+          "database-design",
+          "databases",
+          "rust-lang",
+          "sqlite-architecture"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/vercel/ai",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "vercel/ai",
+        "url": "https://github.com/vercel/ai",
+        "summary": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents ",
+        "stars": 28771,
+        "language": "TypeScript",
+        "topics": [
+          "anthropic",
+          "artificial-intelligence",
+          "gemini",
+          "generative-ai",
+          "generative-ui",
+          "javascript",
+          "language-model",
+          "llm",
+          "nextjs",
+          "openai",
+          "react",
+          "svelte",
+          "typescript",
+          "vercel",
+          "vue"
+        ],
+        "readme_excerpt": "AI SDK\nThe AI SDK is the TypeScript library for working with AI models—whether you're building a Node.js script, a backend API, a multi-step agent, or a full-stack web app.\nTo learn more, check out the Documentation and API Reference.\nWhy AI SDK?\nEven if you only use a single model provider, AI SDK gives you a cleaner, safer TypeScript API than raw REST SDKs:\nType-safe structured outputs — Validate model responses directly against Zod, Valibot, or JSON Schema via Output.object() .\nAutomatic multi-step tool loops — Define typed tools with tool() and let generateText , streamText , or ToolLoopAgent handle execution loops and message state.\nErgonomic streaming — Consume textStream or fullStream as standard async iterables without manual SSE parsing.\nBeyond text — First-class APIs for embeddings, reranking, image generation, speech, transcription, video, and realtime—not just chat.\nBuilt for production & testing — Includes mock models ( ai/test ), middleware, MCP clients, OpenTelemetry, batch and file APIs, and local DevTools.\nAny model, zero lock-in — Access 100+ models out of the box through Vercel AI Gateway with 'provider/model' strings, or connect directly via provider packages li"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 vercel/ai，The AI Toolkit for TypeScript. From the creators of Next.js,",
+        "tech_highlights": [
+          "TypeScript 项目, 28771 stars",
+          "标签: anthropic, artificial-intelligence, gemini"
+        ],
+        "relevance_score": 7,
+        "reason": "基于热度(28771 stars)和标签(anthropic, artificial-intelligence, gemini)的启发式评分。",
+        "suggested_tags": [
+          "anthropic",
+          "artificial-intelligence",
+          "gemini",
+          "generative-ai",
+          "generative-ui"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/remorses/usecomputer",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "remorses/usecomputer",
+        "url": "https://github.com/remorses/usecomputer",
+        "summary": "Fast computer automation CLI for AI agents. Control any desktop with screenshots, clicks, typing, scrolling, and more.",
+        "stars": 363,
+        "language": "Zig",
+        "topics": [],
+        "readme_excerpt": "usecomputer\nDesktop automation CLI for AI agents. Screenshot, click, type, scroll, and drag on macOS, Linux, and Windows.\nNative Zig backend. No Node.js runtime required.\nFeatures\nScreenshot with coord-map so clicks land on the real screen\nMouse move, click, drag, and scroll\nKeyboard type and press\nWindow-scoped capture for focused agent loops\nObserve global input as SSE on macOS\nInstall\nAgent skill\nIf you use an AI coding agent (OpenCode, Claude Code, etc.), install the usecomputer skill so the agent knows how to use the CLI correctly:\nThe skill teaches the screenshot → act → screenshot feedback loop, coord-map usage, and window-scoped screenshot workflow.\nRequirements\nmacOS. Accessibility permission enabled for your terminal app\nLinux. X11 session with DISPLAY set (Wayland via XWayland works too)\nWindows. Run in an interactive desktop session. Automation input is blocked on a locked desktop\nQuick start\nLibrary usage\nThese exported functions mirror the native command shapes used by the Zig N-API module. Optional native fields are passed as null when absent.\nScreenshot scaling and coord-map\nusecomputer screenshot always scales the output image so the longest edge is at most 1568 px"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 remorses/usecomputer，Fast computer automation CLI for AI agents. Control any desk",
+        "tech_highlights": [
+          "Zig 项目, 363 stars"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(363 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/mediar-ai/mcp-server-macos-use",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/sunchaokun/PPT-Design-Skill",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/joaoh82/rust_sqlite",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/vercel/ai",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/remorses/usecomputer",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 5,
+        "passed_count": 0
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-07-10.json",
+    "knowledge/articles/2026-07-10-github-trending-mediar-ai-mcp-server-macos-use.json",
+    "knowledge/articles/2026-07-10-github-trending-sunchaokun-ppt-design-skill.json",
+    "knowledge/articles/2026-07-10-github-trending-joaoh82-rust-sqlite.json",
+    "knowledge/articles/2026-07-10-github-trending-vercel-ai.json",
+    "knowledge/articles/2026-07-10-github-trending-remorses-usecomputer.json",
+    "knowledge/metrics/cost-2026-07-10.json"
+  ],
+  "flagged_at": "2026-12-28T17:04:31Z",
+  "iteration": 1,
+  "analyses_count": 5,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 mediar-ai/mcp-server-macos-use，AI agent that controls computer with OS-level tools, MCP com",
+      "tech_highlights": [
+        "Swift 项目, 366 stars"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(366 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 sunchaokun/PPT-Design-Skill，Precision PPT design skill for OpenCode/Claude Code/Codex, w",
+      "tech_highlights": [
+        "Python 项目, 568 stars",
+        "标签: ai-coding-tools, claude-code-skills, codex"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(568 stars)和标签(ai-coding-tools, claude-code-skills, codex)的启发式评分。",
+      "suggested_tags": [
+        "ai-coding-tools",
+        "claude-code-skills",
+        "codex",
+        "codex-skill",
+        "codex-skills"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 joaoh82/rust_sqlite，SQLRite - Simple embedded database modeled off SQLite in Rus",
+      "tech_highlights": [
+        "Rust 项目, 1092 stars",
+        "标签: computer-science, database-design, databases"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(1092 stars)和标签(computer-science, database-design, databases)的启发式评分。",
+      "suggested_tags": [
+        "computer-science",
+        "database-design",
+        "databases",
+        "rust-lang",
+        "sqlite-architecture"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 vercel/ai，The AI Toolkit for TypeScript. From the creators of Next.js,",
+      "tech_highlights": [
+        "TypeScript 项目, 28771 stars",
+        "标签: anthropic, artificial-intelligence, gemini"
+      ],
+      "relevance_score": 7,
+      "reason": "基于热度(28771 stars)和标签(anthropic, artificial-intelligence, gemini)的启发式评分。",
+      "suggested_tags": [
+        "anthropic",
+        "artificial-intelligence",
+        "gemini",
+        "generative-ai",
+        "generative-ui"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 remorses/usecomputer，Fast computer automation CLI for AI agents. Control any desk",
+      "tech_highlights": [
+        "Zig 项目, 363 stars"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(363 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/mediar-ai/mcp-server-macos-use",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/sunchaokun/PPT-Design-Skill",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/joaoh82/rust_sqlite",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/vercel/ai",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/remorses/usecomputer",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 0,
+      "total_count": 5,
+      "passed_count": 0
+    }
+  },
+  "errors": []
+}

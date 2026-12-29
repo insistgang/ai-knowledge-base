@@ -94,6 +94,99 @@
         "python",
         "statistical-properties"
       ]
+    },
+    {
+      "name": "endee-io/endee",
+      "url": "https://github.com/endee-io/endee",
+      "summary": "Endee.io – A high-performance vector database, designed to handle up to 1B vectors on a single node, delivering significant performance gains through optimized indexing and execution. Also available in the cloud at https://endee.io and under the Endee Enterprise license. Free 30-day evaluation: https://docs.endee.io/v2/quick-start/enterprise",
+      "stars": 1279,
+      "language": "unknown",
+      "topics": [
+        "ai-search",
+        "ai-search-engine",
+        "ann",
+        "endee",
+        "hnsw",
+        "hybrid-search",
+        "image-search",
+        "vector",
+        "vector-database",
+        "vector-search-engine"
+      ],
+      "readme_excerpt": "Endee\nEndee.io – A high-performance vector database, designed to handle up to 1B\nvectors on a single node, delivering significant performance gains through\noptimized indexing and execution.\nEndee is built on proprietary algorithms. It is available in the cloud and\nunder the Endee Enterprise license .\nThis repository does not contain source code.\nEndee Cloud\nEndee is available as a fully managed cloud service.\n👉 Get started with Endee Cloud\nEndee Enterprise\nEndee is available as Endee Enterprise . It is actively developed and\nfully supported.\nA free 30-day evaluation license is available for testing.\n👉 Get started with Endee Enterprise\nThe documentation covers:\nInstallation and setup\nHow to request your 30-day evaluation license\nLicensing options for production use\n© 2026 Endee. All rights reserved."
+    },
+    {
+      "name": "Maximilian-Winter/llama-cpp-agent",
+      "url": "https://github.com/Maximilian-Winter/llama-cpp-agent",
+      "summary": "The llama-cpp-agent framework is a tool designed for easy interaction with Large Language Models (LLMs). Allowing users to chat with LLM models, execute structured function calls and get structured output. Works also with models not fine-tuned to JSON output and function calls.",
+      "stars": 672,
+      "language": "Python",
+      "topics": [
+        "agents",
+        "function-calling",
+        "llamacpp",
+        "llm",
+        "llm-agent",
+        "llm-framework",
+        "llms",
+        "parallel-function-call"
+      ],
+      "readme_excerpt": "llama-cpp-agent\nNot Longer Maintained. Use instead ToolAgents or other Python agentic frameworks.\n[ ]\nIntroduction\nThe llama-cpp-agent framework is a tool designed to simplify interactions with Large Language Models (LLMs). It provides an interface for chatting with LLMs, executing function calls, generating structured output, performing retrieval augmented generation, and processing text using agentic chains with tools.\nThe framework uses guided sampling to constrain the model output to the user defined structures. This way also models not fine-tuned to do function calling and JSON output will be able to do it.\nThe framework is compatible with the llama.cpp server, llama-cpp-python and its server, and with TGI and vllm servers.\nKey Features\nSimple Chat Interface : Engage in seamless conversations with LLMs.\nStructured Output : Generate structured output (objects) from LLMs.\nSingle and Parallel Function Calling : Execute functions using LLMs.\nRAG - Retrieval Augmented Generation : Perform retrieval augmented generation with colbert reranking.\nAgent Chains : Process text using agent chains with tools, supporting Conversational, Sequential, and Mapping Chains.\nGuided Sampling : Allow"
+    },
+    {
+      "name": "youngyangyang04/llm-master",
+      "url": "https://github.com/youngyangyang04/llm-master",
+      "summary": "大模型（LLM）全栈学习路线与中文教程🔥：覆盖 Prompt Engineering、RAG、AI Agent、MCP、微调、模型部署、Transformer、AI 编程与大厂面试，从入门到生产实践。",
+      "stars": 1983,
+      "language": "unknown",
+      "topics": [
+        "agent",
+        "large-language-models",
+        "llm",
+        "llm-learning",
+        "llm-tutorial",
+        "rag"
+      ],
+      "readme_excerpt": "LLM-Master\n本仓库资料来自卡码笔记-大模型专栏。\n程序员的大模型全栈学习路线\n从第一次调用模型 API，到构建可评估的 RAG、可靠的 Agent 与可上线的 AI 系统。\n开始学习 · 全部教程 · 专题索引 · 面试题库\n网上从来不缺大模型资料，缺的是一条真正适合程序员的学习路径。\nLLM Master 不是零散文章的合集，而是一套从 基础认知 → 应用开发 → RAG → Agent → 微调与部署 → Transformer → 项目与面试 逐级展开的完整知识体系。它关心的不只是“这个概念是什么”，更关心：为什么这样设计、工程上如何落地、出了问题怎么排查、面试时如何讲清楚。\n如果你有 Java、C++、Go、Python 或前端开发基础，希望进入大模型应用开发、Agent 工程或 AI 后端，这个仓库就是为你准备的。\n为什么选择 LLM Master\n你会得到什么\n🧭 完整路线 从入门到生产与面试，按知识依赖组织，不再面对一堆文章无从下手\n🧱 工程视角 聚焦 API、数据、检索、工具、状态、评估、性能、成本和可靠性\n🔬 原理与代码 从 Q/K/V、Attention 到手写 Tiny Transformer，把黑盒逐层拆开\n🛠️ 项目导向 每个阶段都有可交付项目和完成标准，学完能做、能讲、能写进简历\n🎯 面试闭环 覆盖 RAG、Agent、微调、Transformer、AI 编程及真实大厂面经\n🔄 持续更新 跟进 Agent Harness、Context Engineering、MCP、多 Agent 等前沿工程实践\n大模型开发知识全景\n方向 核心内容 学习入口\nAI使用 ChatGPT、GPT-6 Astra、Claude Opus 5、Fable 5.1 GPT/Claude会员充值、国内如何使用Claude、API调用\n基础认知 LLM 关键词、训练流程、岗位选择、Token 与 API 成本 开发者入门\n模型应用 Prompt、结构化输出、流式响应、Function Calling、上下文工程 应用开发路线\nRAG Chunk、Embedding、向量数据库、混合检索、Rerank、评估 RAG 专题\nAgent ReAct、工具设计、规划、记忆、状态、失败恢复、评估 Agent 路线\nMulti-Agent Planner/Worker/Reviewer、DAG、任务包、通信与上下文治理 Agent 专题\n微调 SFT、RLHF、DPO、LoRA、QLoRA、蒸馏与 RAG 选型 微调专题\n推理与部署 vLLM、SGLang、KV Cache、PagedAttention、量化、压测 部署专题\nTransformer Q/K/V、Attention、位置编码、FFN、LayerNorm、完整实现 Transformer 专题\nA"
+    },
+    {
+      "name": "sqliteai/sqlite-vector",
+      "url": "https://github.com/sqliteai/sqlite-vector",
+      "summary": "SQLite-Vector is a cross-platform, ultra-efficient SQLite extension that brings vector search capabilities to your embedded database.",
+      "stars": 1254,
+      "language": "C",
+      "topics": [],
+      "readme_excerpt": "<a href=\"\nSQLite-Vector\nProduction-grade vector search inside SQLite.\nExact search, SIMD distance kernels, and SIMD 2/3/4-bit TurboQuant scans — runs anywhere SQLite runs: mobile, browser, edge, server.\n·\n<a href=\" ·\n<a href=\" ·\n<a href=\"\nData:\n<a href=\" ·\n<a href=\" ·\n<a href=\" ·\n<a href=\"\nAI:\n<a href=\" ·\n<a href=\" ·\n<a href=\" ·\n<a href=\"\nBuilding RAG or semantic search? SQLite-Vector ships as an extension you can drop into any SQLite app. Need it managed with sync and auth? SQLite Cloud free tier gives you 512 MB and 20 connections, no credit card.\nSQLite Vector\nSQLite Vector is a cross-platform, ultra-efficient SQLite extension that brings vector search capabilities to your embedded database. It works seamlessly on iOS, Android, Windows, Linux, and macOS , using just 30MB of memory by default. With support for Float32, Float16, BFloat16, Int8, UInt8, 1Bit, and TurboQuant 2/3/4-bit quantization , plus highly optimized distance functions , it's the ideal solution for Edge AI applications.\nSQLite-Vector includes TurboQuant , a compact data-oblivious vector quantizer inspired by the Google Research paper TurboQuant: Online Vector Quantization with Near-Optimal Distortion Rate. It sto"
+    },
+    {
+      "name": "lukaszliniewicz/Pandrator",
+      "url": "https://github.com/lukaszliniewicz/Pandrator",
+      "summary": "Turn PDFs and EPUBs into audiobooks; subtitles or videos into dubbed videos (including translation), and more. For free. Pandrator uses local models, including voice-cloning (instant, RVC-enhanced, XTTS fine-tuning) and LLM processing. It aspires to be a user-friendly app with a GUI, an installer and all-in-one packages.",
+      "stars": 668,
+      "language": "Python",
+      "topics": [
+        "audiobook",
+        "audiobook-creator",
+        "audiobook-maker",
+        "chatterbox",
+        "dubbing",
+        "dubbing-ai",
+        "kokoro",
+        "pdf-to-audio",
+        "rvc",
+        "silero",
+        "subtitle-to-speech",
+        "subtitle-to-voice",
+        "text-processing",
+        "text-to-speech",
+        "voice-clone",
+        "voice-cloning",
+        "voiceover",
+        "voxtral",
+        "xtts",
+        "xttsv2"
+      ],
+      "readme_excerpt": "Pandrator\nMake audiobooks, subtitles, voiceovers, sounds, and music in one workspace.\nWebsite\n· Tutorials with screenshots\n· Voice samples\n· Po polsku\nTurn a book into something you can listen to. Transcribe a recording, translate\nits subtitles, or give it a new voice. Add sound effects and background music.\nPandrator brings the steps together in a browser interface, with room to review\nand refine the result as you go.\nRun speech and transcription models on your own computer, connect a cloud\nprovider, or let your AI assistant help through MCP. Start with one workflow\nand add more when you need them.\nThe quick model guide and\nbroader model and language matrix help you choose a\nvoice, language, and setup that suit your computer.\nPandrator Manager installs the application and the engines you choose, then\nopens Pandrator in your browser. Older workspace data can still be imported.\nFor the retired Qt desktop interface, use an\nolder release.\nWindows 10/11 and Linux desktop · x86-64 · Pandrator 0.21.3 / Manager 0.9.41\nLinux needs glibc 2.38 (Ubuntu 24.04, Debian 13, Fedora 39 or later); with an NVIDIA card Ubuntu 22.04 and Debian 12 also work. Reserve about 5 GB of free disk space for a f"
     }
   ]
 }

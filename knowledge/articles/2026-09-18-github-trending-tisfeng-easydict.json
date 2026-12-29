@@ -1,0 +1,33 @@
+{
+  "id": "github-20260918-tisfeng-easydict",
+  "title": "tisfeng/Easydict: Easydict 是免费开源的 macOS 词典与翻译应用，支持划词翻译、离线 OCR、系统词典、MDict 及 20+",
+  "source": "github-trending",
+  "source_url": "https://github.com/tisfeng/Easydict",
+  "collected_at": "2026-09-18T00:00:00Z",
+  "summary": "Easydict 是免费开源的 macOS 词典与翻译应用，支持划词翻译、离线 OCR、系统词典、MDict 及 20+ 翻译/AI 服务，含本地 Ollama 模型。",
+  "analysis": {
+    "tech_highlights": [
+      "Swift 原生 macOS 应用，开箱即用并自动检测语言",
+      "集成 20+ 服务：Apple 词典、MDict、有道、DeepL、Google、Bing、OpenAI、Gemini、Claude、DeepSeek 等",
+      "支持离线 OCR 截屏取词与多服务结果同窗对比",
+      "支持 Ollama 本地模型及 Codex、Claude Code 等命令行工具接入"
+    ],
+    "relevance_score": 7,
+    "reason": "对 macOS 开发者和日常翻译/查词用户有直接实用价值，架构上展示了多翻译服务聚合与本地 LLM 接入的实践；但属于桌面应用而非通用基础设施，影响面有限。",
+    "risks": []
+  },
+  "tags": [
+    "macos",
+    "swift",
+    "translation",
+    "ocr",
+    "llm",
+    "dictionary",
+    "open-source"
+  ],
+  "audience": [
+    "developer",
+    "end-user"
+  ],
+  "status": "reviewed"
+}

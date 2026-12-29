@@ -94,6 +94,113 @@
         "python",
         "statistical-properties"
       ]
+    },
+    {
+      "name": "lightonai/next-plaid",
+      "url": "https://github.com/lightonai/next-plaid",
+      "summary": "NextPlaid, ColGREP: Multi-vector search, from database to coding agents.",
+      "stars": 636,
+      "language": "Rust",
+      "topics": [
+        "agentic-rag",
+        "cli",
+        "grep",
+        "multi-vector",
+        "vector-database"
+      ],
+      "readme_excerpt": "NextPlaid & ColGREP\nNextPlaid is a multi-vector search engine. ColGREP is semantic code search, built on it.\nColGREP\n·\nNextPlaid\n·\nModels\nColGREP\nSemantic code search for your terminal and your coding agents. Searches combine regex filtering with semantic ranking. All local, your code never leaves your machine.\nQuick start\nInstall with Homebrew (macOS / Linux):\nor with the shell installer :\ncolgrep --install-agent downloads the local model behind agent mode (one-time, 2.5 GB): a small model that explores your codebase like a sub-agent and returns the code locations that answer a question. To install colgrep alone, drop the && … part; you can run colgrep --install-agent later.\nBuild the index:\nSearch:\nOr ask the agent: it searches with colgrep, reads the candidates, and returns the exact lines that answer the question (after colgrep --install-agent ):\nThat's it. No server, no API, no dependencies. ColGREP is a single Rust binary with everything baked in. colgrep init builds the index for the first time. After that, every search detects file changes and updates the index automatically before returning results.\nRegex meets semantics:\nChange the model\nThe default is lightonai/LateOn-Co"
+    },
+    {
+      "name": "opendilab/LightRFT",
+      "url": "https://github.com/opendilab/LightRFT",
+      "summary": "LightRFT: Light, Efficient, Omni-modal & Reward-model Driven Reinforcement Fine-Tuning Framework",
+      "stars": 375,
+      "language": "Python",
+      "topics": [
+        "dapo",
+        "grpo",
+        "llm",
+        "llm-training",
+        "multi-modal",
+        "reinforcement-learning",
+        "reward-model",
+        "rft",
+        "vlm"
+      ],
+      "readme_excerpt": "LightRFT\nLight, Efficient, Omni-modal & Reward-model Driven Reinforcement Fine-Tuning Framework\nEnglish 简体中文\nOverview\nLightRFT (Light Reinforcement Fine-Tuning) is a reinforcement fine-tuning framework for large language models (LLMs) and vision-language or multimodal generative models (VLMs). It provides a structured and extensible workflow for reinforcement learning with verifiable rewards (RLVR), reinforcement learning from human feedback (RLHF), and model-reward-driven policy optimization, covering policy sampling, reward computation, advantage estimation, and policy updates. The repository also includes reward-model training and on-policy distillation workflows.\nLightRFT uses torchrun and PyTorch distributed communication as its runtime foundation. A unified Strategy interface connects FSDP v2 and DeepSpeed ZeRO training backends with SGLang and vLLM rollout backends. Current code paths and examples include text, image, video, and audio tasks. “Omni-modal” means that the repository contains dedicated model, data, or example paths for these modalities; it does not imply that every model and modality combination works without adaptation.\nThis document describes repository versio"
+    },
+    {
+      "name": "open-gsd/gsd-pi",
+      "url": "https://github.com/open-gsd/gsd-pi",
+      "summary": "A powerful meta-prompting, context engineering and spec-driven development system that enables agents to work for long periods of time autonomously without losing track of the big picture",
+      "stars": 1459,
+      "language": "TypeScript",
+      "topics": [
+        "context-engineering",
+        "meta-prompting",
+        "spec-driven-development"
+      ],
+      "readme_excerpt": "GSD Pi\nGSD Pi is a local-first coding agent for planning, implementing, verifying, and tracking project work from the command line.\nIt combines a terminal agent, project workflow tools, worktree-aware Git automation, and optional UI integrations so a project can move from idea to reviewed implementation with less manual coordination.\nFeature Roll-Up\nGuided terminal agent — Start with gsd , configure providers, and run planned or quick coding sessions from your shell.\nAutonomous project workflow — Break work into milestones, slices, and tasks, then let auto mode plan, implement, verify, and advance.\nWorktree-aware Git automation — Keep implementation work isolated while preserving a reviewable main checkout.\nLocal project memory — Store project requirements, decisions, runtime notes, generated plans, summaries, and validation evidence under .gsd/ .\nMulti-provider model routing — Use the provider your team already has, including API keys, OAuth providers, and external CLI providers such as Claude Code and Cursor Agent.\nExtension surface — Add project-specific commands, tools, skills, and UI integrations through bundled or community extensions.\nTerminal and web surfaces — Use the TUI"
+    },
+    {
+      "name": "hhblaze/DBreeze",
+      "url": "https://github.com/hhblaze/DBreeze",
+      "summary": "DBreeze Database is a C# .NET NOSQL ( key value, object store embedded TextSearch SemanticSearch Vector layer ) ACID multi-paradigm database management system.",
+      "stars": 582,
+      "language": "C#",
+      "topics": [
+        "acid",
+        "android",
+        "c-sharp",
+        "clustering",
+        "database",
+        "dotnet",
+        "embedded",
+        "key",
+        "net",
+        "netcore",
+        "netstandard",
+        "nosql",
+        "search",
+        "search-engine",
+        "similarity-search",
+        "text",
+        "transaction",
+        "value",
+        "vector-database",
+        "xamarin"
+      ],
+      "readme_excerpt": "DBreeze Database\nDBreeze Database is a professional, open-source, multi-paradigm (embedded Key-Value store, objects, NoSql, text search, multi-parameter search, embedding vector database, vector similarity search / clustering etc.),\nmulti-threaded, transactional and ACID-compliant data management system for\n.NET5> / .NET Framework 3.5> / Xamarin MONO Android iOS / .NET Core 1.0> / .NET Standard 1.6> / Universal Windows Platform / .NET Portable / UNITY\n/ CoreRT\nDBreeze for Rust\n...for servers, desktops, mobiles and internet-of-things... Made with C#\nIt's free software for those who believe it should be free.\nIt has been used in our own production environment since June 2012.\nFollow the project, to be in touch with the recent optimizations and enhancements.\nDBreeze via NuGet since January 2014.\nDBreeze for .NETCore, CoreRT, .NET Standard / UWP (Universal Windows Platform), .NET Framework grab via NuGet.\nWorks on Linux, Windows, OS X. Via Xamarin on Android, iOS.\nDBreeze is listed in nosql-database.org , Awesome .NET Core , awesome-dotnet\nRead \"Release notes\" document to get latest DBreeze news.\nIts homepage is or\nQuick start guides\nAssemblies location\nDocumentation (PDF, actual)\nDocu"
+    },
+    {
+      "name": "Epistates/pmetal",
+      "url": "https://github.com/Epistates/pmetal",
+      "summary": "Apple Silicon ML framework in Rust for LLM, VLM, speech, and image inference, fine-tuning (LoRA/QLoRA/DoRA, GRPO, DPO, distillation), and serving on MLX, Metal, and ANE—with NVFP4/GGUF quantization, SSD MoE/PLE streaming, multi-Mac RDMA clusters, CLI/TUI, Tauri GUI, MCP server, and Python bindings.",
+      "stars": 350,
+      "language": "Rust",
+      "topics": [
+        "ane",
+        "apple-silicon",
+        "distillation",
+        "fine-tuning",
+        "gguf",
+        "grpo",
+        "inference-server",
+        "llm-inference",
+        "llm-training",
+        "lora",
+        "macos",
+        "mcp",
+        "metal",
+        "mlx",
+        "moe",
+        "multimodal",
+        "qlora",
+        "quantization",
+        "rust",
+        "speculative-decoding"
+      ],
+      "readme_excerpt": "PMetal\nPowdered Metal : fine-tuning, inference and serving for Apple Silicon, written in Rust.\nPMetal trains and runs large language models on the Mac's GPU and Neural Engine, with no Python or CUDA in the loop. One tensor runtime (MLX under it, PMetal's own Metal kernels beside it) sits under a command line, a terminal UI, a desktop app, an MCP server, Python bindings and a Rust SDK.\nWhat sets it apart:\nOne job spec for every surface. Each command's fields, defaults, ranges and checks are defined once in pmetal-core ; the CLI, TUI, GUI, MCP server and Python bindings are generated from it, so they cannot drift apart.\nFine-tuning with the full LoRA family. LoRA, QLoRA, DoRA, rsLoRA, LoRA+ and PiSSA/OLoRA/LoftQ initialisation, with one adapter per routed expert on MoE models and QLoRA on NVFP4 checkpoints (the base stays packed). Adapters are written in the PEFT layout and agree with PEFT to 4e-6 in logits both ways.\nTraining adapts the model the server runs. LoRA attaches to the same module graph inference uses, and the architectures are checked against reference outputs from transformers , so what you tune is what you serve.\nDrafters trained on a Mac. train-mtp and train-draft pro"
     }
   ]
 }

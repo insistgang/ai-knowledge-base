@@ -1,0 +1,32 @@
+{
+  "id": "github-20261017-rana718-fyrodb",
+  "title": "Rana718/FyroDB: Rust 编写的 Redis 兼容内存 KV 数据库，支持 RESP2/3、HNSW 向量检索、JSON 与 Postg",
+  "source": "github-trending",
+  "source_url": "https://github.com/Rana718/FyroDB",
+  "collected_at": "2026-10-17T00:00:00Z",
+  "summary": "Rust 编写的 Redis 兼容内存 KV 数据库，支持 RESP2/3、HNSW 向量检索、JSON 与 PostgreSQL 缓存代理，采用 thread-per-core 与无锁分片架构。",
+  "analysis": {
+    "tech_highlights": [
+      "thread-per-core 架构配合分片无锁哈希表与 EBR 内存回收",
+      "原生 HNSW 向量相似度检索与 JSON 多模型支持",
+      "兼容 Redis RESP2/RESP3 协议，可复用现有客户端",
+      "提供 PostgreSQL 查询缓存代理模式"
+    ],
+    "relevance_score": 7,
+    "reason": "架构设计有参考价值，覆盖缓存、向量检索与 PG 代理等实用场景；但项目较新，性能与稳定性声明尚需独立验证，生态成熟度未知。",
+    "risks": []
+  },
+  "tags": [
+    "rust",
+    "redis-compatible",
+    "in-memory-database",
+    "vector-search",
+    "caching",
+    "postgresql"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

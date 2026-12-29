@@ -1,0 +1,31 @@
+{
+  "id": "github-20260915-zz1358m-agentic-esopt",
+  "title": "zz1358m/Agentic-ESOpt: Agentic-ESOpt 是一个无反向传播、仅前向的进化策略框架，用于微调长程 LLM 智能体，显存需求仅达推理级别，",
+  "source": "github-trending",
+  "source_url": "https://github.com/zz1358m/Agentic-ESOpt",
+  "collected_at": "2026-09-15T00:00:00Z",
+  "summary": "Agentic-ESOpt 是一个无反向传播、仅前向的进化策略框架，用于微调长程 LLM 智能体，显存需求仅达推理级别，并声称支持 30B MoE 模型。",
+  "analysis": {
+    "tech_highlights": [
+      "用进化策略替代反向传播，全参数更新仅需前向计算，显存占用接近推理水平",
+      "基于标量环境奖励的在线奖励加权更新，适配长程智能体任务",
+      "扰动带种子且可重放，优化历史可在新模型服务器上复现",
+      "仓库包含共享优化器、任务运行器、基线对比、Trace2Skill 工作流与已发布 checkpoint"
+    ],
+    "relevance_score": 7,
+    "reason": "针对长程智能体微调显存瓶颈提出无梯度方案，思路有实用价值且提供可复现实验组件；但项目较新、社区验证与独立复现情况未知，实际效果需进一步核实。",
+    "risks": []
+  },
+  "tags": [
+    "llm-agents",
+    "evolution-strategies",
+    "fine-tuning",
+    "memory-efficient",
+    "reinforcement-learning"
+  ],
+  "audience": [
+    "researcher",
+    "developer"
+  ],
+  "status": "reviewed"
+}

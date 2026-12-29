@@ -1,0 +1,222 @@
+{
+  "source": "github",
+  "collected_at": "2026-10-13T00:00:00Z",
+  "items": [
+    {
+      "name": "AarambhDevHub/aarambh-studio",
+      "url": "https://github.com/AarambhDevHub/aarambh-studio",
+      "summary": "🦀 Decoder-only LLM built from scratch in pure Rust using Candle — no Python, no PyTorch. Gated DeltaNet + sparse attention, fine-grained MoE, native video/document understanding, long-horizon tool agents, quantization-aware training. Scales: Tiny (25M) to Large (1.3B).",
+      "stars": 117,
+      "language": "Rust",
+      "topics": [
+        "ai-agents",
+        "candle",
+        "decoder-only",
+        "deep-learning",
+        "dora",
+        "from-scratch",
+        "gguf",
+        "grpo",
+        "large-language-model",
+        "llm",
+        "lora",
+        "machine-learning",
+        "mixture-of-experts",
+        "multimodal-llm",
+        "quantization",
+        "quantization-aware-training",
+        "rust",
+        "self-learning",
+        "sparse-attention",
+        "thinking-llm"
+      ],
+      "readme_excerpt": "aarambh-studio\nFrom first principles. From zero. From Rust.\nSanskrit: beginning — a ground-up language model system in Rust.\naarambh-studio is a decoder-only language model implementation built with Rust\nand Candle. The repository covers the full engineering path: tokenization,\nmodel construction, training, inference, quantization, adapter tuning,\nalignment, evaluation, multimodal input, safety, and an OpenAI-compatible\nserver.\nv4.0.0 is the final planned source release. It completes the v4 arc\n(Phases 41–55) on top of the finished v3.0.0 base and reaches a\ndeliberately-declared end state — no v5 roadmap exists as of this release.\nEvery workspace crate ships with publish = false ; no crate is published to\ncrates.io, and no pretrained checkpoint, adapter, tokenizer, optimizer state,\nSafeTensors, or GGUF file is attached. See the\nv4.0.0 release notes.\nWhat v4.0.0 adds (Phases 41–55)\nPhase Capability\n41 Multi-Head Latent Attention (MLA) — the third attention kind, latent KV compression\n42 Native Audio modality — WAV decode, mel-spectrogram, frozen encoder, fusion\n43 Sparse/grouped MoE dispatch (CUDA); dense masked path retained on CPU\n44 Multi-node data-parallel training via TCP rende"
+    },
+    {
+      "name": "bethington/ghidra-mcp",
+      "url": "https://github.com/bethington/ghidra-mcp",
+      "summary": "Ghidra MCP Server — 200+ MCP tools for AI-powered reverse engineering. GUI plugin + headless server, lazy tool loading, convention enforcement, batch operations, Ghidra Server integration, and Docker deployment.",
+      "stars": 6591,
+      "language": "Java",
+      "topics": [
+        "ai",
+        "binary-analysis",
+        "ghidra",
+        "ghidra-extension",
+        "java",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "python",
+        "reverse-engineering",
+        "static-analysis"
+      ],
+      "readme_excerpt": "Ghidra MCP Server\nIf you find this useful, please ⭐ star the repo — it helps others discover it!\nIf Ghidra MCP saves you time, consider sponsoring the project. One-time and recurring support both help fund compatibility updates, production hardening, docs, and new tooling.\nA production-ready Model Context Protocol (MCP) server that bridges Ghidra's powerful reverse engineering capabilities with modern AI tools and automation frameworks. 229 MCP tools , battle-tested AI workflows, and the most comprehensive Ghidra-MCP integration available — now including P-code emulation, live debugger integration, and PCode-graph data flow analysis.\nQuickstart: install a release (no clone, no build)\nEvery release ships the two\npieces you need: the Ghidra extension ( GhidraMCP- .zip ) and the MCP\nbridge ( ghidra mcp bridge- -py3-none-any.whl ).\nYou need both. The extension serves HTTP from inside Ghidra; the bridge is\nthe MCP server your AI client talks to. The bridge is current and supported.\nThere is no native MCP server yet: one that needs no bridge is planned in\n#114 and has not shipped.\n1. Install the prerequisites: Ghidra 12.2,\nJava 25 and uv.\nThe extension only loads in the exact Ghidra vers"
+    },
+    {
+      "name": "ngophatneknha/ai-engineering-hub",
+      "url": "https://github.com/ngophatneknha/ai-engineering-hub",
+      "summary": "In-depth tutorials on LLMs, RAGs and real-world AI agent applications (Personal learning hub)",
+      "stars": 204,
+      "language": "MDX",
+      "topics": [],
+      "readme_excerpt": "AI Engineering & Autonomous Agents Learning Hub\nKhông gian tổng hợp tài liệu, giáo trình thực hành và mã nguồn được thu thập, đúc kết trong quá trình tự học và nghiên cứu về AI Engineering, Large Language Models (LLM), Hệ thống tác tử tự hành (Autonomous Agents) và MLOps.\nKho lưu trữ này được xây dựng với mục đích chính là làm nơi tự học, lưu trữ các dự án thực nghiệm cá nhân, đồng thời chia sẻ một thư viện tham khảo có hệ thống cho cộng đồng những người đang tìm hiểu và theo đuổi con đường AI Engineering.\n1. Đôi Nét Về Kho Lưu Trữ\nTrong quá trình tìm tòi và học tập về AI, các tài liệu chất lượng cao từ lý thuyết toán, mô hình ngôn ngữ lớn đến các framework điều phối tác tử thường nằm rải rác ở rất nhiều nguồn khác nhau. Việc vừa học vừa tổng hợp lại giúp người học:\nCó cái nhìn liền mạch từ nền tảng toán học, cách xây dựng mô hình từ đầu cho đến ứng dụng vào thực tế sản xuất.\nLưu trữ mã nguồn mẫu để có thể trực tiếp chạy, chỉnh sửa, thử nghiệm và gộp các ý tưởng lại với nhau.\nTạo ra một danh mục tham chiếu thuận tiện để khi cần giải quyết một bài toán cụ thể (RAG, Multi-Agent, Tool Use, Evaluation) có thể tra cứu và đối chiếu nhanh chóng.\nKho lưu trữ được chia làm hai khu vực chính"
+    },
+    {
+      "name": "StudioPlatforms/aistupidmeter-web",
+      "url": "https://github.com/StudioPlatforms/aistupidmeter-web",
+      "summary": "AI Stupid Level — independent, continuous LLM benchmarks (coding, reasoning, tool use), drift detection and a benchmark-driven Smart Router. Web app source; methodology public, test tasks private.",
+      "stars": 117,
+      "language": "TypeScript",
+      "topics": [
+        "ai-benchmark",
+        "ai-gateway",
+        "drift-detection",
+        "llm-benchmark",
+        "llm-evaluation",
+        "llm-leaderboard",
+        "llm-router",
+        "model-drift",
+        "nextjs",
+        "openai-compatible",
+        "typescript"
+      ],
+      "readme_excerpt": "AI Stupid Level — web app\nThe Next.js front end of AI Stupid Level, an independent, continuous\nLLM benchmark running since August 2025. The site is the leaderboard, the per-model pages, the\ndrift reporting, the provider status page, the Smart Router dashboard and the public documentation.\nWhat the site shows\nBenchmarks on a fixed schedule. Models from OpenAI, Anthropic, Google, DeepSeek,\nMoonshot AI (Kimi) and Z.ai (GLM) get the same tests through each provider's public API:\ncoding every four hours, reasoning and tool use daily, with an hourly canary probe.\nCoding graded by execution. Repository debugging tasks are scored by running the project's\nown tests, including hidden tests; the coding score is built from nine measures with published\nweights. Reasoning is scored over long multi-turn sessions, tool use in sandboxed machines.\nScores with error bars. Every score carries a standard error from its own run-to-run\nrepeatability; models whose lead is inside that noise share a place on the board.\nDrift detection per suite. Page-Hinkley change-point detection (a CUSUM-family test) runs\non each model's daily median, per suite, with the constants published on the methodology page.\nWatchl"
+    },
+    {
+      "name": "agent-infra/sandbox",
+      "url": "https://github.com/agent-infra/sandbox",
+      "summary": "All-in-One Sandbox for AI Agents that combines Browser, Shell, File, MCP and VSCode Server in a single Docker container.",
+      "stars": 6518,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "all-in-one",
+        "browser",
+        "filesystem",
+        "mcp",
+        "sandbox",
+        "shell"
+      ],
+      "readme_excerpt": "AIO Sandbox - All-in-One Agent Sandbox Environment\n🌐 Browser 💻 Terminal 📁 File 🔧 VSCode 📊 Jupyter 🤖 MCP\n🌐 <a href=\"\n&nbsp&nbsp🔌 <a href=\"\n&nbsp&nbsp📑 <a href=\"\n&nbsp&nbsp🌟 <a href=\"\n&nbsp&nbsp📊 <a href=\" &nbsp&nbsp\n🚀 Quick Start\nGet up and running in 30 seconds:\nFor users in mainland China:\nFor reproducible deployments, pin a release tag. Replace 1.11.0 with the release you want:\nThese examples intentionally bind the host side to 127.0.0.1 because the sandbox listens on 0.0.0.0 inside the container. For cloud deployment, keep port 8080 private and publish it through a reverse proxy or Ingress: Cloud Deployment Guide.\nOnce running, access the environment at:\n📖 Documentation :\n🌐 VNC Browser :\n💻 VSCode Server :\n🤖 MCP Services :\n🎯 What is AIO Sandbox?\nAIO Sandbox is an all-in-one agent sandbox environment that combines Browser, Shell, File, MCP operations, and VSCode Server in a single Docker container. Built on cloud-native lightweight sandbox technology, it provides a unified, secure execution environment for AI agents and developers.\nWhy Choose AIO Sandbox?\nTraditional sandboxes are single-purpose (browser, code, or shell), making file sharing and functional coordination extremely c"
+    },
+    {
+      "name": "Anton2025-11-06/DRAGON-AI",
+      "url": "https://github.com/Anton2025-11-06/DRAGON-AI",
+      "summary": "DRAGON-AI — is an open-source enterprise Agent platform for building, deploying, and managing AI applications. It combines AI agents, workflows, RAG and knowledge management",
+      "stars": 202,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "agentscope",
+        "ai",
+        "arq",
+        "docker",
+        "fastapi",
+        "finetune",
+        "harness",
+        "k8s",
+        "llm",
+        "ocr",
+        "openai",
+        "rag",
+        "workflow"
+      ],
+      "readme_excerpt": "DRAGON-AI\n开源的企业级 AI 中台 —— 把「云端 AI 工作台」那套体验，搬回你自己的机房。\n模型网关 · 知识库 RAG · 知识图谱 · 工作流编排 · 会真跑代码的智能体 · 企业级权限治理 · 本地 / 云端双模桌面端\n👉 云端在线体验 · 什么都不用装\n账号 viewer · 密码 viewer · 只读演示号，功能随便点\n💻 DRAGON-AI Desktop · 本地 & 云端双模桌面工作台\nApache-2.0 · 与云端同一套账号，能力互通\n中文 / English\n一句话定位： Dify 的编排 + RAGFlow 的知识库 + WorkBuddy 那套沙箱智能体 + 一套它们都没有的企业级权限治理 —— 同一个工作区、同一份账号体系、同一套 ACL 引擎。\n现在还有了桌面端： 同一套智能体 runtime 装进你自己的电脑 —— 本地 & 云端双模式一键切换，和云端能力互通 （详见下文 DRAGON-AI Desktop 一节）。\n⚡ 30 秒，先看数字\n6 个业务服务 ｜ 4 条互不抢占的执行流水线 ｜ 21 类工作流节点 ｜ 12 类模型能力 × 3 家供应商 ｜ 4 种智能体协作模式 ｜ 5 类 MCP 认证形态 ｜ 7 类资源共享一套 ACL 引擎 ｜ 5 项 RAGAS 检索评测指标 ｜ 28 张表一条 SQL 初始化\n🔥 它能替你干什么\n🤖 甩一句话，还一份成果 —— 深度探索智能体在 只属于你的云沙箱 里装依赖、写代码、跑命令、查资料，报告和数据文件直接落在右侧工作区，点开就能预览下载。\n📚 把公司文档变成有出处的答案 —— 文档 / 图文 / 音视频三类知识库，BM25 + 向量 + 重排 + 图谱四路混合检索，回答带引用来源，还能 给检索本身打分 （内置 RAGAS 五指标）。\n🔁 把跨部门流程固化成 API —— 可视化画布 21 类节点，含 人工审批节点 与子工作流嵌套；执行契约只有三个概念： executionId / pendingApprovals / submit 。\n🧩 一个地址管住全公司的模型 —— OpenAI 兼容入口 + 模型广场：接入 → 申请 → 审批 → 发 Key → 限额/QPS → 连通性测试 → 动态上下线，全程留痕。\n🔌 国产平台连不上？这里连得上 —— MCP 连接器支持 NONE / STATIC / OAUTH / DEVICE / CLI 五类认证：钉钉、飞书这类非标 IdP（JSON 请求体、驼峰字段、可关 PKCE）可配；必须跑厂商 CLI 才能登录的，也能在沙箱里扫码登录、一键真登出。\n📤 知识库能直接喂给外部 Agent —— 一键把检索发布成 REST 或 MCP 服务（Streamable HTTP / SSE），外部智能体拿 token 订阅；工具"
+    },
+    {
+      "name": "arashsajjadi/ai-powered-video-analyzer",
+      "url": "https://github.com/arashsajjadi/ai-powered-video-analyzer",
+      "summary": "An offline AI-powered video analysis tool with object detection (YOLO), image captioning (BLIP), speech transcription (Whisper), audio event detection (PANNs), and AI-generated summaries (LLMs via Ollama). It ensures privacy and offline use with a user-friendly GUI.",
+      "stars": 114,
+      "language": "Python",
+      "topics": [
+        "ai-video-analysis",
+        "audio-event-detection",
+        "blip2",
+        "gui",
+        "image-captioning",
+        "image-captioning-ai",
+        "llm",
+        "llm-summarization",
+        "object-detection",
+        "offline-processing",
+        "ollama",
+        "ollama-api",
+        "panns",
+        "privacy",
+        "speech-transcription",
+        "whisper",
+        "whisper-ai",
+        "yolo",
+        "yolo11"
+      ],
+      "readme_excerpt": "AI-Powered Video Analyzer\nOffline, privacy-first AI video analysis. Runs entirely on your local machine — no cloud, no data upload, no telemetry.\nWhat it does\nAnalyzes a video file through a local AI pipeline and produces structured outputs:\nStage Technology Default\nObject detection VisionServeX D-FINE Required — primary backend\nFrame sampling Built-in (adaptive/scene-change) Enabled\nScene captioning BLIP (Salesforce) Optional — needs [full]\nSpeech transcription Whisper (OpenAI) Optional — needs [full]\nAudio events PANNs CNN14 Optional — needs [full]\nLLM summarization Ollama (any local model) Optional — needs Ollama\nAll processing is local. Nothing is sent to any server.\nQuick start\nInstallation\nDetection only (recommended starting point)\nInstalls: frame sampler, VisionServeX D-FINE backend, CLI. No YOLO, no cloud dependencies.\nFull pipeline (all optional stages)\nAdds: Whisper, BLIP, PANNs, PyTorch, librosa, Ollama client.\nDevelopment\nExternal tools\nffmpeg — required for audio stages\nOllama — optional, for LLM summarization\nFirst run\nDoctor command\nChecks: Python version, OpenCV, VisionServeX, D-FINE model registry, ffmpeg, PyTorch/GPU, Whisper, BLIP, PANNs, Ollama, moviepy, Tesser"
+    },
+    {
+      "name": "Q00/ouroboros",
+      "url": "https://github.com/Q00/ouroboros",
+      "summary": "Agent OS: the agent gets smarter on its own. We just hold the line: Interview-gated, staged evaluation, budgeted evolution loop. MCP server, 14 runtimes: Claude Code, Codex CLI, Gemini CLI, OpenCode, Copilot, Kiro and more.",
+      "stars": 6466,
+      "language": "Python",
+      "topics": [
+        "agent-os",
+        "agentic-ai",
+        "ai-agent",
+        "ai-coding-agent",
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agent",
+        "deepseek",
+        "developer-tools",
+        "dsh",
+        "dsh-plugin",
+        "llm-evaluation",
+        "llm-orchestration",
+        "loop-engineering",
+        "mcp",
+        "opencode",
+        "skill",
+        "skills"
+      ],
+      "readme_excerpt": "English 한국어 简体中文\n◯ ─────────── ◯\nO U R O B O R O S\n◯ ─────────── ◯\nIt gets smarter on its own. We just hold the line.\nAsk first, build second, check always: spec-first AI coding for the agents you already use.\nInstall ·\nFirst steps ·\nWorks with ·\nLearn more ·\n<a href=\"\nOuroboros helps your AI coding agent build the right thing. It asks you\nquestions until the goal is clear, writes the answer down as a spec with\ncheckable acceptance criteria, hands that spec to the coding agent you already\nuse, and then checks the result against the spec.\nThe Ouroboros console: type what you want in Chat, and it runs the interview, the spec, the build and the checks for you.\nInstall\nWhen installation finishes, the Ouroboros console opens in your browser and\nwalks you through connecting your agent tools. Reopen it any time with\nouroboros gui .\nThe installer finds the agent tools you already have and connects Ouroboros to\nthem. Native Windows is experimental, and Codex CLI needs WSL 2; see\nplatform support.\nOther ways to install. These don't open the console for you; run\nouroboros gui once the ouroboros command is installed.\nEvery install path, profile and host is in\nGetting Started. ouroboros uninsta"
+    },
+    {
+      "name": "Mintplex-Labs/anythingllm-embed",
+      "url": "https://github.com/Mintplex-Labs/anythingllm-embed",
+      "summary": "AnythingLLM Embed widget submodule for the main AnythingLLM application",
+      "stars": 199,
+      "language": "JavaScript",
+      "topics": [
+        "ai-assistant",
+        "ai-chatbot",
+        "anythingllm",
+        "chat-widget",
+        "customer-support-ai",
+        "customer-support-assistant",
+        "gpt",
+        "javascript",
+        "llm",
+        "llm-chatbot",
+        "ollama",
+        "rag",
+        "rag-chatbot"
+      ],
+      "readme_excerpt": "AnythingLLM Embedded Chat Widget\nThis is a submodule of AnythingLLM - the all-in-one AI Application\nPlease report any issues or feature requests to the main repo\n[!WARNING]\nThe core AnythingLLM team publishes a pre-built version of the script that is bundled\nwith the main application. You can find it in the main repo here.\nYou should only be working in this repo if you are wanting to build your own custom embed widget for AnythingLLM\nThis folder of AnythingLLM contains the source code for how the embedded version of AnythingLLM works to provide a public facing interface of your workspace.\nThe AnythingLLM Embedded chat widget allows you to expose a workspace and its embedded knowledge base as a chat bubble via a or element that you can embed in a website or HTML.\nSecurity\nUsers will not be able to view or read context snippets like they can in the core AnythingLLM application\nUsers are assigned a random session ID that they use to persist a chat session.\nRecommended You can limit both the number of chats an embedding can process and per-session.\nby using the AnythingLLM embedded chat widget you are responsible for securing and configuration of the embed as to not allow excessive cha"
+    },
+    {
+      "name": "ivanfioravanti/llm_context_benchmarks",
+      "url": "https://github.com/ivanfioravanti/llm_context_benchmarks",
+      "summary": "  📊 LLM Context Benchmarks - A comprehensive benchmarking tool for testing LLMs with varying context sizes using Ollama. Features dual benchmark modes (API/CLI), automatic hardware detection (optimized for Apple Silicon), visual performance charts. ",
+      "stars": 112,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "benchmarking",
+        "llms"
+      ],
+      "readme_excerpt": "LLM Context Benchmarks\nBenchmark prompt-processing and generation throughput across context sizes\n(0.5k–128k tokens) for many inference engines: Ollama (API & CLI), MLX,\nMLX Distributed, MLX-VLM, llama.cpp, LM Studio, Exo, Apple Foundation Models\nServe, vMLX, oMLX, Paroquant, SGLang, vLLM, and any OpenAI-compatible endpoint.\nOptimized for Apple Silicon but works anywhere Python runs.\nInstallation\nEngine-specific setup:\nEngine Setup\nOllama Install Ollama, ollama pull\nMLX / MLX-VLM / vMLX / oMLX Apple Silicon only; models download from Hugging Face on first run\nMLX Distributed Requires mlx.launch and a hostfile JSON\nllama.cpp Run llama-server -m model.gguf --port 8080\nLM Studio Install LM Studio, start the local server\nApple Foundation Models Serve Start the local server; defaults to\nExo / OpenAI-compatible Any server exposing /v1/chat/completions\nLucebox Start the Lucebox server; defaults to reads prefill/decode timings from usage.timings\nSGLang python -m sglang.launch server --model ... --port 8888 ; start with --enable-cache-report for cached-token stats\nvLLM vllm serve ; defaults to\n(Optional) pre-commit hooks for Black + isort:\nWeb UI\nEverything the CLI does is also available in"
+    }
+  ]
+}

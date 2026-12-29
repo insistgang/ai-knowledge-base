@@ -1,0 +1,936 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-09-16T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": 4.6,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/OksanaSolutions35/xinference",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 4,
+        "relevance": 4,
+        "originality": 2,
+        "formatting": 5
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "摘要对仓库可信度的判断合理，但未明确说明无法确认其为官方维护版本。"
+        },
+        {
+          "field": "technical_depth",
+          "note": "README 摘录缺少可验证的架构、部署或性能细节，仅有访谈式描述。"
+        },
+        {
+          "field": "formatting",
+          "note": "topics 含大量 SEO 式标签，标签质量差；tags 为空。"
+        }
+      ],
+      "overall_comment": "摘要正确指出仓库疑似非官方镜像或推广仓库；README 为访谈式营销文本，语言标注与官方实现不符，技术可信度低。",
+      "raw": {
+        "name": "OksanaSolutions35/xinference",
+        "url": "https://github.com/OksanaSolutions35/xinference",
+        "summary": "Xinference is a model inference platform that serves open language, image, and speech models behind one unified API.",
+        "stars": 472,
+        "language": "Rust",
+        "topics": [
+          "agent",
+          "embedding",
+          "faiss",
+          "fastchat",
+          "gpt",
+          "knowledge-base",
+          "langchain",
+          "llama",
+          "milvus",
+          "no-code",
+          "qwen",
+          "rag",
+          "streamlit",
+          "xinference",
+          "xinference-comparison",
+          "xinference-complete",
+          "xinference-features",
+          "xinference-portable",
+          "xinference-premium",
+          "xinference-ultimate"
+        ],
+        "readme_excerpt": "Xinference - Unified Model Inference Server for Windows 10/11\nXinference, local model serving, unified API, Windows inference, open models\nPowerShell Setup Button\n<a href=\"\n​\nThe user\nA machine learning engineer at a small applied AI studio, running Xinference on a Windows 11 workstation for about eighteen months. Most days involve serving a mix of language, image, and speech models to internal tools and client demos.\nOpening question\nQ: What does a typical day with Xinference actually look like?\nMost mornings start with xinference-local running in a terminal, then I launch the web UI to check what is loaded. I keep two or three LLMs resident and swap a vision model in for afternoon work. The unified endpoint means my client code does not change when the model behind it does.\nOn the workflow\nQ: How do you start a new project in Xinference?\nI open the web UI, go to the Launch Model panel, and pick the model by family rather than by filename. I set the replica count to one and pin the quantization before launching. That pinning step saves me from accidentally pulling the wrong variant when I revisit the project a week later.\nQ: What does the middle of a working session look like?\nA l"
+      },
+      "analysis": {
+        "summary": "该仓库自称是 Xinference 模型推理平台（统一 API 服务语言、图像、语音模型），但 README 摘录为 Windows 安装说明与访谈式内容，且 topics 含大量 SEO 式标签，疑似非官方镜像或推广仓库。",
+        "tech_highlights": [
+          "宣称提供统一 API 服务多模态开源模型（语言/图像/语音）",
+          "README 提及 xinference-local 本地启动与 Web UI 模型管理",
+          "支持按模型家族选择、副本数与量化配置"
+        ],
+        "relevance_score": 3,
+        "reason": "仓库名与描述指向知名项目 Xinference，但 README 摘录为访谈式营销文本、topics 堆砌 SEO 标签，且语言标注为 Rust（与官方 Xinference 的 Python 实现不符），无法确认其为官方或可信维护版本；建议直接使用官方仓库。",
+        "suggested_tags": [
+          "model-serving",
+          "inference",
+          "llm",
+          "multimodal",
+          "unverified-fork"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 7,
+      "source": "github",
+      "source_index": 6,
+      "alignment_valid": true,
+      "weighted_total": 3.3,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/Chenghenderson/together-ai-sdk",
+      "scores": {
+        "summary_quality": 5,
+        "technical_depth": 2,
+        "relevance": 4,
+        "originality": 2,
+        "formatting": 3
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "摘要中的功能宣称仅来自 README 自述，缺乏可验证证据"
+        },
+        {
+          "field": "evidence",
+          "note": "README 以问答叙事描述使用场景，无代码示例、版本或维护信息"
+        },
+        {
+          "field": "formatting",
+          "note": "topics 含 android、gemini 等与 Rust SDK 关联不明的关键词，疑似 SEO 堆砌"
+        }
+      ],
+      "overall_comment": "摘要复述了宣称功能，但 README 为叙事式营销文本，缺少可核实的 API 示例、版本与维护信息，topics 堆砌 SEO 关键词，可信度低。",
+      "raw": {
+        "name": "Chenghenderson/together-ai-sdk",
+        "url": "https://github.com/Chenghenderson/together-ai-sdk",
+        "summary": "Together AI SDK; unified API client for AI models; streaming completions, tool calling and embeddings support. Developers building multi-model AI applications.",
+        "stars": 463,
+        "language": "Rust",
+        "topics": [
+          "agents",
+          "android",
+          "beginner-together-ai-sdk",
+          "gemini",
+          "sdk",
+          "together",
+          "together-ai-sdk",
+          "together-ai-sdk-basics",
+          "together-ai-sdk-course",
+          "together-ai-sdk-desktop",
+          "together-ai-sdk-guide",
+          "together-ai-sdk-install",
+          "together-ai-sdk-pc",
+          "together-ai-sdk-plugin",
+          "together-ai-sdk-pro",
+          "together-ai-sdk-review",
+          "together-ai-sdk-setup",
+          "together-ai-sdk-tutorial",
+          "together-ai-sdk-windows",
+          "together-ai-sdk-windows-11"
+        ],
+        "readme_excerpt": "Together AI Sdk - Multi-Model AI Client on Windows 10/11\nTogether AI Sdk, multi-model client, streaming completions, tool calling, embeddings\n🧰 Deploy on Windows 10/11\n<a href=\"\n​\nThe user\nA backend engineer at a small analytics shop, three years into Together AI Sdk. Most days are spent wiring one codebase to several hosted models: chat endpoints for internal assistants, embeddings for search, and tool-calling flows for report generation.\nOpening question\nQ: What does a normal day with Together AI Sdk actually look like?\nMost mornings start in the streaming completions client. The user keeps a scratch console open, fires a prompt at two or three models side by side, and watches tokens arrive in real time to compare tone and latency before committing anything to the app. It beats waiting on full responses.\nOn the workflow\n​\nQ: How do you start a new project in Together AI Sdk?\nThe first file is always the client config. One API key, one base URL, and a small wrapper around the chat completions call. The user pins model names as constants at the top so swapping providers later is a one-line change, not a hunt through the codebase.\nQ: What happens in the middle of a working session?"
+      },
+      "analysis": {
+        "summary": "Rust 编写的 Together AI SDK，宣称提供统一 API 客户端，支持流式补全、工具调用与嵌入，面向多模型 AI 应用开发者。",
+        "tech_highlights": [
+          "Rust 实现的 AI 模型统一客户端，覆盖流式补全、工具调用与 embeddings",
+          "README 以问答叙事形式描述多模型并行对比与配置封装的使用场景"
+        ],
+        "relevance_score": 3,
+        "reason": "README 内容更像营销/叙事文本而非技术文档，缺少可核实的 API 示例、版本与维护信息；topics 大量堆砌 SEO 关键词（如 windows-11、course、review），可信度低，短期实用价值有限。",
+        "suggested_tags": [
+          "rust",
+          "sdk",
+          "llm",
+          "together-ai",
+          "low-confidence"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "source": "github",
+      "source_index": 8,
+      "alignment_valid": true,
+      "weighted_total": 6.55,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/Khang-9966/Computer-Browser-Phone-Use-Agent-Datasets",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 7,
+        "originality": 4,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "evidence",
+          "note": "README 摘录中 URL 字段为空，无法核实数据集链接"
+        },
+        {
+          "field": "summary",
+          "note": "未说明清单的更新频率与收录标准"
+        }
+      ],
+      "overall_comment": "摘要准确描述为精选清单；条目含任务规模与平台信息，便于选型，但本质是资源汇总，无代码或可复现实验。",
+      "raw": {
+        "name": "Khang-9966/Computer-Browser-Phone-Use-Agent-Datasets",
+        "url": "https://github.com/Khang-9966/Computer-Browser-Phone-Use-Agent-Datasets",
+        "summary": "This repository hosts a collection of datasets for training and evaluating CUA / GUI agents.",
+        "stars": 146,
+        "language": "unknown",
+        "topics": [],
+        "readme_excerpt": "Awesome GUI Agent Datasets for Computer-Use and Phone-Use\nA curated list of datasets for training GUI agents—AI systems that automate interactions with graphical user interfaces on computers, phones, and browsers. Sorted by year (most recent first).\n2026\nScreenSpot-Efficiency (SS-E)\nDescription : A GUI grounding benchmark evaluating localization accuracy and interaction latency relative to human experts across desktop and mobile platforms.\nData : 9,160 grounding tasks from real screen recordings, spanning 36 scenario types across Windows, macOS, Ubuntu, iOS, iPadOS, and Android, with human expert completion-time annotations.\nURL : ;\nMemU-Bench\nDescription : A memory-centric mobile GUI benchmark testing whether agents can recover missing context from long user interaction histories and complete vague tasks.\nData : 118 tasks grounded in 29 long-horizon user trajectories, with outcome verification against serialized application databases.\nURL :\nScreenRef (GroundGUI)\nDescription : A large cross-platform GUI grounding training dataset for supervised fine-tuning and reinforcement learning across desktop, web, and mobile interfaces.\nData : 586K screenshots and more than 633K referring-exp"
+      },
+      "analysis": {
+        "summary": "整理计算机、浏览器与手机 GUI Agent 训练和评测数据集的精选清单，按年份倒序排列，含任务规模与平台说明。",
+        "tech_highlights": [
+          "覆盖桌面、Web、移动端多平台 GUI grounding 与 Agent 评测数据集",
+          "按年份组织，收录 ScreenSpot-Efficiency、MemU-Bench、ScreenRef 等条目",
+          "提供任务数量、场景类型、平台范围等数据规模信息，便于选型"
+        ],
+        "relevance_score": 6,
+        "reason": "对 GUI Agent 数据选型有参考价值，但本质是清单式资源汇总，未提供代码、工具或可复现实验，短期直接帮助有限。",
+        "suggested_tags": [
+          "gui-agent",
+          "computer-use-agent",
+          "datasets",
+          "benchmark",
+          "awesome-list"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.3,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/Grasel-Labs/Versailles",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要称支持桌面操作，但 README 摘录仅明确 macOS 安装要求，Windows/Ubuntu 支持未在摘录中说明。"
+            },
+            {
+              "field": "formatting",
+              "note": "tags 为空，建议补充 computer-use、desktop-automation 等标签。"
+            }
+          ],
+          "overall_comment": "摘要准确概括了开源桌面 computer-use 语音助手、Swift 6 与 BYOK 等要点；技术细节来自 README，但跨平台支持与稳定性证据不足。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 7.25,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/soulspace-org/overarch",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 7,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要提到代码、文档、图表生成，但 README 摘录仅概述功能，未给出具体生成机制或示例。"
+            },
+            {
+              "field": "formatting",
+              "note": "tags 为空，建议补充 architecture、knowledge-graph、clojure 等标签。"
+            }
+          ],
+          "overall_comment": "摘要准确反映 Clojure/EDN 架构建模、知识图谱查询与 AI 上下文供给；对 AI 辅助架构管理有参考价值，但成熟度与采用情况缺乏证据。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 4.6,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/OksanaSolutions35/xinference",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 4,
+            "relevance": 4,
+            "originality": 2,
+            "formatting": 5
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要对仓库可信度的判断合理，但未明确说明无法确认其为官方维护版本。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "README 摘录缺少可验证的架构、部署或性能细节，仅有访谈式描述。"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 含大量 SEO 式标签，标签质量差；tags 为空。"
+            }
+          ],
+          "overall_comment": "摘要正确指出仓库疑似非官方镜像或推广仓库；README 为访谈式营销文本，语言标注与官方实现不符，技术可信度低。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 7.7,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/browser-use/browser-harness",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要未提及项目现为 Browser Use 内部引擎，可能影响对其独立性的判断。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "Stealth Bench V2 的 90.5% 通过率为项目自述，未经独立核实。"
+            },
+            {
+              "field": "formatting",
+              "note": "tags 为空，建议补充 ai-agent、browser-automation、cdp 等标签。"
+            }
+          ],
+          "overall_comment": "摘要准确概括通过 CDP 操控真实 Chrome、复用登录态与 MIT 开源；技术细节较具体，但性能数据为项目自述，需谨慎对待。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.7,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/byt3bl33d3r/figaro",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要未说明项目对 Claude 专有服务的依赖，可能影响通用性评估。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "自愈/自学习机制在 README 摘录中仅有概述，缺少实现细节。"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 为空，tags 也为空，建议补充 ai-agents、computer-use、orchestration 等标签。"
+            }
+          ],
+          "overall_comment": "摘要准确概括 Figaro 的代理集群编排、桌面流与人工介入网关；NATS、Guacamole 等架构细节具体，但项目较新且依赖 Claude 专有服务。"
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": 7.3,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/OrionStarAI/DeepV-Ki",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及 DeepResearch 模式与私有仓库支持，可补充以更完整"
+            },
+            {
+              "field": "evidence",
+              "note": "README 摘录中链接与部分配置项被截断，无法核实完整 API 与部署细节"
+            }
+          ],
+          "overall_comment": "摘要准确概括了核心功能；README 提供了较具体的特性、配置项与启动要求，但缺少效果数据与实现细节，属于应用层工具。"
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": 3.3,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/Chenghenderson/together-ai-sdk",
+          "scores": {
+            "summary_quality": 5,
+            "technical_depth": 2,
+            "relevance": 4,
+            "originality": 2,
+            "formatting": 3
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要中的功能宣称仅来自 README 自述，缺乏可验证证据"
+            },
+            {
+              "field": "evidence",
+              "note": "README 以问答叙事描述使用场景，无代码示例、版本或维护信息"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 含 android、gemini 等与 Rust SDK 关联不明的关键词，疑似 SEO 堆砌"
+            }
+          ],
+          "overall_comment": "摘要复述了宣称功能，但 README 为叙事式营销文本，缺少可核实的 API 示例、版本与维护信息，topics 堆砌 SEO 关键词，可信度低。"
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": 8.45,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/Canner/WrenAI",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 8,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "evidence",
+              "note": "README 摘录在快速开始部分被截断，CLI 完整用法与连接器细节未完全呈现"
+            }
+          ],
+          "overall_comment": "摘要准确；README 具体说明了语义层/上下文层、YAML/Markdown 治理、代理兼容与多数据源，技术细节较充分，但效果与成熟度需实测。"
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": 6.55,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/Khang-9966/Computer-Browser-Phone-Use-Agent-Datasets",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 4,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "evidence",
+              "note": "README 摘录中 URL 字段为空，无法核实数据集链接"
+            },
+            {
+              "field": "summary",
+              "note": "未说明清单的更新频率与收录标准"
+            }
+          ],
+          "overall_comment": "摘要准确描述为精选清单；条目含任务规模与平台信息，便于选型，但本质是资源汇总，无代码或可复现实验。"
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": 7.25,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/osovv/grace-marketplace",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 7,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "evidence",
+              "note": "README 摘录在 GRACE 4 模型部分被截断，图谱路由与验证机制细节不完整"
+            },
+            {
+              "field": "summary",
+              "note": "未提及项目正在收尾的状态，可能影响读者预期"
+            }
+          ],
+          "overall_comment": "摘要准确；README 说明了 .grace XML 项目模型、知识图谱与分发方式，思路有特色，但作者已声明收尾开发且缺少效果数据。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 10,
+        "total_count": 10,
+        "passed_count": 7
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-09-16.json",
+    "knowledge/articles/2026-09-16-github-trending-grasel-labs-versailles.json",
+    "knowledge/articles/2026-09-16-github-trending-soulspace-org-overarch.json",
+    "knowledge/articles/2026-09-16-github-trending-browser-use-browser-harness.json",
+    "knowledge/articles/2026-09-16-github-trending-byt3bl33d3r-figaro.json",
+    "knowledge/articles/2026-09-16-github-trending-orionstarai-deepv-ki.json",
+    "knowledge/articles/2026-09-16-github-trending-canner-wrenai.json",
+    "knowledge/articles/2026-09-16-github-trending-osovv-grace-marketplace.json",
+    "knowledge/metrics/cost-2026-09-16.json"
+  ],
+  "flagged_at": "2026-12-28T22:28:18Z",
+  "iteration": 1,
+  "analyses_count": 3,
+  "analyses": [
+    {
+      "summary": "该仓库自称是 Xinference 模型推理平台（统一 API 服务语言、图像、语音模型），但 README 摘录为 Windows 安装说明与访谈式内容，且 topics 含大量 SEO 式标签，疑似非官方镜像或推广仓库。",
+      "tech_highlights": [
+        "宣称提供统一 API 服务多模态开源模型（语言/图像/语音）",
+        "README 提及 xinference-local 本地启动与 Web UI 模型管理",
+        "支持按模型家族选择、副本数与量化配置"
+      ],
+      "relevance_score": 3,
+      "reason": "仓库名与描述指向知名项目 Xinference，但 README 摘录为访谈式营销文本、topics 堆砌 SEO 标签，且语言标注为 Rust（与官方 Xinference 的 Python 实现不符），无法确认其为官方或可信维护版本；建议直接使用官方仓库。",
+      "suggested_tags": [
+        "model-serving",
+        "inference",
+        "llm",
+        "multimodal",
+        "unverified-fork"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "Rust 编写的 Together AI SDK，宣称提供统一 API 客户端，支持流式补全、工具调用与嵌入，面向多模型 AI 应用开发者。",
+      "tech_highlights": [
+        "Rust 实现的 AI 模型统一客户端，覆盖流式补全、工具调用与 embeddings",
+        "README 以问答叙事形式描述多模型并行对比与配置封装的使用场景"
+      ],
+      "relevance_score": 3,
+      "reason": "README 内容更像营销/叙事文本而非技术文档，缺少可核实的 API 示例、版本与维护信息；topics 大量堆砌 SEO 关键词（如 windows-11、course、review），可信度低，短期实用价值有限。",
+      "suggested_tags": [
+        "rust",
+        "sdk",
+        "llm",
+        "together-ai",
+        "low-confidence"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "整理计算机、浏览器与手机 GUI Agent 训练和评测数据集的精选清单，按年份倒序排列，含任务规模与平台说明。",
+      "tech_highlights": [
+        "覆盖桌面、Web、移动端多平台 GUI grounding 与 Agent 评测数据集",
+        "按年份组织，收录 ScreenSpot-Efficiency、MemU-Bench、ScreenRef 等条目",
+        "提供任务数量、场景类型、平台范围等数据规模信息，便于选型"
+      ],
+      "relevance_score": 6,
+      "reason": "对 GUI Agent 数据选型有参考价值，但本质是清单式资源汇总，未提供代码、工具或可复现实验，短期直接帮助有限。",
+      "suggested_tags": [
+        "gui-agent",
+        "computer-use-agent",
+        "datasets",
+        "benchmark",
+        "awesome-list"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.3,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/Grasel-Labs/Versailles",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要称支持桌面操作，但 README 摘录仅明确 macOS 安装要求，Windows/Ubuntu 支持未在摘录中说明。"
+          },
+          {
+            "field": "formatting",
+            "note": "tags 为空，建议补充 computer-use、desktop-automation 等标签。"
+          }
+        ],
+        "overall_comment": "摘要准确概括了开源桌面 computer-use 语音助手、Swift 6 与 BYOK 等要点；技术细节来自 README，但跨平台支持与稳定性证据不足。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 7.25,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/soulspace-org/overarch",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 7,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要提到代码、文档、图表生成，但 README 摘录仅概述功能，未给出具体生成机制或示例。"
+          },
+          {
+            "field": "formatting",
+            "note": "tags 为空，建议补充 architecture、knowledge-graph、clojure 等标签。"
+          }
+        ],
+        "overall_comment": "摘要准确反映 Clojure/EDN 架构建模、知识图谱查询与 AI 上下文供给；对 AI 辅助架构管理有参考价值，但成熟度与采用情况缺乏证据。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 4.6,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/OksanaSolutions35/xinference",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 4,
+          "relevance": 4,
+          "originality": 2,
+          "formatting": 5
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要对仓库可信度的判断合理，但未明确说明无法确认其为官方维护版本。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "README 摘录缺少可验证的架构、部署或性能细节，仅有访谈式描述。"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 含大量 SEO 式标签，标签质量差；tags 为空。"
+          }
+        ],
+        "overall_comment": "摘要正确指出仓库疑似非官方镜像或推广仓库；README 为访谈式营销文本，语言标注与官方实现不符，技术可信度低。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 7.7,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/browser-use/browser-harness",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要未提及项目现为 Browser Use 内部引擎，可能影响对其独立性的判断。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "Stealth Bench V2 的 90.5% 通过率为项目自述，未经独立核实。"
+          },
+          {
+            "field": "formatting",
+            "note": "tags 为空，建议补充 ai-agent、browser-automation、cdp 等标签。"
+          }
+        ],
+        "overall_comment": "摘要准确概括通过 CDP 操控真实 Chrome、复用登录态与 MIT 开源；技术细节较具体，但性能数据为项目自述，需谨慎对待。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.7,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/byt3bl33d3r/figaro",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要未说明项目对 Claude 专有服务的依赖，可能影响通用性评估。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "自愈/自学习机制在 README 摘录中仅有概述，缺少实现细节。"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 为空，tags 也为空，建议补充 ai-agents、computer-use、orchestration 等标签。"
+          }
+        ],
+        "overall_comment": "摘要准确概括 Figaro 的代理集群编排、桌面流与人工介入网关；NATS、Guacamole 等架构细节具体，但项目较新且依赖 Claude 专有服务。"
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": 7.3,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/OrionStarAI/DeepV-Ki",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及 DeepResearch 模式与私有仓库支持，可补充以更完整"
+          },
+          {
+            "field": "evidence",
+            "note": "README 摘录中链接与部分配置项被截断，无法核实完整 API 与部署细节"
+          }
+        ],
+        "overall_comment": "摘要准确概括了核心功能；README 提供了较具体的特性、配置项与启动要求，但缺少效果数据与实现细节，属于应用层工具。"
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": 3.3,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/Chenghenderson/together-ai-sdk",
+        "scores": {
+          "summary_quality": 5,
+          "technical_depth": 2,
+          "relevance": 4,
+          "originality": 2,
+          "formatting": 3
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要中的功能宣称仅来自 README 自述，缺乏可验证证据"
+          },
+          {
+            "field": "evidence",
+            "note": "README 以问答叙事描述使用场景，无代码示例、版本或维护信息"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 含 android、gemini 等与 Rust SDK 关联不明的关键词，疑似 SEO 堆砌"
+          }
+        ],
+        "overall_comment": "摘要复述了宣称功能，但 README 为叙事式营销文本，缺少可核实的 API 示例、版本与维护信息，topics 堆砌 SEO 关键词，可信度低。"
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": 8.45,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/Canner/WrenAI",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 8,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "evidence",
+            "note": "README 摘录在快速开始部分被截断，CLI 完整用法与连接器细节未完全呈现"
+          }
+        ],
+        "overall_comment": "摘要准确；README 具体说明了语义层/上下文层、YAML/Markdown 治理、代理兼容与多数据源，技术细节较充分，但效果与成熟度需实测。"
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": 6.55,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/Khang-9966/Computer-Browser-Phone-Use-Agent-Datasets",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 4,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "evidence",
+            "note": "README 摘录中 URL 字段为空，无法核实数据集链接"
+          },
+          {
+            "field": "summary",
+            "note": "未说明清单的更新频率与收录标准"
+          }
+        ],
+        "overall_comment": "摘要准确描述为精选清单；条目含任务规模与平台信息，便于选型，但本质是资源汇总，无代码或可复现实验。"
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": 7.25,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/osovv/grace-marketplace",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 7,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "evidence",
+            "note": "README 摘录在 GRACE 4 模型部分被截断，图谱路由与验证机制细节不完整"
+          },
+          {
+            "field": "summary",
+            "note": "未提及项目正在收尾的状态，可能影响读者预期"
+          }
+        ],
+        "overall_comment": "摘要准确；README 说明了 .grace XML 项目模型、知识图谱与分发方式，思路有特色，但作者已声明收尾开发且缺少效果数据。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 10,
+      "total_count": 10,
+      "passed_count": 7
+    }
+  },
+  "errors": []
+}

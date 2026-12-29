@@ -1,0 +1,33 @@
+{
+  "id": "github-20261105-citylearn-project-citylearn",
+  "title": "citylearn-project/CityLearn: CityLearn 是开源 Gymnasium 环境，用于建筑与能源社区的能源协调和需求响应仿真，支持光伏、电池、电动车",
+  "source": "github-trending",
+  "source_url": "https://github.com/citylearn-project/CityLearn",
+  "collected_at": "2026-11-05T00:00:00Z",
+  "summary": "CityLearn 是开源 Gymnasium 环境，用于建筑与能源社区的能源协调和需求响应仿真，支持光伏、电池、电动车、温控器与柔性负荷，可在统一场景和 KPI 下比较规则控制与强化学习控制器。",
+  "analysis": {
+    "tech_highlights": [
+      "基于 Gymnasium 接口，便于接入强化学习与多智能体算法",
+      "覆盖光伏、储能、电动车、温控器、柔性负荷等能源资产建模",
+      "支持电力限制、本地能源共享、成员与资产变化及故障场景",
+      "提供公开社区数据集、基准与 KPI，便于控制器横向比较",
+      "附带浏览器端 UI 查看仿真结果与配置新场景"
+    ],
+    "relevance_score": 8,
+    "reason": "面向能源系统与强化学习交叉领域，提供标准化仿真环境、基准和 KPI，对多智能体 RL 研究与需求响应算法开发有直接帮助；但应用面相对垂直，非通用开发工具。",
+    "risks": []
+  },
+  "tags": [
+    "reinforcement-learning",
+    "gymnasium",
+    "smart-grid",
+    "demand-response",
+    "energy-simulation",
+    "multi-agent"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

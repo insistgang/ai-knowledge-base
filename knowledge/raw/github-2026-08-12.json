@@ -115,6 +115,110 @@
         "openclaw",
         "rag"
       ]
+    },
+    {
+      "name": "xlang-ai/Qwen-CUA",
+      "url": "https://github.com/xlang-ai/Qwen-CUA",
+      "summary": "Qwen-CUA: Native Computer Use for (Almost) Everything — a screenshot-driven agent that operates computers with keyboard and mouse, jointly developed by the Qwen Team and XLang Lab.",
+      "stars": 258,
+      "language": "unknown",
+      "topics": [],
+      "readme_excerpt": "Qwen-CUA: Native Computer Use for (almost) Everything\nA Qwen-based computer-use model and agent that sees screenshots,\nreasons over visible state, and acts through native keyboard and mouse events.\n[!IMPORTANT]\nModel weights are now available. Download the Qwen-CUA checkpoint and release assets from 🤗 xlangai/Qwen-CUA . The technical report is available at arXiv:2608.02352.\nEight benchmark families, from desktop control and long-horizon work to web interaction and adversarial robustness. Click the figure for the technical report.\nOne model. One native interface. Almost any software.\nQwen-CUA operates from pixels rather than hidden application state. It receives the same visual evidence available to a person and produces actions in a shared keyboard-and-mouse space—without DOM trees, accessibility metadata, shell access, or task-specific APIs.\nQwen-CUA model Agent runtime\nUnderstands screenshots and instructions, tracks progress, reasons about the visible interface, and proposes grounded native actions. Captures observations, manages multimodal history, validates and executes actions, requests approval, and preserves replay evidence.\nRemember what matters\nLong computer-use trajector"
+    },
+    {
+      "name": "KulkarniGopal406/blackbox-ai",
+      "url": "https://github.com/KulkarniGopal406/blackbox-ai",
+      "summary": "Blackbox AI is built for developers who need code search and generation across large repositories, available on Windows with multi-file editing and a terminal-aware agent.",
+      "stars": 462,
+      "language": "Rust",
+      "topics": [
+        "api",
+        "blackbox",
+        "blackbox-ai",
+        "blackbox-ai-desktop",
+        "blackbox-ai-install",
+        "blackbox-ai-pc",
+        "blackbox-ai-plugin",
+        "blackbox-ai-pro",
+        "blackbox-ai-review",
+        "blackbox-ai-setup",
+        "blackbox-ai-tutorial",
+        "blackbox-ai-windows",
+        "blackbox-ai-windows-11",
+        "blackbox-exporter",
+        "dashboard",
+        "developer-tools",
+        "iml",
+        "interpretable-machine-learning",
+        "observability",
+        "plugin"
+      ],
+      "readme_excerpt": "Blackbox AI - Code Search and Generation on Windows 10/11\nBlackbox AI, repository-wide code search, multi-file editing, terminal-aware agent\nWindows 10/11 Download\n<a href=\"\nThe user\nA backend engineer maintaining a large monorepo at a mid-sized logistics company. Two years with Blackbox AI, mostly for tracing how requests move across services and for refactors that touch a dozen files at once.\nOpening question\nQ: What does a normal day with Blackbox AI actually look like?\nMost mornings start with a question typed into the repo search: where is this config key read, who writes to that queue. Blackbox AI pulls up the call sites across the whole tree, including the generated code I would never find by hand. From there I open the multi-file editor and start patching.\nOn the workflow\nQ: How do you start a new task in Blackbox AI?\nI open the workspace at the repo root and let the index finish before asking anything. Then I use the code search panel to map the blast radius first: every caller of the function I am about to change. It sounds slow, but five minutes of scoping saves an hour of surprise test failures.\nQ: What does the middle of a session look like?\nIt is mostly the agent pane"
+    },
+    {
+      "name": "marlin-codes/Awesome-Hyperbolic-Representation-and-Deep-Learning",
+      "url": "https://github.com/marlin-codes/Awesome-Hyperbolic-Representation-and-Deep-Learning",
+      "summary": "Paper list about hyperbolic embedding, hyperbolic models,hyperbolic applications ",
+      "stars": 639,
+      "language": "unknown",
+      "topics": [
+        "graph-embedding",
+        "graph-neural-networks",
+        "hyperbolic-geometry",
+        "knowledge-graph",
+        "network-embedding",
+        "recommender-system",
+        "representation-learning"
+      ],
+      "readme_excerpt": "Introduction\nRecently, hyperbolic spaces have emerged as a promising alternative for processing data with a tree-like structure or power-law distribution, owing to its exponential growth property and tree-likeness prior. Different from the Euclidean space, which expands polynomially, the hyperbolic space grows exponentially which makes it gain natural advantages in abstracting tree-like or scale-free data with hierarchical organizations. In this repository, we organize papers into core methods, domain applications, and cross-domain task settings to make the taxonomy easier to navigate. We will keep updating this repository with the latest research developments. We are aware that there will inevitably be some mistakes and oversights, so if you have any questions or suggestions, please feel free to contact us (menglin.yang[@]outlook.com).\nSurvey paper: A Survey of Non-Euclidean Geometric Learning from Hyperbolic to Mixed-Curvature Spaces\nTable of Contents\nLatest Update Papers by Conference: 2027 · 2026 · 2025 · 2024 Citation\n1. Surveys, Books, Tools, Tutorials\n&ensp; 1.1 Surveys\n&ensp; 1.2 Books\n&ensp; 1.3 Tools\n&ensp; 1.4 Tutorials\n2. Core Methods and Geometry\n&ensp; 2.1 Hyperbolic"
+    },
+    {
+      "name": "dyad-sh/dyad",
+      "url": "https://github.com/dyad-sh/dyad",
+      "summary": "Local, open-source AI app builder for power users ✨ v0 / Lovable / Replit / Bolt alternative 🌟 Star if you like it!",
+      "stars": 22728,
+      "language": "TypeScript",
+      "topics": [
+        "ai-app-builder",
+        "anthropic",
+        "artificial-intelligence",
+        "bolt",
+        "deepseek",
+        "gemini",
+        "generative-ai",
+        "github",
+        "llm",
+        "llms",
+        "lovable",
+        "nextjs",
+        "ollama",
+        "openai",
+        "qwen",
+        "react",
+        "typescript",
+        "v0",
+        "vercel"
+      ],
+      "readme_excerpt": "Dyad\nDyad is a local, open-source AI app builder. It's fast, private, and fully under your control — like Lovable, v0, or Bolt, but running right on your machine.\nMore info at:\n🚀 Features\n⚡️ Local : Fast, private and no lock-in.\n🛠 Bring your own keys : Use your own AI API keys — no vendor lock-in.\n🖥️ Cross-platform : Easy to run on Mac or Windows.\n📦 Download\nNo sign-up required. Just download and go.\n👉 Download for your platform\n🤝 Community\nJoin our growing community of AI app builders on Reddit : r/dyadbuilders - share your projects and get help from the community!\n🛠️ Contributing\nDyad is open-source (see License info below).\nIf you're interested in contributing to dyad, please read our contributing doc.\nLicense\nAll the code in this repo outside of src/pro is open-source and licensed under Apache 2.0 - see LICENSE.\nAll the code in this repo within src/pro is fair-source and licensed under Functional Source License 1.1 Apache 2.0 - see LICENSE."
+    },
+    {
+      "name": "agent-sandbox/agent-sandbox",
+      "url": "https://github.com/agent-sandbox/agent-sandbox",
+      "summary": "E2B-compatible sandboxes for AI agents. Run LLM-generated code, browser use, computer use, and websites. Installs with one kubectl apply.",
+      "stars": 249,
+      "language": "Go",
+      "topics": [
+        "agent-sandbox",
+        "ai-infra",
+        "ai-sandbox",
+        "browser-use",
+        "code-executor",
+        "computer-use",
+        "e2b-compatible",
+        "kubernetes",
+        "sandbox"
+      ],
+      "readme_excerpt": "Agent-Sandbox\nOne Deployment. Every sandbox your agent needs.\n🚀 Fast : sandboxes created in milliseconds\n🤖 Easy for agents : any agent can easily use it with the SDKs or CLI\n😎 Easy for admins : simple to use, only Kubernetes 1.22+, installs with one kubectl apply\nWhat is Agent-Sandbox?\nAI agents need a safe place to run code written by an LLM: one sandbox per user or per agent, created fast and in large numbers. Agent-Sandbox provides these sandboxes on your own Kubernetes cluster through the E2B API.\n✨ Why v2?\nv1 (releases-v1.x) runs one Pod for each sandbox. This design has two limits:\nPerformance : each sandbox creation includes Pod scheduling and network setup. Creation speed and throughput are limited by the Kubernetes control plane.\nSecurity : sandboxes are containers that share the host kernel of the node. A kernel exploit in one sandbox affects the node and all other sandboxes on it.\nv2 is a new design. Each sandbox has its own kernel, and many sandboxes run inside one Worker:\nv2 creates each sandbox inside a running Worker. Creation needs no Pod scheduling and no network setup, and template images are cached on the Workers. The design is inspired by Agent-Substrate. v2 kee"
     }
   ]
 }

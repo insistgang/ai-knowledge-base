@@ -1,0 +1,30 @@
+{
+  "id": "github-20261015-lux-db-lux",
+  "title": "lux-db/lux: Lux 是用 Rust 编写的 Redis 兼容数据库，集成表、缓存、向量检索、时序、队列与实时订阅，宣称性能最高提升 ",
+  "source": "github-trending",
+  "source_url": "https://github.com/lux-db/lux",
+  "collected_at": "2026-10-15T00:00:00Z",
+  "summary": "Lux 是用 Rust 编写的 Redis 兼容数据库，集成表、缓存、向量检索、时序、队列与实时订阅，宣称性能最高提升 10 倍。",
+  "analysis": {
+    "tech_highlights": [
+      "兼容 RESP 协议，现有 Redis 客户端可直接连接",
+      "原生向量搜索与类型化关系表、时序、流、实时键订阅集成于单一引擎",
+      "支持快照、WAL 恢复与分层存储，采用 MIT 许可"
+    ],
+    "relevance_score": 7,
+    "reason": "将 Redis 兼容层与向量、关系表、队列等能力整合到单一 Rust 引擎，对后端开发有直接参考价值；但“10x faster”等性能声明及多能力成熟度尚无法从摘录核实，且项目较新，生态与生产验证情况未知。",
+    "risks": []
+  },
+  "tags": [
+    "rust",
+    "redis-compatible",
+    "vector-database",
+    "key-value-store",
+    "database"
+  ],
+  "audience": [
+    "developer",
+    "architect"
+  ],
+  "status": "reviewed"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "github-20261002-littlewwwhite-knowledgegraph-based-on-raw-text-a27",
+  "title": "littlewwwhite/KnowledgeGraph-based-on-Raw-text-A27: ChatKG 是基于 ChatGLM-6B 与知识图谱的问答系统，含 UIE 抽取、SPN4RE 图谱补全、Vue3+E",
+  "source": "github-trending",
+  "source_url": "https://github.com/littlewwwhite/KnowledgeGraph-based-on-Raw-text-A27",
+  "collected_at": "2026-10-02T00:00:00Z",
+  "summary": "ChatKG 是基于 ChatGLM-6B 与知识图谱的问答系统，含 UIE 抽取、SPN4RE 图谱补全、Vue3+ECharts 可视化，流程完整但依赖较重。",
+  "analysis": {
+    "tech_highlights": [
+      "PaddleNLP UIE 通用信息抽取构建种子知识图谱",
+      "SPN4RE 关系三元组联合抽取实现迭代式图谱补全",
+      "ChatGLM-6B 多轮对话结合图谱检索与流式输出",
+      "Vue 3 + ECharts 交互式图谱可视化前端"
+    ],
+    "relevance_score": 6,
+    "reason": "项目展示了 LLM 与知识图谱结合的完整工程链路，对构建知识库问答有参考价值；但依赖 ChatGLM-6B、双卡 3090 等重资源，且 README 未提供效果评测或可复现指标，短期直接复用价值有限。",
+    "risks": []
+  },
+  "tags": [
+    "knowledge-graph",
+    "llm",
+    "chatglm",
+    "information-extraction",
+    "question-answering"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

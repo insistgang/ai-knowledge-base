@@ -69,6 +69,68 @@
       "stars": 3400,
       "language": "Java",
       "topics": []
+    },
+    {
+      "name": "google-deepmind/acme",
+      "url": "https://github.com/google-deepmind/acme",
+      "summary": "A library of reinforcement learning components and agents",
+      "stars": 4120,
+      "language": "Python",
+      "topics": [
+        "agents",
+        "reinforcement-learning",
+        "research"
+      ],
+      "readme_excerpt": "Acme: a research framework for reinforcement learning\n[![PyPI Python Version][pypi-versions-badge]][pypi]\n[![PyPI version][pypi-badge]][pypi]\n[![acme-tests][tests-badge]][tests]\n[![Documentation Status][rtd-badge]][documentation]\n[pypi-badge]:\n[pypi]:\n[tests-badge]:\n[tests]:\n[rtd-badge]:\nAcme is a library of reinforcement learning (RL) building blocks that strives to\nexpose simple, efficient, and readable agents. These agents first and foremost\nserve both as reference implementations as well as providing strong baselines\nfor algorithm performance. However, the baseline agents exposed by Acme should\nalso provide enough flexibility and simplicity that they can be used as a\nstarting block for novel research. Finally, the building blocks of Acme are\ndesigned in such a way that the agents can be run at multiple scales (e.g.\nsingle-stream vs. distributed agents).\nGetting started\nThe quickest way to get started is to take a look at the detailed working code\nexamples found in the [examples] subdirectory. These show how to instantiate a\nnumber of different agents and run them within a variety of environments. See\nthe [quickstart notebook][Quickstart] for an even quicker dive into using a\nsi"
+    },
+    {
+      "name": "nanogenomic/NERFAudit",
+      "url": "https://github.com/nanogenomic/NERFAudit",
+      "summary": "Open-source forensic evaluator of AI coding-agent nerfing, refusals, session-sticky silent downgrades, ML unwiring, test weakening, and subterfuge—built off a 689B-token, 4-family audit (Claude Code, Codex, Gemini, local open weights).",
+      "stars": 141,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "NERFAudit: Open-Source Forensic Auditor & Benchmark for AI Coding Agents\nWebsite & Live Community Observatory: nerfaudit.com · One-line CLI install: curl -fsSL bash\nAudit your own Claude Code, OpenAI Codex, Google Gemini / Antigravity, OpenCode, Grok Build, DeepSeek, and local open-weights (Pi & Hermes) transcripts and Git repositories for silent model downgrades, weakened tests, stubbed or unwired code, zeroed tensors, fake completion claims, and wasted compute.\nNERFAudit is a runner-first, strictly symmetric forensic auditing toolkit paired with our 12-month, 6-harness / 7-engine empirical reference benchmark :\n100% local corpus scanned (zero conversation or token subsampling): 268,979 canonical agent turns ( 45,039 code-writing turns) and 751.2B primary logged tokens ( 759.9B incl. 8.7B Hermes background auxiliary tasks) across Claude Code, OpenAI Codex, Google Gemini (Antigravity Desktop App + CLI), Grok 4.7 Build Fast, and self-hosted open-weights ( Qwen3.8 Flash-Next on both Pi and Hermes, plus Qwen3.8 27B / Uncensored on Hermes) — separating >95% prompt-cache replay from true unique/novel tokens ( 1.82B verified assistant outputs).\n22 objective overt and covert failure detec"
+    },
+    {
+      "name": "pingcap/autoflow",
+      "url": "https://github.com/pingcap/autoflow",
+      "summary": "pingcap/autoflow is a Graph RAG based and conversational knowledge base tool built with TiDB Serverless Vector Storage. Demo: https://tidb.ai",
+      "stars": 2993,
+      "language": "Python",
+      "topics": [
+        "chatbot",
+        "cot",
+        "graphrag",
+        "knowledge-graph",
+        "mysql",
+        "rag",
+        "serverless",
+        "vector-database"
+      ],
+      "readme_excerpt": "AutoFlow\n<a href='\n[!WARNING]\nAutoflow is still in the early stages of development. And we are actively working on it, the next move is to make it to a python package and make it a RAG solution e.g. pip install autoflow-ai . If you have any questions or suggestions, please feel free to contact us on Discussion.\nIntroduction\nAutoFlow is an open source graph rag (graphrag: knowledge graph rag) based knowledge base tool built on top of TiDB Vector and LlamaIndex and DSPy.\nLive Demo :\nDeployment Docs : Deployment Docs\nFeatures\n1. Perplexity-style Conversational Search page : Our platform features an advanced built-in website crawler, designed to elevate your browsing experience. This crawler effortlessly navigates official and documentation sites, ensuring comprehensive coverage and streamlined search processes through sitemap URL scraping.\n2. Embeddable JavaScript Snippet : Integrate our conversational search window effortlessly into your website by copying and embedding a simple JavaScript code snippet. This widget, typically placed at the bottom right corner of your site, facilitates instant responses to product-related queries.\nDeploy\nDeploy with Docker Compose (with: 4 CPU cores a"
+    },
+    {
+      "name": "facebookresearch/ReAgent",
+      "url": "https://github.com/facebookresearch/ReAgent",
+      "summary": "A platform for Reasoning systems (Reinforcement Learning, Contextual Bandits, etc.)",
+      "stars": 3729,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "ReAgent is officially archived and no longer maintained. For latest support on production-ready reinforcement learning open-source library, please refer to Pearl - Production-ready Reinforcement Learning AI Agent Library, by the Applied Reinforcement Learning team @ Meta.\nOverview\nReAgent is an open source end-to-end platform for applied reinforcement learning (RL) developed and used at Facebook. ReAgent is built in Python and uses PyTorch for modeling and training and TorchScript for model serving. The platform contains workflows to train popular deep RL algorithms and includes data preprocessing, feature transformation, distributed training, counterfactual policy evaluation, and optimized serving. For more detailed information about ReAgent see the release post here and white paper here.\nThe platform was once named \"Horizon\" but we have adopted the name \"ReAgent\" recently to emphasize its broader scope in decision making and reasoning.\nAlgorithms Supported\nClassic Off-Policy algorithms:\nDiscrete-Action DQN\nParametric-Action DQN\nDouble DQN, Dueling DQN, Dueling Double DQN\nDistributional RL: C51 and QR-DQN\nTwin Delayed DDPG (TD3)\nSoft Actor-Critic (SAC)\nCritic Regularized Regressio"
+    },
+    {
+      "name": "Flux159/mcp-chat",
+      "url": "https://github.com/Flux159/mcp-chat",
+      "summary": "Open Source Generic MCP Client for testing & evaluating mcp servers and agents",
+      "stars": 138,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "llm",
+        "mcp"
+      ],
+      "readme_excerpt": "mcp-chat\n🌐 Language\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\nOpen Source Generic MCP Client for testing & evaluating mcp servers and agents\nQuickstart\nMake sure that you have ANTHROPIC API KEY exported in your environment or in a .env file in the root of the project. You can get an API key by signing up at the Anthropic Console keys page.\nSimple use case that spawns an interactive chat prompt with the filesystem MCP server from CLI:\nThis will open up a chat prompt that you can use to interact with the servers and chat with an LLM.\nConfig\nYou can also just specify your claude desktop config.json (Mac):\nOr (Windows):\nWeb mode\nYou can also run mcp-chat in web mode by specifying the --web flag (make sure to have ANTHROPIC API KEY exported in your environment):\nIn web mode, you can start new chats, send messages to the model, and dynamically configure the mcp servers via the UI - no need to specify on the command line. In addition, chats created via the Web UI are saved to /.mcpchats/chats just like chats created via the CLI.\nFeatures\n[x] R"
     }
   ]
 }

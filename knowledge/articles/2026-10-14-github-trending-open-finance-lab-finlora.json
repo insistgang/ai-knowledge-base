@@ -1,0 +1,32 @@
+{
+  "id": "github-20261014-open-finance-lab-finlora",
+  "title": "Open-Finance-Lab/FinLoRA: FinLoRA 是金融领域 LoRA 微调基准，整理 19 个金融数据集（含 4 个基于 150 份 SEC 文件的 X",
+  "source": "github-trending",
+  "source_url": "https://github.com/Open-Finance-Lab/FinLoRA",
+  "collected_at": "2026-10-14T00:00:00Z",
+  "summary": "FinLoRA 是金融领域 LoRA 微调基准，整理 19 个金融数据集（含 4 个基于 150 份 SEC 文件的 XBRL 分析数据集），评测 5 种 LoRA 方法与 5 个基座 LLM，报告准确率、F1、BERTScore 及时间与 GPU 显存开销。",
+  "analysis": {
+    "tech_highlights": [
+      "构建 19 个金融任务数据集，其中 4 个为基于 150 份 SEC 文件的 XBRL 分析数据集",
+      "系统对比 5 种 LoRA 方法与 5 个基座 LLM，覆盖通用与专业金融任务",
+      "同时报告准确率、F1、BERTScore 以及微调与推理阶段的时间和 GPU 显存成本",
+      "摘要称 LoRA 方法相对基座模型平均提升约 36%"
+    ],
+    "relevance_score": 7,
+    "reason": "为金融领域 LLM 微调提供可复现的基准、数据集与成本数据，对做领域微调的研究者和开发者有直接参考价值；但属于基准评测类工作，未提出新的训练方法，影响范围限于金融垂直场景。",
+    "risks": []
+  },
+  "tags": [
+    "LoRA",
+    "LLM-fine-tuning",
+    "financial-NLP",
+    "benchmark",
+    "XBRL",
+    "SEC-filings"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

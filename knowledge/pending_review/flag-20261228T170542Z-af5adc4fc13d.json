@@ -1,0 +1,639 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-08-08T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/laual1994/singlestore-ai",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "laual1994/singlestore-ai",
+        "url": "https://github.com/laual1994/singlestore-ai",
+        "summary": "For data teams building AI apps, Singlestore AI is the platform that unifies vector, relational, and full-text search in one SQL database engine.",
+        "stars": 464,
+        "language": "Rust",
+        "topics": [
+          "avro",
+          "ci",
+          "connection",
+          "db-api",
+          "kafka",
+          "laravel",
+          "query",
+          "redpanda",
+          "singlestore",
+          "singlestore-ai",
+          "singlestore-ai-desktop",
+          "singlestore-ai-pc",
+          "singlestore-ai-plugin",
+          "singlestore-ai-pro",
+          "singlestore-ai-review",
+          "singlestore-ai-tutorial",
+          "singlestore-ai-windows",
+          "singlestore-ai-windows-11",
+          "sql",
+          "vectorized"
+        ],
+        "readme_excerpt": "Singlestore AI - Unified SQL Database Engine for Windows 10/11\n​\nSinglestore AI, vector search database, hybrid SQL queries, Windows data platform\n🛠️ Install on Windows 10/11\n<a href=\"\nThe user\nA data platform lead at a small analytics consultancy, using Singlestore AI for about two years. The work is mostly hybrid retrieval: product catalogs, support tickets, and document search where vectors, joins, and keyword matching all live in the same query.\nOpening question\nQ: What does a normal day with Singlestore AI actually look like for you?\nMost mornings start in the SQL editor, running hybrid queries that combine a vector similarity score with a relational filter and a full-text match in one statement. The part that still feels unusual is not stitching three systems together. It is that a single ORDER BY can rank on all three signals at once.\nOn the workflow\nQ: How do you start a new project in Singlestore AI?\nUsually with a single database and a schema that already holds the relational tables. I create the vector column with VECTOR(768) and load embeddings through the Pipelines feature, which pulls from an S3 bucket or a local file and writes rows straight into the table. No separa"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 laual1994/singlestore-ai，For data teams building AI apps, Singlestore AI is the platf",
+        "tech_highlights": [
+          "Rust 项目, 464 stars",
+          "标签: avro, ci, connection"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(464 stars)和标签(avro, ci, connection)的启发式评分。",
+        "suggested_tags": [
+          "avro",
+          "ci",
+          "connection",
+          "db-api",
+          "kafka"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/zorost/AI-Engineering-Lab",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "zorost/AI-Engineering-Lab",
+        "url": "https://github.com/zorost/AI-Engineering-Lab",
+        "summary": "A free, self-paced 24-week AI engineering course: Python, machine learning, LLMs, RAG, fine-tuning, agents and MCP, Azure and Vertex and Bedrock, and Databricks. 43 runnable notebooks, one continuous case study. MIT licensed, no signup. By Zorost Intelligence AI Lab.",
+        "stars": 285,
+        "language": "Jupyter Notebook",
+        "topics": [
+          "ai-agents",
+          "ai-engineering",
+          "course",
+          "curriculum",
+          "databricks",
+          "deep-learning",
+          "fine-tuning",
+          "generative-ai",
+          "learning-resources",
+          "llm",
+          "machine-learning",
+          "mcp",
+          "mlops",
+          "prompt-engineering",
+          "pyspark",
+          "python",
+          "rag",
+          "roadmap",
+          "vector-search",
+          "zorost"
+        ],
+        "readme_excerpt": "Start here ·\nBrowse all 24 weeks ·\nCurriculum ·\nReference ·\nGlossary ·\nRoadmap\nDeveloped by Zorost Intelligence AI Lab · Washington, DC ·\nzorost.com/ai-engineering-lab\nStart here\n1. New to programming or to AI? Read START-HERE.md first. It names the\ntools, the order, and what to do when something breaks.\n2. Open curriculum/week-01 . It sets up your machine and\ngenerates the dataset every later week reuses. No GPU needed for the first eight weeks.\n3. Open the tracker in curriculum/tracking , then follow the\nMonday row.\nEverything else in this repository is linked from the week that needs it. You never have to guess\nwhat to read next.\nWhat this is\nAI Engineering Lab is a free AI engineering course: an open, self-paced training program that\ntakes a motivated beginner from Python to production-grade AI systems in 24 weeks . Machine\nlearning and deep learning, large language model internals, prompt and context engineering,\nretrieval augmented generation with vector search, quantization, fine-tuning with LoRA and DPO,\nevaluation harnesses, coding-agent harnesses, AI agents and the Model Context Protocol, Azure AI\nFoundry, Google Vertex AI, AWS Bedrock, and a governed Databricks lakehouse"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 zorost/AI-Engineering-Lab，A free, self-paced 24-week AI engineering course: Python, ma",
+        "tech_highlights": [
+          "Jupyter Notebook 项目, 285 stars",
+          "标签: ai-agents, ai-engineering, course"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(285 stars)和标签(ai-agents, ai-engineering, course)的启发式评分。",
+        "suggested_tags": [
+          "ai-agents",
+          "ai-engineering",
+          "course",
+          "curriculum",
+          "databricks"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/BrightPool/udemy-prompt-engineering-course",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "BrightPool/udemy-prompt-engineering-course",
+        "url": "https://github.com/BrightPool/udemy-prompt-engineering-course",
+        "summary": "Content for the Udemy Prompt Engineering Course",
+        "stars": 837,
+        "language": "Jupyter Notebook",
+        "topics": [],
+        "readme_excerpt": "The Complete Prompt Engineering for AI Bootcamp (2026)\nThis repository is the notebook companion for the coding portions of The Complete Prompt Engineering for AI Bootcamp (2026) on Udemy.\nIt is built around Jupyter notebooks, small example apps, prompt files, datasets, screenshots, and diagrams rather than a single installable Python package. At the time of writing, the repo contains 248 notebooks covering prompt engineering, OpenAI workflows, retrieval, agents, LangChain, LangGraph, evaluation, vision, and image generation.\nWhat This Repo Is For\nCourse students who want the code from the hands-on lectures\nDevelopers who want practical prompt engineering and LLM application examples\nTeams looking for reference notebooks for OpenAI APIs, RAG, agent patterns, and eval workflows\nImportant Context\nThis repository does not mirror every lecture one-to-one.\nThe full course includes non-coding lessons, platform walkthroughs, and conceptual material that live mainly in video. The repo is strongest for the coding-heavy sections of the curriculum, especially:\nOpenAI API workflows\nAdvanced prompting techniques\nRetrieval, embeddings, and RAG\nAgent design and orchestration\nLangChain and LangGra"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 BrightPool/udemy-prompt-engineering-course，Content for the Udemy Prompt Engineering Course",
+        "tech_highlights": [
+          "Jupyter Notebook 项目, 837 stars"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(837 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/Gunesmonica86/milvus",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "Gunesmonica86/milvus",
+        "url": "https://github.com/Gunesmonica86/milvus",
+        "summary": "For ML engineers building vector search, Milvus is the open-source database that stores and indexes embeddings for similarity queries.",
+        "stars": 460,
+        "language": "Rust",
+        "topics": [
+          "agent",
+          "anns",
+          "chatbot",
+          "faiss",
+          "image-search",
+          "knowledge-base",
+          "langchain",
+          "milvus",
+          "milvus-complete",
+          "milvus-desktop",
+          "milvus-documentation",
+          "milvus-latest",
+          "milvus-portable",
+          "milvus-premium",
+          "milvus-review",
+          "milvus-tutorial",
+          "milvus-ultimate",
+          "rag",
+          "sdk",
+          "semantic-search"
+        ],
+        "readme_excerpt": "Milvus - Open Source Vector Database on Windows 10/11\nMilvus, vector search, embedding database, similarity search, RAG backend\n​\nGet It for Windows 10/11\n<a href=\"\nThe user\n​\nA machine learning engineer who builds retrieval systems for document search and recommendation. They have run Milvus for about two years, mostly as a backend for RAG pipelines and image similarity demos on Windows workstations and a small Linux cluster.\nOpening question\nQ: What does a typical day with Milvus actually look like for you?\n​\nMost days start with a quick check on collections and index state, then it is mostly upsert calls from a Python script while I iterate on embeddings. I lean on search with filtered expressions constantly, because half the work is proving that metadata filters and vector similarity agree with what I expect.\nOn the workflow\nQ: How do you begin a new project in Milvus?\nI create the collection with an explicit schema instead of letting it infer anything. I set the dimension, the primary key, and one scalar field for filtering up front, pick HNSW for the index, and write a tiny seed script that inserts two hundred known vectors. That seed set is my sanity check for the rest of th"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 Gunesmonica86/milvus，For ML engineers building vector search, Milvus is the open-",
+        "tech_highlights": [
+          "Rust 项目, 460 stars",
+          "标签: agent, anns, chatbot"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(460 stars)和标签(agent, anns, chatbot)的启发式评分。",
+        "suggested_tags": [
+          "agent",
+          "anns",
+          "chatbot",
+          "faiss",
+          "image-search"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/georgesung/llm_qlora",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "georgesung/llm_qlora",
+        "url": "https://github.com/georgesung/llm_qlora",
+        "summary": "Fine-tuning LLMs using QLoRA",
+        "stars": 268,
+        "language": "Jupyter Notebook",
+        "topics": [],
+        "readme_excerpt": "Fine-tuning LLMs using QLoRA\nSetup\nFirst, make sure you are using python 3.8+. If you're using python 3.7, see the Troubleshooting section below.\npip install -r requirements.txt\nRun training\nFor exmaple, to fine-tune Llama3-8B on the wizard vicuna 70k unfiltered dataset, run\nPush model to HuggingFace Hub\nFollow instructions here.\nModels trained on HuggingFace Hub\nModel name Config file URL\nllama3 8b chat uncensored configs/llama3 8b chat uncensored.yaml\nllama2 7b openorca 35k configs/llama2 7b openorca 35k.yaml\nllama2 7b chat uncensored configs/llama2 7b chat uncensored.yaml\nopen llama 7b qlora uncensored configs/open llama 7b qlora uncensored.yaml\nInference\nSimple sanity check:\nFor notebooks with example inference results, see inference.ipynb and this Colab notebook.\nBlog post\nBlog post describing the process of QLoRA fine tuning:\nConverting to GGUF and quantizing the model\nDownload and build llama.cpp, and follow the instructions on their README to convert the model to GGUF and quantize to desired specs.\nTip : If llama.cpp gives an error saying the number of tokens is different between the model and tokenizer.json, it could be because we added a pad token (e.g. for training Llama"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 georgesung/llm_qlora，Fine-tuning LLMs using QLoRA",
+        "tech_highlights": [
+          "Jupyter Notebook 项目, 268 stars"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(268 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/laual1994/singlestore-ai",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/zorost/AI-Engineering-Lab",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/BrightPool/udemy-prompt-engineering-course",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/Gunesmonica86/milvus",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/georgesung/llm_qlora",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 5,
+        "passed_count": 0
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-08-08.json",
+    "knowledge/articles/2026-08-08-github-trending-laual1994-singlestore-ai.json",
+    "knowledge/articles/2026-08-08-github-trending-zorost-ai-engineering-lab.json",
+    "knowledge/articles/2026-08-08-github-trending-brightpool-udemy-prompt-engineering-course.json",
+    "knowledge/articles/2026-08-08-github-trending-gunesmonica86-milvus.json",
+    "knowledge/articles/2026-08-08-github-trending-georgesung-llm-qlora.json",
+    "knowledge/metrics/cost-2026-08-08.json"
+  ],
+  "flagged_at": "2026-12-28T17:05:42Z",
+  "iteration": 1,
+  "analyses_count": 5,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 laual1994/singlestore-ai，For data teams building AI apps, Singlestore AI is the platf",
+      "tech_highlights": [
+        "Rust 项目, 464 stars",
+        "标签: avro, ci, connection"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(464 stars)和标签(avro, ci, connection)的启发式评分。",
+      "suggested_tags": [
+        "avro",
+        "ci",
+        "connection",
+        "db-api",
+        "kafka"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 zorost/AI-Engineering-Lab，A free, self-paced 24-week AI engineering course: Python, ma",
+      "tech_highlights": [
+        "Jupyter Notebook 项目, 285 stars",
+        "标签: ai-agents, ai-engineering, course"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(285 stars)和标签(ai-agents, ai-engineering, course)的启发式评分。",
+      "suggested_tags": [
+        "ai-agents",
+        "ai-engineering",
+        "course",
+        "curriculum",
+        "databricks"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 BrightPool/udemy-prompt-engineering-course，Content for the Udemy Prompt Engineering Course",
+      "tech_highlights": [
+        "Jupyter Notebook 项目, 837 stars"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(837 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 Gunesmonica86/milvus，For ML engineers building vector search, Milvus is the open-",
+      "tech_highlights": [
+        "Rust 项目, 460 stars",
+        "标签: agent, anns, chatbot"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(460 stars)和标签(agent, anns, chatbot)的启发式评分。",
+      "suggested_tags": [
+        "agent",
+        "anns",
+        "chatbot",
+        "faiss",
+        "image-search"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 georgesung/llm_qlora，Fine-tuning LLMs using QLoRA",
+      "tech_highlights": [
+        "Jupyter Notebook 项目, 268 stars"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(268 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/laual1994/singlestore-ai",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/zorost/AI-Engineering-Lab",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/BrightPool/udemy-prompt-engineering-course",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/Gunesmonica86/milvus",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/georgesung/llm_qlora",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 0,
+      "total_count": 5,
+      "passed_count": 0
+    }
+  },
+  "errors": []
+}

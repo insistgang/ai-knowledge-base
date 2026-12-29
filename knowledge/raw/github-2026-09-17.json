@@ -1,0 +1,178 @@
+{
+  "source": "github",
+  "collected_at": "2026-09-17T00:00:00Z",
+  "items": [
+    {
+      "name": "eigenweltlabs/legalwork",
+      "url": "https://github.com/eigenweltlabs/legalwork",
+      "summary": "LegalWork, a local computer-use agent for law firms, by Eigenwelt Labs. Review, redline, and draft documents on your own machine with the model you choose.",
+      "stars": 145,
+      "language": "TypeScript",
+      "topics": [],
+      "readme_excerpt": "LegalWork\nA local computer-use agent for law firms, from Eigenwelt Labs. Point it at a folder of documents and ask in plain English — it reads, drafts, and redlines them on your own machine, using the model you connect. Everything stays owned by the firm.\nUser documentation: LegalWork guide, including settings, integrations, email, calendar and recorder help. The bundled legalwork-help skill makes this guide available to the agent.\nDownload\nmacOS (Apple Silicon) · macOS (Intel) · Windows · Linux x64 · Linux arm64\nVerify downloads using the release's SHA256SUMS file.\nCode signing policy: Windows production signing is\nbeing set up with free code signing provided by SignPath.io,\ncertificate by SignPath Foundation.\nWhat it does\nReview & redline contracts as tracked changes, right in Word.\nTabular review — extract terms across many documents into a sourced grid.\nDraft briefs, memos, contracts, and engagement letters.\nBring your own model — AWS Bedrock, Azure OpenAI, or any provider. Your data is only ever shared with the model you choose.\nEigenwelt models — sign in with an Eigenwelt Plus subscription. EU or US data residency, no data retention.\nVoice mode and recording — the recorder an"
+    },
+    {
+      "name": "williamzujkowski/live-coding-music-mcp",
+      "url": "https://github.com/williamzujkowski/live-coding-music-mcp",
+      "summary": "A Model Context Protocol (MCP) server that gives Claude direct control over Strudel.cc for AI-assisted music generation and live coding.",
+      "stars": 264,
+      "language": "TypeScript",
+      "topics": [],
+      "readme_excerpt": "live-coding-music-mcp\n🎵 MCP server for AI-assisted live-coding music via strudel.cc\nUnofficial fan project. Not affiliated with, or endorsed by, the Strudel project. This adapter exists to make live-coding music accessible to beginners who want to try pattern-based music without learning the whole ecosystem first.\nStatus: Beta 88% statement coverage Published to npm Actively developed\n<a href=\"\nA Model Context Protocol (MCP) server that drives Strudel.cc from Claude for AI-assisted live-coding music, pattern generation, and algorithmic composition.\nCurrent State: Beta. The core workflow (init → compose → playback → analyze) works reliably with real audio output. npm test reports 3060 passing tests, 88.99% statement coverage / 79.99% branch coverage . CI is hardened with OpenSSF Scorecard, SHA-pinned actions, CODEOWNERS, Dependabot, and lint as a blocking gate.\nWhat \"Beta\" means here:\nTool schemas are stable within minor versions; breaking changes require a major bump\nMulti-session is supported as of v3.0.0 (#108) — named sessions get isolated browser, history, and audio-capture state\nUpstream @strudel/ dependencies pinned to known-good versions; Dependabot bumps gated on CI\nExpect"
+    },
+    {
+      "name": "hucollins48/localai",
+      "url": "https://github.com/hucollins48/localai",
+      "summary": "Localai gives developers and researchers an offline runtime for running language models on their own hardware, with a bundled model loader and a simple API for chat and embeddings, available on Windows.",
+      "stars": 462,
+      "language": "Rust",
+      "topics": [
+        "api",
+        "gguf",
+        "gpt",
+        "image-generation",
+        "linux",
+        "llama",
+        "localai",
+        "localai-agents",
+        "localai-complete",
+        "localai-desktop",
+        "localai-features",
+        "localai-pc",
+        "localai-portable",
+        "localai-premium",
+        "localai-review",
+        "localai-tutorial",
+        "localai-ultimate",
+        "mlx",
+        "self-hosted",
+        "tauri"
+      ],
+      "readme_excerpt": "Localai - Offline LLM Runtime on Windows 10/11\nLocalai, offline language models, local inference, chat and embeddings API, Windows\n​\n✅ Download for Windows 10/11\n<a href=\"\nThe user\nA systems engineer at a small research lab who has run Localai for about fourteen months on a Windows workstation. Daily work is classification, retrieval experiments, and throwing quick prompts at local models without shipping data to a hosted endpoint.\nOpening question\n​\nQ: What does a normal day with Localai actually look like for you?\nMost mornings start with a single localai serve process in a terminal, then a script that calls the chat endpoint. I keep two models loaded, a small one for fast classification and a larger one for the real questions. The bundled loader handles the memory limits, so I don't babysit VRAM.\nOn the workflow\nQ: How do you start a new project in Localai?\nI copy the sample config and set the model directory in localai.yaml , then start the runtime against that file. The model loader panel in the tray app tells me whether a checkpoint fits in available memory before I commit. That check saves me from loading a model that would spill to shared memory halfway through.\nQ: What doe"
+    },
+    {
+      "name": "xming521/WeClone",
+      "url": "https://github.com/xming521/WeClone",
+      "summary": "🧬 Open-source infrastructure for AI Twins. 让分身更像你，让助手更懂你。",
+      "stars": 18513,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "ai-clone",
+        "chat-history",
+        "digital-twin",
+        "llm",
+        "mcp",
+        "memory",
+        "personal-ai",
+        "telegram"
+      ],
+      "readme_excerpt": "<source media=\"(prefers-color-scheme: dark)\" srcset=\"\nOpen-source Infrastructure for AI Twins\nAI that feels more human. Clones that sound more like you. Assistants that know you better.\n简体中文 ｜\nEnglish｜\nProject Homepage ｜\nDocumentation\nWeClone provides open-source infrastructure for building AI twins. Use your chat history to fine-tune a language model for your own AI twin, or run one purely through APIs with WeClone Harness , with no training or GPU.\n<a href=\"\n<source media=\"(prefers-color-scheme: dark)\" srcset=\"\n✨ Core Features\n🤖 WeClone Harness : an API-driven AI clone that needs no training or GPU. Using a Codex plan or any OpenAI-compatible API, a large model replies from your life portrait, speaking style, memories, and chats with that contact. Supports trial chats in the web UI, chat apps through AstrBot, per-contact relationship and reply settings, rules, and nightly memory updates.\n🎭 Fine-tuned clone : fine-tune an LLM on your chat history for AI that feels more human. Deploy it to Telegram, Discord, Slack, Feishu and more through AstrBot or LangBot. Training data is filtered for personal information.\n🗺️ Interactive life portrait : your background, goals, preferences and re"
+    },
+    {
+      "name": "skydivelight/SkydiveLight",
+      "url": "https://github.com/skydivelight/SkydiveLight",
+      "summary": "A fully open-source computer use agent framework with real-time, full-duplex audio and video. It reasons continuously, responds quickly, and runs indefinitely. Inspired by Skydive.",
+      "stars": 140,
+      "language": "Python",
+      "topics": [
+        "computer-use",
+        "computer-use-agents",
+        "deepseek",
+        "desktop-agent",
+        "desktop-automation",
+        "full-duplex",
+        "gui-agent",
+        "multimodal",
+        "qwen",
+        "real-time",
+        "vllm",
+        "voice-agent"
+      ],
+      "readme_excerpt": "A fully open-source computer use agent framework with real-time, full-duplex audio and video.\nIt reasons continuously, responds quickly, and runs indefinitely. Inspired by Skydive.\nWindows · macOS / DeepSeek · Qwen4\nEnglish · 简体中文 Demos · Design · Start\nAim Trainer · 278 ms\nSequence Memory · 22 steps\nLive voice steering\nAcross desktop apps\nAll demos are shown at 1× speed.\nHighlights\nTechnical design\nContinuous observation during reasoning\nNew frames and speech transcripts enter the active request while the model is still generating.\nStreaming actions\nExecution — Each validated action can start before the enclosing tool call closes.\nBatching — Start offsets and durations let a single call schedule sequential or overlapping actions.\nFeedback — New observations report pending actions, time since completion and reasons for failure.\nAsynchronous memory compaction\nWhile the foreground task continues, a background session summarizes earlier turns, prefills the KV cache and incorporates new turns. The &lt;100 ms target covers only the switch to the prepared session.\nSession cache reuse\nThe engine reuses shared KV prefixes and visual features across turns.\nLow-latency audio and video\nWebRTC"
+    },
+    {
+      "name": "Khalidabdi1/design-ai",
+      "url": "https://github.com/Khalidabdi1/design-ai",
+      "summary": "DESIGN.md examples for AI coding agents, AI design tools, and website-inspired UI generation.",
+      "stars": 257,
+      "language": "unknown",
+      "topics": [
+        "agent",
+        "ai",
+        "design"
+      ],
+      "readme_excerpt": "Design AI Systems\nDESIGN.md examples for AI coding agents, AI design tools, and website-inspired UI generation.\nThis repository is a curated library of DESIGN.md files extracted from real public websites so AI agents can generate UI that matches a known visual style, design system, and interaction language.\nIf you are looking for:\nDESIGN.md examples\ndesign system prompts for AI\nAI coding agent UI prompts\nwebsite design system markdown files\nStitch DESIGN.md examples\nthis repo is built for exactly that workflow.\nWhat This Repository Is\nDesign AI Systems is a searchable collection of reusable DESIGN.md files for popular websites and product brands including Apple, Stripe, Figma, Slack, Netflix, Uber, PayPal, Zoom, Airbnb, GitHub, Shopify, Discord, TikTok, and more.\nEach file is written so an AI model can understand:\nvisual theme and atmosphere\ncolors and semantic roles\ntypography and spacing rules\ncomponent patterns\nresponsive behavior\nprompt-ready style guidance\nThe goal is simple: drop a DESIGN.md into your project and let an AI agent build UI that feels much closer to the target design system.\nWhat Is DESIGN.md ?\nDESIGN.md is a plain-text design system document that AI agents can"
+    },
+    {
+      "name": "Blaizzy/mlx-embeddings",
+      "url": "https://github.com/Blaizzy/mlx-embeddings",
+      "summary": "MLX-Embeddings is the best package for running Vision and Language Embedding models locally on your Mac using MLX.",
+      "stars": 460,
+      "language": "Python",
+      "topics": [
+        "chatbot",
+        "embeddings",
+        "llms",
+        "rag",
+        "retrieval-augmented-generation"
+      ],
+      "readme_excerpt": "MLX-Embeddings\nMLX-Embeddings is a package for running Vision and Language Embedding models locally on your Mac using MLX.\nFree software: GNU General Public License v3\nFeatures\nGenerate embeddings for text and images using MLX models\nSupport for single-item and batch processing\nUtilities for comparing text similarities\nSupported Models Archictectures\nMLX-Embeddings supports a variety of model architectures for text embedding tasks. Here's a breakdown of the currently supported architectures:\nXLM-RoBERTa (Cross-lingual Language Model - Robustly Optimized BERT Approach)\nBERT (Bidirectional Encoder Representations from Transformers)\nModernBERT (modernized bidirectional encoder-only Transformer model)\nQwen3 (Qwen3's embedding model)\nQwen3-VL (multimodal Qwen3-VL embedding and reranking model)\nLlama Bidirectional (Llama-based bidirectional embedding models, e.g. NVIDIA NV-Embed)\nLlama Nemotron VL (multimodal vision-language embedding model with SigLIP vision + bidirectional Llama)\nOpenAI Privacy Filter (bidirectional GPT-OSS variant for PII token classification with sparse MoE, GQA + attention sinks, and YARN RoPE)\nWe're continuously working to expand our support for additional model ar"
+    },
+    {
+      "name": "Tracer-Cloud/opensre",
+      "url": "https://github.com/Tracer-Cloud/opensre",
+      "summary": "The open-source agent for CI/CD reliability.",
+      "stars": 18459,
+      "language": "Python",
+      "topics": [
+        "alerting",
+        "ci-cd",
+        "cli",
+        "datadog",
+        "devops",
+        "gitlab-ci",
+        "grafana",
+        "incident-management",
+        "llm",
+        "observability",
+        "ollama",
+        "remediation",
+        "root-cause-analysis",
+        "site-reliability-engineering",
+        "slack"
+      ],
+      "readme_excerpt": "OpenSRE: The open-source agent for CI/CD reliability\nYour CI tells you it broke, but not why or how to fix it. OpenSRE is a CLI agent that reads the failed run, traces the cause and pushes a fix for you to review. Self-hosted, with your own models.\n<img\nsrc=\"\nalt=\"Tracer-Cloud%2Fopensre Trendshift\"\nstyle=\"height: 30px; width: auto;\"\nheight=\"30\"\n/>\n<a href=\" ·\n<a href=\" ·\n<a href=\" ·\n<a href=\"\n🚧 Public Alpha: Core workflows are usable for early exploration, though not yet fully stable. The project is in active development, and APIs and integrations may evolve.\nBefore you begin\nMake sure you have:\nA terminal open in a code project\nA Git repository (recommended for the full workflow demonstration)\nStep 1: Install and start opensre\nmacOS or Linux:\nWindows (PowerShell):\nThen start OpenSRE:\nWindows details: Windows.\nThe installer fetches the latest build from main without requiring sudo. If opensre is not found, follow the PATH instructions printed by the installer or open a new terminal.\nFor supported platforms and troubleshooting, see Install locally.\nTable of Contents\nBefore you begin\nInstall and start opensre\nWhy OpenSRE?\nQuick Start\nDeployment\nHow OpenSRE Works\nIntegrations\nSecurity"
+    },
+    {
+      "name": "cua-lite/cua-lite",
+      "url": "https://github.com/cua-lite/cua-lite",
+      "summary": "CUA-Lite: An Open Platform for Computer-Use Agents",
+      "stars": 139,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "CUA-Lite\nAn Open Platform for Computer-Use Agents\n<a href=\"\n&nbsp;·&nbsp;\nPaper\n&nbsp;·&nbsp;\n&nbsp;·&nbsp;\n<a href=\"\n<img\nsrc=\"\nalt=\"CUA-Lite demo\"\nwidth=\"620\">\nFeatures\nCUA-Lite is an open platform that standardizes computer-use agents, sandboxes, data, evaluation, SFT, and RL across desktop, browser, and mobile — one schema, one interface, one command.\nAny CUA. 10+ built-in agents ( lite/agents/models : GPT, Claude, Gemini, Qwen, UI-TARS, MAI-UI, ...) — or compose your own from the building blocks we ship ( lite/agents/core ).\nAny environment. Unified action + observation spaces across Desktop, Browser, and Mobile — drop any agent into any env with near-zero overhead.\nEfficient sandboxes. VM-free sandboxes with 30k+ verifiable tasks to train and benchmark CUAs at scale.\nStandardized SFT data format. One schema ( LiteSample ) for all data, shared across every env, agent, and task type; per-agent adapters then postprocess it into each model's own scaffolding. From two sources:\nSFT data at scale. 🤗 Corpora — 10+ existing CUA datasets (grounding / understanding / use) preprocessed into the standardized format — ready to fine-tune any agent.\nSFT data on demand. 🤗 Rollouts — roll out"
+    },
+    {
+      "name": "kyaukyuai/gpt-all-star",
+      "url": "https://github.com/kyaukyuai/gpt-all-star",
+      "summary": "🤖 AI-powered code generation tool for scratch development of web applications with a team collaboration of autonomous AI agents.",
+      "stars": 239,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "autonomous-agent",
+        "codebase-generation",
+        "codegen",
+        "coding-assistant",
+        "developer-tools",
+        "gpt-4",
+        "gpt-4o",
+        "langchain",
+        "langgraph",
+        "research-project"
+      ],
+      "readme_excerpt": "AI-powered code generation tool for scratch development of web applications with a team collaboration of autonomous AI agents.\nThis is a research-project, and its primary value is to explore the possibility of autonomous AI agents.\nTable of contents\n🏛 Concept\n🐳 Getting Started\nFor User\nFor Developer\n🕴 Current Situation\n🧑‍💻️ UI Project\n🔎 Examples\n⏱️ Pomodoro Timer\n🍻 Contribution\n🏛 Concept\nBuild Team, Build App : Simply organize your team and decide on what to build.\nAI Agent Collaboration : Assemble a group of AI agents and work together to carry out the steps.\n1. Choose the right ｌeader for each step.\n2. Leaders create a plan of action for each step.\n3. Work with team members to complete every task in the action plan.\n🐳 Getting Started\nFor User\n1. Installation\n2. Set the GPT ALL STAR environment variables\n3. Fun GPT ALL STAR\nFor Developer\n:bulb: While it's entirely feasible to launch the application on your local machine directly, we strongly recommend using Docker for starting up the application.\n1. Clone the repository\n2. Edit the .env file\n3. Run docker compose build and docker compose up\n4. Open the web terminal port 7681\nOpen:\n5. Install dependencies\n6. Start GPT ALL STAR\n7. E"
+    }
+  ]
+}

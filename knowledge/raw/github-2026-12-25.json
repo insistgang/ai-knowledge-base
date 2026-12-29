@@ -124,6 +124,93 @@
         "pipeline-framework"
       ],
       "readme_excerpt": "gokart\nGokart solves reproducibility, task dependencies, constraints of good code, and ease of use for Machine Learning Pipeline.\nDocumentation for the latest release is hosted on readthedocs.\nAbout gokart\nHere are some good things about gokart.\nThe following meta data for each Task is stored separately in a pkl file with hash value\ntask output data\nimported all module versions\ntask processing time\nrandom seed in task\ndisplayed log\nall parameters set as class variables in the task\nAutomatically rerun the pipeline if parameters of Tasks are changed.\nSupport GCS and S3 as a data store for intermediate results of Tasks in the pipeline.\nThe above output is exchanged between tasks as an intermediate file, which is memory-friendly\npandas.DataFrame type and column checking during I/O\nDirectory structure of saved files is automatically determined from structure of script\nSeeds for numpy and random are automatically fixed\nCan code while adhering to SOLID principles as much as possible\nTasks are locked via redis even if they run in parallel\nAll the functions above are created for constructing Machine Learning batches. Provides an excellent environment for reproducibility and team development"
+    },
+    {
+      "name": "kiteretsu903/schemashift",
+      "url": "https://github.com/kiteretsu903/schemashift",
+      "summary": "A stateful API workflow simulator and fine-tuning case study with reproducible native tool-call evaluation.",
+      "stars": 51,
+      "language": "Python",
+      "topics": [
+        "evaluation",
+        "fine-tuning",
+        "llm",
+        "python",
+        "tool-calling"
+      ],
+      "readme_excerpt": "SchemaShift: Extensible Guarded API-Workflow Simulator and Low-Latency 4B Post-Training Study\nSchemaShift is an extensible, deterministic simulator and evaluation harness for multi-turn tool-calling agents, paired with a post-training case study on Qwen3-4B . The case study targets three deployment goals at once: strong unseen-API workflow accuracy without losing general function calling, low serving cost, and sub-300ms interactive tool latency.\nTo keep turns fast, the fine-tuned 4B model ( M18 ) runs without test-time reasoning ( reasoning effort=\"none\" ). On unseen multi-turn workflows ( Kestrel-96 ), M18 gains +28.1pp over Base ( 80.2% vs. 52.1% , 0 unintended writes under guard) while retaining 90.0% on Blind-BFCL-160 . Compared with the frontier SOTA reference ( gpt-6.1-sol , low reasoning, 93.8% ), M18 trades workflow accuracy for roughly 15x lower unit serving cost and 4x to 19x faster streaming time-to-first-token. Against a matched low-cost non-reasoning API ( gpt-6-luna , none ), M18 ties workflow completion while leading on general calling and speed.\nAll seven models in this repository ran under a uniform 512-token output cap across three frozen suites:\nKestrel-96 ( n ="
+    },
+    {
+      "name": "RectangleStory/Superpowers_Multi_AI",
+      "url": "https://github.com/RectangleStory/Superpowers_Multi_AI",
+      "summary": "⚡ Modular prompt-engineering framework for AI Agents (Cursor, Claude Code, Copilot). Forces structured SDLC, linear execution, context isolation, and systematic debugging via a standalone Windows launcher. Stop vibe coding, start agentic discipline! 🚀",
+      "stars": 78,
+      "language": "unknown",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "ai-coding",
+        "ai-tools",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "cursor",
+        "subagent-driven-development",
+        "superpowers"
+      ],
+      "readme_excerpt": "Superpowers AI: Advanced Agentic Workflow Framework\nLicense: BSD 3-Clause License\nStop \"vibe coding\" and shifting your AI into chaotic, hallucinating loops. Superpowers AI is a production-grade, modular, high-discipline framework designed to transform vanilla LLMs (Claude Code, Cursor, GitHub Copilot) into methodical, context-aware Senior Engineers. By injecting deterministic behavioral gates, this framework forces AIs to plan, isolate, and debug systematically before writing a single line of production code.\nQuick Start & Download\nGet the complete standalone production package, including the automated standalone GUI/CLI execution launcher and pre-configured core skill modules instantly.\n📥 DOWNLOAD SUPERPOWERS.ZIP\nSetup Instructions\n1. Extract & Move: Download the Superpowers.zip archive and extract its contents directly into the root directory of your active development project.\n2. Execute Launcher: Run the executable run launcher.exe file inside your project environment.\n3. Select Profile: Choose your target AI IDE/CLI environment from the interactive menu:\nSelect Option 1 for Cursor Editor (generates .cursorrules ).\nSelect Option 2 for Claude Code CLI / General AI (generates .ai"
+    },
+    {
+      "name": "Hazrat-Ali9/Generative-AI-With-Phitron",
+      "url": "https://github.com/Hazrat-Ali9/Generative-AI-With-Phitron",
+      "summary": "🚃 Generative ✈ AI 🚀 With 🚁 Phitron 🚂 is a 🚟 learning 🚠 documenting 🛸 the 🛼 journey ⚽ of ⚾ mastering 🥎 Generative 🏀 Artificial 🏐 Intelligence 🏈 through 🏉 the 🎮 Phitron 🎳 AI 🧸 Program 🥌 combines 🎃 theoretical 📟 concepts 💎 hands 📘 on 📙modern ☎ generative 📒 AI 📕 technologies 💰 large 📮 language 🎧 models 🎒 prompt engineering",
+      "stars": 75,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "generative-ai",
+        "phitron",
+        "python"
+      ]
+    },
+    {
+      "name": "invincible04/awesome-loop-engineering",
+      "url": "https://github.com/invincible04/awesome-loop-engineering",
+      "summary": "Build the system that prompts your agents. A teaching repo for loop engineering: chapters, an annotated reading list, copy-paste prompts, a runnable example, and a portable agent skill",
+      "stars": 69,
+      "language": "HTML",
+      "topics": [
+        "agent-skills",
+        "agentic-workflows",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "llm",
+        "loop-engineering",
+        "prompt-engineering"
+      ],
+      "readme_excerpt": "Awesome Loop Engineering\nLearn loop engineering : the practice of designing systems that prompt, check, remember, and re-run AI coding agents for you, instead of prompting them by hand, turn after turn.\n<a href=\" &nbsp;&middot;&nbsp;\nLearn &nbsp;&middot;&nbsp;\nPrompts &nbsp;&middot;&nbsp;\nBuild your own loop &nbsp;&middot;&nbsp;\nCheat sheet\nThis is a teaching repo , not a link dump. It has four parts:\n1. Learn — in-depth, plain-language chapters that explain loop engineering from first principles.\n2. Read — a large, annotated reading list ( 100 sources): the essays that named the field, the papers it stands on, the evals/observability canon, the talks, and the skeptics.\n3. Practice — a library of real, copy-paste loop prompts (Ralph loops, /goal and /loop commands, Codex automations, maker/checker sub-agents, verifier rubrics, and full loop contracts).\n4. Build — a portable agent skill that walks you through designing and scaffolding a loop for your own workflow, plus a small runnable example in plain Python.\nFast paths:\n🌐 Website (the one-page tour)\n🛑 When not to build a loop (the decision rule + readiness scorecard)\n🧩 Build a loop for your workflow (the skill)\n📄 Cheat Sheet (the"
+    },
+    {
+      "name": "langfuse/langfuse-workshop",
+      "url": "https://github.com/langfuse/langfuse-workshop",
+      "summary": "End-to-end Langfuse workshop using a TypeScript Agent to teach the AI engineering loop: tracing, prompt management, monitoring, datasets, experiments, and evaluation.",
+      "stars": 69,
+      "language": "TypeScript",
+      "topics": [
+        "ai-engineering",
+        "developer-tools",
+        "education",
+        "langfuse",
+        "llm-evaluation",
+        "llm-observability",
+        "llmops",
+        "openai",
+        "prompt-management",
+        "typescript"
+      ],
+      "readme_excerpt": "Langfuse Workshop - the AI engineering loop, end to end\nThis is a step-by-step Langfuse workshop built on a small TypeScript sample application: the Dad IT Support Agent. The workshop covers the full AI engineering loop with Langfuse: tracing, prompt management, monitoring, datasets, experiments, and evaluation.\nThe workshop is the hands-on version of many concepts explained in the Langfuse Academy. The complementary materials are called out respectively.\nYou can complete the workshop on your own from the learner lessons, or use the instructor notes to teach the same material to a group.\n⚠️ Use Langfuse Cloud so you have the latest features this workshop describes. Self-hosted instances may be on an older version and will not match the lessons.\nConfirm AI Features are on for your organization. New organizations usually have them on unless someone opted out. If Halo is missing, an owner or admin turns them back on under Organization Settings → General → AI Features .\nFor learners\nStart with the learner lessons in docs/learner/ . Each lesson tells you which checkpoint to check out, what to change in code or configure in Langfuse, and how to verify the result.\nUse the learner path if"
     }
   ]
 }

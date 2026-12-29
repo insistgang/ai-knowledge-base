@@ -1,0 +1,906 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-09-14T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": 5.05,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/awelist/awesome-prompt-engineering",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 3,
+        "relevance": 6,
+        "originality": 3,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "摘要准确，但未说明其仅为链接合集、不含实现。"
+        },
+        {
+          "field": "technical_depth",
+          "note": "证据仅列出资源分类与链接，缺乏具体技术细节。"
+        }
+      ],
+      "overall_comment": "提示工程资源导航列表，分类清晰便于检索，但无代码实现或技术创新，技术深度与原创性有限。",
+      "raw": {
+        "name": "awelist/awesome-prompt-engineering",
+        "url": "https://github.com/awelist/awesome-prompt-engineering",
+        "summary": "A curated list of resources, tools, papers, and platforms for prompt engineering in large language models (LLMs) and generative AI.",
+        "stars": 257,
+        "language": "Python",
+        "topics": [
+          "ai",
+          "awesome",
+          "awesome-list",
+          "awesome-lists",
+          "prompt-engineering"
+        ],
+        "readme_excerpt": "Awesome Prompt Engineering\nA curated list of resources, tools, papers, and platforms for prompt engineering in large language models (LLMs) and generative AI.\nPrompt engineering is the craft of designing effective prompts to instruct and guide AI models to perform specific tasks accurately, creatively, and reliably.\nContents\nGuides & Introductions\nCourses & Tutorials\nPrompt Libraries\nPrompt Engineering Tools\nResearch & Papers\nCommunities & Blogs\nApplications & Use Cases\nRelated Awesome Lists\nGuides & Introductions\nOpenAI – Prompt Engineering Guide – Best practices from OpenAI on writing effective prompts for GPT models.\nPrompt Engineering Guide – Comprehensive GitHub resource with examples and tips.\nDeepLearning.AI’s Prompt Engineering Guide – Short course by Andrew Ng and OpenAI.\nAnthropic Prompting Guide – Guidelines for crafting prompts with Claude models.\nCourses & Tutorials\nLearn Prompting – Open-source and beginner-friendly prompt engineering course.\nLangChain Prompt Templates – How to design reusable prompt templates in LangChain.\nFreeCodeCamp – Prompt Engineering Tutorial – Hands-on tutorial with examples.\nPrompt Engineering Techniques – 22 prompt engineering techniques wit"
+      },
+      "analysis": {
+        "summary": "一个提示工程资源合集，收录指南、课程、提示库、工具、论文、社区与应用案例等链接，属于 awesome-list 类项目。",
+        "tech_highlights": [
+          "按指南、课程、提示库、工具、论文、社区、应用等分类整理提示工程资源",
+          "汇总 OpenAI、Anthropic、DeepLearning.AI、Learn Prompting 等主流提示工程资料入口",
+          "覆盖提示工程学习路径与工具生态，便于快速检索"
+        ],
+        "relevance_score": 5,
+        "reason": "作为资源导航列表，对提示工程入门和资料检索有一定参考价值，但本身不含代码实现或技术创新，短期直接开发价值有限。",
+        "suggested_tags": [
+          "prompt-engineering",
+          "awesome-list",
+          "llm",
+          "generative-ai",
+          "resources"
+        ],
+        "audience": [
+          "developer",
+          "researcher",
+          "beginner"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "source": "github",
+      "source_index": 8,
+      "alignment_valid": true,
+      "weighted_total": 6.9,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/yagyeshVyas/personalforge",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 8,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "摘要称“可在免费 Colab 训练后本地运行”，证据支持但未说明训练规模限制。"
+        },
+        {
+          "field": "technical_depth",
+          "note": "LoRA 微调与 RAG 的具体实现细节在摘录中不足，Unsloth 等依赖为分析推断。"
+        }
+      ],
+      "overall_comment": "无代码离线微调流程整合度高，对本地定制模型有直接帮助；属工具封装型项目，效果宣称未经验证。",
+      "raw": {
+        "name": "yagyeshVyas/personalforge",
+        "url": "https://github.com/yagyeshVyas/personalforge",
+        "summary": "Build your own offline AI from any documents. Free. No coding. LoRA fine-tuning + RAG + GGUF export.",
+        "stars": 98,
+        "language": "Python",
+        "topics": [
+          "chromadb",
+          "fine-tuning",
+          "huggingface",
+          "llm",
+          "llm-finetuning",
+          "local-ai",
+          "lora",
+          "open-source",
+          "rag",
+          "text-generation",
+          "unsloth"
+        ],
+        "readme_excerpt": "PersonalForge v2\nFine-tune any LLM on your own data — free, offline, no coding\nUpload files → Stream datasets → Clean data → Pick any model → Train on free Colab → Download GGUF → Chat offline forever\nNo cloud. No subscriptions. No data sent anywhere. Everything stays on your machine.\nGitHub · LinkedIn · LM Studio · Ollama\nWhat is PersonalForge?\nMost \"chat with your docs\" tools search your files at runtime using RAG. PersonalForge goes deeper — it bakes your knowledge directly into a model's weights through fine-tuning. The GGUF file that comes out is your knowledge. No internet needed ever again.\nQuick Start\nBrowser opens at\nFeatures\nData Sources — 6 ways to add training data\nSource What it does\nFile Upload PDF, Word, Excel, CSV, TXT, Python, JS, Java, C++, Jupyter\nHuggingFace Streaming 26 pre-verified free datasets, 1M-2M samples, no full download\nWeb Search Wikipedia, arXiv, Stack Overflow, GitHub READMEs, Project Gutenberg\nURLs Any webpage, Wikipedia article, arXiv paper, GitHub repo\nCloud & Remote Google Drive, Dropbox, AWS S3, GitHub Gist, Pastebin, JSON APIs\nManual HF Dataset Paste any owner/dataset-name from HuggingFace\nHuggingFace Dataset Registry — 26 verified datasets\nCa"
+      },
+      "analysis": {
+        "summary": "PersonalForge 是一个无代码、离线的 LLM 微调工具，支持多源数据导入、LoRA 微调、RAG 与 GGUF 导出，可在免费 Colab 训练后本地运行。",
+        "tech_highlights": [
+          "无代码流程：上传文档→清洗数据→选模型→LoRA 微调→导出 GGUF",
+          "支持 6 类数据源，包括 HuggingFace 流式数据集、网页搜索与云存储",
+          "结合 LoRA 微调与 RAG，强调将知识固化到模型权重并离线使用",
+          "基于 Python，涉及 Unsloth、ChromaDB、HuggingFace 等生态"
+        ],
+        "relevance_score": 7,
+        "reason": "项目将 LoRA 微调、RAG、GGUF 导出与多源数据接入整合为无代码离线流程，对想本地定制模型的开发者有直接帮助；但属于工具封装型项目，技术原创性有限，且 README 中的效果宣称未经验证。",
+        "suggested_tags": [
+          "llm-finetuning",
+          "lora",
+          "rag",
+          "gguf",
+          "local-ai",
+          "no-code"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "source": "github",
+      "source_index": 9,
+      "alignment_valid": true,
+      "weighted_total": 6.7,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/RCGAI/SimplyRetrieve",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 7,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "摘要准确，但未提及项目 2023 年更新这一时效性信息。"
+        },
+        {
+          "field": "technical_depth",
+          "note": "检索调优模块与 RCG 方法的具体技术细节在摘录中有限。"
+        }
+      ],
+      "overall_comment": "本地化 RCG 平台定位清晰，检索分析与私有知识库有参考价值；功能与主流 RAG 框架重叠，更新较旧，活跃度不确定。",
+      "raw": {
+        "name": "RCGAI/SimplyRetrieve",
+        "url": "https://github.com/RCGAI/SimplyRetrieve",
+        "summary": "Lightweight chat AI platform featuring custom knowledge, open-source LLMs, prompt-engineering, retrieval analysis. Highly customizable. For Retrieval-Centric & Retrieval-Augmented Generation.",
+        "stars": 218,
+        "language": "Python",
+        "topics": [
+          "artificial-intelligence",
+          "chat-ai",
+          "generative-ai",
+          "huggingface",
+          "large-language-models",
+          "machine-learning",
+          "natural-language-processing",
+          "nlp",
+          "prompt-engineering",
+          "retrieval-augmented-generation",
+          "retrieval-centric-generation"
+        ],
+        "readme_excerpt": "SimplyRetrieve: A Private and Lightweight Retrieval-Centric Generative AI Tool\n📰 News : Aug 21, 2023 -- Users can now create and append knowledge on-the-fly through the newly added Knowledge Tab in the GUI. Also, progress bars added in Config & Knowledge Tabs.\n🤔 What is SimplyRetrieve?\nSimplyRetrieve is an open-source tool with the goal of providing a fully localized, lightweight and user-friendly GUI and API platform for Retrieval-Centric Generation (RCG) approach to the machine learning community.\nCreate chat tool with your documents and language models, highly customizable. Features are:\n📚 GUI and API based Retrieval-Centric Generation platform\n🔧 Retrieval Tuning Module with Prompts Engineering, Tool Configuration and Retrieval Analysis\n🏡 Private Knowledge Base Constructor\n🧠 Fully localized, private and lightweight access to various sizes of open-source Large Language Models (LLMs)\n🚥 Multi-user concurrent access to UI, utilizing Gradio's queue function\nA technical report about this tool is available at arXiv. 📖\nA short video about this tool is available at YouTube. 🎞️\n💡 Why this tool?\nWe aim to contribute to the development of safe, interpretable, and responsible LLMs by sharing"
+      },
+      "analysis": {
+        "summary": "SimplyRetrieve 是轻量级本地化检索中心生成（RCG）平台，提供 Gradio GUI 与 API，支持私有知识库、开源 LLM 接入、提示工程与检索分析。",
+        "tech_highlights": [
+          "检索中心生成（RCG）思路，强调检索调优与检索分析",
+          "本地化私有知识库构建，支持 GUI 中即时追加知识",
+          "通过 Gradio 队列实现多用户并发访问",
+          "可接入多种规模的开源 LLM，配置高度可定制"
+        ],
+        "relevance_score": 6,
+        "reason": "项目定位清晰，提供可本地部署的 RAG/RCG 工具链与检索分析能力，对 RAG 开发者有参考价值；但功能与主流 RAG 框架重叠，且 README 显示 2023 年更新，活跃度与生态影响不确定，短期直接价值有限。",
+        "suggested_tags": [
+          "rag",
+          "llm",
+          "retrieval-augmented-generation",
+          "gradio",
+          "local-llm"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.35,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/sinanuozdemir/building-agentic-ai",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要称“智能体”示例，但证据仅提及 agents 与多智能体系统，未给出具体实现细节，宜避免过度概括。"
+            },
+            {
+              "field": "formatting",
+              "note": "证据未提供标签与受众信息，评分基于推断。"
+            }
+          ],
+          "overall_comment": "书籍配套代码库，覆盖 LLM、RAG、智能体与优化全链路，Notebook 形式便于学习；但属教学示例集合，创新性有限。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 7.25,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/e2sy/jailbreak-archives",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 7,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要准确，但未说明仓库语言标注为 Roff、内容以文档为主这一事实。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "证据未展示具体条目或元数据字段示例，技术细节深度有限。"
+            }
+          ],
+          "overall_comment": "结构化版本化越狱提示归档，YAML 元数据与负责任披露流程设计有特色，适合安全研究与红队基准；但本质是数据集而非工具。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 7.7,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/ldbc/Text2GraphQuery-DataGen",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要准确概括三类能力，但未提及项目较新、生态成熟度未知。"
+            },
+            {
+              "field": "formatting",
+              "note": "证据未提供受众与标签信息，评分基于推断。"
+            }
+          ],
+          "overall_comment": "面向 Text2GQL 微调数据构建的实用框架，翻译、泛化、生成三类能力覆盖完整，对图数据库 LLM 训练有直接价值；成熟度待验证。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 5.05,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/awelist/awesome-prompt-engineering",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 3,
+            "relevance": 6,
+            "originality": 3,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要准确，但未说明其仅为链接合集、不含实现。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "证据仅列出资源分类与链接，缺乏具体技术细节。"
+            }
+          ],
+          "overall_comment": "提示工程资源导航列表，分类清晰便于检索，但无代码实现或技术创新，技术深度与原创性有限。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.5,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/Hieu-RMX18/LLM-Control-Yaskawa-GP4",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 7,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要准确，但未体现 README 自述“for review and fix”的未完成状态。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "证据仅展示安全管线与架构概述，缺少微调方法、模型规模等细节。"
+            }
+          ],
+          "overall_comment": "LLM 驱动工业机械臂控制的完整工程链路，三阶段安全防护与 JSON Schema 约束设计有参考价值；但为个人本科论文项目，成熟度与可复现性不确定。"
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": 7.2,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/techygarg/lattice",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要提到 Claude Code、Codex、Cursor 等助手，但证据中未明确列出这些名称，属推断性表述。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "molecules/refiners 的具体内容在摘录中被截断，技术细节支撑不足。"
+            }
+          ],
+          "overall_comment": "定位清晰，三层技能体系与活上下文层有特色；但以技能文档为主，缺少可验证实现与效果数据，README 摘录不完整。"
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": 7.0,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/hlpun/Train-in-Silence",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要称“跨多家云厂商比价推荐 GPU”，证据支持 10+ 厂商，但未说明估算准确性。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "VRAM/FLOPs 估算方法与价格数据来源未在摘录中说明，无法验证。"
+            }
+          ],
+          "overall_comment": "任务感知 MCP 服务器解决微调选卡比价痛点，集成方式新颖；但依赖实时价格与估算准确性，缺少基准验证。"
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": 7.4,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/aws-samples/amazon-sagemaker-generativeai",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要未提及 20+ 模型与三种训练策略等关键细节，可更具体。"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 为空，标签信息缺失。"
+            }
+          ],
+          "overall_comment": "AWS 官方示例仓库，微调配方与自动化工具具体且实用；属教程示例性质，强绑定 AWS 生态，原创性有限。"
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": 6.9,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/yagyeshVyas/personalforge",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要称“可在免费 Colab 训练后本地运行”，证据支持但未说明训练规模限制。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "LoRA 微调与 RAG 的具体实现细节在摘录中不足，Unsloth 等依赖为分析推断。"
+            }
+          ],
+          "overall_comment": "无代码离线微调流程整合度高，对本地定制模型有直接帮助；属工具封装型项目，效果宣称未经验证。"
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": 6.7,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/RCGAI/SimplyRetrieve",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要准确，但未提及项目 2023 年更新这一时效性信息。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "检索调优模块与 RCG 方法的具体技术细节在摘录中有限。"
+            }
+          ],
+          "overall_comment": "本地化 RCG 平台定位清晰，检索分析与私有知识库有参考价值；功能与主流 RAG 框架重叠，更新较旧，活跃度不确定。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 10,
+        "total_count": 10,
+        "passed_count": 7
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-09-14.json",
+    "knowledge/articles/2026-09-14-github-trending-sinanuozdemir-building-agentic-ai.json",
+    "knowledge/articles/2026-09-14-github-trending-e2sy-jailbreak-archives.json",
+    "knowledge/articles/2026-09-14-github-trending-ldbc-text2graphquery-datagen.json",
+    "knowledge/articles/2026-09-14-github-trending-hieu-rmx18-llm-control-yaskawa-gp4.json",
+    "knowledge/articles/2026-09-14-github-trending-techygarg-lattice.json",
+    "knowledge/articles/2026-09-14-github-trending-hlpun-train-in-silence.json",
+    "knowledge/articles/2026-09-14-github-trending-aws-samples-amazon-sagemaker-generativeai.json",
+    "knowledge/metrics/cost-2026-09-14.json"
+  ],
+  "flagged_at": "2026-12-28T22:27:06Z",
+  "iteration": 1,
+  "analyses_count": 3,
+  "analyses": [
+    {
+      "summary": "一个提示工程资源合集，收录指南、课程、提示库、工具、论文、社区与应用案例等链接，属于 awesome-list 类项目。",
+      "tech_highlights": [
+        "按指南、课程、提示库、工具、论文、社区、应用等分类整理提示工程资源",
+        "汇总 OpenAI、Anthropic、DeepLearning.AI、Learn Prompting 等主流提示工程资料入口",
+        "覆盖提示工程学习路径与工具生态，便于快速检索"
+      ],
+      "relevance_score": 5,
+      "reason": "作为资源导航列表，对提示工程入门和资料检索有一定参考价值，但本身不含代码实现或技术创新，短期直接开发价值有限。",
+      "suggested_tags": [
+        "prompt-engineering",
+        "awesome-list",
+        "llm",
+        "generative-ai",
+        "resources"
+      ],
+      "audience": [
+        "developer",
+        "researcher",
+        "beginner"
+      ]
+    },
+    {
+      "summary": "PersonalForge 是一个无代码、离线的 LLM 微调工具，支持多源数据导入、LoRA 微调、RAG 与 GGUF 导出，可在免费 Colab 训练后本地运行。",
+      "tech_highlights": [
+        "无代码流程：上传文档→清洗数据→选模型→LoRA 微调→导出 GGUF",
+        "支持 6 类数据源，包括 HuggingFace 流式数据集、网页搜索与云存储",
+        "结合 LoRA 微调与 RAG，强调将知识固化到模型权重并离线使用",
+        "基于 Python，涉及 Unsloth、ChromaDB、HuggingFace 等生态"
+      ],
+      "relevance_score": 7,
+      "reason": "项目将 LoRA 微调、RAG、GGUF 导出与多源数据接入整合为无代码离线流程，对想本地定制模型的开发者有直接帮助；但属于工具封装型项目，技术原创性有限，且 README 中的效果宣称未经验证。",
+      "suggested_tags": [
+        "llm-finetuning",
+        "lora",
+        "rag",
+        "gguf",
+        "local-ai",
+        "no-code"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "SimplyRetrieve 是轻量级本地化检索中心生成（RCG）平台，提供 Gradio GUI 与 API，支持私有知识库、开源 LLM 接入、提示工程与检索分析。",
+      "tech_highlights": [
+        "检索中心生成（RCG）思路，强调检索调优与检索分析",
+        "本地化私有知识库构建，支持 GUI 中即时追加知识",
+        "通过 Gradio 队列实现多用户并发访问",
+        "可接入多种规模的开源 LLM，配置高度可定制"
+      ],
+      "relevance_score": 6,
+      "reason": "项目定位清晰，提供可本地部署的 RAG/RCG 工具链与检索分析能力，对 RAG 开发者有参考价值；但功能与主流 RAG 框架重叠，且 README 显示 2023 年更新，活跃度与生态影响不确定，短期直接价值有限。",
+      "suggested_tags": [
+        "rag",
+        "llm",
+        "retrieval-augmented-generation",
+        "gradio",
+        "local-llm"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.35,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/sinanuozdemir/building-agentic-ai",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要称“智能体”示例，但证据仅提及 agents 与多智能体系统，未给出具体实现细节，宜避免过度概括。"
+          },
+          {
+            "field": "formatting",
+            "note": "证据未提供标签与受众信息，评分基于推断。"
+          }
+        ],
+        "overall_comment": "书籍配套代码库，覆盖 LLM、RAG、智能体与优化全链路，Notebook 形式便于学习；但属教学示例集合，创新性有限。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 7.25,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/e2sy/jailbreak-archives",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 7,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要准确，但未说明仓库语言标注为 Roff、内容以文档为主这一事实。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "证据未展示具体条目或元数据字段示例，技术细节深度有限。"
+          }
+        ],
+        "overall_comment": "结构化版本化越狱提示归档，YAML 元数据与负责任披露流程设计有特色，适合安全研究与红队基准；但本质是数据集而非工具。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 7.7,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/ldbc/Text2GraphQuery-DataGen",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要准确概括三类能力，但未提及项目较新、生态成熟度未知。"
+          },
+          {
+            "field": "formatting",
+            "note": "证据未提供受众与标签信息，评分基于推断。"
+          }
+        ],
+        "overall_comment": "面向 Text2GQL 微调数据构建的实用框架，翻译、泛化、生成三类能力覆盖完整，对图数据库 LLM 训练有直接价值；成熟度待验证。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 5.05,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/awelist/awesome-prompt-engineering",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 3,
+          "relevance": 6,
+          "originality": 3,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要准确，但未说明其仅为链接合集、不含实现。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "证据仅列出资源分类与链接，缺乏具体技术细节。"
+          }
+        ],
+        "overall_comment": "提示工程资源导航列表，分类清晰便于检索，但无代码实现或技术创新，技术深度与原创性有限。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.5,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/Hieu-RMX18/LLM-Control-Yaskawa-GP4",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 7,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要准确，但未体现 README 自述“for review and fix”的未完成状态。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "证据仅展示安全管线与架构概述，缺少微调方法、模型规模等细节。"
+          }
+        ],
+        "overall_comment": "LLM 驱动工业机械臂控制的完整工程链路，三阶段安全防护与 JSON Schema 约束设计有参考价值；但为个人本科论文项目，成熟度与可复现性不确定。"
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": 7.2,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/techygarg/lattice",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要提到 Claude Code、Codex、Cursor 等助手，但证据中未明确列出这些名称，属推断性表述。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "molecules/refiners 的具体内容在摘录中被截断，技术细节支撑不足。"
+          }
+        ],
+        "overall_comment": "定位清晰，三层技能体系与活上下文层有特色；但以技能文档为主，缺少可验证实现与效果数据，README 摘录不完整。"
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": 7.0,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/hlpun/Train-in-Silence",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要称“跨多家云厂商比价推荐 GPU”，证据支持 10+ 厂商，但未说明估算准确性。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "VRAM/FLOPs 估算方法与价格数据来源未在摘录中说明，无法验证。"
+          }
+        ],
+        "overall_comment": "任务感知 MCP 服务器解决微调选卡比价痛点，集成方式新颖；但依赖实时价格与估算准确性，缺少基准验证。"
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": 7.4,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/aws-samples/amazon-sagemaker-generativeai",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要未提及 20+ 模型与三种训练策略等关键细节，可更具体。"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 为空，标签信息缺失。"
+          }
+        ],
+        "overall_comment": "AWS 官方示例仓库，微调配方与自动化工具具体且实用；属教程示例性质，强绑定 AWS 生态，原创性有限。"
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": 6.9,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/yagyeshVyas/personalforge",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要称“可在免费 Colab 训练后本地运行”，证据支持但未说明训练规模限制。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "LoRA 微调与 RAG 的具体实现细节在摘录中不足，Unsloth 等依赖为分析推断。"
+          }
+        ],
+        "overall_comment": "无代码离线微调流程整合度高，对本地定制模型有直接帮助；属工具封装型项目，效果宣称未经验证。"
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": 6.7,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/RCGAI/SimplyRetrieve",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要准确，但未提及项目 2023 年更新这一时效性信息。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "检索调优模块与 RCG 方法的具体技术细节在摘录中有限。"
+          }
+        ],
+        "overall_comment": "本地化 RCG 平台定位清晰，检索分析与私有知识库有参考价值；功能与主流 RAG 框架重叠，更新较旧，活跃度不确定。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 10,
+      "total_count": 10,
+      "passed_count": 7
+    }
+  },
+  "errors": []
+}

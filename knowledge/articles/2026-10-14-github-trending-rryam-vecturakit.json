@@ -1,0 +1,32 @@
+{
+  "id": "github-20261014-rryam-vecturakit",
+  "title": "rryam/VecturaKit: VecturaKit 是面向端侧应用的 Swift 向量数据库，支持本地存储、索引与混合检索，可插拔多种嵌入提供方（ML",
+  "source": "github-trending",
+  "source_url": "https://github.com/rryam/VecturaKit",
+  "collected_at": "2026-10-14T00:00:00Z",
+  "summary": "VecturaKit 是面向端侧应用的 Swift 向量数据库，支持本地存储、索引与混合检索，可插拔多种嵌入提供方（MLX、NaturalLanguage、OpenAI 兼容等），并附带命令行工具。",
+  "analysis": {
+    "tech_highlights": [
+      "端侧 RAG 场景的本地向量存储、索引与混合搜索",
+      "可插拔嵌入提供方：MLXEmbedder、NLContextualEmbedder、SwiftEmbedder、OpenAICompatibleEmbedder",
+      "支持自定义存储提供方与自定义搜索引擎",
+      "提供 vectura-cli 与 vectura-oai-cli 命令行工具"
+    ],
+    "relevance_score": 7,
+    "reason": "对 Apple 生态端侧 RAG 开发有直接帮助，架构可扩展且依赖选择灵活；但项目较新、生态与成熟度有限，影响范围主要在 Swift/Apple 平台。",
+    "risks": []
+  },
+  "tags": [
+    "swift",
+    "vector-database",
+    "rag",
+    "on-device-ai",
+    "mlx",
+    "embeddings"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

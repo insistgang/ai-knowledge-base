@@ -1,0 +1,30 @@
+{
+  "id": "github-20260930-farama-foundation-shimmy",
+  "title": "Farama-Foundation/Shimmy: Shimmy 是 Farama 基金会的兼容层，将 OpenAI Gym、DM Control、OpenSpiel 等外",
+  "source": "github-trending",
+  "source_url": "https://github.com/Farama-Foundation/Shimmy",
+  "collected_at": "2026-09-30T00:00:00Z",
+  "summary": "Shimmy 是 Farama 基金会的兼容层，将 OpenAI Gym、DM Control、OpenSpiel 等外部强化学习环境适配为 Gymnasium 和 PettingZoo API。",
+  "analysis": {
+    "tech_highlights": [
+      "统一适配 Gymnasium 与 PettingZoo 两套 RL API",
+      "支持 OpenAI Gym、DM Control（含多智能体 Soccer）和 OpenSpiel 绑定",
+      "通过可选依赖（extras）按环境类型安装，降低依赖冲突"
+    ],
+    "relevance_score": 7,
+    "reason": "对使用 Gymnasium/PettingZoo 生态的 RL 开发者有直接帮助，可复用外部环境；但属于兼容适配层，不改变技术格局。",
+    "risks": []
+  },
+  "tags": [
+    "reinforcement-learning",
+    "gymnasium",
+    "pettingzoo",
+    "compatibility-layer",
+    "python"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

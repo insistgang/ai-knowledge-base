@@ -1,0 +1,192 @@
+{
+  "source": "github",
+  "collected_at": "2026-09-07T00:00:00Z",
+  "items": [
+    {
+      "name": "fetchai/uAgents",
+      "url": "https://github.com/fetchai/uAgents",
+      "summary": "A fast and lightweight framework for creating decentralized agents with ease.",
+      "stars": 1645,
+      "language": "Python",
+      "topics": [
+        "agents",
+        "ai",
+        "ai-agents",
+        "llm",
+        "multi-agent-systems"
+      ],
+      "readme_excerpt": "uAgents: AI Agent Framework\nuAgents is a library developed by Fetch.ai that allows for creating autonomous AI agents in Python. With simple and expressive decorators, you can have an agent that performs various tasks on a schedule or takes action on various events.\n🚀 Features\n🤖 Easy creation and management : Create any type of agent you can think of and implement it in code.\n🔗 Connected : On startup, each agent automatically joins the fast-growing network of uAgents by registering on the Almanac, a smart contract deployed on the Fetch.ai blockchain.\n🔒 Secure : uAgent messages and wallets are cryptographically secured, so their identities and assets are protected.\n📊 Observable : Agents registered on Agentverse automatically report start/stop, message (sent/received), and error telemetry events to the Agentverse dashboard (toggle with report events ).\n⚡ Quickstart\nInstallation\nGet started with uAgents by installing it for Python 3.10 to 3.13:\npip install uagents\nRunning a Demo\nCreating an Agent\nBuild your first uAgent using the following script:\nInclude a seed parameter when creating an agent to set a fixed address, for example from an environment variable:\nOtherwise the agent's priv"
+    },
+    {
+      "name": "cramt/m365-copilot-proxy",
+      "url": "https://github.com/cramt/m365-copilot-proxy",
+      "summary": "OpenAI-compatible proxy for Microsoft 365 Copilot — use the Copilot licence you already have as a backend for pi, openclaw and other coding agents. Prompt-emulated tool calling, no extra licence, no MCP.",
+      "stars": 232,
+      "language": "TypeScript",
+      "topics": [
+        "coding-agent",
+        "llm",
+        "m365-copilot",
+        "microsoft-copilot",
+        "openai-compatible-api",
+        "proxy",
+        "reverse-engineering",
+        "typescript"
+      ],
+      "readme_excerpt": "m365-copilot-proxy\nUse Microsoft 365 Copilot as an LLM backend for OpenAI-compatible coding agents like pi and OpenClaw. Wraps M365 Copilot's WebSocket/SignalR API in an OpenAI-compatible interface with tool calling support.\nWant the gory protocol details? See docs/m365-copilot-api.md — a full write-up of M365 Copilot's undocumented WebSocket API: auth, SignalR frames, tones/models, throttling, the \"Disengaged\" filter, and the Copilot Studio agent trick that makes tool calling work.\nHow it works\nM365 Copilot uses a SignalR WebSocket protocol, not the OpenAI API. This project translates between the two:\n1. Standalone proxy — HTTP server with /v1/chat/completions and /v1/models endpoints. Works with any OpenAI-compatible client (pi, OpenClaw, etc.). It also serves the Responses API ( /v1/responses ) for Codex and the Anthropic Messages API ( /v1/messages ) for Claude Code.\n2. OpenClaw plugin — Config generator + setup CLI for OpenClaw's provider system.\nTool calling\nM365 Copilot doesn't support OpenAI-style tool calls natively. Instead, tools are\nemulated via a Markdown-fence format (the JSON {\"tool\":...} format was removed —\nit scored 0/5 on real agentic tasks; see hypotheses §9):\nT"
+    },
+    {
+      "name": "gosom/google-maps-scraper",
+      "url": "https://github.com/gosom/google-maps-scraper",
+      "summary": "Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, emails, socials and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connect your AI agent through the built-in MCP server.",
+      "stars": 9038,
+      "language": "Go",
+      "topics": [
+        "agent-skills",
+        "claude-skills",
+        "codex-skills",
+        "distributed-scraper",
+        "distributed-scraping",
+        "golang",
+        "google-maps",
+        "google-maps-scraping",
+        "web-scraper",
+        "web-scraping"
+      ],
+      "readme_excerpt": "Google Maps Scraper\nQuick start ·\nMCP server ·\nAgent skill ·\nModes & data ·\nDocumentation ·\nSponsors ·\n<a href=\"\nTurn Google Maps searches into business data you can use.\nGet names, phone numbers, websites, ratings, hours, and locations in CSV or JSON. Add website email extraction and reviews when you need more detail.\nRun locally with the CLI, Web UI, REST API, or directly from an AI agent. Free and open source under the MIT license. No Google Maps API key required.\nAgent-ready with a local MCP server and an agent skill. Ask Codex or Claude Code to find businesses by city, show a few listed contacts in chat, and save the full list as a CSV. The client starts the scraper itself, so you can leave the Web UI closed. Set up MCP · Get the skill\nFeatured Sponsor\n<a href=\"\nThe most affordable premium proxies across 195 countries &amp; 80+ million IPs, plus a FREE plan for new users.\nUse code MAPSSCRAPER20 for 20% off your first purchase .\nQuick Start\nSponsored by Scrap.io\nNo time for code? Extract ALL Google Maps listings of a country in 2 clicks, without keywords or limits. Try it now for free\n<a href=\"\nUse an AI Agent\nIn Codex or Claude Code, connect Google Maps Scraper once with the s"
+    },
+    {
+      "name": "relari-ai/continuous-eval",
+      "url": "https://github.com/relari-ai/continuous-eval",
+      "summary": "Data-Driven Evaluation for LLM-Powered Applications",
+      "stars": 521,
+      "language": "Python",
+      "topics": [
+        "evaluation-framework",
+        "evaluation-metrics",
+        "information-retrieval",
+        "llm-evaluation",
+        "llmops",
+        "rag",
+        "retrieval-augmented-generation"
+      ],
+      "readme_excerpt": "<img\nsrc=\"docs/public/continuous-eval-logo.png\"\nwidth=\"350\"\nData-Driven Evaluation for LLM-Powered Applications\nOverview\ncontinuous-eval is an open-source package created for data-driven evaluation of LLM-powered application.\n<img\nsrc=\"docs/public/module-level-eval.png\"\nHow is continuous-eval different?\nModularized Evaluation : Measure each module in the pipeline with tailored metrics.\nComprehensive Metric Library : Covers Retrieval-Augmented Generation (RAG), Code Generation, Agent Tool Use, Classification and a variety of other LLM use cases. Mix and match Deterministic, Semantic and LLM-based metrics.\nProbabilistic Evaluation : Evaluate your pipeline with probabilistic metrics\nGetting Started\nThis code is provided as a PyPi package. To install it, run the following command:\nif you want to install from source:\nTo run LLM-based metrics, the code requires at least one of the LLM API keys in .env . Take a look at the example env file .env.example .\nRun a single metric\nHere's how you run a single metric on a datum.\nCheck all available metrics here: link\nRun an evaluation\nIf you want to run an evaluation on a dataset, you can use the EvaluationRunner class.\nRun evaluation on a pipelin"
+    },
+    {
+      "name": "steel-dev/awesome-web-agents",
+      "url": "https://github.com/steel-dev/awesome-web-agents",
+      "summary": "🔥 A list of tools, frameworks, and resources for building AI web agents",
+      "stars": 1637,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "awesome",
+        "awesome-list",
+        "browser-automation",
+        "llms",
+        "llms-benchmarking"
+      ],
+      "readme_excerpt": "Awesome Web Agents\nA curated list of tools, frameworks, and resources for building AI agents that can browse and interact with the web.\nAbout Steel\nSteel is an open-source browser API built specifically for AI agents. We make it easy to build AI applications that can effectively interact with the web.\n✨ Get started for free here.\nContents\nAwesome Web Agents\nAutonomous Web Agents\nComputer-use Agents\nAI Web Automation Tools\nDev Tools\nAI Web Scrapers/Crawlers\nWeb Search \\& Query Tools\nBenchmarks \\& Research\nTutorials \\& Guides\nArchive\nInterested in implementing Steel?\nJoin the Community\nContributing\nContributors\nAutonomous Web Agents\nAI agents that autonomously navigate and interact with the web through a user-friendly interface. (a.k.a Browser Agents)\nOpenAI Operator - OpenAI's AI agents that can browse the web for you.\nGoogle Project Mariner - A research prototype exploring the future of human-agent interaction, starting with your browser.\nSentience API - A tool for building more deterministic and explainable web agents using semantic geometry on web content.\nRunner H - State-of-the-art AI agent that helps automate complex, cumbersome, multi-step tasks without repetitive manual inpu"
+    },
+    {
+      "name": "AmanCode22/deeperseeker",
+      "url": "https://github.com/AmanCode22/deeperseeker",
+      "summary": "Use your own DeepSeek web account through OpenAI & Anthropic-compatible APIs. FastAPI reverse proxy with tool calling, vision & streaming.",
+      "stars": 227,
+      "language": "Python",
+      "topics": [
+        "anthropic-api",
+        "deepseek",
+        "fastapi",
+        "llm",
+        "openai-api",
+        "playwright",
+        "reverse-proxy",
+        "tool-calling"
+      ],
+      "readme_excerpt": "DeeperSeeker\nArchiving the repo\nDue to restrictions and limits applied on deepseek after November start it's very difficult to maintain this reverse proxy so I am archiving it.\nImportant Update [See Issue , & PR\nDeepseek has brutally being rolling anti bot and anti reverse engineer code constantly and currently we are working to fix it as soon as possible. For tracking development u can track the 2 issue and a pr mentioned above. If u also wanna contribute u are also welcome . First discuss in then work as u might get advice from me [@AmanCode22 ], @1515asd and @artyom08-dev.\nA self-hosted reverse proxy that turns a DeepSeek web session into an OpenAI- and Anthropic-compatible API — FastAPI underneath, with streaming, tool calling, files and vision.\nEnglish · 简体中文\nTable of contents\nWhat is this?\nWarnings — read before you run anything\nStatus\nQuickstart\nPrebuilt image (recommended)\nDocker Compose\nLocal Python with uv\nLocal Python without uv\nAuth token setup\nConfiguration ( .env )\nAPI endpoints & usage\nOfficial-API mode (the exit door)\nFeatures\nSecurity defaults\nTroubleshooting\nPricing\nProject docs\nStar history\nContributors\nDisclaimer\nWhat is this?\nDeeperSeeker runs on your machine,"
+    },
+    {
+      "name": "Gentleman-Programming/engram",
+      "url": "https://github.com/Gentleman-Programming/engram",
+      "summary": "Persistent memory system for AI coding agents. Agent-agnostic Go binary with SQLite + FTS5, MCP server, HTTP API, CLI, and TUI.",
+      "stars": 8715,
+      "language": "Go",
+      "topics": [
+        "gentle-shell-package"
+      ],
+      "readme_excerpt": "Engram™\nPersistent memory for AI coding agents.\n<a href=\" &bull;\nQuickstart &bull;\nDocs &bull;\nCandidate staging &bull;\n<a href=\" &bull;\n<a href=\"\nengram /ˈen.ɡræm/ — neuroscience : the physical trace of a memory in the brain.\nYour AI coding agent forgets everything when the session ends.\nEngram gives it a brain.\nOne brain. Local or cloud. Agent-agnostic, single binary, zero dependencies.\nIf Engram saved you from re-explaining your project, a star helps other people find it.\n<a href=\"\nWORKS WITH THE AGENT YOU ALREADY HAVE\nClaude Code ·\nPi ·\nOpenCode ·\nGemini CLI ·\nCodex ·\nAntigravity ·\nWindsurf\nQwen Code ·\nKiro ·\nCursor ·\nVS Code (Copilot) ·\nKilo Code ·\nKimi Code ·\nCommandCode\n14 setup targets · plus any MCP-compatible agent · per-agent setup →\nSupport the project\nWe deliberately don't depend on investors: no outside agenda deciding the roadmap and no features locked behind paywalls.\nDonations through go straight into maintenance, new features and keeping everything free and ours.\nCan't donate? A ⭐, a bug report or a pull request helps too.\nSponsorship never buys rankings, default selections or endorsements; see TRADEMARKS.md .\nFeatures\nOne binary — Memory without a stack\nCodex mut"
+    },
+    {
+      "name": "opensolon/solon-ai",
+      "url": "https://github.com/opensolon/solon-ai",
+      "summary": "Java AI application development framework (supports LLM-tool,skill; RAG; MCP; Agent-ReAct,Team-Agent). Compatible with java8 ~ java26. It can also be embedded in SpringBoot, jFinal, Vert.x, Quarkus, and other frameworks.",
+      "stars": 475,
+      "language": "Java",
+      "topics": [
+        "ai",
+        "chat",
+        "deepseek",
+        "embedding",
+        "function-call",
+        "java",
+        "llm",
+        "mcp-client",
+        "mcp-server",
+        "modelcontextprotocol",
+        "openai",
+        "rag",
+        "reranking",
+        "skills",
+        "tool-call"
+      ],
+      "readme_excerpt": "Solon-AI\nJava LLM(tool, talent) & RAG & MCP & Skill & Agent(ReAct, Team) Application development framework\nRestraint, efficiency and openness\nIt is the same type of development framework as LangChain, LangGraph and LlamaIndex\n<a href=\"\n<a target=\" blank\" href=\"\n<a target=\" blank\" href=\"\n<a target=\" blank\" href=\"\n<a target=\" blank\" href=\"\n<a target=\" blank\" href=\"\n<a target=\" blank\" href=\"\n<a target=\" blank\" href='\n<a target=\" blank\" href='\n<a target=\" blank\" href='\nLanguage: English 中文\nIntroduction\nSolon AI is one of the core subprojects of the Solon project. It is a full-scenario Java AI development framework, which aims to deeply integrate LLM large model, RAG knowledge base, MCP protocol and Agent collaboration choreography.\nFull use case support: fits perfectly into the Solon ecosystem and can be seamlessly integrated into frameworks like SpringBoot, Vert.X, Quarkus, etc.\nMulti-model dialects: Adapt model differences by dialect using ChatModel's unified interface (OpenAI, Gemini, Claude, Ollama, DeepSeek, Dashscope, etc.).\nGraph-driven orchestration: supports the transformation of Agent reasoning into observable and governable computation flow graphs.\nMCP, both protocol revisio"
+    },
+    {
+      "name": "video-db/Director",
+      "url": "https://github.com/video-db/Director",
+      "summary": "AI video agents framework for next-gen video interactions and workflows.",
+      "stars": 1623,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "agent-framework",
+        "ai-agents",
+        "framework",
+        "llm",
+        "openai",
+        "rag",
+        "search",
+        "text-to-video",
+        "video-editing",
+        "video-processing",
+        "videodb"
+      ],
+      "readme_excerpt": "[![Discord][discord-shield]][discord-url]\n[![Website][website-shield]][website-url]\n[![Stargazers][stars-shield]][stars-url]\nFramework to build video agents that can reason through complex video tasks like search, editing, compilation, generation etc & instantly stream the results.\n⭐️ Built on top of the cutting edge 'Video-as-Data' infrastructure,\n⚡️Watch Agent Demos\n&nbsp;&nbsp;&nbsp;\n✨Try Hosted Version\n📖 Documentation\n&nbsp;&nbsp;&nbsp;\n👩‍💻New Agent Request\n🧐 What is The Director?\nThink of Director as ChatGPT for videos. It is a framework to build video agents that can reason through complex video tasks like search, editing, compilation, generation etc & instantly stream the results.\nFor example, a simple natural language command like: Upload this video and send the highlights to my Slack , sets everything in motion - Director’s reasoning will orchestrate the different agents intelligently to complete the task for you.\nBuilt on top of VideoDB’s ‘video-as-data’ infrastructure, Director enables you to:\nSummarize videos in seconds.\nSearch for specific moments.\nCreate clips instantly.\nIntegrate top GenAI projects and APIs and create and edit content instantly.\nAdd overlays, extract"
+    },
+    {
+      "name": "graniet/kheish",
+      "url": "https://github.com/graniet/kheish",
+      "summary": "Orchestration engine for long-running, tool-using AI agents",
+      "stars": 211,
+      "language": "Rust",
+      "topics": [
+        "agent",
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "anthropic",
+        "framework",
+        "llm",
+        "long-term-memory",
+        "modules",
+        "multi-agent",
+        "openai",
+        "orchestration",
+        "rag"
+      ],
+      "readme_excerpt": "Kheish\nPersistent agent runtime and control plane for long-lived, tool-using AI workflows.\n&nbsp;\nThe invariant: agents outlive callers\nKheish enforces one rule :\nAn agent's execution is durable, scoped, and accountable — independently of any caller, process, or human reachability.\nEverything else in this README is a consequence of that single invariant. If a feature does not protect this rule, it does not belong in the daemon.\nThe rule has three properties, and they are not separable:\nCaller / execution separation. The thing that asks for an agent run is not the thing that runs it. A CLI, a Slack message, a webhook, your code — all of them submit; the daemon executes. The caller can crash, disconnect, log out, get rate-limited, or never come back. The run keeps going.\nSurvives interruptions. Process restart, machine reboot, network blip, missing human, expired credential, paused approval, deferred question — none of these are exceptions. They are normal points in the run's lifecycle, journaled, replay-safe, and resumed by the daemon when the world is ready again.\nGoverned. Every action an agent takes happens under a named authority (a session, a sidechain, a brokered lease) with a"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "github-20261021-tensorzero-tensorzero",
+  "title": "tensorzero/tensorzero: TensorZero 是开源 LLMOps 平台，用 Rust 实现，整合 LLM 网关、可观测性、评估、优化与 A/B",
+  "source": "github-trending",
+  "source_url": "https://github.com/tensorzero/tensorzero",
+  "collected_at": "2026-10-21T00:00:00Z",
+  "summary": "TensorZero 是开源 LLMOps 平台，用 Rust 实现，整合 LLM 网关、可观测性、评估、优化与 A/B 实验，兼容 OpenAI SDK 与 OpenTelemetry。",
+  "analysis": {
+    "tech_highlights": [
+      "统一 LLM 网关，README 声称 p99 延迟低于 1ms，支持主流 LLM 提供商",
+      "推理与反馈数据存入自有数据库，支持程序化访问与 UI 查看",
+      "内置评估（启发式、LLM 裁判）、提示词/模型优化与 A/B 测试、路由、回退、重试",
+      "可增量采用，与 OpenAI SDK、OpenTelemetry 及现有工具链兼容"
+    ],
+    "relevance_score": 8,
+    "reason": "覆盖 LLM 应用从网关到评估优化的完整闭环，Rust 实现且可增量接入，对构建生产级 LLM 应用的开发者有直接帮助；但性能与采用规模等数据来自项目自述，未独立核实。",
+    "risks": []
+  },
+  "tags": [
+    "llmops",
+    "llm-gateway",
+    "observability",
+    "evaluation",
+    "rust",
+    "ab-testing"
+  ],
+  "audience": [
+    "developer",
+    "ml-engineer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

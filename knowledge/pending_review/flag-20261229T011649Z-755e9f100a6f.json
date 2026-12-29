@@ -1,0 +1,631 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-11-07T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": 6.65,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/kochlisGit/ProphitBet-Soccer-Bets-Predictor",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 6,
+        "originality": 6,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "未提供具体 ML/DRL 算法、特征工程或评测指标，技术深度仅停留在流程描述"
+        },
+        {
+          "field": "relevance",
+          "note": "与通用 AI/LLM/Agent 关联较弱，主要属体育预测应用"
+        }
+      ],
+      "overall_comment": "摘要准确概括了端到端流程与 DRL 投注代理，但 README 未给出模型效果或基准数据，技术细节有限，领域较窄。",
+      "raw": {
+        "name": "kochlisGit/ProphitBet-Soccer-Bets-Predictor",
+        "url": "https://github.com/kochlisGit/ProphitBet-Soccer-Bets-Predictor",
+        "summary": "ProphitBet is a Machine Learning Soccer Bet prediction application. It analyzes the form of teams, computes match statistics and predicts the outcomes of a match using advanced Machine Learning (ML) methods. Additionally, it provides betting agents based on Deep Reinforcement Learning (DRL), which can learn optimal betting strategies.",
+        "stars": 621,
+        "language": "Python",
+        "topics": [
+          "betting-agents",
+          "data-visualization",
+          "deep-neural-networks",
+          "deep-reinforcement-learning",
+          "feature-analysis",
+          "feature-importance",
+          "football-data",
+          "imbalanced-learn",
+          "interpretability-methods",
+          "machine-learning-algorithms",
+          "neural-network",
+          "optuna",
+          "pandas-dataframe",
+          "random-forest",
+          "seaborn",
+          "soccer",
+          "soccer-betting",
+          "soccer-matches",
+          "statistics",
+          "upcoming-games"
+        ],
+        "readme_excerpt": "ProphitBet-v3\nProphitBet is an open-source, AI-powered soccer prediction application designed to analyze\nfootball matches, evaluate team performance, and predict match outcomes. Specifically, it utilizes\nMachine Learning (ML) techniques, a sub-field of Artificial Intelligence (AI),\nwhich allows you to construct models that automatically extract patterns between multiple variables\nand predict the outcome of an event. The application provides an end-to-end framework for collecting\nhistorical match data, computing statistical indicators, analyzing team form, and developing\npredictive models and betting strategies. It supports multiple football leagues,\nintegrates historical results and betting odds, and retrieves upcoming fixtures to generate\npredictions for future matches.\nAdditionally, it features an intuitive Graphical User Interface (gui) that enables you to manage\ndatasets, visualize statistical relationships, train and evaluate predictive models,\nand generate predictions without requiring programming knowledge. You can predict\nindividual matches or entire sets of upcoming fixtures, apply custom filtering criteria,\nand export results to Excel. The project aims to make advanced ML"
+      },
+      "analysis": {
+        "summary": "ProphitBet 是一个开源足球比赛预测应用，整合历史数据采集、统计特征计算、机器学习模型训练与基于深度强化学习的投注策略，并提供图形界面。",
+        "tech_highlights": [
+          "端到端流程：历史比赛数据采集、统计指标计算、特征分析与模型训练",
+          "结合机器学习预测比赛结果与深度强化学习投注代理",
+          "提供图形界面，支持数据集管理、可视化、模型评估与结果导出",
+          "支持多联赛、历史赔率与未来赛程预测"
+        ],
+        "relevance_score": 6,
+        "reason": "项目覆盖数据工程、特征分析、ML 与 DRL 的完整应用链路，对体育预测和强化学习应用有参考价值；但领域较窄，且 README 未提供可核实的模型效果或基准数据，短期通用价值有限。",
+        "suggested_tags": [
+          "machine-learning",
+          "deep-reinforcement-learning",
+          "sports-prediction",
+          "python",
+          "data-visualization"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": 5.85,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/yingchengyang/Reinforcement-Learning-Papers",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 5,
+        "relevance": 6,
+        "originality": 4,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "仅为论文列表，缺少方法细节或实现说明"
+        },
+        {
+          "field": "originality",
+          "note": "属常见 awesome-list 形式，特色不足"
+        }
+      ],
+      "overall_comment": "论文索引类项目，分类与会议覆盖较全，但无代码或工具产出，技术深度与原创性有限。",
+      "raw": {
+        "name": "yingchengyang/Reinforcement-Learning-Papers",
+        "url": "https://github.com/yingchengyang/Reinforcement-Learning-Papers",
+        "summary": "Related papers for reinforcement learning, including classic papers and latest papers in top conferences",
+        "stars": 603,
+        "language": "unknown",
+        "topics": [
+          "generalization-reinforcement-learning",
+          "iclr23",
+          "iclr24",
+          "iclr25",
+          "icml22",
+          "icml23",
+          "icml24",
+          "icml25",
+          "meta-reinforcement-learning",
+          "model-based-rl",
+          "model-free-rl",
+          "neurips22",
+          "neurips23",
+          "neurips24",
+          "neurips25",
+          "offline-rl",
+          "reinforcement-learning",
+          "reinforcement-learning-papers",
+          "unsupervised-reinforcement-learning"
+        ],
+        "readme_excerpt": "Reinforcement Learning Papers\nRelated papers for Reinforcement Learning (we mainly focus on single-agent).\nSince there are tens of thousands of new papers on reinforcement learning at each conference every year, we are only able to list those we read and consider as insightful.\nWe have added some ICLR22, ICML22, NeurIPS22, ICLR23, ICML23, NeurIPS23, ICLR24, ICML24, NeurIPS24, ICLR25, ICML25, NeurIPS25, ICLR26 papers on RL.\nContents\nModel Free (Online) RL\nClassic Methods\nExploration\nRepresentation Learning\nUnsupervised Learning\nCurrent methods\nModel Based (Online) RL\nClassic Methods\nWorld Models\nCodeBase\n(Model Free) Offline RL\nCurrent methods\nCombined with Diffusion Models\nModel Based Offline RL\nMeta RL\nAdversarial RL\nGenaralisation in RL\nEnvironments\nMethods\nRL with Transformer/LLM\nTutorial and Lesson\nICLR22\nICML22\nNeurIPS22\nICLR23\nICML23\nNeurIPS23\nICLR24\nICML24\nNeurIPS24\nICLR25\nICML25\nNeurIPS25\nICLR26\nModel Free (Online) RL\nClassic Methods\nTitle Method Conference on/off policy Action Space Policy Description\nHuman-level control through deep reinforcement learning, [\\[other link\\]]( DQN Nature15 off Discrete based on value function use deep neural network to train q learning and r"
+      },
+      "analysis": {
+        "summary": "强化学习论文精选列表，涵盖经典方法与 ICLR/ICML/NeurIPS 近年论文，按主题分类整理。",
+        "tech_highlights": [
+          "按 Model-Free/Model-Based/Offline/Meta/LLM-RL 等主题分类",
+          "覆盖 ICLR22 至 ICLR26、ICML22-25、NeurIPS22-25 会议论文",
+          "每条论文附方法、会议、on/off-policy、动作空间等结构化信息"
+        ],
+        "relevance_score": 6,
+        "reason": "作为强化学习论文索引对研究者有参考价值，但仅为人工筛选的列表，无代码或工具产出，短期直接帮助有限。",
+        "suggested_tags": [
+          "reinforcement-learning",
+          "paper-list",
+          "awesome-list",
+          "research"
+        ],
+        "audience": [
+          "researcher",
+          "student"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": 6.3,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/judegomila/OnCo",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 5,
+        "relevance": 6,
+        "originality": 7,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "未提供图谱规模、数据来源、更新机制或 MCP 实现细节"
+        },
+        {
+          "field": "summary",
+          "note": "可补充开源许可与多端访问方式"
+        }
+      ],
+      "overall_comment": "知识图谱+MCP/API/CLI 的交付形态有特色，但证据未展示数据规模、更新机制或实现细节，可用性无法核实。",
+      "raw": {
+        "name": "judegomila/OnCo",
+        "url": "https://github.com/judegomila/OnCo",
+        "summary": "OnCo: total information dominance on cancer. A public, cited knowledge graph of oncology with a website, JSON API, MCP server and CLI: one page per cancer, treatment, target, trial, institution, person and idea.",
+        "stars": 248,
+        "language": "TypeScript",
+        "topics": [
+          "cancer",
+          "cli",
+          "clinical-trials",
+          "knowledge-graph",
+          "mcp",
+          "nextjs",
+          "oncology",
+          "open-data",
+          "precision-medicine",
+          "public-health"
+        ],
+        "readme_excerpt": "OnCo: Total information dominance on cancer.\nLive:\nOnCo is an open repository for cancer. The whole corpus, every page, source, drawing, translation and script, is in this repository under an open licence (CC BY-NC 4.0 for the data, MIT for the code), built in public, corrected through issues and pull requests, and free for patients, clinicians, researchers, companies and AI agents to read and reuse. If you know something the site does not, open an issue or a pull request: the gate runs the same checks on every contribution.\nOnCo is a public, cited knowledge graph of oncology, aiming at total information dominance on cancer: every cancer, front, technology, target, biomarker readout, treatment and test, company, institution, person, pathway, trial, key paper, journal, pairing, roadmap, bottleneck and idea, one page each, with a plain-English TL;DR before the technical layer and links in every direction. Readers start in a Global view and pick their country, so \"approved\" means their regulator's verdict. It exists so that a patient, a carer, a clinician, a scientist, an investor or a policymaker can walk from any object to everything connected to it and see the state of the art, the"
+      },
+      "analysis": {
+        "summary": "OnCo 是一个开源肿瘤学知识图谱项目，提供网站、JSON API、MCP 服务器和 CLI，为癌症、治疗、靶点、试验等实体各建一页并附引用。",
+        "tech_highlights": [
+          "以知识图谱组织肿瘤学实体，支持从任意对象跳转到所有关联对象",
+          "同时提供网站、JSON API、MCP 服务器和 CLI 多种访问方式",
+          "数据采用 CC BY-NC 4.0、代码采用 MIT 开源许可，支持通过 issue/PR 公开协作",
+          "按国家/监管机构视角展示审批状态，面向患者、临床医生、研究者等多类用户"
+        ],
+        "relevance_score": 6,
+        "reason": "项目定位清晰，知识图谱加 MCP/API/CLI 的交付形态对肿瘤学信息检索和 AI 代理接入有潜在价值；但 README 摘录未展示数据规模、更新机制或技术实现细节，实际可用性与数据质量尚无法核实，短期对通用开发帮助有限。",
+        "suggested_tags": [
+          "knowledge-graph",
+          "oncology",
+          "mcp",
+          "open-data",
+          "typescript",
+          "clinical-trials"
+        ],
+        "audience": [
+          "developer",
+          "researcher",
+          "clinician"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 6.65,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/kochlisGit/ProphitBet-Soccer-Bets-Predictor",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 6,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "未提供具体 ML/DRL 算法、特征工程或评测指标，技术深度仅停留在流程描述"
+            },
+            {
+              "field": "relevance",
+              "note": "与通用 AI/LLM/Agent 关联较弱，主要属体育预测应用"
+            }
+          ],
+          "overall_comment": "摘要准确概括了端到端流程与 DRL 投注代理，但 README 未给出模型效果或基准数据，技术细节有限，领域较窄。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 7.95,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/Eshaan-Nair/ArcRift",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 8,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "未说明知识图谱结构、检索/注入机制或性能数据"
+            },
+            {
+              "field": "summary",
+              "note": "可补充 local-first 与自动上下文注入特性"
+            }
+          ],
+          "overall_comment": "准确描述浏览器扩展+MCP+SQLite 知识图谱的本地记忆方案，痛点明确、与 AI 编码代理高度相关；效果与稳定性缺乏证据。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 5.85,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/yingchengyang/Reinforcement-Learning-Papers",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 5,
+            "relevance": 6,
+            "originality": 4,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "仅为论文列表，缺少方法细节或实现说明"
+            },
+            {
+              "field": "originality",
+              "note": "属常见 awesome-list 形式，特色不足"
+            }
+          ],
+          "overall_comment": "论文索引类项目，分类与会议覆盖较全，但无代码或工具产出，技术深度与原创性有限。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 6.3,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/judegomila/OnCo",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 5,
+            "relevance": 6,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "未提供图谱规模、数据来源、更新机制或 MCP 实现细节"
+            },
+            {
+              "field": "summary",
+              "note": "可补充开源许可与多端访问方式"
+            }
+          ],
+          "overall_comment": "知识图谱+MCP/API/CLI 的交付形态有特色，但证据未展示数据规模、更新机制或实现细节，可用性无法核实。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.6,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/PKU-Alignment/safety-gymnasium",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "未列出具体环境数量、算法基线或评测指标"
+            },
+            {
+              "field": "formatting",
+              "note": "README 摘录含损坏的 HTML 链接，影响可读性"
+            }
+          ],
+          "overall_comment": "安全强化学习基准库定位清晰，统一 API 与约束环境对 SafeRL 评测有直接价值；版本安装与 Python 兼容性限制需注意。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 5,
+        "total_count": 5,
+        "passed_count": 2
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-11-07.json",
+    "knowledge/articles/2026-11-07-github-trending-eshaan-nair-arcrift.json",
+    "knowledge/articles/2026-11-07-github-trending-pku-alignment-safety-gymnasium.json",
+    "knowledge/metrics/cost-2026-11-07.json"
+  ],
+  "flagged_at": "2026-12-29T01:16:49Z",
+  "iteration": 1,
+  "analyses_count": 3,
+  "analyses": [
+    {
+      "summary": "ProphitBet 是一个开源足球比赛预测应用，整合历史数据采集、统计特征计算、机器学习模型训练与基于深度强化学习的投注策略，并提供图形界面。",
+      "tech_highlights": [
+        "端到端流程：历史比赛数据采集、统计指标计算、特征分析与模型训练",
+        "结合机器学习预测比赛结果与深度强化学习投注代理",
+        "提供图形界面，支持数据集管理、可视化、模型评估与结果导出",
+        "支持多联赛、历史赔率与未来赛程预测"
+      ],
+      "relevance_score": 6,
+      "reason": "项目覆盖数据工程、特征分析、ML 与 DRL 的完整应用链路，对体育预测和强化学习应用有参考价值；但领域较窄，且 README 未提供可核实的模型效果或基准数据，短期通用价值有限。",
+      "suggested_tags": [
+        "machine-learning",
+        "deep-reinforcement-learning",
+        "sports-prediction",
+        "python",
+        "data-visualization"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "强化学习论文精选列表，涵盖经典方法与 ICLR/ICML/NeurIPS 近年论文，按主题分类整理。",
+      "tech_highlights": [
+        "按 Model-Free/Model-Based/Offline/Meta/LLM-RL 等主题分类",
+        "覆盖 ICLR22 至 ICLR26、ICML22-25、NeurIPS22-25 会议论文",
+        "每条论文附方法、会议、on/off-policy、动作空间等结构化信息"
+      ],
+      "relevance_score": 6,
+      "reason": "作为强化学习论文索引对研究者有参考价值，但仅为人工筛选的列表，无代码或工具产出，短期直接帮助有限。",
+      "suggested_tags": [
+        "reinforcement-learning",
+        "paper-list",
+        "awesome-list",
+        "research"
+      ],
+      "audience": [
+        "researcher",
+        "student"
+      ]
+    },
+    {
+      "summary": "OnCo 是一个开源肿瘤学知识图谱项目，提供网站、JSON API、MCP 服务器和 CLI，为癌症、治疗、靶点、试验等实体各建一页并附引用。",
+      "tech_highlights": [
+        "以知识图谱组织肿瘤学实体，支持从任意对象跳转到所有关联对象",
+        "同时提供网站、JSON API、MCP 服务器和 CLI 多种访问方式",
+        "数据采用 CC BY-NC 4.0、代码采用 MIT 开源许可，支持通过 issue/PR 公开协作",
+        "按国家/监管机构视角展示审批状态，面向患者、临床医生、研究者等多类用户"
+      ],
+      "relevance_score": 6,
+      "reason": "项目定位清晰，知识图谱加 MCP/API/CLI 的交付形态对肿瘤学信息检索和 AI 代理接入有潜在价值；但 README 摘录未展示数据规模、更新机制或技术实现细节，实际可用性与数据质量尚无法核实，短期对通用开发帮助有限。",
+      "suggested_tags": [
+        "knowledge-graph",
+        "oncology",
+        "mcp",
+        "open-data",
+        "typescript",
+        "clinical-trials"
+      ],
+      "audience": [
+        "developer",
+        "researcher",
+        "clinician"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 6.65,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/kochlisGit/ProphitBet-Soccer-Bets-Predictor",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 6,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "未提供具体 ML/DRL 算法、特征工程或评测指标，技术深度仅停留在流程描述"
+          },
+          {
+            "field": "relevance",
+            "note": "与通用 AI/LLM/Agent 关联较弱，主要属体育预测应用"
+          }
+        ],
+        "overall_comment": "摘要准确概括了端到端流程与 DRL 投注代理，但 README 未给出模型效果或基准数据，技术细节有限，领域较窄。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 7.95,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/Eshaan-Nair/ArcRift",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 8,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "未说明知识图谱结构、检索/注入机制或性能数据"
+          },
+          {
+            "field": "summary",
+            "note": "可补充 local-first 与自动上下文注入特性"
+          }
+        ],
+        "overall_comment": "准确描述浏览器扩展+MCP+SQLite 知识图谱的本地记忆方案，痛点明确、与 AI 编码代理高度相关；效果与稳定性缺乏证据。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 5.85,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/yingchengyang/Reinforcement-Learning-Papers",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 5,
+          "relevance": 6,
+          "originality": 4,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "仅为论文列表，缺少方法细节或实现说明"
+          },
+          {
+            "field": "originality",
+            "note": "属常见 awesome-list 形式，特色不足"
+          }
+        ],
+        "overall_comment": "论文索引类项目，分类与会议覆盖较全，但无代码或工具产出，技术深度与原创性有限。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 6.3,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/judegomila/OnCo",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 5,
+          "relevance": 6,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "未提供图谱规模、数据来源、更新机制或 MCP 实现细节"
+          },
+          {
+            "field": "summary",
+            "note": "可补充开源许可与多端访问方式"
+          }
+        ],
+        "overall_comment": "知识图谱+MCP/API/CLI 的交付形态有特色，但证据未展示数据规模、更新机制或实现细节，可用性无法核实。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.6,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/PKU-Alignment/safety-gymnasium",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "未列出具体环境数量、算法基线或评测指标"
+          },
+          {
+            "field": "formatting",
+            "note": "README 摘录含损坏的 HTML 链接，影响可读性"
+          }
+        ],
+        "overall_comment": "安全强化学习基准库定位清晰，统一 API 与约束环境对 SafeRL 评测有直接价值；版本安装与 Python 兼容性限制需注意。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 5,
+      "total_count": 5,
+      "passed_count": 2
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,31 @@
+{
+  "id": "github-20260916-osovv-grace-marketplace",
+  "title": "osovv/grace-marketplace: GRACE 方法的独立实现，提供 Agent Skills 与可选 CLI，用语义标记、.grace XML 产物和知识",
+  "source": "github-trending",
+  "source_url": "https://github.com/osovv/grace-marketplace",
+  "collected_at": "2026-09-16T00:00:00Z",
+  "summary": "GRACE 方法的独立实现，提供 Agent Skills 与可选 CLI，用语义标记、.grace XML 产物和知识图谱支持契约驱动的 AI 代码生成，兼容 Claude Code、Codex CLI 与 Kilo Code。",
+  "analysis": {
+    "tech_highlights": [
+      "以 .grace XML 作为持久化项目模型，承载需求、技术、原则等约束",
+      "结合知识图谱与 Graph-RAG 做上下文路由与投影",
+      "提供 Claude 插件市场镜像与 OpenPackage 元数据，便于分发",
+      "可选 Bun 驱动的 CLI 包 @osovv/grace-cli"
+    ],
+    "relevance_score": 6,
+    "reason": "契约驱动代码生成与知识图谱上下文管理思路有参考价值，但作者已声明正在收尾该实现，且 README 未给出可验证的效果数据，短期实用价值有限。",
+    "risks": []
+  },
+  "tags": [
+    "agent-skills",
+    "graph-rag",
+    "knowledge-graph",
+    "contract-driven-development",
+    "ai-code-generation"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

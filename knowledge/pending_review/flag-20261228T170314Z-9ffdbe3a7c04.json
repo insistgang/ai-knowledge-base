@@ -1,0 +1,666 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-06-05T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/ctoldigital/axuse",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "ctoldigital/axuse",
+        "url": "https://github.com/ctoldigital/axuse",
+        "summary": "Accessibility-first browser & computer use for AI agents — one MCP server for every harness (Codex, Claude Code, OpenCode, Antigravity). Instruments the DOM/accessibility tree via CDP instead of screenshot loops: diffed snapshots, stable element refs, trusted input, typed errors. Zero dependencies",
+        "stars": 822,
+        "language": "JavaScript",
+        "topics": [
+          "agentic-automation",
+          "ai-agents",
+          "browser-automation",
+          "browser-use",
+          "cdp",
+          "chrome-devtools-protocol",
+          "computer-use",
+          "cua",
+          "mcp",
+          "model-context-protocol",
+          "rpa",
+          "web-automation"
+        ],
+        "readme_excerpt": "axuse — browser & computer use, done right\nAccessibility-first browser and computer use for agent harnesses. One MCP\nserver plugs into Codex, Claude Code, OpenCode, Antigravity, or any\nMCP-capable host. Zero dependencies (Node ≥ 22). Windows desktop driver is\nverified; macOS desktop control is available as an explicit opt-in with\nnative TCC permission checks; Linux desktop control runs over X11/XWayland\n(XTEST input + capture + EWMH windows, zero extra packages).\nThe design is distilled from the two best implementations of this problem —\nOpenAI's Codex Chrome extension and the ZCode harness — and exists to prove a\npoint: a screenshot loop is not the right interface for a machine . The\nDOM tree, the accessibility tree, and CDP are. axuse instruments the target\ninstead of photographing it.\nNot a developer? You don't need anything below. In the Claude desktop\napp, download axuse.mcpb from ax-use.com and\ndouble-click it. In ChatGPT's Codex app, Claude Code, Cursor or any other\nagent, paste the install prompt and the\nagent sets axuse up for you. See the\nnon-developer guide.\nSeveral browsers and profiles\nLoad the axuse extension in as many browsers and profiles as you like (Chrome,\nEdge,"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 ctoldigital/axuse，Accessibility-first browser & computer use for AI agents — o",
+        "tech_highlights": [
+          "JavaScript 项目, 822 stars",
+          "标签: agentic-automation, ai-agents, browser-automation"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(822 stars)和标签(agentic-automation, ai-agents, browser-automation)的启发式评分。",
+        "suggested_tags": [
+          "agentic-automation",
+          "ai-agents",
+          "browser-automation",
+          "browser-use",
+          "cdp"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/zhinkgit/embeddedskills",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "zhinkgit/embeddedskills",
+        "url": "https://github.com/zhinkgit/embeddedskills",
+        "summary": "An open-source collection of embedded development and debugging skills for Claude Code, Copilot, TRAE, and other AI coding assistants that support the Skill protocol. Once installed, the AI assistant can directly operate compilers, debuggers, and communication buses, automating the full workflow from code generation to hardware verification.",
+        "stars": 870,
+        "language": "Python",
+        "topics": [
+          "ai-coding-assistant",
+          "automation",
+          "can-bus",
+          "can-fd",
+          "debugging",
+          "devtools",
+          "embedded",
+          "embedded-development",
+          "firmware",
+          "gcc",
+          "gdb",
+          "hardware-verification",
+          "jlink",
+          "keil",
+          "openocd",
+          "serial",
+          "skill-protocol",
+          "toolchain",
+          "workflow"
+        ],
+        "readme_excerpt": "简体中文 English\nembeddedskills — 嵌入式 AI 开发调试 Skill 集\n让 AI 编码助手直接操控编译器、调试器和通信总线，实现从代码生成到硬件验证的完整闭环。\n✨ 三大核心优势\n🔁 嵌入式 AI 工作流闭环\n嵌入式开发有一道纯软件开发没有的鸿沟：写完代码只是开始，编译、烧录、调试每一步都需要人在中间传递信息。\nAI 改完代码 → 你 手动编译 → 你 手动烧录 → 你 把报错复制给 AI → AI 再改 → 你 再编译……\nembeddedskills 把这个循环交给 AI 自己跑：\n环节 传统 AI 辅助 AI + embeddedskills\n代码编写 AI 生成 AI 生成\n编译构建 人工操作 ✅ AI 调用 Keil / GCC\n烧录下载 人工操作 ✅ AI 调用 J-Link / OpenOCD\n调试验证 人工操作 ✅ AI 断点 / 寄存器 / 内存\n通信调试 人工操作 ✅ AI 串口 / CAN / 网络\n错误修正 人工转述给 AI ✅ AI 读取并自主修正\n🆓 完全免费，不限 AI 工具\n本项目完全开源免费（MIT 协议）。只要 AI 工具支持 Skill / CLAUDE.md / Rules 协议，均可直接使用，包括但不限于：\nClaude Code\nOpenAI Codex CLI\nTRAE\nCursor、Kiro、Windsurf 等其他支持 Skill 协议的工具\n无需付费订阅任何附加服务，AI 工具自由切换。\n⚡ 使用简单，无需迁移工程\n直接在现有项目上使用，无需改动任何工程文件。 支持业界主流工程体系和调试器：\n维度 支持范围\n构建系统 Keil MDK 工程、CMake 工程\n调试器 J-Link（SEGGER）、CMSIS-DAP / DAPLink\n烧录框架 OpenOCD、probe-rs 兼容工具链\n通信总线 串口（UART）、CAN / CAN-FD、以太网\n一条命令安装，AI 即可自动识别工程类型并开始工作：\nSkill 一览\n分类 Skill 能做什么 主要子命令\n🔨 构建 keil Keil MDK 工程扫描、Target 枚举、编译、重建、清理 scan targets build rebuild clean flash\n🔨 构建 gcc CMake 型 GCC 工程配置、编译、大小分析 scan presets configure build rebuild size\n🔨 构建 eide EIDE 工程扫描、配置枚举、构建和大小分析 scan configs build rebuild clean size\n🔬 调试 jlink 烧录、读写内存/寄存器、RTT/SWO、GDB 调试 flash read-mem write-mem regs rtt swo + GDB\n🔬 调试"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 zhinkgit/embeddedskills，An open-source collection of embedded development and debugg",
+        "tech_highlights": [
+          "Python 项目, 870 stars",
+          "标签: ai-coding-assistant, automation, can-bus"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(870 stars)和标签(ai-coding-assistant, automation, can-bus)的启发式评分。",
+        "suggested_tags": [
+          "ai-coding-assistant",
+          "automation",
+          "can-bus",
+          "can-fd",
+          "debugging"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/ATH-MaaS/Ovis",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "ATH-MaaS/Ovis",
+        "url": "https://github.com/ATH-MaaS/Ovis",
+        "summary": "A novel Multimodal Large Language Model (MLLM) architecture, designed to structurally align visual and textual embeddings.",
+        "stars": 1545,
+        "language": "Python",
+        "topics": [
+          "chatbot",
+          "llama3",
+          "multimodal",
+          "multimodal-large-language-models",
+          "multimodality",
+          "qwen",
+          "vision-language-learning",
+          "vision-language-model"
+        ],
+        "readme_excerpt": "Ovis\nIntroduction\nOvis (Open VISion) is a novel Multimodal Large Language Model (MLLM) architecture, designed to structurally align visual and textual embeddings.\n🔥 We are hiring!\nWe are looking for both interns and full-time researchers to join our team, focusing on multimodal understanding, generation, reasoning, AI agents, and unified multimodal models. If you are interested in exploring these exciting areas, please reach out to us at qingguo.cqg@alibaba-inc.com.\nRelease\n[25/08/15] 🔥 Launch of Ovis2.5-2B/9B, featuring native-resolution visual perception, enhanced reflective reasoning ( thinking mode ), and leading performance across STEM, chart analysis, grounding, and video understanding.\n[25/03/25] 🔥 Announcing quantized versions of Ovis2 series, covering Ovis2-2/4/8/16/34B!\n[25/01/26] 🔥 Launch of Ovis2-1/2/4/8/16/34B, the latest version of Ovis models, featuring breakthrough small-model performance, enhanced reasoning capabilities, advanced video and multi-image processing, expanded multilingual OCR support, and improved high-resolution image handling.\n[24/11/26] 🔥 Announcing Ovis1.6-Gemma2-27B!\n[24/11/04] 🔥 Announcing quantized versions of Ovis1.6: Ovis1.6-Gemma2-9B-GPTQ-Int"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 ATH-MaaS/Ovis，A novel Multimodal Large Language Model (MLLM) architecture,",
+        "tech_highlights": [
+          "Python 项目, 1545 stars",
+          "标签: chatbot, llama3, multimodal"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(1545 stars)和标签(chatbot, llama3, multimodal)的启发式评分。",
+        "suggested_tags": [
+          "chatbot",
+          "llama3",
+          "multimodal",
+          "multimodal-large-language-models",
+          "multimodality"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/78/xiaozhi-esp32",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "78/xiaozhi-esp32",
+        "url": "https://github.com/78/xiaozhi-esp32",
+        "summary": "XiaoZhi AI · Real-time voice & multimodal AI interaction system for smart hardware — open-source ESP32 implementation & open protocols (companions, AI toys, smart devices, MCP) | 小智 AI · 面向智能硬件的实时语音与多模态 AI 交互系统（开源 ESP32 硬件端实现与通信协议，支持陪伴机器人、AI 玩具等智能设备及 MCP 控制）",
+        "stars": 35269,
+        "language": "C++",
+        "topics": [
+          "aec",
+          "ai-companion",
+          "ai-toys",
+          "chatbot",
+          "esp-idf",
+          "esp32",
+          "esp32-s3",
+          "full-duplex",
+          "iot",
+          "llm",
+          "mcp",
+          "opus",
+          "plush-toy",
+          "smart-home",
+          "voice-ai",
+          "voice-assistant",
+          "wake-word"
+        ],
+        "readme_excerpt": "XiaoZhi AI · Real-Time Voice & Multimodal AI Interaction System\n(English 中文 日本語)\nIntroduction\n📖 XiaoZhi AI Guides & Help\n👉 Human: Give AI a camera vs AI: Instantly finds out the owner hasn't washed hair for three days【bilibili】\n👉 Handcraft your AI girlfriend, beginner's guide【bilibili】\nXiaoZhi AI is a real-time voice and multimodal AI interaction system for smart hardware, uniting hardware terminals, open communication protocols, the xiaozhi.me cloud agent platform, and device/cloud MCP tooling. Through standardized open protocols (MQTT + UDP encrypted audio streaming by default for production, and WebSocket for development), devices connect to cloud real-time voice conversation, emotion-aware personas, speaker recognition, voice cloning, long-term memory, knowledge bases, and vision understanding—powering smart toys, desktop companion robots, smart home appliances, and wearables across ESP32 as well as SiFli, Quectel, Linux, and Android clients.\nThis repository (78/xiaozhi-esp32) is the system's official open-source ESP32-family hardware reference implementation and communication protocol specification repository : the device handles offline wake-word detection, audio capture and"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 78/xiaozhi-esp32，XiaoZhi AI · Real-time voice & multimodal AI interaction sys",
+        "tech_highlights": [
+          "C++ 项目, 35269 stars",
+          "标签: aec, ai-companion, ai-toys"
+        ],
+        "relevance_score": 7,
+        "reason": "基于热度(35269 stars)和标签(aec, ai-companion, ai-toys)的启发式评分。",
+        "suggested_tags": [
+          "aec",
+          "ai-companion",
+          "ai-toys",
+          "chatbot",
+          "esp-idf"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/MonchiLin/antigravity-agent",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "MonchiLin/antigravity-agent",
+        "url": "https://github.com/MonchiLin/antigravity-agent",
+        "summary": "Use Antigravity with several Google accounts on one computer, without signing out. For the desktop app and the agy CLI. Unofficial.",
+        "stars": 687,
+        "language": "Rust",
+        "topics": [
+          "account-manager",
+          "ai-coding",
+          "antigravity",
+          "antigravity-cli",
+          "antigravity-ide",
+          "coding-agent",
+          "google-antigravity",
+          "multi-account",
+          "tauri"
+        ],
+        "readme_excerpt": "Antigravity Agent\nEnglish 简体中文\nRun multiple Google accounts with Antigravity (desktop app and agy CLI) on one computer, without signing out.\nDownload for Windows, macOS, or Linux\nEach account gets its own home folder for sign-in, settings, and conversations, so they can all run side by side without touching your existing Antigravity. Bind a project folder to an account once, and it always opens with that account.\n5-hour and weekly quota per account, with estimates for when you'll run out before a reset\nTasks waiting on input float to the top across accounts (on Windows and macOS, a click jumps to the terminal)\nCross-account conversation search that resumes under the right account\nGit worktrees for parallel tasks, plus WSL and SSH projects\nToken usage and estimated API cost by project and model\nReuse existing Skills, plugins, and MCP servers; set a Git identity, SSH key, and proxy per account\nVS Code extension and command-line tool\nGet started\n1. Install Antigravity CLI ( agy ) 1.5.28 or later (and the desktop app if you use it).\n2. Download from Releases. On macOS, you can also install via Homebrew. Either way, run the command in docs/macos.md before opening the app for the first t"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 MonchiLin/antigravity-agent，Use Antigravity with several Google accounts on one computer",
+        "tech_highlights": [
+          "Rust 项目, 687 stars",
+          "标签: account-manager, ai-coding, antigravity"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(687 stars)和标签(account-manager, ai-coding, antigravity)的启发式评分。",
+        "suggested_tags": [
+          "account-manager",
+          "ai-coding",
+          "antigravity",
+          "antigravity-cli",
+          "antigravity-ide"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/ctoldigital/axuse",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/zhinkgit/embeddedskills",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/ATH-MaaS/Ovis",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/78/xiaozhi-esp32",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/MonchiLin/antigravity-agent",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 5,
+        "passed_count": 0
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-06-05.json",
+    "knowledge/articles/2026-06-05-github-trending-ctoldigital-axuse.json",
+    "knowledge/articles/2026-06-05-github-trending-zhinkgit-embeddedskills.json",
+    "knowledge/articles/2026-06-05-github-trending-ath-maas-ovis.json",
+    "knowledge/articles/2026-06-05-github-trending-78-xiaozhi-esp32.json",
+    "knowledge/articles/2026-06-05-github-trending-monchilin-antigravity-agent.json",
+    "knowledge/metrics/cost-2026-06-05.json"
+  ],
+  "flagged_at": "2026-12-28T17:03:14Z",
+  "iteration": 1,
+  "analyses_count": 5,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 ctoldigital/axuse，Accessibility-first browser & computer use for AI agents — o",
+      "tech_highlights": [
+        "JavaScript 项目, 822 stars",
+        "标签: agentic-automation, ai-agents, browser-automation"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(822 stars)和标签(agentic-automation, ai-agents, browser-automation)的启发式评分。",
+      "suggested_tags": [
+        "agentic-automation",
+        "ai-agents",
+        "browser-automation",
+        "browser-use",
+        "cdp"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 zhinkgit/embeddedskills，An open-source collection of embedded development and debugg",
+      "tech_highlights": [
+        "Python 项目, 870 stars",
+        "标签: ai-coding-assistant, automation, can-bus"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(870 stars)和标签(ai-coding-assistant, automation, can-bus)的启发式评分。",
+      "suggested_tags": [
+        "ai-coding-assistant",
+        "automation",
+        "can-bus",
+        "can-fd",
+        "debugging"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 ATH-MaaS/Ovis，A novel Multimodal Large Language Model (MLLM) architecture,",
+      "tech_highlights": [
+        "Python 项目, 1545 stars",
+        "标签: chatbot, llama3, multimodal"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(1545 stars)和标签(chatbot, llama3, multimodal)的启发式评分。",
+      "suggested_tags": [
+        "chatbot",
+        "llama3",
+        "multimodal",
+        "multimodal-large-language-models",
+        "multimodality"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 78/xiaozhi-esp32，XiaoZhi AI · Real-time voice & multimodal AI interaction sys",
+      "tech_highlights": [
+        "C++ 项目, 35269 stars",
+        "标签: aec, ai-companion, ai-toys"
+      ],
+      "relevance_score": 7,
+      "reason": "基于热度(35269 stars)和标签(aec, ai-companion, ai-toys)的启发式评分。",
+      "suggested_tags": [
+        "aec",
+        "ai-companion",
+        "ai-toys",
+        "chatbot",
+        "esp-idf"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 MonchiLin/antigravity-agent，Use Antigravity with several Google accounts on one computer",
+      "tech_highlights": [
+        "Rust 项目, 687 stars",
+        "标签: account-manager, ai-coding, antigravity"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(687 stars)和标签(account-manager, ai-coding, antigravity)的启发式评分。",
+      "suggested_tags": [
+        "account-manager",
+        "ai-coding",
+        "antigravity",
+        "antigravity-cli",
+        "antigravity-ide"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/ctoldigital/axuse",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/zhinkgit/embeddedskills",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/ATH-MaaS/Ovis",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/78/xiaozhi-esp32",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/MonchiLin/antigravity-agent",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 0,
+      "total_count": 5,
+      "passed_count": 0
+    }
+  },
+  "errors": []
+}

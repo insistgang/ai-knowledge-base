@@ -1,0 +1,1198 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-10-07T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/SethRobinson/aitools_client",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 7,
+        "relevance": 6,
+        "originality": null,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "未说明这是本地 Windows 原生 .exe 而非 Web 应用，这是关键定位信息。"
+        },
+        {
+          "field": "evidence",
+          "note": "README 中“V3.08 (Nov 1st, 2026)”日期异常，需核实。"
+        }
+      ],
+      "issue": "Missing or invalid per-item dimension scores",
+      "overall_comment": "摘要与 README 一致，技术亮点具体，包括多 ComfyUI 服务器、联网搜索、yt-dlp 和图像处理；但属于特定桌面客户端，AI/LLM 相关性中等，原创性有限。",
+      "raw": {
+        "name": "SethRobinson/aitools_client",
+        "url": "https://github.com/SethRobinson/aitools_client",
+        "summary": "Seth's AI Tools: A Unity based front end that uses ComfyUI and LLMs to create stories, images, movies, quizzes and posters",
+        "stars": 191,
+        "language": "C#",
+        "topics": [
+          "anthropic",
+          "automatic1111",
+          "comfyui",
+          "llm",
+          "ollama",
+          "openai",
+          "tabbyapi"
+        ],
+        "readme_excerpt": "Seth's AI Tools: A Unity based front-end that uses ComfyUI and LLMs to do story and image/movie stuff\nLicense: BSD style attribution, see LICENSE.md\nDownload\nDownload the latest: V3.08 (Nov 1st, 2026) AI Tools Client (Windows, 160.0 MB) (codesigned by me)\nFeatures\nIt's not a web app, it's a native locally run Windows .exe (Unity with C#)\nAI Chat mode is kind of like chatgpt/nanobanana, can just \"ask\" it to make images, posters, intelligently use anchor images, etc\nAI Chat can search the web (Brave Search API key needed, see Settings > Web) for reference photos and short video clips (bundled yt-dlp) and feed them to the image/video models, so \"make a Seinfeld episode where they play retro games\" can pull real likenesses; every search and download is shown in full in the chat. It can also read whole web pages (Wikipedia articles and the like) to research a topic and pull the pictures from a specific article as references, and a \"Web\" checkbox in the AI Chat header turns every online feature on or off\nBuilt-in image processing like cropping and resizing, mask painting\nPan/zoom with thousands of images on the screen\nBuilt to utilize many ComfyUI servers and LLMs at once\nAI Guide featur"
+      },
+      "analysis": {
+        "summary": "基于 Unity/C# 的本地 Windows 前端，整合 ComfyUI 与多种 LLM，用于生成故事、图像、影片、测验和海报。",
+        "tech_highlights": [
+          "原生 Unity/C# 桌面应用，非 Web 应用，可本地运行",
+          "同时对接多个 ComfyUI 服务器与 LLM（OpenAI、Anthropic、Ollama、TabbyAPI 等）",
+          "AI Chat 支持联网搜索、网页阅读与参考图/短视频抓取（Brave Search API、内置 yt-dlp）",
+          "内置图像裁剪、缩放、蒙版绘制，以及数千张图片的平移缩放浏览"
+        ],
+        "relevance_score": 6,
+        "reason": "对使用 ComfyUI 与 LLM 做多模态内容生成的开发者有实用参考价值，但属于特定场景的桌面客户端，通用性与生态影响有限。",
+        "suggested_tags": [
+          "unity",
+          "csharp",
+          "comfyui",
+          "llm",
+          "image-generation",
+          "desktop-app"
+        ],
+        "audience": [
+          "developer",
+          "creator"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": 5.95,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/agmmnn/awesome-blender",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 4,
+        "relevance": 5,
+        "originality": 5,
+        "formatting": 8
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "证据仅展示目录结构，未提供 MCP 服务器或 Web 应用的具体实现细节。"
+        }
+      ],
+      "overall_comment": "摘要准确描述资源清单及 Web 应用/MCP 服务器；分类与多语言支持清晰，但本身是聚合目录，缺乏技术实现细节，AI 相关性仅限 AI/MCP 子类。",
+      "raw": {
+        "name": "agmmnn/awesome-blender",
+        "url": "https://github.com/agmmnn/awesome-blender",
+        "summary": "🐵 A curated list of awesome Blender add-ons, 3D assets, tutorials, and AI/MCP tools — with a web app & MCP server.",
+        "stars": 8216,
+        "language": "TypeScript",
+        "topics": [
+          "3d",
+          "3d-assets",
+          "3d-modeling",
+          "3d-models",
+          "awesome",
+          "awesome-list",
+          "blender",
+          "blender-addon",
+          "blender-extension",
+          "blender-mcp",
+          "blender-python",
+          "blender-scripts",
+          "blender3d",
+          "bpy",
+          "computer-graphics",
+          "game-development",
+          "gamedev",
+          "geometry-nodes",
+          "mcp",
+          "procedural-generation"
+        ],
+        "readme_excerpt": "\")\nA curated directory of Blender add-ons, AI &amp; MCP tools, 3D assets, tutorials, and resources — mostly open-source and free.\nEnglish &nbsp;·&nbsp; 简体中文 &nbsp;·&nbsp; Русский &nbsp;·&nbsp; 日本語 &nbsp;·&nbsp; Español &nbsp;·&nbsp; Français &nbsp;·&nbsp; Türkçe\n🧩 Add-ons &nbsp;·&nbsp; 🤖 AI & MCP &nbsp;·&nbsp; 📦 Resources &nbsp;·&nbsp; 🖥️ Standalone &nbsp;·&nbsp; 🎓 Tutorials &nbsp;·&nbsp; 🌐 Social\n📖 Browse Full Table of Contents\n🧩 Add-ons\n🧊 Modeling\n🦑 Generator/Builder\n🗺️ Texture/UV\n🎬 Lighting, Camera & Video\n🗜 Render Engine\n🌠 Animation\n🌊 Simulation/Physics\n🎮 GameDev\n📦 Pipeline, I/O & 3D Scanning\n⚡ Workflow, UI & Utilities\n🤖 AI & MCP\n🔌 MCP, Agents & Skills\n🎨 Generative 3D & ComfyUI\n🔬 Synthetic Data & Benchmarks\n📦 Resources\n🎠 3D Models\n🤸🏾‍♀️ Mocap/Animation\n🌑 Textures\n🌲 Blender Scenes/Files\n⛅ HDRIs\n🖼️ Art/Reference\n🎧 Sound/Music\n🔗 Related Awesome Lists\n🖥️ Standalone\n🔧 3D Tools\n🧰 Various Tools\n📷 Photogrammetry\n🧱 Texture/Material\n🗻 Terrain, GIS & LiDAR\n📹 Painting, Audio & Post-Production\n🎓 Tutorials\n🍩 Beginning\n🗿 Modeling\n🌌 Geometry Nodes\n🔘 Shader Nodes\n🌠 Animation\n🔲 UV Mapping\n🔳 Texture Painting\n📐 Compositing\n🤺 Motion Tracking/Capture\n🧠 Fundamentals & CG\n💻 Scripting & Extensions\n🌐 So"
+      },
+      "analysis": {
+        "summary": "Blender 插件、3D 资产、教程与 AI/MCP 工具的精选资源清单，附带 Web 应用与 MCP 服务器。",
+        "tech_highlights": [
+          "按建模、纹理、动画、模拟、GameDev 等主题分类的 Blender 插件与资源目录",
+          "包含 AI & MCP 工具、生成式 3D、ComfyUI 及合成数据/基准测试等新兴方向",
+          "提供 Web 应用与 MCP 服务器，便于浏览和程序化访问目录",
+          "支持多语言（英、中、俄、日、西、法、土）"
+        ],
+        "relevance_score": 6,
+        "reason": "作为资源聚合清单，对 Blender 开发者和 3D 创作者有参考价值，且新增 MCP 服务器等实用入口；但本身不提供核心技术实现，短期直接技术价值有限。",
+        "suggested_tags": [
+          "blender",
+          "awesome-list",
+          "3d",
+          "mcp",
+          "blender-addon"
+        ],
+        "audience": [
+          "developer",
+          "designer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": 3.75,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/paul-wallac3470/dspy",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 2,
+        "relevance": 3,
+        "originality": 2,
+        "formatting": 4
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "“疑似非官方”判断合理，但可更明确指出与官方 DSPy 的差异（语言、内容）。"
+        },
+        {
+          "field": "evidence",
+          "note": "README 含不完整 HTML 链接与安装器推广，无法核实代码或文档；语言标注 Rust 与 DSPy 生态不符。"
+        },
+        {
+          "field": "formatting",
+          "note": "建议标签含 unverified，但受众与风险提示需与低可信度一致。"
+        }
+      ],
+      "overall_comment": "摘要正确指出仓库疑似非官方且信息不可核实；README 为安装器推广与访谈摘录，语言标注 Rust 与 DSPy 官方不符，技术深度与可信度低，存在仿冒风险。",
+      "raw": {
+        "name": "paul-wallac3470/dspy",
+        "url": "https://github.com/paul-wallac3470/dspy",
+        "summary": "For developers building LLM applications, DSPy is a framework that compiles declarative pipelines into optimized prompts and weights.",
+        "stars": 478,
+        "language": "Rust",
+        "topics": [
+          "agentic-workflow",
+          "agents",
+          "dspy",
+          "dspy-alternative",
+          "dspy-complete",
+          "dspy-desktop",
+          "dspy-latest",
+          "dspy-pc",
+          "dspy-premium",
+          "dspy-review",
+          "dspy-rlm",
+          "dspy-tutorial",
+          "dspy-ultimate",
+          "dspy-update",
+          "gemini",
+          "langchain",
+          "large-language-models",
+          "llms",
+          "ollama",
+          "rag"
+        ],
+        "readme_excerpt": "Dspy - Prompt Optimization Framework on Windows 10/11\nDspy, LLM pipelines, prompt compiler, declarative programming, Windows\n🚀 Launch the Installer\n​\n<a href=\"\nThe user\nA contract ML engineer building retrieval and classification pipelines for small legal tech clients. They have run Dspy on Windows for a bit over a year, mostly against OpenAI and a local Ollama endpoint, and ship two or three compiled programs a quarter.\n​\nOpening question\nQ: What does a normal day with Dspy actually look like for you?\nMost mornings start by rerunning an evaluation script against last week's compiled program to see if a model swap broke anything. Then the afternoon goes into writing a new Signature, a few examples, and letting BootstrapFewShot do the pessimistic work of finding demonstrations I would never have written by hand.\n​\nOn the workflow\n​\nQ: How do you start a new project in Dspy?\nQ: What does the middle of a working session look like?\nQ: How do you finish and hand something over?\nI write the Signature first and nothing else. Input fields, output fields, a one line docstring. Only after that compiles and gives me a readable trace do I touch the module structure. Starting with the optimizer"
+      },
+      "analysis": {
+        "summary": "疑似非官方 DSPy 仓库，语言标为 Rust，README 为 Windows 安装器与访谈式内容，缺少可核实的代码或文档细节。",
+        "tech_highlights": [
+          "描述称可将声明式 LLM 流水线编译为优化提示与权重",
+          "README 提及 Signature、BootstrapFewShot 等 DSPy 概念",
+          "README 含 Windows 安装器链接，但来源文本不完整且无法核实"
+        ],
+        "relevance_score": 2,
+        "reason": "仓库名称与官方 DSPy 高度相似，但语言标注为 Rust、README 为安装器推广和访谈摘录，未提供可核实的实现、文档或维护信息，存在仿冒或低质量仓库风险，短期价值有限。",
+        "suggested_tags": [
+          "dspy",
+          "llm",
+          "prompt-optimization",
+          "rust",
+          "unverified"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/rinadelph/Agent-MCP",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 8,
+        "originality": null,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "证据未提供 MCP 协议集成方式、任务调度或可视化的具体实现细节。"
+        },
+        {
+          "field": "formatting",
+          "note": "topics 为空，建议补充 multi-agent、mcp 等标签以提升可发现性。"
+        }
+      ],
+      "issue": "Missing or invalid per-item dimension scores",
+      "overall_comment": "摘要准确概括 MCP 多智能体框架及共享上下文、任务管理、可视化；与多智能体/MCP 生态相关性强，但 README 摘录偏概念描述，具体实现细节有限。",
+      "raw": {
+        "name": "rinadelph/Agent-MCP",
+        "url": "https://github.com/rinadelph/Agent-MCP",
+        "summary": "Agent-MCP is a framework for creating multi-agent systems that enables coordinated, efficient AI collaboration through the Model Context Protocol (MCP). The system is designed for developers building AI applications that benefit from multiple specialized agents working in parallel on different aspects of a project.",
+        "stars": 1318,
+        "language": "TypeScript",
+        "topics": [],
+        "readme_excerpt": "Agent-MCP\n🚀 Advanced Tool Notice : This framework is designed for experienced AI developers who need sophisticated multi-agent orchestration capabilities. Agent-MCP requires familiarity with AI coding workflows, MCP protocols, and distributed systems concepts. We're actively working to improve documentation and ease of use. If you're new to AI-assisted development, consider starting with simpler tools and returning when you need advanced multi-agent capabilities.\n💬 Join the Community : Connect with us on Discord to get help, share experiences, and collaborate with other developers building multi-agent systems.\nMulti-Agent Collaboration Protocol for coordinated AI software development.\nThink Obsidian for your AI agents - a living knowledge graph where multiple AI agents collaborate through shared context, intelligent task management, and real-time visualization. Watch your codebase evolve as specialized agents work in parallel, never losing context or stepping on each other's work.\nWhy Multiple Agents?\nBeyond the philosophical issues, traditional AI coding assistants hit practical limitations:\nContext windows overflow on large codebases\nKnowledge gets lost between conversations\nSing"
+      },
+      "analysis": {
+        "summary": "基于 MCP 协议的多智能体协作框架，用 TypeScript 实现，提供共享上下文、任务管理与实时可视化，面向需要并行协作的 AI 开发场景。",
+        "tech_highlights": [
+          "基于 Model Context Protocol 实现多智能体协调",
+          "共享上下文与知识图谱式协作，减少上下文丢失",
+          "内置任务管理与实时可视化",
+          "支持多个专用智能体并行处理项目不同部分"
+        ],
+        "relevance_score": 7,
+        "reason": "对构建多智能体 AI 应用的开发者有直接参考价值，MCP 生态相关性强；但项目自述要求使用者熟悉 MCP 与分布式系统，文档仍在完善，成熟度与生态影响尚不确定。",
+        "suggested_tags": [
+          "multi-agent",
+          "mcp",
+          "typescript",
+          "ai-orchestration",
+          "llm"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "source": "github",
+      "source_index": 7,
+      "alignment_valid": true,
+      "weighted_total": 3.5,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/Andrea-ellis1991/llamaindex",
+      "scores": {
+        "summary_quality": 6,
+        "technical_depth": 2,
+        "relevance": 3,
+        "originality": 2,
+        "formatting": 4
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "摘要已指出真实性存疑，但未明确提示与官方 LlamaIndex 的混淆风险"
+        },
+        {
+          "field": "technical_depth",
+          "note": "无任何可验证的技术细节，仅宣称 RAG 能力"
+        },
+        {
+          "field": "formatting",
+          "note": "topics 混杂 SEO 式标签，受众定位不清"
+        }
+      ],
+      "overall_comment": "仓库名与官方 LlamaIndex 高度相似，但 README 为 Windows 安装指南与访谈式文本，缺乏可核实的代码、架构或 API 说明，语言标注 Rust 亦与主流实现不符，疑似非官方或占位仓库，技术价值无法确认。",
+      "raw": {
+        "name": "Andrea-ellis1991/llamaindex",
+        "url": "https://github.com/Andrea-ellis1991/llamaindex",
+        "summary": "Llamaindex; data framework for LLM applications; document indexing, retrieval pipelines and query engines, agent workflows. Developers building RAG systems.",
+        "stars": 477,
+        "language": "Rust",
+        "topics": [
+          "chatbot",
+          "course",
+          "gpt-3",
+          "langchain",
+          "llamaindex",
+          "llamaindex-comparison",
+          "llamaindex-desktop",
+          "llamaindex-observability",
+          "llamaindex-pc",
+          "llamaindex-portable",
+          "llamaindex-review",
+          "llamaindex-tutorial",
+          "llamaindex-tutorials",
+          "llamaindex-ultimate",
+          "llamaindex-windows",
+          "llamaindex-windows-11",
+          "llms",
+          "rag",
+          "smolagents",
+          "tutorial"
+        ],
+        "readme_excerpt": "Llamaindex - RAG Pipeline Framework on Windows 10/11\nLlamaindex, RAG framework, document indexing, retrieval pipelines, query engines\nInstall Guide for Windows 10/11\n<a href=\"\nThe user\n​\nA backend engineer at a small document analytics shop who has used Llamaindex for about two years. Most of the work is RAG: turning messy internal PDFs and wikis into retrieval pipelines that answer questions with citations.\n​\nOpening question\nQ: What does a typical day with Llamaindex actually look like for you?\nMost mornings start in a notebook, poking at a retrieval pipeline on a fresh document set. I'll build an index, run a few test queries through a query engine, and check whether the retrieved chunks actually support the answer. The rest of the day is usually spent tuning chunking and reranking until the citations stop embarrassing me.\nOn the workflow\nQ: How do you start a new project in Llamaindex?\nI begin with SimpleDirectoryReader on a small sample of the corpus, just ten or twenty files, and get a VectorStoreIndex built before touching anything fancy. Seeing real retrieved chunks early tells me more than any amount of reading docs. Only after that do I add persistence so I'm not re-embed"
+      },
+      "analysis": {
+        "summary": "名为 llamaindex 的 Rust 仓库，描述为 LLM 应用的文档索引、检索管线与查询引擎框架，但 README 内容为 Windows 安装指南与访谈式文本，项目真实性存疑。",
+        "tech_highlights": [
+          "宣称提供文档索引、检索管线与查询引擎（RAG）能力",
+          "仓库语言标注为 Rust，与主流 LlamaIndex 的 Python/TS 实现不同",
+          "README 含 Windows 10/11 安装指引与 RAG 工作流访谈内容"
+        ],
+        "relevance_score": 2,
+        "reason": "仓库名与官方 LlamaIndex 高度相似，但 README 缺乏可核实的代码、架构或 API 说明，内容为安装指南和访谈文本，且 topics 混杂大量 SEO 式标签（如 llamaindex-windows-11、llamaindex-review），疑似非官方或营销/占位仓库，无法确认其技术价值。",
+        "suggested_tags": [
+          "rag",
+          "llm",
+          "rust",
+          "unverified"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "source": "github",
+      "source_index": 9,
+      "alignment_valid": true,
+      "weighted_total": 6.8,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/takashiishida/bibfixer",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 6,
+        "originality": 7,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "未说明所用 LLM 调用方式、搜索来源与冲突消解策略"
+        },
+        {
+          "field": "summary",
+          "note": "建议在摘要中保留实验性与需人工复核的警示"
+        }
+      ],
+      "overall_comment": "定位清晰的小工具，LLM+网络搜索补全 BibTeX 元数据并统一格式，场景具体；但属实验性项目，依赖 LLM 输出需人工复核，技术深度有限。",
+      "raw": {
+        "name": "takashiishida/bibfixer",
+        "url": "https://github.com/takashiishida/bibfixer",
+        "summary": "A Python tool that automatically cleans, completes, and standardizes BibTeX entries using LLMs and web search.",
+        "stars": 186,
+        "language": "Python",
+        "topics": [
+          "agentic-ai",
+          "bibtex",
+          "gpt-5",
+          "latex",
+          "llm",
+          "openai",
+          "research"
+        ],
+        "readme_excerpt": "A Python tool that fixes and standardizes your BibTeX. It not only completes entries with accurate metadata via LLM + web search capabilities, but also enforces a consistent style based on your preferences (e.g., venue naming, title casing, author format, page ranges). This removes the tedious manual work of hunting down sources and cleaning messy entries (like those copied from Google Scholar), producing a clean, uniform bib file. A consistent style improves readability and leaves a stronger impression on readers and reviewers.\n[!WARNING]\nbibfixer is experimental and uses LLM + web search, so it may occasionally produce incomplete or incorrect metadata/formatting. Always review the final .bib before submission. For known limitations and ongoing issues (and to report new ones), please see the GitHub Issues.\nExamples\nExample (1) Original bib entry from Google Scholar. Additional authors are omitted and indicated by \"and others\", and \"ai\" is not capitalized.\nWith bibfixer, missing authors are added and title is capitalized properly:\nExample (2) Original bib entry from Google Scholar. This shows the arXiv version but the paper was published in ICML. \"llm\" needs to be capitalized.\nWith"
+      },
+      "analysis": {
+        "summary": "Python 工具，利用 LLM 与网络搜索自动补全、清洗并统一 BibTeX 条目格式，减少手动整理参考文献的工作量。",
+        "tech_highlights": [
+          "LLM 结合网络搜索补全缺失的文献元数据",
+          "按用户偏好统一 venue 命名、标题大小写、作者格式与页码范围",
+          "针对 Google Scholar 等来源的脏数据做清洗"
+        ],
+        "relevance_score": 6,
+        "reason": "面向学术写作的实用小工具，能直接减少参考文献整理时间，但属于实验性项目且依赖 LLM 输出，需人工复核，影响范围限于 BibTeX 管理场景。",
+        "suggested_tags": [
+          "bibtex",
+          "llm",
+          "latex",
+          "research-tools",
+          "python"
+        ],
+        "audience": [
+          "researcher",
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 8.45,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/ThousandBirdsInc/chidori",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 8,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及“单一 Rust 二进制、无需 Node/DSL/原生绑定”这一部署特色，可补充。"
+            }
+          ],
+          "overall_comment": "摘要准确概括了核心机制与 SDK 支持；技术细节有 README 支撑，包括 host call 记录、零 LLM 调用重放、崩溃后恢复和嵌入式 JS 引擎；与 Agent 持久化执行高度相关，特色明确。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/SethRobinson/aitools_client",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 6,
+            "originality": null,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未说明这是本地 Windows 原生 .exe 而非 Web 应用，这是关键定位信息。"
+            },
+            {
+              "field": "evidence",
+              "note": "README 中“V3.08 (Nov 1st, 2026)”日期异常，需核实。"
+            }
+          ],
+          "issue": "Missing or invalid per-item dimension scores",
+          "overall_comment": "摘要与 README 一致，技术亮点具体，包括多 ComfyUI 服务器、联网搜索、yt-dlp 和图像处理；但属于特定桌面客户端，AI/LLM 相关性中等，原创性有限。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 5.95,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/agmmnn/awesome-blender",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 4,
+            "relevance": 5,
+            "originality": 5,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据仅展示目录结构，未提供 MCP 服务器或 Web 应用的具体实现细节。"
+            }
+          ],
+          "overall_comment": "摘要准确描述资源清单及 Web 应用/MCP 服务器；分类与多语言支持清晰，但本身是聚合目录，缺乏技术实现细节，AI 相关性仅限 AI/MCP 子类。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 3.75,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/paul-wallac3470/dspy",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 2,
+            "relevance": 3,
+            "originality": 2,
+            "formatting": 4
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "“疑似非官方”判断合理，但可更明确指出与官方 DSPy 的差异（语言、内容）。"
+            },
+            {
+              "field": "evidence",
+              "note": "README 含不完整 HTML 链接与安装器推广，无法核实代码或文档；语言标注 Rust 与 DSPy 生态不符。"
+            },
+            {
+              "field": "formatting",
+              "note": "建议标签含 unverified，但受众与风险提示需与低可信度一致。"
+            }
+          ],
+          "overall_comment": "摘要正确指出仓库疑似非官方且信息不可核实；README 为安装器推广与访谈摘录，语言标注 Rust 与 DSPy 官方不符，技术深度与可信度低，存在仿冒风险。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/rinadelph/Agent-MCP",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": null,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据未提供 MCP 协议集成方式、任务调度或可视化的具体实现细节。"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 为空，建议补充 multi-agent、mcp 等标签以提升可发现性。"
+            }
+          ],
+          "issue": "Missing or invalid per-item dimension scores",
+          "overall_comment": "摘要准确概括 MCP 多智能体框架及共享上下文、任务管理、可视化；与多智能体/MCP 生态相关性强，但 README 摘录偏概念描述，具体实现细节有限。"
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": 7.3,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/AlaeddineMessadi/opencode-mcp",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及 Node.js 22+ 与 OpenCode 2.x 的版本约束，读者可能低估接入门槛"
+            },
+            {
+              "field": "formatting",
+              "note": "建议补充 mcp-server、opencode 等标签以提升可检索性"
+            }
+          ],
+          "overall_comment": "摘要准确概括了 MCP 桥接 OpenCode 的定位与工具规模，技术细节有 README 支撑（版本依赖、认证、npx 启动），但原创性一般，属常见 MCP 封装模式。"
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": 7.8,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/firecrawl/firecrawl-mcp-server",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未说明依赖 Firecrawl 账号（OAuth/API Key）这一使用前提"
+            },
+            {
+              "field": "technical_depth",
+              "note": "Alexandria 数据源与 Monitor/Agent 等能力缺乏具体实现细节，仅停留在功能列举"
+            }
+          ],
+          "overall_comment": "官方 MCP 服务器，与 AI Agent 网页上下文获取高度相关，功能覆盖搜索、抓取、爬取、PDF 解析与多类索引，证据充分；但核心能力依赖商业服务，部分功能仅来自 README 自述。"
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": 3.5,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/Andrea-ellis1991/llamaindex",
+          "scores": {
+            "summary_quality": 6,
+            "technical_depth": 2,
+            "relevance": 3,
+            "originality": 2,
+            "formatting": 4
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要已指出真实性存疑，但未明确提示与官方 LlamaIndex 的混淆风险"
+            },
+            {
+              "field": "technical_depth",
+              "note": "无任何可验证的技术细节，仅宣称 RAG 能力"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 混杂 SEO 式标签，受众定位不清"
+            }
+          ],
+          "overall_comment": "仓库名与官方 LlamaIndex 高度相似，但 README 为 Windows 安装指南与访谈式文本，缺乏可核实的代码、架构或 API 说明，语言标注 Rust 亦与主流实现不符，疑似非官方或占位仓库，技术价值无法确认。"
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": 7.55,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/AI45Lab/AgentDoG",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 9,
+            "originality": 8,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "护栏机制、权限过期判定等核心实现细节在摘录中缺失"
+            },
+            {
+              "field": "summary",
+              "note": "新闻日期为 2026 年，建议核实时间线真实性后再引用"
+            }
+          ],
+          "overall_comment": "聚焦 Agent 安全护栏与轨迹级基准，主题稀缺且与 Agent 安全高度相关；README 摘录提供了版本演进与 ATBench 系列信息，但代码成熟度、基准规模与可复现性无法核实。"
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": 6.8,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/takashiishida/bibfixer",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 6,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "未说明所用 LLM 调用方式、搜索来源与冲突消解策略"
+            },
+            {
+              "field": "summary",
+              "note": "建议在摘要中保留实验性与需人工复核的警示"
+            }
+          ],
+          "overall_comment": "定位清晰的小工具，LLM+网络搜索补全 BibTeX 元数据并统一格式，场景具体；但属实验性项目，依赖 LLM 输出需人工复核，技术深度有限。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 8,
+        "total_count": 10,
+        "passed_count": 4
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-10-07.json",
+    "knowledge/articles/2026-10-07-github-trending-thousandbirdsinc-chidori.json",
+    "knowledge/articles/2026-10-07-github-trending-alaeddinemessadi-opencode-mcp.json",
+    "knowledge/articles/2026-10-07-github-trending-firecrawl-firecrawl-mcp-server.json",
+    "knowledge/articles/2026-10-07-github-trending-ai45lab-agentdog.json",
+    "knowledge/metrics/cost-2026-10-07.json"
+  ],
+  "flagged_at": "2026-12-29T01:08:20Z",
+  "iteration": 1,
+  "analyses_count": 6,
+  "analyses": [
+    {
+      "summary": "基于 Unity/C# 的本地 Windows 前端，整合 ComfyUI 与多种 LLM，用于生成故事、图像、影片、测验和海报。",
+      "tech_highlights": [
+        "原生 Unity/C# 桌面应用，非 Web 应用，可本地运行",
+        "同时对接多个 ComfyUI 服务器与 LLM（OpenAI、Anthropic、Ollama、TabbyAPI 等）",
+        "AI Chat 支持联网搜索、网页阅读与参考图/短视频抓取（Brave Search API、内置 yt-dlp）",
+        "内置图像裁剪、缩放、蒙版绘制，以及数千张图片的平移缩放浏览"
+      ],
+      "relevance_score": 6,
+      "reason": "对使用 ComfyUI 与 LLM 做多模态内容生成的开发者有实用参考价值，但属于特定场景的桌面客户端，通用性与生态影响有限。",
+      "suggested_tags": [
+        "unity",
+        "csharp",
+        "comfyui",
+        "llm",
+        "image-generation",
+        "desktop-app"
+      ],
+      "audience": [
+        "developer",
+        "creator"
+      ]
+    },
+    {
+      "summary": "Blender 插件、3D 资产、教程与 AI/MCP 工具的精选资源清单，附带 Web 应用与 MCP 服务器。",
+      "tech_highlights": [
+        "按建模、纹理、动画、模拟、GameDev 等主题分类的 Blender 插件与资源目录",
+        "包含 AI & MCP 工具、生成式 3D、ComfyUI 及合成数据/基准测试等新兴方向",
+        "提供 Web 应用与 MCP 服务器，便于浏览和程序化访问目录",
+        "支持多语言（英、中、俄、日、西、法、土）"
+      ],
+      "relevance_score": 6,
+      "reason": "作为资源聚合清单，对 Blender 开发者和 3D 创作者有参考价值，且新增 MCP 服务器等实用入口；但本身不提供核心技术实现，短期直接技术价值有限。",
+      "suggested_tags": [
+        "blender",
+        "awesome-list",
+        "3d",
+        "mcp",
+        "blender-addon"
+      ],
+      "audience": [
+        "developer",
+        "designer"
+      ]
+    },
+    {
+      "summary": "疑似非官方 DSPy 仓库，语言标为 Rust，README 为 Windows 安装器与访谈式内容，缺少可核实的代码或文档细节。",
+      "tech_highlights": [
+        "描述称可将声明式 LLM 流水线编译为优化提示与权重",
+        "README 提及 Signature、BootstrapFewShot 等 DSPy 概念",
+        "README 含 Windows 安装器链接，但来源文本不完整且无法核实"
+      ],
+      "relevance_score": 2,
+      "reason": "仓库名称与官方 DSPy 高度相似，但语言标注为 Rust、README 为安装器推广和访谈摘录，未提供可核实的实现、文档或维护信息，存在仿冒或低质量仓库风险，短期价值有限。",
+      "suggested_tags": [
+        "dspy",
+        "llm",
+        "prompt-optimization",
+        "rust",
+        "unverified"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "基于 MCP 协议的多智能体协作框架，用 TypeScript 实现，提供共享上下文、任务管理与实时可视化，面向需要并行协作的 AI 开发场景。",
+      "tech_highlights": [
+        "基于 Model Context Protocol 实现多智能体协调",
+        "共享上下文与知识图谱式协作，减少上下文丢失",
+        "内置任务管理与实时可视化",
+        "支持多个专用智能体并行处理项目不同部分"
+      ],
+      "relevance_score": 7,
+      "reason": "对构建多智能体 AI 应用的开发者有直接参考价值，MCP 生态相关性强；但项目自述要求使用者熟悉 MCP 与分布式系统，文档仍在完善，成熟度与生态影响尚不确定。",
+      "suggested_tags": [
+        "multi-agent",
+        "mcp",
+        "typescript",
+        "ai-orchestration",
+        "llm"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "名为 llamaindex 的 Rust 仓库，描述为 LLM 应用的文档索引、检索管线与查询引擎框架，但 README 内容为 Windows 安装指南与访谈式文本，项目真实性存疑。",
+      "tech_highlights": [
+        "宣称提供文档索引、检索管线与查询引擎（RAG）能力",
+        "仓库语言标注为 Rust，与主流 LlamaIndex 的 Python/TS 实现不同",
+        "README 含 Windows 10/11 安装指引与 RAG 工作流访谈内容"
+      ],
+      "relevance_score": 2,
+      "reason": "仓库名与官方 LlamaIndex 高度相似，但 README 缺乏可核实的代码、架构或 API 说明，内容为安装指南和访谈文本，且 topics 混杂大量 SEO 式标签（如 llamaindex-windows-11、llamaindex-review），疑似非官方或营销/占位仓库，无法确认其技术价值。",
+      "suggested_tags": [
+        "rag",
+        "llm",
+        "rust",
+        "unverified"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "Python 工具，利用 LLM 与网络搜索自动补全、清洗并统一 BibTeX 条目格式，减少手动整理参考文献的工作量。",
+      "tech_highlights": [
+        "LLM 结合网络搜索补全缺失的文献元数据",
+        "按用户偏好统一 venue 命名、标题大小写、作者格式与页码范围",
+        "针对 Google Scholar 等来源的脏数据做清洗"
+      ],
+      "relevance_score": 6,
+      "reason": "面向学术写作的实用小工具，能直接减少参考文献整理时间，但属于实验性项目且依赖 LLM 输出，需人工复核，影响范围限于 BibTeX 管理场景。",
+      "suggested_tags": [
+        "bibtex",
+        "llm",
+        "latex",
+        "research-tools",
+        "python"
+      ],
+      "audience": [
+        "researcher",
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 8.45,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/ThousandBirdsInc/chidori",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 8,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及“单一 Rust 二进制、无需 Node/DSL/原生绑定”这一部署特色，可补充。"
+          }
+        ],
+        "overall_comment": "摘要准确概括了核心机制与 SDK 支持；技术细节有 README 支撑，包括 host call 记录、零 LLM 调用重放、崩溃后恢复和嵌入式 JS 引擎；与 Agent 持久化执行高度相关，特色明确。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/SethRobinson/aitools_client",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 6,
+          "originality": null,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未说明这是本地 Windows 原生 .exe 而非 Web 应用，这是关键定位信息。"
+          },
+          {
+            "field": "evidence",
+            "note": "README 中“V3.08 (Nov 1st, 2026)”日期异常，需核实。"
+          }
+        ],
+        "issue": "Missing or invalid per-item dimension scores",
+        "overall_comment": "摘要与 README 一致，技术亮点具体，包括多 ComfyUI 服务器、联网搜索、yt-dlp 和图像处理；但属于特定桌面客户端，AI/LLM 相关性中等，原创性有限。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 5.95,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/agmmnn/awesome-blender",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 4,
+          "relevance": 5,
+          "originality": 5,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据仅展示目录结构，未提供 MCP 服务器或 Web 应用的具体实现细节。"
+          }
+        ],
+        "overall_comment": "摘要准确描述资源清单及 Web 应用/MCP 服务器；分类与多语言支持清晰，但本身是聚合目录，缺乏技术实现细节，AI 相关性仅限 AI/MCP 子类。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 3.75,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/paul-wallac3470/dspy",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 2,
+          "relevance": 3,
+          "originality": 2,
+          "formatting": 4
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "“疑似非官方”判断合理，但可更明确指出与官方 DSPy 的差异（语言、内容）。"
+          },
+          {
+            "field": "evidence",
+            "note": "README 含不完整 HTML 链接与安装器推广，无法核实代码或文档；语言标注 Rust 与 DSPy 生态不符。"
+          },
+          {
+            "field": "formatting",
+            "note": "建议标签含 unverified，但受众与风险提示需与低可信度一致。"
+          }
+        ],
+        "overall_comment": "摘要正确指出仓库疑似非官方且信息不可核实；README 为安装器推广与访谈摘录，语言标注 Rust 与 DSPy 官方不符，技术深度与可信度低，存在仿冒风险。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/rinadelph/Agent-MCP",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": null,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据未提供 MCP 协议集成方式、任务调度或可视化的具体实现细节。"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 为空，建议补充 multi-agent、mcp 等标签以提升可发现性。"
+          }
+        ],
+        "issue": "Missing or invalid per-item dimension scores",
+        "overall_comment": "摘要准确概括 MCP 多智能体框架及共享上下文、任务管理、可视化；与多智能体/MCP 生态相关性强，但 README 摘录偏概念描述，具体实现细节有限。"
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": 7.3,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/AlaeddineMessadi/opencode-mcp",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及 Node.js 22+ 与 OpenCode 2.x 的版本约束，读者可能低估接入门槛"
+          },
+          {
+            "field": "formatting",
+            "note": "建议补充 mcp-server、opencode 等标签以提升可检索性"
+          }
+        ],
+        "overall_comment": "摘要准确概括了 MCP 桥接 OpenCode 的定位与工具规模，技术细节有 README 支撑（版本依赖、认证、npx 启动），但原创性一般，属常见 MCP 封装模式。"
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": 7.8,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/firecrawl/firecrawl-mcp-server",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未说明依赖 Firecrawl 账号（OAuth/API Key）这一使用前提"
+          },
+          {
+            "field": "technical_depth",
+            "note": "Alexandria 数据源与 Monitor/Agent 等能力缺乏具体实现细节，仅停留在功能列举"
+          }
+        ],
+        "overall_comment": "官方 MCP 服务器，与 AI Agent 网页上下文获取高度相关，功能覆盖搜索、抓取、爬取、PDF 解析与多类索引，证据充分；但核心能力依赖商业服务，部分功能仅来自 README 自述。"
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": 3.5,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/Andrea-ellis1991/llamaindex",
+        "scores": {
+          "summary_quality": 6,
+          "technical_depth": 2,
+          "relevance": 3,
+          "originality": 2,
+          "formatting": 4
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要已指出真实性存疑，但未明确提示与官方 LlamaIndex 的混淆风险"
+          },
+          {
+            "field": "technical_depth",
+            "note": "无任何可验证的技术细节，仅宣称 RAG 能力"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 混杂 SEO 式标签，受众定位不清"
+          }
+        ],
+        "overall_comment": "仓库名与官方 LlamaIndex 高度相似，但 README 为 Windows 安装指南与访谈式文本，缺乏可核实的代码、架构或 API 说明，语言标注 Rust 亦与主流实现不符，疑似非官方或占位仓库，技术价值无法确认。"
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": 7.55,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/AI45Lab/AgentDoG",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 9,
+          "originality": 8,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "护栏机制、权限过期判定等核心实现细节在摘录中缺失"
+          },
+          {
+            "field": "summary",
+            "note": "新闻日期为 2026 年，建议核实时间线真实性后再引用"
+          }
+        ],
+        "overall_comment": "聚焦 Agent 安全护栏与轨迹级基准，主题稀缺且与 Agent 安全高度相关；README 摘录提供了版本演进与 ATBench 系列信息，但代码成熟度、基准规模与可复现性无法核实。"
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": 6.8,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/takashiishida/bibfixer",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 6,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "未说明所用 LLM 调用方式、搜索来源与冲突消解策略"
+          },
+          {
+            "field": "summary",
+            "note": "建议在摘要中保留实验性与需人工复核的警示"
+          }
+        ],
+        "overall_comment": "定位清晰的小工具，LLM+网络搜索补全 BibTeX 元数据并统一格式，场景具体；但属实验性项目，依赖 LLM 输出需人工复核，技术深度有限。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 8,
+      "total_count": 10,
+      "passed_count": 4
+    }
+  },
+  "errors": []
+}

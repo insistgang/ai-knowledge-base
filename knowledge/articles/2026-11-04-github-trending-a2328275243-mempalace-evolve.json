@@ -1,0 +1,32 @@
+{
+  "id": "github-20261104-a2328275243-mempalace-evolve",
+  "title": "a2328275243/mempalace-evolve: 面向 AI 智能体的自演化记忆库，提供持久记忆、知识图谱与多智能体支持，含 Windows 桌面版、本地 MCP/RES",
+  "source": "github-trending",
+  "source_url": "https://github.com/a2328275243/mempalace-evolve",
+  "collected_at": "2026-11-04T00:00:00Z",
+  "summary": "面向 AI 智能体的自演化记忆库，提供持久记忆、知识图谱与多智能体支持，含 Windows 桌面版、本地 MCP/REST 接口及混合检索。",
+  "analysis": {
+    "tech_highlights": [
+      "混合检索：BM25 + 本地向量模型（BGE/MiniLM），可选交叉编码器重排",
+      "知识图谱与演化提案机制，支持审阅变更、恢复编辑或删除的记忆",
+      "本地 MCP 与 REST 接口，便于接入 AI 客户端；数据本地存储，卸载保留笔记",
+      "中文查询意图识别与中文文档向量本地缓存"
+    ],
+    "relevance_score": 6,
+    "reason": "项目定位清晰，混合检索、知识图谱和 MCP 集成对构建智能体记忆层有参考价值；但当前以 Windows 桌面分发为主，跨平台与开源生态成熟度不明，短期直接复用价值有限。",
+    "risks": []
+  },
+  "tags": [
+    "ai-agents",
+    "memory",
+    "knowledge-graph",
+    "rag",
+    "mcp",
+    "python"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

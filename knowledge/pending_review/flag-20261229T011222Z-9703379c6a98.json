@@ -1,0 +1,822 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-10-17T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 8,
+      "source": "github",
+      "source_index": 7,
+      "alignment_valid": true,
+      "weighted_total": 4.3,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/Tranvanviet27/NLP-LLM-Fine-Tuning-Studio",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 2,
+        "relevance": 5,
+        "originality": 2,
+        "formatting": 5
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "“无法核实”表述合理，但可更明确指出缺乏依赖、基准与代码结构信息。"
+        },
+        {
+          "field": "technical_depth",
+          "note": "仅有 40+ 语言评估器等宣称，无任何实现细节或基准数据。"
+        },
+        {
+          "field": "formatting",
+          "note": "标签含 unverified，但受众与标签区分度不足。"
+        }
+      ],
+      "overall_comment": "摘要如实指出仓库语言为 HTML、文案营销化且功能无法核实，判断审慎；但证据本身缺乏可验证技术细节，整体价值低。",
+      "raw": {
+        "name": "Tranvanviet27/NLP-LLM-Fine-Tuning-Studio",
+        "url": "https://github.com/Tranvanviet27/NLP-LLM-Fine-Tuning-Studio",
+        "summary": "Best Open Source NLP LLM Fine-Tuning Trainer Framework 2026",
+        "stars": 58,
+        "language": "HTML",
+        "topics": [
+          "fine-tuning",
+          "llm",
+          "nlp",
+          "trainer"
+        ],
+        "readme_excerpt": "🧠 PolyglotMind — The Inclusive Fine-Tuning Foundry for Language Models\n🌍 Overview\nPolyglotMind is a next-generation workshop for shaping large language models into specialists. Where the original NLP-LLM-Fine-Tuning-Trainer laid a dependable groundwork for supervised fine-tuning and trainer loops, PolyglotMind reimagines the whole craft as a luthier's atelier — you don't just tune weights, you carve resonance into a model's voice.\nThe repository bundles a modular training orchestration layer, dataset refinement utilities, and an evaluator that speaks more than forty natural languages out of the box. Whether you are adapting a compact transformer for a niche dialect, aligning a chat assistant to a brand's tone, or compressing a sprawling model for edge deployment, PolyglotMind hands you the chisels, the calipers, and the sanding paper in one coherent toolkit.\nEvery component is designed for responsiveness across devices, from a beefy workstation with quad accelerators to a modest laptop running a quantized pipeline. The interface adapts to your screen, your region, and your language preferences without asking twice.\nPrimary intent: equip practitioners with a transparent, extensible"
+      },
+      "analysis": {
+        "summary": "名为 PolyglotMind 的 LLM 微调框架仓库，宣称提供模块化训练编排、数据集精炼与多语言评估器，但仓库语言为 HTML，README 描述偏营销化，实际代码与功能无法核实。",
+        "tech_highlights": [
+          "宣称支持 40+ 语言评估器",
+          "宣称模块化训练编排与数据集精炼工具",
+          "宣称适配从多卡工作站到量化笔记本的多种设备"
+        ],
+        "relevance_score": 3,
+        "reason": "仓库语言为 HTML 而非 Python 等训练框架常见语言，README 充斥比喻式营销文案（如“luthier's atelier”“carve resonance”），缺乏可验证的技术细节、依赖、基准或代码结构说明，无法确认其微调能力真实存在，短期参考价值低。",
+        "suggested_tags": [
+          "llm",
+          "fine-tuning",
+          "nlp",
+          "unverified"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "source": "github",
+      "source_index": 8,
+      "alignment_valid": true,
+      "weighted_total": 5.9,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/Hajimides/SD-Anima-Prompt-Studio",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 5,
+        "relevance": 5,
+        "originality": 4,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "互斥逻辑与 WebGL 实现细节未展开，仅停留在功能列举。"
+        },
+        {
+          "field": "relevance",
+          "note": "与 LLM/Agent 相关性较弱，主要面向图像生成提示词。"
+        }
+      ],
+      "overall_comment": "摘要准确描述纯前端提示词构建工具及功能，技术深度有限，NSFW 库未完成与截图占位已在评价中指出。",
+      "raw": {
+        "name": "Hajimides/SD-Anima-Prompt-Studio",
+        "url": "https://github.com/Hajimides/SD-Anima-Prompt-Studio",
+        "summary": "✨ Stunning glassmorphism UI for Stable Diffusion and Anima prompt engineering. Intelligent conflict-free composition, live preview, NSFW safety mode, WebGL animations, and bilingual interface. Pure client-side, zero installation required.",
+        "stars": 123,
+        "language": "HTML",
+        "topics": [
+          "ai-art",
+          "anime-prompt",
+          "client-side",
+          "glassmorphism",
+          "nsfw",
+          "prompt-engineering",
+          "prompt-studio",
+          "stable-diffusion",
+          "webgl"
+        ],
+        "readme_excerpt": "🎨 SD-Anima-Prompt-Studio\nA beautiful glassmorphism web UI for building Stable Diffusion & Anima prompts\nFeatures NSFW mode framework, WebGL animated background, smart prompt composition, and multi-language support\n✨ Key Features\n12+ Prompt Categories — Quality, Style, Character, Clothing, Action (Tag & Natural Language), Perspective, Composition, Background, and more\nSmart Mutual Exclusion — Automatically prevents conflicts between Action Tags and Natural Language descriptions\nNSFW Mode Ready — Complete 18+ confirmation modal with strict safety clauses (full NSFW prompt library will be added in future updates)\nDual Mode Support — Switch between SD and Anima (auto-adds Anima prefix)\nReal-time Prompt Builder — Live preview, character count, one-click copy, and shuffle\nBeautiful Character Cards — With real artwork previews (Takanashi Hoshino, Sorasaki Hina, Misono Mika, etc.)\nPowerful Search & Navigation — Full-text search + sidebar quick navigation\nStunning UI — Glassmorphism design with animated WebGL background\nMulti-language — 中文 (简体 & 繁體) + English\n🖼️ Screenshots\n(Add 3–5 screenshots here after running the app)\nMain interface\nNSFW confirmation modal\nSelected prompts + combined ou"
+      },
+      "analysis": {
+        "summary": "纯前端玻璃拟态 UI 工具，用于构建 Stable Diffusion 与 Anima 提示词，支持分类标签、互斥组合、实时预览与中英双语。",
+        "tech_highlights": [
+          "纯客户端实现，无需安装或后端，单页 HTML 即可运行",
+          "提示词分类与互斥逻辑：自动避免动作标签与自然语言描述冲突",
+          "WebGL 动画背景与玻璃拟态界面，支持中英双语切换",
+          "实时预览、字数统计、一键复制与随机洗牌"
+        ],
+        "relevance_score": 5,
+        "reason": "对 AI 绘画提示词编写有实用辅助价值，但本质是前端 UI 工具，技术深度有限；NSFW 提示词库尚未完成，且 README 截图占位，成熟度一般。",
+        "suggested_tags": [
+          "stable-diffusion",
+          "prompt-engineering",
+          "web-ui",
+          "client-side",
+          "webgl"
+        ],
+        "audience": [
+          "developer",
+          "creator"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.9,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/Rana718/FyroDB",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 7,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "“sub-millisecond”与 README 中“sub-microsecond query cache”表述不一致，建议统一或注明来源。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "性能与稳定性声明缺乏基准数据佐证，仅能作为项目自述。"
+            }
+          ],
+          "overall_comment": "摘要准确概括了 Redis 兼容、HNSW 向量检索与 PG 缓存代理等核心特性，技术细节有 README 支撑；但性能声明未经独立验证，与 AI/LLM 的直接关联偏弱。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 7.5,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/sinanuozdemir/oreilly-llm-rl-alignment",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 5,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要列出的 PPO、GRPO、RLOO 等算法在 README 摘录中未直接出现，仅见于 topics，证据支撑偏弱。"
+            },
+            {
+              "field": "originality",
+              "note": "内容为公开课程教学材料，缺乏独特技术贡献。"
+            }
+          ],
+          "overall_comment": "课程配套 Notebook 集合，对齐与 RL 算法覆盖较全，AI 相关性高；但属教学材料，工程复用价值有限。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 7.15,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/5zjk5/prompt-engineering",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要未提及 LangChain v0.1 与 v1.0/LangGraph 双目录结构这一关键组织信息。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "“召回率 94%”为项目自述，缺少评测方法与数据集说明。"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 为空，标签体系缺失。"
+            }
+          ],
+          "overall_comment": "案例仓库覆盖 Prompt、RAG、Agent、LangGraph 多方向，实用性强；但为案例集合，缺乏统一工程化与可验证基准。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 7.8,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/wmaslonek/guardian-db",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 7,
+            "originality": 8,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要未体现 Supabase 兼容网关与三类存储（KV/文档/事件日志）等亮点。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "性能与同步一致性声明缺乏基准或测试证据。"
+            }
+          ],
+          "overall_comment": "本地优先 P2P 数据库整合 CRDT、PG 线协议与 pgvector 兼容向量检索，架构特色明显；成熟度与生产可用性待验证。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.25,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/ColinLu50/SafeDelta",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "README 明确标注详细文档待补充，算法细节与超参缺乏证据。"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 为空，且 README 结构不完整，影响可读性。"
+            }
+          ],
+          "overall_comment": "ICML 2025 官方实现，聚焦微调安全对齐痛点，研究价值高；但 README 不完整、仅见 Llama2 代码，易用性受限。"
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": 7.05,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/microsoft/PromptKit",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "“兼容任意 LLM”为来源宣称，缺乏验证依据，建议标注为宣称。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "缺少组件组合机制、版本控制实现方式等具体技术说明。"
+            }
+          ],
+          "overall_comment": "摘要准确概括了组件化提示词库的定位与覆盖场景，技术细节主要来自 README 自述，组件数量与效果宣称未经独立验证。"
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": 7.65,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/parqdb-io/parqdb",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 7,
+            "originality": 8,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及 SQL 原生检索与 lakehouse 生态集成，可补充。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "IVF-LVQ8 的构建与查询流程细节不足。"
+            }
+          ],
+          "overall_comment": "摘要准确，技术亮点具体（Parquet 索引、HTTP Range + WebAssembly、IVF-LVQ8），性能数据已标注未独立验证，特色较突出。"
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": 4.3,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/Tranvanviet27/NLP-LLM-Fine-Tuning-Studio",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 2,
+            "relevance": 5,
+            "originality": 2,
+            "formatting": 5
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "“无法核实”表述合理，但可更明确指出缺乏依赖、基准与代码结构信息。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "仅有 40+ 语言评估器等宣称，无任何实现细节或基准数据。"
+            },
+            {
+              "field": "formatting",
+              "note": "标签含 unverified，但受众与标签区分度不足。"
+            }
+          ],
+          "overall_comment": "摘要如实指出仓库语言为 HTML、文案营销化且功能无法核实，判断审慎；但证据本身缺乏可验证技术细节，整体价值低。"
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": 5.9,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/Hajimides/SD-Anima-Prompt-Studio",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 5,
+            "relevance": 5,
+            "originality": 4,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "互斥逻辑与 WebGL 实现细节未展开，仅停留在功能列举。"
+            },
+            {
+              "field": "relevance",
+              "note": "与 LLM/Agent 相关性较弱，主要面向图像生成提示词。"
+            }
+          ],
+          "overall_comment": "摘要准确描述纯前端提示词构建工具及功能，技术深度有限，NSFW 库未完成与截图占位已在评价中指出。"
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": 7.45,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/shibing624/TreeSearch",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "Python AST 与正则结合的解析策略、树结构存储方式可进一步说明。"
+            },
+            {
+              "field": "summary",
+              "note": "未提及 CLI 与通配符/正则查询能力，可补充以体现完整性。"
+            }
+          ],
+          "overall_comment": "摘要准确，技术要点具体（SQLite FTS5、结构保留、多格式解析、CLI 查询控制），性能声明已标注需独立验证。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 10,
+        "total_count": 10,
+        "passed_count": 8
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-10-17.json",
+    "knowledge/articles/2026-10-17-github-trending-rana718-fyrodb.json",
+    "knowledge/articles/2026-10-17-github-trending-sinanuozdemir-oreilly-llm-rl-alignment.json",
+    "knowledge/articles/2026-10-17-github-trending-5zjk5-prompt-engineering.json",
+    "knowledge/articles/2026-10-17-github-trending-wmaslonek-guardian-db.json",
+    "knowledge/articles/2026-10-17-github-trending-colinlu50-safedelta.json",
+    "knowledge/articles/2026-10-17-github-trending-microsoft-promptkit.json",
+    "knowledge/articles/2026-10-17-github-trending-parqdb-io-parqdb.json",
+    "knowledge/articles/2026-10-17-github-trending-shibing624-treesearch.json",
+    "knowledge/metrics/cost-2026-10-17.json"
+  ],
+  "flagged_at": "2026-12-29T01:12:22Z",
+  "iteration": 1,
+  "analyses_count": 2,
+  "analyses": [
+    {
+      "summary": "名为 PolyglotMind 的 LLM 微调框架仓库，宣称提供模块化训练编排、数据集精炼与多语言评估器，但仓库语言为 HTML，README 描述偏营销化，实际代码与功能无法核实。",
+      "tech_highlights": [
+        "宣称支持 40+ 语言评估器",
+        "宣称模块化训练编排与数据集精炼工具",
+        "宣称适配从多卡工作站到量化笔记本的多种设备"
+      ],
+      "relevance_score": 3,
+      "reason": "仓库语言为 HTML 而非 Python 等训练框架常见语言，README 充斥比喻式营销文案（如“luthier's atelier”“carve resonance”），缺乏可验证的技术细节、依赖、基准或代码结构说明，无法确认其微调能力真实存在，短期参考价值低。",
+      "suggested_tags": [
+        "llm",
+        "fine-tuning",
+        "nlp",
+        "unverified"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "纯前端玻璃拟态 UI 工具，用于构建 Stable Diffusion 与 Anima 提示词，支持分类标签、互斥组合、实时预览与中英双语。",
+      "tech_highlights": [
+        "纯客户端实现，无需安装或后端，单页 HTML 即可运行",
+        "提示词分类与互斥逻辑：自动避免动作标签与自然语言描述冲突",
+        "WebGL 动画背景与玻璃拟态界面，支持中英双语切换",
+        "实时预览、字数统计、一键复制与随机洗牌"
+      ],
+      "relevance_score": 5,
+      "reason": "对 AI 绘画提示词编写有实用辅助价值，但本质是前端 UI 工具，技术深度有限；NSFW 提示词库尚未完成，且 README 截图占位，成熟度一般。",
+      "suggested_tags": [
+        "stable-diffusion",
+        "prompt-engineering",
+        "web-ui",
+        "client-side",
+        "webgl"
+      ],
+      "audience": [
+        "developer",
+        "creator"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.9,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/Rana718/FyroDB",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 7,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "“sub-millisecond”与 README 中“sub-microsecond query cache”表述不一致，建议统一或注明来源。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "性能与稳定性声明缺乏基准数据佐证，仅能作为项目自述。"
+          }
+        ],
+        "overall_comment": "摘要准确概括了 Redis 兼容、HNSW 向量检索与 PG 缓存代理等核心特性，技术细节有 README 支撑；但性能声明未经独立验证，与 AI/LLM 的直接关联偏弱。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 7.5,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/sinanuozdemir/oreilly-llm-rl-alignment",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 5,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要列出的 PPO、GRPO、RLOO 等算法在 README 摘录中未直接出现，仅见于 topics，证据支撑偏弱。"
+          },
+          {
+            "field": "originality",
+            "note": "内容为公开课程教学材料，缺乏独特技术贡献。"
+          }
+        ],
+        "overall_comment": "课程配套 Notebook 集合，对齐与 RL 算法覆盖较全，AI 相关性高；但属教学材料，工程复用价值有限。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 7.15,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/5zjk5/prompt-engineering",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要未提及 LangChain v0.1 与 v1.0/LangGraph 双目录结构这一关键组织信息。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "“召回率 94%”为项目自述，缺少评测方法与数据集说明。"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 为空，标签体系缺失。"
+          }
+        ],
+        "overall_comment": "案例仓库覆盖 Prompt、RAG、Agent、LangGraph 多方向，实用性强；但为案例集合，缺乏统一工程化与可验证基准。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 7.8,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/wmaslonek/guardian-db",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 7,
+          "originality": 8,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要未体现 Supabase 兼容网关与三类存储（KV/文档/事件日志）等亮点。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "性能与同步一致性声明缺乏基准或测试证据。"
+          }
+        ],
+        "overall_comment": "本地优先 P2P 数据库整合 CRDT、PG 线协议与 pgvector 兼容向量检索，架构特色明显；成熟度与生产可用性待验证。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.25,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/ColinLu50/SafeDelta",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "README 明确标注详细文档待补充，算法细节与超参缺乏证据。"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 为空，且 README 结构不完整，影响可读性。"
+          }
+        ],
+        "overall_comment": "ICML 2025 官方实现，聚焦微调安全对齐痛点，研究价值高；但 README 不完整、仅见 Llama2 代码，易用性受限。"
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": 7.05,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/microsoft/PromptKit",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "“兼容任意 LLM”为来源宣称，缺乏验证依据，建议标注为宣称。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "缺少组件组合机制、版本控制实现方式等具体技术说明。"
+          }
+        ],
+        "overall_comment": "摘要准确概括了组件化提示词库的定位与覆盖场景，技术细节主要来自 README 自述，组件数量与效果宣称未经独立验证。"
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": 7.65,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/parqdb-io/parqdb",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 7,
+          "originality": 8,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及 SQL 原生检索与 lakehouse 生态集成，可补充。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "IVF-LVQ8 的构建与查询流程细节不足。"
+          }
+        ],
+        "overall_comment": "摘要准确，技术亮点具体（Parquet 索引、HTTP Range + WebAssembly、IVF-LVQ8），性能数据已标注未独立验证，特色较突出。"
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": 4.3,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/Tranvanviet27/NLP-LLM-Fine-Tuning-Studio",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 2,
+          "relevance": 5,
+          "originality": 2,
+          "formatting": 5
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "“无法核实”表述合理，但可更明确指出缺乏依赖、基准与代码结构信息。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "仅有 40+ 语言评估器等宣称，无任何实现细节或基准数据。"
+          },
+          {
+            "field": "formatting",
+            "note": "标签含 unverified，但受众与标签区分度不足。"
+          }
+        ],
+        "overall_comment": "摘要如实指出仓库语言为 HTML、文案营销化且功能无法核实，判断审慎；但证据本身缺乏可验证技术细节，整体价值低。"
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": 5.9,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/Hajimides/SD-Anima-Prompt-Studio",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 5,
+          "relevance": 5,
+          "originality": 4,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "互斥逻辑与 WebGL 实现细节未展开，仅停留在功能列举。"
+          },
+          {
+            "field": "relevance",
+            "note": "与 LLM/Agent 相关性较弱，主要面向图像生成提示词。"
+          }
+        ],
+        "overall_comment": "摘要准确描述纯前端提示词构建工具及功能，技术深度有限，NSFW 库未完成与截图占位已在评价中指出。"
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": 7.45,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/shibing624/TreeSearch",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "Python AST 与正则结合的解析策略、树结构存储方式可进一步说明。"
+          },
+          {
+            "field": "summary",
+            "note": "未提及 CLI 与通配符/正则查询能力，可补充以体现完整性。"
+          }
+        ],
+        "overall_comment": "摘要准确，技术要点具体（SQLite FTS5、结构保留、多格式解析、CLI 查询控制），性能声明已标注需独立验证。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 10,
+      "total_count": 10,
+      "passed_count": 8
+    }
+  },
+  "errors": []
+}

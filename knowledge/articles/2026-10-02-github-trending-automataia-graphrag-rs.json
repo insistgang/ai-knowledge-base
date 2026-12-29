@@ -1,0 +1,32 @@
+{
+  "id": "github-20261002-automataia-graphrag-rs",
+  "title": "automataIA/graphrag-rs: Rust 实现的 GraphRAG 工具包，支持从文档构建知识图谱，提供 BM25/向量混合检索与本地 LLM 问答，可",
+  "source": "github-trending",
+  "source_url": "https://github.com/automataIA/graphrag-rs",
+  "collected_at": "2026-10-02T00:00:00Z",
+  "summary": "Rust 实现的 GraphRAG 工具包，支持从文档构建知识图谱，提供 BM25/向量混合检索与本地 LLM 问答，可作为 CLI、库或 REST 服务使用。",
+  "analysis": {
+    "tech_highlights": [
+      "纯 Rust 实现，提供 CLI、Rust 库和本地 REST 服务三种使用形态",
+      "支持 BM25 与 BM25+稠密向量混合检索，并可结合实体与关系上下文",
+      "默认离线运行（哈希嵌入+规则抽取），可选接入 llama.cpp 等本地 LLM 生成答案",
+      "分层流水线设计，涵盖文档摄取、实体抽取、图谱构建与检索问答"
+    ],
+    "relevance_score": 7,
+    "reason": "面向 GraphRAG 的 Rust 实现，提供可离线运行的检索与图谱能力，对构建本地 RAG 系统的开发者有直接参考价值；但项目较新，生态成熟度与大规模效果尚待验证。",
+    "risks": []
+  },
+  "tags": [
+    "graphrag",
+    "rust",
+    "rag",
+    "knowledge-graph",
+    "local-llm",
+    "vector-search"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

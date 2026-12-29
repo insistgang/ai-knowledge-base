@@ -1,0 +1,32 @@
+{
+  "id": "github-20261107-eshaan-nair-arcrift",
+  "title": "Eshaan-Nair/ArcRift: ArcRift 是本地优先的 AI 记忆层：浏览器扩展抓取 Claude、ChatGPT 等聊天内容，经本地 MCP 服",
+  "source": "github-trending",
+  "source_url": "https://github.com/Eshaan-Nair/ArcRift",
+  "collected_at": "2026-11-07T00:00:00Z",
+  "summary": "ArcRift 是本地优先的 AI 记忆层：浏览器扩展抓取 Claude、ChatGPT 等聊天内容，经本地 MCP 服务器与 SQLite 知识图谱同步到 Cursor、Claude Code 等 IDE 代理。",
+  "analysis": {
+    "tech_highlights": [
+      "浏览器扩展 + 原生 MCP 服务器打通网页聊天与 IDE 代理",
+      "本地 SQLite 知识图谱存储，支持检索并自动注入上下文",
+      "local-first 设计，无云端依赖与订阅",
+      "覆盖 Claude、ChatGPT、Gemini、DeepSeek 等多家聊天平台"
+    ],
+    "relevance_score": 7,
+    "reason": "解决 AI 编码工具跨会话上下文丢失的真实痛点，MCP + 本地知识图谱方案对开发者有直接帮助；但项目较新、生态依赖第三方平台抓取，长期稳定性与效果尚待验证。",
+    "risks": []
+  },
+  "tags": [
+    "mcp",
+    "ai-memory",
+    "local-first",
+    "sqlite",
+    "browser-extension",
+    "rag"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "github-20260910-rose22-openlumara",
+  "title": "Rose22/openlumara: OpenLumara 是用 Python 从零编写的模块化、本地优先 AI 运行框架/UI，支持 WebUI、CLI、T",
+  "source": "github-trending",
+  "source_url": "https://github.com/Rose22/openlumara",
+  "collected_at": "2026-09-10T00:00:00Z",
+  "summary": "OpenLumara 是用 Python 从零编写的模块化、本地优先 AI 运行框架/UI，支持 WebUI、CLI、Telegram、Discord、Matrix，主打小系统提示词、低内存占用与 llamacpp 专属特性。",
+  "analysis": {
+    "tech_highlights": [
+      "模块/插件化架构，所有功能以模块形式组织",
+      "默认系统提示词约 1k token，显著降低 token 消耗",
+      "支持 llamacpp 专属能力：提示词进度实时显示、流式工具、模型加载进度",
+      "多前端接入：WebUI（含扩展）、CLI、Telegram、Discord、Matrix（含加密）",
+      "强调零信任 AI 策略，由代码层硬性限制 AI 行为而非依赖提示词约束",
+      "轻量依赖，作者称平均内存占用约 100MB"
+    ],
+    "relevance_score": 6,
+    "reason": "对本地模型用户和 AI 工具开发者有实用价值，模块化设计与多平台接入较完整；但项目较新、生态与社区规模未知，且“零信任”等安全主张缺乏可核实的实现细节，短期影响有限。",
+    "risks": []
+  },
+  "tags": [
+    "ai-harness",
+    "local-llm",
+    "llamacpp",
+    "modular",
+    "python",
+    "security"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "github-20260508-primeintellect-ai-prime-diloco",
+  "title": "PrimeIntellect-ai/prime-diloco: prime（原 ZeroBand）是面向互联网的全球分布式 AI 模型训练框架，提供弹性设备网格、容错通信与异步分布式检",
+  "source": "github-trending",
+  "source_url": "https://github.com/PrimeIntellect-ai/prime-diloco",
+  "collected_at": "2026-05-08T00:00:00Z",
+  "summary": "prime（原 ZeroBand）是面向互联网的全球分布式 AI 模型训练框架，提供弹性设备网格、容错通信与异步分布式检查点。",
+  "analysis": {
+    "tech_highlights": [
+      "ElasticDeviceMesh 抽象：节点动态加入/退出时自动调整全局进程组，避免 torch DeviceMesh 崩溃重启",
+      "心跳机制检测失效节点，崩溃节点尽力发送 deathrattle 以加速故障发现",
+      "异步分布式检查点，避免大模型 checkpoint 阻塞训练主流程"
+    ],
+    "relevance_score": 7,
+    "reason": "针对去中心化/跨地域分布式训练这一实际痛点，提供容错进程组与异步检查点等可复用工程方案，对分布式训练开发者有直接参考价值；但项目较新，成熟度与生态尚待验证。",
+    "risks": []
+  },
+  "tags": [
+    "distributed-training",
+    "fault-tolerance",
+    "decentralized",
+    "pytorch",
+    "checkpointing"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

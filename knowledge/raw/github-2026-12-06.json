@@ -86,6 +86,65 @@
         "vector-search"
       ],
       "readme_excerpt": "UForm\nDistributed Training &amp; Inference Engine\nfor Multi-Modal Perception\n&nbsp;&nbsp;&nbsp;\n&nbsp;&nbsp;&nbsp;\n&nbsp;&nbsp;&nbsp;\n&nbsp;&nbsp;&nbsp;\nText • Images • Videos • Audio • Code • Graphs\n<a href=\" •\n<a href=\" •\n<a href=\" •\n<a href=\" •\n<a href=\" •\n<a href=\" •\n<a href=\" •\n<a href=\"\nLinux • macOS • Windows\nx86 • Arm • RISC-V • POWER • WebAssembly • CUDA • ROCm • Metal\nUForm 4 is a family of neural networks trained from scratch to learn shared multi-modal representations across text, images, audio, video, and code on a GPU, a single DGX node, or an entire cluster, designed bottom-up from scratch, to fully leverage modern hardware.\nA few convictions shape the whole stack:\nCommunication buys batch size buys quality — custom lower-level cross-GPU collectives unlock far larger global batches, and with contrastive objectives more in-batch negatives directly sharpen the learned space.\nThe data path is half the model — for IO-heavy modalities like images and video, the parallel CPU/GPU decode-and-load scaffolding is as worth optimizing as the forward and backward passes.\nLower precision wins twice — narrow number formats drove most of the last decade's FLOP/s while moving fewer b"
+    },
+    {
+      "name": "InternLM/Spatial-SSRL",
+      "url": "https://github.com/InternLM/Spatial-SSRL",
+      "summary": "[CVPR 2026] Official release of \"Spatial-SSRL: Enhancing Spatial Understanding via Self-Supervised Reinforcement Learning\"",
+      "stars": 145,
+      "language": "Python",
+      "topics": [
+        "3d-understanding",
+        "large-language-models",
+        "large-vision-language-models",
+        "llm",
+        "spatial-understanding",
+        "vision-language-model",
+        "vlm"
+      ],
+      "readme_excerpt": "(CVPR 2026)Spatial-SSRL: Enhancing Spatial Understanding via Self-Supervised Reinforcement Learning\n·\n·\n&dagger;\n·\n·\n·\n·\n·\n&dagger;\n&dagger; Corresponding authors.\n📖<a href=\"\n🏠\n🤗\n🤗\n🤗\n🤗\n📰\n📢 News\n🚀 [2026/04/05] We have released the training code of Spatial-SSRL.\n🚀 [2026/02/25] We have released the 🤗Spatial-SSRL-3B Model, initialized from Qwen2.5-VL-3B-Instruct.\n🚀 [2026/02/21] Our work has been accepted by CVPR 2026.\n🚀 [2025/11/24] We have released the 🤗Spatial-SSRL-Qwen3VL-4B Model, initialized from Qwen3-VL-4B-Instruct.\n🚀 [2025/11/03] Now you can try out Spatial-SSRL-7B on 🤗Spatial-SSRL Space.\n🚀 [2025/11/03] We have released the Spatial-SSRL-7B Model, and Spatial-SSRL-81k Dataset.\n🚀 [2025/11/02] We have released the Spatial-SSRL repository.\n🌈 Overview\nWe are thrilled to introduce Spatial-SSRL , a novel self-supervised RL paradigm aimed at enhancing LVLM spatial understanding.\nBy optimizing Qwen2.5-VL-7B with Spatial-SSRL, the model exhibits stronger spatial intelligence across seven spatial understanding benchmarks in both image and video settings.\nSpatial-SSRL is a lightweight tool-free framework that is natually compatible with the RLVR training paradigm and easy to extend to a mu"
+    },
+    {
+      "name": "yhx1203/parkour_mjlab",
+      "url": "https://github.com/yhx1203/parkour_mjlab",
+      "summary": "Reinforcement learning codebase built on MJLab for Unitree G1 and Go2 Parkour.",
+      "stars": 144,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Parkour MJLab\nOverview\nparkour mjlab is a reinforcement learning codebase built on MJLab for perceptive locomotion with Unitree G1 humanoid and Go2 quadruped robots.\nInstallation\nConda environment\nInstall dependencies\nInstall parkour mjlab\nTraining logs\nPIE, PHP and CReF use SwanLab in online mode by default. Run swanlab login\nonce before online training. For an offline run, add --agent.swanlab-mode offline .\nUse --agent.swanlab-project NAME to choose a project.\nTasks\n🐕 Go2\nPIE\nTrain\nPlay\nSim2Sim\n🤖️ G1\nCReF\nTrain\nPlay\nSim2sim\nPHP\nDownload the five motion bundles from the\nPHP training motion release\nand extract them into src/assets/motions/php motion/ with the following directory structure:\nTeacher\nTrain\nPlay\nStudent\nTrain\nPlay\nSim2sim\nW: forward, Q/E: left/right 45°, A/D: left/right 90°, T: walk/run, S: stand, R: reset.\nCommands stay active after releasing the key.\nThanks to the PHP authors for open-sourcing their work.\nRoadmap\n[x] Release the Go2 PIE training code\n[x] Release the G1 CReF training code\n[x] Release the G1 PHP training code\nAcknowledgements\nMJLab\nIsaac Lab\nunitree rl mjlab\nunitree mujoco\nphp parkour\nLicense\nThe project's original code, documentation, and the model we"
+    },
+    {
+      "name": "ShengqianChen/DreamWaQ_Go2W",
+      "url": "https://github.com/ShengqianChen/DreamWaQ_Go2W",
+      "summary": "A Go2W legged-wheel robot locomotion reinforcement learning project based on NVIDIA Isaac Gym.",
+      "stars": 143,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "DreamWaQLeggedWheel: Legged-Wheel Robot Reinforcement Learning Locomotion\nA Go2W legged-wheel robot locomotion reinforcement learning project based on NVIDIA Isaac Gym. For the Isaac Lab version of this project, see LocoLeggedWheel.\nThis project focuses on optimizing reward design and training stability for the legged-wheel robot structure, and provides sim2real deployment interfaces and configs for the Unitree Go2W.\n🌎 English 中文\n🦾 Real Robot Demos\n🖥️ Simulation & Training\nInstall Isaac Gym Preview 4. See Isaac Gym documentation if you run into issues.\nNote: The package usually cannot be downloaded directly via wget; download it from the NVIDIA website, extract it, then run the steps below.\nInstall RSL-RL and Legged Gym locally\nTrain and test\n🚀 Real Robot Deployment\nInstall unitree sdk2 python.\nAlign simulation and real-robot parameters in deploy real/configs/g2w.yaml . Note that joint order differs between the simulator and the real robot and must be mapped accordingly.\nTwo deployment modes are supported (configure the network interface name as needed):\nRun on a host PC and send commands over Ethernet.\nRun on the robot onboard computer.\nExample:\n✨ Features\n1. Velocity estimator\n2."
+    },
+    {
+      "name": "asimovinc/cyclotron",
+      "url": "https://github.com/asimovinc/cyclotron",
+      "summary": "Official reinforcement learning training framework for Asimov humanoid robots, built on Isaac Lab.",
+      "stars": 142,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Cyclotron\nAsimov 1 is an open-source humanoid robot developed by\nMenlo Research. This repository provides the\ntraining and evaluation code for its locomotion policies, so you can\ntrain policies in simulation and deploy them to the real robot.\nGet your own Asimov 1.\nOrder now.\nThis repo is a standalone Isaac Lab extension for training Asimov-1 locomotion policies with\nPPO and adversarial motion priors (AMP).\nQuick Install\nFor a brand-new machine with no existing Isaac Lab setup, run the install\nscript from the project root. It sets up a uv-managed environment, pulls the\npinned Isaac Lab and asimov-1 submodules, and installs everything needed\nto train and play. Prerequisites: Ubuntu 22.04+ (x86 64), an NVIDIA driver\n580.65 or newer (CUDA 13), uv installed, about\n30 GB of free disk, and sudo access (used to install cmake / build-essential ).\nThe full install takes a while, since it downloads Isaac Sim, PyTorch, Isaac Lab and the Asimov 1 robot model.\nAdvanced Install\nIf you already have your own Isaac Lab checkout you want\nto reuse, want conda instead of uv, or just want to understand what each\ninstall step does: Advanced Install .\nHow to use Cyclotron\nCyclotron takes a policy from tr"
+    },
+    {
+      "name": "SciSharp/Gym.NET",
+      "url": "https://github.com/SciSharp/Gym.NET",
+      "summary": "Reinforcement-learning environments framework for .NET, port of Gymnasium 1.4.0 environments, Box2D and MuJoCo, all in managed C#",
+      "stars": 142,
+      "language": "C#",
+      "topics": [
+        "gym",
+        "machine-learning",
+        "openai",
+        "reinforcement-learning",
+        "scisharp"
+      ],
+      "readme_excerpt": "Reinforcement-learning environments framework for .NET\nGym.NET is a native .NET library for reinforcement learning: <a href=\" environments and API, the same results for the same seed and actions, entirely in pure C#.\n22 environments playing,\nWhat is Gym.NET?\nGym.NET gives .NET code the environments that Python's Gymnasium gives reinforcement-learning research, without embedding\nCPython and without the GIL: the same Env contract ( Reset , Step , spaces, wrappers, vector envs), the same 44\nenvironment ids and the same numbers, with vector environments that step on worker threads instead of processes. It is for\ntraining and evaluating agents in C#, for moving a Gymnasium experiment to .NET and checking that it still produces what it\nproduced, and for writing new environments against a contract that is already known.\nThe compatibility target is Gymnasium v1.4.0 . Given the same seed and actions, Gym.NET returns the same observations,\nrewards, terminated / truncated flags and infos as Gymnasium, bit for bit, and renders the same frames, pixel for pixel\n(MuJoCo's within a measured margin, below). When Gym.NET and Gymnasium differ, Gymnasium is treated as the\nsource of truth and Gym.NET a"
     }
   ]
 }

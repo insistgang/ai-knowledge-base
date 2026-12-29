@@ -1,0 +1,32 @@
+{
+  "id": "github-20261005-ramseygithub-ai-legal-compliance-assistant",
+  "title": "Ramseygithub/ai-legal-compliance-assistant: 基于 RAG 与知识图谱的法规合规分析平台，支持 PDF/HTML 法规解析、向量检索、实体关系抽取与问答，面向酒类定价",
+  "source": "github-trending",
+  "source_url": "https://github.com/Ramseygithub/ai-legal-compliance-assistant",
+  "collected_at": "2026-10-05T00:00:00Z",
+  "summary": "基于 RAG 与知识图谱的法规合规分析平台，支持 PDF/HTML 法规解析、向量检索、实体关系抽取与问答，面向酒类定价法规场景。",
+  "analysis": {
+    "tech_highlights": [
+      "RAG 检索与知识图谱推理结合，增强法规问答的可解释性",
+      "支持 PDF/HTML 法规文档的自动抽取、分段与元数据存储",
+      "使用阿里云百炼 Embedding API 构建向量索引并做语义相似度检索",
+      "从法规中抽取条款、违规、处罚等实体及关系，输出 JSON 知识图谱"
+    ],
+    "relevance_score": 6,
+    "reason": "项目展示了 RAG + 知识图谱在垂直法律合规场景的完整工程链路，对同类应用有参考价值；但描述聚焦纽约州酒类定价法规，且依赖阿里云百炼 API，通用性与可复用性受限，短期直接价值中等。",
+    "risks": []
+  },
+  "tags": [
+    "rag",
+    "knowledge-graph",
+    "legal-ai",
+    "fastapi",
+    "python",
+    "compliance"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

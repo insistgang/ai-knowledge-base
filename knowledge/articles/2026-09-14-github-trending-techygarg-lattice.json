@@ -1,0 +1,30 @@
+{
+  "id": "github-20260914-techygarg-lattice",
+  "title": "techygarg/lattice: Lattice 是一套可组合的 AI 编码助手技能库，用 Shell 编写，通过 atoms、molecules、ref",
+  "source": "github-trending",
+  "source_url": "https://github.com/techygarg/lattice",
+  "collected_at": "2026-09-14T00:00:00Z",
+  "summary": "Lattice 是一套可组合的 AI 编码助手技能库，用 Shell 编写，通过 atoms、molecules、refiners 三层技能，把设计先行、架构约束和团队规范注入 Claude Code、Codex、Cursor 等助手。",
+  "analysis": {
+    "tech_highlights": [
+      "三层可组合技能体系（atoms/molecules/refiners），强调技能文件而非个人提示词",
+      "以 .lattice/ 目录作为随迭代积累的“活上下文”层，记录项目标准与决策",
+      "面向多助手生态（Claude Code、Codex、Cursor 等插件/技能格式）"
+    ],
+    "relevance_score": 6,
+    "reason": "思路清晰，切中 AI 编码助手缺乏工程纪律的痛点，对使用 agent 的团队有参考价值；但项目以提示词/技能文档为主，缺少可验证的工程实现与量化效果，且 README 摘录不完整，短期直接收益有限。",
+    "risks": []
+  },
+  "tags": [
+    "ai-coding-assistant",
+    "agent-skills",
+    "context-engineering",
+    "sdlc-workflow",
+    "prompt-engineering"
+  ],
+  "audience": [
+    "developer",
+    "team-lead"
+  ],
+  "status": "reviewed"
+}

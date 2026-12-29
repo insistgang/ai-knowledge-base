@@ -1,0 +1,169 @@
+{
+  "source": "github",
+  "collected_at": "2026-11-19T00:00:00Z",
+  "items": [
+    {
+      "name": "0xkernveil/BloodDB",
+      "url": "https://github.com/0xkernveil/BloodDB",
+      "summary": "Git for local data & AI agent memory — single-file versioned database with branches, 3-way merge, exact SIMD vector search & WASM, built in Blood.",
+      "stars": 148,
+      "language": "Python",
+      "topics": [
+        "agent-memory",
+        "ai-agents",
+        "blood-lang",
+        "cli",
+        "copy-on-write",
+        "database",
+        "embedded-database",
+        "vector-search",
+        "versioned-database",
+        "wasm"
+      ],
+      "readme_excerpt": "SQLite's simplicity. Git's safety. Built for AI agents that touch real local state.\nBloodDB is an embedded, single-file, versioned database written from scratch in Blood .\nEvery edit is versioned automatically. You can pin a 4.5 KiB snapshot of a 1 GiB database, fork an isolated writable branch for an AI agent, inspect a field-level diff , run a guarded 3-way merge , and query exact SIMD vector embeddings and knowledge-graph edges across any branch or point in history — all inside one .bdb file with zero servers, zero daemons, and zero hidden engines.\n[!NOTE]\nIndependent project: BloodDB is an independent open-source project built in Blood ( 0.0.25 , pre-alpha) and is not officially affiliated with Anomaly or the Blood language team. See the platform matrix for tested builds.\nTry BloodDB v0.8.0\nThis release reads and writes the same format 2 files as v0.7.0.\nDebug a ranking. Narrow a query to live JSON documents with --where . Add --explain to see term frequencies, cosine similarity and each contribution to the fused rank.\nRetrieve graph context. Return ranked seeds, neighboring documents and edges from one version in one read. Use blame to trace a field to the commit that last cha"
+    },
+    {
+      "name": "harsh-aranga/ai-engineering-bootcamp",
+      "url": "https://github.com/harsh-aranga/ai-engineering-bootcamp",
+      "summary": "A self-paced bootcamp for engineers building AI into production systems. Starts from fundamentals (tokenization, embeddings, prompting) and builds to RAG, Agents (LangGraph, tool design, memory, multi-agent), and LLMOps. Depth over breadth.",
+      "stars": 84,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "AI Engineering Bootcamp\nA structured, self-paced curriculum to go from \"I can call OpenAI API\" to building production-grade RAG systems and multi-agent architectures.\nWhat This Is\nThis is not a tutorial collection. It's a 10-week learning path designed to build production-ready AI engineering skills .\nYou'll learn:\nRAG : Chunking, vector stores, hybrid search, reranking, evaluation, debugging bad retrieval\nAgents : Function calling, LangGraph, state management, memory, human-in-the-loop, multi-agent patterns\nProduction : Observability, LLMOps, hallucination detection, error handling, deployment strategies\nEach week has:\nConcepts — What you need to understand\nMini builds — Small projects to apply what you learned\nThings to Ponder — Questions to deepen understanding\nFinal builds — Portfolio-worthy projects\nWho This Is For\nThis is for you if:\nYou're an engineer with programming experience\nYou want to build AI systems, not just understand them conceptually\nYou can commit 2 hours/day\nYou want depth over breadth\nThis is NOT for you if:\nYou're new to programming\nYou want ML theory and math\nYou're looking for quick tutorials\nYou just want to copy-paste code\nWhat You'll Be Able to Do\nAfter"
+    },
+    {
+      "name": "marcominerva/SqlDatabaseVectorSearch",
+      "url": "https://github.com/marcominerva/SqlDatabaseVectorSearch",
+      "summary": "A Blazor Web App and Minimal API for performing RAG (Retrieval Augmented Generation) and vector search using the native VECTOR type in Azure SQL Database and Azure OpenAI.",
+      "stars": 147,
+      "language": "C#",
+      "topics": [
+        "azure-openai",
+        "azure-sql-database",
+        "c-sharp",
+        "chatgpt",
+        "dotnet",
+        "embeddings",
+        "openai",
+        "rag",
+        "retrieval-augmented-generation",
+        "semantic-kernel",
+        "sql-server",
+        "vector-database",
+        "visual-studio"
+      ],
+      "readme_excerpt": "SQL Database Vector Search\nA Blazor Web App and Minimal API for performing RAG (Retrieval Augmented Generation) and vector search using the native VECTOR type in Azure SQL Database or SQL Server 2025, Azure OpenAI, and Microsoft Agent Framework.\nTable of Contents\nOverview\nScreenshots\nPrerequisites\nProject Structure\nSetup\nSupported Features\nHow to Use\nLimitations & FAQ\nContributing\nLicense\nOverview\nThis application allows you to:\nLoad documents (PDF, DOCX, TXT, MD)\nGenerate embeddings and save them as vectors in Azure SQL Database or SQL Server 2025\nPerform semantic search and RAG using Azure OpenAI and Microsoft Agent Framework agents\nInteract via a Blazor Web App or programmatically via Minimal API\nThe native VECTOR type is available in both Azure SQL Database and SQL Server 2025, so no external vector store is required.\nEmbeddings and chat completion are orchestrated with Microsoft Agent Framework. The application uses an embedding workflow to import documents, a reformulation agent to rewrite follow-up questions with conversation context, and a RAG agent connected to a SQL vector-search context provider.\nScreenshots\nWeb App\nWeb API\nPrerequisites\n.NET 10 SDK\nOne of the following,"
+    },
+    {
+      "name": "TestAny-io/testany-agent-skills",
+      "url": "https://github.com/TestAny-io/testany-agent-skills",
+      "summary": "Open-source agent skills by Testany: engineering, prompts, content, testing, and SkillDock for visual Codex skill management.",
+      "stars": 83,
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "codex",
+        "skilldock",
+        "test-automation",
+        "testany"
+      ],
+      "readme_excerpt": "Testany Agent Skills\n把需求、设计、评审、内容创作与测试中的工作方法，交给你的 AI Agent。\nTestany 出品的开源工具集：四组按领域组织的 plugin / skills，以及管理本机 Codex 与 Claude 技能的 SkillDock 和组织本地 AI 团队的 TeamDesk 图形应用。每个插件独立安装，按你要做的事选择。\nEnglish · 选择插件 · SkillDock 界面与安装 · TeamDesk 安装 · 交流与反馈 · 了解 Testany\n选择适合你的插件\n你想做什么 Plugin 从这里开始\n把业务想法推进到需求、设计、评审、测试与交付准备 testany-eng 从 guide 判断下一步，或直接使用 24 个研发与协作 skills 中的一项\n改写和优化提示词 testany-llm 把原提示词和目标交给 prompt-optimizer\n创作多平台营销内容 testany-mrkt 用 media-writer 说明受众、平台和写作目标\n在 Testany 上编写、编排、执行和诊断测试 testany-bot 连接 Testany MCP，按用例、流水线或执行结果选择入口\n在图形界面中整理、安装和更新 Codex 与 Claude 的 skills / plugins SkillDock 安装独立 skilldock 插件；Codex 中用 $skill-manager 、Claude 中用 /skilldock:skill-manager 打开面板\n在现有 Codex 中组织 AI 员工、业务任务和共享工作记录 TeamDesk 运行 统一安装入口，创建启动图标；0.3.0 种子测试修正版\n研发、AI、营销与测试插件的命令和说明见下方技能目录。SkillDock 面向 macOS 上的 Codex 与 Claude，TeamDesk 面向 macOS 上的 Codex；其他插件的宿主能力与前置条件见各自 README。\n在 Codex 中使用领域插件\n可以让 Codex 从本仓库安装你选中的插件，以研发工具集为例：\n安装后，在新任务中用 $guide 帮我判断这个项目下一步该做什么 开始。安装其他领域插件时，把请求中的插件名换成 testany-llm 、 testany-mrkt 或 testany-bot ，然后按其 README 使用对应 skill。若 CLI 不可用，沿用下方 CLI 发现与回退说明，但安装目标仍是你选择的领域插件。\n在 Claude Code 中使用\n安装\n在 Claude Code 对话中添加本仓库，然后安装你需要的一组插件。下面以研发工具集为例：\n把第二行中的 testany-eng 换成 testany-llm 、 testany-mrkt 或 testa"
+    },
+    {
+      "name": "averemee-si/oracdc",
+      "url": "https://github.com/averemee-si/oracdc",
+      "summary": "ORAcle database CDC (Change Data Capture)",
+      "stars": 133,
+      "language": "Java",
+      "topics": [
+        "amazon",
+        "avro",
+        "aws-msk",
+        "cdc",
+        "confluent-platform",
+        "kafka",
+        "kafka-connect",
+        "oracle",
+        "oracle-data-guard",
+        "oracle-database",
+        "oracle-golden-gate",
+        "oracle-rac",
+        "oracle-rdbms",
+        "oracle-wallet",
+        "oraclegoldengate",
+        "parser",
+        "protobuf",
+        "redo",
+        "vector"
+      ],
+      "readme_excerpt": "= oracdc\noracdc is a set of software solutions for the Apache Kafka Connect ecosystem designed to transfer information about changes in the source Oracle database (versions 9i, 10g, 11c, 12c, 18c, 19c, 21c, 23ai, and 26ai) for further processing. This processing usually involves reacting to changes in the source system using event-driven architecture principles or performing data integration and replication to heterogeneous systems.\noracdc supports the following Oracle Database Editions\nEnterprise\nStandard\nExpress\nFree\nPersonal\noracdc includes\nthree connectors for Apache Kafka Connect ecosystem that implement CDC\n. solutions.a2.cdc.oracle.OraCdcRedoMinerConnector which directly reads changes from Oracle Database redo log files\n. solutions.a2.cdc.oracle.OraCdcLogMinerConnector which reads changes from Oracle Database using Oracle LogMiner\n. solutions.a2.cdc.oracle.runtime.thread.KafkaSourceSnapshotLogConnector which reads changes from Oracle Database materialized view logs\nImportant: Although the source connectors listed above were designed for Apache Kafka Connect, they can easily be adapted to work in other ecosystems or independently. For more information on this please email us"
+    },
+    {
+      "name": "0xfnzero/AI-Code-Tutorials",
+      "url": "https://github.com/0xfnzero/AI-Code-Tutorials",
+      "summary": "Bilingual AI coding tutorials for Claude Code and OpenAI Codex: setup, CLI, Codex workflows, MCP, agents, code review, prompt engineering, and web projects.",
+      "stars": 83,
+      "language": "unknown",
+      "topics": [
+        "agent-skills",
+        "agents-md",
+        "ai-agent",
+        "ai-coding",
+        "ai-coding-agent",
+        "ai-programming",
+        "best-practices",
+        "bilingual",
+        "claude-ai",
+        "claude-code",
+        "code-review",
+        "codex",
+        "coding-agent",
+        "coding-tutorial",
+        "github-code-review",
+        "mcp",
+        "openai-codex",
+        "prompt-engineering",
+        "tutorial",
+        "web-development"
+      ],
+      "readme_excerpt": "🚀 AI Code Tutorials\nClaude Code 与 OpenAI Codex AI 辅助编程教程\n从零基础到高级应用，系统学习 Claude Code、OpenAI Codex 和现代 AI 辅助编程工作流。\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n教程大纲 •\n学习路线 •\n学习目标 •\n资源\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n🔎 本教程覆盖什么\nAI-Code-Tutorials 是一套中英双语 AI 辅助编程教程，面向零基础用户、独立开发者和专业工程师。当前内容覆盖 Claude Code 与 OpenAI Codex，从安装配置、第一次对话、CLI 命令、文件操作开始，逐步进入 Web 项目实战、提示词优化、代码审查、调试、安全最佳实践、MCP 服务器、AI 子代理和 Codex 多端工作流。\n模块 覆盖内容\n入门基础 Claude Code 与 Codex 概念、安装配置、第一次对话、基础命令、Git 和文件操作\n项目实战 Web 应用规划、前端页面、后端 API、用户认证、功能增强、部署上线\n进阶工作流 提示词工程、代码审查、调试技巧、设计模式、错误处理、安全实践\nAI Agent 子代理概念、开发/架构/测试/运维代理、协作模式、MCP 服务器配置\nCodex 专题 Codex CLI、App、IDE、Cloud、GitHub review、AGENTS.md、sandbox、skills、plugins\n持续更新 Claude Code、OpenAI Codex、MCP、Skills、Agent SDK、AI 编程趋势跟踪和教程维护流程\n📖 快速开始\n如果你主要使用 Claude Code，直接从 第一课：什么是 Claude Code？ 开始学习。\n如果你主要使用 OpenAI Codex，可以先读 第十六课：OpenAI Codex 入门与实战，再回到第 6、7、9、12、13 课补齐通用 AI 编程工作流。\n📌 维护状态 ：本仓库从 2026-06-20 起加入持续更新机制。版本相关内容请优先参考 第十五课：AI 编程发展跟踪与持续迭代手册 和 更新日志。\n🎯 教程大纲\n本教程采用循序渐进的方式，分为三个阶段：入门、进阶和高级。 即使你完全没有编程基础，也能跟着学习！\n📘 入门篇（零基础友好）\n第一课：什么是 Claude Code？\nClaude Code 简介\n和 ChatGPT 的区别\n能做什么？适合谁用？\n安全性说明\n第二课：安装和配置\n安装 Node.js\n安装 Claude Code\n获取和配置 API 密钥\n第一次运行\n常见问题解决\n第三课：第一次对话\n如何有效沟通\n创建第一个项目（个人名片网页）\n理解"
+    },
+    {
+      "name": "ShenSeanChen/launch-rag",
+      "url": "https://github.com/ShenSeanChen/launch-rag",
+      "summary": "You Can Learn RAG AI Agent Design & Launch In 35 Min | Supabase Vector Database, Google Cloud GCP",
+      "stars": 126,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "RAG AI Agent Backend\nA minimal, production-ready FastAPI backend demonstrating Retrieval-Augmented Generation (RAG) with vector similarity search. Built for educational purposes and easy frontend integration.\n📹 Full YouTube Guide: Youtube link\n🚀 X Post: X link\n💡 Try the RAG AI Agent: App link\n☕️ Buy me a coffee: Cafe Latte\n🤖️ Discord: Invite link\n🎯 Features\nFastAPI backend with automatic API documentation\nSupabase integration with pgvector for vector similarity search\nMulti-AI Provider support (OpenAI & Anthropic)\nVector embeddings with semantic search\nCitation-based answers with source tracking\nFrontend-ready architecture for NextJS integration\nDocker containerization for easy deployment\n🏗️ Architecture\n🚀 Quick Start Guide\nComplete setup from clone to asking questions in 10 minutes\nPrerequisites\nPython 3.11+\nSupabase account\nOpenAI API key\nAnthropic API key (optional, for Claude)\nStep 1: Clone and Install Dependencies\nStep 2: Get API Keys (5 minutes)\nSupabase Setup:\n1. Go to supabase.com and create a new project\n2. Wait for project to be ready ( 2 minutes)\n3. Go to Settings → API and copy:\nProject URL (e.g.,\nAnon public key (starts with eyJ... )\nService role secret key (starts wit"
+    },
+    {
+      "name": "pen9un/art-prompt-system",
+      "url": "https://github.com/pen9un/art-prompt-system",
+      "summary": "AI绘画提示词生成器，AI绘画咒语生成，中文提示词工具，AI绘画助手，设计师AI工具，提示词优化器，AI作画提示词，智能提示词生成，提示词模板库，AI绘画教程，设计师工具，创作助手，提示词转换，AI艺术创作，新媒体配图工具，电商主图生成，商业设计工具，插画生成器，概念设计工具，人物肖像生成，AI Prompt Generator，Midjourney Helper，Stable Diffusion Tool，AI Art Assistant，Prompt Engineering，Design AI Tool，Art Prompt System，AI Drawing Guide，Prompt Template，Creative AI Assistant🔮🤖🚀",
+      "stars": 82,
+      "language": "unknown",
+      "topics": [],
+      "readme_excerpt": "欢迎使用&nbsp;&nbsp;画境师 👋\nAI绘画提示词生成器，中文提示词工具，AI绘画咒语生成，AI作画提示词助手，设计师AI工具，提示词优化器，Midjourney中文提示词，AI绘画教程，智能提示词生成，提示词模板库，AI艺术创作助手，设计师绘画工具，AI作画神器，提示词转换工具，新媒体配图工具，电商主图生成器，商业设计AI助手，插画生成工具，概念设计辅助，人物肖像生成器，AI场景设计，室内设计AI工具，产品渲染助手，游戏原画生成，漫画风格生成器，角色设计工具，写实风格AI画图，风景图生成器，表情包制作工具，头像设计助手，美食摄影生成，建筑设计辅助，海报设计工具，Logo效果图生成，UI设计助手，AI Prompt Generator，Midjourney Helper，Stable Diffusion Assistant，AI Art Creator，Prompt Engineering Tool，Design AI Assistant，Art Prompt System，AI Drawing Guide，Professional Prompt Tool，Creative AI Assistant，Character Design AI，Scene Generator，Digital Art Assistant，Product Visualization AI，Commercial Design Tool🔮🤖🚀\n🏠 Homepage\n画境师（Art Prompt System）是一个专业的AI绘画提示词生成与优化工具，专注于解决设计师和创作者在AI绘画过程中遇到的各种问题。它就像是一位经验丰富的AI绘画导师，帮助你准确表达创作意图，提升作品质量。在AI绘画的世界里，优质的提示词就像是画笔，而画境师则是为你调制颜料的助手。\n🚀 使用说明\n微信交流群 （进群获取系统地址，系统使用完全免费，进群可体验高智能机器人，一键AI绘画。如二维码失效请点 Star 耐心等候或提 Issues ，会在第一时间更新二维码。进群后先看群公告和机器人使用指令，如有需要加群管理员，需备注 画境师 并说明加好友原因）：\n绘画示例\n可爱萌宠\n提示词： 宠物照片, 可爱比熊小狗宠物, 在花园庭院场景, 玩耍嬉戏的动作, 可爱呆萌的表情, 温暖阳光的光线, 清新自然的风格, 正面特写的角度, 营造温馨可爱的氛围, 宠物图片效果图, 萌趣可爱, (8k超高清:1.3), (最佳品质:1.4), (完美细节:1.3), (精致渲染:1.2)\n餐饮美食\n提示词： 食材特写摄影, 专业美食摄影, 大虾, 新鲜活虾晶莹剔透, 碎冰水滴晶莹, 45度侧打质感光, 微距特写构图, 突出食材的新鲜质感, 新鲜质感展现, 食材本味呈现, 视觉诱惑营造, (8k超高清:1.3), (完美品质:1.4)"
+    },
+    {
+      "name": "cortex-works/cortex-db",
+      "url": "https://github.com/cortex-works/cortex-db",
+      "summary": "The local-first relational and vector database engine for Cortex-Works. Built with SQLite and LanceDB, it brings Agile methodologies and Scrum ticket management directly to autonomous multi-agent teams.",
+      "stars": 110,
+      "language": "Shell",
+      "topics": [],
+      "readme_excerpt": "CortexDB\nThe New Brain: Local-first Database Engine for CortexSync Ecosystem\n[!WARNING]\n🚧 Alpha Version (Under Active Development)\nThis project is currently in early alpha stage and is undergoing heavy development. Features, APIs, and CLI commands are subject to breaking changes without notice.\nCurrent Testing Environment (As of 25 Feb 2026):\nTesting is exclusively performed on a developer machine running macOS Sequoia 15.7.4 with the latest versions of compatible IDEs (Cursor/VS Code/Windsurf).\nIf you are cloning this repository to run on Windows, Linux, or older IDE versions, you may encounter instability or broken features. Cross-platform testing will be expanded in future releases.\n🌟 Overview\nCortexDB is the dedicated database engine for the Cortex-Works ecosystem, managing Scrum logic (Epics, Tickets, Backlog) and Agent Memory. Designed specifically to transition away from flat JSONL ledgers to relational and vector storage, allowing for scalable, enterprise-grade AI agent tracking.\n🏛️ The \"Data Triad\" Architecture\nCortexDB plays a central role in the Data Triad Architecture:\n1. CortexSync: The Pulsar / Event Router (Watchers and notification endpoints).\n2. CortexDB (This Repo"
+    },
+    {
+      "name": "shanselman/AsteroidsGame",
+      "url": "https://github.com/shanselman/AsteroidsGame",
+      "summary": "Asteroids Game generated by Scott and Mark Learn to Code, commited directly as written, just after BUILD 2023 keynote. Many many thanks to Yanan Cai for her help and prompt engineering.",
+      "stars": 82,
+      "language": "C#",
+      "topics": [],
+      "readme_excerpt": "Mark and Scott Learn to Code - the BUILD 2023 \"Locknote\" featuring GitHub Copilot Chat and Visual Studio\nThis is the Asteroids Game generated by Scott and Mark Learn to Code, commited directly as written, just after BUILD 2023 keynote. Many many thanks to Yanan Cai for her help and prompt engineering.\nIf you want to try to start where we started and follow along, generating code with GitHub Copilot, check out the \"startpoint\" branch - that's where we started!\nWatch the talk where this project was created live with GitHub Copilot at\nProject Structure\nAsteroidsGame solition is a .Net Web App which implements the multi-player game backend in C# and front end canvas in Javascript using SignalR technology.\nAll game backend is under AsteroidsGame project, including:\nSignalR Hub\nCore game logic\nFraming queue and service\nAsteroid, bullet, spaceship/player classes.\nAll game Javascript and other rendering resources are under wwwroot folder.\nReferences for the session\nChatGPT Prompt Engineering for Developers\nSparks of Artificial General Intelligence: Early experiments with GPT-4\nAttention Is All You Need\nChain-of-Thought Prompting Elicits Reasoning in Large Language Models\nLanguage Models ar"
+    }
+  ]
+}

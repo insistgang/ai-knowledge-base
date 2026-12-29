@@ -1,0 +1,217 @@
+{
+  "source": "github",
+  "collected_at": "2026-10-25T00:00:00Z",
+  "items": [
+    {
+      "name": "attilaszasz/sdd-pilot",
+      "url": "https://github.com/attilaszasz/sdd-pilot",
+      "summary": "Replace chaotic AI code generation with a disciplined, spec-driven workflow. SDD Pilot enforces structured development phases and quality gates, leveraging AI agents to conduct online research for best practices and plan your architecture before a single line of code is written.",
+      "stars": 101,
+      "language": "JavaScript",
+      "topics": [
+        "antigravity",
+        "claude-code",
+        "codex",
+        "copilot-coding-agent",
+        "developer-tools",
+        "gemini-cli-extension",
+        "github-copilot",
+        "opencode",
+        "spec-driven",
+        "spec-driven-development",
+        "spec-kit",
+        "vscode",
+        "windsurf"
+      ],
+      "readme_excerpt": "SDD Pilot\nEnhance your AI coding tool with a structured, spec-driven delivery workflow.\nWhat is SDD Pilot?\nMost AI coding tools jump straight to code. SDD Pilot adds a spec-driven development layer on top — so you specify what to build before how to build it.\nPhase-by-phase process — each feature moves through Specify → Plan → Tasks → Implement → QC\nQuality gates — you cannot skip ahead; each phase requires the previous phase's artifacts\nStructured artifacts — specs, plans, tasks, and QC reports live under specs/ /\nSpecialized agents — a dedicated role (Product Manager, Architect, Engineer, QC) handles each phase\nAutopilot mode — run the full pipeline unattended with a single command\nRuntime output: Workflow and sub-agent communication is compact by default. Milestone updates prefer done / issues / next , while safety warnings, destructive actions, and parser-sensitive artifacts stay explicit.\nCompatibility: Works with GitHub Copilot , Antigravity , Windsurf , OpenCode , Claude Code , and OpenAI Codex .\nCodex behavior: Codex wrappers explicitly stop for user answers at interactive decision points instead of inferring the recommended option. /sddp-autopilot remains the explicit unat"
+    },
+    {
+      "name": "awakesecurity/spectacle",
+      "url": "https://github.com/awakesecurity/spectacle",
+      "summary": "Embedded specification language & model checker in Haskell",
+      "stars": 181,
+      "language": "Haskell",
+      "topics": [],
+      "readme_excerpt": "spectacle\nLanguage.Spectacle defines an embedded language for writing formal specifications of software in the temporal logic of actions. Specifications written in spectacle can be model-checked and shown to either be correct with respect to temporal properties or refuted by a counterexample. Examples of specifications written in spectacle are provided under test/integration ."
+    },
+    {
+      "name": "zilliztech/deep-searcher",
+      "url": "https://github.com/zilliztech/deep-searcher",
+      "summary": "Open Source Deep Research Alternative to Reason and Search on Private Data. Written in Python.",
+      "stars": 8428,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "agentic-rag",
+        "claude",
+        "deep-research",
+        "deepseek",
+        "deepseek-r1",
+        "grok",
+        "grok3",
+        "llama4",
+        "llm",
+        "milvus",
+        "openai",
+        "qwen3",
+        "rag",
+        "reasoning-models",
+        "vector-database",
+        "zilliz"
+      ],
+      "readme_excerpt": "DeepSearcher combines cutting-edge LLMs (OpenAI o3, Qwen3, DeepSeek, Grok 4, Claude 4 Sonnet, Llama 4, QwQ, etc.) and Vector Databases (Milvus, Zilliz Cloud etc.) to perform search, evaluation, and reasoning based on private data, providing highly accurate answer and comprehensive report. This project is suitable for enterprise knowledge management, intelligent Q&A systems, and information retrieval scenarios.\n🚀 Features\nPrivate Data Search : Maximizes the utilization of enterprise internal data while ensuring data security. When necessary, it can integrate online content for more accurate answers.\nVector Database Management : Supports Milvus and other vector databases, allowing data partitioning for efficient retrieval.\nFlexible Embedding Options : Compatible with multiple embedding models for optimal selection.\nMultiple LLM Support : Supports DeepSeek, OpenAI, and other large models for intelligent Q&A and content generation.\nDocument Loader : Supports local file loading, with web crawling capabilities under development.\n🎉 Demo\n📖 Quick Start\nInstallation\nInstall DeepSearcher using one of the following methods:\nOption 1: Using pip\nCreate and activate a virtual environment(Python 3"
+    },
+    {
+      "name": "josephleblanc/ploke",
+      "url": "https://github.com/josephleblanc/ploke",
+      "summary": "A Terminal User Interface for AI collaboration on code, using a Retrieval-Augmented Generation (RAG) pipeline designed specifically for Rust code generation and refactoring.",
+      "stars": 96,
+      "language": "Rust",
+      "topics": [
+        "ai",
+        "rag",
+        "rag-chatbot",
+        "rust",
+        "terminal-based"
+      ],
+      "readme_excerpt": "Ploke - LLM Coding for Rust\nPloke is a Rust-focused terminal-based application for developer-LLM collaboration. It natively parses your rust codebase into a vector-graph database and provides tools for efficient LLM search/edit functionality such as semantic search/edits, and Rust-focused tooling like a native \"cargo test\" tool that parses and filters test output for LLMs. Ploke focuses on providing vim-like bindings (Insert vs. Normal modes), extensive configuration through interactive overlays (model picker covers all available OpenRouter models, tool verbosity, embedding picker), and a design that invites discovery of code analysis and LLM functionality (semantic + bm25 search overlay mirrors LLM-facing code search tool).\nIf you want your coding LLMs to have deep comprehension of your Rust code base, you are in the right place.\nGetting Started ·\nFeatures ·\nDocs (mdBook) ·\nTroubleshoot ·\n🚧 WARNING: Early Alpha 🚧\nUnder development, will likely not crash/panic if it tries to parse a crate with an\nerror, or in certain known limitations or\nunknown bugs. Please open an issue if you discovery one, it will jump to the\ntop of our todo list.\nInstall\nSimple + Easy\nFrom Source (This ain't m"
+    },
+    {
+      "name": "MaySudo/Misceo",
+      "url": "https://github.com/MaySudo/Misceo",
+      "summary": "Local Anthropic-compatible AI gateway with cheap-first routing, quality gates, safe model handoffs, and an embedded cost dashboard.",
+      "stars": 176,
+      "language": "unknown",
+      "topics": [
+        "ai-agents",
+        "ai-gateway",
+        "anthropic-api",
+        "claude-code",
+        "cost-optimization",
+        "llm-router",
+        "local-first",
+        "model-routing",
+        "multi-model"
+      ],
+      "readme_excerpt": "Misceo\nEnglish · 简体中文\n[!IMPORTANT]\nThis is the official public documentation, issue tracker, and release home\nfor Misceo. The product is distributed as prebuilt binaries through npm.\nSource code is not included in this repository.\nCut AI-agent costs without breaking conversations or tool loops.\nMisceo is a local Anthropic-compatible gateway. It routes eligible requests\nthrough a lower-cost model, checks the completed candidate, and escalates to a\nstronger model when policy requires it.\nUnlike a request-only router, Misceo also protects agent state: session\ncontinuity, cross-model transcript compatibility, and ownership of active tool\nloops.\nWhy Misceo\nStrong-only routing is simple but pays strong-model cost for every request.\nCheap-only routing lowers spend but cannot recover when the answer is empty,\nmalformed, or inadequate.\nA static router decides before generation. Misceo can also inspect the first\ncompleted candidate before choosing which answer the client receives.\nStrategy Decision point Trade-off\nStrong-only Before generation Consistent quality posture; strong-model cost on every request.\nCheap-only Before generation Lowest routing overhead; no automatic recovery.\nStatic ro"
+    },
+    {
+      "name": "osaurus-ai/osaurus",
+      "url": "https://github.com/osaurus-ai/osaurus",
+      "summary": "Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.",
+      "stars": 8355,
+      "language": "Swift",
+      "topics": [
+        "anthropic",
+        "apple-foundation-models",
+        "apple-intelligence",
+        "apple-neural-engine",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "mlx",
+        "openai",
+        "swift"
+      ],
+      "readme_excerpt": "Osaurus\nOwn your AI.\nAgents, memory, tools, and identity that live on your Mac. Built purely in Swift. Fully offline. Open source.\n·\n·\n<a href=\" ·\n<a href=\" ·\n<a href=\" ·\n<a href=\" ·\nWhy Osaurus\nModels are getting cheaper, better, and more interchangeable every month. The model you use today will not be the one you use next year.\nWhat doesn't get replaced is everything around the model: what your assistant knows about you, the tools it can use, the work it has learned to do, and the identity it acts under. That layer is what makes AI useful to you personally, and it compounds over time. Most AI products keep it on their servers, tied to their model.\nOsaurus keeps it on your Mac. Your agents, memory, tools, and keys live locally, work fully offline with local models, and stay intact when you switch to a different local or cloud model. Nothing leaves your Mac unless you choose a cloud model or turn on a feature that connects out. Native Swift on Apple Silicon, no Electron, MIT licensed.\nWhat it does\nYou talk to one assistant, the Orchestrator . Ask in your own words and it decides how to handle the request:\nAnswers questions directly, from what it knows or what's already in the chat."
+    },
+    {
+      "name": "existential-birds/beagle",
+      "url": "https://github.com/existential-birds/beagle",
+      "summary": "framework-aware skills for code review, documentation, test-plan generation, AI-writing detection, architectural analysis, and git workflows — for Python, Go, Rust, Elixir, React, Remix, and iOS/Swift. Works with Claude Code, Codex, and any agent that supports Agent Skills.",
+      "stars": 93,
+      "language": "Shell",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-coding-assistant",
+        "anthropic",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-code-skills",
+        "code-review",
+        "coding-agent",
+        "developer-tools",
+        "documentation",
+        "elixir",
+        "golang",
+        "llm",
+        "python",
+        "react",
+        "rust",
+        "swift",
+        "testing",
+        "typescript"
+      ],
+      "readme_excerpt": "beagle\nImage: NASA, Public Domain. Source\nBeagle is a curated Agent Skills repository with 86 framework-aware code review, planning, documentation, testing, and architectural analysis skills for any compatible coding agent. Skills cover Python, Go, Rust, Elixir, React/TypeScript, and iOS/Swift.\nInstall for any compatible agent with npx skills add existential-birds/beagle . Once installed, your agent loads the right skill automatically, or you can invoke one by name (for example review-python ).\nInstallation\nPrerequisites:\nA coding agent that supports Agent Skills\nagent-browser for the run-test-plan skill (optional)\nInstall with the skills CLI:\nSkills are stored in flat skills/ /SKILL.md directories so repository paths match the installed .agents/skills/ / layout.\nDomains\nAll 86 skills are organized into 10 domains in the full catalog:\nDomain Count Coverage\nCore Review, PR Feedback & Skill Tooling 16 Plan/structure/evals review, verification protocol, PR feedback triage, refactoring surveys & Fowler catalog, architectural hardening, LLM-artifact cleanup, skill authoring & review\nAnalysis, Strategy & Planning 12 PRFAQ filter, brainstorming specs, gap resolution, TDD planning, ADRs, 1"
+    },
+    {
+      "name": "cybergis/rs-embed",
+      "url": "https://github.com/cybergis/rs-embed",
+      "summary": "One line code to get any remote sensing foundation model embeddings for any place and any time",
+      "stars": 172,
+      "language": "Python",
+      "topics": [
+        "earth-observation",
+        "embeddings",
+        "geospatial",
+        "geospatial-foundation-model",
+        "remote-sensing",
+        "remote-sensing-foundation-model",
+        "representation-learning"
+      ],
+      "readme_excerpt": "One line code to get Any Remote Sensing Foundation Model (RSFM) embeddings for Any Place and Any Time\nDocs · StartNow · Releases · Changelog · UseCase · Paper\n🔥 News\nv0.4.0 (Nov 2026): Google Earth Engine downloads are 3–10× faster , with identical pixels. Upgrade with pip install -U rs-embed .\nv0.3.0 (Sep 2026): Bring your own data : embed your own arrays or GeoTIFFs with get embedding from data , no GEE account needed. Guide\nGet Start on I-GUIDE Today!\nTL;DR\nInstall\nFor local development:\nIf this is your first time using Google Earth Engine, authenticate once:\nQuick Example\nTip: Default settings are designed as a trade-off between compute cost and embedding quality. If you have sufficient compute resources, check Choosing Settings and individual model pages to get the best results.\nSee the visualization helper and end-to-end notebook in the repository:\nexamples/plot utils.py\nexamples/playground.ipynb\nBring Your Own Data\n🆕 New: you can now compute embeddings from imagery you already have (your own patches, GeoTIFFs, training cubes), with no Google Earth Engine fetch and no provider auth.\nRegister the pixels once as UserData (raw provider values plus collection, band names, and opt"
+    },
+    {
+      "name": "steel-dev/steel-browser",
+      "url": "https://github.com/steel-dev/steel-browser",
+      "summary": "🔥 Open Source Browser API for AI Agents & Apps. Steel Browser is a batteries-included browser sandbox that lets you automate the web without worrying about infrastructure.",
+      "stars": 8158,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "ai-tools",
+        "browser-automation",
+        "browser-use",
+        "computer-use",
+        "headless-browser",
+        "llm",
+        "mcp",
+        "playwright",
+        "puppeteer"
+      ],
+      "readme_excerpt": "<a href=\"\nSteel\nThe open-source browser API for AI agents & apps.\nThe best way to build live web agents and browser automation tools.\nGet Started\n·\nDocumentation\n·\nWebsite\n·\nCookbook\n✨ Highlights\nSteel.dev is an open-source browser API that makes it easy to build AI apps and agents that interact with the web. Instead of building automation infrastructure from scratch, you can focus on your AI application while Steel handles the complexity.\nUnder the hood, it manages sessions, pages, and browser processes, allowing you to perform complex browsing tasks programmatically without any of the headaches:\nFull Browser Control : Uses Puppeteer and CDP for complete control over Chrome instances -- allowing you to connect using Puppeteer, Playwright, or Selenium.\nSession Management : Maintains browser state, cookies, and local storage across requests\nProxy Support : Built-in proxy chain management for IP rotation\nExtension Support : Load custom Chrome extensions for enhanced functionality\nDebugging Tools : Built-in request logging, plus a UI to watch sessions live and replay them\nAnti-Detection : Includes stealth plugins and fingerprint management\nResource Management : Automatic cleanup and b"
+    },
+    {
+      "name": "imagine-art/cli",
+      "url": "https://github.com/imagine-art/cli",
+      "summary": "Official ImagineArt CLI: AI image, video and music generation from your terminal, plus one-command MCP setup for Claude Code, Cursor and Codex.",
+      "stars": 92,
+      "language": "Shell",
+      "topics": [
+        "ai",
+        "ai-art",
+        "ai-image-generator",
+        "ai-video-generator",
+        "claude-code",
+        "cli",
+        "codex",
+        "cursor",
+        "generative-ai",
+        "higgsfield-alternative",
+        "image-generation",
+        "imagine-art",
+        "imagineart",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "text-to-image",
+        "text-to-music",
+        "text-to-video",
+        "video-generation"
+      ],
+      "readme_excerpt": "ImagineArt CLI: AI image, video and music generation from your terminal\nGenerate images in Claude Code: run npx imagineart install claude-code , type /mcp in Claude Code and sign in to ImagineArt, then ask Claude for an image.\nContents\nWhat is ImagineArt CLI?\nInstall\nQuickstart (60 seconds)\nExamples\nModels\nConnect your AI apps\nCommands\nUse it from an agent\nEnvironment variables\nUpdating\nUninstall\nTroubleshooting\nSame prompt, 4 models\nUse it in your app\nRelated projects\nLicense\nWhat is ImagineArt CLI?\nImagineArt CLI is the command-line tool for ImagineArt. It does two jobs. It renders images, videos and music straight from your terminal, and it adds the ImagineArt MCP server ( to the AI apps on your machine so Claude, Cursor, Codex and others can generate for you. Sign in once with your ImagineArt account; there are no keys to copy.\nInstall\nThe CLI is published on npm as @imagineartofficial/mcp . It requires Node 20 or newer ( node -v ).\nnpm (macOS, Linux, Windows)\nThis installs three names for the same command: imagine , imagineart and imagine-mcp .\nmacOS / Linux: Homebrew\nInstalls the same three commands from the ImagineArt Homebrew tap and pulls in Node if you don't have it. The"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "github-20261005-snap-stanford-stark",
+  "title": "snap-stanford/stark: STaRK 是 NeurIPS 2024 D&B 收录的基准，用于评测 LLM 在文本与关系型知识库上的检索能力，提供半",
+  "source": "github-trending",
+  "source_url": "https://github.com/snap-stanford/stark",
+  "collected_at": "2026-10-05T00:00:00Z",
+  "summary": "STaRK 是 NeurIPS 2024 D&B 收录的基准，用于评测 LLM 在文本与关系型知识库上的检索能力，提供半结构化数据、人工查询集与 pip 包。",
+  "analysis": {
+    "tech_highlights": [
+      "面向文本+关系型知识库的半结构化检索基准，填补 LLM 检索评测空白",
+      "提供多个人工生成的高质量查询数据集，并托管于 Hugging Face",
+      "内置 BM25、ColBERTv2、GritLM 等多种检索基线，附官方排行榜",
+      "以 stark-qa pip 包形式分发数据，降低复现门槛"
+    ],
+    "relevance_score": 7,
+    "reason": "为 RAG/知识库检索研究提供标准化评测与基线，对开发者和研究者有直接帮助；但属基准数据集类项目，不改变技术格局。",
+    "risks": []
+  },
+  "tags": [
+    "benchmark",
+    "retrieval",
+    "knowledge-base",
+    "llm",
+    "rag",
+    "graph"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

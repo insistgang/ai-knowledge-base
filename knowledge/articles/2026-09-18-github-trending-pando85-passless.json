@@ -1,0 +1,33 @@
+{
+  "id": "github-20260918-pando85-passless",
+  "title": "pando85/passless: Passless 是 Rust 编写的 Linux 软件密钥工具，让浏览器把本机当作 USB 安全密钥使用 passke",
+  "source": "github-trending",
+  "source_url": "https://github.com/pando85/passless",
+  "collected_at": "2026-09-18T00:00:00Z",
+  "summary": "Passless 是 Rust 编写的 Linux 软件密钥工具，让浏览器把本机当作 USB 安全密钥使用 passkey，并通过 MCP 让 AI 代理按站点授权登录，密钥存于本地密码库或 TPM。",
+  "analysis": {
+    "tech_highlights": [
+      "无需硬件密钥，在 Linux 上以软件方式模拟 USB 安全密钥，支持 Firefox、Chromium 等浏览器",
+      "通过 MCP 让 AI 代理代为登录，按站点设置允许、询问或拒绝，代理不接触密钥",
+      "密钥保存在自有密码库、TPM 或加密文件中，无账号体系，支持加密备份与多设备同步",
+      "同时支持 SSH 密钥，并提供 passless client 管理软件密钥与硬件密钥"
+    ],
+    "relevance_score": 7,
+    "reason": "项目将 passkey/WebAuthn 与 MCP 代理授权结合，对 Linux 开发者和 AI 代理安全研究有直接参考价值；但代理功能被作者标注为实验性、未验证生产可用，且软件密钥隔离性弱于硬件密钥，因此未达更高分。",
+    "risks": []
+  },
+  "tags": [
+    "passkeys",
+    "webauthn",
+    "mcp",
+    "ai-agents",
+    "linux",
+    "rust",
+    "security"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

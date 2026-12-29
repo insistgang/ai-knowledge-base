@@ -1,0 +1,210 @@
+{
+  "source": "github",
+  "collected_at": "2026-10-22T00:00:00Z",
+  "items": [
+    {
+      "name": "Battam1111/omniseek",
+      "url": "https://github.com/Battam1111/omniseek",
+      "summary": "Give your AI agent the parts of the internet web search doesn't reach. An add-on for Claude Code, Cursor, and Codex: podcasts and videos, Bilibili, V2EX, Zhihu, Reddit, Hacker News, and research papers. Runs on your computer; logged-in sites use your own login, off by default.",
+      "stars": 107,
+      "language": "Python",
+      "topics": [
+        "academic-search",
+        "ai-agents",
+        "ai-search",
+        "arxiv",
+        "bilibili",
+        "citation-network",
+        "claude-code",
+        "cross-lingual",
+        "deep-research",
+        "llm-tools",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "podcast-transcription",
+        "reddit",
+        "research-assistant",
+        "self-hosted",
+        "xiaohongshu",
+        "youtube-transcript",
+        "zhihu"
+      ],
+      "readme_excerpt": "Give your AI agent the parts of the internet web search doesn't reach.\nOmniSeek is an add-on for AI assistants and agents like Claude Code, Cursor, and Codex that lets them search where web search stops.\nAsk in English, get what people actually said on Bilibili and on Chinese forums such as Tieba, with links to the original posts.\nGet the papers a research field is built on, and the recent ones building on them, in one answer.\nHave your agent watch a topic and tell you only what is new since last time.\nThe first line installs it (no uv yet? One line gets it). The second connects Claude Code, Codex and Cursor, whichever of them you have, and reads a web page through the new connection to prove that it works. Then restart the app and ask it, for example:\nWhat are people on Chinese forums saying about the Steam Deck? Link the posts.\nFind a YouTube tutorial on color grading in DaVinci Resolve and write down its steps from what is said in it.\nWatch Hacker News for posts about local LLMs. When I ask again, tell me only what is new.\nRuns on your own computer, on Windows, macOS and Linux. It plugs in through MCP, the standard way AI apps add tools; any other app that takes MCP servers work"
+    },
+    {
+      "name": "Hedlen/Awesome-Multimodal-Intelligence",
+      "url": "https://github.com/Hedlen/Awesome-Multimodal-Intelligence",
+      "summary": "专注于 VLM、VLA、世界模型及通用具身智能等方向，收录前沿论文、开源代码与数据集，追踪从感知到决策的下一代智能体技术。  A curated collection for multimodal intelligence research, covering VLMs, VLAs, World Models, and embodied AI — tracking next-generation agent technologies from perception to decision-making, with a focus on papers, code, and datasets.",
+      "stars": 138,
+      "language": "unknown",
+      "topics": [],
+      "readme_excerpt": "Awesome Multimodal Intelligence\n专注于 VLM、VLA、世界模型及通用具身智能等方向，收录前沿论文、开源代码与数据集，追踪从感知到决策的下一代智能体技术。\nA curated collection for multimodal intelligence research, covering VLMs, VLAs, World Models, and embodied AI — tracking next-generation agent technologies from perception to decision-making, with a focus on papers, code, and datasets.\n如果本仓库对你有帮助，欢迎 Star ⭐ 或分享 ⬆️，感谢支持！\nIf you find this repository helpful, please consider Stars ⭐ or Sharing ⬆️. Thanks.\n📌 News\n2026.4 : 全面更新 VLM（新增 SigLIP/SigLIP2、Qwen2.5-VL、Qwen3-VL、InternVL3、Molmo、Emu3 等），新增世界模型与具身 AI 专题，补全训练数据集与评估 Benchmark。\n2026.4 : Major update — added SigLIP/SigLIP2, Qwen2.5-VL, Qwen3-VL, InternVL3, Molmo, Emu3 to VLMs; launched World Models and Embodied AI collections with full datasets and benchmarks.\n📂 Collection Index\nTopic Description Link\n🖼️ Vision Language Models (VLMs) 视觉语言模型：感知、理解与多模态推理 / Perception, understanding, and multimodal reasoning 📄 View\n🤖 Vision Language Action Models (VLAs) 视觉语言动作模型：从感知到物理决策 / From perception to physical decision-making 📄 View\n🌍 World Models 世界模型：环境建模与预测性规划 / Environment modeling and predictive planning 📄 View\n🧠 Embodied AI 通用具身智能：感知、规划与执行的统一 / Unified perception, planning, and execution 📄 View\n🗺️ Res"
+    },
+    {
+      "name": "fkiene/llmtrim",
+      "url": "https://github.com/fkiene/llmtrim",
+      "summary": "Local proxy that compresses your LLM API requests so you pay less, with no change to the answers. Trims wasted tokens from prompts, history, tool output, and code before they're sent: -31% input / -74% output, measured live. Any provider, no extra model calls. Also an MCP server and embeddable library (Rust, Python, Ruby, Kotlin, Swift, JS/TS).",
+      "stars": 283,
+      "language": "Rust",
+      "topics": [
+        "agentic-coding",
+        "ai",
+        "anthropic",
+        "claude-code",
+        "cost-reduction",
+        "developer-tools",
+        "llm",
+        "llmops",
+        "mcp",
+        "mitm-proxy",
+        "openai",
+        "prompt",
+        "prompt-compression",
+        "prompt-engineering",
+        "proxy",
+        "rust",
+        "token-optimization"
+      ],
+      "readme_excerpt": "llmtrim\nLocal proxy that compresses LLM API traffic so you pay less. Same answers, smaller bill.\n−31% input · −74% output · −66% round-trip cost\n· 112 live A/B cases · 5&nbsp;ms/call · no model to load\nUsing Claude Code ? One install also gets you /sub\nto serve it through CLIProxyAPI.\nProxy · CLI · MCP · library (Python · Ruby · Swift · Kotlin · JS/WASM)\nWhat it does &bull;\nInstall &bull;\nDay to day &bull;\nIn action &bull;\nWorks with &bull;\nClaude Code &bull;\nNumbers &bull;\nConfig &bull;\nCLI &amp; library\nWhat it does\nYou run Claude Code, Codex, Cursor, or your own app. Every turn, the tool sends a large request: system prompt, tools, history, raw command output. You pay for every token of that, including the parts that do not help the model.\nA 200-line build log with two errors. Tool schemas resent on every call. JSON with hundreds of near-identical rows. That bulk is still billed.\nllmtrim sits on your machine as a local proxy, trims the waste, and forwards a smaller request. The reply is unchanged. You keep the same tools and answers; you spend less.\nCompression cannot raise your bill or break a request; worst case is zero savings. Everything runs locally, nothing is sent to us."
+    },
+    {
+      "name": "holaboss-ai/holaOS",
+      "url": "https://github.com/holaboss-ai/holaOS",
+      "summary": "Open-source agentic workspace enterprises can make their own. Connect the systems you already run — 100+ integrations, MCP, chat tools, apps, browser, local files — with shared memory. Any agent (Claude Code, Codex), any model, or BYOK. Set up in clicks, not months. Local-first: your data never leaves your machines.",
+      "stars": 11261,
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "agent-harness",
+        "agent-os",
+        "agentic",
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "artificial-intelligence",
+        "claude-code",
+        "codex",
+        "electron",
+        "holaboss",
+        "holaos",
+        "llm",
+        "mcp",
+        "memory",
+        "model-context-protocol",
+        "runtime",
+        "typescript",
+        "workspace"
+      ],
+      "readme_excerpt": "The Agentic Workspace Where Your Apps and Your Agent Sit Side by Side\nEvery company works differently. HolaOS is the workspace you shape to fit — connect the systems and chat tools you already run, add the skills and apps your team needs, run any model or agent. Set up in clicks, not months. Local-first, so none of it leaves your machines.\n<a href=\" ·\n<a href=\" ·\n·\nQuick Start\n⭐ If holaOS is useful, a star helps more builders find it.\n✨ Why HolaOS is different\nMost agent products hand you a finished product and hope it fits your work. HolaOS hands you the parts. Apps, chat tools, skills, integrations, models, agents, memory — you assemble the workspace around how your work actually runs, and change it whenever the work changes. Because everything runs locally, customizing it never means handing your work to someone else's cloud.\n🪟 HolaApps — apps and agent, side by side\nInstall apps from the in-workspace marketplace and they open as real, interactive surfaces right beside your agent. Watch it work inside the app, step in whenever you want, and the result lands in place — not a wall of chat text, but the actual app, driven by the agent, next to the agent.\nReal surfaces, not chat — e"
+    },
+    {
+      "name": "xa11y/xa11y",
+      "url": "https://github.com/xa11y/xa11y",
+      "summary": "Cross platform desktop accessibility library for driving native desktop apps on macOS, Windows, and Linux for end-to-end tests, computer-use agents, and assistive tools.",
+      "stars": 106,
+      "language": "Rust",
+      "topics": [
+        "accessibility",
+        "computer-use-agent",
+        "cross-platform",
+        "desktop-testing",
+        "pytest",
+        "uia"
+      ],
+      "readme_excerpt": "xa11y\nA Playwright-style library for driving native desktop apps on macOS, Windows, and Linux. Built for end-to-end tests, computer-use agents, and assistive tools.\nUse cases: end-to-end desktop testing, computer-use agents, MCP tools, assistive technology.\nDocumentation Rust API Python API JavaScript API\nQuick Example\nInstallation\nRust\nPython\nRequires Python 3.9+. Pre-built wheels available for Linux, macOS, and Windows.\nFor pytest suites, pytest-xa11y adds\nfixtures that launch the app under test, capability markers that skip what the\nmachine cannot do, and the accessibility tree on every failure:\nJavaScript\nRequires Node.js 18+. Pre-built native binaries available for Linux, macOS, and Windows.\nOn macOS , grant your terminal two permissions in System Settings > Privacy & Security :\n1. Accessibility , required for all accessibility API access. On macOS 27 and newer, grant it in Device Control and Data Access .\n2. Screen & System Audio Recording (macOS 26+), required to read window content. Without it, only menu bars are visible.\nRestart your terminal after changing permissions.\nOn Linux , AT-SPI2 must be running (the default on GNOME and most desktop environments). Nothing else to"
+    },
+    {
+      "name": "civai-technologies/cursor-agent",
+      "url": "https://github.com/civai-technologies/cursor-agent",
+      "summary": "Cursor Agent Tools - A Python-based AI agent that replicates Cursor's coding assistant capabilities, enabling function calling, code generation, and intelligent coding assistance with Claude, OpenAI, and locally hosted Ollama models.",
+      "stars": 135,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "ai",
+        "civai",
+        "coding",
+        "cursor",
+        "cursor-agent-tools",
+        "framework",
+        "python"
+      ],
+      "readme_excerpt": "Cursor Agent Tools\nA Python-based AI agent that replicates Cursor's coding assistant capabilities, enabling function calling, code generation, and intelligent coding assistance with Claude, OpenAI, and locally hosted Ollama models.\n🌟 Features\nThis AI Agent implementation provides a comprehensive set of capabilities:\nCore Abilities\nModel Flexibility : Works with Claude (Anthropic), OpenAI models, and locally hosted Ollama models\nCode Generation : Generate complete, functional code based on natural language descriptions\nCode Editing : Make precise edits to existing code files\nCode Analysis : Review and analyze code for bugs, improvements, and optimizations\nFunction Calling : Invoke registered tools and functions based on user requests\nConversational Context : Maintain a conversation history for coherent back-and-forth interactions\nProject-Aware Responses : Consider project context when answering questions\nPermission System : Secure permission handling for file operations and command execution\nLocal Model Support : Use open-source models hosted locally with Ollama\nTool Functions\nThe agent supports a comprehensive set of tools:\nFile Operations :\nread file : Read file contents with flex"
+    },
+    {
+      "name": "umple/umple",
+      "url": "https://github.com/umple/umple",
+      "summary": "Umple: Model-Oriented Programming - embed models in code and vice versa and generate complete systems. Save yourself lots of coding. Do it collaboratively online in UmpleOnline, in an IDE or on the command line.",
+      "stars": 278,
+      "language": "Java",
+      "topics": [
+        "class-diagram",
+        "code-generation",
+        "editor",
+        "low-code",
+        "modeling",
+        "state-machine",
+        "uml",
+        "umple"
+      ],
+      "readme_excerpt": "Umple Modelling Language\nBuild Status\nOS Linux Jenkins Windows Appveyor\nStatus\nDescription\nThis is the main project for various Umple subprojects and components.\nUmple is a model-oriented programming technology, allowing developers to embed modelling concepts (e.g. UML associations, state machines), patterns, generation templates, and other abstractions in traditional code, and vice versa. It generates high quality code for Java, C++ and PhP (Python in beta), as well as diagrams, metrics and many other artifacts. It can be embeded in the above languages as well as embed them.\nThe project homepage is located at\nThere are a large number of scientific papers about Umple listed at:\nCite the overall project as: Timothy C. Lethbridge, Andrew Forward, Omar Badreddin, Dusan Brestovansky, Miguel Garzon, Hamoud Aljamaan, Sultan Eid, Ahmed Husseini Orabi, Mahmoud Husseini Orabi, Vahdat Abdelzad, Opeyemi Adesina, Aliaa Alghamdi, Abdulaziz Algablan, Amid Zakariapour,\n\"Umple: Model-Driven Development for Open Source and Education\", Science of Computer Programming , 2021,\nCite latest software release as: University of Ottawa, Umple,\nReleases are created 1-4 times a year, but UmpleOnline always ha"
+    },
+    {
+      "name": "huggingface/chat-ui",
+      "url": "https://github.com/huggingface/chat-ui",
+      "summary": "The open source codebase powering HuggingChat",
+      "stars": 11099,
+      "language": "TypeScript",
+      "topics": [
+        "chatgpt",
+        "hacktoberfest",
+        "huggingface",
+        "llm",
+        "svelte",
+        "svelte-kit",
+        "sveltekit",
+        "tailwindcss",
+        "typescript"
+      ],
+      "readme_excerpt": "Chat UI\nA chat interface for LLMs. It is a SvelteKit app and it powers the HuggingChat app on hf.co/chat.\n0. Quickstart\n1. Database Options\n2. Launch\n3. Optional Docker Image\n4. Extra parameters\n5. ML Intern\n6. Building\n[!NOTE]\nChat UI only supports OpenAI-compatible APIs via OPENAI BASE URL and the /models endpoint. Provider-specific integrations (legacy MODELS env var, GGUF discovery, embeddings, web-search helpers, etc.) are removed, but any service that speaks the OpenAI protocol (llama.cpp server, Ollama, OpenRouter, etc.) will work by default.\n[!NOTE]\nThe old version is still available on the legacy branch\nQuickstart\nChat UI speaks to OpenAI-compatible APIs only. The fastest way to get running is with the Hugging Face Inference Providers router plus your personal Hugging Face access token.\nStep 1 – Create .env.local :\nOPENAI API KEY can come from any OpenAI-compatible endpoint you plan to call. Pick the combo that matches your setup and drop the values into .env.local :\nProvider Example OPENAI BASE URL Example key env\nHugging Face Inference Providers router OPENAI API KEY=hf xxx (or HF TOKEN legacy alias)\nllama.cpp server ( llama.cpp --server --api ) OPENAI API KEY=sk-local-d"
+    },
+    {
+      "name": "jeffrey-zang/opus",
+      "url": "https://github.com/jeffrey-zang/opus",
+      "summary": "On-device computer use agent that runs fully in the background 🪄",
+      "stars": 104,
+      "language": "TypeScript",
+      "topics": [
+        "agentic",
+        "computer-use",
+        "electron",
+        "macos",
+        "opus",
+        "react",
+        "tailwind"
+      ],
+      "readme_excerpt": "Opus\nOpus is an on-device computer-use app for MacOS that works fully in the background .\nCurrent computer use solutions are slow, expensive, or limited in some way. Opus takes a new approach by programmatically interacting with apps using AppleScript, the MacOS API, and a other tools. Additionally, Opus is able to work 100% in the background without restricting any sort of functionality from the user.\nHow it works\nAt its core, Opus is a set of LLM-friendly tools that can perform tasks. It can take context from:\nthe current UI elements\nthe current selected UI element\nany app's AppleScript dictionaries\nthe current screen (screenshot)\nthe user's installed apps\nprevious tool calls it has made\nOpus will then choose from the following actions:\nrunning an AppleScript\nclicking an element\nrunning a Bash script\nvisiting a URI\nkeypress\nmouse click\nto accomplish the user's task.\nGetting Started\nSetup\nClone the repo into a public GitHub repository (or fork\nGo to the project folder\nInstall packages with bun\nSet up your .env file\nDuplicate .env.template to .env\nInsert your OpenAI API key\nEtymology\nIn Latin, \"opus\" means:\n\"work\" (as in a task, labor, or artistic creation)\nIt can refer to a physic"
+    },
+    {
+      "name": "hassancs91/claude-image-generation",
+      "url": "https://github.com/hassancs91/claude-image-generation",
+      "summary": "Connect Claude to image generation with Agent Skills. Three levels: a zero-cost code-based design engine, a Three.js 3D renderer, and a real diffusion model on Cloudflare. Plus an AI Storybook pipeline that turns a plain-English story into an illustrated, narrated HTML book.",
+      "stars": 133,
+      "language": "HTML",
+      "topics": [
+        "agent-skills",
+        "ai-images",
+        "claude",
+        "claude-code",
+        "cloudflare-workers",
+        "diffusion-models",
+        "flux",
+        "image-generation",
+        "storybook",
+        "threejs"
+      ],
+      "readme_excerpt": "Claude × Image Generation\nConnect Claude to image generation with Claude Agent Skills — from zero-cost, code-only rendering up to a real diffusion model, then composed into a full app: an AI Storybook pipeline that turns a plain-English story into an illustrated, narrated, self-contained HTML book.\nOne prompt — “a minimalist logo for a coffee shop” — rendered three ways: Level 1 code-based design engine · Level 2 Three.js 3D scene · Level 3 diffusion model.\nThe through-line of every skill here is the same: Claude does the prompt engineering and orchestration , not just a raw API call. You describe what you want in plain language; Claude turns it into a strong prompt / scene / plan, runs the right tool, verifies the result, and hands you the file.\n📖 Read the guides\nThis repo is the companion code for a series of written tutorials on learnwithhasan.com that walk through how each piece was built:\nGuide Covers\nGenerate images in Claude Code with no AI model Levels 1 & 2 — the code-based design engine and the Three.js 3D renderer\nFree AI images with Claude Code + Cloudflare Level 3 — the Cloudflare Workers AI (Flux) diffusion model\nConsistent AI characters for visual stories The Storybo"
+    }
+  ]
+}

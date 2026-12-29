@@ -1,0 +1,36 @@
+{
+  "id": "github-20260921-adammpkins-llama-terminal-completion",
+  "title": "adammpkins/llama-terminal-completion: LlamaTerm 是一个 Go 编写的终端 AI 助手，兼容任意 OpenAI 风格 API，支持流式对话、命令生成、",
+  "source": "github-trending",
+  "source_url": "https://github.com/adammpkins/llama-terminal-completion",
+  "collected_at": "2026-09-21T00:00:00Z",
+  "summary": "LlamaTerm 是一个 Go 编写的终端 AI 助手，兼容任意 OpenAI 风格 API，支持流式对话、命令生成、Agent 工具调用与 MCP、RAG 检索及会话持久化。",
+  "analysis": {
+    "tech_highlights": [
+      "纯 Go 单二进制、无 CGO，启动快，跨平台部署简单",
+      "兼容 Ollama、LM Studio、OpenAI 等 OpenAI 风格 API，可本地或云端切换",
+      "支持 Agent 多步工具调用循环与 MCP 服务器接入",
+      "内置 RAG 索引（文件/目录/URL）并返回带引用上下文",
+      "终端体验完善：流式输出、角色预设、持久会话、@file/@url 内联上下文、Ctrl-G 补全",
+      "安全机制：命令确认、危险命令检测与审计日志"
+    ],
+    "relevance_score": 7,
+    "reason": "对终端开发者和本地 LLM 用户有直接帮助，功能覆盖 Agent、MCP、RAG 等主流能力且实现轻量；但属于工具类应用，技术格局影响有限，且部分能力（如 MCP、RAG）的实际成熟度需进一步验证。",
+    "risks": []
+  },
+  "tags": [
+    "llm",
+    "cli",
+    "go",
+    "agent",
+    "mcp",
+    "rag",
+    "openai-api",
+    "terminal"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

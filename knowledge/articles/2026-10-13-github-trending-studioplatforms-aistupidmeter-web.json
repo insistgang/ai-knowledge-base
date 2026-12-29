@@ -1,0 +1,33 @@
+{
+  "id": "github-20261013-studioplatforms-aistupidmeter-web",
+  "title": "StudioPlatforms/aistupidmeter-web: AI Stupid Level 的 Next.js 前端，展示持续运行的 LLM 基准排行榜、漂移检测、提供商状态与 S",
+  "source": "github-trending",
+  "source_url": "https://github.com/StudioPlatforms/aistupidmeter-web",
+  "collected_at": "2026-10-13T00:00:00Z",
+  "summary": "AI Stupid Level 的 Next.js 前端，展示持续运行的 LLM 基准排行榜、漂移检测、提供商状态与 Smart Router 仪表盘。",
+  "analysis": {
+    "tech_highlights": [
+      "按固定计划持续评测多家厂商模型（编码每4小时、推理与工具使用每日、每小时金丝雀探测）",
+      "编码任务通过运行项目自身测试（含隐藏测试）评分，并公布九项指标权重",
+      "每个分数附带基于重复运行的标准误，领先幅度在噪声内的模型并列排名",
+      "按套件对每日中位数运行 Page-Hinkley 变点检测（CUSUM 族）以发现模型漂移",
+      "包含 Smart Router 仪表盘与 OpenAI 兼容相关主题，方法论公开但测试任务私有"
+    ],
+    "relevance_score": 7,
+    "reason": "对 LLM 评测、模型漂移监测和路由选型有直接参考价值，方法论与误差处理较严谨；但仓库仅为 Web 前端源码，核心测试任务私有，无法直接复现基准。",
+    "risks": []
+  },
+  "tags": [
+    "llm-benchmark",
+    "llm-evaluation",
+    "drift-detection",
+    "nextjs",
+    "typescript",
+    "llm-router"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

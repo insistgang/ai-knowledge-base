@@ -90,6 +90,107 @@
         "developer-tools",
         "python"
       ]
+    },
+    {
+      "name": "PycKamil/skyfall",
+      "url": "https://github.com/PycKamil/skyfall",
+      "summary": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+      "stars": 3238,
+      "language": "Swift",
+      "topics": [
+        "ai",
+        "apple-silicon",
+        "computer-use",
+        "desktop-automation",
+        "litert-lm",
+        "neural",
+        "neuralengine",
+        "skydive-alternative",
+        "swift",
+        "voice-control"
+      ],
+      "readme_excerpt": "Skyfall\nA local-first computer-use agent for macOS.\nTell your Mac what to do. Skyfall reads the screen, plans locally, and shows you the next action.\nAlpha · Apple silicon · macOS 27 or later · downloads a 3.2 GB model during setup\nOr install with brew install --cask skyfall\nBuild it ·\nHow it works ·\nSee the app ·\nVoice ·\nAgents ·\nLocal models ·\nBenchmarks\n[!WARNING]\nSkyfall is alpha software. It runs on nightly builds of\nLiteRT-LM and its Apple Core AI\nsupport, not on a stable release. Expect bugs, wrong actions and breaking\nchanges. Skyfall clicks and types for real in the apps you allow, so choose\n\"Just Show Me\" for anything you can't afford to lose. The exact versions are pinned in\nconfig/runtime.lock .\nSkyfall lives in the menu bar. Choose a window or page, speak or type a\nrequest, then review the proposed action. Planning and screen understanding\nrun on the Apple Neural Engine through LiteRT-LM and Gemma 4 E2B; vision\ngrounding helps with controls the accessibility tree cannot expose. Speech\nuses Parakeet TDT with Silero VAD, or Apple's SpeechAnalyzer.\nPrivate by default Review before action Voice or text\nScreen frames, prompts, transcripts, and logs stay on this Mac. Asks be"
+    },
+    {
+      "name": "qodo-ai/qodo-cover",
+      "url": "https://github.com/qodo-ai/qodo-cover",
+      "summary": "Qodo-Cover: An AI-Powered Tool for Automated Test Generation and Code Coverage Enhancement! 💻🤖🧪🐞",
+      "stars": 5698,
+      "language": "Python",
+      "topics": [
+        "agents",
+        "ai",
+        "test-automation",
+        "testing"
+      ],
+      "readme_excerpt": "Qodo Cover aims to help efficiently increase code coverage, by automatically generating qualified tests to extend code coverage. Qodo Cover can run in your GitHub CI workflow or locally as a CLI tool.\n<a href=\"\nTable of Contents\nNews and Updates\nOverview\nInstallation and Usage\nContributing\nDocumentation\nRoadmap\nNews and Updates\n2025-06-15\n⚠️ This repository is no longer maintained. Please fork it if you wish to continue development or use it in your own projects.\n2024-12-04:\nNew mode - Run Qodo Cover Pro in your GitHub CI workflow. Currently in preview and available for free for a limited time for Python projects, leveraging your own LLM API key from your favorite LLM provider. It's a practical way to improve code quality and reliability. For more details, reach out to the Qodo team.\n2024-11-05:\nNew mode - scan an entire repo, auto identify the test files, auto collect context for each test file, and extend the test suite with new tests.\nSee more details here.\nQodo-Cover\nWelcome to Qodo-Cover. This focused project utilizes Generative AI to automate and enhance the generation of tests (currently mostly unit tests), aiming to streamline development workflows. Qodo-Cover can run via a"
+    },
+    {
+      "name": "MinishLab/model2vec",
+      "url": "https://github.com/MinishLab/model2vec",
+      "summary": "Fast State-of-the-Art Static Embeddings",
+      "stars": 2335,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "embeddings",
+        "machine-learning",
+        "model2vec",
+        "nlp",
+        "python",
+        "sentence-transformers",
+        "word-embeddings"
+      ],
+      "readme_excerpt": "<source media=\"(prefers-color-scheme: dark)\" srcset=\"\nFast State-of-the-Art Static Embeddings\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\nModel2Vec is a library for static models: dense embeddings, sparse retrieval and classifiers that look up a vector per token instead of running a transformer. They're up to 30,000 times faster than transformer-based embeddings on a CPU, and small enough to ship anywhere. Our dense models are the strongest static embedding models in the world, and our sparse models are drop-in replacements for BM25 that outperform it on most retrieval benchmarks. See our results or read our docs.\nQuickstart\nInstall the base package with:\nLoad one of our pre-trained models from the HuggingFace hub and make embeddings, which you can use for retrieval, classification, clustering or RAG:\nSparse retrieval\nSparse models can be stored in any inverted index, just like BM25, but need no corpus statistics. Install the sparse extra with:\nThen encode documents and queries, and score them with a dot product:\nYou can also build a sparse model from any dense static model with SparseStaticModel.from static model , see our sparse docs.\nTraining a classifier\nYou can fine-tune a pre-tra"
+    },
+    {
+      "name": "paperless-ngx/paperless-ngx",
+      "url": "https://github.com/paperless-ngx/paperless-ngx",
+      "summary": "A community-supported open-source document management system: scan, index and archive all your documents",
+      "stars": 50002,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "angular",
+        "archiving",
+        "django",
+        "dms",
+        "document-management",
+        "document-management-system",
+        "llm",
+        "machine-learning",
+        "ocr",
+        "optical-character-recognition",
+        "paperless",
+        "paperless-ai",
+        "paperless-ngx",
+        "pdf"
+      ],
+      "readme_excerpt": "Paperless-ngx\nPaperless-ngx is a document management system that transforms your physical documents into a searchable online archive so you can keep, well, less paper .\nPaperless-ngx is the official successor to the original Paperless & Paperless-ng projects and is designed to distribute the responsibility of advancing and supporting the project among a team of people. Consider joining us!\nThanks to the generous folks at Fyra Stack, a demo is available at demo.paperless-ngx.com using login demo / demo . Note: demo content is reset frequently and confidential information should not be uploaded.\nFeatures\nGetting started\nContributing\nCommunity Support\nTranslation\nFeature Requests\nBugs\nRelated Projects\nImportant Note\nDemo hosting provided by:\n<a href=\"\nFyra Stack\nFeatures\n<source media=\"(prefers-color-scheme: dark)\" srcset=\"\n<source media=\"(prefers-color-scheme: light)\" srcset=\"\nA full list of features and screenshots are available in the documentation.\nGetting started\nThe easiest way to deploy paperless is docker compose . The files in the /docker/compose directory are configured to pull the image from the GitHub container registry.\nIf you'd like to jump right in, you can configure a"
+    },
+    {
+      "name": "alfredfrancis/ai-chatbot-framework",
+      "url": "https://github.com/alfredfrancis/ai-chatbot-framework",
+      "summary": "A lean, self-hosted AI agent that everyone can use. Each person gets an assistant with its own private computer, their files, skills, app connections and scheduled jobs.",
+      "stars": 2192,
+      "language": "Python",
+      "topics": [
+        "ai-chatbot",
+        "ai-chatbot-framework",
+        "chatbot",
+        "conversational-ai",
+        "deepseek",
+        "hacktoberfest",
+        "harness",
+        "help-wanted",
+        "langchain",
+        "llm",
+        "nextjs",
+        "openai",
+        "python",
+        "tool-calling"
+      ],
+      "readme_excerpt": "AI Chatbot Framework\nA self-hosted AI agent for everyone on your team.\nEach person gets an assistant with its own private computer, files, skills, app connections and scheduled tasks.\nQuick start ·\nFeatures ·\nDeploy ·\nConfiguration ·\nArchitecture ·\nContributing\nVersion 2. AI Chatbot Framework used to be an intent/entity NLU chatbot builder. Version 2 rebuilds it\nas an agent. The old code is in the git history.\nWhy\nMost agent tools are built for developers. This one is built for people who just want work done: they type\nwhat they need, and the agent reads their files, runs code, uses their apps and remembers how they like\nthings. You run it on your own server, with the model of your choice, and every user's work stays in\ntheir own locked-down sandbox.\nFeatures\nAny model. Claude by default; OpenAI, Grok (xAI), Kado (Managed Free), Ollama,\nOpenRouter, vLLM, LiteLLM or any other LangChain chat provider. Users can\nbring their own key.\nDecision models. The agent asks Kado Decisions, OpenRouter's or TypeSafe's Jev, or Microsoft-Decision on\nAzure AI Foundry typed questions (yes/no, pick one, rate) and gets calibrated probabilities back: for sorting,\nrouting and triage it can measure.\nA pri"
     }
   ]
 }

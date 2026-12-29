@@ -1,0 +1,135 @@
+{
+  "source": "github",
+  "collected_at": "2026-09-13T00:00:00Z",
+  "items": [
+    {
+      "name": "RegiaYoung/SlideFormer",
+      "url": "https://github.com/RegiaYoung/SlideFormer",
+      "summary": "An Efficient Heterogeneous Co-Design for Fine-Tuning on a Single GPU (DAC ‘26)",
+      "stars": 124,
+      "language": "Python",
+      "topics": [
+        "cpu-offload",
+        "fine-tuning",
+        "heterogeneous-systems",
+        "llm",
+        "nvme-storage",
+        "pytorch"
+      ],
+      "readme_excerpt": "SlideFormer\nAn Efficient Heterogeneous Co-Design for Fine-Tuning on a Single GPU\nInstallation\nQuick Start\nBenchmarking\nSupported Models\nCitation\nSlideFormer is a PyTorch-based heterogeneous runtime for full-parameter\nfine-tuning on a single GPU. It co-designs layer-sliding execution,\nheterogeneous memory management, and asynchronous transfer/compute pipelines\nacross GPU memory, CPU RAM, and optional NVMe storage. Only a compact active\nlayer window is materialized on the GPU, while persistent training states are\nkept in CPU memory and cross-tier data movement is carefully scheduled\nthroughout execution.\nIn our evaluation, SlideFormer achieves\n1.40×–6.27× higher throughput than related offloading baselines, reduces\npeak GPU memory by up to 50% and peak CPU memory by up to 40% ,\nsupports up to 8× larger batch sizes , and enables full-parameter\nfine-tuning of 100B+ models on a single commodity GPU.\nIf this repository is useful to your work, please consider starring it.\nNews\n2026.09 — Multi-GPU extension : A multi-GPU version of SlideFormer is\nnow available in multi gpu/ . For our latest research on\nmulti-GPU LLM fine-tuning, see the SlideDP repository\nand arXiv paper.\n2026.06 : We rele"
+    },
+    {
+      "name": "disler/fixing-smartass-opus-5",
+      "url": "https://github.com/disler/fixing-smartass-opus-5",
+      "summary": "Lean how ONE system prompt turns Opus 5 from a 'load-bearing' smartass into a precise CRACKED senior engineering partner.",
+      "stars": 381,
+      "language": "Just",
+      "topics": [],
+      "readme_excerpt": "Fixing Opus 5: System Prompt Engineering\nOne system prompt turns Opus 5 from a verbose smartass into a precise senior engineering partner.\nFor mid to senior engineers running frontier coding agents (Claude Code, Pi, or any harness with an appendable system prompt).\n📺 Watch this video to get the full breakdown of this codebase: Fixing Opus 5 on YouTube\nOpus 5 is one of the smartest models ever shipped and one of the most exhausting to work with. It buries answers under six headers, burns more output tokens than any model before it, and stamps Anthropic's co-author credit on commits you paid for. This repo fixes that with a single file, sr opus 5 system prompt.md , appended to every session. The model is not broken. The communication channel is, and the system prompt is where you fix it.\nInstall\nAgentic Install\nThe /install command lives at .claude/commands/install.md . It verifies just , claude , herdr , jq , and pi , auto-installs what it can, and confirms the compare loop is ready.\nManual Install\nPrereqs: just , claude . For the side-by-side comparison: herdr and jq . For the Pi mirror recipes: pi .\nThat is the entire setup. The system prompt is plain markdown passed via --append-"
+    },
+    {
+      "name": "whiteh4cker-tr/grammar-llm",
+      "url": "https://github.com/whiteh4cker-tr/grammar-llm",
+      "summary": "AI-powered grammar checker using fine-tuned language models to fix grammatical errors in text.",
+      "stars": 116,
+      "language": "TypeScript",
+      "topics": [],
+      "readme_excerpt": "GrammarLLM — Electron Desktop\nA local-first grammar correction and writing quality assessment desktop application built with Electron, React, TypeScript, and Vite . It runs a fine-tuned LLM (GRMR-V3-G4B) entirely on your machine — no internet connection, no servers, no API keys, no data leaving your computer.\nThis is the electron branch — a full migration of the original GrammarLLM (Python FastAPI + vanilla JavaScript web app) into a native desktop app. See Differences from the python branch below.\nFeatures\nReal-time grammar & spelling correction — sentence-level error detection using the GRMR-V3-G4B LLM (quantized Q4 K M or Q8 0)\nAI-powered suggestions — per-sentence suggestion cards with word-level highlighted diffs (red = error, green = correction)\nWord-level corrections in the editor — after a check, misspelled words are highlighted in light red directly in your text (insertions the model suggests appear as green + markers); hovering shows the corrected word in a popup right under it, and one click replaces, inserts (e.g., a missing comma) or deletes (e.g., a repeated word) — no need to use the suggestions panel. Applying a fix automatically re-checks just that sentence (the en"
+    },
+    {
+      "name": "aws-samples/prompt-engineering-with-anthropic-claude-v-3",
+      "url": "https://github.com/aws-samples/prompt-engineering-with-anthropic-claude-v-3",
+      "summary": "",
+      "stars": 378,
+      "language": "Jupyter Notebook",
+      "topics": [],
+      "readme_excerpt": "Welcome to Anthropic's Prompt Engineering Interactive Tutorial - Bedrock Edition\nCourse introduction and goals\nThis course is intended to provide you with a comprehensive step-by-step understanding of how to engineer optimal prompts within Claude, using Bedrock.\nAfter completing this course, you will be able to :\nMaster the basic structure of a good prompt\nRecognize common failure modes and learn the '80/20' techniques to address them\nUnderstand Claude's strengths and weaknesses\nBuild strong prompts from scratch for common use cases\nUse advanced techniques that leverage Claude's tool use / function calling capabilities\nUse Claude's multimodal Vision capabilites\nCourse structure and content\nThis course is structured to allow you many chances to practice writing and troubleshooting prompts yourself. The course is broken up into 9 chapters with accompanying exercises , as well as an appendix of even more advanced methods. It is intended for you to work through the course in chapter order .\nEach lesson has an \"Example Playground\" area at the bottom where you are free to experiment with the examples in the lesson and see for yourself how changing prompts can change Claude's responses.\nN"
+    },
+    {
+      "name": "PentesterFlow/OffensiveSET",
+      "url": "https://github.com/PentesterFlow/OffensiveSET",
+      "summary": "Offensive Security Dataset Generator — MCP server for generating high-quality pentesting conversation datasets for LLM fine-tuning",
+      "stars": 113,
+      "language": "TypeScript",
+      "topics": [],
+      "readme_excerpt": "OffensiveSET\nOffensive Security Dataset Generator — An MCP server that generates high-quality, multi-turn pentesting conversation datasets for fine-tuning security-focused LLMs.\nBuilt for training models like Qwen3.5 to think and act like professional penetration testers.\nWhat It Does\nOffensiveSET generates realistic penetration testing conversations in ShareGPT/ChatML JSONL format. Each entry is a complete pentest engagement — from reconnaissance to exploitation to professional reporting — with:\nMulti-turn conversations (8-15 turns) following real pentester workflows\nChain-of-thought reasoning via blocks modeling how pentesters analyze attack surfaces\nRealistic tool outputs — unique nmap scans, sqlmap dumps, nuclei findings per entry (no duplicates)\nFailure cases — blocked attacks, WAF bypasses, honeypot detection, and pivoting strategies\nProfessional reports — CVSS scoring, CWE references, evidence PoCs, and secure code remediation\nQwen3.5 native format — observation role, tags, inline reasoning\nStats\nMetric Value\nAttack scenarios 45\nPentesting tools 40\nDynamic output generators 25\nUser prompt templates 120+\nTarget domains 50\nFailure patterns 13\nExport formats 5 (Qwen ChatML, Gen"
+    },
+    {
+      "name": "langfuse/skills",
+      "url": "https://github.com/langfuse/skills",
+      "summary": "Agent Skills for Langfuse, the open source LLM engineering platform for tracing, prompt management, and evaluation",
+      "stars": 372,
+      "language": "Python",
+      "topics": [
+        "evaluation",
+        "langfuse",
+        "skill",
+        "skills",
+        "tracing"
+      ]
+    },
+    {
+      "name": "Revive-dontwanttocode/TRAIL",
+      "url": "https://github.com/Revive-dontwanttocode/TRAIL",
+      "summary": "[WWW '26] Code for \"Following the TRAIL: Predicting and Explaining Tomorrow's Hits with a Fine-Tuned LLM\"",
+      "stars": 112,
+      "language": "Python",
+      "topics": []
+    },
+    {
+      "name": "atilsamancioglu/PromptEngineeringCourse",
+      "url": "https://github.com/atilsamancioglu/PromptEngineeringCourse",
+      "summary": "",
+      "stars": 328,
+      "language": "unknown",
+      "topics": []
+    },
+    {
+      "name": "stellaludai/Mem2Gen",
+      "url": "https://github.com/stellaludai/Mem2Gen",
+      "summary": "[KnowFM @ ACL 2026 Oral] Fine-tuned LLMs memorize new facts quickly but fail to use them for multi-hop reasoning (the Knowing–Using Gap).",
+      "stars": 109,
+      "language": "Python",
+      "topics": [
+        "activation-patching",
+        "fine-tuning",
+        "knowledge-circuits",
+        "knowledge-injection",
+        "mechanistic-interpretability",
+        "memorization-vs-generalization",
+        "multi-hop-reasoning",
+        "self-distillation",
+        "two-hop-reasoning"
+      ]
+    },
+    {
+      "name": "galeternunveil/chatgpt-api",
+      "url": "https://github.com/galeternunveil/chatgpt-api",
+      "summary": "ChatGPT Free API repository configuration folder for enterprise AI prompt engineering, pre-configured environment ready for 2026 local...",
+      "stars": 297,
+      "language": "HTML",
+      "topics": [
+        "automation",
+        "chatgpt-api",
+        "chatgpt-free-api",
+        "chatgpt-unofficial-api",
+        "desktop",
+        "developer-tools",
+        "free-chatgpt-4",
+        "free-gpt-api",
+        "freechatgpt",
+        "gpt-api-gift-free",
+        "gpt4-api",
+        "gpt4free-api",
+        "open-source",
+        "openai-api-compatible",
+        "python",
+        "scripts",
+        "software-engineering",
+        "system",
+        "utility",
+        "windows-app"
+      ]
+    }
+  ]
+}

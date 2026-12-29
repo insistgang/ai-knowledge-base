@@ -1,0 +1,648 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-07-09T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/the-snowpear/omp-studio",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "the-snowpear/omp-studio",
+        "url": "https://github.com/the-snowpear/omp-studio",
+        "summary": "Desktop GUI & arrangeable workbench for oh-my-pi (omp) AI coding agent — multi-window chat, subagents, Git, terminal, browser, computer use, MCP & SSH (Windows, macOS, Linux) | oh-my-pi 桌面工作台",
+        "stars": 369,
+        "language": "TypeScript",
+        "topics": [
+          "ai-agent",
+          "ai-coding-agent",
+          "coding-agent",
+          "coding-assistant",
+          "computer-use",
+          "desktop-app",
+          "developer-tools",
+          "electron",
+          "gui",
+          "linux",
+          "llm",
+          "macos",
+          "mcp",
+          "oh-my-pi",
+          "omp",
+          "pi-coding-agent",
+          "react",
+          "typescript",
+          "windows",
+          "workbench"
+        ],
+        "readme_excerpt": "OMP Studio\nAI coding workbench for omp ) AI coding agent\nWindows · macOS · Linux 桌面工作台 — 多窗口对话、子 Agent、Git、终端、浏览器、电脑操作、MCP 与 SSH\n<a href=\"\n&nbsp;·&nbsp; 窗口化工作台\n&nbsp;·&nbsp; 能力全景\n&nbsp;·&nbsp; 下载安装\n&nbsp;·&nbsp; Web 工作台\n&nbsp;·&nbsp; 从源码运行\n&nbsp;·&nbsp; 架构\n&nbsp;·&nbsp; 文档\n&nbsp;·&nbsp; English\nOMP Studio 是 oh-my-pi（ omp ）的开源 AI 编程工作台 ，支持 Windows、macOS 与 Linux。从准备任务、并行运行 Agent，到查看工具结果和审查代码改动，对话、Git、终端与浏览器都在同一工作台中。支持本地、SSH、WSL 2 项目，也可通过独立 Web 工作台使用。\n按任务摆放你的工作空间。 对话和工具可以拖成浮窗、吸附分屏、停靠到任意一侧，或变成独立系统窗口。\n[!NOTE]\n0.2.22 无限画布新增 8 方向卡片缩放、图片对比卡、分级右键菜单与系统剪贴板直贴媒体/文本建卡；同步修复持久壳背景遮挡与低层窗口重影，以及 Git 提交历史与差异对中文及特殊字符文件名的路径处理。 本版发布说明\n截图使用本版本实际组件与隔离演示数据；账户、模型名和用量为示例。使用时配置自己的模型账户，应用不内置供应商密钥。\n从任务到代码审查\n准备输入 ：新建对话先进入草稿。按类别查找引用、继续补全目录，将长文本折叠或展开编辑；附件导入显示进度并支持取消。检测到的秘密使用绑定会话的锁芯片。\n选择工作方式 ：选择模型与思考强度，按会话调整采样参数或固定 OAuth 账户；在主输入框选择可用的本地子 Agent，可直接向它发消息。\n跟进并行任务 ：多场对话并排，在 Agent Hub 查看子 Agent，处理计划与审批，或安排后续定时提示。定时提示需要所属会话保持运行。\n审查执行结果 ：阅读 Markdown 思考与工具输出，查看模型用过的图片，按回合检查文件变化。Git / Worktree、GitHub 与 GitLab 阅读都在工作台内；GitLab 需要已登录的 glab 。\n窗口化工作台\n从侧栏或顶栏拖出对话，草稿和工具随窗口保留。\n贴边、贴角吸附，或选用六种布局模板；拖动共用分界线调整相邻区域。\n工具可在左侧栏、对话工具区、右侧栏、底栏和浮窗之间移动。\n窗口可固定在工作区或应用内，也可成为独立系统窗口，放到另一块显示器；重启后恢复布局。\n停靠、布局与快捷键指南\n能力全景\n首页与用量\n最近项目一键回到工作台；Token 折线图和热力图可按年、月、周"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 the-snowpear/omp-studio，Desktop GUI & arrangeable workbench for oh-my-pi (omp) AI co",
+        "tech_highlights": [
+          "TypeScript 项目, 369 stars",
+          "标签: ai-agent, ai-coding-agent, coding-agent"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(369 stars)和标签(ai-agent, ai-coding-agent, coding-agent)的启发式评分。",
+        "suggested_tags": [
+          "ai-agent",
+          "ai-coding-agent",
+          "coding-agent",
+          "coding-assistant",
+          "computer-use"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/salesforce/CodeRL",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "salesforce/CodeRL",
+        "url": "https://github.com/salesforce/CodeRL",
+        "summary": "This is the official code for the paper CodeRL: Mastering Code Generation through Pretrained Models and Deep Reinforcement Learning (NeurIPS22).",
+        "stars": 579,
+        "language": "Python",
+        "topics": [
+          "ai",
+          "codegeneration",
+          "languagemodel",
+          "machinelearning",
+          "programsynthesis",
+          "reinforcementlearning"
+        ],
+        "readme_excerpt": "CodeRL: Mastering Code Generation through Pretrained Models and Deep Reinforcement Learning\nThis is the official code for the paper CodeRL: Mastering Code Generation through Pretrained Models and Deep Reinforcement Learning (accepted to NeurIPS 2022). Do check out our blog and poster.\nAuthors:\nHung Le, Yue Wang, Akhilesh Deepak Gotmare, Silvio Savarese, Steven C.H. Hoi\nContents:\n[x] CodeRL Overview\n[x] Installation\n[x] Datasets\n[x] Example Unit Tests\n[x] Models\n[x] CodeT5-large\n[x] CodeT5-large-ntp-py\n[x] CodeRL+CodeT5\n[x] Critic models\n[ ] Processes\n[x] Generating Programs\n[x] Running Unit Tests\n[x] Evaluating Programs\n[x] Training Critic\n[x] Generating Critic Scores\n[x] Finetuning with Ground-truth Programs\n[x] Finetuning with Generated Programs\n[ ] Generating Programs with Critic Sampling\n[x] Example Generated Programs\n[x] Citation\n[x] License\nCodeRL Overview\nAn example program synthesis task (Right) : Each task includes a problem specification in natural language, which often contains example input and output pairs. The expected output is a program that is checked for functional correctness against some unit tests.\nA high-level overview of our CodeRL framework for program synth"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 salesforce/CodeRL，This is the official code for the paper CodeRL: Mastering Co",
+        "tech_highlights": [
+          "Python 项目, 579 stars",
+          "标签: ai, codegeneration, languagemodel"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(579 stars)和标签(ai, codegeneration, languagemodel)的启发式评分。",
+        "suggested_tags": [
+          "ai",
+          "codegeneration",
+          "languagemodel",
+          "machinelearning",
+          "programsynthesis"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/TheAiSingularity/graphrag-local-ollama",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "TheAiSingularity/graphrag-local-ollama",
+        "url": "https://github.com/TheAiSingularity/graphrag-local-ollama",
+        "summary": "Local models support for Microsoft's graphrag using ollama (llama3, mistral, gemma2 phi3)- LLM & Embedding extraction",
+        "stars": 1112,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "🤝 Contributing\nWe welcome contributions from the community to help enhance GraphRAG Local Ollama! Please see our Contributing Guidelines for more details on how to get involved.\nNeed support for llama integration.\n🚀 GraphRAG Local Ollama - Knowledge Graph\nWelcome to GraphRAG Local Ollama ! This repository is an exciting adaptation of Microsoft's GraphRAG, tailored to support local models downloaded using Ollama. Say goodbye to costly OpenAPI models and hello to efficient, cost-effective local inference using Ollama!\n📄 Research Paper\nFor more details on the GraphRAG implementation, please refer to the GraphRAG paper.\nPaper Abstract\nThe use of retrieval-augmented generation (RAG) to retrieve relevant information from an external knowledge source enables large language models (LLMs)to answer questions over private and/or previously unseen document collections.However, RAG fails on global questions directed at an entire text corpus, suchas “What are the main themes in the dataset?”, since this is inherently a queryfocused summarization (QFS) task, rather than an explicit retrieval task. PriorQFS methods, meanwhile, fail to scale to the quantities of text indexed by typicalRAG systems."
+      },
+      "analysis": {
+        "summary": "GitHub 项目 TheAiSingularity/graphrag-local-ollama，Local models support for Microsoft's graphrag using ollama (",
+        "tech_highlights": [
+          "Python 项目, 1112 stars"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(1112 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/mlflow/mlflow",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "mlflow/mlflow",
+        "url": "https://github.com/mlflow/mlflow",
+        "summary": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+        "stars": 30729,
+        "language": "Python",
+        "topics": [
+          "agentops",
+          "agents",
+          "ai",
+          "ai-governance",
+          "apache-spark",
+          "evaluation",
+          "langchain",
+          "llm-evaluation",
+          "llm-observability",
+          "llmops",
+          "machine-learning",
+          "mlflow",
+          "mlops",
+          "model-management",
+          "observability",
+          "open-source",
+          "openai",
+          "prompt-engineering",
+          "self-hosted",
+          "tracing"
+        ],
+        "readme_excerpt": "<a href=\"\nThe Open Source AI Engineering Platform for Agents, LLMs & Models\nMLflow is the largest open source AI engineering platform for agents, LLMs, and ML models . MLflow enables teams of all sizes to debug,\nevaluate, monitor, and optimize production-quality AI applications while\ncontrolling costs and managing access to models and data. With over 60 million monthly downloads ,\nthousands of organizations rely on MLflow each day to ship AI to production with confidence.\nBecause MLflow is fully open source, you can also self-host the complete platform — tracing, evaluation, prompt management, and the AI Gateway — on your own infrastructure with Docker, Kubernetes, or any cloud.\nMLflow's comprehensive feature set for agents and LLM applications includes production-grade observability, evaluation,\nprompt management, prompt optimization and an AI Gateway for managing costs and model access.\nLearn more at MLflow for LLMs and Agents.\nalt=\"follow on X(Twitter)\">\n<img src=\"\nalt=\"follow on LinkedIn\">\n<a href=\" ·\n·\n<a href=\" ·\n<a href=\" ·\n<a href=\"\nGet Started in 3 Simple Steps\nFrom zero to full-stack LLMOps in minutes. No complex setup or major code changes required. Get Started →\nFastest"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 mlflow/mlflow，The open source AI engineering platform for agents, LLMs, an",
+        "tech_highlights": [
+          "Python 项目, 30729 stars",
+          "标签: agentops, agents, ai"
+        ],
+        "relevance_score": 7,
+        "reason": "基于热度(30729 stars)和标签(agentops, agents, ai)的启发式评分。",
+        "suggested_tags": [
+          "agentops",
+          "agents",
+          "ai",
+          "ai-governance",
+          "apache-spark"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/kilolonion/agent-vscreen",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "kilolonion/agent-vscreen",
+        "url": "https://github.com/kilolonion/agent-vscreen",
+        "summary": "A background virtual screen on your Android phone for any AI agent, on the phone, a computer or the cloud: it operates apps on a separate display while you keep using the phone. CLI / MCP / HTTP, via Shizuku or root. 安卓手机上的后台副屏：手机、电脑或云端的 AI agent 都能用它操作应用。",
+        "stars": 367,
+        "language": "Kotlin",
+        "topics": [
+          "ai-agent",
+          "android",
+          "android-automation",
+          "kotlin",
+          "llm",
+          "mcp",
+          "mcp-server",
+          "no-root",
+          "phone-agent",
+          "shizuku",
+          "tailscale",
+          "virtual-display"
+        ],
+        "readme_excerpt": "Agent-VScreen\nA background second screen on your Android phone, for any AI agent: on the phone, on a computer or in the cloud.\n中文 · 繁體中文 · English · 日本語 · 한국어 · Español · Français · Português · Русский · Bahasa Indonesia\nNeed another language? Open an issue and we can add it in a future release.\nYou keep reading; the agent sets the timer on its own screen (sped up).\nAgent-VScreen opens and drives other apps on an invisible virtual display so your main screen stays untouched. A small floating window shows what the AI is doing and lets you take over or stop it at any moment. Model-agnostic and works over the vscreen CLI, MCP, or plain HTTP.\nVersion on main : 2.1.1-beta8 (versionCode 122) · Latest stable APK · All releases / betas\nRequirements: Android 11+ (arm64, Android 14+ recommended) · Package com.kilon.agentvscreen · Privileges: Shizuku / compatible forks or Root\nHighlights\nTrue background execution : opens apps, taps, swipes, types, presses keys, and verifies every step on an isolated virtual display without taking over adb or wireless debugging.\nClear perception & timeline : merges read-only accessibility with on-device OCR (PP-OCRv6 / ML Kit), reports screen changes and trans"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 kilolonion/agent-vscreen，A background virtual screen on your Android phone for any AI",
+        "tech_highlights": [
+          "Kotlin 项目, 367 stars",
+          "标签: ai-agent, android, android-automation"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(367 stars)和标签(ai-agent, android, android-automation)的启发式评分。",
+        "suggested_tags": [
+          "ai-agent",
+          "android",
+          "android-automation",
+          "kotlin",
+          "llm"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/the-snowpear/omp-studio",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/salesforce/CodeRL",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/TheAiSingularity/graphrag-local-ollama",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/mlflow/mlflow",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/kilolonion/agent-vscreen",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 5,
+        "passed_count": 0
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-07-09.json",
+    "knowledge/articles/2026-07-09-github-trending-the-snowpear-omp-studio.json",
+    "knowledge/articles/2026-07-09-github-trending-salesforce-coderl.json",
+    "knowledge/articles/2026-07-09-github-trending-theaisingularity-graphrag-local-ollama.json",
+    "knowledge/articles/2026-07-09-github-trending-mlflow-mlflow.json",
+    "knowledge/articles/2026-07-09-github-trending-kilolonion-agent-vscreen.json",
+    "knowledge/metrics/cost-2026-07-09.json"
+  ],
+  "flagged_at": "2026-12-28T17:04:30Z",
+  "iteration": 1,
+  "analyses_count": 5,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 the-snowpear/omp-studio，Desktop GUI & arrangeable workbench for oh-my-pi (omp) AI co",
+      "tech_highlights": [
+        "TypeScript 项目, 369 stars",
+        "标签: ai-agent, ai-coding-agent, coding-agent"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(369 stars)和标签(ai-agent, ai-coding-agent, coding-agent)的启发式评分。",
+      "suggested_tags": [
+        "ai-agent",
+        "ai-coding-agent",
+        "coding-agent",
+        "coding-assistant",
+        "computer-use"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 salesforce/CodeRL，This is the official code for the paper CodeRL: Mastering Co",
+      "tech_highlights": [
+        "Python 项目, 579 stars",
+        "标签: ai, codegeneration, languagemodel"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(579 stars)和标签(ai, codegeneration, languagemodel)的启发式评分。",
+      "suggested_tags": [
+        "ai",
+        "codegeneration",
+        "languagemodel",
+        "machinelearning",
+        "programsynthesis"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 TheAiSingularity/graphrag-local-ollama，Local models support for Microsoft's graphrag using ollama (",
+      "tech_highlights": [
+        "Python 项目, 1112 stars"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(1112 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 mlflow/mlflow，The open source AI engineering platform for agents, LLMs, an",
+      "tech_highlights": [
+        "Python 项目, 30729 stars",
+        "标签: agentops, agents, ai"
+      ],
+      "relevance_score": 7,
+      "reason": "基于热度(30729 stars)和标签(agentops, agents, ai)的启发式评分。",
+      "suggested_tags": [
+        "agentops",
+        "agents",
+        "ai",
+        "ai-governance",
+        "apache-spark"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 kilolonion/agent-vscreen，A background virtual screen on your Android phone for any AI",
+      "tech_highlights": [
+        "Kotlin 项目, 367 stars",
+        "标签: ai-agent, android, android-automation"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(367 stars)和标签(ai-agent, android, android-automation)的启发式评分。",
+      "suggested_tags": [
+        "ai-agent",
+        "android",
+        "android-automation",
+        "kotlin",
+        "llm"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/the-snowpear/omp-studio",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/salesforce/CodeRL",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/TheAiSingularity/graphrag-local-ollama",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/mlflow/mlflow",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/kilolonion/agent-vscreen",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 0,
+      "total_count": 5,
+      "passed_count": 0
+    }
+  },
+  "errors": []
+}

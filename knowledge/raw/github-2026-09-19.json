@@ -116,6 +116,89 @@
         "typescript",
         "windows"
       ]
+    },
+    {
+      "name": "OS-Copilot/OS-Omni",
+      "url": "https://github.com/OS-Copilot/OS-Omni",
+      "summary": "[NeurIPS 2026] OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
+      "stars": 136,
+      "language": "Python",
+      "topics": [
+        "benchmark",
+        "computer-using",
+        "evaluation"
+      ],
+      "readme_excerpt": "OS-Omni Live\nBenchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms\nOne benchmark. Multiple platforms. Connected workflows. Continuously evolving tasks.\nOverview · Benchmark · Cross-Device · Quick Start · Results · Repository\nOverview\nOS-Omni is a live, cross-platform GUI benchmark and runtime stack for evaluating generalist computer-using agents on long-horizon workflows. It goes beyond single-platform evaluation, bringing desktop, mobile, web, and cross-device interactions into a unified benchmark suite.\n🌐 Cross-Platform\nEvaluate agents across Android, iOS, Linux, macOS, Windows, and the Web, rather than a single operating system.\n🔗 Cross-Device\nComplete connected workflows spanning desktop and mobile interfaces, with file transfers and results returned to the phone.\n📱 Open-Series Apps\nEvaluate agents in controlled application environments for banking, shopping, travel, note-taking, and social interactions.\n🔄 Live Benchmark\nVersioned releases of 300 tasks each, enabling the benchmark to evolve while keeping evaluation comparisons tied to a specific release.\nBenchmark v1\nOur first public task release, v1 , contains 300 benchmark tasks across seven"
+    },
+    {
+      "name": "machina-exm/film-studio-skills",
+      "url": "https://github.com/machina-exm/film-studio-skills",
+      "summary": "7 installable agent skills that run the pipeline behind $2M AI video productions — script to locked, generation-ready shot prompts. Claude Code · Codex · Hermes · OpenCode",
+      "stars": 211,
+      "language": "unknown",
+      "topics": [
+        "agent-skills",
+        "ai-video",
+        "claude-code",
+        "higgsfield",
+        "seedance"
+      ],
+      "readme_excerpt": "Film Studio Skills\nThe working pipeline behind multi-million dollar AI film production, condensed into 7 installable skills.\nA video model has no memory between generations. Left undescribed, a character's face, jacket and age drift between neighbouring shots — invisible on a 10-second clip, fatal across 90 minutes. Real AI film productions solve this with discipline, not luck: locked references, asset passports copied verbatim into every prompt, written gates in front of generation, and a file system that does the remembering.\nThese 7 skills turn that discipline into tools your agent runs. Together they take a script (or a one-paragraph idea) to generation-ready shot prompts, with every consistency gate enforced along the way.\nInstall\nCopy the seven folders from skills/ into your harness's skills directory, or install from this repo:\nHarness Install\nClaude Code npx skills add — or copy the folders into /.claude/skills/ (user) or .claude/skills/ (project)\nCodex npx skills add and select all seven\nHermes hermes skills tap add , or the one-paste installer with this repo's URL\nOpenCode npx skills add and select all seven\nVerify after installing — installers can fail silently. List you"
+    },
+    {
+      "name": "jiegzhan/multi-class-text-classification-cnn",
+      "url": "https://github.com/jiegzhan/multi-class-text-classification-cnn",
+      "summary": "Classify Kaggle Consumer Finance Complaints into 11 classes. Build the model with CNN (Convolutional Neural Network) and Word Embeddings on Tensorflow.",
+      "stars": 423,
+      "language": "Python",
+      "topics": [
+        "cnn",
+        "convolutional-neural-networks",
+        "embeddings",
+        "keras",
+        "multi",
+        "sentence-classification",
+        "tensorflow",
+        "text-classification"
+      ],
+      "readme_excerpt": "Project: Classify Kaggle Consumer Finance Complaints\nHighlights:\nThis is a multi-class text classification (sentence classification) problem.\nThe purpose of this project is to classify Kaggle Consumer Finance Complaints into 11 classes .\nThe model was built with Convolutional Neural Network (CNN) and Word Embeddings on TensorFlow 2 / Keras .\nData: Kaggle Consumer Finance Complaints\nInput: consumer complaint narrative\nExample: \"someone in north Carolina has stolen my identity information and has purchased items including XXXX cell phones thru XXXX on XXXX/XXXX/2015. A police report was filed as soon as I found out about it on XXXX/XXXX/2015. A investigation from XXXX is under way thru there fraud department and our local police department.\\n\"\nOutput: product\nExample: Credit reporting\nSetup:\nTrain:\nCommand: python3 train.py\nExample: python3 train.py ./data/consumer complaints.csv.zip ./parameters.json\nA directory ( trained model / ) will be created during training:\nbest model.keras — model with best validation accuracy\ntrain config.json — training metadata, label mapping, and vocabulary\nPredict:\nProvide the model directory (created when running train.py ) and new data to predict.py ."
+    },
+    {
+      "name": "e2b-dev/E2B",
+      "url": "https://github.com/e2b-dev/E2B",
+      "summary": "Open-source, secure environment with real-world tools for enterprise-grade agents.",
+      "stars": 15410,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "code-interpreter",
+        "copilot",
+        "development",
+        "devtools",
+        "gpt",
+        "gpt-4",
+        "javascript",
+        "llm",
+        "nextjs",
+        "openai",
+        "python",
+        "react",
+        "software",
+        "typescript"
+      ],
+      "readme_excerpt": "<a href=\"\n<a href=\"\n<img alt=\"Last 1 month downloads for the JavaScript SDK\" loading=\"lazy\" width=\"200\" height=\"30\" decoding=\"async\" data-nimg=\"1\"\nWhat is E2B?\nE2B is an open-source infrastructure that allows you to run AI-generated code in secure isolated sandboxes in the cloud. To start and control sandboxes, use our JavaScript SDK or Python SDK.\nRun your first Sandbox\n1. Install SDK\nJavaScript / TypeScript\nPython\n2. Get your E2B API key\n1. Sign up to E2B here.\n2. Get your API key here.\n3. Set environment variable with your API key\n3. Start a sandbox and run commands\nJavaScript / TypeScript\nPython\n4. Code execution with Code Interpreter\nIf you need to execute code with runCode() / run code() , install the Code Interpreter SDK (JavaScript / Python):\n5. Computer use with Desktop\nFor mouse, keyboard, screenshot, application, and desktop streaming APIs, install the Desktop SDK (JavaScript / Python):\n6. Check docs\nVisit E2B documentation.\n7. E2B cookbook\nVisit our Cookbook to get inspired by examples with different LLMs and AI frameworks.\nSelf-hosting\nRead the embed deployment guide to learn how to set up the E2B runtime on your own. The infrastructure is deployed using Terraform.\nSup"
+    },
+    {
+      "name": "QwenLM/RecreationWorld",
+      "url": "https://github.com/QwenLM/RecreationWorld",
+      "summary": "RecreationWorld: Scalable and Verifiable Environments for Hybrid Computer-Use Agents",
+      "stars": 128,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "RecreationWorld\nScalable and Verifiable Environments for Hybrid Computer-Use Agents\n· <a href=\"\nResults · Quickstart · Citation\nOverview\nRecreationWorld is a five-platform framework for studying and improving hybrid computer-use agents that autonomously interleave GUI exploration, implementation with coding tools, and visual verification of their own running artifacts. By framing recreation around a running reference as an executable oracle, it turns open-source applications into scalable, verifiable training experience that transfers beyond recreation, while RecreationBench provides 250 held-out tasks with reference-grounded programmatic and visual evaluation.\nRecreation workflow\nEach task gives the agent a high-level request, interactive access to a running reference, and both GUI-control and software-development tools. The agent decides when to explore the reference, implement source code, build and launch its candidate, inspect the result, and revise it—forming a recurring explore–implement–verify loop rather than a fixed sequence of stages.\nThe final candidate is evaluated by a frozen suite of reference-validated programmatic and visual assertions. Scoring depends on observabl"
     }
   ]
 }

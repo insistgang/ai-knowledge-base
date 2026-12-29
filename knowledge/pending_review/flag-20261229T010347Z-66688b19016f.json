@@ -1,0 +1,761 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-09-18T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": 6.55,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/Seeed-Studio/ModelAssistant",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 7,
+        "relevance": 5,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "relevance",
+          "note": "项目聚焦嵌入式视觉模型训练与部署，与 AI/LLM/Agent 主题关联有限"
+        }
+      ],
+      "overall_comment": "摘要准确描述嵌入式 AI 工具集，技术细节有依据，但与 LLM/Agent 相关性较弱，更偏传统端侧模型部署。",
+      "raw": {
+        "name": "Seeed-Studio/ModelAssistant",
+        "url": "https://github.com/Seeed-Studio/ModelAssistant",
+        "summary": "Seeed SenseCraft Model Assistant is an open-source project focused on embedded AI. 🔥🔥🔥",
+        "stars": 448,
+        "language": "Python",
+        "topics": [
+          "arduino",
+          "deep-learning",
+          "esp32",
+          "image-classification",
+          "jetson",
+          "ncnn",
+          "object-detection",
+          "onnx",
+          "openmmlab",
+          "pytorch",
+          "raspberry-pi",
+          "tflite",
+          "tinyml",
+          "yolov5"
+        ],
+        "readme_excerpt": "SenseCraft Model Assistant by Seeed Studio\n简体中文\nIntroduction\nS eeed S ense C raft M odel A ssistant is an open-source project focused on providing state-of-the-art AI algorithms for embedded devices. It is designed to help developers and makers to easily deploy various AI models on low-cost hardwares, such as microcontrollers and single-board computers (SBCs).\nReal-world deploy examples on MCUs with less than 0.3 Watts power consumption.\n🤝 User-friendly\nSSCMA provides a user-friendly platform that allows users to easily perform training on collected data, and to better understand the performance of algorithms through visualizations generated during the training process.\n🔋 Models with low computing power and high performance\nSSCMA focuses on end-side AI algorithm research, and the algorithm models can be deployed on microprocessors, similar to ESP32, some Arduino development boards, and even in embedded SBCs such as Raspberry Pi.\n🗂️ Supports multiple formats for model export\nTensorFlow Lite is mainly used in microcontrollers, while ONNX is mainly used in devices with Embedded Linux. There are some special formats such as TensorRT, OpenVINO which are already well supported by OpenMML"
+      },
+      "analysis": {
+        "summary": "Seeed 开源的嵌入式 AI 工具集，提供面向 MCU 与单板机的模型训练、可视化与多格式导出部署能力。",
+        "tech_highlights": [
+          "面向 ESP32、Arduino、树莓派等低功耗嵌入式设备的端侧 AI 部署",
+          "支持 TFLite、ONNX、TensorRT、OpenVINO 等多种模型导出格式",
+          "基于 OpenMMLab 生态，提供训练与可视化流程"
+        ],
+        "relevance_score": 7,
+        "reason": "对嵌入式 AI 开发者有直接帮助，覆盖训练到部署的完整链路；但属于工具集成型项目，非技术格局级创新。",
+        "suggested_tags": [
+          "embedded-ai",
+          "tinyml",
+          "model-deployment",
+          "esp32",
+          "openmmlab"
+        ],
+        "audience": [
+          "developer",
+          "maker"
+        ]
+      }
+    },
+    {
+      "index": 7,
+      "source": "github",
+      "source_index": 6,
+      "alignment_valid": true,
+      "weighted_total": 6.8,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/JetBrains/youtrackdb",
+      "scores": {
+        "summary_quality": 9,
+        "technical_depth": 8,
+        "relevance": 3,
+        "originality": 6,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "relevance",
+          "note": "来源未涉及任何 AI/LLM/Agent 能力，与审核主题相关性低。"
+        },
+        {
+          "field": "formatting",
+          "note": "受众标注 researcher 缺乏依据，来源仅面向开发者。"
+        }
+      ],
+      "overall_comment": "摘要与 README 高度一致，技术点（O(1) 遍历、快照隔离、TinkerPop/Gremlin）均有来源支持；但与 AI/LLM/Agent 主题关联很弱，属通用图数据库。",
+      "raw": {
+        "name": "JetBrains/youtrackdb",
+        "url": "https://github.com/JetBrains/youtrackdb",
+        "summary": "YouTrackDB is a general-use object-oriented graph database with storage format native to handle graph relations. YouTrackDB supports Gremlin queries and ACID transactions. YTDB supports both embedded and client-server deployment models.",
+        "stars": 447,
+        "language": "Java",
+        "topics": [
+          "acid",
+          "dbms",
+          "dbms-project",
+          "graph-database",
+          "graph-databases",
+          "graphdatabase",
+          "gremlin",
+          "gremlin-api",
+          "gremlin-server",
+          "nosql",
+          "nosql-data-storage",
+          "nosql-database",
+          "nosql-databases",
+          "object-database",
+          "object-oriented-database",
+          "youtrackdb"
+        ],
+        "readme_excerpt": "YouTrackDB\nIssue tracker Getting started Documentation Daily LDBC benchmarks\nJoin our community on GitHub Discussions!\nIf you are interested in YouTrackDB, consider joining our community on\nGitHub Discussions.\nTell us about exciting applications you are building, ask for help, or just chat with friends 😃\nWhat is YouTrackDB?\nYouTrackDB is a general-purpose object-oriented graph database that supports both embedded and client-server deployment models.\nYouTrackDB is being supported and developed by JetBrains and is used internally in production.\nYouTrackDB's key features are:\n1. Fast data processing : Links traversal is processed with O(1) complexity. There are no\nexpensive run-time JOINs.\n2. Object-oriented API : This API implements rich graph and\nobject-oriented data models. Fundamental concepts of\ninheritance and polymorphism are implemented on the database\nlevel.\n3. Snapshot isolation by default : All transactions run under snapshot isolation. Each\ntransaction sees a stable snapshot of the database as of its start time, eliminating dirty\nreads, non-repeatable reads, and phantom reads.\n4. Implementation of TinkerPop API and Gremlin query language :\nYou can use both Gremlin query la"
+      },
+      "analysis": {
+        "summary": "JetBrains 开源的面向对象图数据库，支持 Gremlin 查询、ACID 事务与快照隔离，提供嵌入式与客户端-服务器两种部署模式。",
+        "tech_highlights": [
+          "原生图存储格式，链接遍历 O(1)，避免运行时 JOIN",
+          "面向对象 API，在数据库层实现继承与多态",
+          "默认快照隔离，消除脏读、不可重复读与幻读",
+          "实现 TinkerPop API 与 Gremlin 查询语言",
+          "支持嵌入式与客户端-服务器部署"
+        ],
+        "relevance_score": 7,
+        "reason": "JetBrains 生产使用的图数据库，具备原生图存储、Gremlin 与 ACID 快照隔离等实用特性，对图数据建模与查询开发有直接帮助；但生态与社区规模尚待观察，未达改变格局级别。",
+        "suggested_tags": [
+          "graph-database",
+          "gremlin",
+          "java",
+          "acid",
+          "nosql",
+          "tinkerpop"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.95,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/vstorm-co/pydantic-ai-backend",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [],
+          "overall_comment": "摘要准确概括了沙箱、浏览器和桌面环境管理，技术细节有 README 支撑，属于 Pydantic AI 生态的实用基础设施，但创新性有限。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 7.5,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/DojoCodingLabs/remotion-superpowers",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 7,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [],
+          "overall_comment": "摘要完整覆盖 Agent Skills 与 MCP 工具链，技术细节具体，但主要面向视频生产场景，通用 AI 相关性中等。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 6.55,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/Seeed-Studio/ModelAssistant",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 5,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "relevance",
+              "note": "项目聚焦嵌入式视觉模型训练与部署，与 AI/LLM/Agent 主题关联有限"
+            }
+          ],
+          "overall_comment": "摘要准确描述嵌入式 AI 工具集，技术细节有依据，但与 LLM/Agent 相关性较弱，更偏传统端侧模型部署。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 7.8,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/RightNow-AI/openfang",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "137K LOC、1767+ 测试、零 clippy 警告等声明来自 README，缺乏独立验证"
+            }
+          ],
+          "overall_comment": "摘要抓住了 Rust 单二进制 Agent OS 的定位，技术规模数据有 README 支撑，Agent 相关性高；但成熟度声明无法独立核实。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 8.25,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/pando85/passless",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 8,
+            "formatting": 8
+          },
+          "issues": [],
+          "overall_comment": "摘要准确涵盖软件 passkey 与 MCP 代理登录机制，技术细节充分，将 WebAuthn 与代理授权结合具有特色；实验性限制已说明。"
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": 7.95,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/Hellisotherpeople/Constrained-Text-Generation-Studio",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及论文发表于 CAI2 workshop（与 COLING 2022 合办）这一出处细节，可补充。"
+            },
+            {
+              "field": "formatting",
+              "note": "建议标签缺少 coling/poetry 等来源 topics，受众未区分创意写作用户。"
+            }
+          ],
+          "overall_comment": "摘要准确概括了论文代码仓库与核心机制；技术细节有 README 支撑（采样前过滤/惩罚、硬过滤保证不违规、困惑度对比），但缺少具体实现与实验数据。"
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": 6.8,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/JetBrains/youtrackdb",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 3,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "relevance",
+              "note": "来源未涉及任何 AI/LLM/Agent 能力，与审核主题相关性低。"
+            },
+            {
+              "field": "formatting",
+              "note": "受众标注 researcher 缺乏依据，来源仅面向开发者。"
+            }
+          ],
+          "overall_comment": "摘要与 README 高度一致，技术点（O(1) 遍历、快照隔离、TinkerPop/Gremlin）均有来源支持；但与 AI/LLM/Agent 主题关联很弱，属通用图数据库。"
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": 7.25,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/tisfeng/Easydict",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "README 摘录仅列服务与功能，缺少多服务聚合、OCR 等实现细节，技术深度受限。"
+            },
+            {
+              "field": "summary",
+              "note": "摘要称“离线 OCR”，来源仅提及 OCR 截屏取词，未明确离线属性。"
+            }
+          ],
+          "overall_comment": "摘要准确覆盖功能与服务列表；技术深度有限，多为功能罗列而非架构细节，但 AI/LLM 服务接入（Ollama、Claude、DeepSeek 等）与主题相关。"
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": 8.3,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/deskmind-ai/deskmind",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 8,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "来源提到 POS 接口与训练成本（3 周、20 轮、$600），摘要未体现，可补充。"
+            },
+            {
+              "field": "formatting",
+              "note": "受众未包含 end-user，而项目面向 Mac 普通用户。"
+            }
+          ],
+          "overall_comment": "摘要准确；分层小模型（0.8B/4B）、多选题打分、不确定时转交用户等机制有明确来源支持，且与 Agent 主题高度相关，思路有特色。"
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": 7.65,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/agentii-ai/agentii-investment-intelligence",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要写“25 AI agent skills”，README 称“81 skills across 14 verticals”，数量不一致，需核实。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "数据层规模（15.99M XBRL 事实等）为项目自述，无第三方验证，且核心依赖商业数据平面。"
+            },
+            {
+              "field": "formatting",
+              "note": "受众标注 analyst 缺乏来源支持，来源面向开发者与 agent 使用者。"
+            }
+          ],
+          "overall_comment": "摘要抓住了技能库与 MCP 接入要点，与 Agent 主题高度相关；但摘要与 README 存在数量不一致（25 vs 81 skills），数据规模均为自述，需谨慎。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 10,
+        "total_count": 10,
+        "passed_count": 8
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-09-18.json",
+    "knowledge/articles/2026-09-18-github-trending-vstorm-co-pydantic-ai-backend.json",
+    "knowledge/articles/2026-09-18-github-trending-dojocodinglabs-remotion-superpowers.json",
+    "knowledge/articles/2026-09-18-github-trending-rightnow-ai-openfang.json",
+    "knowledge/articles/2026-09-18-github-trending-pando85-passless.json",
+    "knowledge/articles/2026-09-18-github-trending-hellisotherpeople-constrained-text-generation-studio.json",
+    "knowledge/articles/2026-09-18-github-trending-tisfeng-easydict.json",
+    "knowledge/articles/2026-09-18-github-trending-deskmind-ai-deskmind.json",
+    "knowledge/articles/2026-09-18-github-trending-agentii-ai-agentii-investment-intelligence.json",
+    "knowledge/metrics/cost-2026-09-18.json"
+  ],
+  "flagged_at": "2026-12-29T01:03:47Z",
+  "iteration": 1,
+  "analyses_count": 2,
+  "analyses": [
+    {
+      "summary": "Seeed 开源的嵌入式 AI 工具集，提供面向 MCU 与单板机的模型训练、可视化与多格式导出部署能力。",
+      "tech_highlights": [
+        "面向 ESP32、Arduino、树莓派等低功耗嵌入式设备的端侧 AI 部署",
+        "支持 TFLite、ONNX、TensorRT、OpenVINO 等多种模型导出格式",
+        "基于 OpenMMLab 生态，提供训练与可视化流程"
+      ],
+      "relevance_score": 7,
+      "reason": "对嵌入式 AI 开发者有直接帮助，覆盖训练到部署的完整链路；但属于工具集成型项目，非技术格局级创新。",
+      "suggested_tags": [
+        "embedded-ai",
+        "tinyml",
+        "model-deployment",
+        "esp32",
+        "openmmlab"
+      ],
+      "audience": [
+        "developer",
+        "maker"
+      ]
+    },
+    {
+      "summary": "JetBrains 开源的面向对象图数据库，支持 Gremlin 查询、ACID 事务与快照隔离，提供嵌入式与客户端-服务器两种部署模式。",
+      "tech_highlights": [
+        "原生图存储格式，链接遍历 O(1)，避免运行时 JOIN",
+        "面向对象 API，在数据库层实现继承与多态",
+        "默认快照隔离，消除脏读、不可重复读与幻读",
+        "实现 TinkerPop API 与 Gremlin 查询语言",
+        "支持嵌入式与客户端-服务器部署"
+      ],
+      "relevance_score": 7,
+      "reason": "JetBrains 生产使用的图数据库，具备原生图存储、Gremlin 与 ACID 快照隔离等实用特性，对图数据建模与查询开发有直接帮助；但生态与社区规模尚待观察，未达改变格局级别。",
+      "suggested_tags": [
+        "graph-database",
+        "gremlin",
+        "java",
+        "acid",
+        "nosql",
+        "tinkerpop"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.95,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/vstorm-co/pydantic-ai-backend",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [],
+        "overall_comment": "摘要准确概括了沙箱、浏览器和桌面环境管理，技术细节有 README 支撑，属于 Pydantic AI 生态的实用基础设施，但创新性有限。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 7.5,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/DojoCodingLabs/remotion-superpowers",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 7,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [],
+        "overall_comment": "摘要完整覆盖 Agent Skills 与 MCP 工具链，技术细节具体，但主要面向视频生产场景，通用 AI 相关性中等。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 6.55,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/Seeed-Studio/ModelAssistant",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 5,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "relevance",
+            "note": "项目聚焦嵌入式视觉模型训练与部署，与 AI/LLM/Agent 主题关联有限"
+          }
+        ],
+        "overall_comment": "摘要准确描述嵌入式 AI 工具集，技术细节有依据，但与 LLM/Agent 相关性较弱，更偏传统端侧模型部署。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 7.8,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/RightNow-AI/openfang",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "137K LOC、1767+ 测试、零 clippy 警告等声明来自 README，缺乏独立验证"
+          }
+        ],
+        "overall_comment": "摘要抓住了 Rust 单二进制 Agent OS 的定位，技术规模数据有 README 支撑，Agent 相关性高；但成熟度声明无法独立核实。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 8.25,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/pando85/passless",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 8,
+          "formatting": 8
+        },
+        "issues": [],
+        "overall_comment": "摘要准确涵盖软件 passkey 与 MCP 代理登录机制，技术细节充分，将 WebAuthn 与代理授权结合具有特色；实验性限制已说明。"
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": 7.95,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/Hellisotherpeople/Constrained-Text-Generation-Studio",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及论文发表于 CAI2 workshop（与 COLING 2022 合办）这一出处细节，可补充。"
+          },
+          {
+            "field": "formatting",
+            "note": "建议标签缺少 coling/poetry 等来源 topics，受众未区分创意写作用户。"
+          }
+        ],
+        "overall_comment": "摘要准确概括了论文代码仓库与核心机制；技术细节有 README 支撑（采样前过滤/惩罚、硬过滤保证不违规、困惑度对比），但缺少具体实现与实验数据。"
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": 6.8,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/JetBrains/youtrackdb",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 3,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "relevance",
+            "note": "来源未涉及任何 AI/LLM/Agent 能力，与审核主题相关性低。"
+          },
+          {
+            "field": "formatting",
+            "note": "受众标注 researcher 缺乏依据，来源仅面向开发者。"
+          }
+        ],
+        "overall_comment": "摘要与 README 高度一致，技术点（O(1) 遍历、快照隔离、TinkerPop/Gremlin）均有来源支持；但与 AI/LLM/Agent 主题关联很弱，属通用图数据库。"
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": 7.25,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/tisfeng/Easydict",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "README 摘录仅列服务与功能，缺少多服务聚合、OCR 等实现细节，技术深度受限。"
+          },
+          {
+            "field": "summary",
+            "note": "摘要称“离线 OCR”，来源仅提及 OCR 截屏取词，未明确离线属性。"
+          }
+        ],
+        "overall_comment": "摘要准确覆盖功能与服务列表；技术深度有限，多为功能罗列而非架构细节，但 AI/LLM 服务接入（Ollama、Claude、DeepSeek 等）与主题相关。"
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": 8.3,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/deskmind-ai/deskmind",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 8,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "来源提到 POS 接口与训练成本（3 周、20 轮、$600），摘要未体现，可补充。"
+          },
+          {
+            "field": "formatting",
+            "note": "受众未包含 end-user，而项目面向 Mac 普通用户。"
+          }
+        ],
+        "overall_comment": "摘要准确；分层小模型（0.8B/4B）、多选题打分、不确定时转交用户等机制有明确来源支持，且与 Agent 主题高度相关，思路有特色。"
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": 7.65,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/agentii-ai/agentii-investment-intelligence",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要写“25 AI agent skills”，README 称“81 skills across 14 verticals”，数量不一致，需核实。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "数据层规模（15.99M XBRL 事实等）为项目自述，无第三方验证，且核心依赖商业数据平面。"
+          },
+          {
+            "field": "formatting",
+            "note": "受众标注 analyst 缺乏来源支持，来源面向开发者与 agent 使用者。"
+          }
+        ],
+        "overall_comment": "摘要抓住了技能库与 MCP 接入要点，与 Agent 主题高度相关；但摘要与 README 存在数量不一致（25 vs 81 skills），数据规模均为自述，需谨慎。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 10,
+      "total_count": 10,
+      "passed_count": 8
+    }
+  },
+  "errors": []
+}

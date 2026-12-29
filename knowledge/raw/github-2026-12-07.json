@@ -113,6 +113,62 @@
         "transformers"
       ],
       "readme_excerpt": "Noether Framework\nNoether is Emmi AI’s open software framework for Engineering AI . Built on\ntransformer building blocks , it delivers the full engineering stack, allowing teams to build,\ntrain, and operate industrial simulation models across engineering verticals, eliminating the need for component\nre-engineering or an in-house deep learning team.\nKey Features\nModular Transformer Architecture: Built on building blocks optimized for physical systems.\nHardware Agnostic: Seamless execution across CPU, MPS (Apple Silicon), and NVIDIA GPUs.\nIndustrial Grade: Designed for high-fidelity industrial simulations and engineering verticals.\nReady for Scale: Built-in support for Multi-GPU and SLURM cluster environments.\nTable of contents\nInstallation\nPre-requisites\nWorking with the source code\nHow to clean up and do a fresh installation\nWorking with pre-built packages\nQuickstart\nRecipes\nPerformance Benchmarks\nContributing\nGuidelines\nThird-party contributors\nConfiguring IDEs\nSupported systems\nLicensing\nEndorsements\nCiting\nInstallation\nIt is possible to use the framework either from source or from the pre-built packages.\nPre-requisites\ninstall uv as the package manager on your system\nclone the r"
+    },
+    {
+      "name": "linjc16/Rec-R1",
+      "url": "https://github.com/linjc16/Rec-R1",
+      "summary": "[TMLR 2025] A general framework for bridging LLMs and recommendation systems via reinforcement learning. https://arxiv.org/pdf/2503.24289",
+      "stars": 142,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Rec-R1: Bridging Generative Large Language Models and User-Centric Recommendation Systems via Reinforcement Learning\n<a href=\"\nREC-R1 is a general framework that bridges generative large language models (LLMs) and recommendation systems via reinforcement learning. Check the paper here.\nNews\n[2026/01/28] We have reorganized the repository structure for better code organization and readability.\n[2025/10/11] Rec-R1 is accepted by TMLR!\n[2025/03/31] We release the code and paper. We are running more experiments such as more LLM4Rec tasks and more datasets. More results are coming!\nInstallation\nQuick Start\nThis guide demonstrates the complete workflow using sparse retrieval (Lucene-based BM25) as an example. The process includes: (1) data preparation, (2) building a search index, (3) training the model with reinforcement learning, and (4) evaluation. The same workflow can be adapted for dense retrieval methods.\nData Preparation\nBuild a Lucene Database\nSee the src/Lucene/README.md file.\nRequired Data Downloads\nBefore building the Lucene database, you need to download the following data files and place them in the specified locations:\nDataset File Path Google Drive Link\nESCI data/esci/raw"
+    },
+    {
+      "name": "Valdecy/pyCombinatorial",
+      "url": "https://github.com/Valdecy/pyCombinatorial",
+      "summary": "This library provides a comprehensive suite of algorithms to solve the Traveling Salesman Problem (TSP), ranging from Exact Algorithms, Heuristics, Metaheuristics and Reinforcement Learning techniques. It includes over 60 methods for tackling TSP instances.",
+      "stars": 141,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "pyCombinatorial\nNew to Python or prefer a graphical interface? The pyCombinatorial Web App lets you run your analysis in clicks, not lines of code.\nPreview -- pyCombinatorial Web App -- in Google Colab\nThis Google Colab Demo is intended for quick demos only. For the best experience, run the Web UI locally or open it directly in a full browser.\nIntroduction\npyCombinatorial is a Python-based library designed to tackle the classic Traveling Salesman Problem (TSP) through a diverse set of Exact Algorithms , Heuristics , Metaheuristics , and Reinforcement Learning . It brings together well-established and cutting-edge methodologies, offering end users a flexible toolkit to generate high-quality solutions for TSP instances of varying sizes and complexities.\nTechniques: 2-opt ; 2.5-opt ; 3-opt ; 4-opt ; 5-opt ; Or-opt ; 2-opt Stochastic ; 2.5-opt Stochastic ; 3-opt Stochastic ; 4-opt Stochastic ; 5-opt Stochastic ; Ant Colony Optimization ; Adaptive Large Neighborhood Search ; Bellman-Held-Karp Exact Algorithm ; Bitonic Tour ; Branch & Bound ; BRKGA (Biased Random Key Genetic Algorithm); Brute Force ; Cheapest Insertion ; Christofides Algorithm ; Clarke & Wright (Savings Heuristic); Conca"
+    },
+    {
+      "name": "ModelTC/GenRL",
+      "url": "https://github.com/ModelTC/GenRL",
+      "summary": "Reinforcement Learning Framework for Visual Generation",
+      "stars": 138,
+      "language": "Python",
+      "topics": [
+        "dpo",
+        "grpo",
+        "imagegeneration",
+        "infra",
+        "reinforcement-learning",
+        "rl",
+        "videogeneration",
+        "wan",
+        "wan-video",
+        "wan21"
+      ],
+      "readme_excerpt": "GenRL\nReinforcement Learning Framework for Visual Generation\nGenRL is a scalable, modular reinforcement learning framework for optimizing visual generation models — from images to videos — with plug-and-play reward functions, multi-GPU distributed training, and first-class support for diffusion & flow-based generators.\n🚀 Getting Started · 📖 Algorithms · 🏛️ Model Zoo · 📊 Performance · 🏗️ Architecture\n✨ Highlights\n🎯 Unified RL for Visual Generation — A single framework covering text-to-image (T2I), text-to-video (T2V), and image-to-video (I2V) generation\n🏆 Production-Ready Models — High-performance RL-trained checkpoints available on HuggingFace, optimized for aesthetic quality, motion coherence, and text alignment\n🔄 Multi-Paradigm Support — Native support for both Diffusion and Rectified Flow generation paradigms via unified SDE formulation\n🧩 Modular Reward System — Plug-and-play reward functions: aesthetic scores, text-alignment, motion quality, OCR accuracy, and custom user-defined rewards\n📝 High-Quality Training Data — Carefully curated 200k filtered prompts for optimal RL training performance\n⚡ Scalable & Efficient — Multi-node FSDP training with activation checkpointing, LoRA /"
+    },
+    {
+      "name": "TianciGao/DiffPPO",
+      "url": "https://github.com/TianciGao/DiffPPO",
+      "summary": "Combining Diffusion Models with PPO to Improve Sample Efficiency and Exploration in Reinforcement Learning",
+      "stars": 138,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "DiffPPO: PPO with a Diffusion Action Prior\nResearch code for PPO-DAP, a method for improving exploration in continuous-control reinforcement learning.\nPPO-DAP combines Proximal Policy Optimization (PPO) with a diffusion model that suggests actions for a given state. The model first learns from recorded trajectories. During online training, a critic scores its suggestions, which provide a small additional learning signal for the policy. PPO's probability ratios, advantage estimates, and critic updates use only fresh environment interactions.\nThis repository implements the method described in our paper. The Python package is named ppo dap .\nResearch overview\nThe paper evaluates PPO-DAP on eight MuJoCo tasks with an online budget of one million environment steps per task, following offline pretraining. It reports improved early learning and final returns that match or exceed the strongest on-policy baselines on six of the eight tasks. See the paper for the full comparisons and protocol.\nHow it works\n1. Learn action suggestions. Train a state-conditioned diffusion model on recorded trajectories.\n2. Collect new experience. Run the current policy in the environment and compute PPO's trai"
+    },
+    {
+      "name": "XinXU-USTC/Composition-RL",
+      "url": "https://github.com/XinXU-USTC/Composition-RL",
+      "summary": "[Neurips 2026] Official repository for the paper \"Composition-RL: Compose Your Verifiable Prompts for Reinforcement Learning of Large Language Models\"",
+      "stars": 138,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Composition-RL: Compose Your Verifiable Prompts for Reinforcement Learning of Large Language Models\nXin Xu 1,2 ,\nClive Bai 1 ,\nKai Yang 1 ,\nTianhao Chen 2, ,\nYangkun Chen 1 ,\nWeijie Liu 1 ,\nHao Chen 2 ,\nYang Wang 3, ,\nSaiyong Yang 1† ,\nCan Yang 2†\n1 Tencent HY&emsp;\n2 The Hong Kong University of Science and Technology&emsp;\n3 The University of Hong Kong&emsp;\n📝 News\n[2026/09/24] Our Paper is accepted to NeurIPS 2026!\n[2026/03/17] We released a new compositional training set, Polaris-Composition-1323K, constructed from Polaris53K.\n[2026/03/03] We released our evaluation and data generation codes.\n[2026/02/12] We released the paper and datasets & models!\n🧠 Overview\nComposition-RL is a data-efficient RLVR approach that combats the growing number of “too-easy” prompts (pass-rate = 1) by automatically composing multiple verifiable problems into a single, harder yet still-verifiable prompt, and then performing RL on these compositional prompts to maintain informative training signals.\nAcross 4B–30B models, Composition-RL consistently improves reasoning performance over RL on the original dataset, gains further boost with a curriculum that gradually increases composition depth, and enable"
     }
   ]
 }

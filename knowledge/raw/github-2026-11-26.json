@@ -1,0 +1,181 @@
+{
+  "source": "github",
+  "collected_at": "2026-11-26T00:00:00Z",
+  "items": [
+    {
+      "name": "l3yx/intentlang",
+      "url": "https://github.com/l3yx/intentlang",
+      "summary": "The next-generation AI Agent framework driven by Intent Engineering. Move beyond turn-based Function Calling to embrace code-level intent expression and embedded execution.                         An AI-Native, Intent-Oriented Programming Language built on Python.",
+      "stars": 101,
+      "language": "Python",
+      "topics": [
+        "agentframework",
+        "ai",
+        "ai-agent",
+        "llm",
+        "python"
+      ],
+      "readme_excerpt": "Intent-Driven Embedded AI Programming Framework\nAn AI-Native, Intent-Oriented Programming Language built on Python\n⚡️ IntentLang in One Glance: When Natural Language Becomes Code\nThis is not a prompt.\nThis is not function calling.\nThis is executable natural language embedded directly into Python.\nIntentLang allows you to write intent-driven programs , where:\nStrings are no longer passive data\nNatural language becomes a first-class executable expression\nAI reasoning participates directly in program control flow\nReal Python objects are manipulated at runtime, not serialized into prompts\nIntentLang is not an AI framework in the traditional sense.\nIt is an experiment in AI-native programming :\ntreating human intent as a first-class, executable construct inside a general-purpose programming language.\nRead more:\nIntentLang: Rebuilding AI Agents with First Principles and Intent Engineering\nIntentLang：以第一性原理与意图工程重建 AI Agent\n为了创造 AI-native programming language, 我 hack 了 CPython 的 str\nWhy IntentLang?\nIntentLang fundamentally rethinks how AI agents work:\nTraditional Agents IntentLang\n🔧 Discrete function calls 🎯 Continuous code execution\n📦 Data in context 🔗 Data in runtime (Schema-only)\n🔌 Tool"
+    },
+    {
+      "name": "ChenLiu-1996/LM-Dispersion",
+      "url": "https://github.com/ChenLiu-1996/LM-Dispersion",
+      "summary": "[𝗜𝗖𝗠𝗟 𝟮𝟬𝟮𝟲] Dispersion loss counteracts embedding condensation and improves generalization in small language models",
+      "stars": 136,
+      "language": "Python",
+      "topics": [
+        "condensation",
+        "cosine-similarity",
+        "dispersion",
+        "dispersive",
+        "embedding",
+        "embedding-condensation",
+        "embedding-vectors",
+        "geometric-learning",
+        "icml",
+        "icml-2026",
+        "large-language-models",
+        "latent-space",
+        "llm",
+        "llm-training",
+        "llms",
+        "manifold-learning",
+        "mid-training",
+        "pre-training",
+        "small-language-models"
+      ],
+      "readme_excerpt": "LM-Dispersion\nThis is the author's repository for the ICML 2026 paper\nDispersion loss counteracts embedding condensation and improves generalization in small language models.\nThe official version is hosted at the Lab GitHub repo.\nYou are encouraged to read the illustrated walkthrough of the paper on the project website.\nA 5-minute intro to this paper\nThis paper presents an observation-driven improvement on language model training.\nWe observe a geometric phenomenon which we term embedding condensation , where token embeddings collapse into a narrow cone-like subspace in smaller language models. We then design a training objective called dispersion loss to counteract the effect.\nFeature 1 : Larger model, less condensation.\nWithin the same model family, smaller models exhibit more severe embedding condensation, with token embeddings collapsing toward near-parallel directions, while larger models resist this collapse.\nThis effect is also quite robust to the choice of input datasets.\nFeature 2 : Reproducible when controlling for confounders.\nTo isolate the effect of model size from other confounding factors, we conduct a controlled experiment where we pre-train GPT2-like models, varying"
+    },
+    {
+      "name": "traceloop/openllmetry",
+      "url": "https://github.com/traceloop/openllmetry",
+      "summary": "Open-source observability for your GenAI or LLM application, based on OpenTelemetry",
+      "stars": 7606,
+      "language": "Python",
+      "topics": [
+        "artifical-intelligence",
+        "datascience",
+        "generative-ai",
+        "good-first-issue",
+        "good-first-issues",
+        "help-wanted",
+        "llm",
+        "llmops",
+        "metrics",
+        "ml",
+        "model-monitoring",
+        "monitoring",
+        "observability",
+        "open-source",
+        "open-telemetry",
+        "opentelemetry",
+        "opentelemetry-python",
+        "python"
+      ],
+      "readme_excerpt": "<a href=\"\n<a href=\"\nOpen-source observability for your LLM application\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n<a href=\"\n🎉 New :\nOur semantic conventions are now part of OpenTelemetry! Join the discussion and help us shape the future of LLM observability.\nLooking for the JS/TS version? Check out OpenLLMetry-JS.\nOpenLLMetry is a set of extensions built on top of OpenTelemetry that gives you complete observability over your LLM application. Because it uses OpenTelemetry under the hood, it can be connected to your existing observability solutions - Datadog, Honeycomb, and others.\nIt's built and maintained by Traceloop under the Apache 2.0 license.\nThe repo contains standard OpenTelemetry instrumentations for LLM providers and Vector DBs, as well as a Traceloop SDK that makes it easy to get started with OpenLLMetry, while still outputting standard OpenTelemetry data that can be connected to your observability stack.\nIf you already have OpenTelemetry instrumented, you can just add any of our instrumentations directly.\n🚀 Getting Started\nThe easiest way to get started is to use our SDK.\nFor a complete guide, go to our docs.\nInsta"
+    },
+    {
+      "name": "patrickdappollonio/dux",
+      "url": "https://github.com/patrickdappollonio/dux",
+      "summary": "Dux is a terminal UI that lets you run multiple AI coding agents side by side, each in its own git worktree, with full companion terminals, macros, commit generation, and a command palette that knows more tricks than you do.",
+      "stars": 74,
+      "language": "Rust",
+      "topics": [],
+      "readme_excerpt": "dux\nYour AI agents deserve a proper office. dux (pronounced \"dooks\") is a terminal UI that lets you run multiple AI coding agents side by side, each in its own git worktree, with full companion terminals, macros, commit generation, and a command palette that knows more tricks than you do.\nNo protocol layers. No adapters. No JSON-RPC. Just real CLIs running in real terminals.\nOh, and it's fast and consumes low resources: more RAM is left for Claude, Codex or any of the other agents 👍\nWhy dux?\nMost AI coding tools give you one agent in one directory. dux gives you unlimited agents across unlimited worktrees , all visible at once. Spawn five agents on five branches and let them work in parallel. Fork a session to try a different approach without losing the original. Open companion terminals next to your agents for builds, tests, or just poking around.\nEvery agent runs through a PTY, the same pseudo-terminal your shell uses. That means the CLI tool (Claude, Codex, OpenCode, or literally anything else) runs exactly like it would in your regular terminal. Your MCP servers, hooks, skills, slash commands, and permission dialogs all work. We don't mess with your setup.\nInstall\nHomebrew (mac"
+    },
+    {
+      "name": "camunda/camunda-bpmn-js",
+      "url": "https://github.com/camunda/camunda-bpmn-js",
+      "summary": "Embeddable Camunda modeling distributions based on bpmn-js",
+      "stars": 129,
+      "language": "JavaScript",
+      "topics": [],
+      "readme_excerpt": "camunda-bpmn-js\nEmbeddable Camunda modeling distributions based on bpmn-js.\nUsage\nThis project is designed to deliver different BPMN modeling distributions. Instead of creating custom Modeler implementations based on bpmn-js, choose one of the existing packages to mirror the modeling experience of Camunda's modeling products.\nUse a pre-packaged distribution\nor install it via npm\ninto your web-application.\nCheckout the docs to learn more about the available distributions.\nBuild and Run\nPrepare the project by installing all dependencies:\nThen, depending on your use-case, you may run any of the following commands:\nRelated\ncamunda-bpmn-js builds on top of a few powerful tools:\nbpmn-js: View and edit BPMN 2.0 diagrams in the browser\ndiagram-js: Diagram rendering and editing toolkit\nbpmn-js-properties-panel: A panel for (technical) properties editing\nbpmn-js-element-templates: Domain specific editing for bpmn-js\nbpmn-js-create-append-anything: A create/append anything extension for bpmn-js\nbpmn-moddle: A BPMN 2.0 diagram reader/writer with extensions for Camunda 7 and Camunda 8\ncamunda-bpmn-js-behaviors: Camunda specific behaviors for bpmn-js\nLicense\nMIT\nUses bpmn-js licensed under the b"
+    },
+    {
+      "name": "future-agi/future-agi",
+      "url": "https://github.com/future-agi/future-agi",
+      "summary": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "stars": 7400,
+      "language": "Python",
+      "topics": [
+        "agent-evaluation",
+        "ai-agents",
+        "ai-evals",
+        "ai-gateway",
+        "ai-observability",
+        "evals",
+        "evaluation-framework",
+        "guardrails",
+        "hallucination-detection",
+        "llm-evaluation",
+        "llm-observability",
+        "llm-tracing",
+        "llmops",
+        "model-evaluation",
+        "observability",
+        "opentelemetry",
+        "rag-evaluation",
+        "simulation",
+        "telemetry",
+        "tracing"
+      ],
+      "readme_excerpt": "<a href=\"\nThe infrastructure for self-improving AI agents\nFuture AGI turns an agent's traces, evaluations and simulations into improvements to the agent, and is open source and self-hostable.\n·\nSelf-host ·\n<a href=\" ·\n<a href=\"\nSDKs:\n<a href=\" ·\n<a href=\" ·\n<a href=\" ·\n<a href=\" ·\n<a href=\" ·\n·\nEnglish ·\n简体中文 ·\n日本語 ·\n한국어 ·\nEspañol ·\nPortuguês ·\nFrançais ·\nDeutsch\nHow it works\nA better model helps every agent. But a model alone doesn't know which of last week's answers were wrong, can't test a fix before your users see it, and can't tell whether the fix broke something else. Future AGI does that work for you, in a loop around your agent.\n1. Trace every run of your agent, step by step. Tracing · Sessions and users · Live evals · Instant eval · Dashboards · Alerts · Error Feed · Insights\n2. Evaluate each run and see why it passed or failed. Agent, LLM and code evals · Jev · Composite evals · Datasets · Experiments · Annotations · Evals in CI\n3. Simulate realistic users against your agent in a test world built around it. Environments · Scenarios and personas · Text and voice · Scenarios from real traffic · Debug failures\n4. Improve the agent: find a change that fixes the failures and p"
+    },
+    {
+      "name": "rextanka/zero-cost-cline",
+      "url": "https://github.com/rextanka/zero-cost-cline",
+      "summary": "Tired of paying for frontier AI models? Break free with this guide to 100% local, private LLM code generation on Apple Silicon. Optimized for 24GB+ Macs, it uses Ollama + Cline to build a disciplined, free agentic workflow. Learn to write system rules, configure custom Modelfiles, and run strict two-layer test suites.",
+      "stars": 74,
+      "language": "unknown",
+      "topics": [],
+      "readme_excerpt": "zero-cost-cline\nBuild, test, and run private AI-assisted coding agent workflows entirely on-device with zero cloud costs or API keys.\nThis repository contains a comprehensive, step-by-step setup guide and technical walkthrough for configuring a fully local, private AI software engineering agent on an Apple Silicon Mac.\nBy pairing Ollama (the model server) with Cline (the advanced VS Code agent extension), this guide demonstrates how to break free from frontier model subscriptions and API paywalls. You will configure a highly disciplined, human-in-the-loop agentic workflow tailored precisely for local inference hardware.\n🚀 Looking for the code? A fully completed, working reference implementation built by following this guide can be found at\nWhy Use This Guide?\nZero API Spend: Perfect for developers, students, and hobbyists on a budget who want to experiment with advanced agentic software engineering without recurring costs.\n100% Private & Offline: Everything runs entirely on-device. No code snippets or data ever leave your machine.\nCalibrated for Real Hardware: The guide is rigorously tuned for two baseline configurations:\n24GB Unified Memory (e.g., MacBook Air M4) running efficient"
+    },
+    {
+      "name": "Mossy1022/Smart-Connections-Visualizer",
+      "url": "https://github.com/Mossy1022/Smart-Connections-Visualizer",
+      "summary": "Visualize your notes and see links to related content with AI embeddings. Use local models or 100+ via APIs like Claude, Gemini, ChatGPT & Llama 3",
+      "stars": 128,
+      "language": "CSS",
+      "topics": [
+        "chatgpt",
+        "d3",
+        "obsidian",
+        "obsidian-plugin"
+      ],
+      "readme_excerpt": "Smart Connections Visualizer v1.0\nWelcome to the Smart Connections Visualizer Plugin! This plugin integrates seamlessly with the Smart Connections tool, offering an advanced, interactive way to visualize connections between your notes. My goal is to enhance your ability to discover relationships and insights within your notes, transforming the way you interact with and understand your information.\nWatch the Demo\nInstall Smart Connections Visualizer\nUPDATE\nThis displays connections for a single note. If you'd like to visualize clusters between multiple notes or all within your entire vault, check out Smart Connections Vault Visualizer\nFeatures\nDynamic Force-Directed Graph: Visualize connections as a force-directed graph where nodes represent notes or specific excerpts from them and edges represent connections.\nEasily view more relevant connections: The distances between nodes and the central node (currently viewed note) are proportional to the relevance of the connections. The closer the distance to the main node, the more relevant the connection is. You can also adjust min and mx width of links to better distinguish these notes/blocks based on relevance.\nAdjustable Visualization Se"
+    },
+    {
+      "name": "truefoundry/trueforge",
+      "url": "https://github.com/truefoundry/trueforge",
+      "summary": "The open-source agent harness - the runtime layer that turns an LLM into a working agent.",
+      "stars": 7368,
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "agentic-ai",
+        "agents",
+        "engineering-team",
+        "harness",
+        "harness-engineering"
+      ],
+      "readme_excerpt": "<a href=\"\nThe open-source agent harness - the runtime layer that turns an LLM into a working agent\nTrueForge\nTrueForge runs the agent execution loop for you - model calls, MCP tools, skills, sandboxing, approvals, context management, and session state - and exposes it three ways: a chat UI , an HTTP API with a TypeScript SDK , and an embeddable UI SDK .\nWhy TrueForge?\nBuilding an agent is easy. Running one well is not - you need streaming, session persistence, tool servers, sandboxing, approvals, and a UI. TrueForge gives you that out of the box:\nInitial setup from catalogs - configure models, MCP servers, skills, and a sandbox once; agents pick from what you connected. Presets come from shipped YAML catalogs you can customize.\nAny model provider - OpenAI, Anthropic, Google Gemini, and other catalog providers, or any OpenAI-compatible endpoint.\nMCP tools - remote MCP servers with header auth or OAuth, including in-chat authorization.\nSkills - git-backed SKILL.md instruction packs, loaded on demand in the sandbox.\nSandbox as a tool - isolated code/file execution (Daytona today; more providers planned), provisioned only when needed. Secrets stay in the harness.\nHuman checkpoints - to"
+    },
+    {
+      "name": "FaustoS88/Pydantic-AI-Pinescript-Expert",
+      "url": "https://github.com/FaustoS88/Pydantic-AI-Pinescript-Expert",
+      "summary": "PineScript Expert: A Retrieval-Augmented Generation (RAG) agent using Pydantic AI that provides accurate Pine Script v6 guidance. It answers questions, offers code examples, and generates custom indicators/strategies for TradingView. Combines vector search with LLM capabilities for precise Pine Script programming assistance.",
+      "stars": 72,
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "pinescript",
+        "pydantic-ai",
+        "python",
+        "rag",
+        "tradingview"
+      ],
+      "readme_excerpt": "Pine Script Expert\nAnswers and Pine Script v6 code grounded in the official documentation.\nQuick Start · Usage · How It Works · Evaluation · Configuration · Troubleshooting\nA Pydantic AI agent that answers questions about Pine Script v6, TradingView's language for indicators and strategies, and writes Pine Script code. It looks up the official documentation, indexed in PostgreSQL with pgvector, through a retrieval tool (RAG).\nFeatures\nAnswers and Pine Script code grounded in the v6 documentation. Hybrid search combines vector and full-text results by rank fusion, then MMR drops near-duplicates.\nThree interfaces: a Streamlit web UI that keeps the chat history between sessions, an interactive shell, and single queries from the command line.\nOpenAI by default, or any OpenRouter model, with presets for common choices.\nAnswers evaluated on recent Pine Script features, with and without the documents, and with RAGAS (results below).\nOptional traces of every answer in Logfire or Langfuse, with time, tokens and cost.\nQuick Start\nYou need Python 3.11 or later, PostgreSQL with the pgvector extension, and an OpenAI API key for embeddings and the default model. An OpenRouter API key is optional"
+    }
+  ]
+}

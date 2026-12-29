@@ -1,0 +1,975 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-10-27T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": 6.4,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/AIAnytime/Document-Buddy-App",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 7,
+        "originality": 4,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "未说明 Unstructured 解析 PDF 与 LangChain 编排等已给出的细节"
+        },
+        {
+          "field": "formatting",
+          "note": "输入 topics 为空，标签与受众需补充"
+        }
+      ],
+      "overall_comment": "摘要准确概括本地 RAG 栈，技术细节限于 README 已述的 LangChain、Unstructured、Qdrant 容器化；属常规教学型项目，创新性有限，且缺少评测与工程化证据。",
+      "raw": {
+        "name": "AIAnytime/Document-Buddy-App",
+        "url": "https://github.com/AIAnytime/Document-Buddy-App",
+        "summary": "Built using Open Source Stack (Llama 3.2 Model, BGE Embeddings, and Qdrant running locally within a Docker Container)",
+        "stars": 153,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "📄 Document Buddy App\nDocument Buddy App is a powerful Streamlit-based application designed to simplify document management. Upload your PDF documents, create embeddings for efficient retrieval, and interact with your documents through an intelligent chatbot interface. 🚀\n🛠️ Features\n📂 Upload Documents : Easily upload and preview your PDF documents within the app.\n🧠 Create Embeddings : Generate embeddings for your documents to enable efficient search and retrieval.\n🤖 Chatbot Interface : Interact with your documents using a smart chatbot that leverages the created embeddings.\n📧 Contact : Get in touch with the developer or contribute to the project on GitHub.\n🌟 User-Friendly Interface : Enjoy a sleek and intuitive UI with emojis and responsive design for enhanced user experience.\n🖥️ Tech Stack\nThe Document Buddy App leverages a combination of cutting-edge technologies to deliver a seamless and efficient user experience. Here's a breakdown of the technologies and tools used:\nLangChain : Utilized as the orchestration framework to manage the flow between different components, including embeddings creation, vector storage, and chatbot interactions.\nUnstructured : Employed for robust PDF pr"
+      },
+      "analysis": {
+        "summary": "基于 Streamlit 的本地 RAG 文档问答应用，使用 Llama 3.2、BGE 嵌入与 Docker 内 Qdrant，支持 PDF 上传、建索引与聊天检索。",
+        "tech_highlights": [
+          "LangChain 编排嵌入生成、向量存储与对话检索流程",
+          "Llama 3.2 本地模型 + BGE 嵌入 + Qdrant 向量库的全开源栈",
+          "Qdrant 通过 Docker 容器本地部署，数据不出本机",
+          "Unstructured 解析 PDF，Streamlit 提供上传预览与聊天界面"
+        ],
+        "relevance_score": 6,
+        "reason": "典型的本地 RAG 教学/演示项目，技术栈主流且可复现，适合作为入门参考；但功能与架构较为常规，未见显著创新或生产级工程化（如评测、权限、扩展性）证据，短期直接价值有限。",
+        "suggested_tags": [
+          "rag",
+          "llm",
+          "langchain",
+          "qdrant",
+          "streamlit",
+          "vector-database",
+          "local-llm"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": 6.2,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/deeplethe/utopia",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 5,
+        "relevance": 7,
+        "originality": 6,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "“世界模型”表述来自项目自述，缺少可验证定义"
+        },
+        {
+          "field": "technical_depth",
+          "note": "pgvector、GraphRAG 等栈细节在摘录中未直接出现，属推断"
+        }
+      ],
+      "overall_comment": "摘要抓住了双时态、本体与自托管定位，但 README 摘录以理念和路线图为主，缺少可核实的基准、成熟度与实现细节，技术深度证据不足。",
+      "raw": {
+        "name": "deeplethe/utopia",
+        "url": "https://github.com/deeplethe/utopia",
+        "summary": "World's first open-source enterprise world model.",
+        "stars": 7794,
+        "language": "Rust",
+        "topics": [
+          "agent-memory",
+          "bitemporal",
+          "graphrag",
+          "knowledge-base",
+          "knowledge-graph",
+          "llm",
+          "ontology",
+          "pgvector",
+          "postgresql",
+          "rag",
+          "rust",
+          "self-hosted",
+          "semantic-search",
+          "temporal-knowledge-graph",
+          "world-model"
+        ],
+        "readme_excerpt": "Utopia\nPhilosophy · Quick start · Features · Roadmap\nThe enterprise world model built by DeepLethe. It is the first open substrate for knowledge engineering that learns passively and governs itself. Where a knowledge graph or a vector store works to hold present knowledge, Utopia puts time awareness and ontology in the base layer: the knowledge system evolves as material arrives, and conflict detection, reasoning and decision making all run against that ontology. It deploys offline, so a company can stand up a knowledge foundation, a decision core its agents can trust, and a compliance audit trail on hardware it controls.\nPlease note: we would rather this project were not framed as an open-source take on Palantir. It is a different route to enterprise intelligence, built bottom up from knowledge governance to trustworthy decisions and simulation .\nPhilosophy\nWe gave it a somewhat romantic name, Utopia . Ptolemy's geocentric model was taken for truth for a very long time, then falsified step by step by Copernicus, Kepler, Galileo and Newton. Looking back, what we keep is not only that heliocentrism turned out to be right; it is how that history unfolded.\nWhere existing vector stores"
+      },
+      "analysis": {
+        "summary": "DeepLethe 开源的 Rust 企业级“世界模型”知识底座，以双时态与本体为底层，支持知识图谱、GraphRAG、语义检索与离线自托管部署。",
+        "tech_highlights": [
+          "双时态（bitemporal）时间感知与本体置于基础层，支持冲突检测与推理",
+          "融合知识图谱、GraphRAG、pgvector 语义检索的混合知识工程栈",
+          "Rust 实现，可离线自托管，强调合规审计追踪",
+          "面向 Agent 的可信决策核心与记忆层"
+        ],
+        "relevance_score": 6,
+        "reason": "方向有价值（时态知识图谱 + 本体 + RAG 融合、自托管合规），但 README 摘录以理念与路线图为主，缺少可核实的基准、成熟度与生态证据，短期落地价值不确定，值得关注但需进一步验证。",
+        "suggested_tags": [
+          "rust",
+          "knowledge-graph",
+          "rag",
+          "temporal-database",
+          "ontology",
+          "self-hosted",
+          "agent-memory"
+        ],
+        "audience": [
+          "developer",
+          "researcher",
+          "architect"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": 5.95,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/ziho7/agnes-skills",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 5,
+        "relevance": 6,
+        "originality": 4,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "未说明 API 调用方式、错误处理或密钥管理细节"
+        },
+        {
+          "field": "formatting",
+          "note": "语言字段为 unknown，标签与受众信息缺失"
+        }
+      ],
+      "overall_comment": "摘要准确列出技能与生成能力，但项目本质是第三方商业 API 的薄封装，技术深度与原创性有限，仅对特定 Claude Code 用户有价值。",
+      "raw": {
+        "name": "ziho7/agnes-skills",
+        "url": "https://github.com/ziho7/agnes-skills",
+        "summary": "Claude Code skills for Agnes AI image and video generation APIs",
+        "stars": 78,
+        "language": "unknown",
+        "topics": [],
+        "readme_excerpt": "Agnes Skills\nClaude Code skills for the Agnes AI platform — image and video generation APIs.\nSkills\nSkill Description\nagnes-imagegen Text-to-image, image-to-image, multi-image composition using Agnes Image 2.0 Flash\nagnes-videogen Text-to-video, image-to-video, keyframe interpolation using Agnes Video V2.0\nInstallation\nCopy the skill folders into your Claude Code skills directory:\nOr symlink them:\nPrerequisites\n1. Get an API key from Agnes AI Platform\n2. Set your API key as an environment variable or replace YOUR API KEY in the skill files\nUsage\nOnce installed, Claude Code will automatically invoke the skills when you ask to generate images or videos with Agnes.\nExamples:\n\"Generate an image of a cat on a beach at sunset using agnes\"\n\"Create a video from this image using agnes\""
+      },
+      "analysis": {
+        "summary": "为 Claude Code 提供 Agnes AI 图像与视频生成 API 的技能包，含文生图、图生图、多图合成及文生视频、图生视频、关键帧插值。",
+        "tech_highlights": [
+          "封装 Agnes Image 2.0 Flash 与 Video V2.0 的生成能力",
+          "以 Claude Code skill 形式安装，可自动触发调用",
+          "支持多图合成与关键帧插值等进阶视频功能"
+        ],
+        "relevance_score": 5,
+        "reason": "项目规模小、依赖第三方商业 API 与密钥，仅对使用 Claude Code 且需要 Agnes 生成能力的用户有直接价值，通用性有限。",
+        "suggested_tags": [
+          "claude-code",
+          "ai-skills",
+          "image-generation",
+          "video-generation",
+          "api-wrapper"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "source": "github",
+      "source_index": 7,
+      "alignment_valid": true,
+      "weighted_total": 6.6,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/google-research/perch-hoplite",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 5,
+        "originality": 7,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "relevance",
+          "note": "主要面向机器感知/生物声学嵌入，与 LLM/Agent 的直接关联较弱。"
+        },
+        {
+          "field": "technical_depth",
+          "note": "摘录未展示向量索引、主动学习采样策略或分类器训练细节。"
+        }
+      ],
+      "overall_comment": "摘要准确描述嵌入存储与主动学习工作流，但场景偏生物声学，与 AI/LLM/Agent 直接相关性有限；预计算嵌入加速分类器开发的思路有一定特色。",
+      "raw": {
+        "name": "google-research/perch-hoplite",
+        "url": "https://github.com/google-research/perch-hoplite",
+        "summary": "Tooling for agile modeling on large machine perception embedding databases.",
+        "stars": 136,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "Perch Hoplite\nHoplite is a system for storing large volumes of embeddings from machine\nperception models. We focus on combining vector search with active learning\nworkflows, aka agile modeling.\nIn brief, agile modeling is a process for rapidly developing classifiers using\nembeddings from a pre-trained 'foundation' model. For bioacoustics work, we\nfind that new classifiers can often be developed for new signals in under\nan hour.\nHow does it work?\nWe first use a bioacoustics model to convert your unlabeled audio data into\nembeddings - these are like semantic 'fingerprints' of 5-second audio clips.\nThen, you can search the embeddings of your data by providing an example of\nwhat you're looking for. You then give feedback on the results - which examples\nare and are not what you're looking for. From this feedback, we can quickly\ntrain a classifier. You can then improve on the classifier with\nactive learning : Examine the classifier outputs, provide more feedback, and\nre-train the classifier.\nA key feature of this workflow is that we pre-compute the embeddings. This\nmay take a while if you have a large amount of data, but the subsequent search\nand classifier training is very efficient.\nTo"
+      },
+      "analysis": {
+        "summary": "Google Research 的 Hoplite 系统，用于存储大规模机器感知嵌入，结合向量搜索与主动学习实现快速分类器开发，主打生物声学场景。",
+        "tech_highlights": [
+          "面向大规模嵌入数据库的向量搜索与主动学习工作流集成",
+          "预计算嵌入以加速后续搜索与分类器训练",
+          "基于预训练基础模型嵌入的敏捷建模，声称新信号分类器可在一小时内开发"
+        ],
+        "relevance_score": 7,
+        "reason": "对嵌入检索与主动学习结合的工程实践有直接参考价值，但应用场景偏生物声学，通用性有限，且 README 摘录未展示具体实现细节。",
+        "suggested_tags": [
+          "embeddings",
+          "vector-search",
+          "active-learning",
+          "bioacoustics",
+          "machine-perception"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.95,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/remiphilippe/mcp-unreal",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及依赖 UE 5.7 与 Remote Control API 插件这一关键前置条件"
+            },
+            {
+              "field": "formatting",
+              "note": "输入 tags 为空，需补充标签与受众标注"
+            }
+          ],
+          "overall_comment": "摘要准确覆盖核心能力与工具数量，技术细节有 README 支撑（Go 单二进制、Remote Control API 端口 30010、49 个工具），与 AI 编码代理直接相关；但缺少工具质量与稳定性验证证据，受众与标签信息不完整。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 6.4,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/AIAnytime/Document-Buddy-App",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 4,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未说明 Unstructured 解析 PDF 与 LangChain 编排等已给出的细节"
+            },
+            {
+              "field": "formatting",
+              "note": "输入 topics 为空，标签与受众需补充"
+            }
+          ],
+          "overall_comment": "摘要准确概括本地 RAG 栈，技术细节限于 README 已述的 LangChain、Unstructured、Qdrant 容器化；属常规教学型项目，创新性有限，且缺少评测与工程化证据。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 6.2,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/deeplethe/utopia",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 5,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "“世界模型”表述来自项目自述，缺少可验证定义"
+            },
+            {
+              "field": "technical_depth",
+              "note": "pgvector、GraphRAG 等栈细节在摘录中未直接出现，属推断"
+            }
+          ],
+          "overall_comment": "摘要抓住了双时态、本体与自托管定位，但 README 摘录以理念和路线图为主，缺少可核实的基准、成熟度与实现细节，技术深度证据不足。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 5.95,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/ziho7/agnes-skills",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 5,
+            "relevance": 6,
+            "originality": 4,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "未说明 API 调用方式、错误处理或密钥管理细节"
+            },
+            {
+              "field": "formatting",
+              "note": "语言字段为 unknown，标签与受众信息缺失"
+            }
+          ],
+          "overall_comment": "摘要准确列出技能与生成能力，但项目本质是第三方商业 API 的薄封装，技术深度与原创性有限，仅对特定 Claude Code 用户有价值。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.7,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/regolo-ai/brick-SR1",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及本地推理与 OpenAI/Anthropic 兼容网关的具体形态"
+            },
+            {
+              "field": "formatting",
+              "note": "语言字段标为 Python，但实际含 Go 网关，需说明"
+            }
+          ],
+          "overall_comment": "摘要准确描述路由机制与兼容网关，技术细节充分（六维 sigmoid 向量、PyTorch/FlashAttention、Go 网关管道通信、固定 checkpoint 版本）；路由算法为专有，效果与成熟度待验证。"
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": 7.75,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/mnfst/llm-gateway",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 5,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "README 摘录未提供路由策略、日志存储、性能或安全实现细节，技术深度受限。"
+            },
+            {
+              "field": "originality",
+              "note": "统一端点、路由、回退、成本追踪均为网关常见能力，特色证据不足。"
+            }
+          ],
+          "overall_comment": "摘要准确覆盖核心功能，与 AI 应用/Agent 基础设施高度相关；但同类 LLM 网关较多，差异化有限，且证据未涉及性能与安全细节。"
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": 8.2,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/MrDoe/OpenCodeRAG",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 8,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "未说明嵌入模型、向量存储、MCP 集成及 Shell 防护的具体实现或评估数据。"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 为空，标签体系缺失，需依赖分析补充。"
+            }
+          ],
+          "overall_comment": "摘要完整概括本地优先 RAG 工具包的多项能力，与 AI 编码代理痛点高度相关；一体化组合较有特色，但成熟度与性能无法从证据核实。"
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": 6.6,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/google-research/perch-hoplite",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 5,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "relevance",
+              "note": "主要面向机器感知/生物声学嵌入，与 LLM/Agent 的直接关联较弱。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "摘录未展示向量索引、主动学习采样策略或分类器训练细节。"
+            }
+          ],
+          "overall_comment": "摘要准确描述嵌入存储与主动学习工作流，但场景偏生物声学，与 AI/LLM/Agent 直接相关性有限；预计算嵌入加速分类器开发的思路有一定特色。"
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": 7.1,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/apache/hertzbeat",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 7,
+            "originality": 5,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "HertzBeat AI 与 MCP Server 的具体能力、模型和交互方式未在摘录中展开。"
+            },
+            {
+              "field": "originality",
+              "note": "监控、日志、告警一体化及 Prometheus 兼容属常见能力，AI 差异化证据有限。"
+            }
+          ],
+          "overall_comment": "摘要准确概括可观测性平台及 AI/MCP 能力，技术要点较具体；但 AI 功能描述较泛，项目主体仍是传统监控告警平台，AI 相关性中等。"
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": 7.8,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/devill/refakts",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 6,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "摘录仅列出问题与方案概述，未展示重构操作实现、支持命令清单或测试数据。"
+            },
+            {
+              "field": "originality",
+              "note": "精确重构替代整文件重写有针对性，但仅覆盖 TypeScript，生态与成熟度待验证。"
+            }
+          ],
+          "overall_comment": "摘要准确说明面向 AI 编码代理的 TypeScript 重构 CLI 及其减少 token 与出错的价值，相关性高；但证据未展示具体重构命令实现与可靠性验证。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 10,
+        "total_count": 10,
+        "passed_count": 6
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-10-27.json",
+    "knowledge/articles/2026-10-27-github-trending-remiphilippe-mcp-unreal.json",
+    "knowledge/articles/2026-10-27-github-trending-regolo-ai-brick-sr1.json",
+    "knowledge/articles/2026-10-27-github-trending-mnfst-llm-gateway.json",
+    "knowledge/articles/2026-10-27-github-trending-mrdoe-opencoderag.json",
+    "knowledge/articles/2026-10-27-github-trending-apache-hertzbeat.json",
+    "knowledge/articles/2026-10-27-github-trending-devill-refakts.json",
+    "knowledge/metrics/cost-2026-10-27.json"
+  ],
+  "flagged_at": "2026-12-29T01:15:52Z",
+  "iteration": 1,
+  "analyses_count": 4,
+  "analyses": [
+    {
+      "summary": "基于 Streamlit 的本地 RAG 文档问答应用，使用 Llama 3.2、BGE 嵌入与 Docker 内 Qdrant，支持 PDF 上传、建索引与聊天检索。",
+      "tech_highlights": [
+        "LangChain 编排嵌入生成、向量存储与对话检索流程",
+        "Llama 3.2 本地模型 + BGE 嵌入 + Qdrant 向量库的全开源栈",
+        "Qdrant 通过 Docker 容器本地部署，数据不出本机",
+        "Unstructured 解析 PDF，Streamlit 提供上传预览与聊天界面"
+      ],
+      "relevance_score": 6,
+      "reason": "典型的本地 RAG 教学/演示项目，技术栈主流且可复现，适合作为入门参考；但功能与架构较为常规，未见显著创新或生产级工程化（如评测、权限、扩展性）证据，短期直接价值有限。",
+      "suggested_tags": [
+        "rag",
+        "llm",
+        "langchain",
+        "qdrant",
+        "streamlit",
+        "vector-database",
+        "local-llm"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "DeepLethe 开源的 Rust 企业级“世界模型”知识底座，以双时态与本体为底层，支持知识图谱、GraphRAG、语义检索与离线自托管部署。",
+      "tech_highlights": [
+        "双时态（bitemporal）时间感知与本体置于基础层，支持冲突检测与推理",
+        "融合知识图谱、GraphRAG、pgvector 语义检索的混合知识工程栈",
+        "Rust 实现，可离线自托管，强调合规审计追踪",
+        "面向 Agent 的可信决策核心与记忆层"
+      ],
+      "relevance_score": 6,
+      "reason": "方向有价值（时态知识图谱 + 本体 + RAG 融合、自托管合规），但 README 摘录以理念与路线图为主，缺少可核实的基准、成熟度与生态证据，短期落地价值不确定，值得关注但需进一步验证。",
+      "suggested_tags": [
+        "rust",
+        "knowledge-graph",
+        "rag",
+        "temporal-database",
+        "ontology",
+        "self-hosted",
+        "agent-memory"
+      ],
+      "audience": [
+        "developer",
+        "researcher",
+        "architect"
+      ]
+    },
+    {
+      "summary": "为 Claude Code 提供 Agnes AI 图像与视频生成 API 的技能包，含文生图、图生图、多图合成及文生视频、图生视频、关键帧插值。",
+      "tech_highlights": [
+        "封装 Agnes Image 2.0 Flash 与 Video V2.0 的生成能力",
+        "以 Claude Code skill 形式安装，可自动触发调用",
+        "支持多图合成与关键帧插值等进阶视频功能"
+      ],
+      "relevance_score": 5,
+      "reason": "项目规模小、依赖第三方商业 API 与密钥，仅对使用 Claude Code 且需要 Agnes 生成能力的用户有直接价值，通用性有限。",
+      "suggested_tags": [
+        "claude-code",
+        "ai-skills",
+        "image-generation",
+        "video-generation",
+        "api-wrapper"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "Google Research 的 Hoplite 系统，用于存储大规模机器感知嵌入，结合向量搜索与主动学习实现快速分类器开发，主打生物声学场景。",
+      "tech_highlights": [
+        "面向大规模嵌入数据库的向量搜索与主动学习工作流集成",
+        "预计算嵌入以加速后续搜索与分类器训练",
+        "基于预训练基础模型嵌入的敏捷建模，声称新信号分类器可在一小时内开发"
+      ],
+      "relevance_score": 7,
+      "reason": "对嵌入检索与主动学习结合的工程实践有直接参考价值，但应用场景偏生物声学，通用性有限，且 README 摘录未展示具体实现细节。",
+      "suggested_tags": [
+        "embeddings",
+        "vector-search",
+        "active-learning",
+        "bioacoustics",
+        "machine-perception"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.95,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/remiphilippe/mcp-unreal",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及依赖 UE 5.7 与 Remote Control API 插件这一关键前置条件"
+          },
+          {
+            "field": "formatting",
+            "note": "输入 tags 为空，需补充标签与受众标注"
+          }
+        ],
+        "overall_comment": "摘要准确覆盖核心能力与工具数量，技术细节有 README 支撑（Go 单二进制、Remote Control API 端口 30010、49 个工具），与 AI 编码代理直接相关；但缺少工具质量与稳定性验证证据，受众与标签信息不完整。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 6.4,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/AIAnytime/Document-Buddy-App",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 4,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未说明 Unstructured 解析 PDF 与 LangChain 编排等已给出的细节"
+          },
+          {
+            "field": "formatting",
+            "note": "输入 topics 为空，标签与受众需补充"
+          }
+        ],
+        "overall_comment": "摘要准确概括本地 RAG 栈，技术细节限于 README 已述的 LangChain、Unstructured、Qdrant 容器化；属常规教学型项目，创新性有限，且缺少评测与工程化证据。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 6.2,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/deeplethe/utopia",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 5,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "“世界模型”表述来自项目自述，缺少可验证定义"
+          },
+          {
+            "field": "technical_depth",
+            "note": "pgvector、GraphRAG 等栈细节在摘录中未直接出现，属推断"
+          }
+        ],
+        "overall_comment": "摘要抓住了双时态、本体与自托管定位，但 README 摘录以理念和路线图为主，缺少可核实的基准、成熟度与实现细节，技术深度证据不足。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 5.95,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/ziho7/agnes-skills",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 5,
+          "relevance": 6,
+          "originality": 4,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "未说明 API 调用方式、错误处理或密钥管理细节"
+          },
+          {
+            "field": "formatting",
+            "note": "语言字段为 unknown，标签与受众信息缺失"
+          }
+        ],
+        "overall_comment": "摘要准确列出技能与生成能力，但项目本质是第三方商业 API 的薄封装，技术深度与原创性有限，仅对特定 Claude Code 用户有价值。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.7,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/regolo-ai/brick-SR1",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及本地推理与 OpenAI/Anthropic 兼容网关的具体形态"
+          },
+          {
+            "field": "formatting",
+            "note": "语言字段标为 Python，但实际含 Go 网关，需说明"
+          }
+        ],
+        "overall_comment": "摘要准确描述路由机制与兼容网关，技术细节充分（六维 sigmoid 向量、PyTorch/FlashAttention、Go 网关管道通信、固定 checkpoint 版本）；路由算法为专有，效果与成熟度待验证。"
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": 7.75,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/mnfst/llm-gateway",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 5,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "README 摘录未提供路由策略、日志存储、性能或安全实现细节，技术深度受限。"
+          },
+          {
+            "field": "originality",
+            "note": "统一端点、路由、回退、成本追踪均为网关常见能力，特色证据不足。"
+          }
+        ],
+        "overall_comment": "摘要准确覆盖核心功能，与 AI 应用/Agent 基础设施高度相关；但同类 LLM 网关较多，差异化有限，且证据未涉及性能与安全细节。"
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": 8.2,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/MrDoe/OpenCodeRAG",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 8,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "未说明嵌入模型、向量存储、MCP 集成及 Shell 防护的具体实现或评估数据。"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 为空，标签体系缺失，需依赖分析补充。"
+          }
+        ],
+        "overall_comment": "摘要完整概括本地优先 RAG 工具包的多项能力，与 AI 编码代理痛点高度相关；一体化组合较有特色，但成熟度与性能无法从证据核实。"
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": 6.6,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/google-research/perch-hoplite",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 5,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "relevance",
+            "note": "主要面向机器感知/生物声学嵌入，与 LLM/Agent 的直接关联较弱。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "摘录未展示向量索引、主动学习采样策略或分类器训练细节。"
+          }
+        ],
+        "overall_comment": "摘要准确描述嵌入存储与主动学习工作流，但场景偏生物声学，与 AI/LLM/Agent 直接相关性有限；预计算嵌入加速分类器开发的思路有一定特色。"
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": 7.1,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/apache/hertzbeat",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 7,
+          "originality": 5,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "HertzBeat AI 与 MCP Server 的具体能力、模型和交互方式未在摘录中展开。"
+          },
+          {
+            "field": "originality",
+            "note": "监控、日志、告警一体化及 Prometheus 兼容属常见能力，AI 差异化证据有限。"
+          }
+        ],
+        "overall_comment": "摘要准确概括可观测性平台及 AI/MCP 能力，技术要点较具体；但 AI 功能描述较泛，项目主体仍是传统监控告警平台，AI 相关性中等。"
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": 7.8,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/devill/refakts",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 6,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "摘录仅列出问题与方案概述，未展示重构操作实现、支持命令清单或测试数据。"
+          },
+          {
+            "field": "originality",
+            "note": "精确重构替代整文件重写有针对性，但仅覆盖 TypeScript，生态与成熟度待验证。"
+          }
+        ],
+        "overall_comment": "摘要准确说明面向 AI 编码代理的 TypeScript 重构 CLI 及其减少 token 与出错的价值，相关性高；但证据未展示具体重构命令实现与可靠性验证。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 10,
+      "total_count": 10,
+      "passed_count": 6
+    }
+  },
+  "errors": []
+}

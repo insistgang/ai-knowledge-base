@@ -1,0 +1,31 @@
+{
+  "id": "github-20261024-scientist-labs-red-candle",
+  "title": "scientist-labs/red-candle: Ruby gem，基于 Rust Candle 与 Magnus 在本地运行 LLM、嵌入、重排和 NER 模型，支持 ",
+  "source": "github-trending",
+  "source_url": "https://github.com/scientist-labs/red-candle",
+  "collected_at": "2026-10-24T00:00:00Z",
+  "summary": "Ruby gem，基于 Rust Candle 与 Magnus 在本地运行 LLM、嵌入、重排和 NER 模型，支持 Metal/CUDA 加速，无需 Python 或外部 API。",
+  "analysis": {
+    "tech_highlights": [
+      "通过 Magnus 将 Rust Candle 绑定到 Ruby，实现进程内本地推理",
+      "支持 Metal 与 CUDA 硬件加速",
+      "覆盖 LLM 对话、嵌入、重排、NER 及结构化生成",
+      "支持流式响应与直接访问 tokenizer/原始 token"
+    ],
+    "relevance_score": 7,
+    "reason": "为 Ruby 生态提供本地 LLM 推理能力，降低对 Python 和外部 API 的依赖，对 Ruby 开发者有直接实用价值；但项目定位偏特定语言生态，影响范围有限。",
+    "risks": []
+  },
+  "tags": [
+    "ruby",
+    "rust",
+    "llm",
+    "local-inference",
+    "candle",
+    "embeddings"
+  ],
+  "audience": [
+    "developer"
+  ],
+  "status": "reviewed"
+}

@@ -69,6 +69,86 @@
       "stars": 3397,
       "language": "Java",
       "topics": []
+    },
+    {
+      "name": "google-deepmind/dm_control",
+      "url": "https://github.com/google-deepmind/dm_control",
+      "summary": "Google DeepMind's software stack for physics-based simulation and Reinforcement Learning environments, using MuJoCo.",
+      "stars": 4768,
+      "language": "Python",
+      "topics": [
+        "artificial-intelligence",
+        "deep-learning",
+        "machine-learning",
+        "mujoco",
+        "neural-networks",
+        "physics-simulation",
+        "reinforcement-learning"
+      ],
+      "readme_excerpt": "dm control : Google DeepMind Infrastructure for Physics-Based Simulation.\nGoogle DeepMind's software stack for physics-based simulation and Reinforcement\nLearning environments, using MuJoCo physics.\nAn introductory tutorial for this package is available as a Colaboratory\nnotebook:\nOverview\nThis package consists of the following \"core\" components:\n[ dm control.mujoco ]: Libraries that provide Python bindings to the MuJoCo\nphysics engine.\n[ dm control.suite ]: A set of Python Reinforcement Learning environments\npowered by the MuJoCo physics engine.\n[ dm control.viewer ]: An interactive environment viewer.\nAdditionally, the following components are available for the creation of more\ncomplex control tasks:\n[ dm control.mjcf ]: A library for composing and modifying MuJoCo MJCF\nmodels in Python.\ndm control.composer : A library for defining rich RL environments from\nreusable, self-contained components.\n[ dm control.locomotion ]: Additional libraries for custom tasks.\n[ dm control.locomotion.soccer ]: Multi-agent soccer tasks.\nIf you use this package, please cite our accompanying [publication]:\nInstallation\nInstall dm control from PyPI by running\nNote : dm control cannot be installed in \"e"
+    },
+    {
+      "name": "CiscoDevNet/foundry-security-spec",
+      "url": "https://github.com/CiscoDevNet/foundry-security-spec",
+      "summary": "An open specification for agentic AI security evaluation and testing, from Cisco.",
+      "stars": 237,
+      "language": "unknown",
+      "topics": [
+        "agentic-ai-security",
+        "agentic-ai-security-evaluation",
+        "artificial-intelligence",
+        "security-evaluation"
+      ],
+      "readme_excerpt": "Foundry Security Spec\nAn open specification for agentic AI security evaluation, from Cisco.\nCisco's Advanced Security Initiatives Group has built and operated an agentic security evaluation internally across several iterations and deployment models, and along the way accumulated a long list of design decisions that turned out to matter and a longer list that turned out not to.\nFoundry distills that experience into a single, organization-neutral specification. It is the design that, across those iterations, consistently proved most effective. It is not our code. It is the shape of a system that works, with every lesson we learned written down as a requirement and every place where the right answer depends on your infrastructure left as an explicit open question.\nYou bring a frontier LLM and a target to evaluate. Foundry gives you the architecture, the invariants, and the guardrails. You build your own implementation, on your own stack, using the specification as the blueprint.\nWhat's in this repository\nFile Purpose\nspec.md The seed specification. Eight core agent roles, five extension roles, the finding lifecycle, the coordination substrate, governance and safety requirements, and 1"
+    },
+    {
+      "name": "robert-mcdermott/ai-knowledge-graph",
+      "url": "https://github.com/robert-mcdermott/ai-knowledge-graph",
+      "summary": "AI Powered Knowledge Graph Generator",
+      "stars": 3159,
+      "language": "Python",
+      "topics": [
+        "artificial-intelligence",
+        "knowledge-distillation",
+        "knowledge-graph",
+        "llm",
+        "networkx",
+        "pyvis",
+        "visualization"
+      ],
+      "readme_excerpt": "AI Knowledge Graph\nTurn documents into a knowledge map you can explore, question, correct, and grow. Use your choice of LLM, keep your collections in local files, and share interactive stories as portable HTML.\nExplore the live examples · Workspace guide · Use from Claude (MCP) · Configuration · Contributing\nWhat's new\nInspect the evidence. Relationships carry exact source passages, document names, character offsets, and PDF page numbers. Claims repeated across documents retain all supporting passages.\nBuild a lasting collection. Add, update, or remove documents without re-extracting unchanged files. Preview document changes before generation and inspect claim changes before applying a browser update.\nCorrect your graph. Reject and restore claims, edit what a claim says (or let the model suggest the wording from the passage), merge entity names, and undo any of it. Corrections and saved views live alongside the original claims.\nFollow a story. Start with community discovery cards, focus on a neighborhood, expand outward, trace a path, and save annotated views. Export a sequence of views as an offline interactive story.\nFind the claims worth a second look. --verify asks the model wh"
+    },
+    {
+      "name": "opendilab/awesome-RLHF",
+      "url": "https://github.com/opendilab/awesome-RLHF",
+      "summary": "A curated list of reinforcement learning with human feedback resources (continually updated)",
+      "stars": 4438,
+      "language": "unknown",
+      "topics": [
+        "deep-learning",
+        "deep-reinforcement-learning",
+        "human-feedback",
+        "large-language-models",
+        "reinforcement-learning",
+        "rlhf"
+      ],
+      "readme_excerpt": "Awesome RLHF (RL with Human Feedback)\nThis is a collection of research papers for Reinforcement Learning with Human Feedback (RLHF).\nAnd the repository will be continuously updated to track the frontier of RLHF.\nWelcome to follow and star!\nTable of Contents\nAwesome RLHF (RL with Human Feedback)\nTable of Contents\nOverview of RLHF\nDetailed Explanation\nPapers\n2026\n2025\n2024\n2023\n2022\n2021\n2020 and before\nCodebases\nDataset\nBlogs\nBooks\nOther Language Support\nContributing\nLicense\nOverview of RLHF\nThe idea of RLHF is to use methods from reinforcement learning to directly optimize a language model with human feedback. RLHF has enabled language models to begin to align a model trained on a general corpus of text data to that of complex human values.\nRLHF for Large Language Model (LLM)\nRLHF for Video Game (e.g. Atari)\nDetailed Explanation\n(The following section was automatically generated by ChatGPT)\nRLHF typically refers to \"Reinforcement Learning with Human Feedback\". Reinforcement Learning (RL) is a type of machine learning that involves training an agent to make decisions based on feedback from its environment. In RLHF, the agent also receives feedback from humans in the form of ratings"
+    },
+    {
+      "name": "langchain-ai/langsmith-docs",
+      "url": "https://github.com/langchain-ai/langsmith-docs",
+      "summary": "This repo is deprecated. Please go to langchain-ai/docs.",
+      "stars": 174,
+      "language": "JavaScript",
+      "topics": [
+        "documentation",
+        "evaluation",
+        "langchain",
+        "langsmith",
+        "testing",
+        "tracing"
+      ],
+      "readme_excerpt": "[!WARNING]\nThis repo is deprecated. To edit LangSmith documentation, please go to the langchain-ai/docs repo."
     }
   ]
 }

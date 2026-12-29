@@ -69,6 +69,70 @@
         "opencl"
       ],
       "readme_excerpt": "DLPrimitives\nThis project aims to provide cross platform OpenCL tools for deep learning and inference.\nToday, most of deep learning training is done on NVidia GPUs using closed source CUDA and CUDNN libraries.\nIt is either challenging or virtually impossible to use AMD or Intel GPUs.\nFor example: AMD provides ROCm platform, but there is no support of RDNA platforms yet (more than a year since a release),\nthere is no support of APUs and no support\nof any operating systems other than Linux.\nGoals\nCreate an open source, cross platform deep learning primitives library similar to cuDNN or MIOpen that supports\nmultiple GPU architectures.\nCreate an inference library with minimal dependencies for efficient inference on any modern GPU, similar to TensorRT or MIGraphX.\nCreate minimalistic deep-learning framework as POC of capabilities and performance.\nIntegrate to existing large scale deep learning projects like PyTorch, TF, MXNet such that vendor independent open-source OpenCL API will be first class citizen for deep learning.\nPlease note this is only work in progress - first and preliminary stages.\nInitial Framework Integration\nIntegration with existing frameworks:\nPytorch, (almost) out-of"
+    },
+    {
+      "name": "The-FinAI/trials",
+      "url": "https://github.com/The-FinAI/trials",
+      "summary": "trials: Select and Trade — unified pair trading with hierarchical reinforcement learning (arXiv:2301.10724)",
+      "stars": 137,
+      "language": "Python",
+      "topics": [
+        "algorithm-trading",
+        "chinese-stock",
+        "deep-reinforcement-learning",
+        "drl-algorithms",
+        "drl-framework",
+        "drl-trading-agents",
+        "federated-reinforcement-learning",
+        "finance",
+        "fintech",
+        "hierarchical-reinforcement-learning",
+        "pair-trading",
+        "pytorch",
+        "stable-baselines3",
+        "stock-market",
+        "trading-tasks"
+      ],
+      "readme_excerpt": "Trials\nSelect and Trade: Towards Unified Pair Trading with Hierarchical Reinforcement Learning\n<a href=\"\nOverview\nAutomatic pair trading. This codebase, trials , provides an implementation of the Select and Trade paper, which proposes a new paradigm for pair trading using hierarchical reinforcement learning. It includes the code for the proposed method and experimental results on real-world stock data (U.S. S&P 500 and China CSI 300) to demonstrate its effectiveness.\nMaintainer: Boyi Zhang\nPrerequisites\nThe requirements to develop the project:\nPython ^3.8\nGit\nPoetry\nPython IDE (Visual Studio Code is recommended!)\n[!IMPORTANT]\nRead the official manual or documentation of the following projects before writing any code:\n- git , a version control system\n- Poetry , a Python library to manage project dependencies\n- towncrier , a changelog generator\n- pre-commit , a git commit hook runner\n- commitizen , a semantic version manager\nData Preparation\n1. Download the symbols of target stocks and put the .csv file containing the symbols of the target stocks into selected symbol path . Download the processed data and put all .csv files containing stock datas into stock path\n2. You can download t"
+    },
+    {
+      "name": "RochelleNi/GenesisEnvs",
+      "url": "https://github.com/RochelleNi/GenesisEnvs",
+      "summary": "Genesis Reinforcement Learning Environments",
+      "stars": 136,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Genesis Environment\nThis repository contains parallelized RL environment for Genesis general-purpose physics platform.\nSetup\nPrerequisites\nPython >= 3.11\nuv >= 0.6\nInstall\nClone this repository:\nThen install by uv:\nor by PyPI:\nUsage\nTo train a policy, you can run with:"
+    },
+    {
+      "name": "EtaYang10th/DARE",
+      "url": "https://github.com/EtaYang10th/DARE",
+      "summary": "DARE: Difficulty-Adaptive Reinforcement Learning with Co-Evolved Difficulty Estimation",
+      "stars": 134,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "DARE: Difficulty-Adaptive Reinforcement Learning with Co-Evolved Difficulty Estimation\n<a href=\"\n<a href=\"\n<a href=\"\nProject Page: <a href=\"\nPaper: <a href=\" · <a href=\"\nCode: <a href=\"\nImplementation of DARE , a difficulty-adaptive RL framework for LLM reasoning that couples policy-aligned difficulty estimation with difficulty-specific training strategies. DARE improves training efficiency , final accuracy , and inference-time token usage over existing difficulty-aware RL methods.\nTable of Contents\nEmpirical Highlights Why DARE? What DARE Does Installation Stage 1 — Cold-Start Difficulty Estimator Stage 2 — DARE RL Training Repository Layout Acknowledgements\nEmpirical Highlights\nAcross three model scales (Qwen2.5-Math-1.5B, SmolLM3-3B-Base, Qwen2.5-Math-7B) and five math-reasoning benchmarks (MATH-500, GSM8K, AIME-AMC, MinervaMath, OlympiadBench), plus a code-generation transfer setting (HumanEval / MBPP / LiveCodeBench), DARE consistently:\nconverges faster than GRPO, DOTS, EDCO, MoPPS, LLM-Judge, and Previous-FR baselines,\nproduces shorter outputs on easy prompts and higher accuracy on hard prompts,\nimproves final accuracy beyond filtration-only methods.\nSee the paper for full ta"
+    },
+    {
+      "name": "MiChaelinzo/Trading-Agent-",
+      "url": "https://github.com/MiChaelinzo/Trading-Agent-",
+      "summary": "A trading agent AI is an artificial intelligence system that uses computational intelligence methods such as machine learning and deep reinforcement learning to automatically discover, implement, and fine-tune strategies for autonomous adaptive automated trading in financial markets",
+      "stars": 134,
+      "language": "Jupyter Notebook",
+      "topics": [],
+      "readme_excerpt": "🌃 NETRUNNER TRADING PROTOCOL v2.077 🌃\n\"In 2077, what makes someone a successful trader? Getting rich.\"\n— V, probably\n🔮 OVERVIEW PROGRAM BRIEFING\nChoom , welcome to the most preem stock trading ICE-breaker this side of Night City. This neural network runs hotter than a Militech shard, trained using Deep Reinforcement Learning (Deep Q-Learning) to hack the corpo markets and extract maximum eddies.\nImplementation is delta-grade — clean, minimal, and optimized for those chooms who want to understand the tech behind the chrome.\n💀 INTRODUCTION JACKING IN\nIn the dark future of automated trading, Reinforcement Learning is the closest thing to true machine consciousness. These algorithms learn like street samurai — through trial, error, and a whole lot of flatlined trades.\nThe beauty? This technique adapts to any market situation that can be described as a Markovian process — which in corpo-speak means: \"The future depends only on the present, not the past.\"\n💡 NetRunner Tip: Traditional supervised learning is like following a corpo playbook. RL is like being a solo — you learn what works through experience on the streets.\n⚡ APPROACH COMBAT ALGORITHMS\nThis daemon utilizes Model-free Reinforc"
+    },
+    {
+      "name": "KhanCold/spader",
+      "url": "https://github.com/KhanCold/spader",
+      "summary": "Reinforcement learning framework for tool-augmented multi-answer question answering with step-wise peer advantage and diversity-aware exploration rewards.",
+      "stars": 134,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "reinforcement-learning"
+      ],
+      "readme_excerpt": "SPADER\nStep-wise Peer Advantage with Diversity-Aware Exploration Rewards for Multi-Answer Question Answering\nAccepted to EMNLP 2026 (Main Conference).\nModels\nData\nEnvironment\nRetrieval\nTraining\nEvaluation\nAbstract\nLarge language models are increasingly deployed as tool-augmented agents to acquire information beyond parametric knowledge.\nWhile recent work has improved long-horizon tool-use reasoning, most approaches focus on tasks with a single correct answer.\nIn contrast, many real-world queries require discovering a comprehensive set of valid answers, a setting known as Multi-Answer QA.\nThis setting raises two challenges: fine-grained credit assignment over long search trajectories and reward alignment for sustained exploration beyond easy high-frequency entities.\nWe propose SPADER , a reinforcement learning framework for long-horizon tool use in Multi-Answer QA.\nSPADER includes Step-wise Peer Advantage (SPA), a critic-free step-level credit assignment mechanism that aligns parallel trajectories by decision step and estimates advantages from peer returns.\nIt also includes a diversity-aware exploration reward that promotes long-tail entity discovery by upweighting rare findings and"
     }
   ]
 }

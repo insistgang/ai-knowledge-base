@@ -1,0 +1,674 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-06-26T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/JetBrains/koog",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "JetBrains/koog",
+        "url": "https://github.com/JetBrains/koog",
+        "summary": "Koog is a JVM (Java and Kotlin) framework for building predictable, fault-tolerant and enterprise-ready AI agents across all platforms – from backend services to Android and iOS, JVM, and even in-browser environments. Koog is based on our AI products expertise and provides proven solutions for complex LLM and AI problems",
+        "stars": 4697,
+        "language": "Kotlin",
+        "topics": [
+          "agentframework",
+          "agentic-ai",
+          "agents",
+          "ai",
+          "ai-agents-framework",
+          "aiagentframework",
+          "android-ai",
+          "anthropic",
+          "genai",
+          "generative-ai",
+          "java",
+          "jvm",
+          "kotlin",
+          "ktor",
+          "llm",
+          "mcp",
+          "multi-agent-systems",
+          "ollama",
+          "openai",
+          "spring"
+        ],
+        "readme_excerpt": "Koog\nBuild status:\nUseful links:\nDocumentation\nAPI reference\nSlack channel\nIssue tracker\nOverview\nKoog is a Kotlin-based framework designed to build and run AI agents entirely in idiomatic Kotlin and Java API. It lets you create agents that can interact with tools, handle complex workflows, and communicate with users.\nKey features\nKey features of Koog include:\nMultiplatform development : Deploy agents across JVM, JS, WasmJS, Android, and iOS targets using Kotlin Multiplatform.\nReliability and fault-tolerance : Handle failures with built-in retries and restore the agent state at specific points during execution with the agent persistence feature.\nIntelligent history compression : Optimize token usage while maintaining context in long-running conversations using advanced built-in history compression techniques.\nEnterprise-ready integrations : Utilize integration with popular JVM frameworks such as Spring Boot and Ktor to embed Koog into your applications.\nObservability with OpenTelemetry exporters : Monitor and debug applications with built-in support for popular observability providers (W&B Weave, Langfuse).\nLLM switching and seamless history adaptation : Switch to a different LLM a"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 JetBrains/koog，Koog is a JVM (Java and Kotlin) framework for building predi",
+        "tech_highlights": [
+          "Kotlin 项目, 4697 stars",
+          "标签: agentframework, agentic-ai, agents"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(4697 stars)和标签(agentframework, agentic-ai, agents)的启发式评分。",
+        "suggested_tags": [
+          "agentframework",
+          "agentic-ai",
+          "agents",
+          "ai",
+          "ai-agents-framework"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/TIGER-AI-Lab/verl-tool",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "TIGER-AI-Lab/verl-tool",
+        "url": "https://github.com/TIGER-AI-Lab/verl-tool",
+        "summary": "A version of verl to support diverse tool use [TMLR 2026]",
+        "stars": 1061,
+        "language": "Python",
+        "topics": [
+          "agent",
+          "learning",
+          "llm",
+          "reinforcement"
+        ],
+        "readme_excerpt": "Verl-Tool\nVerlTool: A unified and easy-to-extend tool-agent training framework based on verl.\n<a href=\"\n<a href=\"\nWeChat Group\n<a href=\"\nNews\n[2026/06/01] 🏆 Our paper has been accepted by TMLR 2026 !\n[2026/05/01] 🏆 Our paper received the Best Paper Award at ICLR 2026 SPOT !\n[2025/11/10] VerlTool has re-organized its codebase to improve modularity and maintainability, supporting to the latest verl ( 0.6.0 ) and vllm ( 0.11.0 ) versions. Please refer to the verl-tool v0.6.0.dev Upgrade Notes for more details.\n[2025/09/02] VerlTool's tech report is out! See on Hugging Face Daily Paper!\n[2025/06/30] We reproduce Search-R1 with even higher performance on the same benchmarks! See PR and training README for more details.\n[2025/06/28] We support NL2SQL tool RL training. See NL2SQL README for more details.\n[2025/06/26] We support DAPO recipe training. See DAPO.md for more details.\n[2025/06/18] VerlTool now officially supports Trajectory-Level asynchronous, speeding up the rollout generation with tool calling by at least 2x! see asyncRL.md for more details.\n[2025/06/16] We have updated the verl submodule to the latest version (06/16) and modified some code to adapt to the new version.\n[2025/"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 TIGER-AI-Lab/verl-tool，A version of verl to support diverse tool use [TMLR 2026]",
+        "tech_highlights": [
+          "Python 项目, 1061 stars",
+          "标签: agent, learning, llm"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(1061 stars)和标签(agent, learning, llm)的启发式评分。",
+        "suggested_tags": [
+          "agent",
+          "learning",
+          "llm",
+          "reinforcement"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/googleapis/mcp-toolbox",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "googleapis/mcp-toolbox",
+        "url": "https://github.com/googleapis/mcp-toolbox",
+        "summary": "MCP Toolbox for Databases is an open source MCP server for databases.",
+        "stars": 17374,
+        "language": "Go",
+        "topics": [
+          "agent",
+          "agents",
+          "ai",
+          "bigquery",
+          "clickhouse",
+          "cockroachdb",
+          "database",
+          "elasticsearch",
+          "firestore",
+          "genai",
+          "llm",
+          "mcp",
+          "mongodb",
+          "mysql",
+          "oracle",
+          "postgresql",
+          "redis",
+          "server",
+          "spanner",
+          "tidb"
+        ],
+        "readme_excerpt": "MCP Toolbox for Databases\n[![License: Apache\nMCP Toolbox for Databases is an open source Model Context Protocol (MCP) server that connects your AI agents, IDEs, and applications directly to your enterprise databases.\nIt serves a dual purpose :\n1. Ready-to-use MCP Server (Build-Time): Instantly connect Gemini CLI, Google Antigravity, Claude Code, Codex, or other MCP clients to your databases using our prebuilt generic tools . Talk to your data, explore schemas, and generate code without writing boilerplate.\n2. Custom Tools Framework (Run-Time): A robust framework to build specialized, highly secure AI tools for your production agents. Define structured queries, semantic search, and NL2SQL capabilities safely and easily.\nThis README provides a brief overview. For comprehensive details, see the full documentation.\n[!IMPORTANT]\nRepository Name Update: The genai-toolbox repository has been officially renamed to mcp-toolbox . To ensure your local environment reflects the new name, you may update your remote:\ngit remote set-url origin\n[!NOTE]\nThis solution was originally named “Gen AI Toolbox for Databases” (github.com/googleapis/genai-toolbox) as its initial development predated MCP, but"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 googleapis/mcp-toolbox，MCP Toolbox for Databases is an open source MCP server for d",
+        "tech_highlights": [
+          "Go 项目, 17374 stars",
+          "标签: agent, agents, ai"
+        ],
+        "relevance_score": 7,
+        "reason": "基于热度(17374 stars)和标签(agent, agents, ai)的启发式评分。",
+        "suggested_tags": [
+          "agent",
+          "agents",
+          "ai",
+          "bigquery",
+          "clickhouse"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/UnicomAI/wanwu",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "UnicomAI/wanwu",
+        "url": "https://github.com/UnicomAI/wanwu",
+        "summary": "China Unicom's Yuanjing Wanwu Agent Platform is an enterprise-grade, multi-tenant AI agent development platform. It helps users build applications such as intelligent agents, workflows, and rag, and also supports model management. The platform features a developer-friendly license, and we welcome all developers to build upon the platform.",
+        "stars": 2391,
+        "language": "Go",
+        "topics": [
+          "agent",
+          "agentic-ai",
+          "agentic-framework",
+          "ai",
+          "ai-agent",
+          "ai-agent-development-framework",
+          "ai-agents-framework",
+          "development",
+          "genai",
+          "golang",
+          "llm",
+          "mcp",
+          "open-ai",
+          "rag",
+          "wanwu",
+          "workflow"
+        ],
+        "readme_excerpt": "Core Function Modules •\nTypical Application Scenarios •\nQuick Start •\nUsing Wanwu •\nQ & A •\nContact Us\n<a href=\"\nEnglish\n<a href=\"\n<a href=\"\nYuanjing Wanwu Agent Platform is an all-in-one, commercial-friendly licensed agent development platform designed for enterprise scenarios. Guided by the core philosophy of open technology and co-construction of ecosystem , we are committed to providing enterprises with secure, efficient, and compliant AI solutions .\nWanwu aims to deliver all tooling capabilities required by Forward Deployed Engineer (FDEs) , forming a full‑stack FDE toolchain. It covers core enterprise assets, centers on customers, deeply integrates capabilities into customer systems, drastically lowers the barrier to AI project delivery, and bridges the final mile from build to field . It simplifies every business decision and empowers every FDE.\n🌟 Full‑Stack FDE Toolchain: 5 Core Capabilities\nTo address complex enterprise scenarios, Wanwu provides 5 core agent capabilities to solve delivery pain points, making AI not only thinkable but also doable.\n1️⃣ RAG/Knowledge Base Agent\nSolves scattered documents and gives AI reliable memory. Provides end‑to‑end knowledge management f"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 UnicomAI/wanwu，China Unicom's Yuanjing Wanwu Agent Platform is an enterpris",
+        "tech_highlights": [
+          "Go 项目, 2391 stars",
+          "标签: agent, agentic-ai, agentic-framework"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(2391 stars)和标签(agent, agentic-ai, agentic-framework)的启发式评分。",
+        "suggested_tags": [
+          "agent",
+          "agentic-ai",
+          "agentic-framework",
+          "ai",
+          "ai-agent"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/embabel/embabel-agent",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "embabel/embabel-agent",
+        "url": "https://github.com/embabel/embabel-agent",
+        "summary": "Agent framework for the JVM. Pronounced Em-BAY-bel /ɛmˈbeɪbəl/",
+        "stars": 4594,
+        "language": "Kotlin",
+        "topics": [
+          "agent",
+          "agentic-ai",
+          "agents",
+          "ai",
+          "ai-agents",
+          "aiagentframework",
+          "genai",
+          "generative-ai",
+          "java",
+          "kotlin",
+          "llms",
+          "multi-agents",
+          "multi-agents-orchestration",
+          "multi-agents-system",
+          "spring"
+        ],
+        "readme_excerpt": "Embabel Agent Framework\n[//]: # ([![Quality Gate Status]&#40;\n[//]: # ([![Bugs]&#40;\n&nbsp;&nbsp;&nbsp;&nbsp;\nEmbabel (Em-BAY-bel) is a framework for authoring agentic flows on the JVM that seamlessly mix LLM-prompted interactions\nwith code and domain models. Supports\nintelligent path finding towards goals. Written in Kotlin\nbut offers a natural usage\nmodel from Java.\nFrom the creator of Spring.\n&nbsp;\nTalk to the Docs\nHave questions? Talk to the docs via the Embabel-powered hub — an\nEmbabel agent that answers your questions about the framework in natural language.\nKey Concepts\nModels agentic flows in terms of:\nActions : Steps an agent takes\nGoals : What an agent is trying to achieve\nConditions : Conditions to assess before executing an action or determining that a goal has been achieved.\nConditions are reassessed after each action is executed.\nDomain model : Objects underpinning the flow and informing Actions, Goals and Conditions.\nPlan : A sequence of actions to achieve a goal. Plans are dynamically formulated by the system, not the programmer.\nThe\nsystem replans after the completion of each action, allowing it to adapt to new information as well as observe the\neffects of the pre"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 embabel/embabel-agent，Agent framework for the JVM. Pronounced Em-BAY-bel /ɛmˈbeɪbə",
+        "tech_highlights": [
+          "Kotlin 项目, 4594 stars",
+          "标签: agent, agentic-ai, agents"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(4594 stars)和标签(agent, agentic-ai, agents)的启发式评分。",
+        "suggested_tags": [
+          "agent",
+          "agentic-ai",
+          "agents",
+          "ai",
+          "ai-agents"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/JetBrains/koog",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/TIGER-AI-Lab/verl-tool",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/googleapis/mcp-toolbox",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/UnicomAI/wanwu",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/embabel/embabel-agent",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 5,
+        "passed_count": 0
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-06-26.json",
+    "knowledge/articles/2026-06-26-github-trending-jetbrains-koog.json",
+    "knowledge/articles/2026-06-26-github-trending-tiger-ai-lab-verl-tool.json",
+    "knowledge/articles/2026-06-26-github-trending-googleapis-mcp-toolbox.json",
+    "knowledge/articles/2026-06-26-github-trending-unicomai-wanwu.json",
+    "knowledge/articles/2026-06-26-github-trending-embabel-embabel-agent.json",
+    "knowledge/metrics/cost-2026-06-26.json"
+  ],
+  "flagged_at": "2026-12-28T17:04:10Z",
+  "iteration": 1,
+  "analyses_count": 5,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 JetBrains/koog，Koog is a JVM (Java and Kotlin) framework for building predi",
+      "tech_highlights": [
+        "Kotlin 项目, 4697 stars",
+        "标签: agentframework, agentic-ai, agents"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(4697 stars)和标签(agentframework, agentic-ai, agents)的启发式评分。",
+      "suggested_tags": [
+        "agentframework",
+        "agentic-ai",
+        "agents",
+        "ai",
+        "ai-agents-framework"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 TIGER-AI-Lab/verl-tool，A version of verl to support diverse tool use [TMLR 2026]",
+      "tech_highlights": [
+        "Python 项目, 1061 stars",
+        "标签: agent, learning, llm"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(1061 stars)和标签(agent, learning, llm)的启发式评分。",
+      "suggested_tags": [
+        "agent",
+        "learning",
+        "llm",
+        "reinforcement"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 googleapis/mcp-toolbox，MCP Toolbox for Databases is an open source MCP server for d",
+      "tech_highlights": [
+        "Go 项目, 17374 stars",
+        "标签: agent, agents, ai"
+      ],
+      "relevance_score": 7,
+      "reason": "基于热度(17374 stars)和标签(agent, agents, ai)的启发式评分。",
+      "suggested_tags": [
+        "agent",
+        "agents",
+        "ai",
+        "bigquery",
+        "clickhouse"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 UnicomAI/wanwu，China Unicom's Yuanjing Wanwu Agent Platform is an enterpris",
+      "tech_highlights": [
+        "Go 项目, 2391 stars",
+        "标签: agent, agentic-ai, agentic-framework"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(2391 stars)和标签(agent, agentic-ai, agentic-framework)的启发式评分。",
+      "suggested_tags": [
+        "agent",
+        "agentic-ai",
+        "agentic-framework",
+        "ai",
+        "ai-agent"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 embabel/embabel-agent，Agent framework for the JVM. Pronounced Em-BAY-bel /ɛmˈbeɪbə",
+      "tech_highlights": [
+        "Kotlin 项目, 4594 stars",
+        "标签: agent, agentic-ai, agents"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(4594 stars)和标签(agent, agentic-ai, agents)的启发式评分。",
+      "suggested_tags": [
+        "agent",
+        "agentic-ai",
+        "agents",
+        "ai",
+        "ai-agents"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/JetBrains/koog",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/TIGER-AI-Lab/verl-tool",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/googleapis/mcp-toolbox",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/UnicomAI/wanwu",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/embabel/embabel-agent",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 0,
+      "total_count": 5,
+      "passed_count": 0
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,30 @@
+{
+  "id": "github-20261026-jkrukowski-swift-embeddings",
+  "title": "jkrukowski/swift-embeddings: 用 Swift 和 MLTensor 在本地运行嵌入模型，支持 BERT、ModernBERT、NomicBERT、Ro",
+  "source": "github-trending",
+  "source_url": "https://github.com/jkrukowski/swift-embeddings",
+  "collected_at": "2026-10-26T00:00:00Z",
+  "summary": "用 Swift 和 MLTensor 在本地运行嵌入模型，支持 BERT、ModernBERT、NomicBERT、RoBERTa、XLM-RoBERTa 等架构。",
+  "analysis": {
+    "tech_highlights": [
+      "基于 MLTensor 的纯 Swift 本地嵌入推理，无需外部服务",
+      "支持多种 Hugging Face 嵌入模型架构（BERT、ModernBERT、NomicBERT、RoBERTa、XLM-RoBERTa）",
+      "通过 LoadConfig 处理权重前缀和 weightKeyTransform 等模型差异"
+    ],
+    "relevance_score": 7,
+    "reason": "为 Swift 生态提供本地嵌入推理能力，对 Apple 平台开发者有直接帮助，但项目较新、覆盖范围有限，尚未达到改变格局的程度。",
+    "risks": []
+  },
+  "tags": [
+    "swift",
+    "embeddings",
+    "mltensor",
+    "coreml",
+    "on-device-ml"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

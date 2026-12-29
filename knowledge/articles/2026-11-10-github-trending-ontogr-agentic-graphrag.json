@@ -1,0 +1,33 @@
+{
+  "id": "github-20261110-ontogr-agentic-graphrag",
+  "title": "ontogr/agentic-graphrag: 开源 Agentic GraphRAG 框架，用统一上下文图连接企业知识、对话历史与决策轨迹，支持引用溯源、决策审查与跨",
+  "source": "github-trending",
+  "source_url": "https://github.com/ontogr/agentic-graphrag",
+  "collected_at": "2026-11-10T00:00:00Z",
+  "summary": "开源 Agentic GraphRAG 框架，用统一上下文图连接企业知识、对话历史与决策轨迹，支持引用溯源、决策审查与跨会话记忆。",
+  "analysis": {
+    "tech_highlights": [
+      "统一上下文图：将企业知识、对话历史、工具调用与决策轨迹建模为同一图结构",
+      "引用与溯源：每个段落保留来源文档与位置，关系可回溯到支撑段落，并提供引用校验与文档范围限制",
+      "决策轨迹与审查：记录决策理由及其证据链，源文档变更时自动标记待复核并排除出先例检索",
+      "跨会话 Agent 记忆：对话历史、工具调用和任务步骤持久化，支持任务恢复",
+      "图数据库与协议集成：主题标签显示支持 FalkorDB、Neo4j 与 MCP"
+    ],
+    "relevance_score": 7,
+    "reason": "针对 Agent 记忆、GraphRAG 与可审计决策溯源这一实际工程痛点，设计思路完整且具直接参考价值；但项目较新，成熟度、性能与社区验证情况尚不明确，故未给更高分。",
+    "risks": []
+  },
+  "tags": [
+    "graphrag",
+    "agent-memory",
+    "knowledge-graph",
+    "provenance",
+    "context-engineering",
+    "llm"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "draft"
+}

@@ -95,6 +95,95 @@
         "deep-learning",
         "graph-neural-networks"
       ]
+    },
+    {
+      "name": "MannLabs/alphapeptdeep",
+      "url": "https://github.com/MannLabs/alphapeptdeep",
+      "summary": "Deep learning framework for proteomics",
+      "stars": 161,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "deep-learning",
+        "hla",
+        "machine-learning",
+        "proteomics",
+        "python"
+      ],
+      "readme_excerpt": "AlphaPeptDeep (PeptDeep)\nPeptDeep\n<a href=\"\n·\n<a href=\"\n·\nInstallation\n·\nUsage\n·\n<a href=\"\n·\n<a href=\"\nAbout\nAlphaPeptDeep ( peptdeep for short) aims to easily build new deep\nlearning models for shotgun proteomics studies. Transfer learning is\nalso easy to apply using AlphaPeptDeep.\nIt contains some built-in models such as retention time (RT), collision\ncross section (CCS), and tandem mass spectrum (MS2) prediction for given\npeptides. With these models, one can easily generate a predicted library\nfrom fasta files.\nFor details, check out our publication, and the documentation.\nVisit alphapept.org for other packages of AlphaPept ecosystem.\nSubsequent projects of AlphaPeptDeep\npeptdeep hla : the DL model that predict if a peptide is presented by indivudual HLA or not.\nOther pre-trained MS2/RT/CCS models\nDimethyl : the MS2/RT/CCS models for Dimethyl-labeled peptides.\nInstallation\nAlphaPeptDeep can be installed and used on all major operating systems\n(Windows, macOS and Linux).\nThere are different types of installation possible:\nOne-click GUI installation: Choose this\ninstallation if you only want the GUI and/or keep things as simple as\npossible.\nPip installation: Choose this installati"
+    },
+    {
+      "name": "linkedin/isolation-forest",
+      "url": "https://github.com/linkedin/isolation-forest",
+      "summary": "A distributed Spark/Scala implementation of the isolation forest and extended isolation forest algorithms for unsupervised outlier detection, featuring support for scalable training and ONNX export for easy cross-platform inference.",
+      "stars": 268,
+      "language": "Scala",
+      "topics": [
+        "anomaly-detection",
+        "isolation-forest",
+        "linkedin",
+        "machine-learning",
+        "onnx",
+        "outlier-detection",
+        "scala",
+        "spark",
+        "unsupervised-learning"
+      ],
+      "readme_excerpt": "isolation-forest\nTable of contents\nIntroduction\nFeatures\nGetting started\nBuilding the library\nAdd an isolation-forest dependency to your project\nUsage examples\nModel parameters\nTraining and scoring\nSaving and loading a trained model\nExtended Isolation Forest\nWhen to use Extended Isolation Forest\nExtended Isolation Forest parameters\nExtended Isolation Forest usage example\nONNX conversion for portable inference\nConverting a trained model to ONNX\nUsing the ONNX model for inference (example in Python)\nPerformance and benchmarks\nCopyright and license\nContributing\nCiting this project\nReferences\nIntroduction\nThis is a distributed Scala/Spark implementation of the Isolation Forest unsupervised outlier detection\nalgorithm. It includes both the standard Isolation Forest and the Extended Isolation Forest,\nwhich uses random hyperplane splits to eliminate the axis-aligned bias of the original algorithm. The standard\nIsolation Forest also features support for ONNX export for easy cross-platform inference. This library was\ncreated by James Verbus from the LinkedIn Anti-Abuse AI team.\nYou can find him on LinkedIn.\nFeatures\nDistributed training and scoring: The isolation-forest module supports dist"
+    },
+    {
+      "name": "Qengineering/Jetson-Nano-image",
+      "url": "https://github.com/Qengineering/Jetson-Nano-image",
+      "summary": "Jetson Nano image with deep learning frameworks",
+      "stars": 157,
+      "language": "unknown",
+      "topics": [
+        "cuda",
+        "deep-learning",
+        "jetson-nano",
+        "mnn",
+        "ncnn",
+        "opencv",
+        "pytorch",
+        "sd-card-image",
+        "team-viewer",
+        "tegra",
+        "tensorflow",
+        "torch",
+        "torchvision"
+      ],
+      "readme_excerpt": "Jetson Nano DNN image\nA Jetson Nano image with OpenCV, TensorFlow and Pytorch\nInstallation.\nGet a 32 GB (minimal) SD-card which will hold the image.\nDownload the JetsonNano.img.xz image ( 7.2 GByte! ) from our server.\nFlash the image on the SD card with the Imager or balenaEtcher.\nAccording to issue #17, only flash the xz directly, not an unzipped img image.\nInsert the SD card in your Jetson Nano 4 GB RAM and enjoy.\nUsername: jetson\nPassword: jetson\nJetsonNano.img.xz md5sum: 621F2E4E0B7775E5293E2186C96E91AA\nGDrive.\nIn some parts of the world, getting a good, solid connection to Sync is difficult. That is why we've also provided a copy on Google Drive. However, Google Drive limits the number of daily downloads. Please be considerate and use Google Drive only if necessary.\nTips.\nIf you are in need of extra space, you can delete the opencv and the opencv contrib folder from the SD card. They are no longer needed since all libraries are placed in the /usr/ directory.\nUse a tool like GParted sudo apt-get install gparted to expand the image to larger SD cards. We recommend a minimum of 64 GB. Deep learning simply requires a lot of space.\nPre-installed frameworks.\nJetPack 4.6.0\nOpenCV 4.5"
+    },
+    {
+      "name": "chairc/Integrated-Design-Diffusion-Model",
+      "url": "https://github.com/chairc/Integrated-Design-Diffusion-Model",
+      "summary": "IDDM (Industrial, landscape, animate, latent diffusion), support LDM, DDPM, DDIM, PLMS, webui and distributed training. Pytorch实现扩散模型，生成模型，分布式训练",
+      "stars": 266,
+      "language": "Python",
+      "topics": [
+        "aigc",
+        "ddim",
+        "ddpm",
+        "diffusion-models",
+        "distributed-training",
+        "ldm",
+        "plms",
+        "pytorch"
+      ],
+      "readme_excerpt": "<a href=\"\nIDDM: Integrated Design Diffusion Model\nEnglish 简体中文\n<a href=\"\nAbout the Model\nThis diffusion model is based on the classic LDM (Latent Diffusion Models), DDPM (Denoising Diffusion Probabilistic Models), DDIM (Denoising Diffusion Implicit Models) and PLMS (Pseudo Numerical Methods for Diffusion Models on Manifolds) presented in the papers \"High-Resolution Image Synthesis with Latent Diffusion Models\", \"Denoising Diffusion Probabilistic Models\", \"Denoising Diffusion Implicit Models\" and \"Pseudo Numerical Methods for Diffusion Models on Manifolds\".\nWe named this project IDDM: Integrated Design Diffusion Model. It aims to reproduce the model, write trainers and generators, and improve and optimize certain algorithms and network structures. This repository is actively maintained .\nIf you have any questions, please check the existing issues first. If the issue persists, feel free to open a new one for assistance, or you can contact me via email at chenyu1998424@gmail.com or chairc1998@163.com. If you think my project is interesting, please give me a ⭐⭐⭐Star⭐⭐⭐ :)\nGet Started\nRunning Locally\nUse the git clone or directly download the zip file of this repository's code, and then"
+    },
+    {
+      "name": "Gary2005/cs-net",
+      "url": "https://github.com/Gary2005/cs-net",
+      "summary": "CS-NET is a Transformer-based deep learning framework for analyzing Counter-Strike 2 match replays (.dem demo files). ",
+      "stars": 156,
+      "language": "JavaScript",
+      "topics": [
+        "ai",
+        "counter-strike-2",
+        "deep-learning",
+        "game"
+      ],
+      "readme_excerpt": "A CS2 3D AI analysis and replay tool\n中文\n·\n<a href=\"\n·\nQuick start\n·\nDownload models\n·\nUsing the web app\n·\nRepository layout\n·\nDocs\n·\nLicensing\nWhat this is\ncs-net v5 is an AI analysis tool that runs locally, with 3D replay built in.\nQuick start\nRequirements: Python ≥ 3.10, and a Go toolchain (only to build the smoke/fire\nside-channel, once).\nStep 2 can also be done in the browser: while maps/ is still packed, the library\npage shows an 解压地图 / Unpack maps banner, and one click queues the same\nscript. Like the weights, it is a one-time thing per checkout.\nNo environment? Download the zip\nEvery release ships two Windows x64 zips that need neither Python nor conda.\nin the names below stands for that release's version:\ncs-net- -win64-lite.zip — no weights; the AI panel downloads them (665 MB)\nthe first time you click the banner;\ncs-net- -win64-full.zip — weights included, works offline.\nUnpack, double-click cs-net.exe , done. The map geometry is already unpacked in\nboth; the library (settings, library.db , csz\\ ) lives in a folder you pick ,\nso the program folder can be deleted and replaced on every update without\ntouching it. Details: packaging/README.md.\nDownload the AI models\nThe two"
     }
   ]
 }

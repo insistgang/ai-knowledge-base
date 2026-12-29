@@ -1,0 +1,30 @@
+{
+  "id": "github-20261027-remiphilippe-mcp-unreal",
+  "title": "remiphilippe/mcp-unreal: Go 编写的 MCP 服务器，让 AI 编码代理通过 49 个工具控制 Unreal Engine 5.7 项目，支持无",
+  "source": "github-trending",
+  "source_url": "https://github.com/remiphilippe/mcp-unreal",
+  "collected_at": "2026-10-27T00:00:00Z",
+  "summary": "Go 编写的 MCP 服务器，让 AI 编码代理通过 49 个工具控制 Unreal Engine 5.7 项目，支持无头构建测试、蓝图编辑、Actor 操作与 API 文档查询。",
+  "analysis": {
+    "tech_highlights": [
+      "单一 Go 二进制、零外部依赖，跨 macOS/Linux/Windows 及 amd64/arm64 分发",
+      "通过 UE 内置 Remote Control API（HTTP 端口 30010）读写 Actor 属性与调用函数",
+      "提供 49 个 MCP 工具，覆盖构建/测试、蓝图编辑、程序化网格生成与 UE API 文档查询",
+      "附带 MCPUnreal 编辑器插件以支持高级编辑器操作"
+    ],
+    "relevance_score": 7,
+    "reason": "面向 UE5 开发者的 MCP 集成，将 AI 代理接入引擎构建、测试与编辑器操作，对游戏开发自动化有直接帮助；但依赖 UE 5.7 与 Remote Control API 插件，生态较窄，且 README 未提供工具质量或稳定性验证。",
+    "risks": []
+  },
+  "tags": [
+    "mcp",
+    "unreal-engine",
+    "game-development",
+    "ai-agent",
+    "golang"
+  ],
+  "audience": [
+    "developer"
+  ],
+  "status": "reviewed"
+}

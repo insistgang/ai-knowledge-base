@@ -1,0 +1,33 @@
+{
+  "id": "github-20260919-e2b-dev-e2b",
+  "title": "e2b-dev/E2B: E2B 是开源云沙箱基础设施，可在隔离环境中安全运行 AI 生成的代码，提供 JS/Python SDK、代码解释器与桌",
+  "source": "github-trending",
+  "source_url": "https://github.com/e2b-dev/E2B",
+  "collected_at": "2026-09-19T00:00:00Z",
+  "summary": "E2B 是开源云沙箱基础设施，可在隔离环境中安全运行 AI 生成的代码，提供 JS/Python SDK、代码解释器与桌面控制能力。",
+  "analysis": {
+    "tech_highlights": [
+      "云端隔离沙箱运行 AI 生成代码，降低执行风险",
+      "提供 JavaScript/TypeScript 与 Python 双 SDK",
+      "Code Interpreter SDK 支持 runCode 代码执行",
+      "Desktop SDK 提供鼠标、键盘、截图与桌面流式 API",
+      "支持基于 Terraform 的自托管部署"
+    ],
+    "relevance_score": 8,
+    "reason": "为 AI Agent 提供可直接集成的安全代码执行与桌面操作基础设施，对构建 Agent 应用的开发者有直接帮助；但核心云服务依赖外部 API key，自托管需 Terraform 部署，门槛较高。",
+    "risks": []
+  },
+  "tags": [
+    "ai-agent",
+    "sandbox",
+    "code-interpreter",
+    "llm",
+    "sdk",
+    "self-hosting"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

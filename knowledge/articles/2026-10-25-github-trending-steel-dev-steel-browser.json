@@ -1,0 +1,33 @@
+{
+  "id": "github-20261025-steel-dev-steel-browser",
+  "title": "steel-dev/steel-browser: Steel Browser 是面向 AI 智能体与应用的开源浏览器 API，基于 Puppeteer/CDP 提供会话管",
+  "source": "github-trending",
+  "source_url": "https://github.com/steel-dev/steel-browser",
+  "collected_at": "2026-10-25T00:00:00Z",
+  "summary": "Steel Browser 是面向 AI 智能体与应用的开源浏览器 API，基于 Puppeteer/CDP 提供会话管理、代理、扩展、反检测与调试能力，免去自建浏览器基础设施。",
+  "analysis": {
+    "tech_highlights": [
+      "基于 Puppeteer 与 CDP 控制 Chrome，可兼容 Puppeteer、Playwright、Selenium 连接",
+      "内置会话管理，跨请求保持浏览器状态、Cookie 与本地存储",
+      "支持代理链管理、自定义 Chrome 扩展加载与反检测（隐身插件、指纹管理）",
+      "提供请求日志、会话实时查看与回放等调试工具，并自动清理资源",
+      "TypeScript 实现，定位为 AI Agent 与浏览器自动化的一体化沙箱"
+    ],
+    "relevance_score": 7,
+    "reason": "对构建 AI 浏览器智能体或自动化工具的开发者有直接帮助，覆盖会话、代理、反检测等常见痛点；但属于基础设施封装层，并非改变技术格局的突破，且部分能力（如反检测效果、资源管理细节）需实际验证。",
+    "risks": []
+  },
+  "tags": [
+    "browser-automation",
+    "ai-agents",
+    "playwright",
+    "puppeteer",
+    "headless-browser",
+    "mcp"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

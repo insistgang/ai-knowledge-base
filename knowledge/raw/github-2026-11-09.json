@@ -1,0 +1,160 @@
+{
+  "source": "github",
+  "collected_at": "2026-11-09T00:00:00Z",
+  "items": [
+    {
+      "name": "LucasAlegre/morl-baselines",
+      "url": "https://github.com/LucasAlegre/morl-baselines",
+      "summary": "Multi-Objective Reinforcement Learning algorithms implementations.",
+      "stars": 550,
+      "language": "Python",
+      "topics": [
+        "gym",
+        "gymnasium",
+        "mo-gymnasium",
+        "morl",
+        "multi-objective",
+        "multi-objective-rl",
+        "pytorch",
+        "reinforcement-learning",
+        "rl",
+        "rl-algorithms"
+      ],
+      "readme_excerpt": "MORL-Baselines\nMORL-Baselines is a library of Multi-Objective Reinforcement Learning (MORL) algorithms.\nThis repository aims to contain reliable MORL algorithms implementations in PyTorch.\nIt strictly follows MO-Gymnasium API, which differs from the standard Gymnasium API only in that the environment returns a numpy array as the reward.\nFor details on multi-objective MDPs (MOMDPs) and other MORL definitions, we suggest reading A practical guide to multi-objective reinforcement learning and planning. An overview of some techniques used in various MORL algorithms is also provided in Multi-Objective Reinforcement Learning Based on Decomposition: A Taxonomy and Framework.\nA tutorial on MO-Gymnasium and MORL-Baselines is also available:\nFeatures\nSingle and multi-policy algorithms under both SER and ESR criteria are implemented.\nAll algorithms follow the MO-Gymnasium API.\nPerformances are automatically reported in Weights and Biases dashboards.\nLinting and formatting are enforced by pre-commit hooks.\nCode is well documented.\nAll algorithms are automatically tested.\nUtility functions are provided e.g. pareto pruning, experience buffers, etc.\nPerformances have been tested and reported in a"
+    },
+    {
+      "name": "shuowang-ai/PM2.5-GNN",
+      "url": "https://github.com/shuowang-ai/PM2.5-GNN",
+      "summary": "PM2.5-GNN: A Domain Knowledge Enhanced Graph Neural Network For PM2.5 Forecasting",
+      "stars": 229,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "PM2.5-GNN\nPM2.5-GNN: A Domain Knowledge Enhanced Graph Neural Network For PM2.5 Forecasting\nDataset\nDownload the original KnowAir dataset from Zenodo (preferred, citable archive). The Google Drive and Baiduyun mirrors remain available; the Baiduyun access code is t82d .\nKnowAir-V2\n🚀 Dataset Update: Announcing KnowAir-V2! 🚀\nWe are excited to announce a major upgrade to the original KnowAir (PM2.5-GNN) dataset with the official release of KnowAir-V2! This is a brand-new, higher-quality benchmark dataset for air quality forecasting.\nKey improvements in KnowAir-V2 include:\nLonger Temporal Span: Data covers from 2016 to 2023.\nRicher Variables: Includes not only PM2.5 but also O3 and more related meteorological variables.\nHigher Data Quality: The data has undergone rigorous preprocessing and imputation, reaching an operational-level standard.\nFor all new research and projects, we strongly recommend using KnowAir-V2. This dataset is designed to provide a powerful benchmarking platform for more advanced spatio-temporal prediction models that integrate physical-chemical knowledge, such as PCDCNet.\nHow to Access and Cite\nDataset Download (KnowAir-V2):\nWang, S., Cheng, Y., Meng, Q., Saukh, O."
+    },
+    {
+      "name": "qiwang067/awesome-visual-rl",
+      "url": "https://github.com/qiwang067/awesome-visual-rl",
+      "summary": "A curated list of visual reinforcement learning resources",
+      "stars": 534,
+      "language": "unknown",
+      "topics": [],
+      "readme_excerpt": "This is a collection of research papers on Visual Reinforcement Learning (Visual RL) and other vision-related reinforcement learning.\nIf you find some ignored papers, feel free to open issues , or email Qi Wang / GuoZheng Ma / Yuan Pu . Contributions in any form to make this list more comprehensive are welcome. 📣📣📣\nIf you find this repository useful, please consider giving us a star 🌟.\nFeel free to share this list with others! 🥳🥳🥳\nPapers\n:large blue diamond: Model-Based &nbsp; :large orange diamond: Model-Free\n2026\n:large blue diamond: CORL 2026 [ SDPG ] Efficient On-policy Visual-RL via Stochastic Decoupled Policy Gradient [Paper] [ Code ]\n[ Website ]\n2025\n:large blue diamond: NeurIPS 2025 Spotlight [ D.VA ] Accelerating Visual‑Policy Learning through Parallel Differentiable Simulation [Paper] [OpenReview] [Torch Code]\n:large blue diamond: ICLR 2025 Oral [ LS-Imagine ] Open-World Reinforcement Learning over Long Short-Term Imagination [Paper] [Torch Code]\n:large blue diamond: ICLR 2025 [ MR.Q ] Towards General-Purpose Model-Free Reinforcement Learning [Paper] [Torch Code]\n:large blue diamond: ICCV 2025 [ DisWM ] Disentangled World Models: Learning to Transfer Semantic Knowledge fr"
+    },
+    {
+      "name": "hanxiao/knowledge-graph-extractor",
+      "url": "https://github.com/hanxiao/knowledge-graph-extractor",
+      "summary": "Turn any document or a whole zip into an interactive knowledge graph, using a self-hosted Qwen3.6-35B-A3B-MTP on a single NVIDIA L4",
+      "stars": 226,
+      "language": "Python",
+      "topics": [
+        "fastapi",
+        "force-graph",
+        "gpu",
+        "information-extraction",
+        "knowledge-graph",
+        "llama-cpp",
+        "llm",
+        "qwen",
+        "self-hosted"
+      ],
+      "readme_excerpt": "Knowledge Graph Extractor\nTurn any document, URL, or a zip of files into an interactive knowledge graph,\nusing a self-hosted LLM (Qwen3.6-35B-A3B-MTP) on a single NVIDIA L4.\nLive demo:\nEach extracted fact is one graph edge: a (subject) --[predicate]--> (object)\ntriple plus a title, description, evidence span, confidence, tags, and source\nfile. Facts stream into a force-directed graph; hover an edge for the full card.\nHow it works\n1. Input — paste text, a URL (fetched to markdown via Jina Reader), or a\n.zip (txt, md, html, pdf, docx, json, csv, code...). Oversized docs are\nchunked (not truncated) so the full text is processed.\n2. Extract — the LLM emits atomic (subject, predicate, object) triples.\nThe prompt forces canonical entity/value subjects and objects so nodes\nconnect instead of becoming prose dead-ends.\n3. Dedup (on by default) — semantic dedup via\njina-embeddings-v5-text-nano\non CPU, across rounds and across files.\n4. Visualize — every unique fact is one edge; node names are normalized so\nvariants merge. Download the result as JSONL.\nJob queue\nThe L4 has one llama slot, so jobs run one at a time via a single-slot scheduler:\na new submission preempts the running job, which i"
+    },
+    {
+      "name": "Holiday-Robot/FlashSAC",
+      "url": "https://github.com/Holiday-Robot/FlashSAC",
+      "summary": "FlashSAC: Fast and Stable Off-Policy Reinforcement Learning for High-Dimensional Robot Control",
+      "stars": 532,
+      "language": "Python",
+      "topics": [
+        "reinforcement-learning",
+        "robotics"
+      ],
+      "readme_excerpt": "Official implementation of\nFlashSAC: Fast and Stable Off-Policy Reinforcement Learning for High-Dimensional Robot Control\nDonghu Kim\\ 1 , Youngdo Lee\\ 2,3 , Minho Park 2 , Kinam Kim 2 , Takuma Seno 4 , I Made Aswin Nahrendra 3 , Sehee Min 1 , Daniel Palenicek 5,6 , Florian Vogt 7 , Danica Kragic 7 , Jan Peters 5,6,8 , Jaegul Choo 2 , Hojoon Lee 1\n1 Holiday Robotics, 2 KAIST, 3 KRAFTON, 4 Turing Inc, 5 TU Darmstadt, 6 hessian.AI, 7 KTH Royal Institute of Technology, 8 German Research Center for AI (DFKI)\n(\\ indicates equal contribution)\narXiv'2026.\n🎬 Teaser Video\nAbout FlashSAC\nFlashSAC is a fast and stable off-policy reinforcement learning algorithm that achieves the highest asymptotic performance in the shortest wall-clock time for high-dimensional robotic control.\nThis repository ( FlashSAC ) provides the full training framework, agent implementations, and environment integrations used in the paper, supporting over 100 tasks across diverse simulators : IsaacLab, MuJoCo Playground, ManiSkill, Genesis, HumanoidBench, MyoSuite, MuJoCo, Meta-World, and DeepMind Control Suite.\nIf you're using PPO, try FlashSAC !\nInstallation\n1. Install uv\n2. Pin Python Version\nConfiguration Ubuntu GPU"
+    },
+    {
+      "name": "LiberAI/NSpM",
+      "url": "https://github.com/LiberAI/NSpM",
+      "summary": "🤖 Neural SPARQL Machines for Knowledge Graph Question Answering.",
+      "stars": 225,
+      "language": "Python",
+      "topics": [
+        "deep-learning",
+        "kbqa",
+        "kgqa",
+        "knowledge-graph",
+        "linked-data",
+        "lstm",
+        "machine-translation",
+        "neural-machine-translation",
+        "neural-qa",
+        "neural-sparql-machines",
+        "qald",
+        "question-answering",
+        "rdf",
+        "seq2seq",
+        "sparql"
+      ],
+      "readme_excerpt": "🤖 Neural SPARQL Machines\nA Machine-Translation Approach for Question Answering over Knowledge Graphs.\nIMPORTANT\nIf you are looking for the code for papers \"SPARQL as a Foreign Language\" and \"Neural Machine Translation for Query Construction and Composition\" please checkout tag v0.1.0-akaha or branch v1.\nLocal setup\nClone the repository.\nExample of usage\nThe Generator module\nPre-generated data\nYou can extract pre-generated data and model checkpoints from here (1.1 GB) in folders having the respective names.\nManual Generation (Alternative to using pre-generated data)\nThe template used in the paper can be found in a file such as Annotations F30 art.csv . data/art 30 will be the ID of the working dataset used throughout the tutorial. To generate the training data, launch the following command.\nLaunch the command if you want to build dataset seprately else it will internally be called while training.\nThe Learner module\nNow go back to the initial directory and launch learner.py to train the model.\nThis command will create a model checkpoints in data/art 30 and some pickle files in data/art 30/pickle objects .\nThe Interpreter module\nPredict the SPARQL query for a given question it will st"
+    },
+    {
+      "name": "mll-lab-nu/VAGEN",
+      "url": "https://github.com/mll-lab-nu/VAGEN",
+      "summary": "World model reinforcement learning for multi-turn VLM agents. RL for vision framework (NeurIPS 2025).",
+      "stars": 532,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "embodied-ai",
+        "multi-turn-reinforcement-learning",
+        "neurips-2025",
+        "reinforcement-learning",
+        "rl-for-vision",
+        "vision-language-model",
+        "vision-language-models",
+        "vlm-agent",
+        "vlm-agents",
+        "world-model",
+        "world-models"
+      ],
+      "readme_excerpt": "VAGEN: Reinforcing World Model Reasoning for Multi-Turn VLM Agents\nTraining VLM agents with multi-turn reinforcement learning\n🔥 NeurIPS 2025 🔥\nKangrui Wang , Pingyue Zhang , Zihan Wang , Yaning Gao , Linjie Li , Qineng Wang, Hanyang Chen, Chi Wan, Yiping Lu, Zhengyuan Yang, Lijuan Wang, Ranjay Krishna, Jiajun Wu, Li Fei-Fei, Yejin Choi,\n( equal contribution)\nVAGEN is a reinforcement learning framework for multi-turn VLM agents . Beyond task success, it can reward the agent's world model reasoning: StateEstimation (\"what is the current state?\") and TransitionModeling (\"what comes next?\"), scored by an LLM judge. Harness, environment, model, rollout, and evaluation are separate modules, so these rewards are independent of the training algorithm.\nFrozenLake\nNavigation\nSokoban\nManiSkill\nSVG\nWorld Modeling RL supervises the agent's world-model reasoning explicitly ( Figure&nbsp;1 ) and treats a multi-turn task as a POMDP ( Figure&nbsp;2 ).\nFigure 1. Overview of the VAGEN framework. Figure 2. POMDP formulation of multi-turn VLM agentic tasks.\nNews\n[2026/08] Moved to verl 0.9.0 and split the environment and harness layers. The previous codebase is tagged vagen-lite-verl-v0.6.1-final .\n[20"
+    },
+    {
+      "name": "xcosmosbox/Cairn",
+      "url": "https://github.com/xcosmosbox/Cairn",
+      "summary": "Open-source GraphRAG domain knowledge layer: LLMs continuously distill scattered skill docs into a queryable, evolvable, human-editable two-layer knowledge graph — versioned, hot-swapped and rolled back via a GitOps pipeline like software releases, and served to AI agents over MCP. RAG, but with relational structure.",
+      "stars": 221,
+      "language": "Go",
+      "topics": [
+        "agentic-ai",
+        "domain-driven-design",
+        "gitops",
+        "golang",
+        "graphrag",
+        "knowledge-graph",
+        "llm",
+        "mcp",
+        "rag",
+        "sqlite"
+      ],
+      "readme_excerpt": "Cairn\n把散落在 Skill 文档里的领域知识，持续构建成一张可查询、可演化、可分发的知识图谱，\n并通过 MCP 交付给 AI Agent。\nContinuously turn knowledge scattered across skill documents into a queryable,\nevolvable knowledge graph — and serve it to AI agents over MCP.\n一套开源三件套： 构建端（DK Build）+ 查询端（MCP Service）+ 可视化（Viewer） 。\n参与开发 / Agent start here： 协作入口与任务看板 ·\nRoadmap · 接手指南 ·\n项目汇报。\n任何维护者或 Agent 都可以从仓库记录了解现状、提出任务、领取与交接；无需私人对话背景。\n它解决什么问题\nAI Agent 消费文档时面临两难：全量塞进上下文太贵且噪声大；用向量检索又丢失结构关系。\nCairn 走第三条路： 先把文档蒸馏成结构化知识图谱 （领域 → 子域 → 实体/概念 +\n语义关系），Agent 按需精准检索子图。同时解决三个工程问题：\n问题 做法\n文档改了，图谱怎么跟上？ 增量更新 ：只重算受影响的子域，人的手工编辑被识别并保留\n人能不能直接改图谱？ 结构化回写 ：图谱以 Markdown 块 + sidecar 形式写回源仓库，人改文档即改图谱\n图谱怎么分发给团队？ 不可变 Bundle + Catalog ：GitHub Release 分发，消费端自动热更新、零中断\n架构\n构建端与查询端 严格分离 ：查询端只读、零 LLM、零 embedding（由 make verify 的架构不变量检查强制保证）。\n普通查询使用真正的只读 SQLite 连接，不创建或迁移数据库。显式执行\ncairn sentinel --record=true 时，只追加哨兵观测历史，不修改图谱结构或迁移 schema。\n快速开始\n环境要求\nGo 1.22+\nNode 22+（仅 graph-viewer 需要，与 CI 环境一致）\n一个 OpenAI/Anthropic 兼容的 LLM 端点\n1. 构建\n2. 跑一次全量提取\n构建端的三个流水线二进制走命令行参数（不读配置文件）：\n默认使用 DeepSeek 官方 API 的 deepseek-flash ，保留 thinking（默认 high effort）与\nJSON Output。 --model / --endpoint 可改，完整参数见 ./bin/cairn-ingest -h 。\n按 DeepSeek 当前规格，\ndeepseek-flash 对应 DeepSeek-V4.1-Flash，支持 1M 上下文。Cairn 的三个构建命令与"
+    },
+    {
+      "name": "PacktPublishing/Deep-Reinforcement-Learning-Hands-On-Third-Edition",
+      "url": "https://github.com/PacktPublishing/Deep-Reinforcement-Learning-Hands-On-Third-Edition",
+      "summary": "Deep Reinforcement Learning Hands-On, 3E_Published by Packt",
+      "stars": 528,
+      "language": "Jupyter Notebook",
+      "topics": [],
+      "readme_excerpt": "Join Our Newsletters 📬\nDataPro\nThe future of AI is unfolding. Don’t fall behind.\nStay ahead with DataPro , the free weekly newsletter for data scientists, AI/ML researchers, and data engineers.\nFrom trending tools like PyTorch , scikit-learn , XGBoost , and BentoML to hands-on insights on database optimization and real-world ML workflows , you’ll get what matters, fast.\nStay sharp with DataPro. Join 115K+ data professionals who never miss a beat.\nBIPro\nBusiness runs on data. Make sure yours tells the right story.\nBIPro is your free weekly newsletter for BI professionals, analysts, and data leaders.\nGet practical tips on dashboarding , data visualization , and analytics strategy with tools like Power BI , Tableau , Looker , SQL , and dbt .\nGet smarter with BIPro. Trusted by 35K+ BI professionals , see what you’re missing.\nDeep Reinforcement Learning Hands-On, Third Edition\nThis is the code repository for , published by Packt.\nA practical and easy-to-follow guide to RL from Q-learning and DQNs to PPO and RLHF\nMaxim Lapan\n&#8287;&#8287;&#8287;&#8287;&#8287;\n&#8287;&#8287;&#8287;&#8287;&#8287;\n&#8287;&#8287;&#8287;&#8287;&#8287;\n&#8287;&#8287;&#8287;&#8287;&#8287;\nAbout the book\n<a hre"
+    },
+    {
+      "name": "heilcheng/website",
+      "url": "https://github.com/heilcheng/website",
+      "summary": "(Old) Personal Website with Obsidian-like knowledge graph",
+      "stars": 220,
+      "language": "TypeScript",
+      "topics": [],
+      "readme_excerpt": "Portfolio\nInteractive portfolio built with Next.js 14. Live at haileycheng.com.\nTechnical Features\nObsidian-style Knowledge Graph\nA force-directed graph visualization powered by D3.js that continuously links content nodes:\nDynamic Linking : Automatically connects blog posts and portfolio sections (Home, Blog, Showcase) into an interactive network.\nInteractive Physics : Features custom force simulation with collision detection, drag capabilities, and zoomable navigation.\nData Visualizations\nGitHub Contributions : Integrated visualization of coding activity and streaks.\nInteractive Maps :\nWorld Map : Visualization of visited countries using react-simple-maps and TopoJSON.\nLocal Map : Detailed Hong Kong map built with React Leaflet for highlighting specific locations.\nTech Stack\nCore : Next.js 14 (App Router), TypeScript, React 18\nStyling : Tailwind CSS, shadcn/ui, Framer Motion\n3D & Graphics : Three.js, React Three Fiber, D3.js\nContent : MDX, gray-matter\nDevelopment\nCredits\nOriginal template designed by Dillion Verma.\nLicense\nMIT License."
+    }
+  ]
+}

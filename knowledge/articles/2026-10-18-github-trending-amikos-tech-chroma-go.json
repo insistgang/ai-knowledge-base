@@ -1,0 +1,30 @@
+{
+  "id": "github-20261018-amikos-tech-chroma-go",
+  "title": "amikos-tech/chroma-go: Chroma 向量数据库的 Go 客户端，支持 v1.x 服务端与本地持久化客户端，提供嵌入与向量检索接口。",
+  "source": "github-trending",
+  "source_url": "https://github.com/amikos-tech/chroma-go",
+  "collected_at": "2026-10-18T00:00:00Z",
+  "summary": "Chroma 向量数据库的 Go 客户端，支持 v1.x 服务端与本地持久化客户端，提供嵌入与向量检索接口。",
+  "analysis": {
+    "tech_highlights": [
+      "Go 语言实现的 Chroma 客户端，覆盖 v2 API",
+      "支持进程内持久化客户端，自动下载并缓存本地 shim 库",
+      "CI 针对 Chroma 1.5.5 做兼容性测试",
+      "提供可运行示例与独立文档站点"
+    ],
+    "relevance_score": 7,
+    "reason": "对使用 Go 构建 RAG 或向量检索应用的开发者有直接帮助，但属于单一数据库的客户端封装，影响范围有限；v0.3+ 移除 V1 API 需注意迁移。",
+    "risks": []
+  },
+  "tags": [
+    "go",
+    "chromadb",
+    "vector-database",
+    "embeddings",
+    "client-sdk"
+  ],
+  "audience": [
+    "developer"
+  ],
+  "status": "reviewed"
+}

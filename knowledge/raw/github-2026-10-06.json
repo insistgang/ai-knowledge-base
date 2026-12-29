@@ -1,0 +1,174 @@
+{
+  "source": "github",
+  "collected_at": "2026-10-06T00:00:00Z",
+  "items": [
+    {
+      "name": "Farama-Foundation/Miniworld",
+      "url": "https://github.com/Farama-Foundation/Miniworld",
+      "summary": "Simple and easily configurable 3D FPS-game-like environments for reinforcement learning",
+      "stars": 787,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "Aug 11, 2025: This project has been deprecated due to a lack of wide spread community use, and is no longer planned to receive any additional updates or support.\nContents:\nIntroduction\nInstallation\nUsage\nEnvironments\nDesign and Customization\nTroubleshooting\nIntroduction\nMiniWorld is a minimalistic 3D interior environment simulator for reinforcement\nlearning &amp; robotics research. It can be used to simulate environments with\nrooms, doors, hallways and various objects (eg: office and home environments, mazes).\nMiniWorld can be seen as a simpler alternative to VizDoom or DMLab. It is written\n100% in Python and designed to be easily modified or extended by students.\nFeatures:\nFew dependencies, less likely to break, easy to install\nEasy to create your own levels, or modify existing ones\nGood performance, high frame rate, support for multiple processes\nLightweight, small download, low memory requirements\nProvided under a permissive MIT license\nComes with a variety of free 3D models and textures\nFully observable top-down/overhead view available\nDomain randomization support, for sim-to-real transfer\nAbility to display alphanumeric strings on walls\nAbility to produce depth maps matching c"
+    },
+    {
+      "name": "Jennyee1/AcademicAgent",
+      "url": "https://github.com/Jennyee1/AcademicAgent",
+      "summary": "ScholarMind - 面向大模型Agent领域的多模态学术 Agent | Multimodal Academic Research Agent with Knowledge Graph & Learning Path Planning",
+      "stars": 339,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "ScholarMind\n面向大模型 Agent 领域的多模态学术研究助手。它可以安装到任意 MCP 宿主中，辅助完成论文检索、PDF/图表理解、知识图谱沉淀、学习路径规划和代码复现实验。\nFeature 亮点\n功能 描述\n论文检索 双源检索 Semantic Scholar + arXiv，遇到 429 自动降级\n多模态理解 解析论文图表、表格、系统架构图和实验曲线，按需触发以控制 token 成本\n知识图谱 阅读论文后自动构建个人学术知识网络，使用 Pydantic Schema 约束结构化输出\n学习规划 基于知识盲区检测和 PageRank 分析，推荐下一步阅读与补强路径\n代码复现 将论文方法转化为可执行的实验或原型代码，并在沙箱中运行验证\n项目定位\nScholarMind 当前聚焦大模型 Agent 研究，适合围绕以下主题建立可持续积累的研究工作流：\nLLM Agent 架构、规划、反思、工具使用和多 Agent 协作\n长期记忆、RAG、知识图谱和上下文管理\nAgent benchmark、评测闭环、可复现实验和工程框架\nReAct、MemGPT、Generative Agents、AutoGen、LangGraph 等代表性论文与系统\nArchitecture\nQuick Start\n1. 克隆并安装依赖\n2. 配置 API Key\n3. 一键安装\n安装脚本会检查关键文件、创建 data/ 目录、生成 mcp config.json ，并输出注册到 MCP 宿主的指引。\n4. 注册到宿主\n将生成的 mcp config.json 内容合并到你的宿主配置：\n宿主 配置文件位置\nAntigravity /.gemini/antigravity/mcp config.json\nClaude Code /.claude/mcp config.json\n5. 开始使用\nTech Stack\n类别 技术\n协议 MCP (Model Context Protocol)\nPDF 解析 PyMuPDF，Generator 模式防 OOM\n知识图谱 NetworkX + Pydantic Structured Output + 时间维度\n检索 TF-IDF 语义检索 + 关键词回退\n论文搜索 Semantic Scholar API + arXiv API 自动降级\n记忆 Hermes-style MEMORY.md + USER.md + Markdown 导出\n实验执行 subprocess 沙箱 + numpy/scipy/matplotlib\nMemory System\n项目借鉴 Hermes Agent、ReMe、MemU、Zep/Graphiti 等记忆框架，实现轻量级文件系统记忆：\n记忆层 实现 灵感来源\n用户画像 memory/USER.md 用户研究偏"
+    },
+    {
+      "name": "unitreerobotics/unitree_rl_mjlab",
+      "url": "https://github.com/unitreerobotics/unitree_rl_mjlab",
+      "summary": "This is a repository for reinforcement learning implementation for Unitree robots, based on Mujoco.",
+      "stars": 775,
+      "language": "C++",
+      "topics": [],
+      "readme_excerpt": "Unitree RL Mjlab\n✳️ Overview\nUnitree RL Mjlab is a reinforcement learning project built upon the\nmjlab, using MuJoCo as its\nphysics simulation backend, currently supporting Unitree GO2, A2, AS2, G1, R1, H1 2, H2 and H2X.\nMjlab combines Isaac Lab's proven API\nwith best-in-class MuJoCo\nphysics to provide lightweight, modular abstractions for RL robotics research\nand sim-to-real deployment.\nSimulation\nGO2 G1 H1 2 G1 mimic\nReal robot\nGO2 G1 H1 2 G1 mimic\nH2X SuperMimic — whole-body motion tracking\nThe supermimic branch adds whole-body\nmotion tracking on the H2X with SuperMimic: a single policy\ntracks 100STYLE motion clips and runs on the real robot. The branch ships the full training code, motion data,\ntrained models and the deployment program, so you can deploy the included policies or train your own.\nSkip Punch\nLeft: reference motion in MuJoCo; right: the same policy on the real H2X.\nMore videos and the full guide are on the supermimic branch.\n📦 Installation and Configuration\nPlease refer to setup.md for installation and configuration steps.\nThis version targets mjlab v1.6.0 , MuJoCo / MuJoCo-Warp 3.11, and RSL-RL 5.4.2.\nUpgrade an existing environment with python -m pip install --up"
+    },
+    {
+      "name": "Jatin-Roopchandani/LORE",
+      "url": "https://github.com/Jatin-Roopchandani/LORE",
+      "summary": "Ask questions about the books you own: an AI reader that turns e-books into a knowledge graph and answers with every sentence cited, without spoilers past your chapter. GraphRAG + MCP.",
+      "stars": 338,
+      "language": "Python",
+      "topics": [
+        "books",
+        "claude",
+        "ebook",
+        "epub",
+        "fastapi",
+        "gemini",
+        "graphrag",
+        "knowledge-graph",
+        "kuzu",
+        "lancedb",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "python",
+        "rag",
+        "react",
+        "reading",
+        "spoiler-free"
+      ],
+      "readme_excerpt": "Read the book. See the story.\nAn e-book reader you can ask about the book, without spoilers.\n·\nUser guide ·\nHow it works ·\n<a href=\" ·\n<a href=\"\nA real answer from A Study in Scarlet , sped up. On Gemini's free tier it took under two minutes.\nLORE is an open-source reader for your own e-books. Read an EPUB or PDF in it,\non a computer or a phone. When you can't remember who someone is, click the line\nand ask: LORE answers from the text itself , cites the passage behind every\nsentence, and never looks past the chapter you're on.\nBehind the answers is a knowledge graph of each book: its characters,\nplaces, groups and events, and how they connect. You can explore that too.\nFeatures\nRead\nA real reader, no AI key needed. Turn pages or scroll, set the font, size and width, and see your page out of the whole book. On a phone, pages curl as you swipe.\nAsk from the page. Click a sentence or select a passage and ask about it, or just \"What is this?\". A citation in an answer opens the book at that passage.\nYour library. Covers, grid and list views, search, sorting, and filters by world, author, reading and processing.\nKOReader sync. Your place follows you between LORE and your e-reader, throug"
+    },
+    {
+      "name": "trackmania-rl/tmrl",
+      "url": "https://github.com/trackmania-rl/tmrl",
+      "summary": "Reinforcement Learning for real-time applications",
+      "stars": 757,
+      "language": "Python",
+      "topics": [
+        "pytorch",
+        "reinforcement-learning",
+        "self-driving-car",
+        "soft-actor-critic",
+        "trackmania"
+      ],
+      "readme_excerpt": "TMRL\nAPI reference\ntmrl is a fully-fledged distributed RL framework for robotics, designed to help you train Deep Reinforcement Learning AIs in real-time applications.\ntmrl comes with an example self-driving pipeline for the TrackMania 2020 video game.\nTL;DR:\n:red car: AI and TM enthusiasts: \\\ntmrl enables you to train AIs in TrackMania with minimal effort. Tutorial for you guys here, video of a pre-trained AI here, and beginner introduction to the SAC algorithm here.\n:rocket: ML developers / roboticists: \\\ntmrl is a python library designed to facilitate the implementation of ad-hoc RL pipelines for industrial applications, and most notably real-time control. Minimal example here, full tutorial here and documentation here.\n:ok hand: ML developers who are TM enthusiasts with no interest in learning this huge thing: \\\ntmrl provides a Gymnasium environment for TrackMania that is easy to use. Fast-track for you guys here.\n:earth americas: Everyone: \\\ntmrl hosts the TrackMania Roborace League, a vision-based AI competition where participants design real-time self-racing AIs in the TrackMania 2020 video game.\nQuick links\nThe TMRL Project\nIntroduction\nUser features\nDeveloper features\nTMRL"
+    },
+    {
+      "name": "sparna-git/Sparnatural",
+      "url": "https://github.com/sparna-git/Sparnatural",
+      "summary": "Sparnatural : visual knowledge graph explorer with SPARQL, in the browser, configurable with SHACL",
+      "stars": 327,
+      "language": "TypeScript",
+      "topics": [
+        "knowledge-graph",
+        "linked-data",
+        "owl",
+        "rdf",
+        "shacl",
+        "sparnatural",
+        "sparql",
+        "typescript",
+        "yasgui"
+      ],
+      "readme_excerpt": "Sparnatural SPARQL query builder\nSparnatural is a visual client-side SPARQL query builder for exploring and navigating RDF Knowledge Graphs. It is written in Typescript.\nIt supports the creation of basic graph patterns with the selection of values with autocomplete search or dropdown lists, or other widgets. It can be configured through a SHACL configuration file that defines the classes and properties to be presented in the component.\nYou can play with online demos at\nGetting Started\nTo get started :\n1. Read the following README;\n2. Have a look at the online DBPedia demo\n3. Read the documentation:\nfollow the Hello sparnatural tutorial to setup your environment\nfollow the SHACL configuration guide to understand how the configuration can be expressed in SHACL\nhave a look at the technical integration documentation to understand how to integrate the webcomponent in your webpage\nFeatures\nQuery Structure\nBasic query pattern\nSelect the type of entity to search...\n... then select the type of the related entity.\nIn this case there is only one possible type of relation that can connect the 2 entities, so it gets selected automatically. Then select a value for the related entity, in this cas"
+    },
+    {
+      "name": "sisl/MADRL",
+      "url": "https://github.com/sisl/MADRL",
+      "summary": "Repo containing code for multi-agent deep reinforcement learning (MADRL). ",
+      "stars": 757,
+      "language": "Python",
+      "topics": [],
+      "readme_excerpt": "MADRL\nNote :\nA maintained version of two of these environments with various fixes is included with PettingZoo (\nThis package provides implementations of the following multi-agent reinforcement learning environemnts:\nPursuit Evastion\nWaterworld\nMulti-Agent Walker\nMulti-Ant\nRequirements\nThis package requires both OpenAI Gym and a forked version of rllab (the multiagent branch). There are a number of other requirements which can be found\nin rllab/environment.yml file if using anaconda distribution.\nSetup\nThe easiest way to install MADRL and its dependencies is to perform a recursive clone of this repository.\nThen, add directories to PYTHONPATH\nInstall the required dependencies. Good idea is to look into rllab/environment.yml file if using anaconda distribution.\nUsage\nExample run with curriculum:\nDetails\nPolicy definitions exist in rllab/sandbox/rocky/tf/policies .\nCitation\nPlease cite the accompanied paper, if you find this useful:"
+    },
+    {
+      "name": "bibinprathap/VeritasGraph",
+      "url": "https://github.com/bibinprathap/VeritasGraph",
+      "summary": "VeritasGraph — open-source Knowledge Graph & GraphRAG framework on GitHub. Build multi-hop reasoning, ontology-aware retrieval, and verifiable attribution over your own data. Nodes, edges, RDF, linked-data — runs locally or in the cloud.",
+      "stars": 327,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "ai-agents",
+        "ai-memory",
+        "context-window",
+        "data-privacy",
+        "enterprise-ai",
+        "generative-ai",
+        "graph-database",
+        "graph-rag",
+        "information-retrieval",
+        "knowledge-graphs",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "multi-hop-reasoning",
+        "nlp",
+        "rag"
+      ],
+      "readme_excerpt": "VeritasGraph — The Governed, On-Prem GraphRAG & Agent Framework\nBuild a knowledge graph, inspect source passages and configure when to withhold answers. Local operation depends on the configured models and services.\nResearch guides: Quickstart, Benchmark preparation, Reproduction, Applications and Limitations.\n🌐 Live site · 🎮 [Try the Studio live](https\n&nbsp;\n▶️ Watch the full talk & live demo on YouTube (27 mins)\n✨ What's new\nArea What you get\n🧭 Ontology & business glossary Entity types, predicates (with domain/range) and glossary terms move through proposed → certified → deprecated . Certified vocabulary steers extraction.\n⚙️ Ontology compiler compile normalizes types and predicates, finds duplicate entities, suggests new terms, checks domain/range rules and flags orphans. It only changes the graph when a mapping is unambiguous; everything else becomes a reviewable suggestion.\n🛡️ Governed answers mode=\"governed\" answers only when certified terms cover the question, and withholds answers whose citations don't match retrieved sources.\n🧾 Answer receipts With a backing store, use answer id to inspect a recorded response, including its mode and grounding information.\n🚫 Strict citatio"
+    },
+    {
+      "name": "Stable-Baselines-Team/stable-baselines3-contrib",
+      "url": "https://github.com/Stable-Baselines-Team/stable-baselines3-contrib",
+      "summary": "Contrib package for Stable-Baselines3 -  Experimental reinforcement learning (RL) code",
+      "stars": 747,
+      "language": "Python",
+      "topics": [
+        "experimental",
+        "gsde",
+        "gym",
+        "machine-learning",
+        "openai",
+        "pytorch",
+        "reinforcement-learning",
+        "reinforcement-learning-algorithms",
+        "research",
+        "rl",
+        "robotics",
+        "sde",
+        "stable-baselines"
+      ],
+      "readme_excerpt": "Stable-Baselines3 - Contrib (SB3-Contrib)\nContrib package for Stable-Baselines3 - Experimental reinforcement learning (RL) code.\n\"sb3-contrib\" for short.\nWhat is SB3-Contrib?\nA place for RL algorithms and tools that are considered experimental, e.g. implementations of the latest publications. Goal is to keep the simplicity, documentation and style of stable-baselines3 but for less matured implementations.\nWhy create this repository?\nOver the span of stable-baselines and stable-baselines3, the community has been eager to contribute in form of better logging utilities, environment wrappers, extended support (e.g. different action spaces) and learning algorithms.\nHowever sometimes these utilities were too niche to be considered for stable-baselines or proved to be too difficult to integrate well into the existing code without creating a mess. sb3-contrib aims to fix this by not requiring the neatest code integration with existing code and not setting limits on what is too niche: almost everything remotely useful goes!\nWe hope this allows us to provide reliable implementations following stable-baselines usual standards (consistent style, documentation, etc) beyond the relatively small"
+    },
+    {
+      "name": "morph-kgc/morph-kgc",
+      "url": "https://github.com/morph-kgc/morph-kgc",
+      "summary": "Powerful RDF knowledge graph generation with RML mappings",
+      "stars": 310,
+      "language": "Python",
+      "topics": [
+        "data-engineering",
+        "data-integration",
+        "database",
+        "etl",
+        "knowledge-graph",
+        "python",
+        "r2rml",
+        "rdf",
+        "rml"
+      ],
+      "readme_excerpt": "Morph-KGC is an engine that constructs RDF knowledge graphs from heterogeneous data sources with the R2RML and RML mapping languages. Morph-KGC is built on top of pandas and it leverages mapping partitions to significantly reduce execution times and memory consumption for large data sources.\nFeatures :sparkles:\nUser-friendly mappings with YARRRML .\nTransformation functions with RML-FNML , including Python UDFs .\nRDF 1.2 generation with RML 1.2 .\nRML views over tabular data sources and JSON files.\nIntegration with RDFLib , Oxigraph .\nStateful functions with a shared context loaded once, such as reconciliation against a SKOS vocabulary or a SPARQL endpoint.\nOptimized to materialize large knowledge graphs.\nRemote data and mapping files.\nInput data formats:\nRelational databases : MySQL, PostgreSQL, Oracle, Microsoft SQL Server, MariaDB, SQLite.\nTabular files : CSV, TSV, Excel, Parquet, Feather, ORC, Stata, SAS, SPSS, ODS.\nHierarchical files : JSON, XML.\nIn-memory data structures : Python Dictionaries, DataFrames.\nCloud data lake solutions : Databricks, Snowflake.\nProperty graph databases : Neo4j.\nHTTP APIs : JSON over HTTP, with the requests described in the mapping with the HTTP Vocab"
+    }
+  ]
+}

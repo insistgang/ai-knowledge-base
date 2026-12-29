@@ -1,0 +1,649 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-06-24T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/ageerle/ruoyi-ai",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "ageerle/ruoyi-ai",
+        "url": "https://github.com/ageerle/ruoyi-ai",
+        "summary": "Enterprise-grade AI agent framework with multi-provider LLM management, secure knowledge bases and high-precision RAG, visual workflow orchestration, and multi-agent coordination.",
+        "stars": 5885,
+        "language": "Java",
+        "topics": [
+          "agent",
+          "ai",
+          "knowledge",
+          "mcp",
+          "rag"
+        ],
+        "readme_excerpt": "RuoYi AI\n[![Contributors][contributors-shield]][contributors-url] [![Forks][forks-shield]][forks-url] [![Stargazers][stars-shield]][stars-url] [![Issues][issues-shield]][issues-url] [![MIT License][license-shield]][license-url]\n<a href=\"\nEnterprise-Grade AI Assistant Platform\nAn out-of-the-box full-stack AI platform supporting multi-agent collaboration, Supervisor mode orchestration, and multiple decision models, with advanced RAG technology and visual workflow orchestration capabilities\n中文 📖 Documentation\n🚀 Live Demo 🐛 Report Issues 💡 Feature Requests\n🚀 Live Demo\nService URL Login Method\nShort Drama Demo drama.ruoyiai.chat QR code login\nUser Frontend Demo web.ruoyiai.chat QR code login\nCoding Demo code.ruoyiai.chat QR code login\n✨ Core Features\nModule Current Capabilities\nModel Management Multi-model integration (DeepSeek/Zhipu/MIMO/Bailian/OpenAI), multi-modal understanding, Coze/DIFY/FastGPT/RAGFlow platform integration\nKnowledge Management Local RAG + Vector DB (Milvus/Weaviate/Qdrant) + Document parsing\nTool Management MCP protocol integration, Skills capability + Extensible tool ecosystem\nWorkflow Orchestration Visual workflow designer, drag-and-drop node orchestration, SSE s"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 ageerle/ruoyi-ai，Enterprise-grade AI agent framework with multi-provider LLM ",
+        "tech_highlights": [
+          "Java 项目, 5885 stars",
+          "标签: agent, ai, knowledge"
+        ],
+        "relevance_score": 7,
+        "reason": "基于热度(5885 stars)和标签(agent, ai, knowledge)的启发式评分。",
+        "suggested_tags": [
+          "agent",
+          "ai",
+          "knowledge",
+          "mcp",
+          "rag"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/atlassian/atlassian-mcp-server",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "atlassian/atlassian-mcp-server",
+        "url": "https://github.com/atlassian/atlassian-mcp-server",
+        "summary": "Official remote MCP server for Atlassian. Securely connect Jira, Confluence, Jira Service Management, Bitbucket, and Compass to Claude, ChatGPT, Cursor, VS Code, and other AI tools using OAuth 2.1 or API tokens.",
+        "stars": 1229,
+        "language": "Python",
+        "topics": [
+          "ai",
+          "ai-agents",
+          "atlassian",
+          "bitbucket",
+          "chatgpt",
+          "claude",
+          "compass",
+          "confluence",
+          "copilot",
+          "cursor",
+          "developer-tools",
+          "jira",
+          "jira-service-management",
+          "llm",
+          "mcp",
+          "mcp-server",
+          "model-context-protocol",
+          "oauth",
+          "rovo",
+          "vscode"
+        ],
+        "readme_excerpt": "Atlassian MCP Server\nThe official Model Context Protocol (MCP) server for Atlassian: a cloud-hosted bridge that gives your AI tools secure, real-time access to Jira, Confluence, Jira Service Management, Bitbucket, Compass, Loom, and the wider Atlassian platform — powered by your Teamwork Graph.\n·\n·\n·\n<a href=\"\nThe official Atlassian MCP Server is a cloud-based bridge between your Atlassian Cloud site and compatible external tools. Once configured, it enables those tools to interact with Jira, Confluence, Jira Service Management, Bitbucket, Compass, Loom, and Atlassian platform data (Projects, Goals, Teams, Focus, Talent, and the Teamwork Graph) in real time. Authentication uses OAuth 2.1 or API tokens , so every action respects the user's existing access controls.\nWith the Atlassian MCP Server, you can:\nSummarize and search Jira, Jira Service Management, Confluence, Bitbucket, Projects, Goals, and more without switching tools.\nRetrieve and review recordings of videos and meetings from Loom.\nCreate and update work items or pages based on natural language commands.\nAutomate repetitive work , like generating work items from meeting notes or specs.\nConnect once, then describe what you"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 atlassian/atlassian-mcp-server，Official remote MCP server for Atlassian. Securely connect J",
+        "tech_highlights": [
+          "Python 项目, 1229 stars",
+          "标签: ai, ai-agents, atlassian"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(1229 stars)和标签(ai, ai-agents, atlassian)的启发式评分。",
+        "suggested_tags": [
+          "ai",
+          "ai-agents",
+          "atlassian",
+          "bitbucket",
+          "chatgpt"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/google-labs-code/stitch-skills",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "google-labs-code/stitch-skills",
+        "url": "https://github.com/google-labs-code/stitch-skills",
+        "summary": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+        "stars": 19122,
+        "language": "TypeScript",
+        "topics": [],
+        "readme_excerpt": "Stitch Design Skills\nA collection of agent skills and plugins for Google Stitch, following the Agent Skills open standard. Compatible with coding agents including Antigravity, Claude Code, Codex, Cursor, GitHub Copilot, and OpenCode.\nPrerequisites\nThese skills require the Stitch MCP server (\n1. Create a Stitch API key at stitch.withgoogle.com ( Settings → API Keys ), or see the Stitch MCP Setup Instructions for OAuth / Google Cloud authentication.\n2. Add the stitch MCP server for your agent below (store API keys in your global/user config or environment variables — never commit keys to git) :\nAntigravity — /.gemini/config/mcp config.json\nAdd to /.gemini/config/mcp config.json (global), then verify under Customizations → Installed → MCP Servers (or /mcp in the CLI):\nClaude Code — claude mcp add\nVerify with claude mcp list or /mcp inside a session.\nCodex — /.codex/config.toml\nExport STITCH API KEY in your shell, then add to /.codex/config.toml :\n(Alternatively, use [mcp servers.stitch.http headers] with a literal key value.)\nCursor — /.cursor/mcp.json\nAdd to /.cursor/mcp.json (global) or .cursor/mcp.json (project, using ${env:STITCH API KEY} to avoid committing secrets):\nOpenCode — o"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 google-labs-code/stitch-skills，A library of Agent Skills designed to work with the Stitch M",
+        "tech_highlights": [
+          "TypeScript 项目, 19122 stars"
+        ],
+        "relevance_score": 7,
+        "reason": "基于热度(19122 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/LazyAGI/LazyLLM",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "LazyAGI/LazyLLM",
+        "url": "https://github.com/LazyAGI/LazyLLM",
+        "summary": "Easiest and laziest way for  building multi-agent LLMs applications.",
+        "stars": 3894,
+        "language": "Python",
+        "topics": [
+          "agents",
+          "ai-agent",
+          "data",
+          "deep-learning",
+          "documentation-tool",
+          "finetuning",
+          "framework",
+          "knowlege-graph",
+          "langchain",
+          "lazyllm",
+          "llamaindex",
+          "llm",
+          "llms",
+          "rag"
+        ],
+        "readme_excerpt": "LazyLLM: A Low-code Development Tool For Building Multi-agent LLMs Applications.\n中文 EN\nWhat is LazyLLM?\nLazyLLM is a low-code development tool for building multi-agent large language model applications. It assists developers in creating complex AI applications at very low costs and enables continuous iterative optimization. LazyLLM offers a convenient workflow for application building and provides numerous standard processes and tools for various stages of the application development process.\nThe AI application development process based on LazyLLM follows prototype building -> data feedback -> iterative optimization , which means you can quickly build a prototype application using LazyLLM, then analyze bad cases using task-specific data, and subsequently iterate on algorithms and fine-tune models at critical stages of the application to gradually improve the overall application performance.\nLazyLLM is committed to the unity of agility and efficiency. Developers can efficiently iterate algorithms and then apply the iterated algorithms to industrial production, supporting multiple users, fault tolerance, and high concurrency.\nUser Documentation ：\nScan the QR code below with WeChat to"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 LazyAGI/LazyLLM，Easiest and laziest way for  building multi-agent LLMs appli",
+        "tech_highlights": [
+          "Python 项目, 3894 stars",
+          "标签: agents, ai-agent, data"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(3894 stars)和标签(agents, ai-agent, data)的启发式评分。",
+        "suggested_tags": [
+          "agents",
+          "ai-agent",
+          "data",
+          "deep-learning",
+          "documentation-tool"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/PySpur-Dev/pyspur",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "PySpur-Dev/pyspur",
+        "url": "https://github.com/PySpur-Dev/pyspur",
+        "summary": "A visual playground for agentic workflows: Iterate over your agents 10x faster",
+        "stars": 5817,
+        "language": "TypeScript",
+        "topics": [
+          "agent",
+          "agents",
+          "ai",
+          "builder",
+          "deepseek",
+          "framework",
+          "gemini",
+          "graph",
+          "human-in-the-loop",
+          "llm",
+          "llms",
+          "loops",
+          "multimodal",
+          "ollama",
+          "python",
+          "rag",
+          "reasoning",
+          "tool",
+          "trace",
+          "workflow"
+        ],
+        "readme_excerpt": "Iterate over your agents 10x faster. AI engineers use PySpur to iterate over AI agents visually without reinventing the wheel.\n🕸️ Why PySpur?\nProblem: It takes a 1,000 tiny paper cuts to make AI reliable\nAI engineers today face three problems of building agents:\nPrompt Hell : Hours of prompt tweaking and trial-and-error frustration.\nWorkflow Blindspots : Lack of visibility into step interactions causing hidden failures and confusion.\nTerminal Testing Nightmare Squinting at raw outputs and manually parsing JSON.\nWe've been there ourselves, too. We launched a graphic design agent early 2024 and quickly reached thousands of users, yet, struggled with the lack of its reliability and existing debugging tools.\nSolution: A playground for agents that saves time\nStep 1: Define Test Cases\nStep 2: Build the agent in Python code or via UI\nStep 3: Iterate obsessively\nStep 4: Deploy\n✨ Core features:\n👤 Human in the Loop : Persistent workflows that wait for human approval.\n🔄 Loops : Iterative tool calling with memory.\n📤 File Upload : Upload files or paste URLs to process documents.\n📋 Structured Outputs : UI editor for JSON Schemas.\n🗃️ RAG : Parse, Chunk, Embed, and Upsert Data into a Vector DB.\n🖼️"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 PySpur-Dev/pyspur，A visual playground for agentic workflows: Iterate over your",
+        "tech_highlights": [
+          "TypeScript 项目, 5817 stars",
+          "标签: agent, agents, ai"
+        ],
+        "relevance_score": 7,
+        "reason": "基于热度(5817 stars)和标签(agent, agents, ai)的启发式评分。",
+        "suggested_tags": [
+          "agent",
+          "agents",
+          "ai",
+          "builder",
+          "deepseek"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/ageerle/ruoyi-ai",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/atlassian/atlassian-mcp-server",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/google-labs-code/stitch-skills",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/LazyAGI/LazyLLM",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/PySpur-Dev/pyspur",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 5,
+        "passed_count": 0
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-06-24.json",
+    "knowledge/articles/2026-06-24-github-trending-ageerle-ruoyi-ai.json",
+    "knowledge/articles/2026-06-24-github-trending-atlassian-atlassian-mcp-server.json",
+    "knowledge/articles/2026-06-24-github-trending-google-labs-code-stitch-skills.json",
+    "knowledge/articles/2026-06-24-github-trending-lazyagi-lazyllm.json",
+    "knowledge/articles/2026-06-24-github-trending-pyspur-dev-pyspur.json",
+    "knowledge/metrics/cost-2026-06-24.json"
+  ],
+  "flagged_at": "2026-12-28T17:04:03Z",
+  "iteration": 1,
+  "analyses_count": 5,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 ageerle/ruoyi-ai，Enterprise-grade AI agent framework with multi-provider LLM ",
+      "tech_highlights": [
+        "Java 项目, 5885 stars",
+        "标签: agent, ai, knowledge"
+      ],
+      "relevance_score": 7,
+      "reason": "基于热度(5885 stars)和标签(agent, ai, knowledge)的启发式评分。",
+      "suggested_tags": [
+        "agent",
+        "ai",
+        "knowledge",
+        "mcp",
+        "rag"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 atlassian/atlassian-mcp-server，Official remote MCP server for Atlassian. Securely connect J",
+      "tech_highlights": [
+        "Python 项目, 1229 stars",
+        "标签: ai, ai-agents, atlassian"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(1229 stars)和标签(ai, ai-agents, atlassian)的启发式评分。",
+      "suggested_tags": [
+        "ai",
+        "ai-agents",
+        "atlassian",
+        "bitbucket",
+        "chatgpt"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 google-labs-code/stitch-skills，A library of Agent Skills designed to work with the Stitch M",
+      "tech_highlights": [
+        "TypeScript 项目, 19122 stars"
+      ],
+      "relevance_score": 7,
+      "reason": "基于热度(19122 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 LazyAGI/LazyLLM，Easiest and laziest way for  building multi-agent LLMs appli",
+      "tech_highlights": [
+        "Python 项目, 3894 stars",
+        "标签: agents, ai-agent, data"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(3894 stars)和标签(agents, ai-agent, data)的启发式评分。",
+      "suggested_tags": [
+        "agents",
+        "ai-agent",
+        "data",
+        "deep-learning",
+        "documentation-tool"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 PySpur-Dev/pyspur，A visual playground for agentic workflows: Iterate over your",
+      "tech_highlights": [
+        "TypeScript 项目, 5817 stars",
+        "标签: agent, agents, ai"
+      ],
+      "relevance_score": 7,
+      "reason": "基于热度(5817 stars)和标签(agent, agents, ai)的启发式评分。",
+      "suggested_tags": [
+        "agent",
+        "agents",
+        "ai",
+        "builder",
+        "deepseek"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/ageerle/ruoyi-ai",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/atlassian/atlassian-mcp-server",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/google-labs-code/stitch-skills",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/LazyAGI/LazyLLM",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/PySpur-Dev/pyspur",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 0,
+      "total_count": 5,
+      "passed_count": 0
+    }
+  },
+  "errors": []
+}

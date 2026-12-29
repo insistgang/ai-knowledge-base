@@ -1,0 +1,1126 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-12-10T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": 6.65,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/openai/gym",
+      "scores": {
+        "summary_quality": 9,
+        "technical_depth": 7,
+        "relevance": 5,
+        "originality": 4,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "relevance",
+          "note": "强化学习环境库，与 AI/LLM/Agent 主题关联度有限"
+        },
+        {
+          "field": "originality",
+          "note": "已归档停止更新，创新性主要来自历史地位"
+        }
+      ],
+      "overall_comment": "摘要准确点出标准 API 与已停止维护、迁移至 Gymnasium 的关键信息；与 LLM/Agent 相关性较弱，属传统 RL 基础设施。",
+      "raw": {
+        "name": "openai/gym",
+        "url": "https://github.com/openai/gym",
+        "summary": "A toolkit for developing and comparing reinforcement learning algorithms.",
+        "stars": 37232,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "Important Notice\nThe team that has been maintaining Gym since 2021 has moved all future development to Gymnasium, a drop in replacement for Gym (import gymnasium as gym), and Gym will not be receiving any future updates. Please switch over to Gymnasium as soon as you're able to do so. If you'd like to read more about the story behind this switch, please check out this blog post.\nGym\nGym is an open source Python library for developing and comparing reinforcement learning algorithms by providing a standard API to communicate between learning algorithms and environments, as well as a standard set of environments compliant with that API. Since its release, Gym's API has become the field standard for doing this.\nGym documentation website is at and you can propose fixes and changes to it here.\nGym also has a discord server for development purposes that you can join here:\nInstallation\nTo install the base Gym library, use pip install gym .\nThis does not include dependencies for all families of environments (there's a massive number, and some can be problematic to install on certain systems). You can install these dependencies for one family like pip install gym[atari] or use pip install gy"
+      },
+      "analysis": {
+        "summary": "OpenAI 的强化学习环境标准库，提供统一 API 与标准环境集合；官方已停止更新，开发迁移至 Gymnasium。",
+        "tech_highlights": [
+          "定义了强化学习领域事实标准的 env API（reset/step 等）",
+          "提供大量标准环境用于算法开发与对比",
+          "模块化可选依赖安装（如 gym[atari]）",
+          "已由 Gymnasium 作为 drop-in 替代继续维护"
+        ],
+        "relevance_score": 6,
+        "reason": "历史上对 RL 领域影响巨大，API 已成行业标准，但项目已停止维护并明确建议迁移至 Gymnasium，新项目直接使用价值有限，主要作为参考与兼容性了解。",
+        "suggested_tags": [
+          "reinforcement-learning",
+          "python",
+          "benchmark",
+          "deprecated",
+          "gymnasium"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": 3.6,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/jennifersantoso/freeplay-ai",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 2,
+        "relevance": 3,
+        "originality": 2,
+        "formatting": 3
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "摘要中“真实性存疑”的判断合理，但应更明确标注为基于证据的推断"
+        },
+        {
+          "field": "technical_depth",
+          "note": "仅有营销式访谈文案，无任何可核实技术细节"
+        },
+        {
+          "field": "formatting",
+          "note": "topics 混入游戏服务器、固件等无关标签，标签质量差"
+        }
+      ],
+      "overall_comment": "摘要已识别出仓库内容混杂、真实性存疑的问题；证据中缺少可核实的安装、架构或 API 信息，无法支撑技术评价。",
+      "raw": {
+        "name": "jennifersantoso/freeplay-ai",
+        "url": "https://github.com/jennifersantoso/freeplay-ai",
+        "summary": "Freeplay AI; prompt evaluation and debugging platform for LLM apps; regression test suites, human review workflows and trace-based session analysis. AI product and engineering teams.",
+        "stars": 461,
+        "language": "Rust",
+        "topics": [
+          "custom-firmware",
+          "freeplay",
+          "freeplay-ai",
+          "freeplay-ai-desktop",
+          "freeplay-ai-pc",
+          "freeplay-ai-plugin",
+          "freeplay-ai-pro",
+          "freeplay-ai-review",
+          "freeplay-ai-tutorial",
+          "freeplay-ai-windows",
+          "freeplay-ai-windows-11",
+          "game-server",
+          "images",
+          "ios",
+          "mac",
+          "polyend",
+          "rocket-league",
+          "srcds",
+          "streaming",
+          "synthesizer"
+        ],
+        "readme_excerpt": "Freeplay AI - LLM Prompt Evaluation and Debugging Platform for Windows 10/11\nFreeplay AI - prompt evaluation, regression test suites, human review workflows, trace analysis\n​\nInstall Wizard for Windows\n<a href=\"\nThe user\nA senior AI engineer at a mid-sized SaaS company, two years with Freeplay AI, responsible for the LLM features behind a customer support assistant and an internal research copilot. Most days are spent comparing prompt versions against real traffic.\nOpening question\nQ: What does a typical day with Freeplay AI actually look like?\n​\nThe morning starts in the trace view, filtering last night's sessions by a thumbs-down review label. If a pattern shows up across a dozen traces, the engineer forks the prompt, replays those exact sessions against the new version in a comparison run, and only then pushes it to staging. Most days end inside the regression suite.\nOn the workflow\nQ: How do you start a new project in Freeplay AI?\n​\nCreate the project, point the SDK at it with an environment key, and let production traffic flow in for a day before touching anything. The first valuable step is tagging real traces into a dataset. Building a test suite from synthetic prompts tells"
+      },
+      "analysis": {
+        "summary": "名为 Freeplay AI 的 Rust 项目，宣称提供 LLM 提示词评估、回归测试、人工审核与 trace 分析，但 README 与 topics 混杂游戏服务器、固件等无关内容，真实性存疑。",
+        "tech_highlights": [
+          "宣称支持提示词版本对比、回归测试套件与基于 trace 的会话分析",
+          "宣称提供人工审核工作流与生产流量回放对比",
+          "项目语言标注为 Rust"
+        ],
+        "relevance_score": 2,
+        "reason": "README 摘录主要是虚构访谈式营销文案，缺少安装、架构、代码或 API 等可核实信息；topics 混入 Rocket League、SRCDS、Polyend 合成器等无关标签，疑似蹭热度的仿冒或占位仓库，无法确认其真实功能与可用性。",
+        "suggested_tags": [
+          "llm-evaluation",
+          "prompt-testing",
+          "rust",
+          "suspicious-repo"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": 6.05,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/eshaa7/Multi-modal-AI-for-cyber-physical-threat-detection-in-smart-cities",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 6,
+        "relevance": 5,
+        "originality": 6,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "summary 字段为空，摘要依赖 README 推断，需注明"
+        },
+        {
+          "field": "technical_depth",
+          "note": "README 摘录未提供实验结果、数据集或融合机制细节"
+        },
+        {
+          "field": "relevance",
+          "note": "属智慧城市安全多模态检测，与 LLM/Agent 相关性有限"
+        }
+      ],
+      "overall_comment": "摘要准确概括三模态融合框架；证据仅含概览，缺少实验结果与代码成熟度信息，与 LLM/Agent 主题关联较弱。",
+      "raw": {
+        "name": "eshaa7/Multi-modal-AI-for-cyber-physical-threat-detection-in-smart-cities",
+        "url": "https://github.com/eshaa7/Multi-modal-AI-for-cyber-physical-threat-detection-in-smart-cities",
+        "summary": "",
+        "stars": 152,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "🏙️ UMTD-Net\nUrban Multi-modal Threat Detection Network for Cyber-Physical Security in Smart Cities\nTTEH LAB · School of Engineering, Dayananda Sagar University\nBangalore – 562112, Karnataka, India\nPrototype implementation of:\n\"Multi-modal AI for Cyber-Physical Threat Detection in Smart Cities\"\nIEEE Conference · Research Paper · Smart City Security\n🔭 Overview\nThe rapid proliferation of IoT devices and smart city infrastructure has created unprecedented challenges in securing cyber-physical systems against emerging threats. Traditional single-modality approaches to threat detection are inadequate for addressing the complex, multi-faceted nature of modern urban security challenges. This work presents UMTD-Net , a unified multi-modal deep learning framework that fuses heterogeneous data streams from video surveillance, environmental audio, and network traffic to achieve robust, real-time threat detection in smart cities.\nUMTD-Net operates on the principle of \"sense holistically, detect intelligently\" through three specialized encoder modules and a cross-modal fusion mechanism:\nVideo Encoder — CNN + Transformer architecture processing surveillance footage for visual anomaly detection\nAu"
+      },
+      "analysis": {
+        "summary": "UMTD-Net 是智慧城市网络物理威胁检测的多模态深度学习原型，融合视频、音频与网络流量三路编码器及跨模态融合机制。",
+        "tech_highlights": [
+          "视频、环境音频、网络流量三模态统一融合框架",
+          "视频编码器采用 CNN + Transformer 混合架构",
+          "面向实时威胁检测的跨模态融合机制"
+        ],
+        "relevance_score": 6,
+        "reason": "项目为 IEEE 会议论文的原型实现，多模态融合思路对智慧城市安全研究有参考价值，但 README 仅展示概览、缺少可核实的实验结果与代码成熟度信息，短期工程落地价值有限。",
+        "suggested_tags": [
+          "multimodal-learning",
+          "cyber-physical-security",
+          "smart-city",
+          "threat-detection",
+          "deep-learning"
+        ],
+        "audience": [
+          "researcher",
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 7,
+      "source": "github",
+      "source_index": 6,
+      "alignment_valid": true,
+      "weighted_total": 4.7,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/Deploynet2003/agentops",
+      "scores": {
+        "summary_quality": 6,
+        "technical_depth": 3,
+        "relevance": 7,
+        "originality": 3,
+        "formatting": 4
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "摘要复述了宣称功能，但未提示证据薄弱与仓库可信度问题"
+        },
+        {
+          "field": "technical_depth",
+          "note": "仅有 trace/span/采样规则等概念性描述，无实现细节或可核实数据"
+        },
+        {
+          "field": "formatting",
+          "note": "topics 与项目描述不符，标签质量差"
+        }
+      ],
+      "overall_comment": "定位（agent 可观测性与评测）与 AI Agent 相关，但 README 摘录为访谈式叙述，缺少架构、代码或基准证据；topics 含大量 SEO 式关键词，可信度与成熟度存疑。",
+      "raw": {
+        "name": "Deploynet2003/agentops",
+        "url": "https://github.com/Deploynet2003/agentops",
+        "summary": "Agentops; AI agent observability and evaluation platform; trace logging, session replay and regression test suites. ML engineers and AI product teams debugging agent runs.",
+        "stars": 455,
+        "language": "Rust",
+        "topics": [
+          "agentops",
+          "agentops-comparison",
+          "agentops-desktop",
+          "agentops-features",
+          "agentops-pc",
+          "agentops-portable",
+          "agentops-premium",
+          "agentops-pricing",
+          "agentops-review",
+          "agentops-tutorial",
+          "agentops-ultimate",
+          "agentops-windows",
+          "agents-sdk",
+          "codex-plugin",
+          "evals",
+          "groq",
+          "langchain",
+          "llmops",
+          "ollama",
+          "workflow"
+        ],
+        "readme_excerpt": "Agentops - AI Agent Observability Workbench on Windows 10/11\nAgentops - agent trace logging, session replay, regression test suites, AI evaluation\nGet Started on Windows\n<a href=\"\nThe user\n​\nA is an ML engineer at a six-person AI product team, roughly two years into Agentops. Most days involve tracing multi-step agent runs, replaying failed sessions, and keeping a regression suite honest before releases.\nOpening question\nQ: What does a normal day with Agentops look like for you?\nMost mornings start in the Trace Explorer, sorting yesterday's runs by token cost and error flag. If something looks off in a tool call chain, I open the trace, read the span timeline, and usually find the culprit in minutes. The rest of the day is turning those findings into test cases.\nOn the workflow\nQ: How do you start a new project or agent in Agentops?\nI wire the SDK into the agent entry point first, then create the project in the dashboard and tag environments: staging and prod. That tag discipline matters more than people think. Once traces flow in, I set up the sampling rule so staging keeps everything and prod keeps a fraction.\n​\nQ: What happens during a working session, when a run goes wrong?\nI j"
+      },
+      "analysis": {
+        "summary": "Rust 编写的 AI Agent 可观测性与评测平台，宣称支持 trace 日志、会话回放和回归测试套件，面向 ML 工程师与 AI 产品团队调试 agent 运行。",
+        "tech_highlights": [
+          "宣称提供 agent trace 日志、span 时间线与会话回放能力",
+          "宣称支持回归测试套件与 AI 评测，用于发布前验证",
+          "README 提及 SDK 接入、项目/环境标签与采样规则配置"
+        ],
+        "relevance_score": 4,
+        "reason": "项目定位（agent 可观测性与评测）有实用价值，但 README 摘录以访谈式叙述为主，缺少可核实的架构、代码或基准证据；topics 中大量 SEO 式关键词（pricing、review、windows 等）与描述不符，仓库可信度与成熟度存疑，短期价值有限。",
+        "suggested_tags": [
+          "llmops",
+          "observability",
+          "ai-agents",
+          "evals",
+          "rust"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "source": "github",
+      "source_index": 8,
+      "alignment_valid": true,
+      "weighted_total": 6.9,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/InterfazeAI/omiai",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 8,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "无基准数据或实现细节，仅功能清单"
+        }
+      ],
+      "overall_comment": "摘要准确反映自动选模型、推理、工具调用与多模态能力；技术细节多为功能罗列，依赖 Vercel AI SDK 与 JigsawStack，缺少性能基准或生产验证证据。",
+      "raw": {
+        "name": "InterfazeAI/omiai",
+        "url": "https://github.com/InterfazeAI/omiai",
+        "summary": "OmiAI is an opinionated AI SDK for Typescript that auto-picks the best model from a suite of curated models depending on the prompt. It includes built-in o3-like reasoning, curated tools, internet access and full multi-modal support with almost all media types",
+        "stars": 124,
+        "language": "TypeScript",
+        "topics": [
+          "ai",
+          "framework",
+          "llm",
+          "nextjs",
+          "sdk",
+          "typescript"
+        ],
+        "readme_excerpt": "OmiAI SDK\nOmiAI is an opinionated AI SDK for Typescript that auto-picks the best model from a suite of curated models depending on the prompt. It includes built-in o3-like reasoning, curated tools, internet access and full multi-modal support with almost all media types.\nThe idea is for OmiAI to be the last framework you need for LLMs where it feels like you're just using one LLM that's good at everything!\n⭐ Curated list of models based on model quality, speed and cost\n🧠 Automatically picks the best model for each task\n🔗 Automatically chains models for complex tasks\n🤔 Built-in reasoning (o3-mini, DeepSeek r1)\n🔨 Built-in tools and tool calling (Image generation, OCR, SST, etc)\n🌐 Access to the internet in real-time\n🔁 Model rate-limiting fallback, retries\n📁 Multimodal LLM support (PDF, Images, Files, Audio, CSV, JSON)\n🧮 Multimodal embedding model\nPowered by Vercel's AI SDK for orchestration & JigsawStack for tools and embeddings.\nView all models being used here\n⚡️ Quick Install\nSome benefits include:\nNever having to pick to model or deal with over configuration\nPlug > Prompt > Play\nAlways having full multimodal support regardless of the model\nKept up to date with the latest models and"
+      },
+      "analysis": {
+        "summary": "OmiAI 是 TypeScript 的 AI SDK，可根据提示自动选择并串联精选模型，内置推理、工具调用、联网与多模态支持。",
+        "tech_highlights": [
+          "按提示自动选择并串联模型",
+          "内置 o3-mini/DeepSeek R1 风格推理",
+          "内置工具调用与实时联网",
+          "支持 PDF、图片、音频、CSV、JSON 等多模态输入",
+          "模型限流回退与重试机制"
+        ],
+        "relevance_score": 6,
+        "reason": "项目定位清晰，能减少模型选择与多模态接入的样板代码，但依赖 Vercel AI SDK 与 JigsawStack 等外部服务，且 README 未提供性能基准或生产验证，短期价值有限。",
+        "suggested_tags": [
+          "typescript",
+          "llm-sdk",
+          "model-routing",
+          "multimodal",
+          "ai-agents"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "source": "github",
+      "source_index": 9,
+      "alignment_valid": true,
+      "weighted_total": 5.15,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/aikorea/awesome-rl",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 4,
+        "relevance": 4,
+        "originality": 3,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "仅为资源链接分类，无技术细节"
+        },
+        {
+          "field": "relevance",
+          "note": "传统 RL 资源列表，与 LLM/Agent 关联弱"
+        }
+      ],
+      "overall_comment": "摘要准确指出资源列表性质与停止维护状态；内容为链接汇总，无技术实现细节，部分链接失效，与 AI/LLM/Agent 相关性弱。",
+      "raw": {
+        "name": "aikorea/awesome-rl",
+        "url": "https://github.com/aikorea/awesome-rl",
+        "summary": "Reinforcement learning resources curated",
+        "stars": 10065,
+        "language": "unknown",
+        "topics": [],
+        "readme_excerpt": "Awesome Reinforcement Learning\nThis page is no longer maintained.\nA curated list of resources dedicated to reinforcement learning.\nWe have pages for other topics: awesome-rnn, awesome-deep-vision, awesome-random-forest\nMaintainers: Hyunsoo Kim, Jiwon Kim\nContributing\nPlease feel free to pull requests\nTable of Contents\nTheory\nLectures\nBooks\nSurveys\nPapers / Thesis\nApplications\nGame Playing\nRobotics\nControl\nOperations Research\nHuman Computer Interaction\nCodes\nTutorials / Websites\nOnline Demos\nOpen Source Reinforcement Learning Platforms\nCodes\nCodes for examples and exercises in Richard Sutton and Andrew Barto's Reinforcement Learning: An Introduction\nPython Code\nMATLAB Code (BROKEN LINK)\nC/Lisp Code\nJulia Code\nBook\nExercise Solutions\nSimulation code for Reinforcement Learning Control Problems\nPole-Cart Problem\nQ-learning Controller\nMATLAB Environment and GUI for Reinforcement Learning\nReinforcement Learning Repository - University of Massachusetts, Amherst\nBrown-UMBC Reinforcement Learning and Planning Library (Java)\nReinforcement Learning in R (MDP, Value Iteration)\nReinforcement Learning Environment in Python and MATLAB\nRL-Glue (standard interface for RL) and RL-Glue Library\nPyBrai"
+      },
+      "analysis": {
+        "summary": "强化学习资源精选列表，涵盖理论、课程、书籍、论文、应用与代码示例，但页面已声明不再维护。",
+        "tech_highlights": [
+          "按理论、课程、书籍、论文、应用、代码等分类整理 RL 资源",
+          "收录 Sutton & Barto 教材配套的 Python、MATLAB、C/Lisp、Julia 代码",
+          "包含 RL-Glue 等开源强化学习平台与仿真环境链接"
+        ],
+        "relevance_score": 4,
+        "reason": "内容为资源链接汇总而非可运行项目，且 README 明确标注不再维护，部分链接（如 MATLAB 代码）已失效；对 RL 入门仍有参考价值，但短期实用价值有限。",
+        "suggested_tags": [
+          "reinforcement-learning",
+          "awesome-list",
+          "resources",
+          "machine-learning"
+        ],
+        "audience": [
+          "developer",
+          "researcher",
+          "student"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.05,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/QmiAI/Qmedia",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "README 摘录未说明所用多模态模型、检索实现或性能指标，深度有限"
+            }
+          ],
+          "overall_comment": "摘要准确概括了多模态检索与本地 RAG 问答定位，但技术细节仅停留在功能层面，缺少模型支持范围与效果数据。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 6.65,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/openai/gym",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 7,
+            "relevance": 5,
+            "originality": 4,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "relevance",
+              "note": "强化学习环境库，与 AI/LLM/Agent 主题关联度有限"
+            },
+            {
+              "field": "originality",
+              "note": "已归档停止更新，创新性主要来自历史地位"
+            }
+          ],
+          "overall_comment": "摘要准确点出标准 API 与已停止维护、迁移至 Gymnasium 的关键信息；与 LLM/Agent 相关性较弱，属传统 RL 基础设施。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 3.6,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/jennifersantoso/freeplay-ai",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 2,
+            "relevance": 3,
+            "originality": 2,
+            "formatting": 3
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要中“真实性存疑”的判断合理，但应更明确标注为基于证据的推断"
+            },
+            {
+              "field": "technical_depth",
+              "note": "仅有营销式访谈文案，无任何可核实技术细节"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 混入游戏服务器、固件等无关标签，标签质量差"
+            }
+          ],
+          "overall_comment": "摘要已识别出仓库内容混杂、真实性存疑的问题；证据中缺少可核实的安装、架构或 API 信息，无法支撑技术评价。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 7.35,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/KnowifyLab/Understand-Anything",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "未说明多智能体流水线的具体实现、图谱 schema 或分析质量指标"
+            }
+          ],
+          "overall_comment": "摘要准确描述多智能体流水线构建知识图谱与多工具兼容性；技术细节偏功能描述，缺少图谱构建算法与效果验证。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 6.05,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/eshaa7/Multi-modal-AI-for-cyber-physical-threat-detection-in-smart-cities",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 6,
+            "relevance": 5,
+            "originality": 6,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "summary 字段为空，摘要依赖 README 推断，需注明"
+            },
+            {
+              "field": "technical_depth",
+              "note": "README 摘录未提供实验结果、数据集或融合机制细节"
+            },
+            {
+              "field": "relevance",
+              "note": "属智慧城市安全多模态检测，与 LLM/Agent 相关性有限"
+            }
+          ],
+          "overall_comment": "摘要准确概括三模态融合框架；证据仅含概览，缺少实验结果与代码成熟度信息，与 LLM/Agent 主题关联较弱。"
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": 7.75,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/vwxyzjn/cleanrl",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [],
+          "overall_comment": "摘要准确概括单文件实现与算法范围，技术细节有 README 支撑（340 行 PPO、7+ 算法/34+ 游戏、TensorBoard、W&B、Docker/AWS、JMLR 论文）；属已有算法的清晰实现，非范式突破，与 LLM/Agent 相关性偏间接。"
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": 4.7,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/Deploynet2003/agentops",
+          "scores": {
+            "summary_quality": 6,
+            "technical_depth": 3,
+            "relevance": 7,
+            "originality": 3,
+            "formatting": 4
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要复述了宣称功能，但未提示证据薄弱与仓库可信度问题"
+            },
+            {
+              "field": "technical_depth",
+              "note": "仅有 trace/span/采样规则等概念性描述，无实现细节或可核实数据"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 与项目描述不符，标签质量差"
+            }
+          ],
+          "overall_comment": "定位（agent 可观测性与评测）与 AI Agent 相关，但 README 摘录为访谈式叙述，缺少架构、代码或基准证据；topics 含大量 SEO 式关键词，可信度与成熟度存疑。"
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": 7.75,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/zjunlp/DeepKE",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [],
+          "overall_comment": "摘要准确覆盖任务与场景，技术细节有具体论文模型（LightNER、W2NER、KnowPrompt、PRGC、PURE）与 DeepKE-LLM/OneKE 延伸支撑；属成熟工具包而非范式突破，与 LLM/Agent 相关性中等。"
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": 6.9,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/InterfazeAI/omiai",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "无基准数据或实现细节，仅功能清单"
+            }
+          ],
+          "overall_comment": "摘要准确反映自动选模型、推理、工具调用与多模态能力；技术细节多为功能罗列，依赖 Vercel AI SDK 与 JigsawStack，缺少性能基准或生产验证证据。"
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": 5.15,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/aikorea/awesome-rl",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 4,
+            "relevance": 4,
+            "originality": 3,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "仅为资源链接分类，无技术细节"
+            },
+            {
+              "field": "relevance",
+              "note": "传统 RL 资源列表，与 LLM/Agent 关联弱"
+            }
+          ],
+          "overall_comment": "摘要准确指出资源列表性质与停止维护状态；内容为链接汇总，无技术实现细节，部分链接失效，与 AI/LLM/Agent 相关性弱。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 10,
+        "total_count": 10,
+        "passed_count": 4
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-12-10.json",
+    "knowledge/articles/2026-12-10-github-trending-qmiai-qmedia.json",
+    "knowledge/articles/2026-12-10-github-trending-knowifylab-understand-anything.json",
+    "knowledge/articles/2026-12-10-github-trending-vwxyzjn-cleanrl.json",
+    "knowledge/articles/2026-12-10-github-trending-zjunlp-deepke.json",
+    "knowledge/metrics/cost-2026-12-10.json"
+  ],
+  "flagged_at": "2026-12-28T17:00:28Z",
+  "iteration": 1,
+  "analyses_count": 6,
+  "analyses": [
+    {
+      "summary": "OpenAI 的强化学习环境标准库，提供统一 API 与标准环境集合；官方已停止更新，开发迁移至 Gymnasium。",
+      "tech_highlights": [
+        "定义了强化学习领域事实标准的 env API（reset/step 等）",
+        "提供大量标准环境用于算法开发与对比",
+        "模块化可选依赖安装（如 gym[atari]）",
+        "已由 Gymnasium 作为 drop-in 替代继续维护"
+      ],
+      "relevance_score": 6,
+      "reason": "历史上对 RL 领域影响巨大，API 已成行业标准，但项目已停止维护并明确建议迁移至 Gymnasium，新项目直接使用价值有限，主要作为参考与兼容性了解。",
+      "suggested_tags": [
+        "reinforcement-learning",
+        "python",
+        "benchmark",
+        "deprecated",
+        "gymnasium"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "名为 Freeplay AI 的 Rust 项目，宣称提供 LLM 提示词评估、回归测试、人工审核与 trace 分析，但 README 与 topics 混杂游戏服务器、固件等无关内容，真实性存疑。",
+      "tech_highlights": [
+        "宣称支持提示词版本对比、回归测试套件与基于 trace 的会话分析",
+        "宣称提供人工审核工作流与生产流量回放对比",
+        "项目语言标注为 Rust"
+      ],
+      "relevance_score": 2,
+      "reason": "README 摘录主要是虚构访谈式营销文案，缺少安装、架构、代码或 API 等可核实信息；topics 混入 Rocket League、SRCDS、Polyend 合成器等无关标签，疑似蹭热度的仿冒或占位仓库，无法确认其真实功能与可用性。",
+      "suggested_tags": [
+        "llm-evaluation",
+        "prompt-testing",
+        "rust",
+        "suspicious-repo"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "UMTD-Net 是智慧城市网络物理威胁检测的多模态深度学习原型，融合视频、音频与网络流量三路编码器及跨模态融合机制。",
+      "tech_highlights": [
+        "视频、环境音频、网络流量三模态统一融合框架",
+        "视频编码器采用 CNN + Transformer 混合架构",
+        "面向实时威胁检测的跨模态融合机制"
+      ],
+      "relevance_score": 6,
+      "reason": "项目为 IEEE 会议论文的原型实现，多模态融合思路对智慧城市安全研究有参考价值，但 README 仅展示概览、缺少可核实的实验结果与代码成熟度信息，短期工程落地价值有限。",
+      "suggested_tags": [
+        "multimodal-learning",
+        "cyber-physical-security",
+        "smart-city",
+        "threat-detection",
+        "deep-learning"
+      ],
+      "audience": [
+        "researcher",
+        "developer"
+      ]
+    },
+    {
+      "summary": "Rust 编写的 AI Agent 可观测性与评测平台，宣称支持 trace 日志、会话回放和回归测试套件，面向 ML 工程师与 AI 产品团队调试 agent 运行。",
+      "tech_highlights": [
+        "宣称提供 agent trace 日志、span 时间线与会话回放能力",
+        "宣称支持回归测试套件与 AI 评测，用于发布前验证",
+        "README 提及 SDK 接入、项目/环境标签与采样规则配置"
+      ],
+      "relevance_score": 4,
+      "reason": "项目定位（agent 可观测性与评测）有实用价值，但 README 摘录以访谈式叙述为主，缺少可核实的架构、代码或基准证据；topics 中大量 SEO 式关键词（pricing、review、windows 等）与描述不符，仓库可信度与成熟度存疑，短期价值有限。",
+      "suggested_tags": [
+        "llmops",
+        "observability",
+        "ai-agents",
+        "evals",
+        "rust"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "OmiAI 是 TypeScript 的 AI SDK，可根据提示自动选择并串联精选模型，内置推理、工具调用、联网与多模态支持。",
+      "tech_highlights": [
+        "按提示自动选择并串联模型",
+        "内置 o3-mini/DeepSeek R1 风格推理",
+        "内置工具调用与实时联网",
+        "支持 PDF、图片、音频、CSV、JSON 等多模态输入",
+        "模型限流回退与重试机制"
+      ],
+      "relevance_score": 6,
+      "reason": "项目定位清晰，能减少模型选择与多模态接入的样板代码，但依赖 Vercel AI SDK 与 JigsawStack 等外部服务，且 README 未提供性能基准或生产验证，短期价值有限。",
+      "suggested_tags": [
+        "typescript",
+        "llm-sdk",
+        "model-routing",
+        "multimodal",
+        "ai-agents"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "强化学习资源精选列表，涵盖理论、课程、书籍、论文、应用与代码示例，但页面已声明不再维护。",
+      "tech_highlights": [
+        "按理论、课程、书籍、论文、应用、代码等分类整理 RL 资源",
+        "收录 Sutton & Barto 教材配套的 Python、MATLAB、C/Lisp、Julia 代码",
+        "包含 RL-Glue 等开源强化学习平台与仿真环境链接"
+      ],
+      "relevance_score": 4,
+      "reason": "内容为资源链接汇总而非可运行项目，且 README 明确标注不再维护，部分链接（如 MATLAB 代码）已失效；对 RL 入门仍有参考价值，但短期实用价值有限。",
+      "suggested_tags": [
+        "reinforcement-learning",
+        "awesome-list",
+        "resources",
+        "machine-learning"
+      ],
+      "audience": [
+        "developer",
+        "researcher",
+        "student"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.05,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/QmiAI/Qmedia",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "README 摘录未说明所用多模态模型、检索实现或性能指标，深度有限"
+          }
+        ],
+        "overall_comment": "摘要准确概括了多模态检索与本地 RAG 问答定位，但技术细节仅停留在功能层面，缺少模型支持范围与效果数据。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 6.65,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/openai/gym",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 7,
+          "relevance": 5,
+          "originality": 4,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "relevance",
+            "note": "强化学习环境库，与 AI/LLM/Agent 主题关联度有限"
+          },
+          {
+            "field": "originality",
+            "note": "已归档停止更新，创新性主要来自历史地位"
+          }
+        ],
+        "overall_comment": "摘要准确点出标准 API 与已停止维护、迁移至 Gymnasium 的关键信息；与 LLM/Agent 相关性较弱，属传统 RL 基础设施。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 3.6,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/jennifersantoso/freeplay-ai",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 2,
+          "relevance": 3,
+          "originality": 2,
+          "formatting": 3
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要中“真实性存疑”的判断合理，但应更明确标注为基于证据的推断"
+          },
+          {
+            "field": "technical_depth",
+            "note": "仅有营销式访谈文案，无任何可核实技术细节"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 混入游戏服务器、固件等无关标签，标签质量差"
+          }
+        ],
+        "overall_comment": "摘要已识别出仓库内容混杂、真实性存疑的问题；证据中缺少可核实的安装、架构或 API 信息，无法支撑技术评价。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 7.35,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/KnowifyLab/Understand-Anything",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "未说明多智能体流水线的具体实现、图谱 schema 或分析质量指标"
+          }
+        ],
+        "overall_comment": "摘要准确描述多智能体流水线构建知识图谱与多工具兼容性；技术细节偏功能描述，缺少图谱构建算法与效果验证。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 6.05,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/eshaa7/Multi-modal-AI-for-cyber-physical-threat-detection-in-smart-cities",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 6,
+          "relevance": 5,
+          "originality": 6,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "summary 字段为空，摘要依赖 README 推断，需注明"
+          },
+          {
+            "field": "technical_depth",
+            "note": "README 摘录未提供实验结果、数据集或融合机制细节"
+          },
+          {
+            "field": "relevance",
+            "note": "属智慧城市安全多模态检测，与 LLM/Agent 相关性有限"
+          }
+        ],
+        "overall_comment": "摘要准确概括三模态融合框架；证据仅含概览，缺少实验结果与代码成熟度信息，与 LLM/Agent 主题关联较弱。"
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": 7.75,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/vwxyzjn/cleanrl",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [],
+        "overall_comment": "摘要准确概括单文件实现与算法范围，技术细节有 README 支撑（340 行 PPO、7+ 算法/34+ 游戏、TensorBoard、W&B、Docker/AWS、JMLR 论文）；属已有算法的清晰实现，非范式突破，与 LLM/Agent 相关性偏间接。"
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": 4.7,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/Deploynet2003/agentops",
+        "scores": {
+          "summary_quality": 6,
+          "technical_depth": 3,
+          "relevance": 7,
+          "originality": 3,
+          "formatting": 4
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要复述了宣称功能，但未提示证据薄弱与仓库可信度问题"
+          },
+          {
+            "field": "technical_depth",
+            "note": "仅有 trace/span/采样规则等概念性描述，无实现细节或可核实数据"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 与项目描述不符，标签质量差"
+          }
+        ],
+        "overall_comment": "定位（agent 可观测性与评测）与 AI Agent 相关，但 README 摘录为访谈式叙述，缺少架构、代码或基准证据；topics 含大量 SEO 式关键词，可信度与成熟度存疑。"
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": 7.75,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/zjunlp/DeepKE",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [],
+        "overall_comment": "摘要准确覆盖任务与场景，技术细节有具体论文模型（LightNER、W2NER、KnowPrompt、PRGC、PURE）与 DeepKE-LLM/OneKE 延伸支撑；属成熟工具包而非范式突破，与 LLM/Agent 相关性中等。"
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": 6.9,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/InterfazeAI/omiai",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "无基准数据或实现细节，仅功能清单"
+          }
+        ],
+        "overall_comment": "摘要准确反映自动选模型、推理、工具调用与多模态能力；技术细节多为功能罗列，依赖 Vercel AI SDK 与 JigsawStack，缺少性能基准或生产验证证据。"
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": 5.15,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/aikorea/awesome-rl",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 4,
+          "relevance": 4,
+          "originality": 3,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "仅为资源链接分类，无技术细节"
+          },
+          {
+            "field": "relevance",
+            "note": "传统 RL 资源列表，与 LLM/Agent 关联弱"
+          }
+        ],
+        "overall_comment": "摘要准确指出资源列表性质与停止维护状态；内容为链接汇总，无技术实现细节，部分链接失效，与 AI/LLM/Agent 相关性弱。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 10,
+      "total_count": 10,
+      "passed_count": 4
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,31 @@
+{
+  "id": "github-20261005-gair-nlp-deepresearcher",
+  "title": "GAIR-NLP/DeepResearcher: DeepResearcher 是端到端强化学习训练 LLM 深度研究智能体的框架，在真实网页搜索环境中训练，并开源 7B",
+  "source": "github-trending",
+  "source_url": "https://github.com/GAIR-NLP/DeepResearcher",
+  "collected_at": "2026-10-05T00:00:00Z",
+  "summary": "DeepResearcher 是端到端强化学习训练 LLM 深度研究智能体的框架，在真实网页搜索环境中训练，并开源 7B 模型。",
+  "analysis": {
+    "tech_highlights": [
+      "在真实网页搜索环境中进行端到端 RL 训练，而非仅依赖提示工程或静态 RAG",
+      "报告在开放域研究任务上较提示工程基线最高提升 28.9 分，较 RAG 类 RL 智能体最高提升 7.2 分",
+      "定性分析观察到规划、多源交叉验证、自我反思与无法确定时保持诚实等涌现行为",
+      "开源 DeepResearcher-7b 模型权重（Hugging Face: GAIR/DeepResearcher-7b）"
+    ],
+    "relevance_score": 8,
+    "reason": "面向深度研究智能体的端到端 RL 训练框架，提供真实环境交互与开源模型，对 LLM 智能体研究有直接参考价值；但性能数据来自项目自述，尚需独立复现验证。",
+    "risks": []
+  },
+  "tags": [
+    "reinforcement-learning",
+    "llm-agents",
+    "deep-research",
+    "web-search",
+    "llm-training"
+  ],
+  "audience": [
+    "researcher",
+    "developer"
+  ],
+  "status": "reviewed"
+}

@@ -1,0 +1,613 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-08-17T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/xlang-ai/OSWorld-G",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "xlang-ai/OSWorld-G",
+        "url": "https://github.com/xlang-ai/OSWorld-G",
+        "summary": "[NeurIPS 2025 Spotlight] Scaling Computer-Use Grounding via UI Decomposition and Synthesis",
+        "stars": 185,
+        "language": "TypeScript",
+        "topics": [
+          "agent",
+          "benchmark",
+          "dataset",
+          "gui",
+          "large-action-model",
+          "models",
+          "multimodal",
+          "natural-language-processing",
+          "rpa",
+          "vlm"
+        ],
+        "readme_excerpt": "<a href=\" •\n<a href=\" •\n•\n<a href=\" •\n<a href=\" •\n<a href=\"\nThis is the official repository for \"Scaling Computer-Use Grounding via UI Decomposition and Synthesis\", which includes the benchmark--OSWorld-G and dataset pipeline--Jedi. We also provide links to the models (Jedi-3B, Jedi-7B) and dataset (Jedi) here.\n📢 Updates\n2025-05-19: Initial release of this repository.\n💾 Environment\nFirst, clone this repository and cd into it. Then, install the dependencies listed in requirements.txt . We recommend using the latest version of Conda to manage the environment, but you can also choose to manually install the dependencies. Please ensure that Python version is >= 3.9.\n🤖 Model\nTo use our model, we recommend using vllm . You need to carefully follow the computer use agent template from Qwen-2.5-VL, and be very careful with the image size to enable the best performance. We show a small example in demo.py\nYou'll get the predicted coordinates of the click position, and the visualization of the click position will be saved as click visualization.png like below:\n📊 Benchmark--OSWorld-G\nWe provide our OSWorld-G benchmark with original instructions ( benchmark/OSWorld-G.json ) and refined instruct"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 xlang-ai/OSWorld-G，[NeurIPS 2025 Spotlight] Scaling Computer-Use Grounding via ",
+        "tech_highlights": [
+          "TypeScript 项目, 185 stars",
+          "标签: agent, benchmark, dataset"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(185 stars)和标签(agent, benchmark, dataset)的启发式评分。",
+        "suggested_tags": [
+          "agent",
+          "benchmark",
+          "dataset",
+          "gui",
+          "large-action-model"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/wellingfeng/UltraGameStudio",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "wellingfeng/UltraGameStudio",
+        "url": "https://github.com/wellingfeng/UltraGameStudio",
+        "summary": "UltraGameStudio - AI coding agent for game development: engine workflows, gameplay code, and asset generation.",
+        "stars": 400,
+        "language": "TypeScript",
+        "topics": [
+          "ai-agent",
+          "ai-coding",
+          "asset-generation",
+          "claude-code",
+          "codex",
+          "coding-assistant",
+          "game-assets",
+          "game-dev",
+          "game-development",
+          "gemini",
+          "godot",
+          "local-first",
+          "tauri",
+          "unity",
+          "unreal-engine"
+        ],
+        "readme_excerpt": "UltraGameStudio\nThe AI coding agent built for game development.\nIn a game engine, code is only a small part of the work. The rest is assets and\npipeline — materials, blueprints, terrain, sky, UI, skeletal animation, packaging,\nperformance. UltraGameStudio is a Claude Code / Codex / Gemini style agent rebuilt\naround that reality: it understands game-engine concepts, generates the full range\nof game assets (images, 3D models, 2D sprite animation, atlases, audio, rigging,\nvideo), and routes routine work through free or low-cost channels so premium quota\ngoes where it matters.\nEnglish\n&nbsp;·&nbsp;\n中文\n&nbsp;·&nbsp;\nFrançais\n&nbsp;·&nbsp;\nDeutsch\n&nbsp;·&nbsp;\nEspañol\n&nbsp;·&nbsp;\nPortuguês\n&nbsp;·&nbsp;\nРусский\n&nbsp;·&nbsp;\n日本語\n&nbsp;·&nbsp;\n한국어\n&nbsp;·&nbsp;\nहिन्दी\n&nbsp;·&nbsp;\nالعربية\n&nbsp;·&nbsp;\n<a href=\"\n&nbsp;·&nbsp;\nQQ Group: 149523963\n❤️ Sponsor\nThanks to API NODE for sponsoring this project! API NODE is an AI API gateway that provides stable, cost-effective relay access to Claude Code, Codex, Gemini, and other leading models through a single endpoint — a great fit for routing UltraGameStudio requests through one reliable provider. Register via .\nOne-click Unreal Engine UMG"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 wellingfeng/UltraGameStudio，UltraGameStudio - AI coding agent for game development: engi",
+        "tech_highlights": [
+          "TypeScript 项目, 400 stars",
+          "标签: ai-agent, ai-coding, asset-generation"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(400 stars)和标签(ai-agent, ai-coding, asset-generation)的启发式评分。",
+        "suggested_tags": [
+          "ai-agent",
+          "ai-coding",
+          "asset-generation",
+          "claude-code",
+          "codex"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/facebookresearch/jepa-wms",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "facebookresearch/jepa-wms",
+        "url": "https://github.com/facebookresearch/jepa-wms",
+        "summary": "Code, data and weights for the paper **What drives success in physical planning with Joint-Embedding Predictive World Models?**",
+        "stars": 543,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "🌍 JEPA-WMs\nWhat Drives Success in Physical Planning with Joint-Embedding Predictive World Models?\n,\nTsung-Yen Yang,\nJean Ponce,\nAdrien Bardes,\nYann LeCun\nPyTorch implementation, data and pretrained models for JEPA-WMs .\n🎯 Pretrained Models\nWe provide pretrained JEPA-WMs, as well as DINO-WM and V-JEPA-2-AC(fixed) baseline models for various environments.\nDownload options : Models are available on 🤗 Hugging Face Hub (recommended) or via direct download from fbaipublicfiles.\nJEPA-WM Models\nEnvironment Resolution Encoder Pred. Depth Weights\nDROID & RoboCasa 256×256 DINOv3 ViT-L/16 12 🤗 HF / direct\nMetaworld 224×224 DINOv2 ViT-S/14 6 🤗 HF / direct\nPush-T 224×224 DINOv2 ViT-S/14 6 🤗 HF / direct\nPointMaze 224×224 DINOv2 ViT-S/14 6 🤗 HF / direct\nWall 224×224 DINOv2 ViT-S/14 6 🤗 HF / direct\nDINO-WM Baseline Models\nEnvironment Resolution Encoder Pred. Depth Weights\nDROID & RoboCasa 224×224 DINOv2 ViT-S/14 6 🤗 HF / direct\nMetaworld 224×224 DINOv2 ViT-S/14 6 🤗 HF / direct\nPush-T 224×224 DINOv2 ViT-S/14 6 🤗 HF / direct\nPointMaze 224×224 DINOv2 ViT-S/14 6 🤗 HF / direct\nWall 224×224 DINOv2 ViT-S/14 6 🤗 HF / direct\nV-JEPA-2-AC(fixed) Baseline Model\nEnvironment Resolution Encoder Pred. Depth Weight"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 facebookresearch/jepa-wms，Code, data and weights for the paper **What drives success i",
+        "tech_highlights": [
+          "Python 项目, 543 stars"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(543 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/Alibaba-NLP/DeepResearch",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "Alibaba-NLP/DeepResearch",
+        "url": "https://github.com/Alibaba-NLP/DeepResearch",
+        "summary": "Tongyi Deep Research, the Leading Open-source Deep Research Agent",
+        "stars": 20241,
+        "language": "Python",
+        "topics": [
+          "agent",
+          "alibaba",
+          "artificial-intelligence",
+          "deep-research",
+          "deepresearch",
+          "information-seeking",
+          "llm",
+          "tongyi",
+          "web-agent"
+        ],
+        "readme_excerpt": "🤗 HuggingFace ｜\nModelScope 💬 WeChat(微信) 📰 <a href=\" 📑 <a href=\"\n👏 Welcome to try Tongyi DeepResearch via our Modelscope online demo or 🤗 Huggingface online demo or bailian service !\n[!NOTE]\nThis demo is for quick exploration only. Response times may vary or fail intermittently due to model latency and tool QPS limits. For a stable experience we recommend local deployment; for a production-ready service, visit bailian and follow the guided setup.\nIntroduction\nWe present Tongyi DeepResearch , an agentic large language model featuring 30.5 billion total parameters, with only 3.3 billion activated per token. Developed by Tongyi Lab, the model is specifically designed for long-horizon, deep information-seeking tasks. Tongyi DeepResearch demonstrates state-of-the-art performance across a range of agentic search benchmarks, including Humanity's Last Exam, BrowseComp, BrowseComp-ZH, WebWalkerQA,xbench-DeepSearch, FRAMES and SimpleQA.\nTongyi DeepResearch builds upon our previous work on the WebAgent project.\nMore details can be found in our 📰&nbsp; .\nFeatures\n⚙️ Fully automated synthetic data generation pipeline : We design a highly scalable data synthesis pipeline, which is fully automatic"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 Alibaba-NLP/DeepResearch，Tongyi Deep Research, the Leading Open-source Deep Research ",
+        "tech_highlights": [
+          "Python 项目, 20241 stars",
+          "标签: agent, alibaba, artificial-intelligence"
+        ],
+        "relevance_score": 7,
+        "reason": "基于热度(20241 stars)和标签(agent, alibaba, artificial-intelligence)的启发式评分。",
+        "suggested_tags": [
+          "agent",
+          "alibaba",
+          "artificial-intelligence",
+          "deep-research",
+          "deepresearch"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/openJiuwen-ai/computer-use",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "openJiuwen-ai/computer-use",
+        "url": "https://github.com/openJiuwen-ai/computer-use",
+        "summary": "openJiuwen's cross-platform desktop assistant, Give your agent hands for real desktop work. ",
+        "stars": 174,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "Computer Use · openJiuwen\nYour agent has a plan. Give it a desktop.\nopenJiuwen's cross-platform desktop companion.\nRead the screen. Use the app. Check the result.\nGet started → &nbsp; · &nbsp; MCP &nbsp; · &nbsp; DeepAgent &nbsp; · &nbsp; Benchmark &nbsp; · &nbsp; 简体中文\nBaba Is You · Puzzle gameplay Blender · Scene editing\nReach the flag View or download the full demo ↗\nBoth are edited demos; playback length does not represent actual task duration.\nmacOS · Windows · Linux\nIntroduction\nYour model chooses the next move. The control engine carries it out on the desktop.\nRead. Get an app's accessibility tree and screenshots. Use control names, observed references, or points from the image.\nAct. Click, type, scroll, and drag through Computer → App → Element . On macOS and Windows, App / Element operations prefer background or directed input to reduce foreground interference.\nCheck. Keep the action receipt, then read the interface again. Input being dispatched and a task being complete are different things.\nGet started\nFor your agent\nSend the appropriate prompt to a coding agent that can edit your project and run commands:\nConnect over MCP:\nIntegrate DeepAgent:\nFor you\nBring your… Use Sta"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 openJiuwen-ai/computer-use，openJiuwen's cross-platform desktop assistant, Give your age",
+        "tech_highlights": [
+          "Python 项目, 174 stars"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(174 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/xlang-ai/OSWorld-G",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/wellingfeng/UltraGameStudio",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/facebookresearch/jepa-wms",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/Alibaba-NLP/DeepResearch",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/openJiuwen-ai/computer-use",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 5,
+        "passed_count": 0
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-08-17.json",
+    "knowledge/articles/2026-08-17-github-trending-xlang-ai-osworld-g.json",
+    "knowledge/articles/2026-08-17-github-trending-wellingfeng-ultragamestudio.json",
+    "knowledge/articles/2026-08-17-github-trending-facebookresearch-jepa-wms.json",
+    "knowledge/articles/2026-08-17-github-trending-alibaba-nlp-deepresearch.json",
+    "knowledge/articles/2026-08-17-github-trending-openjiuwen-ai-computer-use.json",
+    "knowledge/metrics/cost-2026-08-17.json"
+  ],
+  "flagged_at": "2026-12-28T17:06:06Z",
+  "iteration": 1,
+  "analyses_count": 5,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 xlang-ai/OSWorld-G，[NeurIPS 2025 Spotlight] Scaling Computer-Use Grounding via ",
+      "tech_highlights": [
+        "TypeScript 项目, 185 stars",
+        "标签: agent, benchmark, dataset"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(185 stars)和标签(agent, benchmark, dataset)的启发式评分。",
+      "suggested_tags": [
+        "agent",
+        "benchmark",
+        "dataset",
+        "gui",
+        "large-action-model"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 wellingfeng/UltraGameStudio，UltraGameStudio - AI coding agent for game development: engi",
+      "tech_highlights": [
+        "TypeScript 项目, 400 stars",
+        "标签: ai-agent, ai-coding, asset-generation"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(400 stars)和标签(ai-agent, ai-coding, asset-generation)的启发式评分。",
+      "suggested_tags": [
+        "ai-agent",
+        "ai-coding",
+        "asset-generation",
+        "claude-code",
+        "codex"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 facebookresearch/jepa-wms，Code, data and weights for the paper **What drives success i",
+      "tech_highlights": [
+        "Python 项目, 543 stars"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(543 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 Alibaba-NLP/DeepResearch，Tongyi Deep Research, the Leading Open-source Deep Research ",
+      "tech_highlights": [
+        "Python 项目, 20241 stars",
+        "标签: agent, alibaba, artificial-intelligence"
+      ],
+      "relevance_score": 7,
+      "reason": "基于热度(20241 stars)和标签(agent, alibaba, artificial-intelligence)的启发式评分。",
+      "suggested_tags": [
+        "agent",
+        "alibaba",
+        "artificial-intelligence",
+        "deep-research",
+        "deepresearch"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 openJiuwen-ai/computer-use，openJiuwen's cross-platform desktop assistant, Give your age",
+      "tech_highlights": [
+        "Python 项目, 174 stars"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(174 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/xlang-ai/OSWorld-G",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/wellingfeng/UltraGameStudio",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/facebookresearch/jepa-wms",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/Alibaba-NLP/DeepResearch",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/openJiuwen-ai/computer-use",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 0,
+      "total_count": 5,
+      "passed_count": 0
+    }
+  },
+  "errors": []
+}

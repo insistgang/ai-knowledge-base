@@ -1,0 +1,32 @@
+{
+  "id": "github-20260521-av-harbor",
+  "title": "av/harbor: Harbor 是一个 CLI 与配套应用，用一条命令通过 Docker Compose 编排本地 LLM 技术栈，预配置",
+  "source": "github-trending",
+  "source_url": "https://github.com/av/harbor",
+  "collected_at": "2026-05-21T00:00:00Z",
+  "summary": "Harbor 是一个 CLI 与配套应用，用一条命令通过 Docker Compose 编排本地 LLM 技术栈，预配置 Ollama、vLLM、Open WebUI、SearXNG、ComfyUI 等服务并打通互联。",
+  "analysis": {
+    "tech_highlights": [
+      "一条 harbor up 命令完成多服务 Docker Compose 编排与配置",
+      "预置后端（Ollama、llama.cpp、vLLM 等）与前端（Open WebUI）自动互联",
+      "集成搜索、语音、图像生成等配套服务，支持自托管与 homelab 场景",
+      "提供 harbor doctor 等诊断工具，并持续新增后端支持"
+    ],
+    "relevance_score": 7,
+    "reason": "对本地部署和自托管 LLM 栈的开发者有直接帮助，显著降低多服务编排与配置成本；但本质是 Docker Compose 封装与集成，技术突破性有限，且部分新后端信息来自 README 声明，未独立核实。",
+    "risks": []
+  },
+  "tags": [
+    "llm",
+    "docker-compose",
+    "self-hosted",
+    "cli",
+    "local-ai",
+    "homelab"
+  ],
+  "audience": [
+    "developer",
+    "homelab-enthusiast"
+  ],
+  "status": "reviewed"
+}

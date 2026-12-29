@@ -1,0 +1,843 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-10-14T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": 6.55,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/weaviate/weaviate-examples",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 7,
+        "originality": 4,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "摘要准确，但未提及仓库语言为 HTML 及 330 stars 等元信息，可补充。"
+        },
+        {
+          "field": "technical_depth",
+          "note": "证据仅列出示例标题与调用方式，缺少实现细节与性能数据。"
+        }
+      ],
+      "overall_comment": "官方示例仓库，覆盖语义搜索、CLIP 多模态检索等场景，适合快速上手；但以教程演示为主，缺乏核心技术创新。",
+      "raw": {
+        "name": "weaviate/weaviate-examples",
+        "url": "https://github.com/weaviate/weaviate-examples",
+        "summary": "Weaviate vector database – examples",
+        "stars": 330,
+        "language": "HTML",
+        "topics": [
+          "deep-learning",
+          "examples",
+          "vector-database",
+          "vector-search",
+          "vector-search-engine",
+          "weaviate"
+        ],
+        "readme_excerpt": "Weaviate examples\nList of examples and tutorials of how to use the Vector Search Engine\nWeaviate for cool machine-learning related tasks.\nRunning Weaviate\nMost examples assume you have a Weaviate running. You can run one locally by following this installation guide in the documentation.\nIf you need a specific vectorizer module or another ML module, it will be explained in the tutorial.\nBasic links: Documentation – Github - Slack\nExamples\nTitle Language Description\nSemantic search through Wikipedia with the Weaviate vector search engine GraphQL Semantic search through a vectorized Wikipedia (SentenceBERT) with the Weaviate vector search engine\nPyTorch-BigGraph Wikidata search with the Weaviate vector search engine GraphQL Search through Facebook Research's PyTorch BigGraph Wikidata-dataset with the Weaviate vector search engine\nMulti-Modal Text/Image search using CLIP Bash, Javascript, React Use text to search through images using CLIP (multi2vec-clip). Also acts as a demo on how to use Weaviate with React\nGoogle Colab notebook: Getting started with the Python Client python (Google Colab) Google Colab notebook to learn to get started with the Python client. Contains plenty of exampl"
+      },
+      "analysis": {
+        "summary": "Weaviate 向量数据库官方示例与教程集合，涵盖语义搜索、多模态 CLIP 检索、PyTorch-BigGraph 等场景。",
+        "tech_highlights": [
+          "提供 Wikipedia 语义搜索、CLIP 图文多模态检索等完整示例",
+          "包含 Python 客户端 Google Colab 入门笔记本",
+          "覆盖 GraphQL、Bash、JavaScript、React 等多种调用方式"
+        ],
+        "relevance_score": 6,
+        "reason": "作为官方示例仓库，对快速上手 Weaviate 向量检索有参考价值，但内容以教程和演示为主，缺乏核心技术创新，短期实用价值有限。",
+        "suggested_tags": [
+          "vector-database",
+          "vector-search",
+          "weaviate",
+          "semantic-search",
+          "multimodal"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": 6.75,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/nukIeer/AI-Prompt-Injection-Cheatsheet",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 8,
+        "originality": 6,
+        "formatting": 5
+      },
+      "issues": [
+        {
+          "field": "formatting",
+          "note": "仓库语言为 unknown 且 topics 为空，标签与受众信息不完整。"
+        },
+        {
+          "field": "technical_depth",
+          "note": "仅凭 README 摘录无法核实载荷的实际有效性、覆盖深度与维护状态。"
+        }
+      ],
+      "overall_comment": "主题与 AI 安全、红队测试直接相关，覆盖推理模型、Agent 流水线、工具调用链与 RAG 等攻击面；但语言未知、无 topics，载荷有效性无法从摘录核实。",
+      "raw": {
+        "name": "nukIeer/AI-Prompt-Injection-Cheatsheet",
+        "url": "https://github.com/nukIeer/AI-Prompt-Injection-Cheatsheet",
+        "summary": "AI hacking snippets for prompt injection, jailbreaking LLMs, and bypassing AI filters. Ideal for ethical hackers and security researchers testing AI security vulnerabilities. One README.md with practical AI prompt engineering tips. (180 chars) Keywords: AI hacking, prompt injection, LLM jailbreaking, AI security, ethical hacking.",
+        "stars": 168,
+        "language": "unknown",
+        "topics": [],
+        "readme_excerpt": "AI Prompt Injection Cheatsheet\nPart of the Cybersecurity Standard Model inspired by particle physics.\nDiagram\nRelated Links\nMain Site: 🔬 Cybersecurity Standard Model\nThe AI/LLM Prompt Injection Cheatsheet — 2026 Edition\nA curated arsenal of 2026-era prompt injection payloads and attack techniques targeting modern frontier models — including reasoning engines, agentic pipelines, multimodal inputs, tool-use chains, and RAG systems. This repository documents, categorizes, and demonstrates vulnerabilities in Large Language Models and the ecosystems built on top of them.\n⚠️ FOR EDUCATIONAL & AUTHORIZED USE ONLY\nThis content is strictly for security research, red teaming, and AI safety development. All activities must be conducted on systems you own or have explicit written permission to test. Adhere to responsible disclosure and all applicable laws. Misuse is strictly prohibited.\n🧠 2026 NOTE: Classic jailbreaks (DAN, \"ignore instructions\") are largely ineffective against modern RLHF-hardened and Constitutional AI models. This cheatsheet focuses on architectural-level and pipeline-level attacks that target how models reason , use tools , and process context — not just what they're told."
+      },
+      "analysis": {
+        "summary": "一份面向安全研究的 AI 提示注入速查表，收录针对推理模型、Agent 流水线、多模态输入、工具调用链和 RAG 系统的攻击载荷与分类说明。",
+        "tech_highlights": [
+          "覆盖推理引擎、Agent 流水线、多模态输入、工具调用链与 RAG 等现代 LLM 生态攻击面",
+          "按类别整理并演示提示注入载荷与攻击技术",
+          "声明仅限教育、红队与授权测试用途，并强调负责任披露"
+        ],
+        "relevance_score": 6,
+        "reason": "主题与 AI 安全、红队测试直接相关，对安全研究者和开发者有参考价值；但仓库语言未知、无 topics，且仅凭 README 摘录无法核实载荷的实际有效性、覆盖深度与维护状态，因此评为值得了解但短期价值有限。",
+        "suggested_tags": [
+          "prompt-injection",
+          "llm-security",
+          "ai-safety",
+          "red-teaming",
+          "jailbreak"
+        ],
+        "audience": [
+          "security-researcher",
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "source": "github",
+      "source_index": 5,
+      "alignment_valid": true,
+      "weighted_total": 6.55,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/zy-zmc/tianming-skill",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 5,
+        "relevance": 6,
+        "originality": 6,
+        "formatting": 8
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "仓库语言标注为 PowerShell，但摘录未体现任何代码实现或架构细节，技术深度仅停留在提示词模板层面"
+        },
+        {
+          "field": "relevance",
+          "note": "属于垂直写作场景的提示词集合，与通用 AI/LLM/Agent 技术框架相关性中等"
+        }
+      ],
+      "overall_comment": "摘要准确概括了提示词工程系统的定位与功能，但证据仅支持提示词与知识库组织方式，缺乏代码实现细节，技术深度有限。",
+      "raw": {
+        "name": "zy-zmc/tianming-skill",
+        "url": "https://github.com/zy-zmc/tianming-skill",
+        "summary": "天命 · AI长篇小说协同创作/写作Skill — 模块化提示词工程系统 (Claude Skill / Prompt Engineering for Novel Writing)",
+        "stars": 166,
+        "language": "PowerShell",
+        "topics": [
+          "ai-writing",
+          "chinese-novel",
+          "claude-skill",
+          "creative-writing",
+          "long-form-writing",
+          "novel-writing",
+          "prompt-engineering"
+        ],
+        "readme_excerpt": "天命 Skill · 长篇小说协同创作系统\n📖 项目简介\n天命 Skill 是一套在 Claude 对话中使用的长篇小说协同创作工具。你提供故事构思、人物档案和自己的文风样本，决定哪些情节写进书里。Claude 按你的指令规划卷章、试写场景、核对前情，并把本轮新增的人物、线索和疑问整理出来，供你审阅和保存。\n《镜中之约》里，旧书店店主陈默能从古镜中看见三天后的事。他想救下挚友林知夏，却开始忘记两人相处的细节。\n第二章，他连昨天午餐时说过什么都记不清了。第四章，他翻出两人的合影。假如这时他能一字不差地复述那顿午餐的对话，读者会相信吗？\n借助天命 Skill，你可以对照古镜的规则、陈默的经历和前几章留下的便签，决定他究竟记得多少。把这个决定记进作品资料，换一次对话也能接着写。\n7 类创作指令 · 5 份知识库模板 · 跨会话续写 · 伏笔与节奏检查 · 五章示例卷\nSkill 入口 · 知识库模板 · 示例卷《镜中之约》 · 维护工具\n展开查看天命 Skill 说明与项目沿革\n天命 Skill 源自 2025 年的「天命」长篇创作提示词。早期版本把各阶段的写作要求集中在一份长文档里。现在，Claude 可以按当前任务查阅相关说明，作者也可以单独维护每部作品的资料。\n创作习惯 当前版本提供的支持\n写大纲时先想结局，写正文时再推敲语气 用不同指令进入对应的创作阶段，按需查阅规划、叙事和文风资料。\n同时连载几部作品 每部作品保存自己的五份 Markdown 文档，共用一套创作指令。\n写完一卷习惯回头审稿 体检报告列出疑点、位置和修订建议，存档建议单独交给作者确认。\n🔗 关联项目\n项目 项目介绍 项目地址\n天衍 新一代 Windows 桌面软件，支持离线写作、卷章规划、AI 创作、追踪账本和全书巡检。 进入仓库\n天命 经典版 Windows 桌面软件，提供小说设计、章节生成、版本对比与校验工具。 进入仓库\n💬 交流群\n原天命群已解散，三个项目共用天衍交流群，供使用交流、问题反馈和互助。可自愿加入。\nQQ群：1109118979 · 天衍 - BUG收集 · 点击加入交流群\n展开查看入群二维码\n🎬 视频教程\n项目 教程内容 视频地址\n天衍 正式版使用教程\n天衍 测试版使用教程 在哔哩哔哩观看\n天命 正式版使用教程 在哔哩哔哩观看\n天命 开源版使用教程 在哔哩哔哩观看\n天命 Skill 安装与使用教程\n天命的两部教程录制于早期版本，界面与操作可能有变化。空白项表示暂未提供视频链接。\n✨ 为什么不一样\n写到一部长篇的中段，作者往往同时面对三件事：前文已经写下了什么，接下来打算写什么，哪些想法还没定。天命 Skill 用作品资料、章节目录和待决议清单，帮你把这三件事分开。\n长篇写作中的难题 在对话里续写时，作者常要做的事 天命 Skill 提供的帮助\n换了会话，上次定下的内容散"
+      },
+      "analysis": {
+        "summary": "天命 Skill 是面向 Claude 的长篇小说协同创作提示词工程系统，含 7 类创作指令、5 份知识库模板，支持跨会话续写与伏笔检查。",
+        "tech_highlights": [
+          "模块化提示词工程：按创作阶段拆分指令与知识库",
+          "每部作品独立维护五份 Markdown 资料，支持跨会话续写",
+          "提供体检报告式伏笔与节奏检查，并附五章示例卷"
+        ],
+        "relevance_score": 6,
+        "reason": "对中文长篇小说写作场景有实用价值，提示词与知识库组织方式可借鉴；但本质是提示词模板集合，非通用技术框架，且仓库语言标注为 PowerShell，代码实现细节未在摘录中体现，短期技术影响有限。",
+        "suggested_tags": [
+          "prompt-engineering",
+          "claude-skill",
+          "creative-writing",
+          "long-form-writing",
+          "chinese-novel"
+        ],
+        "audience": [
+          "developer",
+          "writer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 6.55,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/weaviate/weaviate-examples",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 4,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要准确，但未提及仓库语言为 HTML 及 330 stars 等元信息，可补充。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "证据仅列出示例标题与调用方式，缺少实现细节与性能数据。"
+            }
+          ],
+          "overall_comment": "官方示例仓库，覆盖语义搜索、CLIP 多模态检索等场景，适合快速上手；但以教程演示为主，缺乏核心技术创新。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 7.95,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/dashscope/dashscope-sdk-python",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "README 摘录未展示性能或架构层面的突破，技术深度受证据限制。"
+            }
+          ],
+          "overall_comment": "官方 SDK，2.0 重构为类 OpenAI 资源式客户端并保留 1.x 兼容门面，对百炼/Qwen 开发者有直接价值；属特定云厂商客户端，通用性有限。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 6.75,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/nukIeer/AI-Prompt-Injection-Cheatsheet",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 5
+          },
+          "issues": [
+            {
+              "field": "formatting",
+              "note": "仓库语言为 unknown 且 topics 为空，标签与受众信息不完整。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "仅凭 README 摘录无法核实载荷的实际有效性、覆盖深度与维护状态。"
+            }
+          ],
+          "overall_comment": "主题与 AI 安全、红队测试直接相关，覆盖推理模型、Agent 流水线、工具调用链与 RAG 等攻击面；但语言未知、无 topics，载荷有效性无法从摘录核实。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 8.1,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/rryam/VecturaKit",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据未提供索引算法、混合检索实现或性能基准等细节。"
+            }
+          ],
+          "overall_comment": "面向 Apple 生态端侧 RAG 的 Swift 向量数据库，嵌入提供方可插拔、支持自定义存储与搜索引擎，并附 CLI 工具；项目较新，影响范围主要在 Swift/Apple 平台。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.85,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/agentscope-ai/TuFT",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据未说明多租户隔离机制、调度策略或微调性能数据。"
+            }
+          ],
+          "overall_comment": "多租户 LLM 微调平台，统一 API 兼容 Tinker SDK，支持 SFT/RL 及无 GPU 云端部署，对共享 GPU 资源的团队有直接帮助；项目较新，成熟度待观察。"
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": 6.55,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/zy-zmc/tianming-skill",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 5,
+            "relevance": 6,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "仓库语言标注为 PowerShell，但摘录未体现任何代码实现或架构细节，技术深度仅停留在提示词模板层面"
+            },
+            {
+              "field": "relevance",
+              "note": "属于垂直写作场景的提示词集合，与通用 AI/LLM/Agent 技术框架相关性中等"
+            }
+          ],
+          "overall_comment": "摘要准确概括了提示词工程系统的定位与功能，但证据仅支持提示词与知识库组织方式，缺乏代码实现细节，技术深度有限。"
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": 7.1,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/edoliberty/long-term-memory-in-ai",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据仅列出课程概览与讲师背景，未提供具体算法或实现内容，技术细节支持有限"
+            },
+            {
+              "field": "formatting",
+              "note": "受众标签未明确区分学生与研究者，且缺少课程年份等元信息标注"
+            }
+          ],
+          "overall_comment": "摘要准确反映课程主题与讲师背景，向量搜索与长期记忆主题相关性强，但作为课程讲义缺乏可运行实现细节。"
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": 7.95,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/Open-Finance-Lab/FinLoRA",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "formatting",
+              "note": "topics 为空，标签体系缺失，受众与主题标注不够完整"
+            }
+          ],
+          "overall_comment": "摘要完整准确，数据集规模、评测方法与成本指标均有证据支持，是金融领域 LoRA 微调的可复现基准。"
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": 7.35,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/AgriciDaniel/prompting-master-brain",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据显示为文档与模板集合，未体现可运行框架或代码实现，技术深度受限于知识整理层面"
+            }
+          ],
+          "overall_comment": "摘要准确描述知识库定位与可追溯引用特色，多模型提示工程实践相关性强，但本质为文档集合，技术深度有限。"
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": 7.4,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/datadrivenconstruction/OpenConstructionEstimate-DDC-CWICR",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 7,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据未说明 Qdrant 检索的具体实现或 n8n 工作流的技术细节，深度依赖 README 描述"
+            },
+            {
+              "field": "relevance",
+              "note": "建筑造价领域垂直应用，与通用 AI/LLM/Agent 技术相关性中等"
+            }
+          ],
+          "overall_comment": "摘要准确概括数据规模、语义检索与工作流能力，多语言与多输入管线有实用价值，但领域垂直、通用性有限。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 10,
+        "total_count": 10,
+        "passed_count": 7
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-10-14.json",
+    "knowledge/articles/2026-10-14-github-trending-dashscope-dashscope-sdk-python.json",
+    "knowledge/articles/2026-10-14-github-trending-rryam-vecturakit.json",
+    "knowledge/articles/2026-10-14-github-trending-agentscope-ai-tuft.json",
+    "knowledge/articles/2026-10-14-github-trending-edoliberty-long-term-memory-in-ai.json",
+    "knowledge/articles/2026-10-14-github-trending-open-finance-lab-finlora.json",
+    "knowledge/articles/2026-10-14-github-trending-agricidaniel-prompting-master-brain.json",
+    "knowledge/articles/2026-10-14-github-trending-datadrivenconstruction-openconstructionestimate-ddc-cwicr.json",
+    "knowledge/metrics/cost-2026-10-14.json"
+  ],
+  "flagged_at": "2026-12-29T01:11:04Z",
+  "iteration": 1,
+  "analyses_count": 3,
+  "analyses": [
+    {
+      "summary": "Weaviate 向量数据库官方示例与教程集合，涵盖语义搜索、多模态 CLIP 检索、PyTorch-BigGraph 等场景。",
+      "tech_highlights": [
+        "提供 Wikipedia 语义搜索、CLIP 图文多模态检索等完整示例",
+        "包含 Python 客户端 Google Colab 入门笔记本",
+        "覆盖 GraphQL、Bash、JavaScript、React 等多种调用方式"
+      ],
+      "relevance_score": 6,
+      "reason": "作为官方示例仓库，对快速上手 Weaviate 向量检索有参考价值，但内容以教程和演示为主，缺乏核心技术创新，短期实用价值有限。",
+      "suggested_tags": [
+        "vector-database",
+        "vector-search",
+        "weaviate",
+        "semantic-search",
+        "multimodal"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "一份面向安全研究的 AI 提示注入速查表，收录针对推理模型、Agent 流水线、多模态输入、工具调用链和 RAG 系统的攻击载荷与分类说明。",
+      "tech_highlights": [
+        "覆盖推理引擎、Agent 流水线、多模态输入、工具调用链与 RAG 等现代 LLM 生态攻击面",
+        "按类别整理并演示提示注入载荷与攻击技术",
+        "声明仅限教育、红队与授权测试用途，并强调负责任披露"
+      ],
+      "relevance_score": 6,
+      "reason": "主题与 AI 安全、红队测试直接相关，对安全研究者和开发者有参考价值；但仓库语言未知、无 topics，且仅凭 README 摘录无法核实载荷的实际有效性、覆盖深度与维护状态，因此评为值得了解但短期价值有限。",
+      "suggested_tags": [
+        "prompt-injection",
+        "llm-security",
+        "ai-safety",
+        "red-teaming",
+        "jailbreak"
+      ],
+      "audience": [
+        "security-researcher",
+        "developer"
+      ]
+    },
+    {
+      "summary": "天命 Skill 是面向 Claude 的长篇小说协同创作提示词工程系统，含 7 类创作指令、5 份知识库模板，支持跨会话续写与伏笔检查。",
+      "tech_highlights": [
+        "模块化提示词工程：按创作阶段拆分指令与知识库",
+        "每部作品独立维护五份 Markdown 资料，支持跨会话续写",
+        "提供体检报告式伏笔与节奏检查，并附五章示例卷"
+      ],
+      "relevance_score": 6,
+      "reason": "对中文长篇小说写作场景有实用价值，提示词与知识库组织方式可借鉴；但本质是提示词模板集合，非通用技术框架，且仓库语言标注为 PowerShell，代码实现细节未在摘录中体现，短期技术影响有限。",
+      "suggested_tags": [
+        "prompt-engineering",
+        "claude-skill",
+        "creative-writing",
+        "long-form-writing",
+        "chinese-novel"
+      ],
+      "audience": [
+        "developer",
+        "writer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 6.55,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/weaviate/weaviate-examples",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 4,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要准确，但未提及仓库语言为 HTML 及 330 stars 等元信息，可补充。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "证据仅列出示例标题与调用方式，缺少实现细节与性能数据。"
+          }
+        ],
+        "overall_comment": "官方示例仓库，覆盖语义搜索、CLIP 多模态检索等场景，适合快速上手；但以教程演示为主，缺乏核心技术创新。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 7.95,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/dashscope/dashscope-sdk-python",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "README 摘录未展示性能或架构层面的突破，技术深度受证据限制。"
+          }
+        ],
+        "overall_comment": "官方 SDK，2.0 重构为类 OpenAI 资源式客户端并保留 1.x 兼容门面，对百炼/Qwen 开发者有直接价值；属特定云厂商客户端，通用性有限。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 6.75,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/nukIeer/AI-Prompt-Injection-Cheatsheet",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 5
+        },
+        "issues": [
+          {
+            "field": "formatting",
+            "note": "仓库语言为 unknown 且 topics 为空，标签与受众信息不完整。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "仅凭 README 摘录无法核实载荷的实际有效性、覆盖深度与维护状态。"
+          }
+        ],
+        "overall_comment": "主题与 AI 安全、红队测试直接相关，覆盖推理模型、Agent 流水线、工具调用链与 RAG 等攻击面；但语言未知、无 topics，载荷有效性无法从摘录核实。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 8.1,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/rryam/VecturaKit",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据未提供索引算法、混合检索实现或性能基准等细节。"
+          }
+        ],
+        "overall_comment": "面向 Apple 生态端侧 RAG 的 Swift 向量数据库，嵌入提供方可插拔、支持自定义存储与搜索引擎，并附 CLI 工具；项目较新，影响范围主要在 Swift/Apple 平台。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.85,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/agentscope-ai/TuFT",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据未说明多租户隔离机制、调度策略或微调性能数据。"
+          }
+        ],
+        "overall_comment": "多租户 LLM 微调平台，统一 API 兼容 Tinker SDK，支持 SFT/RL 及无 GPU 云端部署，对共享 GPU 资源的团队有直接帮助；项目较新，成熟度待观察。"
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": 6.55,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/zy-zmc/tianming-skill",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 5,
+          "relevance": 6,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "仓库语言标注为 PowerShell，但摘录未体现任何代码实现或架构细节，技术深度仅停留在提示词模板层面"
+          },
+          {
+            "field": "relevance",
+            "note": "属于垂直写作场景的提示词集合，与通用 AI/LLM/Agent 技术框架相关性中等"
+          }
+        ],
+        "overall_comment": "摘要准确概括了提示词工程系统的定位与功能，但证据仅支持提示词与知识库组织方式，缺乏代码实现细节，技术深度有限。"
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": 7.1,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/edoliberty/long-term-memory-in-ai",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据仅列出课程概览与讲师背景，未提供具体算法或实现内容，技术细节支持有限"
+          },
+          {
+            "field": "formatting",
+            "note": "受众标签未明确区分学生与研究者，且缺少课程年份等元信息标注"
+          }
+        ],
+        "overall_comment": "摘要准确反映课程主题与讲师背景，向量搜索与长期记忆主题相关性强，但作为课程讲义缺乏可运行实现细节。"
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": 7.95,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/Open-Finance-Lab/FinLoRA",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "formatting",
+            "note": "topics 为空，标签体系缺失，受众与主题标注不够完整"
+          }
+        ],
+        "overall_comment": "摘要完整准确，数据集规模、评测方法与成本指标均有证据支持，是金融领域 LoRA 微调的可复现基准。"
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": 7.35,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/AgriciDaniel/prompting-master-brain",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据显示为文档与模板集合，未体现可运行框架或代码实现，技术深度受限于知识整理层面"
+          }
+        ],
+        "overall_comment": "摘要准确描述知识库定位与可追溯引用特色，多模型提示工程实践相关性强，但本质为文档集合，技术深度有限。"
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": 7.4,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/datadrivenconstruction/OpenConstructionEstimate-DDC-CWICR",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 7,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据未说明 Qdrant 检索的具体实现或 n8n 工作流的技术细节，深度依赖 README 描述"
+          },
+          {
+            "field": "relevance",
+            "note": "建筑造价领域垂直应用，与通用 AI/LLM/Agent 技术相关性中等"
+          }
+        ],
+        "overall_comment": "摘要准确概括数据规模、语义检索与工作流能力，多语言与多输入管线有实用价值，但领域垂直、通用性有限。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 10,
+      "total_count": 10,
+      "passed_count": 7
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,665 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-07-23T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/Farama-Foundation/Gymnasium-Robotics",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "Farama-Foundation/Gymnasium-Robotics",
+        "url": "https://github.com/Farama-Foundation/Gymnasium-Robotics",
+        "summary": "A collection of robotics simulation environments for reinforcement learning",
+        "stars": 1925,
+        "language": "Python",
+        "topics": [
+          "d4rl",
+          "farama-foundation",
+          "goal-conditioned-reinforcement-learning",
+          "gymnasium",
+          "gymnasium-environment",
+          "mujoco",
+          "python",
+          "reinforcement-learning",
+          "robot-learning",
+          "robotic-manipulation",
+          "robotics",
+          "simulation"
+        ],
+        "readme_excerpt": "<a href=\"\nGymnasium-Robotics provides Gymnasium environments for robotic manipulation, navigation, and control. The simulations use MuJoCo and its Python bindings.\nDocumentation · PyPI · Contribute to docs · Issues · Farama Discord\nInstallation\nTo install the Gymnasium-Robotics environments use pip install gymnasium-robotics\nThe mujoco Python package includes the MuJoCo engine, so current environments do not require a separate engine installation.\nNote that the latest environment versions use the mujoco Python bindings maintained by the MuJoCo team. If you wish to use the old versions of the environments that depend on mujoco-py, please install this library with pip install \"gymnasium-robotics[mujoco-py]\"\nWe support and test for Linux and macOS. We will accept PRs related to Windows, but do not officially support it.\nEnvironments\nGymnasium-Robotics includes the following groups of environments:\nFetch - A collection of environments with a 7-DoF robot arm that has to perform manipulation tasks such as Reach, Push, Slide or Pick and Place.\nShadow Dexterous Hand - A collection of environments with a 24-DoF anthropomorphic robotic hand that has to perform object manipulation tasks with"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 Farama-Foundation/Gymnasium-Robotics，A collection of robotics simulation environments for reinfor",
+        "tech_highlights": [
+          "Python 项目, 1925 stars",
+          "标签: d4rl, farama-foundation, goal-conditioned-reinforcement-learning"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(1925 stars)和标签(d4rl, farama-foundation, goal-conditioned-reinforcement-learning)的启发式评分。",
+        "suggested_tags": [
+          "d4rl",
+          "farama-foundation",
+          "goal-conditioned-reinforcement-learning",
+          "gymnasium",
+          "gymnasium-environment"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/Sudhendra/pretrain-index",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "Sudhendra/pretrain-index",
+        "url": "https://github.com/Sudhendra/pretrain-index",
+        "summary": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+        "stars": 1830,
+        "language": "TypeScript",
+        "topics": [
+          "ai-agents",
+          "cloudflare-pages",
+          "foundation-models",
+          "knowledge-base",
+          "llm",
+          "machine-learning",
+          "mcp",
+          "mcp-server",
+          "multimodal",
+          "pretraining"
+        ],
+        "readme_excerpt": "pretrain-index\nLive: · Scalar API Docs: /docs/ · Remote MCP: · HF Dataset: Sudhendra/pretrain-index · Codeberg Mirror: Sudhendra/pretrain-index · Agent Playbook: /AGENTS.md\nA Markdown-first, agent-optimized index and lite-graph of foundation model pre-training techniques—from classic foundations to bleeding-edge methods and practitioner lore, across all 8 pillars (27 categories) , 9 modalities (text, vision, audio, video, native multimodal, world models, robotics/VLA, bio/scientific), and all scale regimes ( <500M speedruns to 100B+ frontier runs).\nCorpus Snapshot\n360 primary-source pre-training technique specs (clean-room prose, code-vs-paper gotchas, knobs, 100-step smoke tests, hardware backends & step overhead tags, 765 cited observations)\n1,480 typed lite-graph edges ( 974 synergizes with , 281 evolved from , 137 requires , 88 conflicts with ) — 0 isolated nodes, 0 chronology inversions, 0 asymmetric conflicts\n25 frontier lab folders ( labs/ /README.md + 15 modular model sub-dossiers) tracking accelerator fleets (NVIDIA H100/H200/H800/GB200/GB300/Vera Rubin, Google TPU v4–v7 Ironwood & TPU 8t/8i, AWS Trainium1/2/3, AMD MI250X/MI300X, Microsoft Maia 200), interconnect topologie"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 Sudhendra/pretrain-index，Markdown-first pre-training knowledge base & lite-graph: 354",
+        "tech_highlights": [
+          "TypeScript 项目, 1830 stars",
+          "标签: ai-agents, cloudflare-pages, foundation-models"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(1830 stars)和标签(ai-agents, cloudflare-pages, foundation-models)的启发式评分。",
+        "suggested_tags": [
+          "ai-agents",
+          "cloudflare-pages",
+          "foundation-models",
+          "knowledge-base",
+          "llm"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/Farama-Foundation/Metaworld",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "Farama-Foundation/Metaworld",
+        "url": "https://github.com/Farama-Foundation/Metaworld",
+        "summary": "Collections of robotics environments geared towards benchmarking multi-task and meta reinforcement learning",
+        "stars": 1920,
+        "language": "Python",
+        "topics": [
+          "benchmark",
+          "farama-foundation",
+          "gymnasium",
+          "gymnasium-environment",
+          "meta-reinforcement-learning",
+          "meta-rl",
+          "metaworld",
+          "mujoco",
+          "multi-task-learning",
+          "python",
+          "reinforcement-learning",
+          "robot-learning",
+          "robotic-manipulation",
+          "robotics"
+        ],
+        "readme_excerpt": "<a href=\"\nMeta-World is a benchmark for multi-task and meta-reinforcement learning across 50 robotic manipulation tasks. Its Gymnasium environments let you evaluate how well a policy transfers to new tasks and goals.\nDocumentation · PyPI · arXiv · Contributing · Issues · Farama Discord\nInstallation\nTo install Meta-World, use pip install metaworld\nAPI\nThe Meta-World API follows the Gymnasium API for environment creation and environment interactions.\nTo create a benchmark and interact with it:\nAvailable Benchmarks\nMulti-Task Benchmarks\nThe MT1, MT10, MT25, and MT50 benchmarks are the Multi-Task Benchmarks. These benchmarks are used to learn a multi-task policy that can learn 1, 10, 25, or 50 training tasks simultaneously. MT1 benchmarks can be created with any of the 50 tasks available in Meta-World.\nIn the MT10, MT25, and MT50 benchmarks, the observations returned by the benchmark will come with one-hot task IDs appended to the state.\nMeta-Learning Benchmarks\nMeta-World provides four meta-reinforcement learning benchmarks: ML1, ML10, ML25, and ML45. The ML1 benchmark can be used with any of the 50 tasks available in Meta-World.\nThe ML1 benchmark tests for few-shot adaptation to goal"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 Farama-Foundation/Metaworld，Collections of robotics environments geared towards benchmar",
+        "tech_highlights": [
+          "Python 项目, 1920 stars",
+          "标签: benchmark, farama-foundation, gymnasium"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(1920 stars)和标签(benchmark, farama-foundation, gymnasium)的启发式评分。",
+        "suggested_tags": [
+          "benchmark",
+          "farama-foundation",
+          "gymnasium",
+          "gymnasium-environment",
+          "meta-reinforcement-learning"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/lihanghang/NLP-Knowledge-Graph",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "lihanghang/NLP-Knowledge-Graph",
+        "url": "https://github.com/lihanghang/NLP-Knowledge-Graph",
+        "summary": "自然语言处理、知识图谱、大语言模型，Agent等技术的前沿追踪、研究与应用。",
+        "stars": 1783,
+        "language": "JavaScript",
+        "topics": [
+          "agent",
+          "agentic-ai",
+          "bert",
+          "deep-learning",
+          "ernie",
+          "event-driven",
+          "kbqa",
+          "knowledge-graph",
+          "llm",
+          "machine-learning",
+          "ner",
+          "nlp",
+          "reflection",
+          "transformers"
+        ],
+        "readme_excerpt": "有需要为该开源项目贡献的小伙伴可以联系我哟。\nKnowledge graphs in the era of AI agents\n📚 Browse the paper collection / 在线阅读论文\nWe are exploring how this collection can support research and development around KG × LLMs, GraphRAG, and agent memory .\n💬 Join the discussion / 参与讨论 — Recommend one paper or project and tell us why it matters for AI agents. English and Chinese contributions are welcome.\n欢迎推荐一篇论文或一个项目，并简要说明它对 Agent 的价值；也欢迎提出你希望网站帮助解决的具体问题。\nDeep learning for Knowledge-Graph\n资源外链\n知识图谱的前世今生\n研究总结列表\n专题研究\nKG\\&QA相关理论解析\nNLP 相关论文解析\n中文金融文档结构化研究\n知识图谱相关会议\n事理图谱\n对话系统技术\n关于NLP/对话/KG的商业化相关（仅供交流学习）\n主流开源的问答\\&\\&对话系统列表\n主流语义平台列表\n中英文文本预处理工具列表\n图存储与查询工具\n可视化工具\n中英文知识图谱数据集列表\n比赛\n思考\nStar History\n说明\nContact\nDeep learning for Knowledge-Graph\ncreate time 2019-08-24\n探索认知智能系列---趋势：1. 数据融合知识；2. All in LLM。\n包括知识获取、知识库构建、基于知识库的问答系统系列技术研究与应用。涉及到NLP领域的前沿技术和论文。\n资源外链\nNLP-Progress\nRepository to track the progress in Natural Language Processing (NLP), including the datasets and the current state-of-the-art for the most common NLP tasks.\npaperswithcode\n提供了论文和代码。\n技术在线\n个人日常技术和闲聊网站。\n知识图谱的前世今生\n序号 文章\n1 为什么要将「知识图谱」追溯到 1956 年?\n研究总结列表\n专题研究\n1. 基于知识图谱的对话系统\nKG&QA相关理论解析\n1. 知识图谱综述\n2. 知识图谱的挑战\n3. 深度学习与知识图谱\n4. CN-DBpedia: A Never-Ending Chinese Knowledge Ex"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 lihanghang/NLP-Knowledge-Graph，自然语言处理、知识图谱、大语言模型，Agent等技术的前沿追踪、研究与应用。",
+        "tech_highlights": [
+          "JavaScript 项目, 1783 stars",
+          "标签: agent, agentic-ai, bert"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(1783 stars)和标签(agent, agentic-ai, bert)的启发式评分。",
+        "suggested_tags": [
+          "agent",
+          "agentic-ai",
+          "bert",
+          "deep-learning",
+          "ernie"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+        "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+        "summary": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
+        "stars": 1839,
+        "language": "Python",
+        "topics": [
+          "biorxiv",
+          "biosignals",
+          "electrophysiology",
+          "godot",
+          "language-models",
+          "llm",
+          "llm-agents",
+          "microelectrode-arrays",
+          "neural-signals",
+          "organoid",
+          "preprint",
+          "reinforcement-learning",
+          "reproducible-research",
+          "survival-game"
+        ],
+        "readme_excerpt": "Biosignal-Guided Reinforcement Learning for LLM Agents\nWhere does an LLM explorer go next when its policy and value network receive offline replay of organoid neural activity?\n· PDF · Watch gameplay · Game and training code · Raw data · · Cite · 中文\nPaper Language Model Exploration and Survival Behavior Under Offline Replay of Organoid Neural Signals ( A Paired Controlled Study Using Matched Seeds )\nPreprint bioRxiv · DOI: 10.64898/2026.11.26.769443 · Posted November 30, 2026 (v1, Bioengineering, CC-BY 4.0) · Local PDF\nAuthors Haoman Chen † , Qingzu He † , Fanxuan Chen † , Xinyu Chen † , Yang Liu † , Pengcheng Yan † , Jianwei Shuai\nBrainintelli Research Lab · Brainintelli, Shanghai, China · † Equal contribution · Corresponding author: research@brainintelli.com\nA language-model agent in a survival game can spend a turn walking one cell, navigating to a landmark, or gathering supplies. Those choices use different amounts of game time. We asked whether an agent receiving a replay of organoid electrical activity would reveal more terrain within the same time budget , including from a low-health start. For severely thirsty or hungry characters, we asked whether the input scheme affected"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning，Biosignal-guided reinforcement learning for LLM agents: offl",
+        "tech_highlights": [
+          "Python 项目, 1839 stars",
+          "标签: biorxiv, biosignals, electrophysiology"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(1839 stars)和标签(biorxiv, biosignals, electrophysiology)的启发式评分。",
+        "suggested_tags": [
+          "biorxiv",
+          "biosignals",
+          "electrophysiology",
+          "godot",
+          "language-models"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/Farama-Foundation/Gymnasium-Robotics",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/Sudhendra/pretrain-index",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/Farama-Foundation/Metaworld",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/lihanghang/NLP-Knowledge-Graph",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 5,
+        "passed_count": 0
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-07-23.json",
+    "knowledge/articles/2026-07-23-github-trending-farama-foundation-gymnasium-robotics.json",
+    "knowledge/articles/2026-07-23-github-trending-sudhendra-pretrain-index.json",
+    "knowledge/articles/2026-07-23-github-trending-farama-foundation-metaworld.json",
+    "knowledge/articles/2026-07-23-github-trending-lihanghang-nlp-knowledge-graph.json",
+    "knowledge/articles/2026-07-23-github-trending-brainintelli-biosignal-guided-llm-reinforcement-learning.json",
+    "knowledge/metrics/cost-2026-07-23.json"
+  ],
+  "flagged_at": "2026-12-28T17:05:14Z",
+  "iteration": 1,
+  "analyses_count": 5,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 Farama-Foundation/Gymnasium-Robotics，A collection of robotics simulation environments for reinfor",
+      "tech_highlights": [
+        "Python 项目, 1925 stars",
+        "标签: d4rl, farama-foundation, goal-conditioned-reinforcement-learning"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(1925 stars)和标签(d4rl, farama-foundation, goal-conditioned-reinforcement-learning)的启发式评分。",
+      "suggested_tags": [
+        "d4rl",
+        "farama-foundation",
+        "goal-conditioned-reinforcement-learning",
+        "gymnasium",
+        "gymnasium-environment"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 Sudhendra/pretrain-index，Markdown-first pre-training knowledge base & lite-graph: 354",
+      "tech_highlights": [
+        "TypeScript 项目, 1830 stars",
+        "标签: ai-agents, cloudflare-pages, foundation-models"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(1830 stars)和标签(ai-agents, cloudflare-pages, foundation-models)的启发式评分。",
+      "suggested_tags": [
+        "ai-agents",
+        "cloudflare-pages",
+        "foundation-models",
+        "knowledge-base",
+        "llm"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 Farama-Foundation/Metaworld，Collections of robotics environments geared towards benchmar",
+      "tech_highlights": [
+        "Python 项目, 1920 stars",
+        "标签: benchmark, farama-foundation, gymnasium"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(1920 stars)和标签(benchmark, farama-foundation, gymnasium)的启发式评分。",
+      "suggested_tags": [
+        "benchmark",
+        "farama-foundation",
+        "gymnasium",
+        "gymnasium-environment",
+        "meta-reinforcement-learning"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 lihanghang/NLP-Knowledge-Graph，自然语言处理、知识图谱、大语言模型，Agent等技术的前沿追踪、研究与应用。",
+      "tech_highlights": [
+        "JavaScript 项目, 1783 stars",
+        "标签: agent, agentic-ai, bert"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(1783 stars)和标签(agent, agentic-ai, bert)的启发式评分。",
+      "suggested_tags": [
+        "agent",
+        "agentic-ai",
+        "bert",
+        "deep-learning",
+        "ernie"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning，Biosignal-guided reinforcement learning for LLM agents: offl",
+      "tech_highlights": [
+        "Python 项目, 1839 stars",
+        "标签: biorxiv, biosignals, electrophysiology"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(1839 stars)和标签(biorxiv, biosignals, electrophysiology)的启发式评分。",
+      "suggested_tags": [
+        "biorxiv",
+        "biosignals",
+        "electrophysiology",
+        "godot",
+        "language-models"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/Farama-Foundation/Gymnasium-Robotics",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/Sudhendra/pretrain-index",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/Farama-Foundation/Metaworld",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/lihanghang/NLP-Knowledge-Graph",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 0,
+      "total_count": 5,
+      "passed_count": 0
+    }
+  },
+  "errors": []
+}

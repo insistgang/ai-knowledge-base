@@ -1,0 +1,32 @@
+{
+  "id": "github-20261007-thousandbirdsinc-chidori",
+  "title": "ThousandBirdsInc/chidori: Chidori 是 Rust 编写的 AI Agent 框架，通过记录所有副作用实现默认持久化、可重放与可恢复执行，支持",
+  "source": "github-trending",
+  "source_url": "https://github.com/ThousandBirdsInc/chidori",
+  "collected_at": "2026-10-07T00:00:00Z",
+  "summary": "Chidori 是 Rust 编写的 AI Agent 框架，通过记录所有副作用实现默认持久化、可重放与可恢复执行，支持 TypeScript/Python SDK。",
+  "analysis": {
+    "tech_highlights": [
+      "所有副作用（LLM 调用、工具调用、HTTP 请求）经运行时记录为 host call，支持磁盘检查点与字节级一致重放",
+      "重放时零 LLM 调用，可显著降低调试与测试成本",
+      "崩溃后可在新进程中从任意暂停点恢复，支持长时间等待人工审批",
+      "单一 Rust 二进制内嵌纯 Rust JavaScript 引擎，无需 Node、DSL 或原生绑定"
+    ],
+    "relevance_score": 8,
+    "reason": "针对 Agent 非确定性、高成本、长时运行三大痛点提供确定性重放与持久化执行，对构建生产级 Agent 的开发者有直接帮助；但项目较新，生态与成熟度尚待验证。",
+    "risks": []
+  },
+  "tags": [
+    "agent-framework",
+    "durable-execution",
+    "rust",
+    "replay",
+    "checkpointing",
+    "typescript"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

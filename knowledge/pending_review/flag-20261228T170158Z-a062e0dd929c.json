@@ -1,0 +1,616 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-05-15T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/ITU-AI-ML-in-5G-Challenge/DeepSense6G_TII",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "ITU-AI-ML-in-5G-Challenge/DeepSense6G_TII",
+        "url": "https://github.com/ITU-AI-ML-in-5G-Challenge/DeepSense6G_TII",
+        "summary": "The repository contains code, report and presentation for the solution of Team TII for ITU AI/ML in 5G Grand Challenge 2022: ML5G-PS-011: Multi Modal Beam Prediction: Towards Generalization",
+        "stars": 59,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "Please refer our published paper[ Multimodal transformers for wireless communications: A case study in beam prediction\n]( for details. If you use this code, please cite this paper in your reference.\nDeepSense6G TII\nThe repository contains code, report and presentation for the solution of Team TII for ITU AI/ML in 5G Grand Challenge 2022: ML5G-PS-011: Multi Modal Beam Prediction: Towards Generalization\nReport and Presentation\nFull Report: ReportTII TransMMDL BeamPred.pdf\nPresentation: PresentationTII TransMMDL BeamPred.pdf\nProblem Statement\nThe objective of the challenge is to design a machine learning solution that takes a sequence of 5 samples camera, LiDAR, radar sensor data and 2 samples user GPS data, to predict the optimal beam index.\n<img\nsrc=\"/Materials/prob state-copy-4.png\"\nalt=\"The beautiful MDN logo.\">\nFigure 1: Schematic representation of the input data sequence utilized in this challenge tasks\nSolution\nWe develop a transformer-based multi-modal deep learning framework for sensing assisted beam prediction. We first preprocess sensor data by enhancing and segmenting images, filtering point-clouds, transforming radar signal and user's GPS location. We then employ ResNet C"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 ITU-AI-ML-in-5G-Challenge/DeepSense6G_TII，The repository contains code, report and presentation for th",
+        "tech_highlights": [
+          "Python 项目, 59 stars"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(59 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/kubernetes-sigs/agent-sandbox",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "kubernetes-sigs/agent-sandbox",
+        "url": "https://github.com/kubernetes-sigs/agent-sandbox",
+        "summary": "agent-sandbox enables easy management of isolated, stateful, singleton workloads, ideal for use cases like AI agent runtimes  and reinforcement learning (RL).",
+        "stars": 5028,
+        "language": "Go",
+        "topics": [
+          "agent",
+          "ai",
+          "kubernetes",
+          "rl",
+          "sandbox"
+        ],
+        "readme_excerpt": "Agent Sandbox\nWebsite · Docs · DeepWiki · Getting Started · Examples · Roadmap\nagent-sandbox enables easy management of isolated, stateful, singleton workloads, ideal for use cases like AI agent runtimes and reinforcement learning.\nThis project is developing a Sandbox Custom Resource Definition (CRD) and controller for Kubernetes, under the umbrella of SIG Apps. The goal is to provide a declarative, standardized API for managing workloads that require the characteristics of a long-running, stateful, singleton container with a stable identity, much like a lightweight, single-container VM experience built on Kubernetes primitives.\n[!NOTE]\nScope: Agent Sandbox is a sandbox orchestrator . It delegates low-level container isolation to secure \"Sandbox Runtimes\" (like gVisor or Kata Containers) by managing Pods configured to use these runtimes (via RuntimeClass ).\nOverview\nCore: Sandbox\nThe Sandbox CRD is the core of agent-sandbox. It provides a declarative API for managing a single, stateful pod with a stable identity and persistent storage. This is useful for workloads that don't fit well into the stateless, replicated model of Deployments or the numbered, stable model of StatefulSets."
+      },
+      "analysis": {
+        "summary": "GitHub 项目 kubernetes-sigs/agent-sandbox，agent-sandbox enables easy management of isolated, stateful,",
+        "tech_highlights": [
+          "Go 项目, 5028 stars",
+          "标签: agent, ai, kubernetes"
+        ],
+        "relevance_score": 7,
+        "reason": "基于热度(5028 stars)和标签(agent, ai, kubernetes)的启发式评分。",
+        "suggested_tags": [
+          "agent",
+          "ai",
+          "kubernetes",
+          "rl",
+          "sandbox"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/waiterve/wai-play",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "waiterve/wai-play",
+        "url": "https://github.com/waiterve/wai-play",
+        "summary": "WAI Play - AI web game testing and quality evaluation platform",
+        "stars": 261,
+        "language": "Python",
+        "topics": [
+          "ai",
+          "ai-agents",
+          "game",
+          "game-testing",
+          "python"
+        ],
+        "readme_excerpt": "WAI Play\n把网页游戏地址交给 AI，让它像玩家一样试玩、发现问题，并给出可复现的证据和修改建议。\nWAI Play 是面向 vibe coding 网页游戏创作者 的自动试玩与质量诊断 Agent。它会在真实浏览器中操作游戏，理解游戏目标和流程，记录状态、截图与录像，最后生成结构化评分、问题卡片和通俗易懂的优化建议。\n你不需要先写复杂的自动化脚本：选择游戏类型、填写游戏 URL，就可以开始基础测试；如果同时上传 ZIP 源码包，WAI Play 还能结合源码理解通关条件、关键节点和玩法规则，让路线规划更准确。\n🎯 为什么做 WAI Play\n用 AI 快速做出网页游戏并不难，难的是回答下面这些问题：\n游戏能不能从开始完整玩到通关？\n核心玩法、操作反馈和界面是否合理？\n如何快速测试游戏获得关键节点的问题？\n上述问题又应该如何进行确认？\n发现问题以后，应该具体修改什么，又该如何后续验证？\nWAI Play 把这些工作串成一条完整流程： 提交游戏 → Agent 自动试玩 → 验证关键流程 → 整理问题证据 → 输出评分与优化建议 。\n✨ 你可以得到什么\n真实浏览器试玩 ：通过键盘、鼠标和游戏接口操作正在运行的网页游戏。\n游戏流程理解 ：结合游戏类型、运行状态和可选源码，识别目标、前置条件、关键节点与通关路线。\n失败后的重新规划 ：首次路线无法完成时，根据真实结果倒推条件并调整后续尝试。\n五维质量评分 ：从核心流程、核心玩法、UI 与视觉、操作反馈、技术稳定性评价游戏本身。\n可复现的问题卡片 ：同一问题只展示一次，并绑定一次最佳尝试中的状态变化、截图或不超过 20 秒的录像片段。\n具体优化建议 ：根据问题类型说明“哪里有问题、建议怎么改、改完如何验证”。\n测试可信度诊断 ：API 接入、证据完整度和 Agent 操作可靠性单独展示，不混入游戏质量得分。\n🧭 WAI Play 如何工作\n1. 选择游戏类型 ：从五类网页游戏中选择最接近的一类。\n2. 提供游戏 ：填写可访问的游戏 URL；可选上传与当前版本一致的 ZIP 源码包。\n3. 检查是否可测 ：验证页面、游戏状态、动作和重新开始等能力是否真正可用。\n4. 建立游戏模型 ：识别玩法目标、成功与失败条件、场景关系和关键节点。\n5. 真实试玩与调整 ：先按规划操作；失败后根据实际状态重新规划，而不是盲目重复动作。\n6. 生成评测报告 ：汇总评分、真实游戏问题、最佳证据和可执行的优化建议。\n只提供 URL 时仍可进行浏览器黑盒测试；同时提供 ZIP 源码包时，流程理解和通关规划通常会更准确。源码包只用于本次临时分析，WAI Play 不会直接修改用户的原项目。\n🖥️ 页面预览\n测试前\n选择游戏类型、填写游戏 URL，并按需上传 ZIP 源码包。右侧的小 WAI 会提示当前准备状态。\n测试中\n页面会同步展示测试"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 waiterve/wai-play，WAI Play - AI web game testing and quality evaluation platfo",
+        "tech_highlights": [
+          "Python 项目, 261 stars",
+          "标签: ai, ai-agents, game"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(261 stars)和标签(ai, ai-agents, game)的启发式评分。",
+        "suggested_tags": [
+          "ai",
+          "ai-agents",
+          "game",
+          "game-testing",
+          "python"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/giancarloerra/SocratiCode",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "giancarloerra/SocratiCode",
+        "url": "https://github.com/giancarloerra/SocratiCode",
+        "summary": "Enterprise-grade (40m+ LOC) codebase intelligence, zero-setup, local & private Plugin/Skill/Extension or MCP: hybrid semantic search, polyglot dependency graphs, symbol-level impact analysis & call-flow, interactive HTML viewer, cross-project & branch-aware search, DB/API/infra knowledge. 61% less tokens, 84% fewer calls, 37x faster. Cloud in beta.",
+        "stars": 3403,
+        "language": "TypeScript",
+        "topics": [
+          "ai",
+          "ai-assistant",
+          "ast",
+          "claude",
+          "claude-code",
+          "code-graph",
+          "codebase-intelligence",
+          "context-engine",
+          "docker",
+          "embeddings",
+          "gemini",
+          "gemini-cli-extension",
+          "mcp",
+          "openai",
+          "qdrant",
+          "semantic",
+          "semantic-search",
+          "vector-database",
+          "vector-embeddings",
+          "vector-search"
+        ],
+        "readme_excerpt": "SocratiCode\n\"There is only one good, knowledge, and one evil, ignorance.\" — Socrates\nYour AI reads code. SocratiCode understands it.\nThe open-source codebase context engine: give any AI instant automated knowledge of your entire codebase (and infrastructure) — at scale, zero configuration, fully private, completely free.\nKindly sponsored by\n🛡️ Need MCP governance together with codebase context? See our sibling project JanuScope — the local-first MCP policy proxy: tool blocking, SQL-mutation gate, PII redaction, audit, rate-limit.\nIf SocratiCode has been useful to you, please ⭐ star this repo — it helps others discover it — and share it with your dev team and fellow developers!\n💬 Questions or just want to chat? Join us on Discord.\n☁️ SocratiCode Cloud (private beta) — Hosted, shared team index built on the same engine as the open-source version, plus SSO, audit logs, branch-aware indexing, and VPC / air-gapped deployment options. The open-source core remains free forever. Request early access →\nOne thing, done well: deep codebase intelligence with zero setup, no bloat, and full automation. SocratiCode gives AI assistants deep semantic understanding of your codebase: hybrid search, c"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 giancarloerra/SocratiCode，Enterprise-grade (40m+ LOC) codebase intelligence, zero-setu",
+        "tech_highlights": [
+          "TypeScript 项目, 3403 stars",
+          "标签: ai, ai-assistant, ast"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(3403 stars)和标签(ai, ai-assistant, ast)的启发式评分。",
+        "suggested_tags": [
+          "ai",
+          "ai-assistant",
+          "ast",
+          "claude",
+          "claude-code"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/LantaoYu/MARL-Papers",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "LantaoYu/MARL-Papers",
+        "url": "https://github.com/LantaoYu/MARL-Papers",
+        "summary": "Paper list of multi-agent reinforcement learning (MARL)",
+        "stars": 4896,
+        "language": "unknown",
+        "topics": [
+          "multi-agent-learning",
+          "multiagent-reinforcement-learning"
+        ],
+        "readme_excerpt": "Paper Collection of Multi-Agent Reinforcement Learning (MARL)\nMulti-Agent Reinforcement Learning is a very interesting research area, which has strong connections with single-agent RL, multi-agent systems, game theory, evolutionary computation and optimization theory, and its application in Large Language Models (LLMs) and Robotics.\nThis is a collection of research and review papers of multi-agent reinforcement learning (MARL). The Papers are sorted by time. Any suggestions and pull requests are welcome.\nThe sharing principle of these references here is for research. If any authors do not want their paper to be listed here, please feel free to contact us.\nOverview\nTutorial\nReview Papers\nResearch Papers\nFramework\nJoint action learning\nCooperation and competition\nCoordination\nSecurity\nSelf-Play\nLearning To Communicate\nTransfer Learning\nImitation and Inverse Reinforcement Learning\nMeta Learning\nApplication\nNetworked MARL (Decentralized Training Decentralized Execution)\nMARL in LLMs (MARL in Large Language Models)\nMARL in Robotics (MARL in Robotics)\nTutorial and Books\nMulti-Agent Reinforcement Learning: Foundations and Modern Approaches by Stefano V. Albrecht, Filippos Christianos, Luk"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 LantaoYu/MARL-Papers，Paper list of multi-agent reinforcement learning (MARL)",
+        "tech_highlights": [
+          "unknown 项目, 4896 stars",
+          "标签: multi-agent-learning, multiagent-reinforcement-learning"
+        ],
+        "relevance_score": 6,
+        "reason": "基于热度(4896 stars)和标签(multi-agent-learning, multiagent-reinforcement-learning)的启发式评分。",
+        "suggested_tags": [
+          "multi-agent-learning",
+          "multiagent-reinforcement-learning"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/ITU-AI-ML-in-5G-Challenge/DeepSense6G_TII",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/kubernetes-sigs/agent-sandbox",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/waiterve/wai-play",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/giancarloerra/SocratiCode",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/LantaoYu/MARL-Papers",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 5,
+        "passed_count": 0
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-05-15.json",
+    "knowledge/articles/2026-05-15-github-trending-itu-ai-ml-in-5g-challenge-deepsense6g-tii.json",
+    "knowledge/articles/2026-05-15-github-trending-kubernetes-sigs-agent-sandbox.json",
+    "knowledge/articles/2026-05-15-github-trending-waiterve-wai-play.json",
+    "knowledge/articles/2026-05-15-github-trending-giancarloerra-socraticode.json",
+    "knowledge/articles/2026-05-15-github-trending-lantaoyu-marl-papers.json",
+    "knowledge/metrics/cost-2026-05-15.json"
+  ],
+  "flagged_at": "2026-12-28T17:01:58Z",
+  "iteration": 1,
+  "analyses_count": 5,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 ITU-AI-ML-in-5G-Challenge/DeepSense6G_TII，The repository contains code, report and presentation for th",
+      "tech_highlights": [
+        "Python 项目, 59 stars"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(59 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 kubernetes-sigs/agent-sandbox，agent-sandbox enables easy management of isolated, stateful,",
+      "tech_highlights": [
+        "Go 项目, 5028 stars",
+        "标签: agent, ai, kubernetes"
+      ],
+      "relevance_score": 7,
+      "reason": "基于热度(5028 stars)和标签(agent, ai, kubernetes)的启发式评分。",
+      "suggested_tags": [
+        "agent",
+        "ai",
+        "kubernetes",
+        "rl",
+        "sandbox"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 waiterve/wai-play，WAI Play - AI web game testing and quality evaluation platfo",
+      "tech_highlights": [
+        "Python 项目, 261 stars",
+        "标签: ai, ai-agents, game"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(261 stars)和标签(ai, ai-agents, game)的启发式评分。",
+      "suggested_tags": [
+        "ai",
+        "ai-agents",
+        "game",
+        "game-testing",
+        "python"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 giancarloerra/SocratiCode，Enterprise-grade (40m+ LOC) codebase intelligence, zero-setu",
+      "tech_highlights": [
+        "TypeScript 项目, 3403 stars",
+        "标签: ai, ai-assistant, ast"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(3403 stars)和标签(ai, ai-assistant, ast)的启发式评分。",
+      "suggested_tags": [
+        "ai",
+        "ai-assistant",
+        "ast",
+        "claude",
+        "claude-code"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 LantaoYu/MARL-Papers，Paper list of multi-agent reinforcement learning (MARL)",
+      "tech_highlights": [
+        "unknown 项目, 4896 stars",
+        "标签: multi-agent-learning, multiagent-reinforcement-learning"
+      ],
+      "relevance_score": 6,
+      "reason": "基于热度(4896 stars)和标签(multi-agent-learning, multiagent-reinforcement-learning)的启发式评分。",
+      "suggested_tags": [
+        "multi-agent-learning",
+        "multiagent-reinforcement-learning"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/ITU-AI-ML-in-5G-Challenge/DeepSense6G_TII",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/kubernetes-sigs/agent-sandbox",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/waiterve/wai-play",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/giancarloerra/SocratiCode",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/LantaoYu/MARL-Papers",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 0,
+      "total_count": 5,
+      "passed_count": 0
+    }
+  },
+  "errors": []
+}

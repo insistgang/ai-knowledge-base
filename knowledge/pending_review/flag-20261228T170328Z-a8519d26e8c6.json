@@ -1,0 +1,589 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-06-12T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/microsoft/DeepGNN",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "microsoft/DeepGNN",
+        "url": "https://github.com/microsoft/DeepGNN",
+        "summary": "DeepGNN is a framework for training machine learning models on large scale graph data.",
+        "stars": 145,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "DeepGNN Overview\nDeepGNN is a framework for training machine learning models on large scale graph data. DeepGNN contains all the necessary features including:\nDistributed GNN training and inferencing on both CPU and GPU.\nCustom graph neural network design.\nOnline Sampling: Graph Engine (GE) will load all graph data, each training worker will call GE to get node/edge/neighbor features and labels.\nAutomatic graph partitioning.\nHighly performant and scalable.\nProject is in alpha version, there might be breaking changes in the future and they will be documented in the changelog.\nUsage\nInstall pip package:\nIf you want to build package from source, see instructions in CONTRIBUTING.md .\nTrain and evaluate a graphsage model with pytorch on cora dataset:\nMigrating Scripts\nWe provide a python module to help you upgrade your scripts to new deepgnn versions.\nSee CHANGELOG.md for full change details."
+      },
+      "analysis": {
+        "summary": "GitHub 项目 microsoft/DeepGNN，DeepGNN is a framework for training machine learning models ",
+        "tech_highlights": [
+          "Python 项目, 145 stars"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(145 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/meta-pytorch/torcheval",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "meta-pytorch/torcheval",
+        "url": "https://github.com/meta-pytorch/torcheval",
+        "summary": "A library that contains a rich collection of performant PyTorch model metrics, a simple interface to create new metrics, a toolkit to facilitate metric computation in distributed training and tools for PyTorch model evaluations.",
+        "stars": 248,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "TorchEval\nThis library is currently in Alpha and currently does not have a stable release. The API may change and may not be backward compatible. If you have suggestions for improvements, please open a GitHub issue. We'd love to hear your feedback.\nA library that contains a rich collection of performant PyTorch model metrics, a simple interface to create new metrics, a toolkit to facilitate metric computation in distributed training and tools for PyTorch model evaluations.\nInstalling TorchEval\nRequires Python >= 3.8 and PyTorch >= 1.11\nFrom pip:\nFor nighly build version\nFrom source:\nQuick Start\nTake a look at the quickstart notebook, or fork it on Colab.\nThere are more examples in the examples directory:\nDocumentation\nDocumentation can be found at at pytorch.org/torcheval\nUsing TorchEval\nTorchEval can be run on CPU, GPU, and in a multi-process or multi-GPU setting. Metrics are provided in two interfaces, functional and class based. The functional interfaces can be found in torcheval.metrics.functional and are useful when your program runs in a single process setting. To use multi-process or multi-gpu configurations, the class-based interfaces, found in torcheval.metrics provide a m"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 meta-pytorch/torcheval，A library that contains a rich collection of performant PyTo",
+        "tech_highlights": [
+          "Python 项目, 248 stars"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(248 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "source": "github",
+      "source_index": 2,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/the-database/traiNNer-redux",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "the-database/traiNNer-redux",
+        "url": "https://github.com/the-database/traiNNer-redux",
+        "summary": "Deep learning training framework for image super resolution and restoration.",
+        "stars": 144,
+        "language": "Python",
+        "topics": [
+          "deep-learning",
+          "image-restoration",
+          "machine-learning",
+          "neural-network",
+          "python",
+          "pytorch",
+          "super-resolution",
+          "upscale"
+        ],
+        "readme_excerpt": "traiNNer-redux\nOverview\ntraiNNer-redux is a deep learning training framework for image super resolution and restoration which allows you to train PyTorch models for upscaling and restoring images and videos. NVIDIA graphics card is recommended, but AMD works on Linux machines with ROCm.\nUsage Instructions\nPlease see the getting started page for instructions on how to use traiNNer-redux.\nContributing\nPlease see the contributing page for more info on how to contribute.\nResources\nOpenModelDB: Repository of AI upscaling models, which can be used as pretrain models to train new models. Models trained with this repo can be submitted to OMDB.\nchaiNNer: General purpose tool for AI upscaling and image processing, models trained with this repo can be run on chaiNNer. chaiNNer can also assist with dataset preparation.\nWTP Dataset Destroyer: Tool to degrade high quality images, which can be used to prepare the low quality images for the training dataset.\nVideo Destroyer: A tool designed to create datasets from a single high quality input video for AI training purposes.\nhelpful-scripts: Collection of scripts written to improve experience training AI models.\nDataset Preprocessing: A small collec"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 the-database/traiNNer-redux，Deep learning training framework for image super resolution ",
+        "tech_highlights": [
+          "Python 项目, 144 stars",
+          "标签: deep-learning, image-restoration, machine-learning"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(144 stars)和标签(deep-learning, image-restoration, machine-learning)的启发式评分。",
+        "suggested_tags": [
+          "deep-learning",
+          "image-restoration",
+          "machine-learning",
+          "neural-network",
+          "python"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/hkust-nlp/KernelGYM",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "hkust-nlp/KernelGYM",
+        "url": "https://github.com/hkust-nlp/KernelGYM",
+        "summary": "[KernelGYM & Dr. Kernel] A distributed GPU environment and a collection of RL training methods to support RL for Kernel Generations [ICML 2026]",
+        "stars": 225,
+        "language": "Python",
+        "topics": [],
+        "readme_excerpt": "KernelGYM: A Gym for Kernel Generations\nKernelGYM is a GPU-distributed environment designed for evaluating and training AI models on GPU kernel generation tasks. This repository also includes our validated RL training methods from our paper:\nDr.Kernel: Reinforcement Learning Done Right for Triton Kernel Generations\nSee drkernel/ for training implementation details and recipe.\nWhat Can You Do with KernelGYM?\nLong-Horizon RL Training - Train kernel generation models with multi-turn rollouts, reward hacking detection, and detailed profiling metrics\nAgentic Trajectory Collection - Collect high-quality training data from agent interactions with the kernel evaluation environment\nLarge-Scale Kernel Optimization - Deploy your own agents to optimize kernel implementations across thousands of tasks in parallel\nParallel Kernel Evaluation - Evaluate kernel correctness and performance across distributed GPU clusters with automatic error recovery\nExtend to New GPU Tasks - Build on our abstractions to support custom GPU workloads beyond kernel generation (physics simulation, rendering, etc.)\nTable of Contents\nOverview\nKey Challenges & Highlights\nArchitecture\nInstallation\nQuick Start\nFastest Path"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 hkust-nlp/KernelGYM，[KernelGYM & Dr. Kernel] A distributed GPU environment and a",
+        "tech_highlights": [
+          "Python 项目, 225 stars"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(225 stars)和标签()的启发式评分。",
+        "suggested_tags": [
+          "open-source"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": null,
+      "verified": false,
+      "passed": false,
+      "eligible": true,
+      "source_url": "https://github.com/brain4j-org/brain4j",
+      "scores": {
+        "summary_quality": null,
+        "technical_depth": null,
+        "relevance": null,
+        "originality": null,
+        "formatting": null
+      },
+      "issues": [],
+      "issue": "LLM review failed: HTTPStatusError",
+      "overall_comment": "",
+      "raw": {
+        "name": "brain4j-org/brain4j",
+        "url": "https://github.com/brain4j-org/brain4j",
+        "summary": "Open-source deep learning framework for Java. Designed with speed and lightweight in mind.",
+        "stars": 126,
+        "language": "Java",
+        "topics": [
+          "ai",
+          "artificial-intelligence",
+          "cpu",
+          "deep-learning",
+          "deeplearning",
+          "feedforward-neural-network",
+          "gpu",
+          "java",
+          "linear-algebra",
+          "machine-learning",
+          "neural-network",
+          "numerical-analysis",
+          "transformer"
+        ],
+        "readme_excerpt": "Brain4J\nBrain4J is a lightweight, performant & open-source deep learning framework for Java.\nBrain4J 3.0 requires Java 22 or newer.\nDesigned with portability and speed in mind, it's optimized for high performance, and it's ideal for those looking forward\nto implement efficient and portable machine learning solutions in pure Java.\nInstall\nBrain4J is available on the official repository.\nSee the installation guide for more information.\nRun the examples\nRun these commands from the repository root with JDK 22 installed. Both examples use the CPU by default.\nThey contact Hugging Face for metadata and cache downloads under /.cache/brain4j .\nTrain a digit classifier\nTestMNIST\ntrains a dense network for five epochs on 56,000 MNIST images. It reports accuracy and cross-entropy\non the remaining 14,000 images. This example uses a custom 80/20 split.\nComplete text with GPT-2\nInteractiveGPT2\nloads GPT-2 base (about 550 MB).\nAt the >>> prompt, try Once upon a time in a small village . Each line starts an independent\ncompletion of up to 64 new tokens within the 1,024-token context window. Type /exit to quit.\nTo run either example on the first available GPU, install the Slang compiler ( slangc ) a"
+      },
+      "analysis": {
+        "summary": "GitHub 项目 brain4j-org/brain4j，Open-source deep learning framework for Java. Designed with ",
+        "tech_highlights": [
+          "Java 项目, 126 stars",
+          "标签: ai, artificial-intelligence, cpu"
+        ],
+        "relevance_score": 5,
+        "reason": "基于热度(126 stars)和标签(ai, artificial-intelligence, cpu)的启发式评分。",
+        "suggested_tags": [
+          "ai",
+          "artificial-intelligence",
+          "cpu",
+          "deep-learning",
+          "deeplearning"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/microsoft/DeepGNN",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/meta-pytorch/torcheval",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/the-database/traiNNer-redux",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/hkust-nlp/KernelGYM",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": null,
+          "verified": false,
+          "passed": false,
+          "eligible": true,
+          "source_url": "https://github.com/brain4j-org/brain4j",
+          "scores": {
+            "summary_quality": null,
+            "technical_depth": null,
+            "relevance": null,
+            "originality": null,
+            "formatting": null
+          },
+          "issues": [],
+          "issue": "LLM review failed: HTTPStatusError",
+          "overall_comment": ""
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 0,
+        "total_count": 5,
+        "passed_count": 0
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-06-12.json",
+    "knowledge/articles/2026-06-12-github-trending-microsoft-deepgnn.json",
+    "knowledge/articles/2026-06-12-github-trending-meta-pytorch-torcheval.json",
+    "knowledge/articles/2026-06-12-github-trending-the-database-trainner-redux.json",
+    "knowledge/articles/2026-06-12-github-trending-hkust-nlp-kernelgym.json",
+    "knowledge/articles/2026-06-12-github-trending-brain4j-org-brain4j.json",
+    "knowledge/metrics/cost-2026-06-12.json"
+  ],
+  "flagged_at": "2026-12-28T17:03:28Z",
+  "iteration": 1,
+  "analyses_count": 5,
+  "analyses": [
+    {
+      "summary": "GitHub 项目 microsoft/DeepGNN，DeepGNN is a framework for training machine learning models ",
+      "tech_highlights": [
+        "Python 项目, 145 stars"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(145 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 meta-pytorch/torcheval，A library that contains a rich collection of performant PyTo",
+      "tech_highlights": [
+        "Python 项目, 248 stars"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(248 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 the-database/traiNNer-redux，Deep learning training framework for image super resolution ",
+      "tech_highlights": [
+        "Python 项目, 144 stars",
+        "标签: deep-learning, image-restoration, machine-learning"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(144 stars)和标签(deep-learning, image-restoration, machine-learning)的启发式评分。",
+      "suggested_tags": [
+        "deep-learning",
+        "image-restoration",
+        "machine-learning",
+        "neural-network",
+        "python"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 hkust-nlp/KernelGYM，[KernelGYM & Dr. Kernel] A distributed GPU environment and a",
+      "tech_highlights": [
+        "Python 项目, 225 stars"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(225 stars)和标签()的启发式评分。",
+      "suggested_tags": [
+        "open-source"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "GitHub 项目 brain4j-org/brain4j，Open-source deep learning framework for Java. Designed with ",
+      "tech_highlights": [
+        "Java 项目, 126 stars",
+        "标签: ai, artificial-intelligence, cpu"
+      ],
+      "relevance_score": 5,
+      "reason": "基于热度(126 stars)和标签(ai, artificial-intelligence, cpu)的启发式评分。",
+      "suggested_tags": [
+        "ai",
+        "artificial-intelligence",
+        "cpu",
+        "deep-learning",
+        "deeplearning"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/microsoft/DeepGNN",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/meta-pytorch/torcheval",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/the-database/traiNNer-redux",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/hkust-nlp/KernelGYM",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": null,
+        "verified": false,
+        "passed": false,
+        "eligible": true,
+        "source_url": "https://github.com/brain4j-org/brain4j",
+        "scores": {
+          "summary_quality": null,
+          "technical_depth": null,
+          "relevance": null,
+          "originality": null,
+          "formatting": null
+        },
+        "issues": [],
+        "issue": "LLM review failed: HTTPStatusError",
+        "overall_comment": ""
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 0,
+      "total_count": 5,
+      "passed_count": 0
+    }
+  },
+  "errors": []
+}

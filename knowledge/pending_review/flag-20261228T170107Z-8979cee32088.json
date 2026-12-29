@@ -1,0 +1,489 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-05-02T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": 6.25,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/mylxsw/aidea",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 5,
+        "relevance": 6,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "可明确标注 V3 尚未发布、当前可用为 V2，避免读者误判成熟度"
+        },
+        {
+          "field": "technical_depth",
+          "note": "V3 的规划、工作区隔离、MCP 等仅为 README 声明，无实现细节支撑"
+        }
+      ],
+      "overall_comment": "摘要准确区分了 V2 已发布与 V3 开发中状态，但技术细节多为规划性描述，缺乏架构与性能证据。",
+      "raw": {
+        "name": "mylxsw/aidea",
+        "url": "https://github.com/mylxsw/aidea",
+        "summary": "An APP that integrates mainstream large language models and image generation models, built with Flutter, with fully open-source code.",
+        "stars": 6927,
+        "language": "Dart",
+        "topics": [
+          "ai",
+          "chatbot",
+          "flutter",
+          "gpt",
+          "gpt-4",
+          "stable-diffusion",
+          "tongyiqianwen",
+          "wenxinyiyan"
+        ],
+        "readme_excerpt": "AIdea\nEnglish 简体中文\nAIdea V3 is an open-source Personal AI Agent designed with Apple's Liquid Glass aesthetic across macOS, Windows, iOS, and iPadOS. It is evolving from a multi-model chat client into an autonomous agent that plans tasks, operates inside local workspaces under your approval, and delivers structured artifacts.\nStatus Notice : V3 is currently in active development on main and has not been released yet. For daily use or self-hosting today, use the stable V2 ( v2.x ) release:\nOfficial Website & V2.0 Downloads · Web App (V2.0) · V2 Source, Build & Screenshots ( v2.x )\nV3 vs V2 at a Glance\nDimension AIdea V3 ( main · In Development) AIdea V2 ( v2.x · Released)\nPositioning Personal AI Agent — autonomous task execution & workspace collaboration Multi-model AI Client — streamlined chat across model providers\nCore Experience Multi-step planning, approval cards, workspace isolation, structured artifacts (reports, charts, code), Tools / Skills / MCP Unified multi-model chat, deep thinking display, web search, prompt presets\nDesign Language Cross-platform Liquid Glass (adaptive light/dark translucency & unified Lucide icons) Classic clean desktop & mobile chat interface\nAvailabi"
+      },
+      "analysis": {
+        "summary": "AIdea 是 Flutter 开发的开源多模型 AI 客户端，集成主流大语言模型与图像生成模型；V3 正转向个人 AI Agent，尚未发布。",
+        "tech_highlights": [
+          "Flutter 跨平台，覆盖 macOS、Windows、iOS、iPadOS",
+          "统一接入多家大语言模型与图像生成模型",
+          "V3 规划多步任务规划、工作区隔离、审批卡片与结构化产物",
+          "V3 提及 Tools/Skills/MCP 与 Liquid Glass 设计语言"
+        ],
+        "relevance_score": 6,
+        "reason": "项目定位清晰，多模型聚合与跨平台客户端有实用价值；但 V3 仍处开发中未发布，当前可用的是 V2，且 README 未提供性能或架构细节，短期直接价值有限。",
+        "suggested_tags": [
+          "flutter",
+          "ai-agent",
+          "llm-client",
+          "cross-platform",
+          "image-generation"
+        ],
+        "audience": [
+          "developer",
+          "product-manager"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": 6.7,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/QuantumNous/new-api",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 7,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "README 摘录未提供路由策略、性能或部署架构细节，深度有限"
+        }
+      ],
+      "overall_comment": "摘要准确概括自托管网关的多上游兼容与路由/鉴权/成本能力，属运维类工具，架构与性能细节不足。",
+      "raw": {
+        "name": "QuantumNous/new-api",
+        "url": "https://github.com/QuantumNous/new-api",
+        "summary": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
+        "stars": 54332,
+        "language": "Go",
+        "topics": [
+          "ai-gateway",
+          "api-management",
+          "claude",
+          "deepseek",
+          "gemini",
+          "llm-gateway",
+          "model-routing",
+          "newapi",
+          "openai",
+          "rerank",
+          "self-hosted"
+        ],
+        "readme_excerpt": "New API\nAn AI gateway for models, applications, and agents\n简体中文\n繁體中文\nEnglish\nFrançais\n日本語\n<a href=\"\n<a href=\"\n<a href=\"\nScreenshots •\nCapabilities •\nQuick start •\nDeployment •\nDevelopment •\nDocumentation\n📝 Project Description\nNew API is a self-hosted AI gateway for applications, agents, and teams. Connect upstream model services, expose a consistent API to your clients, and manage routing, access, usage, and costs in one place.\nUse it to share authorized model access across a team, switch providers without configuring every client again, or operate a private multi-model service with a web console. Upstreams include OpenAI, Anthropic, Google Gemini, Azure OpenAI, AWS Bedrock, Vertex AI, DeepSeek, Qwen, and other compatible services.\n[!IMPORTANT]\n- This project is intended solely for lawful and authorized AI API gateway, organization-level authentication, multi-model management, usage analytics, cost accounting, and private deployment scenarios.\n- Users must lawfully obtain upstream API keys, accounts, model services, and interface permissions, and must comply with upstream terms of service and applicable laws and regulations.\n- Users should ensure their use complies with upstream te"
+      },
+      "analysis": {
+        "summary": "Go 编写的自托管 AI 网关，统一 OpenAI/Claude/Gemini 等上游模型接口，支持路由、鉴权、用量统计与成本核算。",
+        "tech_highlights": [
+          "多上游统一 API 兼容层（OpenAI、Anthropic、Gemini、Bedrock、Vertex 等）",
+          "模型路由与访问控制、用量追踪、成本核算一体化",
+          "Go 实现，支持私有化部署与 Web 控制台"
+        ],
+        "relevance_score": 7,
+        "reason": "对需要统一管理多模型供应商、做团队级鉴权与成本统计的开发者有直接帮助；但属于网关/运维类工具，非算法或框架级突破，且 README 摘录未提供性能与架构细节，实际成熟度需进一步核实。",
+        "suggested_tags": [
+          "ai-gateway",
+          "llm",
+          "go",
+          "self-hosted",
+          "api-management"
+        ],
+        "audience": [
+          "developer",
+          "devops"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.65,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/OthersideAI/self-operating-computer",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及项目为早期 computer-use 实现之一这一特色，可补充以增强区分度"
+            }
+          ],
+          "overall_comment": "准确概括了开源 computer-use 框架的定位与模型兼容性，技术细节有 README 支撑（截图循环、坐标点击、网格叠加），但生产可用性未证实。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 6.25,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/mylxsw/aidea",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 5,
+            "relevance": 6,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "可明确标注 V3 尚未发布、当前可用为 V2，避免读者误判成熟度"
+            },
+            {
+              "field": "technical_depth",
+              "note": "V3 的规划、工作区隔离、MCP 等仅为 README 声明，无实现细节支撑"
+            }
+          ],
+          "overall_comment": "摘要准确区分了 V2 已发布与 V3 开发中状态，但技术细节多为规划性描述，缺乏架构与性能证据。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 7.7,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/sqliteai/warp",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 8,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "可注明吞吐数据来自 README 自述，未经独立验证"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 为空，缺少标签，影响检索与分类"
+            }
+          ],
+          "overall_comment": "摘要准确描述流式权重加载与无依赖 C 引擎，技术细节具体（主干常驻、专家缓存、吞吐数据），但性能数据为自述未验证。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 6.7,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/QuantumNous/new-api",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "README 摘录未提供路由策略、性能或部署架构细节，深度有限"
+            }
+          ],
+          "overall_comment": "摘要准确概括自托管网关的多上游兼容与路由/鉴权/成本能力，属运维类工具，架构与性能细节不足。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.8,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/netease-youdao/LobsterAI",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "DeepSeek Harness 的架构与多智能体实现细节在证据中缺失，无法评估"
+            }
+          ],
+          "overall_comment": "摘要覆盖本地优先、Office 编辑、MCP、多端 IM 控制等核心能力，与当前 Agent 热点高度相关，但核心依赖 DeepSeek Harness 的细节未展开。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 5,
+        "total_count": 5,
+        "passed_count": 3
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-05-02.json",
+    "knowledge/articles/2026-05-02-github-trending-othersideai-self-operating-computer.json",
+    "knowledge/articles/2026-05-02-github-trending-sqliteai-warp.json",
+    "knowledge/articles/2026-05-02-github-trending-netease-youdao-lobsterai.json",
+    "knowledge/metrics/cost-2026-05-02.json"
+  ],
+  "flagged_at": "2026-12-28T17:01:07Z",
+  "iteration": 1,
+  "analyses_count": 2,
+  "analyses": [
+    {
+      "summary": "AIdea 是 Flutter 开发的开源多模型 AI 客户端，集成主流大语言模型与图像生成模型；V3 正转向个人 AI Agent，尚未发布。",
+      "tech_highlights": [
+        "Flutter 跨平台，覆盖 macOS、Windows、iOS、iPadOS",
+        "统一接入多家大语言模型与图像生成模型",
+        "V3 规划多步任务规划、工作区隔离、审批卡片与结构化产物",
+        "V3 提及 Tools/Skills/MCP 与 Liquid Glass 设计语言"
+      ],
+      "relevance_score": 6,
+      "reason": "项目定位清晰，多模型聚合与跨平台客户端有实用价值；但 V3 仍处开发中未发布，当前可用的是 V2，且 README 未提供性能或架构细节，短期直接价值有限。",
+      "suggested_tags": [
+        "flutter",
+        "ai-agent",
+        "llm-client",
+        "cross-platform",
+        "image-generation"
+      ],
+      "audience": [
+        "developer",
+        "product-manager"
+      ]
+    },
+    {
+      "summary": "Go 编写的自托管 AI 网关，统一 OpenAI/Claude/Gemini 等上游模型接口，支持路由、鉴权、用量统计与成本核算。",
+      "tech_highlights": [
+        "多上游统一 API 兼容层（OpenAI、Anthropic、Gemini、Bedrock、Vertex 等）",
+        "模型路由与访问控制、用量追踪、成本核算一体化",
+        "Go 实现，支持私有化部署与 Web 控制台"
+      ],
+      "relevance_score": 7,
+      "reason": "对需要统一管理多模型供应商、做团队级鉴权与成本统计的开发者有直接帮助；但属于网关/运维类工具，非算法或框架级突破，且 README 摘录未提供性能与架构细节，实际成熟度需进一步核实。",
+      "suggested_tags": [
+        "ai-gateway",
+        "llm",
+        "go",
+        "self-hosted",
+        "api-management"
+      ],
+      "audience": [
+        "developer",
+        "devops"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.65,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/OthersideAI/self-operating-computer",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及项目为早期 computer-use 实现之一这一特色，可补充以增强区分度"
+          }
+        ],
+        "overall_comment": "准确概括了开源 computer-use 框架的定位与模型兼容性，技术细节有 README 支撑（截图循环、坐标点击、网格叠加），但生产可用性未证实。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 6.25,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/mylxsw/aidea",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 5,
+          "relevance": 6,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "可明确标注 V3 尚未发布、当前可用为 V2，避免读者误判成熟度"
+          },
+          {
+            "field": "technical_depth",
+            "note": "V3 的规划、工作区隔离、MCP 等仅为 README 声明，无实现细节支撑"
+          }
+        ],
+        "overall_comment": "摘要准确区分了 V2 已发布与 V3 开发中状态，但技术细节多为规划性描述，缺乏架构与性能证据。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 7.7,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/sqliteai/warp",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 8,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "可注明吞吐数据来自 README 自述，未经独立验证"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 为空，缺少标签，影响检索与分类"
+          }
+        ],
+        "overall_comment": "摘要准确描述流式权重加载与无依赖 C 引擎，技术细节具体（主干常驻、专家缓存、吞吐数据），但性能数据为自述未验证。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 6.7,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/QuantumNous/new-api",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "README 摘录未提供路由策略、性能或部署架构细节，深度有限"
+          }
+        ],
+        "overall_comment": "摘要准确概括自托管网关的多上游兼容与路由/鉴权/成本能力，属运维类工具，架构与性能细节不足。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.8,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/netease-youdao/LobsterAI",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "DeepSeek Harness 的架构与多智能体实现细节在证据中缺失，无法评估"
+          }
+        ],
+        "overall_comment": "摘要覆盖本地优先、Office 编辑、MCP、多端 IM 控制等核心能力，与当前 Agent 热点高度相关，但核心依赖 DeepSeek Harness 的细节未展开。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 5,
+      "total_count": 5,
+      "passed_count": 3
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,33 @@
+{
+  "id": "github-20261106-the-knowledge-graph-guys-vault-ld",
+  "title": "The-Knowledge-Graph-Guys/vault-ld: Vault-LD 是一个开放规范，将 Markdown 笔记库的 YAML-LD frontmatter 通过共享 @c",
+  "source": "github-trending",
+  "source_url": "https://github.com/The-Knowledge-Graph-Guys/vault-ld",
+  "collected_at": "2026-11-06T00:00:00Z",
+  "summary": "Vault-LD 是一个开放规范，将 Markdown 笔记库的 YAML-LD frontmatter 通过共享 @context 映射为 RDF 知识图谱，让人类可读的笔记同时成为机器可推理的链接数据。",
+  "analysis": {
+    "tech_highlights": [
+      "以 YAML-LD frontmatter + 共享 @context 将 Markdown 笔记库转为 RDF 知识图谱",
+      "复用现有 Markdown/Obsidian 工作流，无需数据库，可被 LLM 分块读取且可 git diff",
+      "让业务本体（类、属性、受控词表）直接进入团队 wiki，同时本体获得人类可读的笔记界面"
+    ],
+    "relevance_score": 6,
+    "reason": "思路清晰且与 agent memory、知识图谱、LLM 工作流高度相关，但当前定位为开放规范而非成熟工具，短期落地价值取决于生态与实现成熟度，值得关注但需观望。",
+    "risks": []
+  },
+  "tags": [
+    "knowledge-graph",
+    "linked-data",
+    "json-ld",
+    "yaml-ld",
+    "markdown",
+    "rdf",
+    "agent-memory",
+    "specification"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

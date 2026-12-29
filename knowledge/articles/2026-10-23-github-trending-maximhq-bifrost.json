@@ -1,0 +1,35 @@
+{
+  "id": "github-20261023-maximhq-bifrost",
+  "title": "maximhq/bifrost: Bifrost 是 Go 编写的高性能 AI 网关，统一 23+ 模型提供商，提供 OpenAI 兼容 API、故障转移",
+  "source": "github-trending",
+  "source_url": "https://github.com/maximhq/bifrost",
+  "collected_at": "2026-10-23T00:00:00Z",
+  "summary": "Bifrost 是 Go 编写的高性能 AI 网关，统一 23+ 模型提供商，提供 OpenAI 兼容 API、故障转移、负载均衡、语义缓存与 MCP 网关能力。",
+  "analysis": {
+    "tech_highlights": [
+      "单一 OpenAI 兼容 API 聚合 23+ 提供商，支持 10,000+ 模型",
+      "内置故障转移、负载均衡、语义缓存、虚拟密钥与预算控制",
+      "同时作为 LLM 网关、MCP 网关与 Agent 网关，支持 MCP Code Mode",
+      "Go 实现，宣称 5k RPS 下额外开销低于 200µs（来源为项目自述，未独立验证）",
+      "提供 Railway、Render、AWS/GCP/Azure Terraform 等一键部署方案"
+    ],
+    "relevance_score": 8,
+    "reason": "对需要多模型接入、高可用路由与成本治理的 AI 应用开发有直接帮助，功能覆盖网关、可观测性与 MCP 集成；性能数字与功能完整性依赖项目自述，需自行验证。",
+    "risks": []
+  },
+  "tags": [
+    "ai-gateway",
+    "llm-router",
+    "mcp-gateway",
+    "openai-compatible",
+    "go",
+    "failover",
+    "semantic-cache"
+  ],
+  "audience": [
+    "developer",
+    "platform-engineer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

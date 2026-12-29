@@ -1,0 +1,33 @@
+{
+  "id": "github-20261108-zaydmulani09-mnemo",
+  "title": "zaydmulani09/mnemo: Rust 编写的本地 LLM 记忆服务：用自有 LLM 抽取实体与关系，存入 SQLite 知识图谱，并为下一轮提示返回",
+  "source": "github-trending",
+  "source_url": "https://github.com/zaydmulani09/mnemo",
+  "collected_at": "2026-11-08T00:00:00Z",
+  "summary": "Rust 编写的本地 LLM 记忆服务：用自有 LLM 抽取实体与关系，存入 SQLite 知识图谱，并为下一轮提示返回排序后的上下文，支持 Ollama。",
+  "analysis": {
+    "tech_highlights": [
+      "实体/关系抽取由用户自配 LLM 完成，支持任意 OpenAI 兼容端点与 Ollama",
+      "SQLite 存储知识图谱，内存中用 petgraph 维护图副本并加写锁更新",
+      "检索时关键词匹配 chunk 与实体名，再沿图扩展并返回排序上下文块",
+      "实体按名称与类型去重、合并别名，提供 ingest/retrieve 两个 HTTP 接口"
+    ],
+    "relevance_score": 7,
+    "reason": "面向 LLM 应用的本地优先记忆层，架构清晰（抽取-图谱-检索），对构建 agent 记忆与轻量 RAG 有直接参考价值；但项目较新、生态与成熟度未验证，未达改变格局级别。",
+    "risks": []
+  },
+  "tags": [
+    "llm-memory",
+    "knowledge-graph",
+    "rust",
+    "sqlite",
+    "rag",
+    "local-first",
+    "ollama"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,511 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-05-05T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 2,
+      "source": "github",
+      "source_index": 1,
+      "alignment_valid": true,
+      "weighted_total": 6.5,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/fastapiadmin/FastapiAdmin",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 6,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "未提及 AGENTS.md/SKILL.md 面向 AI 编码助手的工程约定，这是其 AI 相关性的主要来源"
+        },
+        {
+          "field": "evidence",
+          "note": "README 中的竞品对比与功能声明未经独立核实"
+        }
+      ],
+      "overall_comment": "摘要准确覆盖 RBAC、代码生成与三端同源；AI 相关性主要体现在 AGENTS.md/SKILL.md 约定与代码生成器，属成熟脚手架类项目，创新有限。",
+      "raw": {
+        "name": "fastapiadmin/FastapiAdmin",
+        "url": "https://github.com/fastapiadmin/FastapiAdmin",
+        "summary": "FastAPI + Vue3 full-stack admin: AI code generation, RBAC, and one codebase for Web, H5 and mini programs.",
+        "stars": 1394,
+        "language": "Python",
+        "topics": [
+          "admin-dashboard",
+          "ai-code-generator",
+          "docker",
+          "fastapi",
+          "fastapi-admin",
+          "python",
+          "rbac",
+          "typescript",
+          "uniapp",
+          "vitepress",
+          "vue3"
+        ],
+        "readme_excerpt": "FastApiAdmin v3.4.1\n🚀 一套代码交付 Web / H5 / 小程序，AI 代码生成 + RBAC + Docker 开箱即用\n基于 FastAPI + Vue3 + TypeScript 的企业级全栈底座：类型共享、权限完整、三端同源\n简体中文 English\n30 秒看懂：一张表 → 前后端代码 → Web / H5 / 小程序\n<a href=\" ·\n<a href=\" ·\n<a href=\"\n如果这个项目帮你节省了时间，点一个 ⭐ Star，让更多人看到。\n🤖 让 AI 在这个项目里干活\n把这个仓库交给 AI 时，统一入口是根目录的 AGENTS.md （Codex、Claude Code、Cursor、Copilot、Trae、CodeBuddy、WorkBuddy 等通用； CLAUDE.md 也导入同一份内容）。它会先让 AI 读 AI 快速上手 ，再按任务查 SKILL.md ：\n工程地图与前后端约定；\n本地启动、测试、构建命令；\n测试用例设计、 e2e 测试数据和清理规范；\n时间/消息/调度契约；\n生产部署、备份和不可逆操作边界；\n当前已统一的账号/角色编码契约。\n环境自检： node scripts/validate-skills.mjs （技能布局 + 编辑器入口 + AGENTS.md）/ node skills/fastapiadmin-dev/scripts/validate-skill.mjs / node skills/fastapiadmin-dev/scripts/doctor.mjs ；快速上手： skills/fastapiadmin-dev/references/AI-QUICKSTART.md 。技能与各编辑器入口的说明见 skills/README.md 。\n测试覆盖与执行记录见 skills/fastapiadmin-dev/references/COVERAGE-PLAN.md 。AI 不应只凭“页面能打开”判断功能通过，写操作必须真实执行并清理测试数据。\n🖥️ 界面一览\nWeb 端\n流程编排（录屏） ：画布、条件分支、节点配置与运行面板\n移动端（H5 / 小程序 / App 同一套代码）\n三端共享同一套品牌 Token：Logo、主色、圆角、间距、深色层级与危险操作语义保持一致。\n💡 为什么选择 FastapiAdmin？\n你需要的 FastapiAdmin Django Admin 纯前端模板\n🎯 开箱即用 的后台系统 ✅ ⚠️ 功能有限 ❌ 只有 UI\n⚡ FastAPI 异步 高性能后端 ✅ ❌ 同步为主 ❌ 无后端\n🔐 RBAC 菜单/按钮/数据三级权限 ✅ ❌ 基础 ❌\n🤖 代码生成器 （选表 → 出前后端代码） ✅ ❌ ❌\n📱 移动端 （H5 + 小程序）一体 ✅ ❌ ❌\n🐳"
+      },
+      "analysis": {
+        "summary": "FastAPI+Vue3 全栈后台底座，含 RBAC 三级权限、AI 代码生成器、Web/H5/小程序三端同源与 Docker 部署。",
+        "tech_highlights": [
+          "FastAPI 异步后端 + Vue3/TypeScript 前端，类型共享",
+          "RBAC 菜单/按钮/数据三级权限",
+          "选表生成前后端代码的代码生成器",
+          "一套代码覆盖 Web/H5/小程序（uni-app）",
+          "AGENTS.md/SKILL.md 面向 AI 编码助手的工程约定"
+        ],
+        "relevance_score": 7,
+        "reason": "对需要快速搭建企业级后台的开发者有直接帮助，功能覆盖权限、代码生成与多端；但属于成熟脚手架类项目，创新性有限，且 README 中的对比与功能声明未经独立核实。",
+        "suggested_tags": [
+          "fastapi",
+          "vue3",
+          "admin-dashboard",
+          "rbac",
+          "code-generator",
+          "uniapp"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "source": "github",
+      "source_index": 3,
+      "alignment_valid": true,
+      "weighted_total": 6.4,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/tinyhumansai/openhuman",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 5,
+        "relevance": 8,
+        "originality": 6,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "性能与规模宣称缺乏可核实基准，摘要应标注为项目自述"
+        },
+        {
+          "field": "evidence",
+          "note": "处于早期 beta，README 摘录未给出架构或基准细节"
+        }
+      ],
+      "overall_comment": "摘要基本准确，但“500 Agent/$10 VPS”等核心宣称在证据中无基准支撑；Rust 库与桌面应用双形态是亮点。",
+      "raw": {
+        "name": "tinyhumansai/openhuman",
+        "url": "https://github.com/tinyhumansai/openhuman",
+        "summary": "The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.",
+        "stars": 43358,
+        "language": "Rust",
+        "topics": [
+          "agent-orchestration",
+          "ai-agents",
+          "ai-assistant",
+          "desktop",
+          "llm",
+          "local-first",
+          "mcp",
+          "personal-ai",
+          "privacy",
+          "rust",
+          "second-brain",
+          "tauri"
+        ],
+        "readme_excerpt": "OpenHuman\nThe fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.\nA desktop app for people. A Rust library for developers.\n<a href=\" ·\n·\n<a href=\" ·\n<a href=\" ·\n<a href=\" ·\n<a href=\" ·\n<a href=\" ·\nEnglish العربية 简体中文 日本語 한국어 Deutsch Türkçe اردو\n[!NOTE]\n🎉 Within one week of launch, OpenHuman became the number one trending repository on GitHub for nine days in a row.\nEarly beta. OpenHuman is under active development, so expect rough edges.\nInstall\nThe easiest way is to download the desktop app from tinyhumans.ai/openhuman or the latest release. There is a .dmg for macOS, an .msi or .exe for Windows, and a .deb or .AppImage for Linux.\nPrefer the terminal? The install script picks the right package for your system, checks its checksum and installs it:\nTo preview what the macOS and Linux script would do, end the command with bash -s -- --dry-run . Other options and troubleshooting are in INSTALL.md.\nWhy OpenHuman?\nMost agent harnesses run one heavy process per agent and resend a big prompt on every call. OpenHuman does the same work with far less. It is the only feature-rich open-source harness built for large fleets of agents: 500 of the"
+      },
+      "analysis": {
+        "summary": "OpenHuman 是 Rust 编写的开源 AI Agent 编排框架，主打轻量高效，宣称可在 10 美元 VPS 上运行 500+ 个 Agent，并提供 Tauri 桌面应用与本地优先、隐私保护的个人 AI 助手。",
+        "tech_highlights": [
+          "Rust 实现，面向大规模 Agent 集群的轻量编排，宣称单台低配 VPS 可运行 500+ Agent",
+          "同时提供桌面应用（Tauri）与 Rust 库，兼顾终端用户和开发者",
+          "支持 MCP、本地优先与隐私保护，定位个人 AI 助手/第二大脑",
+          "跨平台安装包（macOS/Windows/Linux）与带校验和的安装脚本"
+        ],
+        "relevance_score": 7,
+        "reason": "项目定位清晰，Rust + Tauri + MCP 的技术栈对构建本地优先 Agent 应用有直接参考价值；但处于早期 beta，性能与规模宣称（500 Agent/$10 VPS）尚未在给定材料中提供可核实基准，实际成熟度不确定。",
+        "suggested_tags": [
+          "rust",
+          "ai-agents",
+          "agent-orchestration",
+          "mcp",
+          "local-first",
+          "tauri"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.45,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/jamesstringer90/appsandbox",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及 Windows/Ubuntu/macOS 多 VM 并行与虚拟控制器测试等特色，可略作补充"
+            },
+            {
+              "field": "evidence",
+              "note": "缺少性能基准与成熟度信息，无法判断实际可用性"
+            }
+          ],
+          "overall_comment": "准确概括了本地 GPU 虚拟机与 MCP 接入的核心定位，技术细节有 README 支撑；成熟度与社区验证情况未在证据中体现。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 6.5,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/fastapiadmin/FastapiAdmin",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 6,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及 AGENTS.md/SKILL.md 面向 AI 编码助手的工程约定，这是其 AI 相关性的主要来源"
+            },
+            {
+              "field": "evidence",
+              "note": "README 中的竞品对比与功能声明未经独立核实"
+            }
+          ],
+          "overall_comment": "摘要准确覆盖 RBAC、代码生成与三端同源；AI 相关性主要体现在 AGENTS.md/SKILL.md 约定与代码生成器，属成熟脚手架类项目，创新有限。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 7.65,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/gufo-org/gufo",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 7,
+            "originality": 8,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "evidence",
+              "note": "未提供吞吐/延迟等性能数据，成熟度需自行验证"
+            }
+          ],
+          "overall_comment": "摘要准确，技术细节具体（RDNA 3.5 内核、多模态、编码代理缓存、USB4 双机）；对 AMD 本地推理有特色，但性能数据缺失。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 6.4,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/tinyhumansai/openhuman",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 5,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "性能与规模宣称缺乏可核实基准，摘要应标注为项目自述"
+            },
+            {
+              "field": "evidence",
+              "note": "处于早期 beta，README 摘录未给出架构或基准细节"
+            }
+          ],
+          "overall_comment": "摘要基本准确，但“500 Agent/$10 VPS”等核心宣称在证据中无基准支撑；Rust 库与桌面应用双形态是亮点。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.45,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/pibotspace/PiBot",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "evidence",
+              "note": "功能较多且依赖第三方编码代理，缺少稳定性与兼容性验证信息"
+            }
+          ],
+          "overall_comment": "摘要准确覆盖多 Bot 群聊、沙箱审批与远程确认；策略引擎、检查点回滚、端到端加密等细节有 README 支撑，但稳定性未验证。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 5,
+        "total_count": 5,
+        "passed_count": 3
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-05-05.json",
+    "knowledge/articles/2026-05-05-github-trending-jamesstringer90-appsandbox.json",
+    "knowledge/articles/2026-05-05-github-trending-gufo-org-gufo.json",
+    "knowledge/articles/2026-05-05-github-trending-pibotspace-pibot.json",
+    "knowledge/metrics/cost-2026-05-05.json"
+  ],
+  "flagged_at": "2026-12-28T17:01:17Z",
+  "iteration": 1,
+  "analyses_count": 2,
+  "analyses": [
+    {
+      "summary": "FastAPI+Vue3 全栈后台底座，含 RBAC 三级权限、AI 代码生成器、Web/H5/小程序三端同源与 Docker 部署。",
+      "tech_highlights": [
+        "FastAPI 异步后端 + Vue3/TypeScript 前端，类型共享",
+        "RBAC 菜单/按钮/数据三级权限",
+        "选表生成前后端代码的代码生成器",
+        "一套代码覆盖 Web/H5/小程序（uni-app）",
+        "AGENTS.md/SKILL.md 面向 AI 编码助手的工程约定"
+      ],
+      "relevance_score": 7,
+      "reason": "对需要快速搭建企业级后台的开发者有直接帮助，功能覆盖权限、代码生成与多端；但属于成熟脚手架类项目，创新性有限，且 README 中的对比与功能声明未经独立核实。",
+      "suggested_tags": [
+        "fastapi",
+        "vue3",
+        "admin-dashboard",
+        "rbac",
+        "code-generator",
+        "uniapp"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "OpenHuman 是 Rust 编写的开源 AI Agent 编排框架，主打轻量高效，宣称可在 10 美元 VPS 上运行 500+ 个 Agent，并提供 Tauri 桌面应用与本地优先、隐私保护的个人 AI 助手。",
+      "tech_highlights": [
+        "Rust 实现，面向大规模 Agent 集群的轻量编排，宣称单台低配 VPS 可运行 500+ Agent",
+        "同时提供桌面应用（Tauri）与 Rust 库，兼顾终端用户和开发者",
+        "支持 MCP、本地优先与隐私保护，定位个人 AI 助手/第二大脑",
+        "跨平台安装包（macOS/Windows/Linux）与带校验和的安装脚本"
+      ],
+      "relevance_score": 7,
+      "reason": "项目定位清晰，Rust + Tauri + MCP 的技术栈对构建本地优先 Agent 应用有直接参考价值；但处于早期 beta，性能与规模宣称（500 Agent/$10 VPS）尚未在给定材料中提供可核实基准，实际成熟度不确定。",
+      "suggested_tags": [
+        "rust",
+        "ai-agents",
+        "agent-orchestration",
+        "mcp",
+        "local-first",
+        "tauri"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.45,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/jamesstringer90/appsandbox",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及 Windows/Ubuntu/macOS 多 VM 并行与虚拟控制器测试等特色，可略作补充"
+          },
+          {
+            "field": "evidence",
+            "note": "缺少性能基准与成熟度信息，无法判断实际可用性"
+          }
+        ],
+        "overall_comment": "准确概括了本地 GPU 虚拟机与 MCP 接入的核心定位，技术细节有 README 支撑；成熟度与社区验证情况未在证据中体现。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 6.5,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/fastapiadmin/FastapiAdmin",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 6,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及 AGENTS.md/SKILL.md 面向 AI 编码助手的工程约定，这是其 AI 相关性的主要来源"
+          },
+          {
+            "field": "evidence",
+            "note": "README 中的竞品对比与功能声明未经独立核实"
+          }
+        ],
+        "overall_comment": "摘要准确覆盖 RBAC、代码生成与三端同源；AI 相关性主要体现在 AGENTS.md/SKILL.md 约定与代码生成器，属成熟脚手架类项目，创新有限。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 7.65,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/gufo-org/gufo",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 7,
+          "originality": 8,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "evidence",
+            "note": "未提供吞吐/延迟等性能数据，成熟度需自行验证"
+          }
+        ],
+        "overall_comment": "摘要准确，技术细节具体（RDNA 3.5 内核、多模态、编码代理缓存、USB4 双机）；对 AMD 本地推理有特色，但性能数据缺失。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 6.4,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/tinyhumansai/openhuman",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 5,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "性能与规模宣称缺乏可核实基准，摘要应标注为项目自述"
+          },
+          {
+            "field": "evidence",
+            "note": "处于早期 beta，README 摘录未给出架构或基准细节"
+          }
+        ],
+        "overall_comment": "摘要基本准确，但“500 Agent/$10 VPS”等核心宣称在证据中无基准支撑；Rust 库与桌面应用双形态是亮点。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.45,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/pibotspace/PiBot",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "evidence",
+            "note": "功能较多且依赖第三方编码代理，缺少稳定性与兼容性验证信息"
+          }
+        ],
+        "overall_comment": "摘要准确覆盖多 Bot 群聊、沙箱审批与远程确认；策略引擎、检查点回滚、端到端加密等细节有 README 支撑，但稳定性未验证。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 5,
+      "total_count": 5,
+      "passed_count": 3
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,668 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-10-06T00:00:00Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 9,
+      "source": "github",
+      "source_index": 8,
+      "alignment_valid": true,
+      "weighted_total": 6.75,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/Stable-Baselines-Team/stable-baselines3-contrib",
+      "scores": {
+        "summary_quality": 9,
+        "technical_depth": 6,
+        "relevance": 6,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "证据未给出具体算法或工具名称，亮点描述偏概括"
+        },
+        {
+          "field": "relevance",
+          "note": "属通用 RL 工具包，与 LLM/Agent 关联有限"
+        }
+      ],
+      "overall_comment": "摘要准确说明 SB3 实验性扩展包定位；技术细节较泛，未列出具体算法名称，与 AI/LLM 关联弱。",
+      "raw": {
+        "name": "Stable-Baselines-Team/stable-baselines3-contrib",
+        "url": "https://github.com/Stable-Baselines-Team/stable-baselines3-contrib",
+        "summary": "Contrib package for Stable-Baselines3 -  Experimental reinforcement learning (RL) code",
+        "stars": 747,
+        "language": "Python",
+        "topics": [
+          "experimental",
+          "gsde",
+          "gym",
+          "machine-learning",
+          "openai",
+          "pytorch",
+          "reinforcement-learning",
+          "reinforcement-learning-algorithms",
+          "research",
+          "rl",
+          "robotics",
+          "sde",
+          "stable-baselines"
+        ],
+        "readme_excerpt": "Stable-Baselines3 - Contrib (SB3-Contrib)\nContrib package for Stable-Baselines3 - Experimental reinforcement learning (RL) code.\n\"sb3-contrib\" for short.\nWhat is SB3-Contrib?\nA place for RL algorithms and tools that are considered experimental, e.g. implementations of the latest publications. Goal is to keep the simplicity, documentation and style of stable-baselines3 but for less matured implementations.\nWhy create this repository?\nOver the span of stable-baselines and stable-baselines3, the community has been eager to contribute in form of better logging utilities, environment wrappers, extended support (e.g. different action spaces) and learning algorithms.\nHowever sometimes these utilities were too niche to be considered for stable-baselines or proved to be too difficult to integrate well into the existing code without creating a mess. sb3-contrib aims to fix this by not requiring the neatest code integration with existing code and not setting limits on what is too niche: almost everything remotely useful goes!\nWe hope this allows us to provide reliable implementations following stable-baselines usual standards (consistent style, documentation, etc) beyond the relatively small"
+      },
+      "analysis": {
+        "summary": "Stable-Baselines3 的实验性强化学习扩展包，收录尚未成熟的 RL 算法、环境包装器与日志工具，保持与 SB3 一致的风格和文档标准。",
+        "tech_highlights": [
+          "提供 SB3 官方之外的实验性 RL 算法实现（如最新论文方法）",
+          "包含环境包装器、日志工具及扩展动作空间支持",
+          "沿用 Stable-Baselines3 的代码风格与文档规范，便于迁移使用"
+        ],
+        "relevance_score": 7,
+        "reason": "对使用 Stable-Baselines3 的强化学习开发者和研究者有直接帮助，可获取实验性算法与工具；但定位为实验性代码，成熟度与稳定性低于主库，影响面有限。",
+        "suggested_tags": [
+          "reinforcement-learning",
+          "stable-baselines3",
+          "pytorch",
+          "experimental",
+          "rl-algorithms"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.35,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/Farama-Foundation/Miniworld",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 5,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及项目已弃用对长期使用的影响，建议在摘要中明确维护风险。"
+            }
+          ],
+          "overall_comment": "摘要准确覆盖项目定位、技术特点与弃用状态；与 AI/LLM/Agent 关联较弱，属传统 RL 仿真环境，但作为轻量教学工具仍有参考价值。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 8.45,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/Jennyee1/AcademicAgent",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 8,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未说明项目成熟度与生态影响尚待验证，建议补充。"
+            }
+          ],
+          "overall_comment": "摘要准确概括 ScholarMind 的核心功能与 MCP 集成；技术细节有 README 支撑，与 LLM Agent 研究高度相关，特色较突出。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 7.85,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/unitreerobotics/unitree_rl_mjlab",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及对 mjlab v1.6.0、MuJoCo 3.11 等版本依赖，建议补充兼容性限制。"
+            }
+          ],
+          "overall_comment": "摘要准确描述宇树机器人 RL 仓库的机型覆盖与部署链路；技术细节充分，与具身智能/机器人 RL 相关，但依赖特定硬件与 mjlab 版本。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 8.25,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/Jatin-Roopchandani/LORE",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 8,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未说明缺少性能与准确率基准，建议补充评估局限。"
+            }
+          ],
+          "overall_comment": "摘要准确概括 LORE 的 GraphRAG、MCP 与防剧透问答机制；技术栈与功能有 README 支撑，对 RAG/GraphRAG 集成有参考价值。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.25,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/trackmania-rl/tmrl",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及分布式架构的具体实现细节，技术深度可进一步补充。"
+            }
+          ],
+          "overall_comment": "摘要准确描述 TMRL 的分布式 RL 框架定位与 TrackMania 示例；技术细节适中，与实时控制/游戏 AI 相关，但场景通用性有限。"
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": 7.9,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/sparna-git/Sparnatural",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 7,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "relevance",
+              "note": "证据未涉及 LLM/Agent，AI 相关性仅间接（知识图谱探索），评分不宜过高"
+            }
+          ],
+          "overall_comment": "摘要准确概括了 TypeScript 浏览器端 SPARQL 查询构建器与 SHACL 配置，技术亮点均有 README 支持；与 AI/LLM 关联较弱，属语义网垂直工具。"
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": 7.0,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/sisl/MADRL",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 7,
+            "relevance": 6,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "relevance",
+              "note": "属强化学习环境集合，与 LLM/Agent 关联弱"
+            },
+            {
+              "field": "originality",
+              "note": "README 自述两个环境维护版已并入 PettingZoo，独特性受限"
+            }
+          ],
+          "overall_comment": "摘要准确列出四个 MADRL 环境及依赖；技术细节来自 README，但依赖已停止维护的 rllab 分支，且核心环境已有 PettingZoo 维护版，原创性与当前价值有限。"
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": 8.2,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/bibinprathap/VeritasGraph",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 8,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要未提及受治理回答模式与回答回执等核心差异化特性"
+            },
+            {
+              "field": "technical_depth",
+              "note": "README 摘录未提供基准或性能数据，效果无法验证"
+            }
+          ],
+          "overall_comment": "摘要覆盖 GraphRAG、本体治理与可验证引用，技术亮点有 README 支撑；与 LLM 检索增强高度相关，但缺少基准数据与成熟度证据。"
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": 6.75,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/Stable-Baselines-Team/stable-baselines3-contrib",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 6,
+            "relevance": 6,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "证据未给出具体算法或工具名称，亮点描述偏概括"
+            },
+            {
+              "field": "relevance",
+              "note": "属通用 RL 工具包，与 LLM/Agent 关联有限"
+            }
+          ],
+          "overall_comment": "摘要准确说明 SB3 实验性扩展包定位；技术细节较泛，未列出具体算法名称，与 AI/LLM 关联弱。"
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": 8.15,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/morph-kgc/morph-kgc",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 9,
+            "relevance": 7,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "relevance",
+              "note": "属数据集成/知识图谱构建工具，与 LLM/Agent 关联间接"
+            }
+          ],
+          "overall_comment": "摘要准确概括 RML/R2RML 引擎与映射分区优化；技术细节丰富且有 README 支持，数据源覆盖广；与 AI/LLM 关联间接。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 10,
+        "total_count": 10,
+        "passed_count": 9
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-10-06.json",
+    "knowledge/articles/2026-10-06-github-trending-farama-foundation-miniworld.json",
+    "knowledge/articles/2026-10-06-github-trending-jennyee1-academicagent.json",
+    "knowledge/articles/2026-10-06-github-trending-unitreerobotics-unitree-rl-mjlab.json",
+    "knowledge/articles/2026-10-06-github-trending-jatin-roopchandani-lore.json",
+    "knowledge/articles/2026-10-06-github-trending-trackmania-rl-tmrl.json",
+    "knowledge/articles/2026-10-06-github-trending-sparna-git-sparnatural.json",
+    "knowledge/articles/2026-10-06-github-trending-sisl-madrl.json",
+    "knowledge/articles/2026-10-06-github-trending-bibinprathap-veritasgraph.json",
+    "knowledge/articles/2026-10-06-github-trending-morph-kgc-morph-kgc.json",
+    "knowledge/metrics/cost-2026-10-06.json"
+  ],
+  "flagged_at": "2026-12-29T01:07:01Z",
+  "iteration": 1,
+  "analyses_count": 1,
+  "analyses": [
+    {
+      "summary": "Stable-Baselines3 的实验性强化学习扩展包，收录尚未成熟的 RL 算法、环境包装器与日志工具，保持与 SB3 一致的风格和文档标准。",
+      "tech_highlights": [
+        "提供 SB3 官方之外的实验性 RL 算法实现（如最新论文方法）",
+        "包含环境包装器、日志工具及扩展动作空间支持",
+        "沿用 Stable-Baselines3 的代码风格与文档规范，便于迁移使用"
+      ],
+      "relevance_score": 7,
+      "reason": "对使用 Stable-Baselines3 的强化学习开发者和研究者有直接帮助，可获取实验性算法与工具；但定位为实验性代码，成熟度与稳定性低于主库，影响面有限。",
+      "suggested_tags": [
+        "reinforcement-learning",
+        "stable-baselines3",
+        "pytorch",
+        "experimental",
+        "rl-algorithms"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.35,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/Farama-Foundation/Miniworld",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 5,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及项目已弃用对长期使用的影响，建议在摘要中明确维护风险。"
+          }
+        ],
+        "overall_comment": "摘要准确覆盖项目定位、技术特点与弃用状态；与 AI/LLM/Agent 关联较弱，属传统 RL 仿真环境，但作为轻量教学工具仍有参考价值。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 8.45,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/Jennyee1/AcademicAgent",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 8,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未说明项目成熟度与生态影响尚待验证，建议补充。"
+          }
+        ],
+        "overall_comment": "摘要准确概括 ScholarMind 的核心功能与 MCP 集成；技术细节有 README 支撑，与 LLM Agent 研究高度相关，特色较突出。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 7.85,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/unitreerobotics/unitree_rl_mjlab",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及对 mjlab v1.6.0、MuJoCo 3.11 等版本依赖，建议补充兼容性限制。"
+          }
+        ],
+        "overall_comment": "摘要准确描述宇树机器人 RL 仓库的机型覆盖与部署链路；技术细节充分，与具身智能/机器人 RL 相关，但依赖特定硬件与 mjlab 版本。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 8.25,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/Jatin-Roopchandani/LORE",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 8,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未说明缺少性能与准确率基准，建议补充评估局限。"
+          }
+        ],
+        "overall_comment": "摘要准确概括 LORE 的 GraphRAG、MCP 与防剧透问答机制；技术栈与功能有 README 支撑，对 RAG/GraphRAG 集成有参考价值。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.25,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/trackmania-rl/tmrl",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及分布式架构的具体实现细节，技术深度可进一步补充。"
+          }
+        ],
+        "overall_comment": "摘要准确描述 TMRL 的分布式 RL 框架定位与 TrackMania 示例；技术细节适中，与实时控制/游戏 AI 相关，但场景通用性有限。"
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": 7.9,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/sparna-git/Sparnatural",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 7,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "relevance",
+            "note": "证据未涉及 LLM/Agent，AI 相关性仅间接（知识图谱探索），评分不宜过高"
+          }
+        ],
+        "overall_comment": "摘要准确概括了 TypeScript 浏览器端 SPARQL 查询构建器与 SHACL 配置，技术亮点均有 README 支持；与 AI/LLM 关联较弱，属语义网垂直工具。"
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": 7.0,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/sisl/MADRL",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 7,
+          "relevance": 6,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "relevance",
+            "note": "属强化学习环境集合，与 LLM/Agent 关联弱"
+          },
+          {
+            "field": "originality",
+            "note": "README 自述两个环境维护版已并入 PettingZoo，独特性受限"
+          }
+        ],
+        "overall_comment": "摘要准确列出四个 MADRL 环境及依赖；技术细节来自 README，但依赖已停止维护的 rllab 分支，且核心环境已有 PettingZoo 维护版，原创性与当前价值有限。"
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": 8.2,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/bibinprathap/VeritasGraph",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 8,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要未提及受治理回答模式与回答回执等核心差异化特性"
+          },
+          {
+            "field": "technical_depth",
+            "note": "README 摘录未提供基准或性能数据，效果无法验证"
+          }
+        ],
+        "overall_comment": "摘要覆盖 GraphRAG、本体治理与可验证引用，技术亮点有 README 支撑；与 LLM 检索增强高度相关，但缺少基准数据与成熟度证据。"
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": 6.75,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/Stable-Baselines-Team/stable-baselines3-contrib",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 6,
+          "relevance": 6,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "证据未给出具体算法或工具名称，亮点描述偏概括"
+          },
+          {
+            "field": "relevance",
+            "note": "属通用 RL 工具包，与 LLM/Agent 关联有限"
+          }
+        ],
+        "overall_comment": "摘要准确说明 SB3 实验性扩展包定位；技术细节较泛，未列出具体算法名称，与 AI/LLM 关联弱。"
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": 8.15,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/morph-kgc/morph-kgc",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 9,
+          "relevance": 7,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "relevance",
+            "note": "属数据集成/知识图谱构建工具，与 LLM/Agent 关联间接"
+          }
+        ],
+        "overall_comment": "摘要准确概括 RML/R2RML 引擎与映射分区优化；技术细节丰富且有 README 支持，数据源覆盖广；与 AI/LLM 关联间接。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 10,
+      "total_count": 10,
+      "passed_count": 9
+    }
+  },
+  "errors": []
+}
