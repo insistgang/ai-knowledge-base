@@ -2,11 +2,17 @@ name: Daily AI Knowledge Collection
 
 on:
   schedule:
-    - cron: "1 16 * * *"  # UTC 16:01 = 北京时间次日 00:01
+    # 5h 额度刷新时间点（北京 0/5/10/15/20 点 -> UTC 16/21/2/7/12 点）
+    - cron: "0 16 * * *"
+    - cron: "0 21 * * *"
+    - cron: "0 2 * * *"
+    - cron: "0 7 * * *"
+    - cron: "0 12 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
+  actions: read
   pages: write
   id-token: write
 
@@ -17,24 +23,84 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-
+    outputs:
+      skipped: ${{ steps.guard.outputs.skipped }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
 
+      - name: "Guard - skip if today already succeeded (schedule only)"
+        id: guard
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          CURRENT_RUN_ID: ${{ github.run_id }}
+        run: |
+          python - <<'PY'
+          import json, os, urllib.request
+          from datetime import datetime, timezone, timedelta
+          today_sh = datetime.now(timezone.utc).astimezone(timezone(timedelta(hours=8))).strftime("%Y-%m-%d")
+          should = True
+          reason = "manual dispatch or first run"
+          if os.environ.get("EVENT_NAME") == "schedule":
+              req = urllib.request.Request(
+                  "https://api.github.com/repos/" + os.environ["REPO"] + "/actions/workflows/daily-collect.yml/runs?per_page=15",
+                  headers={"Authorization": "Bearer " + os.environ["GH_TOKEN"], "Accept": "application/vnd.github+json", "User-Agent": "kb-guard"},
+              )
+              with urllib.request.urlopen(req, timeout=20) as resp:
+                  data = json.loads(resp.read().decode())
+              for r in data.get("workflow_runs", []):
+                  if str(r.get("id")) == str(os.environ.get("CURRENT_RUN_ID")):
+                      continue
+                  if r.get("conclusion") == "success":
+                      ca = datetime.fromisoformat(r["created_at"].replace("Z", "+00:00")).astimezone(timezone(timedelta(hours=8))).strftime("%Y-%m-%d")
+                      if ca == today_sh:
+                          should = False
+                          reason = f"already succeeded today ({today_sh}): run {r.get('id')}"
+                          break
+          print(reason)
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
+              f.write("skipped=" + ("false" if should else "true") + "\n")
+          PY
+
       - name: Setup Python
+        if: steps.guard.outputs.skipped != 'true'
         uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: "pip"
 
       - name: Install dependencies
+        if: steps.guard.outputs.skipped != 'true'
         run: pip install -r requirements-dev.txt
 
       - name: Run local test suite
+        if: steps.guard.outputs.skipped != 'true'
         run: python -m pytest
 
+      - name: Check LLM quota availability before spending
+        if: steps.guard.outputs.skipped != 'true'
+        env:
+          MINIMAX_API_KEY: ${{ secrets.MINIMAX_API_KEY }}
+        run: |
+          python - <<'PY'
+          import json, os, sys, urllib.request, urllib.error
+          key = os.environ["MINIMAX_API_KEY"]
+          body = json.dumps({"model": "DeepSeek-Flash", "messages": [{"role": "user", "content": "reply ok"}], "max_tokens": 10, "thinking": {"type": "disabled"}}).encode()
+          req = urllib.request.Request("https://api.minimax.cn/v1/chat/completions", data=body, headers={"Authorization": "Bearer " + key, "Content-Type": "application/json"})
+          try:
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  data = json.loads(r.read().decode())
+                  print("LLM quota OK, model:", data.get("model"))
+          except urllib.error.HTTPError as e:
+              msg = e.read().decode("utf-8", "replace")[:300]
+              print(f"LLM unavailable HTTP {e.code}: {msg}", file=sys.stderr)
+              sys.exit(1)
+          PY
+
       - name: Run collection pipeline
+        if: steps.guard.outputs.skipped != 'true'
         env:
           LLM_PROVIDER: "minimax"
           MINIMAX_API_KEY: ${{ secrets.MINIMAX_API_KEY }}
@@ -52,6 +118,7 @@ jobs:
             --allow-empty
 
       - name: Validate collected articles
+        if: steps.guard.outputs.skipped != 'true'
         run: |
           python hooks/validate_json.py knowledge/articles/*.json
           python hooks/audit_corpus.py \
@@ -60,9 +127,11 @@ jobs:
           python hooks/check_quality.py knowledge/articles/*.json
 
       - name: Generate dashboard
+        if: steps.guard.outputs.skipped != 'true'
         run: python reports/generate_dashboard.py
 
       - name: Commit and push results
+        if: steps.guard.outputs.skipped != 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -73,6 +142,7 @@ jobs:
           printf 'New articles: %s\n\nPending review records: %s\n' "$article_count" "$pending_count" >> "$GITHUB_STEP_SUMMARY"
           if ! git diff --staged --quiet; then
             git commit -m "chore: daily collection - $article_count new articles, $pending_count pending review records [$(date -u +%Y-%m-%d)]"
+            git pull --rebase origin main
             git push
           fi
           if [ "$article_count" -eq 0 ]; then
@@ -81,14 +151,17 @@ jobs:
           fi
 
       - name: Configure GitHub Pages
+        if: steps.guard.outputs.skipped != 'true'
         uses: actions/configure-pages@v6
 
       - name: Upload dashboard artifact
+        if: steps.guard.outputs.skipped != 'true'
         uses: actions/upload-pages-artifact@v5
         with:
           path: reports
 
   deploy:
+    if: needs.collect.result == 'success' && needs.collect.outputs.skipped != 'true'
     needs: collect
     runs-on: ubuntu-latest
     environment:
