@@ -1,0 +1,32 @@
+{
+  "id": "github-20261230-orwa-mahmoud-nightshift",
+  "title": "orwa-mahmoud/nightshift: Rust 编写的 AI 编码代理管理应用，为 Claude Code、Codex、Cursor 等提供计划、执行、审查、",
+  "source": "github-trending",
+  "source_url": "https://github.com/orwa-mahmoud/nightshift",
+  "collected_at": "2026-12-30T21:46:52Z",
+  "summary": "Rust 编写的 AI 编码代理管理应用，为 Claude Code、Codex、Cursor 等提供计划、执行、审查、归档与历史五阶段工作流。",
+  "analysis": {
+    "tech_highlights": [
+      "以 Rust 构建的桌面应用，统一管理多个编码代理（Claude Code、Codex、Cursor、Antigravity）",
+      "五阶段工作流：Plan → Execute → Review → Archive → History，替代长对话与 Markdown 文件",
+      "Coordinator 负责分配任务、合并、检查与勾选，并展示时间线与并行节省时间",
+      "每个任务附带含证据的 receipt，决策等待人工确认并保留默认选项",
+      "归档保留决策、尝试与拒绝记录，作为人类与代理的长期经验"
+    ],
+    "relevance_score": 6,
+    "reason": "面向长时运行编码代理的工作流与可审计性设计有实用价值，但项目较新、生态与成熟度不确定，短期对开发者的直接帮助有限。",
+    "risks": []
+  },
+  "tags": [
+    "ai-agents",
+    "coding-agents",
+    "rust",
+    "developer-tools",
+    "workflow"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

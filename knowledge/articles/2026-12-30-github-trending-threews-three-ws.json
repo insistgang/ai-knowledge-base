@@ -1,0 +1,34 @@
+{
+  "id": "github-20261230-threews-three-ws",
+  "title": "threews/three.ws: three.ws 开发者仓库：提供文本/图片生成带骨骼绑定的 GLB 3D 模型、MCP 服务器与 Claude Cod",
+  "source": "github-trending",
+  "source_url": "https://github.com/threews/three.ws",
+  "collected_at": "2026-12-30T21:46:52Z",
+  "summary": "three.ws 开发者仓库：提供文本/图片生成带骨骼绑定的 GLB 3D 模型、MCP 服务器与 Claude Code 插件、Three.js 嵌入组件及 Solana 钱包集成。",
+  "analysis": {
+    "tech_highlights": [
+      "文本/图片/草图转 3D 模型（GLB）并自动绑定骨骼",
+      "免费 MCP 服务器与 Claude Code 插件，让 AI 助手直接调用 3D 生成工具",
+      "一行标签嵌入 Three.js 的 Web Component 头像组件，含 AR 与口型同步",
+      "多包 SDK 体系（@three-ws/sdk、avatar、forge、react、agents-sdk、solana-agent）",
+      "结合 Solana 钱包与 x402 的链上身份/支付能力"
+    ],
+    "relevance_score": 7,
+    "reason": "对 AI Agent 与 3D 前端开发有直接帮助：MCP 工具链、现成 SDK 和免构建嵌入降低了 3D 头像落地门槛；但核心生成能力依赖外部托管服务，仓库仅含开发者侧代码，且链上钱包部分属可选附加，故未达 8-9 分。",
+    "risks": []
+  },
+  "tags": [
+    "mcp",
+    "3d-generation",
+    "threejs",
+    "ai-agents",
+    "glb",
+    "web-components",
+    "solana"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

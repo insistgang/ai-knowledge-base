@@ -1,0 +1,31 @@
+{
+  "id": "github-20261230-patrickdappollonio-dux",
+  "title": "patrickdappollonio/dux: Rust 编写的终端 UI，可在多个 git worktree 中并行运行 AI 编码代理，支持伴随终端、宏、提交生成与",
+  "source": "github-trending",
+  "source_url": "https://github.com/patrickdappollonio/dux",
+  "collected_at": "2026-12-30T21:46:52Z",
+  "summary": "Rust 编写的终端 UI，可在多个 git worktree 中并行运行 AI 编码代理，支持伴随终端、宏、提交生成与命令面板。",
+  "analysis": {
+    "tech_highlights": [
+      "通过 PTY 直接运行真实 CLI，无需协议层或适配器，兼容 MCP、hooks、斜杠命令等现有配置",
+      "多代理跨多个 git worktree 并行工作，可 fork 会话尝试不同方案",
+      "内置伴随终端、宏、提交信息生成和命令面板",
+      "Rust 实现，宣称低资源占用"
+    ],
+    "relevance_score": 7,
+    "reason": "面向 AI 编码代理的多路并行工作流工具，PTY 直连设计避免破坏现有 CLI 生态，对使用 Claude/Codex 等代理的开发者有直接帮助；但属于工作流增强工具，非底层技术突破，且项目成熟度与生态影响尚不确定。",
+    "risks": []
+  },
+  "tags": [
+    "rust",
+    "tui",
+    "ai-coding-agent",
+    "git-worktree",
+    "pty",
+    "cli"
+  ],
+  "audience": [
+    "developer"
+  ],
+  "status": "reviewed"
+}

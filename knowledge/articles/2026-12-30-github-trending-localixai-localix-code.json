@@ -1,0 +1,34 @@
+{
+  "id": "github-20261230-localixai-localix-code",
+  "title": "localixai/localix-code: Localix Code 是 Rust 编写的自托管编码代理平台，可在自有电脑上运行 Claude Code、Codex",
+  "source": "github-trending",
+  "source_url": "https://github.com/localixai/localix-code",
+  "collected_at": "2026-12-30T21:46:52Z",
+  "summary": "Localix Code 是 Rust 编写的自托管编码代理平台，可在自有电脑上运行 Claude Code、Codex 等 ACP 代理，并通过浏览器、手机、VS Code 等跨设备继续任务。",
+  "analysis": {
+    "tech_highlights": [
+      "支持 Claude Code、Codex、OpenCode 及任意 ACP 代理，复用用户已有订阅",
+      "跨设备会话：Mac 启动任务，浏览器、Android、VS Code、Chrome、Obsidian、Figma 继续",
+      "远程访问采用端到端加密，代码与登录态保留在本机，无自有模型",
+      "通过 Localix Wing 让代理操作本机应用，并支持语音交互",
+      "每个任务独立会话，附带终端、文件、diff 与看板卡片"
+    ],
+    "relevance_score": 7,
+    "reason": "面向编码代理的跨设备编排与桌面自动化，对使用 Claude Code/Codex 的开发者有直接帮助；但项目较新，成熟度与生态影响尚待验证。",
+    "risks": []
+  },
+  "tags": [
+    "ai-agents",
+    "acp",
+    "coding-agents",
+    "computer-use",
+    "rust",
+    "self-hosted",
+    "mcp"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

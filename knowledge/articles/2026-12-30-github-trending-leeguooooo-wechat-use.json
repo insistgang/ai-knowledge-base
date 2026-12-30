@@ -1,0 +1,31 @@
+{
+  "id": "github-20261230-leeguooooo-wechat-use",
+  "title": "leeguooooo/wechat-use: 让 AI agent 在本机读写微信：查会话、搜索聊天记录、实时收消息、后台发消息，支持 macOS Apple Sil",
+  "source": "github-trending",
+  "source_url": "https://github.com/leeguooooo/wechat-use",
+  "collected_at": "2026-12-30T21:46:52Z",
+  "summary": "让 AI agent 在本机读写微信：查会话、搜索聊天记录、实时收消息、后台发消息，支持 macOS Apple Silicon 与实验性 Windows x64。",
+  "analysis": {
+    "tech_highlights": [
+      "提供 CLI 与 MCP server，可接入 Claude Code、Codex、Cursor 等 agent",
+      "支持全文搜索、实时监听消息回调、后台发送及发送回执核对",
+      "数据全部在本机处理，不走云端，也不使用 iPad 协议",
+      "兼容现有 wechaty bot，可通过 gateway 迁移"
+    ],
+    "relevance_score": 7,
+    "reason": "对需要让 AI agent 操作本机微信的开发者有直接帮助，功能完整且提供 MCP 接入；但平台与微信版本限制严格，需激活码，且存在账号封禁风险，适用范围较窄。",
+    "risks": []
+  },
+  "tags": [
+    "wechat",
+    "ai-agent",
+    "mcp-server",
+    "cli",
+    "automation"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

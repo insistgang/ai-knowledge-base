@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T21:46:52Z",
+  "budget": {
+    "budget_usd": 0.13,
+    "current_cost_usd": 0.00430524,
+    "remaining_usd": 0.12569476,
+    "exceeded": false
+  },
+  "runs": [
+    {
+      "calls": 10,
+      "prompt_tokens": 7062,
+      "completion_tokens": 2479,
+      "prompt_cache_hit_tokens": 1152,
+      "prompt_cache_miss_tokens": 5177,
+      "total_tokens": 9541,
+      "estimated_cost_usd": 0.00237736,
+      "source": "github",
+      "model": "DeepSeek-Flash"
+    },
+    {
+      "calls": 2,
+      "prompt_tokens": 7178,
+      "completion_tokens": 1450,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 3435,
+      "total_tokens": 8628,
+      "estimated_cost_usd": 0.00192788,
+      "source": "workflow",
+      "model": "DeepSeek-Flash"
+    }
+  ],
+  "total": {
+    "calls": 12,
+    "prompt_tokens": 14240,
+    "completion_tokens": 3929,
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 8612,
+    "total_tokens": 18169,
+    "estimated_cost_usd": 0.00430524
+  },
+  "calls": [
+    {
+      "source": "github",
+      "item_name": "localixai/localix-code",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 733,
+      "completion_tokens": 279,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 0,
+      "total_tokens": 1012,
+      "estimated_cost_usd": 0.00027735
+    },
+    {
+      "source": "github",
+      "item_name": "patrickdappollonio/dux",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 603,
+      "completion_tokens": 231,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 475,
+      "total_tokens": 834,
+      "estimated_cost_usd": 0.00021023
+    },
+    {
+      "source": "github",
+      "item_name": "threews/three.ws",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 762,
+      "completion_tokens": 321,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 634,
+      "total_tokens": 1083,
+      "estimated_cost_usd": 0.00028808
+    },
+    {
+      "source": "github",
+      "item_name": "future-agi/future-agi",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 758,
+      "completion_tokens": 232,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 630,
+      "total_tokens": 990,
+      "estimated_cost_usd": 0.00023408
+    },
+    {
+      "source": "github",
+      "item_name": "orwa-mahmoud/nightshift",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 703,
+      "completion_tokens": 264,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 575,
+      "total_tokens": 967,
+      "estimated_cost_usd": 0.00024503
+    },
+    {
+      "source": "github",
+      "item_name": "FaustoS88/Pydantic-AI-Pinescript-Expert",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 635,
+      "completion_tokens": 291,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 507,
+      "total_tokens": 926,
+      "estimated_cost_usd": 0.00025103
+    },
+    {
+      "source": "github",
+      "item_name": "camunda/camunda-bpmn-js",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 615,
+      "completion_tokens": 226,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 487,
+      "total_tokens": 841,
+      "estimated_cost_usd": 0.00020903
+    },
+    {
+      "source": "github",
+      "item_name": "mnfst/manifest",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 674,
+      "completion_tokens": 213,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 546,
+      "total_tokens": 887,
+      "estimated_cost_usd": 0.00021008
+    },
+    {
+      "source": "github",
+      "item_name": "leeguooooo/wechat-use",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 1030,
+      "completion_tokens": 229,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 902,
+      "total_tokens": 1259,
+      "estimated_cost_usd": 0.00027308
+    },
+    {
+      "source": "github",
+      "item_name": "far3x/lumen",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 549,
+      "completion_tokens": 193,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 421,
+      "total_tokens": 742,
+      "estimated_cost_usd": 0.00017933
+    },
+    {
+      "source": "workflow",
+      "item_name": "review",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 3615,
+      "completion_tokens": 803,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 0,
+      "total_tokens": 4418,
+      "estimated_cost_usd": 0.00102405
+    },
+    {
+      "source": "workflow",
+      "item_name": "review",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 3563,
+      "completion_tokens": 647,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 3435,
+      "total_tokens": 4210,
+      "estimated_cost_usd": 0.00090383
+    }
+  ]
+}

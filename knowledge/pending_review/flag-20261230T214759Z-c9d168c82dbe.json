@@ -1,0 +1,809 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-12-30T21:46:52Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 7,
+      "source": "github",
+      "source_index": 6,
+      "alignment_valid": true,
+      "weighted_total": 5.75,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/camunda/camunda-bpmn-js",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 3,
+        "originality": 4,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "relevance",
+          "note": "纯 BPMN 建模工具，无 AI/LLM/Agent 内容，与知识库主题不符。"
+        },
+        {
+          "field": "technical_depth",
+          "note": "README 仅列出依赖组件，缺少实现机制或架构细节。"
+        }
+      ],
+      "overall_comment": "摘要准确，但项目是 BPMN 建模前端库，与 AI/LLM/Agent 无直接关联，相关性低；技术细节仅停留在依赖列举层面。",
+      "raw": {
+        "name": "camunda/camunda-bpmn-js",
+        "url": "https://github.com/camunda/camunda-bpmn-js",
+        "summary": "Embeddable Camunda modeling distributions based on bpmn-js",
+        "stars": 129,
+        "language": "JavaScript",
+        "topics": [],
+        "readme_excerpt": "camunda-bpmn-js\nEmbeddable Camunda modeling distributions based on bpmn-js.\nUsage\nThis project is designed to deliver different BPMN modeling distributions. Instead of creating custom Modeler implementations based on bpmn-js, choose one of the existing packages to mirror the modeling experience of Camunda's modeling products.\nUse a pre-packaged distribution\nor install it via npm\ninto your web-application.\nCheckout the docs to learn more about the available distributions.\nBuild and Run\nPrepare the project by installing all dependencies:\nThen, depending on your use-case, you may run any of the following commands:\nRelated\ncamunda-bpmn-js builds on top of a few powerful tools:\nbpmn-js: View and edit BPMN 2.0 diagrams in the browser\ndiagram-js: Diagram rendering and editing toolkit\nbpmn-js-properties-panel: A panel for (technical) properties editing\nbpmn-js-element-templates: Domain specific editing for bpmn-js\nbpmn-js-create-append-anything: A create/append anything extension for bpmn-js\nbpmn-moddle: A BPMN 2.0 diagram reader/writer with extensions for Camunda 7 and Camunda 8\ncamunda-bpmn-js-behaviors: Camunda specific behaviors for bpmn-js\nLicense\nMIT\nUses bpmn-js licensed under the b"
+      },
+      "analysis": {
+        "summary": "基于 bpmn-js 的可嵌入 Camunda BPMN 建模发行版，提供预打包或 npm 安装方式，复现 Camunda 建模产品体验。",
+        "tech_highlights": [
+          "基于 bpmn-js/diagram-js 构建，提供多种 BPMN 建模发行版",
+          "集成属性面板、元素模板、创建/追加扩展等 Camunda 建模能力",
+          "支持预打包分发与 npm 安装，便于嵌入 Web 应用",
+          "MIT 许可，依赖 bpmn-moddle 支持 Camunda 7/8 扩展"
+        ],
+        "relevance_score": 7,
+        "reason": "对需要嵌入 BPMN 流程建模能力的 Web 开发者有直接帮助，但属于特定领域（Camunda/BPMN）工具，影响范围有限。",
+        "suggested_tags": [
+          "bpmn",
+          "camunda",
+          "modeling",
+          "javascript",
+          "workflow"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "source": "github",
+      "source_index": 9,
+      "alignment_valid": true,
+      "weighted_total": 6.25,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/far3x/lumen",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 5,
+        "relevance": 6,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "未说明提示词组装方式、匿名化方法或协议交互细节。"
+        },
+        {
+          "field": "evidence",
+          "note": "奖励机制与协议可信度无可验证证据，摘要中“获取奖励”表述需谨慎。"
+        }
+      ],
+      "overall_comment": "摘要基本准确，本地提示词生成与本地匿名化有实用价值；但 Lumen Protocol 的协议细节、奖励机制缺乏证据，技术深度有限。",
+      "raw": {
+        "name": "far3x/lumen",
+        "url": "https://github.com/far3x/lumen",
+        "summary": "The official CLI for the Lumen Protocol & Local Prompt Generation.",
+        "stars": 70,
+        "language": "Python",
+        "topics": [
+          "ai",
+          "client",
+          "code",
+          "lumen",
+          "reward"
+        ],
+        "readme_excerpt": "The official CLI for the Lumen Protocol & Local Prompt Generation.\nTable of Contents\nWhy Lumen?\nFeatures\nPrerequisites\nInstallation & Troubleshooting\nCommands\nNetwork Commands\nLocal Prompt Generation\nConfiguration\nDocumentation\nContributing\nLicense\nWhy Lumen?\nLumen is a dual-purpose CLI designed for developers. It began as a powerful local tool to solve the tedious process of manual context building for LLMs and evolved into a gateway for developers to ethically contribute to the AI data economy.\n1. A Best-in-Class Local Prompt Helper: A 100% private utility for your daily AI-assisted development.\n2. A Gateway to the Data Economy: A secure bridge to the Lumen Protocol, allowing developers to ethically contribute their anonymized code and earn rewards.\nIf you find the local tools useful, please consider starring the repository!\nFeatures\nNetwork Interaction: Securely contribute your anonymized code to the Lumen Protocol and track your submission history.\nLocal Prompt Generation: Assemble entire codebases into a single, LLM-ready prompt without sending any data.\n100% Local Anonymization: All code sanitization for protocol contributions happens on your machine. Your raw code is never u"
+      },
+      "analysis": {
+        "summary": "Lumen 是 Python 编写的 CLI 工具，提供本地代码库提示词生成与匿名代码贡献至 Lumen Protocol 并获取奖励的功能。",
+        "tech_highlights": [
+          "本地将整个代码库组装为 LLM 可用的单条提示词，不上传数据",
+          "代码匿名化在本地完成，再提交至 Lumen Protocol",
+          "支持提交历史追踪与网络交互命令"
+        ],
+        "relevance_score": 5,
+        "reason": "本地提示词生成对 AI 辅助开发有一定实用价值，但项目生态与协议影响力有限，且 README 未提供可验证的协议细节或奖励机制证据，短期价值有限。",
+        "suggested_tags": [
+          "cli",
+          "llm",
+          "prompt-engineering",
+          "code-anonymization",
+          "python"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.45,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/localixai/localix-code",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "“自托管”表述可更精确：README 强调代理运行在用户自有机器、无自有模型，但未明确说明服务端是否可自托管。"
+            },
+            {
+              "field": "formatting",
+              "note": "suggested_tags 与 tags 为空，受众仅列 developer/researcher，缺少对普通使用者的区分。"
+            }
+          ],
+          "overall_comment": "准确概括了自托管编码代理平台与跨设备续接能力，技术点有 README 支撑；但成熟度与生态影响未验证，标签与受众信息偏简。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 7.45,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/patrickdappollonio/dux",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及“无需协议层/适配器、兼容现有 MCP 与 hooks”这一核心卖点，摘要略偏功能罗列。"
+            },
+            {
+              "field": "formatting",
+              "note": "tags 为空，受众仅 developer，未说明是否面向团队或研究者。"
+            }
+          ],
+          "overall_comment": "摘要与 README 一致，PTY 直连、多 worktree 并行等亮点具体；但项目规模小、成熟度未知，标签与受众信息不完整。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 7.25,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/threews/three.ws",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 7,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未说明核心 3D 生成依赖 three.ws 托管服务、仓库不含网站本体，易高估本地能力。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "“自动绑定骨骼”“AR 与口型同步”仅有 README 一句话支撑，缺少实现细节或示例验证。"
+            },
+            {
+              "field": "formatting",
+              "note": "tags 为空，受众未区分前端开发者与 Agent 开发者。"
+            }
+          ],
+          "overall_comment": "摘要准确覆盖 3D 生成、MCP 插件与 SDK 体系；但核心生成能力依赖外部托管服务，仓库仅含开发者侧代码，链上钱包属附加功能。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 7.5,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/future-agi/future-agi",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "“OpenTelemetry 相关可观测性”在 evidence 中无直接依据，属推断，应删除或标注未证实。"
+            },
+            {
+              "field": "originality",
+              "note": "追踪/评估/模拟/网关组合与现有 LLMOps 平台高度重叠，证据未体现独特技术突破。"
+            },
+            {
+              "field": "formatting",
+              "note": "tags 为空，受众未体现平台/运维角色。"
+            }
+          ],
+          "overall_comment": "准确概括 LLMOps 全链路闭环，与 Agent 评估高度相关；但同类平台较多，差异化与成熟度证据不足。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.0,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/orwa-mahmoud/nightshift",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "Coordinator 分配/合并机制、receipt 证据格式、时间线统计等均无实现细节，仅 README 概念性描述。"
+            },
+            {
+              "field": "relevance",
+              "note": "偏工作流与项目管理，对 AI/LLM 底层技术相关性弱于其他条目。"
+            },
+            {
+              "field": "formatting",
+              "note": "tags 为空，受众未说明是否面向团队协作场景。"
+            }
+          ],
+          "overall_comment": "五阶段工作流与 receipt 审计设计有特色，摘要准确；但技术细节多为概念描述，项目较新、成熟度未知。"
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": 7.95,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/FaustoS88/Pydantic-AI-Pinescript-Expert",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要未提及默认 OpenAI 与 OpenRouter 可切换，属次要遗漏。"
+            },
+            {
+              "field": "evidence",
+              "note": "RAGAS 评测结果细节未在摘录中给出，无法验证效果。"
+            }
+          ],
+          "overall_comment": "摘要准确覆盖核心实现，技术细节有 README 支撑（混合检索、MMR、RAGAS、可观测性），但应用场景局限于 Pine Script，通用性有限。"
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": 5.75,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/camunda/camunda-bpmn-js",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 3,
+            "originality": 4,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "relevance",
+              "note": "纯 BPMN 建模工具，无 AI/LLM/Agent 内容，与知识库主题不符。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "README 仅列出依赖组件，缺少实现机制或架构细节。"
+            }
+          ],
+          "overall_comment": "摘要准确，但项目是 BPMN 建模前端库，与 AI/LLM/Agent 无直接关联，相关性低；技术细节仅停留在依赖列举层面。"
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": 7.75,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/mnfst/manifest",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 5,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "未说明路由策略、回退触发条件等实现细节。"
+            }
+          ],
+          "overall_comment": "摘要准确，功能点（路由、回退、成本追踪、自托管）均有证据支持，与 AI 应用开发高度相关；但属 LLM 网关常见能力，创新性一般。"
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": 8.1,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/leeguooooo/wechat-use",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "摘要未体现需激活码、仅限个人研究用途及封号风险等关键限制。"
+            },
+            {
+              "field": "evidence",
+              "note": "Windows 版仅有限验收，能力矩阵细节未在摘录中完整给出。"
+            }
+          ],
+          "overall_comment": "摘要准确，CLI/MCP、全文搜索、实时监听、回执核对等细节有证据支撑，对 agent 工具集成有参考价值；但平台与版本限制严格且存在封号风险。"
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": 6.25,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/far3x/lumen",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 5,
+            "relevance": 6,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "未说明提示词组装方式、匿名化方法或协议交互细节。"
+            },
+            {
+              "field": "evidence",
+              "note": "奖励机制与协议可信度无可验证证据，摘要中“获取奖励”表述需谨慎。"
+            }
+          ],
+          "overall_comment": "摘要基本准确，本地提示词生成与本地匿名化有实用价值；但 Lumen Protocol 的协议细节、奖励机制缺乏证据，技术深度有限。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 10,
+        "total_count": 10,
+        "passed_count": 8
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-12-30.json",
+    "knowledge/articles/2026-12-30-github-trending-localixai-localix-code.json",
+    "knowledge/articles/2026-12-30-github-trending-patrickdappollonio-dux.json",
+    "knowledge/articles/2026-12-30-github-trending-threews-three-ws.json",
+    "knowledge/articles/2026-12-30-github-trending-future-agi-future-agi.json",
+    "knowledge/articles/2026-12-30-github-trending-orwa-mahmoud-nightshift.json",
+    "knowledge/articles/2026-12-30-github-trending-faustos88-pydantic-ai-pinescript-expert.json",
+    "knowledge/articles/2026-12-30-github-trending-mnfst-manifest.json",
+    "knowledge/articles/2026-12-30-github-trending-leeguooooo-wechat-use.json",
+    "knowledge/metrics/cost-2026-12-30.json"
+  ],
+  "flagged_at": "2026-12-30T21:47:59Z",
+  "iteration": 1,
+  "analyses_count": 2,
+  "analyses": [
+    {
+      "summary": "基于 bpmn-js 的可嵌入 Camunda BPMN 建模发行版，提供预打包或 npm 安装方式，复现 Camunda 建模产品体验。",
+      "tech_highlights": [
+        "基于 bpmn-js/diagram-js 构建，提供多种 BPMN 建模发行版",
+        "集成属性面板、元素模板、创建/追加扩展等 Camunda 建模能力",
+        "支持预打包分发与 npm 安装，便于嵌入 Web 应用",
+        "MIT 许可，依赖 bpmn-moddle 支持 Camunda 7/8 扩展"
+      ],
+      "relevance_score": 7,
+      "reason": "对需要嵌入 BPMN 流程建模能力的 Web 开发者有直接帮助，但属于特定领域（Camunda/BPMN）工具，影响范围有限。",
+      "suggested_tags": [
+        "bpmn",
+        "camunda",
+        "modeling",
+        "javascript",
+        "workflow"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "Lumen 是 Python 编写的 CLI 工具，提供本地代码库提示词生成与匿名代码贡献至 Lumen Protocol 并获取奖励的功能。",
+      "tech_highlights": [
+        "本地将整个代码库组装为 LLM 可用的单条提示词，不上传数据",
+        "代码匿名化在本地完成，再提交至 Lumen Protocol",
+        "支持提交历史追踪与网络交互命令"
+      ],
+      "relevance_score": 5,
+      "reason": "本地提示词生成对 AI 辅助开发有一定实用价值，但项目生态与协议影响力有限，且 README 未提供可验证的协议细节或奖励机制证据，短期价值有限。",
+      "suggested_tags": [
+        "cli",
+        "llm",
+        "prompt-engineering",
+        "code-anonymization",
+        "python"
+      ],
+      "audience": [
+        "developer"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.45,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/localixai/localix-code",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "“自托管”表述可更精确：README 强调代理运行在用户自有机器、无自有模型，但未明确说明服务端是否可自托管。"
+          },
+          {
+            "field": "formatting",
+            "note": "suggested_tags 与 tags 为空，受众仅列 developer/researcher，缺少对普通使用者的区分。"
+          }
+        ],
+        "overall_comment": "准确概括了自托管编码代理平台与跨设备续接能力，技术点有 README 支撑；但成熟度与生态影响未验证，标签与受众信息偏简。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 7.45,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/patrickdappollonio/dux",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及“无需协议层/适配器、兼容现有 MCP 与 hooks”这一核心卖点，摘要略偏功能罗列。"
+          },
+          {
+            "field": "formatting",
+            "note": "tags 为空，受众仅 developer，未说明是否面向团队或研究者。"
+          }
+        ],
+        "overall_comment": "摘要与 README 一致，PTY 直连、多 worktree 并行等亮点具体；但项目规模小、成熟度未知，标签与受众信息不完整。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 7.25,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/threews/three.ws",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 7,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未说明核心 3D 生成依赖 three.ws 托管服务、仓库不含网站本体，易高估本地能力。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "“自动绑定骨骼”“AR 与口型同步”仅有 README 一句话支撑，缺少实现细节或示例验证。"
+          },
+          {
+            "field": "formatting",
+            "note": "tags 为空，受众未区分前端开发者与 Agent 开发者。"
+          }
+        ],
+        "overall_comment": "摘要准确覆盖 3D 生成、MCP 插件与 SDK 体系；但核心生成能力依赖外部托管服务，仓库仅含开发者侧代码，链上钱包属附加功能。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 7.5,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/future-agi/future-agi",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "“OpenTelemetry 相关可观测性”在 evidence 中无直接依据，属推断，应删除或标注未证实。"
+          },
+          {
+            "field": "originality",
+            "note": "追踪/评估/模拟/网关组合与现有 LLMOps 平台高度重叠，证据未体现独特技术突破。"
+          },
+          {
+            "field": "formatting",
+            "note": "tags 为空，受众未体现平台/运维角色。"
+          }
+        ],
+        "overall_comment": "准确概括 LLMOps 全链路闭环，与 Agent 评估高度相关；但同类平台较多，差异化与成熟度证据不足。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.0,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/orwa-mahmoud/nightshift",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "Coordinator 分配/合并机制、receipt 证据格式、时间线统计等均无实现细节，仅 README 概念性描述。"
+          },
+          {
+            "field": "relevance",
+            "note": "偏工作流与项目管理，对 AI/LLM 底层技术相关性弱于其他条目。"
+          },
+          {
+            "field": "formatting",
+            "note": "tags 为空，受众未说明是否面向团队协作场景。"
+          }
+        ],
+        "overall_comment": "五阶段工作流与 receipt 审计设计有特色，摘要准确；但技术细节多为概念描述，项目较新、成熟度未知。"
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": 7.95,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/FaustoS88/Pydantic-AI-Pinescript-Expert",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要未提及默认 OpenAI 与 OpenRouter 可切换，属次要遗漏。"
+          },
+          {
+            "field": "evidence",
+            "note": "RAGAS 评测结果细节未在摘录中给出，无法验证效果。"
+          }
+        ],
+        "overall_comment": "摘要准确覆盖核心实现，技术细节有 README 支撑（混合检索、MMR、RAGAS、可观测性），但应用场景局限于 Pine Script，通用性有限。"
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": 5.75,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/camunda/camunda-bpmn-js",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 3,
+          "originality": 4,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "relevance",
+            "note": "纯 BPMN 建模工具，无 AI/LLM/Agent 内容，与知识库主题不符。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "README 仅列出依赖组件，缺少实现机制或架构细节。"
+          }
+        ],
+        "overall_comment": "摘要准确，但项目是 BPMN 建模前端库，与 AI/LLM/Agent 无直接关联，相关性低；技术细节仅停留在依赖列举层面。"
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": 7.75,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/mnfst/manifest",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 5,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "未说明路由策略、回退触发条件等实现细节。"
+          }
+        ],
+        "overall_comment": "摘要准确，功能点（路由、回退、成本追踪、自托管）均有证据支持，与 AI 应用开发高度相关；但属 LLM 网关常见能力，创新性一般。"
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": 8.1,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/leeguooooo/wechat-use",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "摘要未体现需激活码、仅限个人研究用途及封号风险等关键限制。"
+          },
+          {
+            "field": "evidence",
+            "note": "Windows 版仅有限验收，能力矩阵细节未在摘录中完整给出。"
+          }
+        ],
+        "overall_comment": "摘要准确，CLI/MCP、全文搜索、实时监听、回执核对等细节有证据支撑，对 agent 工具集成有参考价值；但平台与版本限制严格且存在封号风险。"
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": 6.25,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/far3x/lumen",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 5,
+          "relevance": 6,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "未说明提示词组装方式、匿名化方法或协议交互细节。"
+          },
+          {
+            "field": "evidence",
+            "note": "奖励机制与协议可信度无可验证证据，摘要中“获取奖励”表述需谨慎。"
+          }
+        ],
+        "overall_comment": "摘要基本准确，本地提示词生成与本地匿名化有实用价值；但 Lumen Protocol 的协议细节、奖励机制缺乏证据，技术深度有限。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 10,
+      "total_count": 10,
+      "passed_count": 8
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,32 @@
+{
+  "id": "github-20261230-faustos88-pydantic-ai-pinescript-expert",
+  "title": "FaustoS88/Pydantic-AI-Pinescript-Expert: 基于 Pydantic AI 的 Pine Script v6 RAG 智能体，用 pgvector 混合检索官方文档，",
+  "source": "github-trending",
+  "source_url": "https://github.com/FaustoS88/Pydantic-AI-Pinescript-Expert",
+  "collected_at": "2026-12-30T21:46:52Z",
+  "summary": "基于 Pydantic AI 的 Pine Script v6 RAG 智能体，用 pgvector 混合检索官方文档，生成指标与策略代码，附 Streamlit 界面与 RAGAS 评测。",
+  "analysis": {
+    "tech_highlights": [
+      "PostgreSQL + pgvector 混合检索：向量与全文结果按排名融合，再用 MMR 去重",
+      "基于 Pydantic AI 的检索工具式 RAG 智能体，默认 OpenAI，可切换 OpenRouter 模型",
+      "提供 Streamlit 网页、交互式 shell 和命令行三种接口，网页端保留会话历史",
+      "用 RAGAS 对近期 Pine Script 特性做有/无文档对比评测，并支持 Logfire/Langfuse 追踪耗时、token 与成本"
+    ],
+    "relevance_score": 6,
+    "reason": "工程实现完整（混合检索、MMR、评测、可观测性），对构建领域 RAG 智能体有参考价值；但应用场景局限于 TradingView Pine Script，通用性有限，且评测结果细节未在摘录中给出。",
+    "risks": []
+  },
+  "tags": [
+    "rag",
+    "pydantic-ai",
+    "pgvector",
+    "pinescript",
+    "tradingview",
+    "ai-agent"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}
