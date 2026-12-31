@@ -1,0 +1,30 @@
+{
+  "id": "github-20261231-spardanviro-godot-ai",
+  "title": "spardanviro/Godot_AI: Godot 4.7 编辑器原生 C++ AI 助手模块，支持多 LLM 提供商、GDScript 生成执行与场景感知上下",
+  "source": "github-trending",
+  "source_url": "https://github.com/spardanviro/Godot_AI",
+  "collected_at": "2026-12-31T19:16:41Z",
+  "summary": "Godot 4.7 编辑器原生 C++ AI 助手模块，支持多 LLM 提供商、GDScript 生成执行与场景感知上下文。",
+  "analysis": {
+    "tech_highlights": [
+      "以原生 C++ 模块形式编译进 Godot 编辑器，而非 GDExtension 或普通插件",
+      "集成 Anthropic、OpenAI 兼容接口、Gemini、DeepSeek、GLM 多提供商",
+      "支持 AI 生成脚本的执行、权限控制、检查点与错误监控",
+      "按需注入 API 文档与常见陷阱，避免无关主题的静态开销"
+    ],
+    "relevance_score": 6,
+    "reason": "对 Godot 编辑器 AI 集成有实用价值，但需从引擎源码编译且绑定 4.7 开发版，受众较窄，短期通用价值有限。",
+    "risks": []
+  },
+  "tags": [
+    "godot",
+    "llm",
+    "editor-plugin",
+    "cpp",
+    "gdscript"
+  ],
+  "audience": [
+    "developer"
+  ],
+  "status": "reviewed"
+}

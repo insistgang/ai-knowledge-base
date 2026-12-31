@@ -1,0 +1,31 @@
+{
+  "id": "github-20261231-hitsz-tmg-kalm-embedding",
+  "title": "HITsz-TMG/KaLM-Embedding: KaLM-Embedding 多语言文本嵌入模型家族的训练与评测代码，含 Gemma3-12B、V2.5 等模型权重、预",
+  "source": "github-trending",
+  "source_url": "https://github.com/HITsz-TMG/KaLM-Embedding",
+  "collected_at": "2026-12-31T19:16:41Z",
+  "summary": "KaLM-Embedding 多语言文本嵌入模型家族的训练与评测代码，含 Gemma3-12B、V2.5 等模型权重、预训练/微调数据集及 LMEB 长程记忆评测基准。",
+  "analysis": {
+    "tech_highlights": [
+      "提供从 0.5B 到 12B 的多语言嵌入模型检查点（含 GGUF 量化版本）",
+      "开源预训练与多语言微调数据集，支持复现训练流程",
+      "提出 LMEB 长程记忆嵌入评测基准",
+      "两阶段训练方法适配 Qwen2 等基座模型"
+    ],
+    "relevance_score": 8,
+    "reason": "面向检索与嵌入模型开发，代码、权重、数据与评测基准齐全，可直接用于训练和评测多语言嵌入模型，对检索/RAG 方向开发者有直接帮助；但属于模型发布类项目，非底层框架级突破。",
+    "risks": []
+  },
+  "tags": [
+    "embedding",
+    "retrieval",
+    "multilingual",
+    "llm",
+    "benchmark"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

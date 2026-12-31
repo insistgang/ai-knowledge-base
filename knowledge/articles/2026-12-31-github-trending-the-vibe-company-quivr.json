@@ -1,0 +1,32 @@
+{
+  "id": "github-20261231-the-vibe-company-quivr",
+  "title": "The-Vibe-Company/quivr: Quivr 是一个 Go 编写的开源引擎，将持续内容流（文档、图片）转为混合搜索与告警，支持 HTTP API、数据源接",
+  "source": "github-trending",
+  "source_url": "https://github.com/The-Vibe-Company/quivr",
+  "collected_at": "2026-12-31T19:16:41Z",
+  "summary": "Quivr 是一个 Go 编写的开源引擎，将持续内容流（文档、图片）转为混合搜索与告警，支持 HTTP API、数据源接入、插件扩展格式/模型/业务规则。",
+  "analysis": {
+    "tech_highlights": [
+      "持久化摄取（durable ingestion）与混合搜索（hybrid search）结合",
+      "基于插件的可扩展架构：文件格式解析、内容预处理、告警规则检查",
+      "支持通过 HTTP API 或连接数据源持续收集内容，新内容可搜索时触发告警",
+      "Go 后端 + Docker Compose 本地部署，含 Python 嵌入服务"
+    ],
+    "relevance_score": 7,
+    "reason": "面向 RAG/内容监控场景的完整开源引擎，插件化设计与混合搜索对开发者有直接参考价值；但项目较新、生态与成熟度尚待验证，且 README 未提供性能或基准数据。",
+    "risks": []
+  },
+  "tags": [
+    "rag",
+    "hybrid-search",
+    "go",
+    "content-monitoring",
+    "plugin-architecture",
+    "vector-database"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "github-20261231-tencentcloudadp-youtu-vl",
+  "title": "TencentCloudADP/youtu-vl: 腾讯云 ADP 的 Youtu-VL 项目，含 GUI-only 桌面智能体 Youtu-VL-GUI（仅用截图、鼠标、",
+  "source": "github-trending",
+  "source_url": "https://github.com/TencentCloudADP/youtu-vl",
+  "collected_at": "2026-12-31T19:16:41Z",
+  "summary": "腾讯云 ADP 的 Youtu-VL 项目，含 GUI-only 桌面智能体 Youtu-VL-GUI（仅用截图、鼠标、键盘操作 macOS/Windows/Ubuntu）及统一视觉-语言监督的 Youtu-VL 模型。",
+  "analysis": {
+    "tech_highlights": [
+      "GUI-only 智能体，不依赖 shell 或应用 API，仅凭截图与鼠标键盘跨三平台操作",
+      "35B 参数模型每 token 仅激活 3B（MoE 稀疏激活），兼顾性能与推理成本",
+      "README 称在 Windows Agent Arena 通过率由 61.0% 提升至 67.5%，并完成 OfficeBench 206/300、WordEval 458/642",
+      "统一视觉-语言监督（Unified Vision-Language Supervision）方法"
+    ],
+    "relevance_score": 7,
+    "reason": "面向计算机使用（computer use）智能体的开源工作，提供跨平台 GUI-only 方案与基准结果，对智能体/多模态研究有直接参考价值；但仓库语言标注为 unknown、无 topics，且 README 中的排名与分数为项目自述，未经独立核实，故未给更高分。",
+    "risks": []
+  },
+  "tags": [
+    "gui-agent",
+    "computer-use",
+    "vision-language-model",
+    "multimodal",
+    "moe",
+    "benchmark"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

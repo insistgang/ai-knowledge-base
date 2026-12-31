@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T19:16:41Z",
+  "budget": {
+    "budget_usd": 0.13,
+    "current_cost_usd": 0.00400329,
+    "remaining_usd": 0.12599671,
+    "exceeded": false
+  },
+  "runs": [
+    {
+      "calls": 10,
+      "prompt_tokens": 6440,
+      "completion_tokens": 2449,
+      "prompt_cache_hit_tokens": 1152,
+      "prompt_cache_miss_tokens": 4634,
+      "total_tokens": 8889,
+      "estimated_cost_usd": 0.00226606,
+      "source": "github",
+      "model": "DeepSeek-Flash"
+    },
+    {
+      "calls": 2,
+      "prompt_tokens": 6739,
+      "completion_tokens": 1242,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 3126,
+      "total_tokens": 7981,
+      "estimated_cost_usd": 0.00173723,
+      "source": "workflow",
+      "model": "DeepSeek-Flash"
+    }
+  ],
+  "total": {
+    "calls": 12,
+    "prompt_tokens": 13179,
+    "completion_tokens": 3691,
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 7760,
+    "total_tokens": 16870,
+    "estimated_cost_usd": 0.00400329
+  },
+  "calls": [
+    {
+      "source": "github",
+      "item_name": "TencentCloudADP/youtu-vl",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 654,
+      "completion_tokens": 302,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 0,
+      "total_tokens": 956,
+      "estimated_cost_usd": 0.0002793
+    },
+    {
+      "source": "github",
+      "item_name": "Kyvin-Guan/markdownFly",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 657,
+      "completion_tokens": 234,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 529,
+      "total_tokens": 891,
+      "estimated_cost_usd": 0.00022013
+    },
+    {
+      "source": "github",
+      "item_name": "HITsz-TMG/KaLM-Embedding",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 655,
+      "completion_tokens": 254,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 527,
+      "total_tokens": 909,
+      "estimated_cost_usd": 0.00023183
+    },
+    {
+      "source": "github",
+      "item_name": "The-Vibe-Company/quivr",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 678,
+      "completion_tokens": 254,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 550,
+      "total_tokens": 932,
+      "estimated_cost_usd": 0.00023528
+    },
+    {
+      "source": "github",
+      "item_name": "badlogic/pi-roam-computer-use",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 624,
+      "completion_tokens": 223,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 496,
+      "total_tokens": 847,
+      "estimated_cost_usd": 0.00020858
+    },
+    {
+      "source": "github",
+      "item_name": "rust-spielberg/G.L.A.S.S",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 598,
+      "completion_tokens": 217,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 470,
+      "total_tokens": 815,
+      "estimated_cost_usd": 0.00020108
+    },
+    {
+      "source": "github",
+      "item_name": "anrgct/autodev-codebase",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 586,
+      "completion_tokens": 301,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 458,
+      "total_tokens": 887,
+      "estimated_cost_usd": 0.00024968
+    },
+    {
+      "source": "github",
+      "item_name": "JerryZLiu/Dayflow",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 637,
+      "completion_tokens": 187,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 509,
+      "total_tokens": 824,
+      "estimated_cost_usd": 0.00018893
+    },
+    {
+      "source": "github",
+      "item_name": "inclusionAI/Agent-Venus",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 724,
+      "completion_tokens": 251,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 596,
+      "total_tokens": 975,
+      "estimated_cost_usd": 0.00024038
+    },
+    {
+      "source": "github",
+      "item_name": "spardanviro/Godot_AI",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 627,
+      "completion_tokens": 226,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 499,
+      "total_tokens": 853,
+      "estimated_cost_usd": 0.00021083
+    },
+    {
+      "source": "workflow",
+      "item_name": "review",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 3485,
+      "completion_tokens": 607,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 0,
+      "total_tokens": 4092,
+      "estimated_cost_usd": 0.00088695
+    },
+    {
+      "source": "workflow",
+      "item_name": "review",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 3254,
+      "completion_tokens": 635,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 3126,
+      "total_tokens": 3889,
+      "estimated_cost_usd": 0.00085028
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "github-20261231-anrgct-autodev-codebase",
+  "title": "anrgct/autodev-codebase: 基于向量嵌入的代码语义搜索工具，提供 MCP 服务器与纯 CLI 模式，支持 Ollama 本地嵌入与重排，可离线运行并",
+  "source": "github-trending",
+  "source_url": "https://github.com/anrgct/autodev-codebase",
+  "collected_at": "2026-12-31T19:16:41Z",
+  "summary": "基于向量嵌入的代码语义搜索工具，提供 MCP 服务器与纯 CLI 模式，支持 Ollama 本地嵌入与重排，可离线运行并保护代码隐私。",
+  "analysis": {
+    "tech_highlights": [
+      "向量嵌入语义搜索，集成 Qdrant 向量数据库",
+      "MCP 服务器（HTTP/SSE/stdio 适配器），可接入 AI 编码助手",
+      "支持 Ollama 本地嵌入与重排，实现完全离线与隐私保护",
+      "Tree-sitter 解析，声称支持 40+ 编程语言",
+      "调用图分析与依赖分析缓存，支持实时文件监听自动更新索引",
+      "多模型提供商集成（OpenAI、Ollama、Jina、Gemini、Mistral、OpenRouter、Vercel）"
+    ],
+    "relevance_score": 7,
+    "reason": "面向代码语义检索与 AI 编码助手集成的实用工具，MCP 支持与本地离线能力对开发者有直接帮助；但同类工具较多，且项目成熟度、社区采用情况与性能声明无法从给定信息核实。",
+    "risks": []
+  },
+  "tags": [
+    "code-search",
+    "semantic-search",
+    "mcp",
+    "vector-embeddings",
+    "ollama",
+    "typescript",
+    "qdrant",
+    "tree-sitter"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

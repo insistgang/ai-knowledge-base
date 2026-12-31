@@ -1,0 +1,814 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-12-31T19:16:41Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 6,
+      "source": "github",
+      "source_index": 5,
+      "alignment_valid": true,
+      "weighted_total": 6.05,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/rust-spielberg/G.L.A.S.S",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 4,
+        "relevance": 7,
+        "originality": 5,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "README 摘录仅描述界面流程，未提供合成流水线、自愈调试或浏览器执行的技术实现细节"
+        },
+        {
+          "field": "originality",
+          "note": "端到端代码合成与自愈调试概念常见，证据未体现独特技术贡献"
+        },
+        {
+          "field": "formatting",
+          "note": "topics 为空，标签与受众信息不完整"
+        }
+      ],
+      "overall_comment": "定位清晰的黑客松演示项目，但证据以 UI 流程为主，缺少架构、基准与可用性细节。",
+      "raw": {
+        "name": "rust-spielberg/G.L.A.S.S",
+        "url": "https://github.com/rust-spielberg/G.L.A.S.S",
+        "summary": "G.L.A.S.S. (Guided Language Agent for Software Synthesis) is an autonomous software synthesis engine built for real-time code generation, interactive execution, and self-healing debugging loops. Developed for the Nebius x NVIDIA Global AI Hackathon, bridges raw LLM reasoning with a visual software synthesis pipeline.Powered by open-source NVIDIA ",
+        "stars": 69,
+        "language": "JavaScript",
+        "topics": [],
+        "readme_excerpt": "G.L.A.S.S. Guided Language Agent for Software Synthesis\nG.L.A.S.S. (Guided Language Agent for Software Synthesis) is an autonomous, end-to-end software synthesis pipeline designed to turn complex natural language specifications into verified, modular, multi-file software applications with real-time in-browser execution.\n📸 Complete Visual Walkthrough & System Workflow\nBelow is the step-by-step UI/UX operational flow of G.L.A.S.S., mapping out each phase from initial landing to automated GitHub deployment.\n1. Hero Landing Page\nThe entry point of G.L.A.S.S. features a high-aesthetic dark glassmorphism portal driven by dynamic radial background lighting and a central glowing white orb. It establishes system availability (\"Available for New Tasks\") and provides a single, high-impact initiation button (\"Let's Go\") to launch the synthesis engine.\n2. Primary Workspace (Playground #1)\nThe primary prompt intake canvas where developers specify application architecture, feature sets, layout choices, and framework requirements. Designed for high-clarity prompt entry before initiating the background agent-pipeline.\n3. Mind Orb Loading State (Enforced 5s UI/UX Feedback State)\nTo give users and sc"
+      },
+      "analysis": {
+        "summary": "G.L.A.S.S. 是黑客松项目，用 LLM 将自然语言规格转为多文件应用，支持浏览器内实时执行与自愈调试，前端为 JavaScript。",
+        "tech_highlights": [
+          "自然语言规格到多文件模块化应用的端到端合成流水线",
+          "浏览器内实时执行与自愈调试循环",
+          "面向黑客松的视觉化 UI 工作流（玻璃拟态界面、加载反馈状态）"
+        ],
+        "relevance_score": 5,
+        "reason": "项目定位为黑客松演示型 AI 软件合成引擎，概念有价值，但 README 摘录以 UI 流程展示为主，缺少可核实的架构细节、基准测试或生产可用性证据，短期对开发/研究的直接帮助有限。",
+        "suggested_tags": [
+          "llm",
+          "code-generation",
+          "ai-agent",
+          "software-synthesis",
+          "javascript"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "source": "github",
+      "source_index": 7,
+      "alignment_valid": true,
+      "weighted_total": 6.4,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/JerryZLiu/Dayflow",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 5,
+        "relevance": 6,
+        "originality": 6,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "未说明屏幕捕获、AI 分析流程或本地模型集成的具体实现"
+        },
+        {
+          "field": "relevance",
+          "note": "偏个人效率工具，对 AI/LLM 技术研究的直接帮助有限"
+        }
+      ],
+      "overall_comment": "本地优先隐私设计与多 LLM 支持有实用价值，但属个人生产力工具，技术细节有限。",
+      "raw": {
+        "name": "JerryZLiu/Dayflow",
+        "url": "https://github.com/JerryZLiu/Dayflow",
+        "summary": "The automatic work journal/time tracker. Privately turns your screen into a timeline of what you actually accomplished. Open-source and local-first.",
+        "stars": 7672,
+        "language": "Swift",
+        "topics": [
+          "ai",
+          "chatgpt",
+          "claude",
+          "gemini",
+          "llm",
+          "lmstudio",
+          "local-first",
+          "macos",
+          "ollama",
+          "productivity",
+          "productivity-tools",
+          "screen-recording",
+          "swift",
+          "time",
+          "time-tracker",
+          "time-tracking",
+          "timeline",
+          "work-journal"
+        ],
+        "readme_excerpt": "A private, automatic work journal for Mac.\nDayflow understands the work you do on your Mac and turns it into a clear timeline of your day.\nBuilt from the ground up for privacy, it’s open source, local-first, and can run entirely with local AI.\n<a href=\"\nAutomatic Timeline\nDayflow turns raw screen activity into a chronological timeline of what you actually did, so you can reconstruct the day without timers or manual notes.\nDaily Standup\nSee a GitHub-style activity grid of your day, plus yesterday's highlights, today's priorities, and blockers, so you can walk into standup with the update already written.\nWeekly Review\nSee your week at a glance: when you were focused, where time went, which apps dominated, and what pulled you off track.\nChat With Your Work Journal\nAsk questions about your day/week/year and get answers grounded in your timeline instead of digging through notes, screenshots, or memory.\nWhat Dayflow Does\nDayflow runs quietly on your Mac and builds a useful record of your day from your screen activity.\nFeature How it works Why it's useful\nAutomatic timeline Dayflow captures lightweight screen chunks, analyzes them with your chosen AI provider, and turns the day into acti"
+      },
+      "analysis": {
+        "summary": "Dayflow 是 macOS 开源本地优先的自动工作日志工具，通过截屏片段与 AI 分析生成时间线、站会摘要和周回顾，支持本地模型。",
+        "tech_highlights": [
+          "Swift 原生 macOS 应用，自动捕获屏幕片段并生成活动时间线",
+          "支持本地 AI（Ollama/LM Studio）与云端 LLM 多提供商切换",
+          "基于时间线的自然语言问答与站会/周报自动生成"
+        ],
+        "relevance_score": 6,
+        "reason": "本地优先的隐私设计和对多 LLM 提供商的支持有实用价值，但属于个人生产力工具，对开发/研究的直接技术帮助有限，且 README 未提供性能或架构细节。",
+        "suggested_tags": [
+          "macos",
+          "local-first",
+          "llm",
+          "productivity",
+          "swift",
+          "time-tracking"
+        ],
+        "audience": [
+          "developer",
+          "end-user"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 7.75,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/TencentCloudADP/youtu-vl",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 8,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "formatting",
+              "note": "仓库 language 为 unknown 且 topics 为空，标签与受众信息不完整"
+            },
+            {
+              "field": "summary",
+              "note": "未说明基准分数为项目自述、未经独立核实"
+            }
+          ],
+          "overall_comment": "准确概括了 GUI-only 智能体与统一视觉-语言监督两条主线，技术细节（MoE 3B/35B、基准分数）有 README 支撑；但仓库语言为 unknown、无 topics，标签与受众信息缺失，且排名为自述未核实。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 7.25,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/Kyvin-Guan/markdownFly",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "缺少生成质量、性能或与同类工具对比的量化证据"
+            }
+          ],
+          "overall_comment": "摘要准确，Agent Skills 集成与纯 Node 生成原生 PPTX 是亮点；但属特定场景工具，技术深度受 README 限制，未提供性能或对比数据。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 7.6,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/HITsz-TMG/KaLM-Embedding",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "两阶段训练与 LMEB 基准的具体方法细节在证据中不足"
+            }
+          ],
+          "overall_comment": "模型、数据、评测基准齐全，LMEB 基准与两阶段训练有特色；但 README 摘录对训练方法细节有限，技术深度只能给中等。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 7.0,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/The-Vibe-Company/quivr",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "缺少性能数据、嵌入模型细节与基准结果"
+            },
+            {
+              "field": "summary",
+              "note": "未提示项目较新、成熟度待验证"
+            }
+          ],
+          "overall_comment": "摘要准确描述摄取、混合搜索与告警插件架构；但 README 未给出性能、基准或模型细节，技术深度证据有限，且项目成熟度未验证。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 7.6,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/badlogic/pi-roam-computer-use",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "缺少稳定性、兼容性测试或性能数据"
+            },
+            {
+              "field": "summary",
+              "note": "未在摘要中体现实验性与 Windows 端验证有限的风险"
+            }
+          ],
+          "overall_comment": "后台计算机使用与远程桌面双能力描述准确，权限模型有说明；但项目自述为实验性、Windows 端仅单机验证，可靠性证据薄弱。"
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": 6.05,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/rust-spielberg/G.L.A.S.S",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 4,
+            "relevance": 7,
+            "originality": 5,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "README 摘录仅描述界面流程，未提供合成流水线、自愈调试或浏览器执行的技术实现细节"
+            },
+            {
+              "field": "originality",
+              "note": "端到端代码合成与自愈调试概念常见，证据未体现独特技术贡献"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 为空，标签与受众信息不完整"
+            }
+          ],
+          "overall_comment": "定位清晰的黑客松演示项目，但证据以 UI 流程为主，缺少架构、基准与可用性细节。"
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": 7.8,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/anrgct/autodev-codebase",
+          "scores": {
+            "summary_quality": 9,
+            "technical_depth": 8,
+            "relevance": 8,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "“10-50x 更快”等性能声明无基准数据支撑"
+            },
+            {
+              "field": "originality",
+              "note": "语义代码搜索与 MCP 集成属常见组合，特色有限"
+            },
+            {
+              "field": "formatting",
+              "note": "topics 为空，标签缺失"
+            }
+          ],
+          "overall_comment": "功能描述具体，MCP 与本地离线能力对开发者有直接价值；性能声明与成熟度缺乏证据。"
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": 6.4,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/JerryZLiu/Dayflow",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 5,
+            "relevance": 6,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "未说明屏幕捕获、AI 分析流程或本地模型集成的具体实现"
+            },
+            {
+              "field": "relevance",
+              "note": "偏个人效率工具，对 AI/LLM 技术研究的直接帮助有限"
+            }
+          ],
+          "overall_comment": "本地优先隐私设计与多 LLM 支持有实用价值，但属个人生产力工具，技术细节有限。"
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": 7.65,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/inclusionAI/Agent-Venus",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 9,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "基准成绩与安全分数均为项目自述，缺少独立验证或方法细节"
+            },
+            {
+              "field": "formatting",
+              "note": "仓库主语言标为 JavaScript，与模型项目定位不符，可能影响受众判断"
+            }
+          ],
+          "overall_comment": "智能体模型家族信息较完整，覆盖能力与安全评测；基准成绩为自述，需独立验证。"
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": 7.1,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/spardanviro/Godot_AI",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "未提供权限控制、检查点与错误监控的具体实现细节"
+            },
+            {
+              "field": "relevance",
+              "note": "面向 Godot 4.7 开发版，适用场景较窄"
+            }
+          ],
+          "overall_comment": "Godot 原生模块集成方式与多提供商支持描述具体，但绑定开发版且受众较窄。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 10,
+        "total_count": 10,
+        "passed_count": 8
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2026-12-31.json",
+    "knowledge/articles/2026-12-31-github-trending-tencentcloudadp-youtu-vl.json",
+    "knowledge/articles/2026-12-31-github-trending-kyvin-guan-markdownfly.json",
+    "knowledge/articles/2026-12-31-github-trending-hitsz-tmg-kalm-embedding.json",
+    "knowledge/articles/2026-12-31-github-trending-the-vibe-company-quivr.json",
+    "knowledge/articles/2026-12-31-github-trending-badlogic-pi-roam-computer-use.json",
+    "knowledge/articles/2026-12-31-github-trending-anrgct-autodev-codebase.json",
+    "knowledge/articles/2026-12-31-github-trending-inclusionai-agent-venus.json",
+    "knowledge/articles/2026-12-31-github-trending-spardanviro-godot-ai.json",
+    "knowledge/metrics/cost-2026-12-31.json"
+  ],
+  "flagged_at": "2026-12-31T19:17:37Z",
+  "iteration": 1,
+  "analyses_count": 2,
+  "analyses": [
+    {
+      "summary": "G.L.A.S.S. 是黑客松项目，用 LLM 将自然语言规格转为多文件应用，支持浏览器内实时执行与自愈调试，前端为 JavaScript。",
+      "tech_highlights": [
+        "自然语言规格到多文件模块化应用的端到端合成流水线",
+        "浏览器内实时执行与自愈调试循环",
+        "面向黑客松的视觉化 UI 工作流（玻璃拟态界面、加载反馈状态）"
+      ],
+      "relevance_score": 5,
+      "reason": "项目定位为黑客松演示型 AI 软件合成引擎，概念有价值，但 README 摘录以 UI 流程展示为主，缺少可核实的架构细节、基准测试或生产可用性证据，短期对开发/研究的直接帮助有限。",
+      "suggested_tags": [
+        "llm",
+        "code-generation",
+        "ai-agent",
+        "software-synthesis",
+        "javascript"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "Dayflow 是 macOS 开源本地优先的自动工作日志工具，通过截屏片段与 AI 分析生成时间线、站会摘要和周回顾，支持本地模型。",
+      "tech_highlights": [
+        "Swift 原生 macOS 应用，自动捕获屏幕片段并生成活动时间线",
+        "支持本地 AI（Ollama/LM Studio）与云端 LLM 多提供商切换",
+        "基于时间线的自然语言问答与站会/周报自动生成"
+      ],
+      "relevance_score": 6,
+      "reason": "本地优先的隐私设计和对多 LLM 提供商的支持有实用价值，但属于个人生产力工具，对开发/研究的直接技术帮助有限，且 README 未提供性能或架构细节。",
+      "suggested_tags": [
+        "macos",
+        "local-first",
+        "llm",
+        "productivity",
+        "swift",
+        "time-tracking"
+      ],
+      "audience": [
+        "developer",
+        "end-user"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 7.75,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/TencentCloudADP/youtu-vl",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 8,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "formatting",
+            "note": "仓库 language 为 unknown 且 topics 为空，标签与受众信息不完整"
+          },
+          {
+            "field": "summary",
+            "note": "未说明基准分数为项目自述、未经独立核实"
+          }
+        ],
+        "overall_comment": "准确概括了 GUI-only 智能体与统一视觉-语言监督两条主线，技术细节（MoE 3B/35B、基准分数）有 README 支撑；但仓库语言为 unknown、无 topics，标签与受众信息缺失，且排名为自述未核实。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 7.25,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/Kyvin-Guan/markdownFly",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "缺少生成质量、性能或与同类工具对比的量化证据"
+          }
+        ],
+        "overall_comment": "摘要准确，Agent Skills 集成与纯 Node 生成原生 PPTX 是亮点；但属特定场景工具，技术深度受 README 限制，未提供性能或对比数据。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 7.6,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/HITsz-TMG/KaLM-Embedding",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "两阶段训练与 LMEB 基准的具体方法细节在证据中不足"
+          }
+        ],
+        "overall_comment": "模型、数据、评测基准齐全，LMEB 基准与两阶段训练有特色；但 README 摘录对训练方法细节有限，技术深度只能给中等。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 7.0,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/The-Vibe-Company/quivr",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "缺少性能数据、嵌入模型细节与基准结果"
+          },
+          {
+            "field": "summary",
+            "note": "未提示项目较新、成熟度待验证"
+          }
+        ],
+        "overall_comment": "摘要准确描述摄取、混合搜索与告警插件架构；但 README 未给出性能、基准或模型细节，技术深度证据有限，且项目成熟度未验证。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 7.6,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/badlogic/pi-roam-computer-use",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "缺少稳定性、兼容性测试或性能数据"
+          },
+          {
+            "field": "summary",
+            "note": "未在摘要中体现实验性与 Windows 端验证有限的风险"
+          }
+        ],
+        "overall_comment": "后台计算机使用与远程桌面双能力描述准确，权限模型有说明；但项目自述为实验性、Windows 端仅单机验证，可靠性证据薄弱。"
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": 6.05,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/rust-spielberg/G.L.A.S.S",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 4,
+          "relevance": 7,
+          "originality": 5,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "README 摘录仅描述界面流程，未提供合成流水线、自愈调试或浏览器执行的技术实现细节"
+          },
+          {
+            "field": "originality",
+            "note": "端到端代码合成与自愈调试概念常见，证据未体现独特技术贡献"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 为空，标签与受众信息不完整"
+          }
+        ],
+        "overall_comment": "定位清晰的黑客松演示项目，但证据以 UI 流程为主，缺少架构、基准与可用性细节。"
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": 7.8,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/anrgct/autodev-codebase",
+        "scores": {
+          "summary_quality": 9,
+          "technical_depth": 8,
+          "relevance": 8,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "“10-50x 更快”等性能声明无基准数据支撑"
+          },
+          {
+            "field": "originality",
+            "note": "语义代码搜索与 MCP 集成属常见组合，特色有限"
+          },
+          {
+            "field": "formatting",
+            "note": "topics 为空，标签缺失"
+          }
+        ],
+        "overall_comment": "功能描述具体，MCP 与本地离线能力对开发者有直接价值；性能声明与成熟度缺乏证据。"
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": 6.4,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/JerryZLiu/Dayflow",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 5,
+          "relevance": 6,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "未说明屏幕捕获、AI 分析流程或本地模型集成的具体实现"
+          },
+          {
+            "field": "relevance",
+            "note": "偏个人效率工具，对 AI/LLM 技术研究的直接帮助有限"
+          }
+        ],
+        "overall_comment": "本地优先隐私设计与多 LLM 支持有实用价值，但属个人生产力工具，技术细节有限。"
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": 7.65,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/inclusionAI/Agent-Venus",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 9,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "基准成绩与安全分数均为项目自述，缺少独立验证或方法细节"
+          },
+          {
+            "field": "formatting",
+            "note": "仓库主语言标为 JavaScript，与模型项目定位不符，可能影响受众判断"
+          }
+        ],
+        "overall_comment": "智能体模型家族信息较完整，覆盖能力与安全评测；基准成绩为自述，需独立验证。"
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": 7.1,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/spardanviro/Godot_AI",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "未提供权限控制、检查点与错误监控的具体实现细节"
+          },
+          {
+            "field": "relevance",
+            "note": "面向 Godot 4.7 开发版，适用场景较窄"
+          }
+        ],
+        "overall_comment": "Godot 原生模块集成方式与多提供商支持描述具体，但绑定开发版且受众较窄。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 10,
+      "total_count": 10,
+      "passed_count": 8
+    }
+  },
+  "errors": []
+}
