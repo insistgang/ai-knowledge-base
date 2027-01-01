@@ -1,0 +1,204 @@
+{
+  "source": "github",
+  "collected_at": "2027-01-01T19:15:35Z",
+  "items": [
+    {
+      "name": "xbtlin/ai-berkshire",
+      "url": "https://github.com/xbtlin/ai-berkshire",
+      "summary": "AI 时代的伯克希尔：支持 Claude Code / Codex / WorkBuddy 的价值投资研究框架。巴菲特·芒格·段永平·李录四大师方法论 + 多Agent并行研究。 | AI-era Berkshire: a value investing research framework for Claude Code / Codex / WorkBuddy. 4 masters' methodologies + multi-agent adversarial analysis.",
+      "stars": 17614,
+      "language": "HTML",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "anthropic",
+        "berkshire-hathaway",
+        "charlie-munger",
+        "china-stock",
+        "claude",
+        "claude-code",
+        "financial-analysis",
+        "fintech",
+        "fundamental-analysis",
+        "investment",
+        "investment-research",
+        "llm",
+        "mcp",
+        "portfolio-management",
+        "stock-analysis",
+        "stock-market",
+        "value-investing",
+        "warren-buffett"
+      ],
+      "readme_excerpt": "中文 English 日本語 Italiano\nAI Berkshire - AI 时代的价值投资研究框架\n\"Price is what you pay, value is what you get.\" — Warren Buffett\n用 AI 重新定义投资研究的深度与效率。\nAI Berkshire 是一套可在 Claude Code、Codex 和 WorkBuddy 中使用的投资研究 Skill 合集，将巴菲特、芒格、段永平、李录四位价值投资大师的方法论系统化、结构化，通过 AI Agent 实现专业级投资研究。\n一个人 + AI Agent = 一个投研团队。\n由 @xbtlin 个人发起并维护。\n📮 仓库是全量框架，公众号是精选。 真正值得深研的公司，加上报告之外我自己的判断与取舍，都在微信公众号「 复利炼丹炉 」——扫码关注 ↓\n🎓 互动财报课程：复利学堂 · 看懂一家公司 。12 章、72 个知识点、48 道章节题与 24 道结业题，含互动实验、错题复习及出师门槛；源码、题库和本地运行说明均已入库。\n📖 想读报告，用 阅读站 ：成品报告按公司、专题、时间整理，电脑和手机都好读，可搜索、记住阅读进度。\n📊 全部 2341 份报告（含底稿）· 115 家公司 · 29 个专题，GitHub 上的完整目录见 研究报告索引，更新至 2026-12-30。\n📖 阅读站 · 实盘业绩 · 为什么不能直接问AI · Skills 一览 · 快速开始 · 实战报告 · 研究索引 · 设计理念 · 公众号\nReal Track Record\n不是纸上谈兵。这套框架背后是真金白银验证的投资体系。\n2024 全年收益：+69.29%\n2025 全年收益：+66.38%\n与主要指数对比\n指标 2024 全年 2025 全年\n本框架实盘 +69.29% +66.38%\n恒生指数 +17.67% +27.77%\n标普500 +23.31% +16.39%\n沪深300 +14.68% +17.66%\n纳斯达克 +28.64% +20.36%\n2024 年超额收益 ：跑赢标普500 46个百分点 ，跑赢恒生指数 52个百分点\n2025 年超额收益 ：跑赢标普500 50个百分点 ，跑赢恒生指数 39个百分点\n两年累计实盘收益超 146万元 ，连续两年大幅跑赢全球主要指数。\n免责声明：历史收益不代表未来表现。截图来自富途证券真实账户。\n精选研究首发于公众号\n仓库里是完整的框架和全量报告，公众号里是 精选 ——真正值得深研的公司，加上报告之外我自己的判断与取舍：\n复利炼丹炉 —— 用 AI 炼投研这颗丹。\n⚠️ 官方渠道只有三个 ：本仓库、阅读站、公众号「复利炼丹炉」。 不收费、不荐股、不带单、不建投资群，也不以任何形式收款 。ai-berkshire.com、aiberksh"
+    },
+    {
+      "name": "JuliusBrussee/caveman",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "summary": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+      "stars": 129865,
+      "language": "Go",
+      "topics": [
+        "ai",
+        "anthropic",
+        "caveman",
+        "claude",
+        "claude-code",
+        "llm",
+        "meme",
+        "prompt-engineering",
+        "skill",
+        "tokens"
+      ],
+      "readme_excerpt": "New: Caveman Code. Free.\n21% less than Codex per solved task on Terminal-Bench 4. Same model on both sides.\n21% cheaper than Codex Terminal-Bench 4, per solved task, GPT-6.1 Sol: $1.21 vs $1.52, 90 of 192 runs solved both\nLevel with Claude Code within noise Terminal-Bench 4, Opus 5.5: 97 of 180 runs solved vs 83 of 177; $5.19 vs $6.04 per solved task, 95% interval 0.70x to 1.02x\nMeasured build, benchmark settings on, not the shipped app: the app ships the same harness with three benchmark-only settings turned off. Same model on both sides: GPT-6.1 Sol against Codex, Opus 5.5 against Claude Code. Our own runs, November 2026, at list prices.\nEvery coding agent in one window. Free on the subscriptions and keys you already have.\nDownload Caveman Code for Mac · Read the launch post\nwhy many token when few do trick\nCaveman make your AI agent say less and read less. Code stay exact. Brain still big.\n42.9% cheaper whole Claude Code sessions 32 coding &amp; ops tasks , Sonnet 5.5, 32 of 32 passed, 0 cache busts\n0.46× the cost of Opus at xhigh, with Auto 85 coding tasks , interim, score gap ±7 points, unresolved\n397 → 76 tokens for one test run Blocks vs tail -20\n1.4 to 2.4× cheaper with cav"
+    },
+    {
+      "name": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "summary": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill & MCP server for Claude Code, Codex, Cursor and more.",
+      "stars": 116715,
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "architecture-diagram",
+        "claude-code",
+        "claude-skills",
+        "code-analysis",
+        "codex",
+        "coding-agents",
+        "cursor",
+        "deepseek-harness",
+        "developer-tools",
+        "diagrams",
+        "diagrams-as-code",
+        "excalidraw",
+        "flowchart",
+        "mcp-server",
+        "mermaid",
+        "opencode",
+        "software-architecture",
+        "system-design"
+      ],
+      "readme_excerpt": "Interactive &amp; editable diagramming for AI agents — turn ideas, docs, or codebases into validated HTML visuals with offline Shift+E Direct Edit.\nOfficial channels： Service details →\nDescribe an idea, doc, or repository to Claude Code, Codex, Cursor, or Devin, and Archify generates a validated, standalone interactive &amp; editable HTML diagram you can refine offline with Shift+E Direct Edit (7 movable types; sequence , timeline &amp; waterfall stay in labels mode; save edited standalone HTML via Ctrl / ⌘ + S ) — plus one-page explainers for deep dives, travel itineraries, and learning maps.\n10 diagram types · Offline Shift+E Direct Edit · 8 presets (4 hand-drawn) · .excalidraw &amp; CLI-only .pptx export · 8-language Diagnosis (incl. Kotlin) · archify-action CI drift guard · 10 Viewer locales · One-page answers\nTry in browser (zero install): — paste a Mermaid diagram ( flowchart , sequenceDiagram , stateDiagram-v2 , erDiagram , classDiagram , timeline ) and convert it to clean, editable HTML, deterministic SVG + .excalidraw right in your browser (no sign-up, zero upload).\nLocal stdio MCP Server: Run node &lt;skill-dir&gt;/bin/archify.mjs mcp (8 deterministic tools: archify get t"
+    },
+    {
+      "name": "run-llama/llama_index",
+      "url": "https://github.com/run-llama/llama_index",
+      "summary": "LlamaIndex is the document processing platform for AI",
+      "stars": 53429,
+      "language": "Python",
+      "topics": [
+        "agents",
+        "application",
+        "data",
+        "fine-tuning",
+        "framework",
+        "llamaindex",
+        "llm",
+        "multi-agents",
+        "rag",
+        "vector-database"
+      ],
+      "readme_excerpt": "🗂️ LlamaIndex Framework 🦙\n[!NOTE]\nThe current focus of LlamaIndex is to build the best AI-powered engine for document parsing and extraction. LlamaParse is our enterprise platform for agentic OCR, parsing, extraction, indexing and more. LiteParse represents our efforts to build the best free, fast, cheap text parser in the market. ParseBench and ExtractBench represent our commitment towards open benchmarking for parsing and extraction.\nThe company itself has undergone an evolution since when this OSS framework first launched 3 years ago in 2023. Since the early days, the framework has consisted of a broad set of orchestration tools enabling developers to build various RAG and agent applications.\nWhile we still have the OSS framework available as an open toolkit that you're welcome to use, our primary focus has shifted towards LlamaParse, along with liteparse and our benchmarking efforts. We have a strong belief that agents are the new consumers of documents, and they fundamentally need the right tools to unlock context from the world's hardest documents accurately/cheaply at scale. Whether you're an AI startup processing documents or an enterprise looking to automate document workf"
+    },
+    {
+      "name": "pestphp/pest",
+      "url": "https://github.com/pestphp/pest",
+      "summary": "The elegant testing framework for PHP developers and AI agents.",
+      "stars": 11821,
+      "language": "PHP",
+      "topics": [
+        "framework",
+        "pest",
+        "php",
+        "testing"
+      ],
+      "readme_excerpt": "Pest v5 Now Available: Read the announcement » .\nPest is an elegant testing framework for PHP developers and AI agents.\nExplore our docs at pestphp.com »\nFollow the creator Nuno Maduro:\nYouTube: youtube.com/@nunomaduro — Videos every week\nTwitch: twitch.tv/nunomaduro — Live coding on Mondays, Wednesdays, and Fridays at 9PM UTC\nTwitter / X: x.com/enunomaduro\nLinkedIn: linkedin.com/in/nunomaduro\nInstagram: instagram.com/enunomaduro\nTiktok: tiktok.com/@enunomaduro\nSponsors\nWe cannot thank our sponsors enough for their incredible support in funding Pest's development. Their contributions have been instrumental in making Pest the best it can be. For those who are interested in becoming a sponsor, please visit Nuno Maduro's Sponsor page at github.com/sponsors/nunomaduro .\nPhpStorm\nCodeRabbit\nSerpApi\nRedberry\nTypesense\nPixel\nNativePHP\nTestMu AI\nZapiet\nRoute4Me\nPushery\nLFCarry\nPest is an open-sourced software licensed under the MIT license ."
+    },
+    {
+      "name": "infobyte/faraday",
+      "url": "https://github.com/infobyte/faraday",
+      "summary": "Open-source and AI-powered cybersecurity tools for offensive security, vulnerability management, and autonomous pentesting. Built by hackers in Latin America, used worldwide.",
+      "stars": 7102,
+      "language": "Python",
+      "topics": [
+        "appsec",
+        "autonomous-agents",
+        "autonomous-pentest",
+        "collaboration",
+        "continuous-scanning",
+        "cve",
+        "cybersecurity",
+        "devops",
+        "devsecops",
+        "infosec",
+        "llm",
+        "orchestration",
+        "penetration-testing",
+        "pentesting",
+        "security",
+        "security-audit",
+        "security-automation",
+        "vulnerability",
+        "vulnerability-management",
+        "vulnerability-scanners"
+      ],
+      "readme_excerpt": "Open Source Vulnerability Manager\nSecurity has two difficult tasks: designing smart ways of getting new information, and keeping track of findings to improve remediation efforts. With Faraday, you may focus on discovering vulnerabilities while we help you with the rest. Just use it in your terminal and get your work organized on the run.\nFaraday was made to let you take advantage of the available tools in the community in a truly multiuser way.\nFaraday aggregates and normalizes the data you load, allowing exploring it into different visualizations that are useful to managers and analysts alike.\nTo read about the latest features check out the release notes!\nInstall\nDocker-compose\nThe easiest way to get faraday up and running is using our docker-compose\nIf you want to customize, you can find an example config over here Link\nDocker\nYou need to have a Postgres running first.\nPyPi\nBinary Packages (Debian/RPM)\nYou can find the installers on our releases page\nAdd your user to the faraday group and then run\nSource\nIf you want to run directly from this repo, this is the recommended way:\nCheck out our documentation for detailed information on how to install Faraday in all of our supported pl"
+    },
+    {
+      "name": "punkpeye/awesome-mcp-servers",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "summary": "A collection of MCP servers.",
+      "stars": 99810,
+      "language": "unknown",
+      "topics": [
+        "ai",
+        "mcp"
+      ],
+      "readme_excerpt": "Awesome MCP Servers\n[!IMPORTANT]\nray.run – from idea to a production-grade MCP server in under a minute! 🦜\n<a href=\"\nA curated list of awesome Model Context Protocol (MCP) servers.\nWhat is MCP?\nClients\nRemote Servers\nTutorials\nCommunity\nLegend\nServer Implementations\nFrameworks\nTips & Tricks\nWhat is MCP?\nMCP is an open protocol that enables AI models to securely interact with local and remote resources through standardized server implementations. This list focuses on production-ready and experimental MCP servers that extend AI capabilities through file access, database connections, API integrations, and other contextual services.\nClients\nCheckout awesome-mcp-clients and glama.ai/mcp/clients.\nRemote Servers\nThis list is for servers with a GitHub repo you install and run yourself. Looking for a hosted server you just connect to over a URL? See awesome-remote-mcp-servers.\nTutorials\nTool Definition Quality Score (TDQS)\nModel Context Protocol (MCP) Quickstart\nSetup Claude Desktop App to Use a SQLite Database\nCommunity\nr/mcp Reddit\nDiscord Server\nLegend\n🎖️ – official implementation\nprogramming language\n🐍 – Python codebase\n📇 – TypeScript (or JavaScript) codebase\n🏎️ – Go codebase\n🦀 – Rust c"
+    },
+    {
+      "name": "patchy631/ai-engineering-hub",
+      "url": "https://github.com/patchy631/ai-engineering-hub",
+      "summary": "In-depth tutorials on LLMs, RAGs and real-world AI agent applications.",
+      "stars": 42576,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "agents",
+        "ai",
+        "llms",
+        "machine-learning",
+        "mcp",
+        "rag"
+      ],
+      "readme_excerpt": "<a href=\"\nAI Engineering Hub 🚀\nWelcome to the AI Engineering Hub - your comprehensive resource for learning and building with AI!\n🌟 Why This Repo?\nAI Engineering is advancing rapidly, and staying at the forefront requires both deep understanding and hands-on experience. Here, you will find:\n93+ Production-Ready Projects across all skill levels\nIn-depth tutorials on LLMs, RAG, Agents, and more\nReal-world AI agent applications\nExamples to implement, adapt, and scale in your projects\nWhether you're a beginner, practitioner, or researcher, this repo provides resources for all skill levels to experiment and succeed in AI engineering.\n📋 Table of Contents\nGetting Started\nNewsletter\nProjects by Difficulty\nBeginner Projects (22)\nIntermediate Projects (48)\nAdvanced Projects (23)\nContributing\nLicense\n🎯 Getting Started\nNew to AI Engineering? Start here:\n1. Complete Beginners : Check out the AI Engineering Roadmap for a comprehensive learning path\n2. Learn the Basics : Start with Beginner Projects like OCR apps and simple RAG implementations\n3. Build Your Skills : Move to Intermediate Projects with agents and complex workflows\n4. Master Advanced Concepts : Tackle Advanced Projects including fin"
+    },
+    {
+      "name": "letta-ai/agent-file",
+      "url": "https://github.com/letta-ai/agent-file",
+      "summary": "Agent File (.af): An open file format for serializing stateful AI agents with persistent memory and behavior. Share, checkpoint, and version control agents across compatible frameworks.",
+      "stars": 1227,
+      "language": "TypeScript",
+      "topics": [],
+      "readme_excerpt": "<a href=\"\nAgent File (.af): An open file format for stateful agents .\n[View .af Schema ] [Download .af Examples ] [Contributing ]\nAgent File ( .af ) is an open standard file format for serializing stateful AI agents. Originally designed for the Letta framework, Agent File provides a portable way to share agents with persistent memory and behavior.\nAgent Files package all components of a stateful agent: system prompts, editable memory (personality and user information), tool configurations (code and schemas), and LLM settings. By standardizing these elements in a single format, Agent File enables seamless transfer between compatible frameworks, while allowing for easy checkpointing and version control of agent state.\nBrowsing Agents\nEach agent in this directory has been trained and tuned for specific purposes. You can explore them at:\nFeatured Agents\nAgent Author Description\nLoop @letta-ai A ChatGPT alternative focused on memory. Direct, dry, remembers everything.\nDeploying an Agent\nYou can deploy any agent file to your own Letta server using the ADE, REST API, or SDK.\nUsing the Agent Development Environment (ADE)\n1. Download the .af file from this repository\n2. Open Letta ADE\n3. Cl"
+    },
+    {
+      "name": "josStorer/RWKV-Runner",
+      "url": "https://github.com/josStorer/RWKV-Runner",
+      "summary": "A RWKV management and startup tool, full automation, only 8MB. And provides an interface compatible with the OpenAI API. RWKV is a large language model that is fully open source and available for commercial use.",
+      "stars": 6509,
+      "language": "TypeScript",
+      "topics": [
+        "api",
+        "api-client",
+        "chatgpt",
+        "llm",
+        "rwkv",
+        "tool",
+        "wails"
+      ],
+      "readme_excerpt": "RWKV Runner\nThis project aims to eliminate the barriers of using large language models by automating everything for you. All you\nneed is a lightweight executable program of just a few megabytes. Additionally, this project provides an interface\ncompatible with the OpenAI API, which means that every ChatGPT client is an RWKV client.\n[![license][license-image]][license-url]\n[![release][release-image]][release-url]\n[![py-version][py-version-image]][py-version-url]\nEnglish 简体中文 日本語\nInstall\n[![Windows][Windows-image]][Windows-url]\n[![MacOS][MacOS-image]][MacOS-url]\n[![Linux][Linux-image]][Linux-url]\nFAQs Preview [Download][download-url] Simple Deploy Example Server Deploy Examples MIDI Hardware Input\n[license-url]:\n[release-url]:\n[py-version-url]:\n[download-url]:\n[Windows-url]:\n[MacOS-url]:\n[Linux-url]:\nTips\nYou can deploy backend-python on a server and use this program as a client only. Fill in\nyour server address in the Settings API URL .\nIf you are deploying and providing public services, please limit the request size through API gateway to prevent\nexcessive resource usage caused by submitting overly long prompts. Additionally, please restrict the upper limit of\nrequests' max tokens b"
+    }
+  ]
+}

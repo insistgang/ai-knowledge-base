@@ -1,0 +1,177 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T19:15:35Z",
+  "budget": {
+    "budget_usd": 0.13,
+    "current_cost_usd": 0.00383079,
+    "remaining_usd": 0.12616921,
+    "exceeded": false
+  },
+  "runs": [
+    {
+      "calls": 10,
+      "prompt_tokens": 6754,
+      "completion_tokens": 2034,
+      "prompt_cache_hit_tokens": 1152,
+      "prompt_cache_miss_tokens": 4453,
+      "total_tokens": 8788,
+      "estimated_cost_usd": 0.00206416,
+      "source": "github",
+      "model": "DeepSeek-Flash"
+    },
+    {
+      "calls": 2,
+      "prompt_tokens": 6627,
+      "completion_tokens": 1319,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 2862,
+      "total_tokens": 7946,
+      "estimated_cost_usd": 0.00176663,
+      "source": "workflow",
+      "model": "DeepSeek-Flash"
+    }
+  ],
+  "total": {
+    "calls": 12,
+    "prompt_tokens": 13381,
+    "completion_tokens": 3353,
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 7315,
+    "total_tokens": 16734,
+    "estimated_cost_usd": 0.00383079
+  },
+  "calls": [
+    {
+      "source": "github",
+      "item_name": "xbtlin/ai-berkshire",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 1149,
+      "completion_tokens": 279,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 0,
+      "total_tokens": 1428,
+      "estimated_cost_usd": 0.00033975
+    },
+    {
+      "source": "github",
+      "item_name": "JuliusBrussee/caveman",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 706,
+      "completion_tokens": 189,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 578,
+      "total_tokens": 895,
+      "estimated_cost_usd": 0.00020048
+    },
+    {
+      "source": "github",
+      "item_name": "tt-a1i/archify",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 722,
+      "completion_tokens": 238,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 594,
+      "total_tokens": 960,
+      "estimated_cost_usd": 0.00023228
+    },
+    {
+      "source": "github",
+      "item_name": "run-llama/llama_index",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 569,
+      "completion_tokens": 196,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 441,
+      "total_tokens": 765,
+      "estimated_cost_usd": 0.00018413
+    },
+    {
+      "source": "github",
+      "item_name": "pestphp/pest",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 561,
+      "completion_tokens": 179,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 433,
+      "total_tokens": 740,
+      "estimated_cost_usd": 0.00017273
+    },
+    {
+      "source": "github",
+      "item_name": "infobyte/faraday",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 657,
+      "completion_tokens": 199,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 529,
+      "total_tokens": 856,
+      "estimated_cost_usd": 0.00019913
+    },
+    {
+      "source": "github",
+      "item_name": "punkpeye/awesome-mcp-servers",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 597,
+      "completion_tokens": 165,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 469,
+      "total_tokens": 762,
+      "estimated_cost_usd": 0.00016973
+    },
+    {
+      "source": "github",
+      "item_name": "patchy631/ai-engineering-hub",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 574,
+      "completion_tokens": 212,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 446,
+      "total_tokens": 786,
+      "estimated_cost_usd": 0.00019448
+    },
+    {
+      "source": "github",
+      "item_name": "letta-ai/agent-file",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 574,
+      "completion_tokens": 172,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 446,
+      "total_tokens": 746,
+      "estimated_cost_usd": 0.00017048
+    },
+    {
+      "source": "github",
+      "item_name": "josStorer/RWKV-Runner",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 645,
+      "completion_tokens": 205,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 517,
+      "total_tokens": 850,
+      "estimated_cost_usd": 0.00020093
+    },
+    {
+      "source": "workflow",
+      "item_name": "review",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 3637,
+      "completion_tokens": 655,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 0,
+      "total_tokens": 4292,
+      "estimated_cost_usd": 0.00093855
+    },
+    {
+      "source": "workflow",
+      "item_name": "review",
+      "model": "DeepSeek-Flash",
+      "prompt_tokens": 2990,
+      "completion_tokens": 664,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 2862,
+      "total_tokens": 3654,
+      "estimated_cost_usd": 0.00082808
+    }
+  ]
+}

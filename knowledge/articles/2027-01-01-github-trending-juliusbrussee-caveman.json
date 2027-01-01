@@ -1,0 +1,29 @@
+{
+  "id": "github-20270101-juliusbrussee-caveman",
+  "title": "JuliusBrussee/caveman: Go 编写的编码代理本地代理与技能，压缩提示与工具输出以节省 token，并声称可还原原文。",
+  "source": "github-trending",
+  "source_url": "https://github.com/JuliusBrussee/caveman",
+  "collected_at": "2027-01-01T19:15:35Z",
+  "summary": "Go 编写的编码代理本地代理与技能，压缩提示与工具输出以节省 token，并声称可还原原文。",
+  "analysis": {
+    "tech_highlights": [
+      "本地代理拦截并压缩编码代理的工具输出与回答，减少 token 消耗",
+      "声称压缩后的内容可恢复为原始文本",
+      "提供 Terminal-Bench 4 与 Claude Code 会话的成本对比数据（项目自测）"
+    ],
+    "relevance_score": 6,
+    "reason": "面向 LLM 编码代理的 token 成本优化，思路实用，但核心收益依赖项目自测数据，且 README 中模型版本与日期等细节存疑，需独立验证。",
+    "risks": []
+  },
+  "tags": [
+    "llm",
+    "token-optimization",
+    "coding-agent",
+    "proxy",
+    "go"
+  ],
+  "audience": [
+    "developer"
+  ],
+  "status": "reviewed"
+}

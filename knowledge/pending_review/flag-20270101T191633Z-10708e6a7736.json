@@ -1,0 +1,1090 @@
+{
+  "schema_version": 2,
+  "collected_at": "2027-01-01T19:15:35Z",
+  "sources": [
+    "github"
+  ],
+  "pending_items": [
+    {
+      "index": 1,
+      "source": "github",
+      "source_index": 0,
+      "alignment_valid": true,
+      "weighted_total": 6.75,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/xbtlin/ai-berkshire",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 5,
+        "relevance": 7,
+        "originality": 7,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "未提及实盘收益声明不可核实，也未说明技术实现细节有限"
+        },
+        {
+          "field": "evidence",
+          "note": "README 中 2026-12-30 更新日期与 2025 全年收益等数据存在时间线疑点，需谨慎引用"
+        }
+      ],
+      "overall_comment": "摘要准确概括了项目定位与多 Agent 投研框架，但技术细节主要停留在方法论提示词与报告集合层面，实盘收益等声明无法独立核实。",
+      "raw": {
+        "name": "xbtlin/ai-berkshire",
+        "url": "https://github.com/xbtlin/ai-berkshire",
+        "summary": "AI 时代的伯克希尔：支持 Claude Code / Codex / WorkBuddy 的价值投资研究框架。巴菲特·芒格·段永平·李录四大师方法论 + 多Agent并行研究。 | AI-era Berkshire: a value investing research framework for Claude Code / Codex / WorkBuddy. 4 masters' methodologies + multi-agent adversarial analysis.",
+        "stars": 17614,
+        "language": "HTML",
+        "topics": [
+          "ai",
+          "ai-agent",
+          "anthropic",
+          "berkshire-hathaway",
+          "charlie-munger",
+          "china-stock",
+          "claude",
+          "claude-code",
+          "financial-analysis",
+          "fintech",
+          "fundamental-analysis",
+          "investment",
+          "investment-research",
+          "llm",
+          "mcp",
+          "portfolio-management",
+          "stock-analysis",
+          "stock-market",
+          "value-investing",
+          "warren-buffett"
+        ],
+        "readme_excerpt": "中文 English 日本語 Italiano\nAI Berkshire - AI 时代的价值投资研究框架\n\"Price is what you pay, value is what you get.\" — Warren Buffett\n用 AI 重新定义投资研究的深度与效率。\nAI Berkshire 是一套可在 Claude Code、Codex 和 WorkBuddy 中使用的投资研究 Skill 合集，将巴菲特、芒格、段永平、李录四位价值投资大师的方法论系统化、结构化，通过 AI Agent 实现专业级投资研究。\n一个人 + AI Agent = 一个投研团队。\n由 @xbtlin 个人发起并维护。\n📮 仓库是全量框架，公众号是精选。 真正值得深研的公司，加上报告之外我自己的判断与取舍，都在微信公众号「 复利炼丹炉 」——扫码关注 ↓\n🎓 互动财报课程：复利学堂 · 看懂一家公司 。12 章、72 个知识点、48 道章节题与 24 道结业题，含互动实验、错题复习及出师门槛；源码、题库和本地运行说明均已入库。\n📖 想读报告，用 阅读站 ：成品报告按公司、专题、时间整理，电脑和手机都好读，可搜索、记住阅读进度。\n📊 全部 2341 份报告（含底稿）· 115 家公司 · 29 个专题，GitHub 上的完整目录见 研究报告索引，更新至 2026-12-30。\n📖 阅读站 · 实盘业绩 · 为什么不能直接问AI · Skills 一览 · 快速开始 · 实战报告 · 研究索引 · 设计理念 · 公众号\nReal Track Record\n不是纸上谈兵。这套框架背后是真金白银验证的投资体系。\n2024 全年收益：+69.29%\n2025 全年收益：+66.38%\n与主要指数对比\n指标 2024 全年 2025 全年\n本框架实盘 +69.29% +66.38%\n恒生指数 +17.67% +27.77%\n标普500 +23.31% +16.39%\n沪深300 +14.68% +17.66%\n纳斯达克 +28.64% +20.36%\n2024 年超额收益 ：跑赢标普500 46个百分点 ，跑赢恒生指数 52个百分点\n2025 年超额收益 ：跑赢标普500 50个百分点 ，跑赢恒生指数 39个百分点\n两年累计实盘收益超 146万元 ，连续两年大幅跑赢全球主要指数。\n免责声明：历史收益不代表未来表现。截图来自富途证券真实账户。\n精选研究首发于公众号\n仓库里是完整的框架和全量报告，公众号里是 精选 ——真正值得深研的公司，加上报告之外我自己的判断与取舍：\n复利炼丹炉 —— 用 AI 炼投研这颗丹。\n⚠️ 官方渠道只有三个 ：本仓库、阅读站、公众号「复利炼丹炉」。 不收费、不荐股、不带单、不建投资群，也不以任何形式收款 。ai-berkshire.com、aiberksh"
+      },
+      "analysis": {
+        "summary": "面向 Claude Code/Codex/WorkBuddy 的价值投资研究 Skill 合集，整合巴菲特、芒格、段永平、李录方法论与多 Agent 并行分析，附大量研究报告。",
+        "tech_highlights": [
+          "将四位价值投资大师的方法论结构化为可复用的 AI Skill 合集",
+          "支持 Claude Code、Codex、WorkBuddy 多平台，并提及 MCP 相关主题",
+          "采用多 Agent 并行与对抗式分析流程进行投研",
+          "仓库附带 2341 份报告、115 家公司、29 个专题的研究索引与互动财报课程"
+        ],
+        "relevance_score": 6,
+        "reason": "项目在 AI Agent 应用于垂直领域（价值投资研究）方面有较完整的框架与大量产出，对关注 Agent 工作流设计或金融投研自动化的人有参考价值；但核心是方法论提示词与报告集合，技术深度有限，且实盘收益等声明无法独立核实，短期通用开发价值一般。",
+        "suggested_tags": [
+          "ai-agent",
+          "claude-code",
+          "value-investing",
+          "financial-analysis",
+          "llm",
+          "mcp"
+        ],
+        "audience": [
+          "developer",
+          "researcher",
+          "investor"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "source": "github",
+      "source_index": 4,
+      "alignment_valid": true,
+      "weighted_total": 4.65,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/pestphp/pest",
+      "scores": {
+        "summary_quality": 7,
+        "technical_depth": 3,
+        "relevance": 4,
+        "originality": 3,
+        "formatting": 6
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "'面向 AI agent' 缺乏证据支持，属宣传性表述"
+        },
+        {
+          "field": "evidence",
+          "note": "README 摘录缺少测试框架的技术实现细节，技术深度证据不足"
+        }
+      ],
+      "overall_comment": "摘要基本准确，但 README 摘录几乎无技术内容，仅提及 v5 与赞助商；与 AI/LLM 相关性弱，'AI agents' 仅为宣传措辞。",
+      "raw": {
+        "name": "pestphp/pest",
+        "url": "https://github.com/pestphp/pest",
+        "summary": "The elegant testing framework for PHP developers and AI agents.",
+        "stars": 11821,
+        "language": "PHP",
+        "topics": [
+          "framework",
+          "pest",
+          "php",
+          "testing"
+        ],
+        "readme_excerpt": "Pest v5 Now Available: Read the announcement » .\nPest is an elegant testing framework for PHP developers and AI agents.\nExplore our docs at pestphp.com »\nFollow the creator Nuno Maduro:\nYouTube: youtube.com/@nunomaduro — Videos every week\nTwitch: twitch.tv/nunomaduro — Live coding on Mondays, Wednesdays, and Fridays at 9PM UTC\nTwitter / X: x.com/enunomaduro\nLinkedIn: linkedin.com/in/nunomaduro\nInstagram: instagram.com/enunomaduro\nTiktok: tiktok.com/@enunomaduro\nSponsors\nWe cannot thank our sponsors enough for their incredible support in funding Pest's development. Their contributions have been instrumental in making Pest the best it can be. For those who are interested in becoming a sponsor, please visit Nuno Maduro's Sponsor page at github.com/sponsors/nunomaduro .\nPhpStorm\nCodeRabbit\nSerpApi\nRedberry\nTypesense\nPixel\nNativePHP\nTestMu AI\nZapiet\nRoute4Me\nPushery\nLFCarry\nPest is an open-sourced software licensed under the MIT license ."
+      },
+      "analysis": {
+        "summary": "Pest 是 PHP 生态中优雅的测试框架，当前已发布 v5，采用 MIT 开源许可，面向 PHP 开发者与 AI agent。",
+        "tech_highlights": [
+          "PHP 测试框架，提供更简洁优雅的测试编写体验",
+          "已发布 v5 版本，持续活跃维护",
+          "MIT 开源许可，拥有较多赞助商支持"
+        ],
+        "relevance_score": 7,
+        "reason": "Pest 是 PHP 社区广泛使用的测试框架，对 PHP 开发者有直接帮助；但 README 摘录信息有限，未展示具体技术实现细节，故评 7 分。",
+        "suggested_tags": [
+          "php",
+          "testing",
+          "framework",
+          "pest"
+        ],
+        "audience": [
+          "developer"
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "source": "github",
+      "source_index": 5,
+      "alignment_valid": true,
+      "weighted_total": 6.85,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/infobyte/faraday",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 7,
+        "originality": 6,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "summary",
+          "note": "“宣称集成 AI 与自主渗透能力”应明确标注为仓库简介声明，而非 README 证实的功能。"
+        },
+        {
+          "field": "technical_depth",
+          "note": "缺少 AI/LLM 集成、自主渗透的具体架构或实现证据。"
+        }
+      ],
+      "overall_comment": "摘要准确概括了漏洞管理平台的核心功能与部署方式，但 AI 与自主渗透能力仅见于仓库简介，README 摘录未提供实现细节，技术深度受限。",
+      "raw": {
+        "name": "infobyte/faraday",
+        "url": "https://github.com/infobyte/faraday",
+        "summary": "Open-source and AI-powered cybersecurity tools for offensive security, vulnerability management, and autonomous pentesting. Built by hackers in Latin America, used worldwide.",
+        "stars": 7102,
+        "language": "Python",
+        "topics": [
+          "appsec",
+          "autonomous-agents",
+          "autonomous-pentest",
+          "collaboration",
+          "continuous-scanning",
+          "cve",
+          "cybersecurity",
+          "devops",
+          "devsecops",
+          "infosec",
+          "llm",
+          "orchestration",
+          "penetration-testing",
+          "pentesting",
+          "security",
+          "security-audit",
+          "security-automation",
+          "vulnerability",
+          "vulnerability-management",
+          "vulnerability-scanners"
+        ],
+        "readme_excerpt": "Open Source Vulnerability Manager\nSecurity has two difficult tasks: designing smart ways of getting new information, and keeping track of findings to improve remediation efforts. With Faraday, you may focus on discovering vulnerabilities while we help you with the rest. Just use it in your terminal and get your work organized on the run.\nFaraday was made to let you take advantage of the available tools in the community in a truly multiuser way.\nFaraday aggregates and normalizes the data you load, allowing exploring it into different visualizations that are useful to managers and analysts alike.\nTo read about the latest features check out the release notes!\nInstall\nDocker-compose\nThe easiest way to get faraday up and running is using our docker-compose\nIf you want to customize, you can find an example config over here Link\nDocker\nYou need to have a Postgres running first.\nPyPi\nBinary Packages (Debian/RPM)\nYou can find the installers on our releases page\nAdd your user to the faraday group and then run\nSource\nIf you want to run directly from this repo, this is the recommended way:\nCheck out our documentation for detailed information on how to install Faraday in all of our supported pl"
+      },
+      "analysis": {
+        "summary": "Faraday 是开源漏洞管理平台，聚合归一化多工具扫描结果，支持多用户协作、可视化与 Docker 部署，并宣称集成 AI 与自主渗透能力。",
+        "tech_highlights": [
+          "聚合与归一化多种安全扫描工具输出",
+          "多用户协作与可视化漏洞管理",
+          "提供 Docker Compose、PyPI、二进制包等多种部署方式",
+          "宣称支持 AI/LLM 驱动的自主渗透测试"
+        ],
+        "relevance_score": 7,
+        "reason": "对安全团队与 DevSecOps 流程有直接帮助，可统一管理漏洞发现与修复跟踪；但 AI 与自主渗透能力在摘录中缺乏具体实现细节，需进一步核实。",
+        "suggested_tags": [
+          "vulnerability-management",
+          "pentesting",
+          "devsecops",
+          "security-automation",
+          "python"
+        ],
+        "audience": [
+          "developer",
+          "security-engineer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 7,
+      "source": "github",
+      "source_index": 6,
+      "alignment_valid": true,
+      "weighted_total": 6.8,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 5,
+        "relevance": 8,
+        "originality": 5,
+        "formatting": 8
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "仅目录式罗列，未提供 MCP 协议机制或服务器实现的技术细节。"
+        },
+        {
+          "field": "originality",
+          "note": "awesome-list 形式常见，特色主要来自生态覆盖广度而非原创内容。"
+        }
+      ],
+      "overall_comment": "作为 MCP 生态索引，分类清晰、受众明确，对 AI 工具集成选型有参考价值；但本质是资源列表，缺乏技术实现细节。",
+      "raw": {
+        "name": "punkpeye/awesome-mcp-servers",
+        "url": "https://github.com/punkpeye/awesome-mcp-servers",
+        "summary": "A collection of MCP servers.",
+        "stars": 99810,
+        "language": "unknown",
+        "topics": [
+          "ai",
+          "mcp"
+        ],
+        "readme_excerpt": "Awesome MCP Servers\n[!IMPORTANT]\nray.run – from idea to a production-grade MCP server in under a minute! 🦜\n<a href=\"\nA curated list of awesome Model Context Protocol (MCP) servers.\nWhat is MCP?\nClients\nRemote Servers\nTutorials\nCommunity\nLegend\nServer Implementations\nFrameworks\nTips & Tricks\nWhat is MCP?\nMCP is an open protocol that enables AI models to securely interact with local and remote resources through standardized server implementations. This list focuses on production-ready and experimental MCP servers that extend AI capabilities through file access, database connections, API integrations, and other contextual services.\nClients\nCheckout awesome-mcp-clients and glama.ai/mcp/clients.\nRemote Servers\nThis list is for servers with a GitHub repo you install and run yourself. Looking for a hosted server you just connect to over a URL? See awesome-remote-mcp-servers.\nTutorials\nTool Definition Quality Score (TDQS)\nModel Context Protocol (MCP) Quickstart\nSetup Claude Desktop App to Use a SQLite Database\nCommunity\nr/mcp Reddit\nDiscord Server\nLegend\n🎖️ – official implementation\nprogramming language\n🐍 – Python codebase\n📇 – TypeScript (or JavaScript) codebase\n🏎️ – Go codebase\n🦀 – Rust c"
+      },
+      "analysis": {
+        "summary": "MCP 服务器精选列表，汇总生产级与实验性 Model Context Protocol 服务器实现、框架、客户端与教程资源。",
+        "tech_highlights": [
+          "按语言与官方/社区实现分类的 MCP 服务器目录",
+          "涵盖客户端、远程服务器、框架与教程的生态导航",
+          "提供 TDQS 工具定义质量评分等实践参考"
+        ],
+        "relevance_score": 7,
+        "reason": "作为 MCP 生态的集中索引，对构建 AI 工具集成与选型有直接参考价值；但本身是资源列表而非代码实现，技术深度有限。",
+        "suggested_tags": [
+          "mcp",
+          "ai",
+          "awesome-list",
+          "llm-tools"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "source": "github",
+      "source_index": 9,
+      "alignment_valid": true,
+      "weighted_total": 6.7,
+      "verified": true,
+      "passed": false,
+      "eligible": false,
+      "source_url": "https://github.com/josStorer/RWKV-Runner",
+      "scores": {
+        "summary_quality": 8,
+        "technical_depth": 6,
+        "relevance": 7,
+        "originality": 5,
+        "formatting": 7
+      },
+      "issues": [
+        {
+          "field": "technical_depth",
+          "note": "未说明自动化部署的具体机制或 OpenAI API 兼容的实现范围。"
+        },
+        {
+          "field": "originality",
+          "note": "模型管理与 API 兼容封装模式较为常见，缺乏独特技术亮点证据。"
+        }
+      ],
+      "overall_comment": "摘要准确概括轻量启动工具与 OpenAI API 兼容特性，对本地部署 RWKV 有实用价值；但属工具封装类项目，技术突破性有限。",
+      "raw": {
+        "name": "josStorer/RWKV-Runner",
+        "url": "https://github.com/josStorer/RWKV-Runner",
+        "summary": "A RWKV management and startup tool, full automation, only 8MB. And provides an interface compatible with the OpenAI API. RWKV is a large language model that is fully open source and available for commercial use.",
+        "stars": 6509,
+        "language": "TypeScript",
+        "topics": [
+          "api",
+          "api-client",
+          "chatgpt",
+          "llm",
+          "rwkv",
+          "tool",
+          "wails"
+        ],
+        "readme_excerpt": "RWKV Runner\nThis project aims to eliminate the barriers of using large language models by automating everything for you. All you\nneed is a lightweight executable program of just a few megabytes. Additionally, this project provides an interface\ncompatible with the OpenAI API, which means that every ChatGPT client is an RWKV client.\n[![license][license-image]][license-url]\n[![release][release-image]][release-url]\n[![py-version][py-version-image]][py-version-url]\nEnglish 简体中文 日本語\nInstall\n[![Windows][Windows-image]][Windows-url]\n[![MacOS][MacOS-image]][MacOS-url]\n[![Linux][Linux-image]][Linux-url]\nFAQs Preview [Download][download-url] Simple Deploy Example Server Deploy Examples MIDI Hardware Input\n[license-url]:\n[release-url]:\n[py-version-url]:\n[download-url]:\n[Windows-url]:\n[MacOS-url]:\n[Linux-url]:\nTips\nYou can deploy backend-python on a server and use this program as a client only. Fill in\nyour server address in the Settings API URL .\nIf you are deploying and providing public services, please limit the request size through API gateway to prevent\nexcessive resource usage caused by submitting overly long prompts. Additionally, please restrict the upper limit of\nrequests' max tokens b"
+      },
+      "analysis": {
+        "summary": "RWKV-Runner 是轻量级 RWKV 大模型管理与启动工具，自动化部署并提供 OpenAI API 兼容接口，支持 Windows/macOS/Linux。",
+        "tech_highlights": [
+          "仅数 MB 的轻量可执行程序，自动化模型管理与启动",
+          "提供 OpenAI API 兼容接口，可复用现有 ChatGPT 客户端",
+          "支持前后端分离部署，可作为客户端连接远程 Python 后端",
+          "跨平台支持 Windows、macOS、Linux"
+        ],
+        "relevance_score": 7,
+        "reason": "对希望本地部署 RWKV 并接入 OpenAI 生态的开发者有直接帮助，降低使用门槛；但属于工具封装类项目，技术突破性有限。",
+        "suggested_tags": [
+          "rwkv",
+          "llm",
+          "openai-api",
+          "wails",
+          "typescript"
+        ],
+        "audience": [
+          "developer",
+          "researcher"
+        ]
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "items": [
+        {
+          "index": 1,
+          "source": "github",
+          "source_index": 0,
+          "alignment_valid": true,
+          "weighted_total": 6.75,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/xbtlin/ai-berkshire",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 5,
+            "relevance": 7,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提及实盘收益声明不可核实，也未说明技术实现细节有限"
+            },
+            {
+              "field": "evidence",
+              "note": "README 中 2026-12-30 更新日期与 2025 全年收益等数据存在时间线疑点，需谨慎引用"
+            }
+          ],
+          "overall_comment": "摘要准确概括了项目定位与多 Agent 投研框架，但技术细节主要停留在方法论提示词与报告集合层面，实盘收益等声明无法独立核实。"
+        },
+        {
+          "index": 2,
+          "source": "github",
+          "source_index": 1,
+          "alignment_valid": true,
+          "weighted_total": 7.2,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/JuliusBrussee/caveman",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未标注成本对比数据为项目自测、未经独立验证"
+            },
+            {
+              "field": "evidence",
+              "note": "GPT-6.1 Sol、Opus 5.5、2026 年 11 月等版本与日期信息存疑，需核实"
+            }
+          ],
+          "overall_comment": "摘要准确描述本地代理与 token 压缩思路，但核心收益数据均为项目自测，且 README 中模型版本与日期细节存疑。"
+        },
+        {
+          "index": 3,
+          "source": "github",
+          "source_index": 2,
+          "alignment_valid": true,
+          "weighted_total": 7.6,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/tt-a1i/archify",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 7,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未说明功能细节未经独立核实"
+            },
+            {
+              "field": "evidence",
+              "note": "stars 数量异常偏高，需核实数据真实性"
+            }
+          ],
+          "overall_comment": "摘要准确覆盖图表生成、MCP 服务器与架构诊断等核心功能，对编码代理用户实用，但功能细节仅来自 README 描述。"
+        },
+        {
+          "index": 4,
+          "source": "github",
+          "source_index": 3,
+          "alignment_valid": true,
+          "weighted_total": 7.1,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/run-llama/llama_index",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 9,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "未提示开源框架维护优先级可能下降的风险"
+            },
+            {
+              "field": "evidence",
+              "note": "README 摘录未提供具体技术架构或 API 细节，技术深度证据有限"
+            }
+          ],
+          "overall_comment": "摘要准确反映框架定位与重心转向 LlamaParse 的现状，RAG/Agent 相关性高，但 README 摘录缺少具体技术实现细节。"
+        },
+        {
+          "index": 5,
+          "source": "github",
+          "source_index": 4,
+          "alignment_valid": true,
+          "weighted_total": 4.65,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/pestphp/pest",
+          "scores": {
+            "summary_quality": 7,
+            "technical_depth": 3,
+            "relevance": 4,
+            "originality": 3,
+            "formatting": 6
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "'面向 AI agent' 缺乏证据支持，属宣传性表述"
+            },
+            {
+              "field": "evidence",
+              "note": "README 摘录缺少测试框架的技术实现细节，技术深度证据不足"
+            }
+          ],
+          "overall_comment": "摘要基本准确，但 README 摘录几乎无技术内容，仅提及 v5 与赞助商；与 AI/LLM 相关性弱，'AI agents' 仅为宣传措辞。"
+        },
+        {
+          "index": 6,
+          "source": "github",
+          "source_index": 5,
+          "alignment_valid": true,
+          "weighted_total": 6.85,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/infobyte/faraday",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 6,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "summary",
+              "note": "“宣称集成 AI 与自主渗透能力”应明确标注为仓库简介声明，而非 README 证实的功能。"
+            },
+            {
+              "field": "technical_depth",
+              "note": "缺少 AI/LLM 集成、自主渗透的具体架构或实现证据。"
+            }
+          ],
+          "overall_comment": "摘要准确概括了漏洞管理平台的核心功能与部署方式，但 AI 与自主渗透能力仅见于仓库简介，README 摘录未提供实现细节，技术深度受限。"
+        },
+        {
+          "index": 7,
+          "source": "github",
+          "source_index": 6,
+          "alignment_valid": true,
+          "weighted_total": 6.8,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/punkpeye/awesome-mcp-servers",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 5,
+            "relevance": 8,
+            "originality": 5,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "仅目录式罗列，未提供 MCP 协议机制或服务器实现的技术细节。"
+            },
+            {
+              "field": "originality",
+              "note": "awesome-list 形式常见，特色主要来自生态覆盖广度而非原创内容。"
+            }
+          ],
+          "overall_comment": "作为 MCP 生态索引，分类清晰、受众明确，对 AI 工具集成选型有参考价值；但本质是资源列表，缺乏技术实现细节。"
+        },
+        {
+          "index": 8,
+          "source": "github",
+          "source_index": 7,
+          "alignment_valid": true,
+          "weighted_total": 7.05,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/patchy631/ai-engineering-hub",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 8,
+            "originality": 5,
+            "formatting": 8
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "未展示具体项目实现细节或技术方案，仅给出数量与主题分类。"
+            },
+            {
+              "field": "originality",
+              "note": "教程与示例集合类仓库同质化较高，缺乏独特技术贡献证据。"
+            }
+          ],
+          "overall_comment": "摘要准确反映项目定位与分级结构，LLM/RAG/Agent 相关性强；但为教程集合，技术深度与原创性有限，项目数量与质量未经核实。"
+        },
+        {
+          "index": 9,
+          "source": "github",
+          "source_index": 8,
+          "alignment_valid": true,
+          "weighted_total": 7.6,
+          "verified": true,
+          "passed": true,
+          "eligible": true,
+          "source_url": "https://github.com/letta-ai/agent-file",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 7,
+            "relevance": 8,
+            "originality": 8,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "未提供 .af schema 结构或序列化格式的具体技术细节。"
+            },
+            {
+              "field": "relevance",
+              "note": "跨框架兼容性声明缺乏第三方框架支持证据，实际适用范围可能较窄。"
+            }
+          ],
+          "overall_comment": "摘要准确描述 .af 格式的序列化范围与用途，对有状态 agent 的可移植性有明确价值；但跨框架兼容性目前仅限 Letta 生态，证据不足。"
+        },
+        {
+          "index": 10,
+          "source": "github",
+          "source_index": 9,
+          "alignment_valid": true,
+          "weighted_total": 6.7,
+          "verified": true,
+          "passed": false,
+          "eligible": false,
+          "source_url": "https://github.com/josStorer/RWKV-Runner",
+          "scores": {
+            "summary_quality": 8,
+            "technical_depth": 6,
+            "relevance": 7,
+            "originality": 5,
+            "formatting": 7
+          },
+          "issues": [
+            {
+              "field": "technical_depth",
+              "note": "未说明自动化部署的具体机制或 OpenAI API 兼容的实现范围。"
+            },
+            {
+              "field": "originality",
+              "note": "模型管理与 API 兼容封装模式较为常见，缺乏独特技术亮点证据。"
+            }
+          ],
+          "overall_comment": "摘要准确概括轻量启动工具与 OpenAI API 兼容特性，对本地部署 RWKV 有实用价值；但属工具封装类项目，技术突破性有限。"
+        }
+      ],
+      "_computed": {
+        "pass_threshold": 7.0,
+        "reviewed_count": 10,
+        "total_count": 10,
+        "passed_count": 5
+      }
+    }
+  ],
+  "saved_paths": [
+    "knowledge/raw/github-2027-01-01.json",
+    "knowledge/articles/2027-01-01-github-trending-juliusbrussee-caveman.json",
+    "knowledge/articles/2027-01-01-github-trending-tt-a1i-archify.json",
+    "knowledge/articles/2027-01-01-github-trending-run-llama-llama-index.json",
+    "knowledge/articles/2027-01-01-github-trending-patchy631-ai-engineering-hub.json",
+    "knowledge/articles/2027-01-01-github-trending-letta-ai-agent-file.json",
+    "knowledge/metrics/cost-2027-01-01.json"
+  ],
+  "flagged_at": "2027-01-01T19:16:33Z",
+  "iteration": 1,
+  "analyses_count": 5,
+  "analyses": [
+    {
+      "summary": "面向 Claude Code/Codex/WorkBuddy 的价值投资研究 Skill 合集，整合巴菲特、芒格、段永平、李录方法论与多 Agent 并行分析，附大量研究报告。",
+      "tech_highlights": [
+        "将四位价值投资大师的方法论结构化为可复用的 AI Skill 合集",
+        "支持 Claude Code、Codex、WorkBuddy 多平台，并提及 MCP 相关主题",
+        "采用多 Agent 并行与对抗式分析流程进行投研",
+        "仓库附带 2341 份报告、115 家公司、29 个专题的研究索引与互动财报课程"
+      ],
+      "relevance_score": 6,
+      "reason": "项目在 AI Agent 应用于垂直领域（价值投资研究）方面有较完整的框架与大量产出，对关注 Agent 工作流设计或金融投研自动化的人有参考价值；但核心是方法论提示词与报告集合，技术深度有限，且实盘收益等声明无法独立核实，短期通用开发价值一般。",
+      "suggested_tags": [
+        "ai-agent",
+        "claude-code",
+        "value-investing",
+        "financial-analysis",
+        "llm",
+        "mcp"
+      ],
+      "audience": [
+        "developer",
+        "researcher",
+        "investor"
+      ]
+    },
+    {
+      "summary": "Pest 是 PHP 生态中优雅的测试框架，当前已发布 v5，采用 MIT 开源许可，面向 PHP 开发者与 AI agent。",
+      "tech_highlights": [
+        "PHP 测试框架，提供更简洁优雅的测试编写体验",
+        "已发布 v5 版本，持续活跃维护",
+        "MIT 开源许可，拥有较多赞助商支持"
+      ],
+      "relevance_score": 7,
+      "reason": "Pest 是 PHP 社区广泛使用的测试框架，对 PHP 开发者有直接帮助；但 README 摘录信息有限，未展示具体技术实现细节，故评 7 分。",
+      "suggested_tags": [
+        "php",
+        "testing",
+        "framework",
+        "pest"
+      ],
+      "audience": [
+        "developer"
+      ]
+    },
+    {
+      "summary": "Faraday 是开源漏洞管理平台，聚合归一化多工具扫描结果，支持多用户协作、可视化与 Docker 部署，并宣称集成 AI 与自主渗透能力。",
+      "tech_highlights": [
+        "聚合与归一化多种安全扫描工具输出",
+        "多用户协作与可视化漏洞管理",
+        "提供 Docker Compose、PyPI、二进制包等多种部署方式",
+        "宣称支持 AI/LLM 驱动的自主渗透测试"
+      ],
+      "relevance_score": 7,
+      "reason": "对安全团队与 DevSecOps 流程有直接帮助，可统一管理漏洞发现与修复跟踪；但 AI 与自主渗透能力在摘录中缺乏具体实现细节，需进一步核实。",
+      "suggested_tags": [
+        "vulnerability-management",
+        "pentesting",
+        "devsecops",
+        "security-automation",
+        "python"
+      ],
+      "audience": [
+        "developer",
+        "security-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "MCP 服务器精选列表，汇总生产级与实验性 Model Context Protocol 服务器实现、框架、客户端与教程资源。",
+      "tech_highlights": [
+        "按语言与官方/社区实现分类的 MCP 服务器目录",
+        "涵盖客户端、远程服务器、框架与教程的生态导航",
+        "提供 TDQS 工具定义质量评分等实践参考"
+      ],
+      "relevance_score": 7,
+      "reason": "作为 MCP 生态的集中索引，对构建 AI 工具集成与选型有直接参考价值；但本身是资源列表而非代码实现，技术深度有限。",
+      "suggested_tags": [
+        "mcp",
+        "ai",
+        "awesome-list",
+        "llm-tools"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    },
+    {
+      "summary": "RWKV-Runner 是轻量级 RWKV 大模型管理与启动工具，自动化部署并提供 OpenAI API 兼容接口，支持 Windows/macOS/Linux。",
+      "tech_highlights": [
+        "仅数 MB 的轻量可执行程序，自动化模型管理与启动",
+        "提供 OpenAI API 兼容接口，可复用现有 ChatGPT 客户端",
+        "支持前后端分离部署，可作为客户端连接远程 Python 后端",
+        "跨平台支持 Windows、macOS、Linux"
+      ],
+      "relevance_score": 7,
+      "reason": "对希望本地部署 RWKV 并接入 OpenAI 生态的开发者有直接帮助，降低使用门槛；但属于工具封装类项目，技术突破性有限。",
+      "suggested_tags": [
+        "rwkv",
+        "llm",
+        "openai-api",
+        "wails",
+        "typescript"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ]
+    }
+  ],
+  "review_feedback": {
+    "items": [
+      {
+        "index": 1,
+        "source": "github",
+        "source_index": 0,
+        "alignment_valid": true,
+        "weighted_total": 6.75,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/xbtlin/ai-berkshire",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 5,
+          "relevance": 7,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提及实盘收益声明不可核实，也未说明技术实现细节有限"
+          },
+          {
+            "field": "evidence",
+            "note": "README 中 2026-12-30 更新日期与 2025 全年收益等数据存在时间线疑点，需谨慎引用"
+          }
+        ],
+        "overall_comment": "摘要准确概括了项目定位与多 Agent 投研框架，但技术细节主要停留在方法论提示词与报告集合层面，实盘收益等声明无法独立核实。"
+      },
+      {
+        "index": 2,
+        "source": "github",
+        "source_index": 1,
+        "alignment_valid": true,
+        "weighted_total": 7.2,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/JuliusBrussee/caveman",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未标注成本对比数据为项目自测、未经独立验证"
+          },
+          {
+            "field": "evidence",
+            "note": "GPT-6.1 Sol、Opus 5.5、2026 年 11 月等版本与日期信息存疑，需核实"
+          }
+        ],
+        "overall_comment": "摘要准确描述本地代理与 token 压缩思路，但核心收益数据均为项目自测，且 README 中模型版本与日期细节存疑。"
+      },
+      {
+        "index": 3,
+        "source": "github",
+        "source_index": 2,
+        "alignment_valid": true,
+        "weighted_total": 7.6,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/tt-a1i/archify",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 7,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未说明功能细节未经独立核实"
+          },
+          {
+            "field": "evidence",
+            "note": "stars 数量异常偏高，需核实数据真实性"
+          }
+        ],
+        "overall_comment": "摘要准确覆盖图表生成、MCP 服务器与架构诊断等核心功能，对编码代理用户实用，但功能细节仅来自 README 描述。"
+      },
+      {
+        "index": 4,
+        "source": "github",
+        "source_index": 3,
+        "alignment_valid": true,
+        "weighted_total": 7.1,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/run-llama/llama_index",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 9,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "未提示开源框架维护优先级可能下降的风险"
+          },
+          {
+            "field": "evidence",
+            "note": "README 摘录未提供具体技术架构或 API 细节，技术深度证据有限"
+          }
+        ],
+        "overall_comment": "摘要准确反映框架定位与重心转向 LlamaParse 的现状，RAG/Agent 相关性高，但 README 摘录缺少具体技术实现细节。"
+      },
+      {
+        "index": 5,
+        "source": "github",
+        "source_index": 4,
+        "alignment_valid": true,
+        "weighted_total": 4.65,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/pestphp/pest",
+        "scores": {
+          "summary_quality": 7,
+          "technical_depth": 3,
+          "relevance": 4,
+          "originality": 3,
+          "formatting": 6
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "'面向 AI agent' 缺乏证据支持，属宣传性表述"
+          },
+          {
+            "field": "evidence",
+            "note": "README 摘录缺少测试框架的技术实现细节，技术深度证据不足"
+          }
+        ],
+        "overall_comment": "摘要基本准确，但 README 摘录几乎无技术内容，仅提及 v5 与赞助商；与 AI/LLM 相关性弱，'AI agents' 仅为宣传措辞。"
+      },
+      {
+        "index": 6,
+        "source": "github",
+        "source_index": 5,
+        "alignment_valid": true,
+        "weighted_total": 6.85,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/infobyte/faraday",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 6,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "summary",
+            "note": "“宣称集成 AI 与自主渗透能力”应明确标注为仓库简介声明，而非 README 证实的功能。"
+          },
+          {
+            "field": "technical_depth",
+            "note": "缺少 AI/LLM 集成、自主渗透的具体架构或实现证据。"
+          }
+        ],
+        "overall_comment": "摘要准确概括了漏洞管理平台的核心功能与部署方式，但 AI 与自主渗透能力仅见于仓库简介，README 摘录未提供实现细节，技术深度受限。"
+      },
+      {
+        "index": 7,
+        "source": "github",
+        "source_index": 6,
+        "alignment_valid": true,
+        "weighted_total": 6.8,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/punkpeye/awesome-mcp-servers",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 5,
+          "relevance": 8,
+          "originality": 5,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "仅目录式罗列，未提供 MCP 协议机制或服务器实现的技术细节。"
+          },
+          {
+            "field": "originality",
+            "note": "awesome-list 形式常见，特色主要来自生态覆盖广度而非原创内容。"
+          }
+        ],
+        "overall_comment": "作为 MCP 生态索引，分类清晰、受众明确，对 AI 工具集成选型有参考价值；但本质是资源列表，缺乏技术实现细节。"
+      },
+      {
+        "index": 8,
+        "source": "github",
+        "source_index": 7,
+        "alignment_valid": true,
+        "weighted_total": 7.05,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/patchy631/ai-engineering-hub",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 8,
+          "originality": 5,
+          "formatting": 8
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "未展示具体项目实现细节或技术方案，仅给出数量与主题分类。"
+          },
+          {
+            "field": "originality",
+            "note": "教程与示例集合类仓库同质化较高，缺乏独特技术贡献证据。"
+          }
+        ],
+        "overall_comment": "摘要准确反映项目定位与分级结构，LLM/RAG/Agent 相关性强；但为教程集合，技术深度与原创性有限，项目数量与质量未经核实。"
+      },
+      {
+        "index": 9,
+        "source": "github",
+        "source_index": 8,
+        "alignment_valid": true,
+        "weighted_total": 7.6,
+        "verified": true,
+        "passed": true,
+        "eligible": true,
+        "source_url": "https://github.com/letta-ai/agent-file",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 7,
+          "relevance": 8,
+          "originality": 8,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "未提供 .af schema 结构或序列化格式的具体技术细节。"
+          },
+          {
+            "field": "relevance",
+            "note": "跨框架兼容性声明缺乏第三方框架支持证据，实际适用范围可能较窄。"
+          }
+        ],
+        "overall_comment": "摘要准确描述 .af 格式的序列化范围与用途，对有状态 agent 的可移植性有明确价值；但跨框架兼容性目前仅限 Letta 生态，证据不足。"
+      },
+      {
+        "index": 10,
+        "source": "github",
+        "source_index": 9,
+        "alignment_valid": true,
+        "weighted_total": 6.7,
+        "verified": true,
+        "passed": false,
+        "eligible": false,
+        "source_url": "https://github.com/josStorer/RWKV-Runner",
+        "scores": {
+          "summary_quality": 8,
+          "technical_depth": 6,
+          "relevance": 7,
+          "originality": 5,
+          "formatting": 7
+        },
+        "issues": [
+          {
+            "field": "technical_depth",
+            "note": "未说明自动化部署的具体机制或 OpenAI API 兼容的实现范围。"
+          },
+          {
+            "field": "originality",
+            "note": "模型管理与 API 兼容封装模式较为常见，缺乏独特技术亮点证据。"
+          }
+        ],
+        "overall_comment": "摘要准确概括轻量启动工具与 OpenAI API 兼容特性，对本地部署 RWKV 有实用价值；但属工具封装类项目，技术突破性有限。"
+      }
+    ],
+    "_computed": {
+      "pass_threshold": 7.0,
+      "reviewed_count": 10,
+      "total_count": 10,
+      "passed_count": 5
+    }
+  },
+  "errors": []
+}
