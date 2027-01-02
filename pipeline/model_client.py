@@ -6,11 +6,16 @@ and maintain the code; it is not part of the runtime path.
 
 from __future__ import annotations
 
+import json
 import logging
 import os
+import shutil
+import subprocess
+import tempfile
 import time
 from abc import ABC, abstractmethod
 from dataclasses import dataclass, field
+from pathlib import Path
 from typing import Any
 
 import httpx
@@ -80,6 +85,10 @@ PRICING: dict[str, dict[str, float]] = {
         "input_cache_miss": 0.00015,
         "output": 0.0006,
     },
+    # CodeBuddy unlimited / free-tier DeepSeek models (zero incremental cost).
+    "deepseek-v4.1-flash": {"input": 0.0, "output": 0.0},
+    "deepseek-v4.1-flash-free": {"input": 0.0, "output": 0.0},
+    "deepseek-v4.1-flash-paid": {"input": 0.0, "output": 0.0},
     # DeepSeek-V4.1-Flash-1214 (API name: deepseek-flash).
     "deepseek-flash": {
         "input_cache_hit": 0.000003,
@@ -250,6 +259,256 @@ class OpenAICompatibleProvider(LLMProvider):
         )
 
 
+class CodeBuddyCLIProvider(LLMProvider):
+    """Provider backed by Tencent's local CodeBuddy CLI (`codebuddy-lowmem`)."""
+
+    def __init__(
+        self,
+        api_key: str,
+        model: str = "deepseek-v4.1-flash",
+        binary: str | None = None,
+        fallback_model: str | None = None,
+        internet_env: str = "internal",
+        timeout: float = 180.0,
+    ) -> None:
+        self.api_key = api_key
+        self.base_url = "cli://codebuddy"
+        self.model = model
+        self.fallback_model = (fallback_model or "").strip() or None
+        self.binary = (binary or "").strip() or None
+        self.internet_env = internet_env
+        self.timeout = timeout
+        self.supports_thinking = False
+        self.default_thinking = None
+
+    def _resolve_binary(self) -> str:
+        """Locate the CodeBuddy CLI binary."""
+        if self.binary and Path(self.binary).is_file():
+            return self.binary
+        found = (
+            shutil.which("codebuddy-lowmem")
+            or shutil.which("codebuddy")
+            or (
+                "/opt/cet6-cloud/node_modules/.bin/codebuddy-lowmem"
+                if Path("/opt/cet6-cloud/node_modules/.bin/codebuddy-lowmem").is_file()
+                else None
+            )
+        )
+        if not found:
+            raise RuntimeError("CodeBuddy CLI binary (codebuddy-lowmem / codebuddy) not found")
+        return found
+
+    @staticmethod
+    def _format_messages(messages: list[dict[str, str]]) -> str:
+        """Combine OpenAI-style messages into a single bounded prompt."""
+        parts: list[str] = []
+        for msg in messages:
+            role = str(msg.get("role") or "user").strip().lower()
+            content = str(msg.get("content") or "").strip()
+            if not content:
+                continue
+            if role == "system":
+                parts.append(f"[System Instructions]\n{content}")
+            elif role == "assistant":
+                parts.append(f"[Assistant]\n{content}")
+            else:
+                parts.append(f"[User]\n{content}")
+        return "\n\n".join(parts)
+
+    @staticmethod
+    def _parse_stream_json(stream: str, default_model: str) -> LLMResponse:
+        """Parse NDJSON output emitted by CodeBuddy `--output-format stream-json`."""
+        results: list[dict[str, Any]] = []
+        observed_model = default_model
+
+        for raw_line in stream.splitlines():
+            line = raw_line.strip()
+            if not line:
+                continue
+            try:
+                event = json.loads(line)
+            except json.JSONDecodeError:
+                continue
+            if not isinstance(event, dict):
+                continue
+
+            if event.get("type") == "assistant":
+                message = event.get("message") or {}
+                if isinstance(message, dict):
+                    if message.get("model"):
+                        observed_model = str(message["model"])
+                    content_blocks = message.get("content") or []
+                    if any(
+                        isinstance(block, dict) and block.get("type") == "tool_use"
+                        for block in content_blocks
+                    ):
+                        raise RuntimeError("CodeBuddy attempted an unauthorized tool_use")
+
+            if event.get("type") == "result":
+                results.append(event)
+
+        if len(results) != 1:
+            raise RuntimeError(f"CodeBuddy returned {len(results)} result events (expected 1)")
+        final = results[0]
+        if final.get("is_error") or final.get("subtype") != "success":
+            raise RuntimeError(f"CodeBuddy returned error result: {final.get('result')!r}")
+
+        content = final.get("result")
+        if not isinstance(content, str) or not content.strip():
+            raise RuntimeError("CodeBuddy returned empty result text")
+
+        usage_raw = final.get("usage") if isinstance(final.get("usage"), dict) else {}
+        prompt_tokens = int(usage_raw.get("input_tokens", 0) or 0)
+        completion_tokens = int(usage_raw.get("output_tokens", 0) or 0)
+        cache_hit = int(usage_raw.get("cache_read_input_tokens", 0) or 0)
+        cache_miss = max(0, prompt_tokens - cache_hit) if cache_hit else prompt_tokens
+
+        return LLMResponse(
+            content=content,
+            usage=Usage(
+                prompt_tokens=prompt_tokens,
+                completion_tokens=completion_tokens,
+                prompt_cache_hit_tokens=cache_hit,
+                prompt_cache_miss_tokens=cache_miss,
+            ),
+            model=observed_model,
+        )
+
+    def _invoke(self, binary: str, model: str, prompt: str) -> LLMResponse:
+        """Run one isolated CodeBuddy CLI turn and parse its output."""
+        with tempfile.TemporaryDirectory(prefix="ai-kb-cb-") as scratch:
+            env = {
+                "HOME": scratch,
+                "PATH": os.environ.get("PATH", "/usr/local/bin:/usr/bin:/bin"),
+                "LANG": "C.UTF-8",
+                "TZ": os.environ.get("TZ", "Asia/Shanghai"),
+                "CODEBUDDY_INTERNET_ENVIRONMENT": self.internet_env,
+                "CODEBUDDY_API_KEY": self.api_key,
+                "CODEBUDDY_CONFIG_DIR": str(Path(scratch) / ".codebuddy"),
+            }
+            argv = [
+                binary,
+                "-p",
+                "--model",
+                model,
+                "--tools",
+                "",
+                "--strict-mcp-config",
+                "--no-session-persistence",
+                "--permission-mode",
+                "dontAsk",
+                "--max-turns",
+                "1",
+                "--output-format",
+                "stream-json",
+            ]
+            proc = subprocess.run(
+                argv,
+                env=env,
+                cwd=scratch,
+                input=prompt,
+                encoding="utf-8",
+                capture_output=True,
+                timeout=self.timeout,
+            )
+            if proc.returncode != 0:
+                stderr_tail = (proc.stderr or proc.stdout or "").strip()[-300:]
+                raise RuntimeError(
+                    f"CodeBuddy CLI exited with {proc.returncode}: {stderr_tail}"
+                )
+            return self._parse_stream_json(proc.stdout, default_model=model)
+
+    def chat(
+        self,
+        messages: list[dict[str, str]],
+        temperature: float = 0.7,
+        max_tokens: int = 2000,
+        thinking: bool | None = None,
+    ) -> LLMResponse:
+        """Send messages to CodeBuddy CLI, optionally falling back to secondary model."""
+        del temperature, max_tokens, thinking
+        binary = self._resolve_binary()
+        prompt = self._format_messages(messages)
+        try:
+            return self._invoke(binary, self.model, prompt)
+        except Exception as primary_exc:
+            if self.fallback_model and self.fallback_model != self.model:
+                logger.warning(
+                    "CodeBuddy model %s failed (%s); trying fallback model %s",
+                    self.model,
+                    primary_exc,
+                    self.fallback_model,
+                )
+                return self._invoke(binary, self.fallback_model, prompt)
+            raise
+
+    def close(self) -> None:
+        """No persistent network client to close."""
+
+
+class FallbackProvider(LLMProvider):
+    """Wrap a primary provider with automatic fallback when primary fails."""
+
+    def __init__(
+        self,
+        primary: LLMProvider,
+        fallback_provider_name: str,
+        primary_name: str = "primary",
+    ) -> None:
+        self.primary = primary
+        self.primary_name = primary_name
+        self.fallback_provider_name = fallback_provider_name
+        self._fallback: LLMProvider | None = None
+        self.api_key = primary.api_key
+        self.base_url = primary.base_url
+        self.model = primary.model
+        self.supports_thinking = primary.supports_thinking
+        self.default_thinking = primary.default_thinking
+
+    def _get_fallback(self) -> LLMProvider:
+        if self._fallback is None:
+            self._fallback = _create_single_provider(self.fallback_provider_name)
+        return self._fallback
+
+    def chat(
+        self,
+        messages: list[dict[str, str]],
+        temperature: float = 0.7,
+        max_tokens: int = 2000,
+        thinking: bool | None = None,
+    ) -> LLMResponse:
+        """Try primary provider; on failure seamlessly switch to fallback."""
+        try:
+            return self.primary.chat(
+                messages=messages,
+                temperature=temperature,
+                max_tokens=max_tokens,
+                thinking=thinking,
+            )
+        except Exception as exc:
+            logger.warning(
+                "Primary provider %s failed (%s); falling back to %s",
+                self.primary_name,
+                exc,
+                self.fallback_provider_name,
+            )
+            fallback = self._get_fallback()
+            return fallback.chat(
+                messages=messages,
+                temperature=temperature,
+                max_tokens=max_tokens,
+                thinking=thinking,
+            )
+
+    def close(self) -> None:
+        """Close primary and (if created) fallback providers."""
+        try:
+            self.primary.close()
+        finally:
+            if self._fallback is not None:
+                self._fallback.close()
+
+
 PROVIDER_CONFIG: dict[str, dict[str, Any]] = {
     "deepseek": {
         "api_key_env": "DEEPSEEK_API_KEY",
@@ -285,30 +544,24 @@ PROVIDER_CONFIG: dict[str, dict[str, Any]] = {
         "supports_thinking": True,
         "default_thinking": False,
     },
+    "codebuddy": {
+        "api_key_env": "CODEBUDDY_API_KEY",
+        "base_url_env": "CODEBUDDY_BASE_URL",
+        "model_env": "CODEBUDDY_MODEL",
+        "default_base_url": "cli://codebuddy",
+        "default_model": "deepseek-v4.1-flash",
+    },
 }
 
 RETIRED_DEEPSEEK_MODELS = {"deepseek-chat", "deepseek-reasoner"}
 
 
-def create_provider(
-    provider_name: str | None = None,
+def _create_single_provider(
+    provider_name: str,
     model_override: str | None = None,
 ) -> LLMProvider:
-    """Create an LLM provider from environment variables.
-
-    Args:
-        provider_name: Provider id: `deepseek`, `qwen`, `openai`, or `minimax`.
-            Defaults to `LLM_PROVIDER`, then `deepseek`.
-        model_override: Optional model name for this provider instance.
-
-    Returns:
-        Configured provider instance.
-
-    Raises:
-        ValueError: If the provider is unknown.
-        RuntimeError: If the provider API key is missing.
-    """
-    name = (provider_name or os.getenv("LLM_PROVIDER", "deepseek")).lower()
+    """Create one concrete LLM provider without fallback wrapping."""
+    name = provider_name.strip().lower()
     if name not in PROVIDER_CONFIG:
         known = ", ".join(sorted(PROVIDER_CONFIG))
         raise ValueError(f"Unknown LLM provider: {name}. Known: {known}")
@@ -318,8 +571,22 @@ def create_provider(
     if not api_key:
         raise RuntimeError(f"Missing API key env var: {config['api_key_env']}")
 
-    base_url = os.getenv(config["base_url_env"], config["default_base_url"])
     model = model_override or os.getenv(config["model_env"], config["default_model"])
+    if name == "codebuddy":
+        fallback_model = os.getenv(
+            "CODEBUDDY_FALLBACK_MODEL",
+            "deepseek-v4.1-flash-paid",
+        ).strip()
+        logger.info("Creating LLM provider: provider=codebuddy model=%s", model)
+        return CodeBuddyCLIProvider(
+            api_key=api_key,
+            model=model,
+            binary=os.getenv("CODEBUDDY_BIN", "").strip() or None,
+            fallback_model=fallback_model or None,
+            internet_env=os.getenv("CODEBUDDY_INTERNET_ENVIRONMENT", "internal"),
+        )
+
+    base_url = os.getenv(config["base_url_env"], config["default_base_url"])
     if name == "deepseek" and model in RETIRED_DEEPSEEK_MODELS:
         raise ValueError(
             f"DeepSeek model '{model}' was retired on 2026-07-24; "
@@ -334,6 +601,58 @@ def create_provider(
         supports_thinking=bool(config.get("supports_thinking", False)),
         default_thinking=config.get("default_thinking"),
     )
+
+
+def create_provider(
+    provider_name: str | None = None,
+    model_override: str | None = None,
+) -> LLMProvider:
+    """Create an LLM provider from environment variables.
+
+    When ``LLM_FALLBACK_PROVIDER`` is configured and differs from the selected
+    primary provider, returns a :class:`FallbackProvider` that transparently
+    switches to the fallback provider if the primary fails.
+
+    Args:
+        provider_name: Provider id: ``deepseek``, ``qwen``, ``openai``,
+            ``minimax``, or ``codebuddy``. Defaults to ``LLM_PROVIDER``,
+            then ``deepseek``.
+        model_override: Optional model name for this provider instance.
+
+    Returns:
+        Configured provider instance.
+
+    Raises:
+        ValueError: If the provider is unknown.
+        RuntimeError: If the provider API key is missing.
+    """
+    name = (provider_name or os.getenv("LLM_PROVIDER", "deepseek")).strip().lower()
+    fallback_name = os.getenv("LLM_FALLBACK_PROVIDER", "").strip().lower()
+    if fallback_name == name:
+        fallback_name = ""
+
+    try:
+        primary = _create_single_provider(name, model_override=model_override)
+    except RuntimeError:
+        if fallback_name and fallback_name in PROVIDER_CONFIG:
+            logger.warning(
+                "Primary provider %s unavailable; starting directly with %s",
+                name,
+                fallback_name,
+            )
+            return _create_single_provider(fallback_name)
+        raise
+
+    if fallback_name and fallback_name in PROVIDER_CONFIG:
+        fallback_key_env = PROVIDER_CONFIG[fallback_name]["api_key_env"]
+        if os.getenv(fallback_key_env, "").strip():
+            return FallbackProvider(
+                primary=primary,
+                fallback_provider_name=fallback_name,
+                primary_name=name,
+            )
+
+    return primary
 
 
 def chat_with_retry(
@@ -359,6 +678,32 @@ def chat_with_retry(
     Returns:
         Normalized LLM response.
     """
+    if isinstance(provider, FallbackProvider):
+        try:
+            return chat_with_retry(
+                provider.primary,
+                messages=messages,
+                temperature=temperature,
+                max_tokens=max_tokens,
+                max_retries=max_retries,
+                backoff_base=backoff_base,
+                thinking=thinking,
+            )
+        except Exception as exc:
+            logger.warning(
+                "Primary provider %s failed after retries (%s); falling back to %s",
+                provider.primary_name,
+                exc,
+                provider.fallback_provider_name,
+            )
+            fallback = provider._get_fallback()
+            return fallback.chat(
+                messages=messages,
+                temperature=temperature,
+                max_tokens=max_tokens,
+                thinking=thinking,
+            )
+
     last_error: Exception | None = None
     retryable = (
         httpx.HTTPStatusError,

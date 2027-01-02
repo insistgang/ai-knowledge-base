@@ -274,5 +274,103 @@ class MiniMaxProviderTest(unittest.TestCase):
         self.assertEqual(response.usage.prompt_cache_miss_tokens, 60)
 
 
+class CodeBuddyAndFallbackTest(unittest.TestCase):
+    """Verify CodeBuddy CLI parsing, zero-cost pricing, and MiniMax fallback."""
+
+    def test_codebuddy_stream_json_parsing_and_zero_cost(self) -> None:
+        import json
+        from pipeline.model_client import CodeBuddyCLIProvider
+
+        stream = "\n".join([
+            json.dumps({
+                "type": "assistant",
+                "message": {
+                    "model": "deepseek-v4.1-flash-free",
+                    "content": [{"type": "text", "text": '{"ok": true}'}],
+                },
+            }),
+            json.dumps({
+                "type": "result",
+                "subtype": "success",
+                "is_error": False,
+                "result": '{"ok": true}',
+                "usage": {
+                    "input_tokens": 500,
+                    "output_tokens": 40,
+                    "cache_read_input_tokens": 100,
+                },
+            }),
+        ])
+        resp = CodeBuddyCLIProvider._parse_stream_json(stream, "deepseek-v4.1-flash")
+        self.assertEqual(resp.content, '{"ok": true}')
+        self.assertEqual(resp.model, "deepseek-v4.1-flash-free")
+        self.assertEqual(resp.usage.prompt_tokens, 500)
+        self.assertEqual(resp.usage.completion_tokens, 40)
+        self.assertEqual(resp.usage.prompt_cache_hit_tokens, 100)
+        self.assertEqual(estimate_cost(resp.model, resp.usage), 0.0)
+
+    def test_codebuddy_rejects_unauthorized_tool_use(self) -> None:
+        import json
+        from pipeline.model_client import CodeBuddyCLIProvider
+
+        stream = "\n".join([
+            json.dumps({
+                "type": "assistant",
+                "message": {
+                    "model": "deepseek-v4.1-flash-free",
+                    "content": [{"type": "tool_use", "name": "bash"}],
+                },
+            }),
+            json.dumps({"type": "result", "subtype": "success", "is_error": False, "result": "{}"}),
+        ])
+        with self.assertRaises(RuntimeError):
+            CodeBuddyCLIProvider._parse_stream_json(stream, "deepseek-v4.1-flash")
+
+    def test_minimax_falls_back_to_codebuddy_on_quota_error(self) -> None:
+        import httpx
+        from pipeline.model_client import (
+            CodeBuddyCLIProvider,
+            FallbackProvider,
+            LLMResponse,
+            chat_with_retry,
+        )
+
+        with patch.dict(
+            os.environ,
+            {
+                "MINIMAX_API_KEY": "minimax-key",
+                "CODEBUDDY_API_KEY": "cb-key",
+                "LLM_FALLBACK_PROVIDER": "codebuddy",
+            },
+            clear=True,
+        ):
+            provider = create_provider("minimax")
+            self.assertIsInstance(provider, FallbackProvider)
+
+            req = httpx.Request("POST", "https://api.minimax.cn/v1/chat/completions")
+            resp_402 = httpx.Response(402, request=req)
+            err_402 = httpx.HTTPStatusError("Payment Required", request=req, response=resp_402)
+            fallback_resp = LLMResponse(
+                content='{"fallback": true}',
+                usage=Usage(prompt_tokens=10, completion_tokens=5),
+                model="deepseek-v4.1-flash-free",
+            )
+            try:
+                with (
+                    patch.object(provider.primary, "chat", side_effect=err_402),
+                    patch.object(CodeBuddyCLIProvider, "chat", return_value=fallback_resp) as cb_chat,
+                ):
+                    result = chat_with_retry(
+                        provider,
+                        messages=[{"role": "user", "content": "hi"}],
+                    )
+            finally:
+                provider.close()
+
+        self.assertEqual(result.content, '{"fallback": true}')
+        self.assertEqual(result.model, "deepseek-v4.1-flash-free")
+        cb_chat.assert_called_once()
+
+
 if __name__ == "__main__":
     unittest.main()

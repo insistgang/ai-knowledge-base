@@ -60,7 +60,7 @@ push_if_ahead() {
   fi
 }
 
-probe_llm_quota() {
+probe_minimax_quota() {
   "$PYTHON_BIN" - <<'PY'
 import json, os, sys, urllib.request, urllib.error
 
@@ -85,12 +85,32 @@ req = urllib.request.Request(
 try:
     with urllib.request.urlopen(req, timeout=30) as r:
         data = json.loads(r.read().decode())
-        print("[ai-kb] LLM quota OK, model:", data.get("model"))
-except urllib.error.HTTPError as e:
-    msg = e.read().decode("utf-8", "replace")[:300]
-    print(f"[ai-kb] LLM unavailable HTTP {e.code}: {msg}", file=sys.stderr)
+        print("[ai-kb] MiniMax quota OK, model:", data.get("model"))
+except Exception as e:
+    print(f"[ai-kb] MiniMax unavailable: {e}", file=sys.stderr)
     sys.exit(1)
 PY
+}
+
+select_llm_provider() {
+  if probe_minimax_quota; then
+    export LLM_PROVIDER="minimax"
+    if [[ -n "${CODEBUDDY_API_KEY:-}" ]]; then
+      export LLM_FALLBACK_PROVIDER="codebuddy"
+      echo "[ai-kb] Using minimax (with codebuddy mid-run fallback)"
+    fi
+    return 0
+  fi
+
+  if [[ -n "${CODEBUDDY_API_KEY:-}" ]]; then
+    echo "[ai-kb] MiniMax unavailable; switching directly to CodeBuddy unlimited fallback"
+    export LLM_PROVIDER="codebuddy"
+    unset LLM_FALLBACK_PROVIDER || true
+    return 0
+  fi
+
+  echo "[ai-kb] Neither MiniMax nor CodeBuddy is available; aborting" >&2
+  return 1
 }
 
 echo "==== $(date '+%Y-%m-%dT%H:%M:%S%z') server collect start (event=$EVENT_NAME) ===="
@@ -111,20 +131,20 @@ if grep -q "^skipped=true$" "$GUARD_OUT"; then
   exit 0
 fi
 
-# 3. Verify MiniMax quota before running collection
-probe_llm_quota
+# 3. Choose available LLM provider (MiniMax primary, CodeBuddy automatic fallback)
+select_llm_provider
 
 # 4. Run LangGraph collection & review workflow
-export LLM_PROVIDER="${LLM_PROVIDER:-minimax}"
 export MINIMAX_BASE_URL="${MINIMAX_BASE_URL:-https://api.minimax.cn/v1}"
 export MINIMAX_MODEL="${MINIMAX_MODEL:-DeepSeek-Flash}"
-export AI_KB_DAILY_BUDGET_USD="${AI_KB_DAILY_BUDGET_USD:-0.13}"
+export CODEBUDDY_MODEL="${CODEBUDDY_MODEL:-deepseek-v4.1-flash}"
+export CODEBUDDY_FALLBACK_MODEL="${CODEBUDDY_FALLBACK_MODEL:-deepseek-v4.1-flash-paid}"
+export AI_KB_DAILY_BUDGET_USD="${AI_KB_DAILY_BUDGET_USD:-5.0}"
 export AI_KB_ANALYSIS_DEPTH="$ANALYSIS_DEPTH"
-export AI_KB_ANALYSIS_MODEL="${AI_KB_ANALYSIS_MODEL:-$MINIMAX_MODEL}"
-export AI_KB_DEEP_ANALYSIS_MODEL="${AI_KB_DEEP_ANALYSIS_MODEL:-$MINIMAX_MODEL}"
 
 "$PYTHON_BIN" -m pipeline.workflow_runner \
   --sources github \
+  --provider "$LLM_PROVIDER" \
   --limit "$LIMIT" \
   --analysis-depth "$ANALYSIS_DEPTH" \
   --allow-empty

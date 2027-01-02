@@ -94,6 +94,13 @@ class ModelRoutingTest(unittest.TestCase):
         self.assertEqual(routes["normal"], "DeepSeek-Flash")
         self.assertEqual(routes["deep"], "MiniMax-M4")
 
+    def test_codebuddy_route_defaults_to_deepseek_v41_flash(self) -> None:
+        with patch.dict(os.environ, {"LLM_PROVIDER": "codebuddy"}, clear=True):
+            routes = read_model_routes("codebuddy")
+
+        self.assertEqual(routes["normal"], "deepseek-v4.1-flash")
+        self.assertEqual(routes["deep"], "deepseek-v4.1-flash")
+
 
 if __name__ == "__main__":
     unittest.main()
