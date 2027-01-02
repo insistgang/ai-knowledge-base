@@ -1,0 +1,31 @@
+{
+  "id": "github-20270102-agents-flex-agents-flex",
+  "title": "agents-flex/agents-flex: Agents-Flex 是 Java 生态的轻量级 AI Agent 开发框架，模块化封装 LLM 调用、Tool Ca",
+  "source": "github-trending",
+  "source_url": "https://github.com/agents-flex/agents-flex",
+  "collected_at": "2027-01-02T16:05:46Z",
+  "summary": "Agents-Flex 是 Java 生态的轻量级 AI Agent 开发框架，模块化封装 LLM 调用、Tool Calling、RAG、MCP、Skills、Text2SQL 等能力，兼容 Java 8+ 与 Spring Boot。",
+  "analysis": {
+    "tech_highlights": [
+      "统一模型抽象：ChatModel、EmbeddingModel、ImageModel、RerankModel 等接口屏蔽不同模型提供商的差异",
+      "同步与流式 API 一致：同一套 Prompt、Options、interceptor 和 context 机制同时适用于普通对话与流式输出",
+      "完整 Tool Calling 流程：支持注解扫描、编程式工具构建与工具执行",
+      "模块化设计：LLM 调用、RAG、向量存储、Embedding、图像生成、音频、MCP、Skills、Text2SQL 可独立组合，不绑定特定运行时或应用框架"
+    ],
+    "relevance_score": 7,
+    "reason": "面向 Java 开发者的模块化 Agent 框架，覆盖 RAG、MCP、Tool Calling、Text2SQL 等主流能力，且兼容 Java 8+ 与 Spring Boot，对 Java 生态构建 AI 应用有直接帮助；但定位为 Spring AI 的同类替代，创新性有限。",
+    "risks": []
+  },
+  "tags": [
+    "java-agent-framework",
+    "rag",
+    "mcp",
+    "tool-calling",
+    "text2sql"
+  ],
+  "audience": [
+    "developer",
+    "architect"
+  ],
+  "status": "reviewed"
+}

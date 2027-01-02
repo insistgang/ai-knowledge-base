@@ -1,0 +1,31 @@
+{
+  "id": "github-20270102-nanbingxyz-5ire",
+  "title": "nanbingxyz/5ire: 5ire 是跨平台桌面 AI 助手兼 MCP 客户端，支持 OpenAI、Anthropic、Google、Ollama",
+  "source": "github-trending",
+  "source_url": "https://github.com/nanbingxyz/5ire",
+  "collected_at": "2027-01-02T16:05:46Z",
+  "summary": "5ire 是跨平台桌面 AI 助手兼 MCP 客户端，支持 OpenAI、Anthropic、Google、Ollama 等多家服务商，并可通过 MCP Server 接入本地知识库与工具。",
+  "analysis": {
+    "tech_highlights": [
+      "作为 MCP client 接入 Model Context Protocol 服务器，将外部工具与本地知识库暴露给 LLM 调用",
+      "兼容 OpenAI、Azure、Anthropic、Google、Mistral、Doubao、Grok、DeepSeek、Ollama 等多家模型服务商",
+      "MCP Server 工具运行依赖 Python、Node.js 与 uv 运行时环境，可按需启用工具功能",
+      "提供一键服务器安装集成指南，便于将 MCP 服务器安装能力嵌入网站"
+    ],
+    "relevance_score": 7,
+    "reason": "项目将 MCP 客户端、多模型服务商适配与本地知识库整合进跨平台桌面应用，对需要快速接入 MCP 工具生态的开发者有直接参考价值；但核心能力依赖外部 MCP Server 与模型 API，自身技术壁垒有限。",
+    "risks": []
+  },
+  "tags": [
+    "mcp-client",
+    "model-context-protocol",
+    "desktop-assistant",
+    "local-knowledge-base",
+    "llm-provider-integration"
+  ],
+  "audience": [
+    "developer",
+    "end-user"
+  ],
+  "status": "reviewed"
+}

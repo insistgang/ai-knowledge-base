@@ -1,0 +1,243 @@
+{
+  "source": "github",
+  "collected_at": "2027-01-02T16:05:46Z",
+  "items": [
+    {
+      "name": "hexabot-ai/Hexabot",
+      "url": "https://github.com/hexabot-ai/Hexabot",
+      "summary": "Hexabot v3 is an AI workflow automation platform, combining workflows, actions, agents, and conversational channels in one runtime.",
+      "stars": 1171,
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "agentic",
+        "agents",
+        "ai",
+        "ai-automation",
+        "artificial-intelligence",
+        "automation",
+        "bot-framework",
+        "chatbot",
+        "chatgpt",
+        "claude-ai",
+        "conversational-ai",
+        "deepseek",
+        "framework",
+        "gemini",
+        "llama",
+        "llm",
+        "mistral",
+        "ollama",
+        "workflow"
+      ],
+      "readme_excerpt": "Automate the Boring, Keep the Magic\nBuild and run agentic workflows across channels with YAML, tools, MCP, memory and RAG.\nWebsite\n·\nDocumentation\n·\nExtensions\n·\nDiscord\nHexabot v3 is an automation platform with first-class AI capabilities, combining workflows, actions, and conversational channels in one runtime.\nQuick Start\nPrerequisites\nNode.js ^24.22.1\nOne package manager ( npm , pnpm , yarn , or bun )\nDocker (optional, for Docker-based services)\nThis Quick Start targets projects generated with the CLI.\nIf you are contributing to the Hexabot monorepo itself, use PNPM (see CONTRIBUTING.md).\n1) Install the CLI\nOr run the CLI without a global install:\n2) Create and run a project\nNo global install? Use npx equivalents:\nhexabot create auto-detects your package manager. You can force one with --pm , for example:\nhexabot create prompts for initial admin credentials and requires an interactive terminal (TTY). In CI/non-interactive shells, run it from a local terminal first.\nDefault local endpoints:\nAdmin UI:\nAPI:\nAPI docs (non-production):\nUseful CLI commands:\nhexabot create\nhexabot dev [--docker] [--services ] [-d]\nhexabot start [--docker] [--services ] [--build] [-d]\nhexabot stop --do"
+    },
+    {
+      "name": "modelcontextprotocol/go-sdk",
+      "url": "https://github.com/modelcontextprotocol/go-sdk",
+      "summary": "The official Go SDK for Model Context Protocol servers and clients. Maintained in collaboration with Google.",
+      "stars": 5540,
+      "language": "Go",
+      "topics": [
+        "go",
+        "mcp"
+      ],
+      "readme_excerpt": "MCP Go SDK\nThis repository contains an implementation of the official Go software\ndevelopment kit (SDK) for the Model Context Protocol (MCP).\nPackage / Feature documentation\nThe SDK consists of several importable packages:\nThe\ngithub.com/modelcontextprotocol/go-sdk/mcp\npackage defines the primary APIs for constructing and using MCP clients and\nservers.\nThe\ngithub.com/modelcontextprotocol/go-sdk/jsonrpc package is for users implementing\ntheir own transports.\nThe\ngithub.com/modelcontextprotocol/go-sdk/auth\npackage provides some primitives for supporting OAuth.\nThe\ngithub.com/modelcontextprotocol/go-sdk/oauthex\npackage provides extensions to the OAuth protocol, such as ProtectedResourceMetadata.\nThe\ngithub.com/modelcontextprotocol/go-sdk/extensions/skills\npackage provides opt-in Skills extension support for discovery, directory\nbrowsing, and content verification. See the client\nand server examples.\nThe SDK endeavors to implement the full MCP spec. The docs/ directory\ncontains feature documentation, mapping the MCP spec to the packages above.\nVersion Compatibility\nThe following table shows which versions of the Go SDK support which versions of the MCP specification:\nSDK Version Latest"
+    },
+    {
+      "name": "MemTensor/MemOS",
+      "url": "https://github.com/MemTensor/MemOS",
+      "summary": "Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross-task skill reuse, with 35.24% token savings and DeepSeek Harness support.",
+      "stars": 12748,
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "agentic-ai",
+        "ai",
+        "ai-agents",
+        "chatgpt",
+        "claude",
+        "deepseek-harness",
+        "dsh-plugin",
+        "hermes",
+        "llm",
+        "long-term-memory",
+        "mcp",
+        "memory",
+        "memory-management",
+        "openclaw",
+        "rag",
+        "self-evolving",
+        "skills",
+        "token-savings"
+      ],
+      "readme_excerpt": "MemOS 2.0 Stardust（星尘）\nGive your Agent persistent memory and the ability to grow.\n[!TIP]\nNew: Connect MemOS to DeepSeek Harness ( dsh )\nAdd automatic recall, background capture, hybrid retrieval, and a local Memory Viewer to DeepSeek Harness—powered by the same MemOS core used across agent ecosystems.\nGet started →\n👾 MemOS: Memory Operating System for LLM & AI Agents\nMemOS is a Memory Operating System for LLMs and AI agents that unifies store / retrieve / manage for long-term memory, enabling context-aware and personalized interactions with KB , multi-modal , tool memory , and enterprise-grade optimizations built in.\nKey Features\nUnified Memory API : A single API to add, retrieve, edit, and delete memory—structured as a graph, inspectable and editable by design, not a black-box embedding store.\nMulti-Modal Memory : Natively supports text, images, tool traces, and personas, retrieved and reasoned together in one memory system.\nMulti-Cube Knowledge Base Management : Manage multiple knowledge bases as composable memory cubes, enabling isolation, controlled sharing, and dynamic composition across users, projects, and agents.\nAsynchronous Ingestion via MemScheduler : Run memory operatio"
+    },
+    {
+      "name": "wangzan101/Mika",
+      "url": "https://github.com/wangzan101/Mika",
+      "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
+      "stars": 12440,
+      "language": "Kotlin",
+      "topics": [
+        "accessibility",
+        "ai-agent",
+        "android",
+        "automation",
+        "jetpack-compose",
+        "kotlin",
+        "llm",
+        "mobile-agent"
+      ],
+      "readme_excerpt": "Mika\nThe AI assistant that lives in your phone: say one sentence, and it gets the job done in the background.\nIt operates apps, browses the web, runs code, makes images and videos, answers and places calls, and reads and writes your phone's data. It works on a hidden background screen, so you keep using your phone as usual.\nAndroid 10+ · Open source and free · No server · No root\nGet started ↓ · Docs\nEnglish · 简体中文 · 繁體中文 · 日本語 · 한국어 · Español · Türkçe · Tiếng Việt · Português · Русский · Bahasa Indonesia · العربية · فارسی · ئۇيغۇرچە · Uyghurche\n📱 Leaves your screen alone Works on a separate background screen while you use your phone\n🧩 Works with any app Reads the screen and finds buttons like a person, no per-app integration\n📲 Install and go One APK: no root, no computer kept plugged in\n🔒 Your data stays on your phone No Mika server; it talks only to the model you pick\n🧠 Gets better with use Remembers your preferences and turns finished tasks into skills\nWhat it can do for you\nJust say it. Everything below is a real screen recording or screenshot from a test phone.\nSeveral demos use apps popular in China: WeChat is the main messaging app there, Meituan is for food delivery, and Xi"
+    },
+    {
+      "name": "agents-flex/agents-flex",
+      "url": "https://github.com/agents-flex/agents-flex",
+      "summary": "Agents-flex is A lightweight Java AI agent development framework (positioned as a counterpart to Spring AI). It supports features such as RAG, MCP, Skills, Text2SQL , LLM Wiki, Sub-agents, Web Search, TTS (synchronous and streaming), and STT.",
+      "stars": 1074,
+      "language": "Java",
+      "topics": [
+        "agent",
+        "ai",
+        "chatbot",
+        "chatgpt",
+        "gpt",
+        "langchain4j",
+        "llama3",
+        "llm",
+        "ollama",
+        "spring-ai"
+      ],
+      "readme_excerpt": "Agents-Flex\nAgents-Flex is a lightweight AI application development framework for the Java ecosystem. It organizes LLM calls, Tool Calling, Agents, RAG, vector stores, Embedding, image generation, audio, MCP, Skills, Text2SQL, and related capabilities into clear modules, so developers can compose only what they need without being locked into a specific runtime or application framework.\nIt is suitable for building intelligent customer service, enterprise knowledge bases, natural-language data analysis, Agent workflows, model gateways, AI-assisted office tools, plugin-based tool systems, and Java services that need to connect to multiple model providers at the same time.\nHighlights\nJava native : Core modules are compatible with Java 8+ and can run in plain Java, Spring Boot, or other JVM stacks.\nUnified model abstractions : ChatModel , EmbeddingModel , ImageModel , RerankModel , and other interfaces wrap provider-specific capabilities.\nConsistent sync and streaming APIs : The same Prompt, Options, interceptor, and context mechanisms work for both normal chat and streaming output.\nComplete Tool Calling flow : Supports annotation-based scanning, programmatic tool building, tool executi"
+    },
+    {
+      "name": "nanbingxyz/5ire",
+      "url": "https://github.com/nanbingxyz/5ire",
+      "summary": "5ire is a cross-platform desktop AI assistant, MCP client. It compatible with major service providers,  supports local knowledge base and  tools via model context protocol servers .",
+      "stars": 5384,
+      "language": "TypeScript",
+      "topics": [
+        "knowledge-base",
+        "llms",
+        "mcp",
+        "mcp-client",
+        "model-context-protocol"
+      ],
+      "readme_excerpt": "(pronounced \"fai-er\")\nA Sleek AI Assistant & MCP Client\nOpenAI\n/ Azure\n/ Anthropic\n/ Google\n/ Mistral\n/ Doubao\n/ Grok\n/ DeepSeek\n/ Ollama\nTwitter\n·\nReleases\nBefore to activating tools feature, ensure the following components are installed:\nPython\nNode.js\nuv (Python package manager)\nThese components are required as they constitute the runtime environment for the MCP Server. If you don't anticipate using the tools feature immediately, you may choose to skip this installation step and complete it later when the need arises.\nFor detailed installation instructions, please see our Installation Guide.\n💪 Getting involved\nIf you want to contribute code to 5ire or develop your own apps based on 5ire, start with the Development Setup Guide.\nVisit Wiki for more details.\n🚀 To integrate 5ire’s one-click server installation into your website, see the One-Click Server Installation Integration Guide.\n💬 Community\nJoin the Discord , By joining, you’ll get:\nFaster responses to your questions and issues\nDirect input on new features and improvements\nA place to share ideas, tips, and feedback with other 5ire users\nOpportunities to co-build and shape the future of 5ire together\nFeatures\n⚒️ Support Tools v"
+    },
+    {
+      "name": "activeloopai/deeplake",
+      "url": "https://github.com/activeloopai/deeplake",
+      "summary": "Deeplake is AI Data Runtime for Agents. It provides serverless postgres with a multimodal datalake, enabling scalable retrieval and training.",
+      "stars": 9289,
+      "language": "C++",
+      "topics": [
+        "agent",
+        "agentic-rag",
+        "ai",
+        "clawbot",
+        "computer-vision",
+        "datalake",
+        "deep-learning",
+        "filesystem",
+        "large-language-models",
+        "llm",
+        "memory",
+        "mlops",
+        "multimodal",
+        "openclaw",
+        "postgres",
+        "pytorch",
+        "rag",
+        "skill",
+        "vector-database"
+      ],
+      "readme_excerpt": "Deep Lake: Database for AI\nDocs •\nGet Started •\nAPI Reference •\nLangChain & VectorDBs Course •\nBlog •\nWhitepaper •\nSlack •\nTwitter\nWhat is Deep Lake?\nDeep Lake is a Database for AI powered by a storage format optimized for deep-learning applications. Deep Lake can be used for:\n1. Storing and searching data plus vectors while building LLM applications\n2. Managing datasets while training deep learning models\nDeep Lake simplifies the deployment of enterprise-grade LLM-based products by offering storage for all data types (embeddings, audio, text, videos, images, dicom, pdfs, annotations, and more), querying and vector search, data streaming while training models at scale, data versioning and lineage, and integrations with popular tools such as LangChain, LlamaIndex, Weights & Biases, and many more. Deep Lake works with data of any size, it is serverless, and it enables you to store all of your data in your own cloud and in one place. Deep Lake is used by Intel, Bayer Radiology, Matterport, ZERO Systems, Red Cross, Yale, & Oxford.\nDeep Lake includes the following features:\nMulti-Cloud Support (S3, GCP, Azure)\nUse one API to upload, download, and stream datasets to/from S3, Azure, GCP,"
+    },
+    {
+      "name": "mdiri-ai/SoduWork",
+      "url": "https://github.com/mdiri-ai/SoduWork",
+      "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
+      "stars": 10363,
+      "language": "JavaScript",
+      "topics": [
+        "agent-harness",
+        "agent-orchestration",
+        "agent-workflows",
+        "ai-agents",
+        "ai-workflows",
+        "anti-slop",
+        "claude-code",
+        "codex",
+        "deepseek",
+        "electron",
+        "fastapi",
+        "harness",
+        "human-in-the-loop",
+        "llm",
+        "mcp",
+        "multi-agent",
+        "opencode",
+        "plugin-system",
+        "self-hosted",
+        "team-collaboration"
+      ],
+      "readme_excerpt": "English · 简体中文\n中文文档入口：文档目录 · 安装与启动 · 开发指南\nSoduWork\nThe AI-native engine for teams and their agents\nA chat ends with an answer. A SoduWork request ends when the person who asked signs off.\nMulti-harness · Multi-agent · Self-hosted\nWorks with Pi · OpenCode · DeepSeek Harness · Qwen Code · Kimi Code · Codex Harness · Codex\nRun from source\nPlatform Start command\nmacOS / Linux sh start.sh --desktop\nWindows PowerShell .\\start.cmd --desktop\nWindows Command Prompt start.cmd --desktop\nFor source setup, we recommend Python 3.12.x and Node.js 22.x (22.19.0 or later in that series). The clone command uses Git.\nWindows desktop app Website Live demo Documentation Docs website Releases Discord\nWhat SoduWork can do for you\nOne harness does the work, another reviews it Pick Pi to do the work. OpenCode, on a different model, reviews it against the acceptance criteria. If the review fails, the work goes back with the reasons.\nHand a request to a colleague's agent People and AI work together: you file a request, AI writes the acceptance criteria, and you assign it to yourself or a colleague. The assignee's agent does the work and reviews it, and a person signs off. Everyone on the request can see who"
+    },
+    {
+      "name": "go-kratos/blades",
+      "url": "https://github.com/go-kratos/blades",
+      "summary": "Blades is a Go-based multimodal AI Agent framework.",
+      "stars": 827,
+      "language": "Go",
+      "topics": [
+        "agent",
+        "agent-framework",
+        "agent-kit",
+        "agent-sdk",
+        "agent-workflow",
+        "ai",
+        "golang",
+        "llm",
+        "multi-agent",
+        "studio",
+        "workflow"
+      ],
+      "readme_excerpt": "Blades\n简体中文\nBlades is an event-driven multimodal Agent framework for Go. It provides a small public Agent interface, a provider-agnostic model protocol, tool execution, session history, prompt construction, context compaction, policy checks, lifecycle hooks, and multi-agent flow composition.\nThe framework is designed for applications that need LLM agents as normal Go components: explicit inputs and outputs, cancellable runtime contexts, provider adapters at the edge, and extension points that stay outside the core protocol.\nWhy Blades\nEvent-first runtime : applications interact with Agents through event.Input and event.Output , including streaming text, tool lifecycle events, call-local assistant endings, turn endings, errors, and Done .\nProvider-neutral core : OpenAI, Anthropic, Gemini, MCP, and observability integrations live in contrib/ ; the root module does not depend on provider SDKs.\nMultimodal protocol : content.Part is the shared, extensible content interface used by events, model messages, and tool results.\nTool-ready Agent loop : tools are described by tools.ToolSpec , executed by tools.Tool , filtered by policy, observed by hooks, and committed back into session history"
+    },
+    {
+      "name": "modelcontextprotocol/csharp-sdk",
+      "url": "https://github.com/modelcontextprotocol/csharp-sdk",
+      "summary": "The official C# SDK for Model Context Protocol servers and clients. Maintained in collaboration with Microsoft.",
+      "stars": 4721,
+      "language": "C#",
+      "topics": [
+        "csharp",
+        "dotnet",
+        "mcp",
+        "mcp-client",
+        "mcp-server",
+        "modelcontextprotocol"
+      ],
+      "readme_excerpt": "MCP C# SDK\nThe official C# SDK for the Model Context Protocol, enabling .NET applications, services, and libraries to implement and interact with MCP clients and servers. Please visit the API documentation for more details on available functionality.\nPackages\nThe SDK packages are:\nGetting Started\nTo get started, see the Getting Started guide in the conceptual documentation for installation instructions, package-selection guidance, and complete examples for both clients and servers.\nYou can also browse the samples directory and the API documentation for more details on available functionality.\nAbout MCP\nThe Model Context Protocol (MCP) is an open protocol that standardizes how applications provide context to Large Language Models (LLMs). It enables secure integration between LLMs and various data sources and tools.\nFor more information about MCP:\nOfficial MCP Documentation\nMCP C# SDK Documentation\nProtocol Specification\nGitHub Organization\nCross-Application Access (Identity Assertion Authorization Grant flow)\nThe SDK provides support for the Identity Assertion Authorization Grant flow\nvia IdentityAssertionGrantProvider . See the Cross-Application Access section in the transport docs"
+    }
+  ],
+  "runs": [
+    {
+      "collected_at": "2027-01-02T16:05:46Z",
+      "urls": [
+        "https://github.com/hexabot-ai/Hexabot",
+        "https://github.com/modelcontextprotocol/go-sdk",
+        "https://github.com/MemTensor/MemOS",
+        "https://github.com/wangzan101/Mika",
+        "https://github.com/agents-flex/agents-flex",
+        "https://github.com/nanbingxyz/5ire",
+        "https://github.com/activeloopai/deeplake",
+        "https://github.com/mdiri-ai/SoduWork",
+        "https://github.com/go-kratos/blades",
+        "https://github.com/modelcontextprotocol/csharp-sdk"
+      ]
+    }
+  ]
+}

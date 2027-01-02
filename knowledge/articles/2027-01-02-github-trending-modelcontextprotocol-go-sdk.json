@@ -1,0 +1,31 @@
+{
+  "id": "github-20270102-modelcontextprotocol-go-sdk",
+  "title": "modelcontextprotocol/go-sdk: Model Context Protocol 官方 Go SDK，与 Google 合作维护，提供 MCP 客户端/服务",
+  "source": "github-trending",
+  "source_url": "https://github.com/modelcontextprotocol/go-sdk",
+  "collected_at": "2027-01-02T16:05:46Z",
+  "summary": "Model Context Protocol 官方 Go SDK，与 Google 合作维护，提供 MCP 客户端/服务端 API、JSON-RPC 传输、OAuth 认证及 Skills 扩展支持。",
+  "analysis": {
+    "tech_highlights": [
+      "mcp 包提供构建 MCP 客户端与服务端的核心 API，jsonrpc 包支持自定义传输层实现",
+      "auth 与 oauthex 包提供 OAuth 原语及 ProtectedResourceMetadata 等协议扩展",
+      "extensions/skills 包提供可选的 Skills 扩展，支持发现、目录浏览与内容校验",
+      "docs/ 目录将 MCP 规范映射到各 Go 包，并维护 SDK 版本与 MCP 规范版本的兼容性表"
+    ],
+    "relevance_score": 8,
+    "reason": "官方维护的 MCP Go 实现，覆盖客户端/服务端、传输层、OAuth 与扩展机制，对用 Go 构建 MCP 生态工具的开发有直接帮助。",
+    "risks": []
+  },
+  "tags": [
+    "mcp",
+    "go-sdk",
+    "jsonrpc",
+    "oauth",
+    "protocol-implementation"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

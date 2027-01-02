@@ -1,0 +1,31 @@
+{
+  "id": "github-20270102-hexabot-ai-hexabot",
+  "title": "hexabot-ai/Hexabot: Hexabot v3 是 TypeScript 编写的 AI 工作流自动化平台，将 YAML 工作流、actions、a",
+  "source": "github-trending",
+  "source_url": "https://github.com/hexabot-ai/Hexabot",
+  "collected_at": "2027-01-02T16:05:46Z",
+  "summary": "Hexabot v3 是 TypeScript 编写的 AI 工作流自动化平台，将 YAML 工作流、actions、agents、MCP、memory、RAG 与多渠道对话统一在一个 runtime 中。",
+  "analysis": {
+    "tech_highlights": [
+      "以 YAML 定义 agentic workflow，并在同一 runtime 中编排 actions、agents 与 conversational channels",
+      "内置 MCP、memory 与 RAG 能力，支持工具调用和知识检索",
+      "提供 CLI 项目脚手架（hexabot create/dev/start），支持 npm、pnpm、yarn、bun 及可选 Docker 服务",
+      "README 提及多模型生态（ChatGPT、Claude、Gemini、Llama、Mistral、Ollama、DeepSeek）"
+    ],
+    "relevance_score": 7,
+    "reason": "项目将工作流编排、agent、MCP、RAG 与多渠道对话整合为单一 runtime，并提供 CLI 与 Docker 开发流程，对构建对话式 AI 自动化应用有直接参考价值；但 README 摘录未给出性能指标或架构细节，实际成熟度需进一步核实。",
+    "risks": []
+  },
+  "tags": [
+    "agentic-workflow",
+    "mcp",
+    "rag",
+    "conversational-ai",
+    "workflow-orchestration"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

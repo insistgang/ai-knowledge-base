@@ -1,0 +1,31 @@
+{
+  "id": "github-20270102-wangzan101-mika",
+  "title": "wangzan101/Mika: Mika 是 Android 10+ 端侧 AI agent，基于 Accessibility 读取屏幕并模拟点击操作任",
+  "source": "github-trending",
+  "source_url": "https://github.com/wangzan101/Mika",
+  "collected_at": "2027-01-02T16:05:46Z",
+  "summary": "Mika 是 Android 10+ 端侧 AI agent，基于 Accessibility 读取屏幕并模拟点击操作任意 App 与网页，无需 root 或自建服务器，支持后台虚拟屏运行。",
+  "analysis": {
+    "tech_highlights": [
+      "基于 Android Accessibility 服务读取 UI 树并定位按钮，无需逐 App 集成即可操作任意应用",
+      "在独立后台屏幕（virtual display）执行任务，不占用用户当前前台界面",
+      "纯端侧架构：无 Mika 服务器，仅直连用户自选 LLM 模型，数据不出设备",
+      "任务完成后可沉淀为可复用 skill，并记忆用户偏好"
+    ],
+    "relevance_score": 7,
+    "reason": "移动端 GUI agent 的端侧落地实现，Accessibility 驱动 + 后台虚拟屏 + 无服务器架构对 Android 自动化与 agent 研究有直接参考价值；但项目成熟度、模型接入方式与实测效果仅凭 README 无法核实。",
+    "risks": []
+  },
+  "tags": [
+    "android-accessibility",
+    "gui-agent",
+    "on-device-llm",
+    "mobile-automation",
+    "jetpack-compose"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

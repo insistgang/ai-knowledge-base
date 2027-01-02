@@ -1,0 +1,31 @@
+{
+  "id": "github-20270102-mdiri-ai-soduwork",
+  "title": "mdiri-ai/SoduWork: SoduWork 是自托管的 AI 原生协作引擎，支持多 harness、多 agent 编排，以人工签核作为请求完成条",
+  "source": "github-trending",
+  "source_url": "https://github.com/mdiri-ai/SoduWork",
+  "collected_at": "2027-01-02T16:05:46Z",
+  "summary": "SoduWork 是自托管的 AI 原生协作引擎，支持多 harness、多 agent 编排，以人工签核作为请求完成条件。",
+  "analysis": {
+    "tech_highlights": [
+      "多 harness 协作：一个 harness 执行任务，另一个使用不同模型按验收标准评审，失败则带原因退回",
+      "请求级 human-in-the-loop：AI 生成验收标准，指派给同事的 agent 执行与评审，最终由人签核",
+      "支持 Pi、OpenCode、DeepSeek Harness、Qwen Code、Kimi Code、Codex 等多种 harness",
+      "Electron 桌面端 + FastAPI 后端 + 插件系统，可自托管部署"
+    ],
+    "relevance_score": 7,
+    "reason": "多 harness 交叉评审与人工签核的请求闭环设计对构建可靠 agent 工作流有直接参考价值，但项目较新、生态与成熟度尚待验证。",
+    "risks": []
+  },
+  "tags": [
+    "multi-agent",
+    "agent-orchestration",
+    "human-in-the-loop",
+    "agent-harness",
+    "self-hosted"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

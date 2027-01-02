@@ -1,0 +1,31 @@
+{
+  "id": "github-20270102-memtensor-memos",
+  "title": "MemTensor/MemOS: MemOS 是面向 LLM 与 AI Agent 的记忆操作系统，统一记忆的存储、检索与管理，支持图结构记忆、多模态记忆",
+  "source": "github-trending",
+  "source_url": "https://github.com/MemTensor/MemOS",
+  "collected_at": "2027-01-02T16:05:46Z",
+  "summary": "MemOS 是面向 LLM 与 AI Agent 的记忆操作系统，统一记忆的存储、检索与管理，支持图结构记忆、多模态记忆、多知识库组合及异步写入调度。",
+  "analysis": {
+    "tech_highlights": [
+      "统一 Memory API 以图结构组织记忆，支持 add/retrieve/edit/delete 并可检查、可编辑，而非黑盒向量库",
+      "原生支持文本、图像、工具调用轨迹与 persona 等多模态记忆，在同一系统中联合检索与推理",
+      "Multi-Cube 知识库管理：将多个 KB 作为可组合记忆单元，实现用户/项目/Agent 间的隔离、受控共享与动态组合",
+      "MemScheduler 异步摄取记忆操作，并宣称 35.24% token 节省（该指标来源为项目自述，未独立验证）"
+    ],
+    "relevance_score": 7,
+    "reason": "为 Agent 长期记忆提供统一 API、图结构可编辑记忆与多知识库隔离等具体架构设计，对构建记忆增强型 Agent 有直接参考价值；但 token 节省等量化收益仅来自项目自述，且生态集成（DeepSeek Harness 等）成熟度尚待验证。",
+    "risks": []
+  },
+  "tags": [
+    "long-term-memory",
+    "agent-memory",
+    "graph-memory",
+    "multi-modal-retrieval",
+    "knowledge-base-management"
+  ],
+  "audience": [
+    "developer",
+    "researcher"
+  ],
+  "status": "reviewed"
+}

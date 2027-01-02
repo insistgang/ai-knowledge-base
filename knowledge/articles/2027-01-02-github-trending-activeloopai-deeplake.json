@@ -1,0 +1,32 @@
+{
+  "id": "github-20270102-activeloopai-deeplake",
+  "title": "activeloopai/deeplake: Deep Lake 是面向 AI 的多模态数据湖与向量数据库，提供 serverless Postgres 存储、向量检",
+  "source": "github-trending",
+  "source_url": "https://github.com/activeloopai/deeplake",
+  "collected_at": "2027-01-02T16:05:46Z",
+  "summary": "Deep Lake 是面向 AI 的多模态数据湖与向量数据库，提供 serverless Postgres 存储、向量检索、数据流式训练与版本管理，支持 S3/GCP/Azure。",
+  "analysis": {
+    "tech_highlights": [
+      "以深度学习优化的存储格式统一存放 embeddings、图像、音频、视频、DICOM、PDF 与标注等多模态数据",
+      "支持向量搜索与训练时数据流式读取，并提供数据版本管理与 lineage",
+      "serverless 架构，数据可存放在用户自有云（S3、GCP、Azure），通过统一 API 上传、下载和流式访问",
+      "提供 LangChain、LlamaIndex、Weights & Biases 等集成"
+    ],
+    "relevance_score": 7,
+    "reason": "对构建 RAG/LLM 应用和深度学习数据管理有直接帮助，覆盖多模态存储、向量检索与训练数据流；但项目定位较宽，具体性能指标与实现细节需进一步核实。",
+    "risks": []
+  },
+  "tags": [
+    "vector-database",
+    "multimodal-datalake",
+    "rag",
+    "data-versioning",
+    "serverless-storage"
+  ],
+  "audience": [
+    "developer",
+    "researcher",
+    "ml-engineer"
+  ],
+  "status": "reviewed"
+}
