@@ -32,6 +32,8 @@ sync_web() {
   mkdir -p "$WEB_DIR"
   rsync -a --delete \
     --exclude="generate_dashboard.py" \
+    --exclude="__pycache__/" \
+    --exclude="*.pyc" \
     "$PROJECT_DIR/reports/" "$WEB_DIR/"
   if id -u www-data >/dev/null 2>&1; then
     chown -R www-data:www-data "$WEB_DIR"
