@@ -1,6 +1,6 @@
 # AI 技术知识库
 
-[浏览项目库](https://insistgang.top/ai-knowledge-base/) · [阅读一条技术分析](https://insistgang.top/ai-knowledge-base/#read=https%3A%2F%2Fgithub.com%2Fmilvus-io%2Fmilvus) · [离线查询](#离线查询) · [采集与审核](#采集与审核)
+[浏览项目库（GitHub Pages）](https://insistgang.top/ai-knowledge-base/) · [OPS 镜像（国内）](https://ops.insistgang.top/kb/) · [阅读一条技术分析](https://insistgang.top/ai-knowledge-base/#read=https%3A%2F%2Fgithub.com%2Fmilvus-io%2Fmilvus) · [离线查询](#离线查询) · [采集与审核](#采集与审核)
 
 从 GitHub 收录 AI 开源项目，整理成可检索的中文技术笔记。每条笔记都能回到原始仓库和对应的 JSON 记录。网页、命令行和 MCP 共用按来源地址去重的项目视图。
 
@@ -59,7 +59,7 @@ echo '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"search_art
 
 ## 采集与审核
 
-生产入口是 [LangGraph 工作流](pipeline/workflow_graph.py)。[每日任务](.github/workflows/daily-collect.yml) 按北京时间 0 / 5 / 10 / 15 / 20 点（5h 额度刷新点）调度（当天已成功采集自动跳过，额度不足则不写启发式占位文章），从 GitHub 获取候选项目，经 LLM 分析审核后保存。下图省略空批次与异常处理。
+生产入口是 [LangGraph 工作流](pipeline/workflow_graph.py)。每日采集由阿里云 `systemd timer`（[run_server_collect.sh](scripts/run_server_collect.sh)）按北京时间 0 / 5 / 10 / 15 / 20 点（5h 额度刷新点）调度（当天已成功采集自动跳过，额度不足则不写启发式占位文章），完成后同步刷新 `https://ops.insistgang.top/kb/` 并自动推送回 GitHub，由 [deploy-dashboard.yml](.github/workflows/deploy-dashboard.yml) 自动更新 `https://insistgang.top/ai-knowledge-base/`。[每日任务](.github/workflows/daily-collect.yml) 保留为云端手动兜底入口。下图省略空批次与异常处理。
 
 ```mermaid
 flowchart LR

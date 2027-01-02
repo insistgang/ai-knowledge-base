@@ -1,13 +1,10 @@
 name: Daily AI Knowledge Collection
 
 on:
-  schedule:
-    # 5h 额度刷新时间点（北京 0/5/10/15/20 点 -> UTC 16/21/2/7/12 点）
-    - cron: "0 16 * * *"
-    - cron: "0 21 * * *"
-    - cron: "0 2 * * *"
-    - cron: "0 7 * * *"
-    - cron: "0 12 * * *"
+  # 定时采集已迁移至阿里云 systemd timer（ai-knowledge-base.timer，每天 0/5/10/15/20 点）
+  # 阿里云跑完后自动刷新 https://ops.insistgang.top/kb/ 并 push 回本仓库，
+  # 由 deploy-dashboard.yml 自动同步更新 https://insistgang.top/ai-knowledge-base/。
+  # 此处保留 workflow_dispatch 作为云端手动兜底入口。
   workflow_dispatch:
 
 permissions:
