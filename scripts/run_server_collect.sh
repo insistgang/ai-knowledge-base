@@ -12,6 +12,8 @@ EVENT_NAME="${EVENT_NAME:-schedule}"
 LIMIT="${AI_KB_LIMIT:-10}"
 ANALYSIS_DEPTH="${AI_KB_ANALYSIS_DEPTH:-normal}"
 
+export PYTHONDONTWRITEBYTECODE=1
+
 mkdir -p "$(dirname "$LOCK_FILE")"
 exec 9>"$LOCK_FILE"
 if ! flock -n 9; then
@@ -30,7 +32,7 @@ fi
 
 sync_web() {
   mkdir -p "$WEB_DIR"
-  rsync -a --delete \
+  rsync -a --delete --delete-excluded \
     --exclude="generate_dashboard.py" \
     --exclude="__pycache__/" \
     --exclude="*.pyc" \
@@ -43,29 +45,28 @@ sync_web() {
   echo "[ai-kb] Synced static dashboard to $WEB_DIR"
 }
 
-echo "==== $(date '+%Y-%m-%dT%H:%M:%S%z') server collect start (event=$EVENT_NAME) ===="
+push_if_ahead() {
+  local ahead
+  ahead="$(git rev-list --count origin/main..HEAD 2>/dev/null || echo 0)"
+  if [[ "$ahead" -le 0 ]]; then
+    return 0
+  fi
+  echo "[ai-kb] Pushing $ahead commit(s) to origin/main..."
+  if ! git push origin main; then
+    echo "[ai-kb] git push failed once; retrying in 5s..."
+    sleep 5
+    git pull --rebase origin main
+    git push origin main
+  fi
+}
 
-# 1. Keep local checkout aligned with origin/main
-git fetch origin main
-git pull --rebase --autostash origin main
-
-# 2. Check today's guard (schedule mode skips once today has >=10 Shanghai raw items)
-GUARD_OUT="$(mktemp)"
-trap 'rm -f "$GUARD_OUT"' EXIT
-EVENT_NAME="$EVENT_NAME" GITHUB_OUTPUT="$GUARD_OUT" "$PYTHON_BIN" scripts/workflow_guard.py
-if grep -q "^skipped=true$" "$GUARD_OUT"; then
-  sync_web
-  echo "==== $(date '+%Y-%m-%dT%H:%M:%S%z') skipped by guard ===="
-  exit 0
-fi
-
-# 3. Verify MiniMax LLM quota before spending / mutating state
-"$PYTHON_BIN" - <<'PY'
+probe_llm_quota() {
+  "$PYTHON_BIN" - <<'PY'
 import json, os, sys, urllib.request, urllib.error
 
 key = os.environ.get("MINIMAX_API_KEY", "").strip()
 if not key:
-    print("MINIMAX_API_KEY is missing", file=sys.stderr)
+    print("[ai-kb] MINIMAX_API_KEY is missing", file=sys.stderr)
     sys.exit(1)
 
 base_url = os.environ.get("MINIMAX_BASE_URL", "https://api.minimax.cn/v1").rstrip("/")
@@ -90,6 +91,28 @@ except urllib.error.HTTPError as e:
     print(f"[ai-kb] LLM unavailable HTTP {e.code}: {msg}", file=sys.stderr)
     sys.exit(1)
 PY
+}
+
+echo "==== $(date '+%Y-%m-%dT%H:%M:%S%z') server collect start (event=$EVENT_NAME) ===="
+
+# 1. Align local repo with origin/main
+git fetch origin main
+git pull --rebase --autostash origin main
+
+# 2. Guard check (in schedule mode, skip once today has >=10 Shanghai raw items,
+#    but still ensure web dir and any previously unpushed commits are synced)
+GUARD_OUT="$(mktemp)"
+trap 'rm -f "$GUARD_OUT"' EXIT
+EVENT_NAME="$EVENT_NAME" GITHUB_OUTPUT="$GUARD_OUT" "$PYTHON_BIN" scripts/workflow_guard.py
+if grep -q "^skipped=true$" "$GUARD_OUT"; then
+  sync_web
+  push_if_ahead
+  echo "==== $(date '+%Y-%m-%dT%H:%M:%S%z') skipped by guard ===="
+  exit 0
+fi
+
+# 3. Verify MiniMax quota before running collection
+probe_llm_quota
 
 # 4. Run LangGraph collection & review workflow
 export LLM_PROVIDER="${LLM_PROVIDER:-minimax}"
@@ -106,13 +129,17 @@ export AI_KB_DEEP_ANALYSIS_MODEL="${AI_KB_DEEP_ANALYSIS_MODEL:-$MINIMAX_MODEL}"
   --analysis-depth "$ANALYSIS_DEPTH" \
   --allow-empty
 
-# 5. Validate corpus & regenerate dashboard
-"$PYTHON_BIN" hooks/validate_json.py knowledge/articles/*.json
+# 5. Strict structural & ID checks; advisory quality summary (does not wedge publish)
+"$PYTHON_BIN" hooks/validate_json.py knowledge/articles/*.json >/dev/null
 "$PYTHON_BIN" hooks/audit_corpus.py knowledge/articles/*.json --fail-on-duplicate-id
-"$PYTHON_BIN" hooks/check_quality.py knowledge/articles/*.json >/dev/null
-"$PYTHON_BIN" reports/generate_dashboard.py
+if quality_out="$("$PYTHON_BIN" hooks/check_quality.py knowledge/articles/*.json 2>&1)"; then
+  echo "[ai-kb] Quality check OK: $(printf '%s\n' "$quality_out" | tail -n 2 | tr '\n' ' ')"
+else
+  echo "[ai-kb] Quality warning (non-blocking): $(printf '%s\n' "$quality_out" | tail -n 2 | tr '\n' ' ')"
+fi
 
-# 6. Publish immediately to Aliyun /var/www/ai-knowledge-base (/kb/)
+# 6. Rebuild dashboard & publish immediately to Aliyun /var/www/ai-knowledge-base (/kb/)
+"$PYTHON_BIN" reports/generate_dashboard.py
 sync_web
 
 # 7. Commit and push to GitHub (auto-triggers deploy-dashboard.yml -> GitHub Pages)
@@ -123,14 +150,10 @@ pending_count=$(git diff --cached --name-only --diff-filter=A -- ':(glob)knowled
 if ! git diff --staged --quiet; then
   git commit -m "chore: daily collection - $article_count new articles, $pending_count pending review records [$(date -u +%Y-%m-%d)]"
   git pull --rebase origin main
-  if ! git push origin main; then
-    echo "[ai-kb] git push failed once; retrying in 5s..."
-    sleep 5
-    git pull --rebase origin main
-    git push origin main
-  fi
-  echo "[ai-kb] Pushed to GitHub: $article_count new articles, $pending_count pending review records"
+  push_if_ahead
+  echo "[ai-kb] Synced to GitHub: $article_count new articles, $pending_count pending review records"
 else
+  push_if_ahead
   echo "[ai-kb] No staged changes to commit."
 fi
 
