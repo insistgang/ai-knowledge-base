@@ -49,6 +49,7 @@ def test_pending_records_are_pushed_and_only_new_articles_count(tmp_path, new_ar
         env={**os.environ, "GITHUB_STEP_SUMMARY": str(summary)}, capture_output=True, text=True,
     )
     assert git("--git-dir", str(remote), "show", f"main:{flag}") == "{}"
-    assert (result.returncode == 0) == bool(new_articles), result.stderr
+    # Option A: zero new articles is NOT a failure (avoids endless retry on deduplicated days)
+    assert result.returncode == 0, result.stderr
     assert f"New articles: {new_articles}" in summary.read_text()
     assert "Pending review records: 1" in summary.read_text()

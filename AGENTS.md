@@ -30,25 +30,32 @@ ai-knowledge-base/
 ├── AGENTS.md
 ├── README.md
 ├── .env.example
+├── .github/workflows/          # GitHub Actions 定时采集与 Pages 发布
 ├── agents/                     # Agent 角色定义 (5 个)
-├── skills/                     # 可复用 Skill
+├── dashboard/                  # 静态看板源码
+├── hooks/                      # JSON 校验、语料审计与质量检查
 ├── knowledge/
 │   ├── raw/
-│   └── articles/
-├── pipeline/
-├── workflows/
-├── specs/
-└── tests/
+│   ├── articles/
+│   ├── pending_review/
+│   └── metrics/
+├── pipeline/                   # 采集、分析、存储与 LangGraph 状态机
+├── reports/                    # 静态看板生成器与产物
+├── scripts/                    # Guard 守卫与本机运行脚本
+├── specs/                      # 需求规格与验收标准
+├── tests/                      # 单元测试、质量与回归测试
+└── workflows/                  # Planner / Reviewer / Reviser / HumanFlag
 ```
 
 ## 目录职责
 
 - `agents/`: Agent 角色定义文件。
-- `skills/`: 可复用 Skill 能力包。
-- `knowledge/raw/`: 原始采集数据，保留来源字段和采集时间。
+- `knowledge/raw/`: 原始采集数据，保留来源字段、采集时间与分次运行记录。
 - `knowledge/articles/`: 清洗后的知识条目，每条一个 JSON 文件。
-- `pipeline/`: 模型客户端、采集、分析、整理、成本统计等流水线代码。
-- `workflows/`: LangGraph 状态定义和工作流图。
+- `knowledge/pending_review/`: 审核未通过转人工复核记录（带 7 天采集冷却）。
+- `pipeline/`: 模型客户端、GitHub 双轨采集、分析、整理、成本统计与图编排代码。
+- `workflows/`: LangGraph 规划、审核、修订与人工拦截节点。
+- `hooks/`: 语料结构校验、跨文件 ID/URL 审计与质量评分脚本。
 - `specs/`: 项目愿景、需求规格、设计决策和验收记录。
 - `tests/`: 单元测试、评估测试和安全回归测试。
 

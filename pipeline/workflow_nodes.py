@@ -132,9 +132,12 @@ def organize_node(state: KBState) -> KBState:
         analyzed_list = analyzed_items.get(source, [])
         source_decisions = []
         if decisions is not None:
-            source_decisions = [item for item in decisions
-                                if item.get("source") == source and item.get("eligible")
-                                and item.get("alignment_valid")]
+            source_decisions = [
+                item for item in decisions
+                if item.get("source") == source and item.get("eligible")
+                and item.get("alignment_valid")
+                and "启发式评分" not in str((item.get("analysis") or {}).get("reason", ""))
+            ]
             raw_list = [item["raw"] for item in source_decisions]
             analyzed_list = [item["analysis"] for item in source_decisions]
         if not analyzed_list:

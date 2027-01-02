@@ -14,6 +14,8 @@ from pipeline.pipeline import (
     MAX_MODEL_DESCRIPTION_CHARS,
     analyze_item,
     collect_github,
+    compact_readme_excerpt,
+    is_quality_github_candidate,
     load_existing_source_urls,
     normalize_source_url,
     select_balanced_repositories,
@@ -509,6 +511,119 @@ class ModelPromptBoundaryTest(unittest.TestCase):
         self.assertIn("仅可陈述来源文本明确支持且能核实", captured["messages"][0]["content"])
         self.assertEqual(item["summary"], long_description)
         self.assertEqual(result["summary"], "ok")
+
+
+class SearchQualityEnhancementTest(unittest.TestCase):
+    """Verify candidate noise filtering, search auth, pagination, and README cleaning."""
+
+    def test_quality_filter_rejects_noise_and_keeps_engineering_repos(self) -> None:
+        archived = {**_repo("owner/archived-ai"), "archived": True}
+        forked = {**_repo("owner/forked-ai"), "fork": True}
+        template = {**_repo("owner/template-ai"), "is_template": True}
+        awesome = _repo("punkpeye/awesome-mcp-servers", "A curated list of MCP servers")
+        curated = _repo("owner/mcp-hub", "A curated list of LLM agents")
+        jailbreak = _repo("owner/chatgpt-jailbreak", "Jailbreak prompts for LLMs")
+        empty = {**_repo("owner/empty", ""), "topics": []}
+        valid = _repo("owner/mcp-runtime", "TypeScript MCP server runtime for tool execution")
+
+        for noisy in (archived, forked, template, awesome, curated, jailbreak, empty):
+            self.assertFalse(is_quality_github_candidate(noisy), noisy["full_name"])
+        self.assertTrue(is_quality_github_candidate(valid))
+
+        selected = select_balanced_repositories(
+            [[archived, forked, awesome, curated, jailbreak, empty, valid]],
+            limit=5,
+        )
+        self.assertEqual([item["full_name"] for item in selected], ["owner/mcp-runtime"])
+
+    def test_search_attaches_github_token_and_includes_emerging_track(self) -> None:
+        captured_headers: list[dict[str, str]] = []
+        captured_params: list[dict[str, Any]] = []
+
+        def fake_search(
+            url: str,
+            params: dict[str, Any],
+            headers: dict[str, str],
+            timeout: float,
+        ) -> StubSearchResponse:
+            del url, timeout
+            captured_params.append(params)
+            captured_headers.append(headers)
+            return StubSearchResponse([_repo(f"owner/repo-{len(captured_params)}")])
+
+        now = datetime(2026, 8, 13, tzinfo=timezone.utc)
+        with (
+            patch("pipeline.pipeline._get_week_index", return_value=0),
+            patch("pipeline.pipeline.load_existing_source_urls", return_value=set()),
+            patch("httpx.get", side_effect=fake_search),
+            patch("httpx.stream", return_value=StubReadmeResponse([])),
+            patch.dict("os.environ", {"GITHUB_TOKEN": "ghs_test_secret"}),
+        ):
+            collect_github(limit=4, now=now)
+
+        self.assertEqual(len(captured_headers), 4)
+        for headers in captured_headers:
+            self.assertEqual(headers.get("Authorization"), "Bearer ghs_test_secret")
+        self.assertTrue(all("fork:false archived:false" in p["q"] for p in captured_params))
+        self.assertTrue(any("created:>=2026-05-15" in p["q"] for p in captured_params))
+
+    def test_pagination_fetches_page_two_when_page_one_is_exhausted_by_history(self) -> None:
+        page1_seen = [_repo(f"old/repo-{i}") for i in range(100)]
+        page2_fresh = [_repo("fresh/page2-repo")]
+        calls: list[dict[str, Any]] = []
+
+        def fake_search(
+            url: str,
+            params: dict[str, Any],
+            headers: dict[str, str],
+            timeout: float,
+        ) -> StubSearchResponse:
+            del url, headers, timeout
+            calls.append(dict(params))
+            if params.get("page", 1) == 1:
+                # Only first query returns a full 100-item page of already-known repos
+                return StubSearchResponse(page1_seen if len(calls) == 1 else [])
+            return StubSearchResponse(page2_fresh)
+
+        existing = {f"https://github.com/old/repo-{i}" for i in range(100)}
+        now = datetime(2026, 8, 13, tzinfo=timezone.utc)
+        with (
+            patch("pipeline.pipeline._get_week_index", return_value=0),
+            patch("pipeline.pipeline.load_existing_source_urls", return_value=existing),
+            patch("httpx.get", side_effect=fake_search),
+            patch("httpx.stream", return_value=StubReadmeResponse([])),
+        ):
+            collected = collect_github(limit=1, now=now)
+
+        self.assertEqual([item["name"] for item in collected], ["fresh/page2-repo"])
+        self.assertEqual(len(calls), 5)  # 4 queries on page 1 + 1 query on page 2
+        self.assertEqual(calls[4].get("page"), 2)
+
+    def test_compact_readme_skips_sponsors_toc_and_nav_bars(self) -> None:
+        markdown = (
+            "# AgentEngine\n\n"
+            '<p align="center"><a href="https://example.invalid">MemOS&nbsp;2.0&ensp;Engine</a></p>\n'
+            "[English](README.md) | [中文](README_zh.md) | [Discord](https://discord.gg/x) | [Docs](https://docs.x)\n\n"
+            "## Table of Contents\n"
+            "- Overview\n"
+            "- Installation\n\n"
+            "## Sponsors\n"
+            "Thanks to Acme Corp for gold sponsorship.\n\n"
+            "## Architecture\n"
+            "Uses an async DAG scheduler with HNSW vector indexing and MCP tool sandboxing.\n\n"
+            "## Contributors\n"
+            "All contributors listed here.\n"
+        ).encode("utf-8")
+
+        excerpt = compact_readme_excerpt(markdown)
+        self.assertIn("MemOS 2.0 Engine", excerpt)
+        self.assertNotIn("<a", excerpt)
+        self.assertNotIn("&nbsp;", excerpt)
+        self.assertIn("async DAG scheduler", excerpt)
+        self.assertIn("HNSW vector indexing", excerpt)
+        self.assertNotIn("Acme Corp", excerpt)
+        self.assertNotIn("English", excerpt)
+        self.assertNotIn("All contributors", excerpt)
 
 
 if __name__ == "__main__":

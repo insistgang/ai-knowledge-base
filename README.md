@@ -59,7 +59,7 @@ echo '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"search_art
 
 ## 采集与审核
 
-生产入口是 [LangGraph 工作流](pipeline/workflow_graph.py)。[每日任务](.github/workflows/daily-collect.yml) 按 UTC 08:00 调度，从 GitHub 获取候选项目，通过审核后保存。下图省略空批次与异常处理。
+生产入口是 [LangGraph 工作流](pipeline/workflow_graph.py)。[每日任务](.github/workflows/daily-collect.yml) 按北京时间 0 / 5 / 10 / 15 / 20 点（5h 额度刷新点）调度（当天已成功采集自动跳过，额度不足则不写启发式占位文章），从 GitHub 获取候选项目，经 LLM 分析审核后保存。下图省略空批次与异常处理。
 
 ```mermaid
 flowchart LR
@@ -74,10 +74,11 @@ flowchart LR
   J --> L[命令行与 MCP]
 ```
 
-- **采集质量**按五维审核分判断，代码重算加权分，达到 7.0 才通过模型审核。模型降级时可保留草稿。「已审核」表示采集工作流的状态，不能替代人工核对。
+- **采集策略**采用 5 组周轮换查询（每组 3 条细分 AI 工程主通道 + 1 条近 90 天新建高增速黑马通道），统一附加 `fork:false archived:false pushed:>=90天`，结合历史入库与 7 天待审冷却去重、Round-Robin 均衡抽样和缺额自动翻页；前置过滤 `awesome-*` 纯列表与无简介仓库，搜索接口支持 `GITHUB_TOKEN` 认证，README 摘录跳过徽章/目录/赞助商段落。
+- **采集质量**按五维审核分判断，代码重算加权分，达到 7.0 才通过模型审核；额度不足或模型降级时不写启发式占位文章。「已审核」表示采集工作流的状态，不能替代人工核对。
 - **阅读评分**衡量项目和知识库主题的相关性，独立于审核分及 GitHub 星数。摘要、评分依据和风险分析均应对照原始项目核实。
 - **历史数据**保留在 [knowledge/articles](knowledge/articles/)。[读取逻辑](pipeline/article_store.py) 按规范化来源地址保留最新条目。重复 ID 会阻止通过审计，历史重复地址只折叠展示。
-- **范围**目前生产任务只采集 GitHub。RSS、Hacker News 和 arXiv 尚未接入。Telegram Bot 等实验能力保留在 [V4 原型](v4-production/)，与根目录的生产入口分开维护。
+- **范围**当前生产任务专注采集 GitHub AI 开源项目。
 
 ### 本地开发
 
@@ -114,18 +115,7 @@ python -m pipeline.workflow_runner --sources github --limit 3 --dry-run
 python -m pipeline.workflow_runner --sources github --limit 5
 ```
 
-[项目学习路线](docs/learning-roadmap.md) · [角色定义](agents/) · [采集质量规范](specs/v5-collection-quality-acceptance.md) · [数据完整性](specs/v6-production-integrity.md) · [阅读与检索验收](specs/v7-reading.md) · [历史项目总结](docs/knowledge-base-summary.md)
-
-<details>
-<summary>早期运行截图与原型记录</summary>
-
-| 采集流程 | MCP 查询 | 测试 |
-| --- | --- | --- |
-| ![采集](docs/images/pipeline-run.png) | ![查询](docs/images/mcp-query.png) | ![测试](docs/images/tests-pass.png) |
-
-[Telegram 原型](docs/images/telegram-digest.png) · [历史成本统计](docs/images/cost-stats.png)
-
-</details>
+[角色定义](agents/) · [采集质量规范](specs/v5-collection-quality-acceptance.md) · [数据完整性](specs/v6-production-integrity.md) · [阅读与检索验收](specs/v7-reading.md)
 
 ## 许可证
 

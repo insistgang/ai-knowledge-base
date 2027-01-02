@@ -29,40 +29,11 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v7
 
-      - name: "Guard - skip if today already succeeded (schedule only)"
+      - name: "Guard - skip if today already has >=10 raw candidates (schedule only)"
         id: guard
         env:
           EVENT_NAME: ${{ github.event_name }}
-          GH_TOKEN: ${{ github.token }}
-          REPO: ${{ github.repository }}
-          CURRENT_RUN_ID: ${{ github.run_id }}
-        run: |
-          python - <<'PY'
-          import json, os, urllib.request
-          from datetime import datetime, timezone, timedelta
-          today_sh = datetime.now(timezone.utc).astimezone(timezone(timedelta(hours=8))).strftime("%Y-%m-%d")
-          should = True
-          reason = "manual dispatch or first run"
-          if os.environ.get("EVENT_NAME") == "schedule":
-              req = urllib.request.Request(
-                  "https://api.github.com/repos/" + os.environ["REPO"] + "/actions/workflows/daily-collect.yml/runs?per_page=15",
-                  headers={"Authorization": "Bearer " + os.environ["GH_TOKEN"], "Accept": "application/vnd.github+json", "User-Agent": "kb-guard"},
-              )
-              with urllib.request.urlopen(req, timeout=20) as resp:
-                  data = json.loads(resp.read().decode())
-              for r in data.get("workflow_runs", []):
-                  if str(r.get("id")) == str(os.environ.get("CURRENT_RUN_ID")):
-                      continue
-                  if r.get("conclusion") == "success":
-                      ca = datetime.fromisoformat(r["created_at"].replace("Z", "+00:00")).astimezone(timezone(timedelta(hours=8))).strftime("%Y-%m-%d")
-                      if ca == today_sh:
-                          should = False
-                          reason = f"already succeeded today ({today_sh}): run {r.get('id')}"
-                          break
-          print(reason)
-          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
-              f.write("skipped=" + ("false" if should else "true") + "\n")
-          PY
+        run: python scripts/workflow_guard.py
 
       - name: Setup Python
         if: steps.guard.outputs.skipped != 'true'
@@ -102,6 +73,7 @@ jobs:
       - name: Run collection pipeline
         if: steps.guard.outputs.skipped != 'true'
         env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           LLM_PROVIDER: "minimax"
           MINIMAX_API_KEY: ${{ secrets.MINIMAX_API_KEY }}
           MINIMAX_BASE_URL: "https://api.minimax.cn/v1"
@@ -146,8 +118,7 @@ jobs:
             git push
           fi
           if [ "$article_count" -eq 0 ]; then
-            echo "::error::No new articles were added. Check the collection log and pending review records."
-            exit 1
+            echo "::notice::0 new articles added (already collected or pending review dedup); treating as success, not failure."
           fi
 
       - name: Configure GitHub Pages
